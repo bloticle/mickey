@@ -64,11 +64,6 @@ math_80122E48.cpp:
 math_80133B74.cpp:
     .text start:0x80133B74 end:0x80133B98
 
-sdkArena.c:
-    .text start:0x80599D60 end:0x80599E18
-    .sdata start:0x806FCD30 end:0x806FCD38
-    .sbss start:0x806FD418 end:0x806FD420
-
 Code/Engine/Components/ComponentIdentity.cpp:
     .text start:0x80428048 end:0x804280FC
 
@@ -111,6 +106,35 @@ Code/ThirdParty/zlib/inftrees.c:
 Code/ThirdParty/zlib/zutil.c:
     .text start:0x8013D624 end:0x8013D65C
     .rodata start:0x80659BB8 end:0x80659C60
+
+Code/ThirdParty/MSL/string.c:
+    .text start:0x800190A8 end:0x8001A17C
+    .rodata start:0x8064C568 end:0x8064C8D8
+    .data start:0x8069FF30 end:0x806A00C0
+    .sdata start:0x806FC538 end:0x806FC540
+    .bss start:0x806FFE50 end:0x806FFE78
+
+Code/ThirdParty/MSL/strtoul.c:
+    .text start:0x8001B584 end:0x8001C148
+
+Code/ThirdParty/Revolution/PPCArch.c:
+    .text start:0x80597B60 end:0x80597D80
+    .data start:0x806D9068 end:0x806D90A0
+
+Code/ThirdParty/Revolution/OSArena.c:
+    .text start:0x80599D60 end:0x80599E94
+    .sdata start:0x806FCD30 end:0x806FCD38
+    .sbss start:0x806FD418 end:0x806FD420
+
+Code/ThirdParty/Revolution/OSCache.c:
+    .text start:0x8059A360 end:0x8059A888
+    .data start:0x806D9540 end:0x806D96C8
+
+Code/ThirdParty/Revolution/OSError.c:
+    .text start:0x8059B160 end:0x8059B81C
+    .data start:0x806D9880 end:0x806D9B60
+    .sdata start:0x806FCD38 end:0x806FCD40
+    .bss start:0x8076B750 end:0x8076B794
 
 Code/ThirdParty/zlib/deflate.c:
     .text start:0x801361AC end:0x80138970

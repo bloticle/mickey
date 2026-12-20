@@ -37,6 +37,27 @@ def link(split):
                              '-DmemoryManager=lbl_80768140','-DuseFallback=lbl_80768148',
                              '-DAllocateFallback=fn_805032D0','-DIsFallback=fn_80503504',
                              '-DFreeFallback=fn_805034C8')
+            elif name.startswith('Code/ThirdParty/MSL/'):
+                compile_unit(name,out,'-use_lmw_stmw','on','-inline','auto',
+                             '-str','pool,readonly','-enum','int','-sdata','8','-sdata2','8',
+                             '-Dmalloc=fn_8000B650','-Dfree=fn_8000B8B4',
+                             '-D__StringRead=fn_80018D70',
+                             '-Dstrncmp=fn_80019340','-Dstrrchr=fn_80019950',
+                             '-Dstrpbrk=fn_80019998','-Dstrspn=fn_80019A40',
+                             '-Dstrtok=fn_80019B88','-Dstrstr=fn_80019CAC',
+                             '-D__strtoul=fn_8001B584','-D__strtoull=fn_8001B998',
+                             '-Dstrtoul=fn_8001BE40','-Dstrtoull=fn_8001BEE8',
+                             '-Dstrtol=fn_8001BF98','-Datoi=fn_8001C084',
+                             '-D__empty_str=lbl_806FDBC0')
+            elif name.startswith('Code/ThirdParty/Revolution/'):
+                compile_unit(name,out,'-use_lmw_stmw','off','-inline','auto',
+                             '-str','reuse','-enum','int','-sdata','8','-sdata2','8',
+                             '-DPPCSync=fn_80597BD0','-DPPCMfwpar=fn_80597CD0',
+                             '-DOSAllocFromMEM2ArenaLo=fn_80599E60',
+                             '-DDCStoreRange=fn_8059A3E0','-DDCStoreRangeNoSync=fn_8059A440',
+                             '-DLCEnable=fn_8059A5E0',
+                             '-D__OSFpscrEnableBits=lbl_806FCD38',
+                             alignment=16)
             elif name.startswith('Code/ThirdParty/zlib/'):
                 compile_unit(name,out,'-i','Code/ThirdParty/zlib','-Cpp_exceptions','on','-use_lmw_stmw','on','-inline','noauto',
                              '-str','pool,readonly','-enum','int','-sdata','0','-sdata2','0',
