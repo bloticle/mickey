@@ -4,9 +4,10 @@
 
 **A matching decompilation of the original Wii release**
 
+[![Source recovery by linked bytes for the overall project, game REL and main DOL](docs/progress.svg)](sections.md)
+
 ![Platform](https://img.shields.io/badge/Wii-SEME4Q%20%C2%B7%20USA%20rev%200-1287b8?style=flat-square)
 ![Language](https://img.shields.io/badge/PowerPC-C%20%2F%20C%2B%2B-343b49?style=flat-square)
-![Status](https://img.shields.io/badge/status-in%20progress-73a530?style=flat-square)
 
 [Progress](sections.md) · [Source](Code) · [Documentation](docs/Gameplay.md) · [Building](#building) · [Contributing](CONTRIBUTING.md)
 
@@ -21,8 +22,8 @@ The goal is to recover readable C and C++ for Disney Epic Mickey, from the game 
 | Target | Source bytes | File bytes | Recovered |
 | --- | ---: | ---: | ---: |
 | `main.dol` | 2,100 | 7,318,496 | 0.0287% |
-| `MickeyF213923.213924.rel` | 280,488 | 6,805,624 | 4.1214% |
-| **Total** | **282,588** | **14,124,120** | **2.0007%** |
+| `MickeyF213923.213924.rel` | 281,056 | 6,805,624 | 4.1298% |
+| **Total** | **283,156** | **14,124,120** | **2.0048%** |
 
 <!-- progress:end -->
 

@@ -2,14 +2,14 @@
 
 Counts cover linked source ranges in the mixed build. Eight bytes of DOL zero-initialized arena state are excluded from file totals. The REL exception index remains unrecovered. Offsets and addresses are hexadecimal. BSS occupies no file bytes.
 
-**282,588 of 14,124,120 file bytes** are attributed to linked source (2.0007%). Both binaries still depend on retail objects.
+**283,156 of 14,124,120 file bytes** are attributed to linked source (2.0048%). Both binaries still depend on retail objects.
 
 | Target | Recovered | Remaining |
 |---|---:|---:|
 | sys/main.dol | 2,100 | 7,316,396 |
-| files/MickeyF213923.213924.rel | 280,488 | 6,525,136 |
+| files/MickeyF213923.213924.rel | 281,056 | 6,524,568 |
 
-Named source files account for 64,112 REL code bytes. Repeated destructor implementations account for another 147,688 bytes. [Registered factories](src/unidentified/RegisteredFactories.cpp) account for 66,880 bytes. Their class identities remain provisional.
+Named source files account for 64,680 REL code bytes. Repeated destructor implementations account for another 147,688 bytes. [Registered factories](src/unidentified/RegisteredFactories.cpp) account for 66,880 bytes. Their class identities remain provisional.
 
 ## Named REL source ranges
 
@@ -19,9 +19,9 @@ Named source files account for 64,112 REL code bytes. Repeated destructor implem
 | [PropertyNames.cpp](Code/Engine/Components/PropertyNames.cpp) | 12,728 |
 | [JPSGeneralEntity.cpp](Code/Engine/Entities/JPSGeneralEntity.cpp) | 7,496 |
 | [Brush.cpp](Code/Game/SceneApp/Brush.cpp) | 3,984 |
+| [BeetleworxCrawlerSpin.cpp](Code/Game/AI/BeetleworxCrawlerSpin.cpp) | 2,796 |
 | [ComponentFactories.cpp](Code/Engine/Components/ComponentFactories.cpp) | 2,736 |
 | [MickeyPlayerMotionControllerComponent.cpp](Code/Engine/Components/MickeyPlayerMotionControllerComponent.cpp) | 2,268 |
-| [BeetleworxCrawlerSpin.cpp](Code/Game/AI/BeetleworxCrawlerSpin.cpp) | 2,228 |
 | [PaintThinnerCounterComponent.cpp](Code/Engine/Components/PaintThinnerCounterComponent.cpp) | 1,764 |
 | [GuardianManagerComponent.cpp](Code/Engine/Components/GuardianManagerComponent.cpp) | 1,732 |
 | [CameraController.cpp](Code/Game/SceneApp/CameraController.cpp) | 1,520 |
@@ -39,7 +39,7 @@ Named source files account for 64,112 REL code bytes. Repeated destructor implem
 | Region | File offset | Address | Bytes | Recovered |
 |---|---:|---:|---:|---:|
 | header + table | 00000000 |  | 324 | 0 |
-| section 1 (code) | 00000144 |  | 4899484 | 280476 |
+| section 1 (code) | 00000144 |  | 4899484 | 281044 |
 | section 2 | 004AC3E0 |  | 170712 | 0 |
 | section 3 | 004D5EB8 |  | 276 | 4 |
 | section 4 | 004D5FCC |  | 12 | 8 |

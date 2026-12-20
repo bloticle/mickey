@@ -1752,6 +1752,21 @@ Code/Game/AI/CrawlerMode.cpp:
 Code/Game/AI/CrawlerSwitch.cpp:
     .text start:0x0004B7F8 end:0x0004B83C
 
+Code/Game/AI/CrawlerEntries.cpp:
+    .text start:0x0004B41C end:0x0004B504
+
+Code/Game/AI/CrawlerAttachment.cpp:
+    .text start:0x0004BC10 end:0x0004BC24
+
+Code/Game/AI/CrawlerChildren.cpp:
+    .text start:0x0004BC78 end:0x0004BD4C
+
+Code/Game/AI/CrawlerView.cpp:
+    .text start:0x0004B750 end:0x0004B770
+
+Code/Game/AI/CrawlerOwner.cpp:
+    .text start:0x0004B708 end:0x0004B750
+
 swarm/r00.cpp:
     .text start:0x002847CC end:0x002847F0
 

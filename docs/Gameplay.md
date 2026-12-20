@@ -73,6 +73,8 @@ The spin check resolves the actor's target handle before calling the behavior's 
 
 When the first child is inactive, a spin request starts the deferred effects and sets a flag. Each deferred update applies contact to every valid child using the owner's position and forward axis. Cancelling a deferred spin also sends the toggle to colliders that already report inactive.
 
+The actor entry search walks the collection at offset 0x88, resolving each entry's handle before comparing entity pointers. The crawler keeps a separate list of child handles. Its mode change visits each valid child collider and either resets the mode or sets it to 13.
+
 Phases 5 through 7 form a group. The draft transition handler turns on the effect when entering phase 7 from outside that group. Leaving the group turns it off unless the destination is phase zero. The draft impact handler skips the originating child and reads the magnitude for the selected contact type.
 
 ## Why are there several damage IDs?

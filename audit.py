@@ -1,3 +1,4 @@
+from tools.progress_banner import write_banner
 from tools.source_groups import source_for
 from pathlib import Path
 import struct, tempfile
@@ -94,6 +95,7 @@ def audit():
                 f.seek(0)
                 f.write(old)
             print('Rejected mutated copy:', name)
+    write_banner(counts, manifest)
     readme=Path('README.md')
     if readme.exists():
         before, marker, rest=readme.read_text(encoding='utf-8').partition('<!-- progress:start -->')

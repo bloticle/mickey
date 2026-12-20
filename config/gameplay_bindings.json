@@ -646,5 +646,39 @@
     "SetEffect": "fn_1_4B7F8",
     "UpdateEffect": "fn_1_4B5F4",
     "UpdateController": "fn_1_4B6B8"
+  },
+  "CrawlerEntries": {
+    "ContainsEntity": "fn_1_4B41C",
+    "InitCursor": "fn_1_1B9884",
+    "BeginEntries": "fn_1_1BA0D0",
+    "CurrentEntry": "fn_1_12014C",
+    "NextEntry": "fn_1_1B9A80",
+    "EndEntries": "fn_1_120024",
+    "HasEntry": "fn_1_120154",
+    "world": "lbl_1_bss_111C0",
+    "Resolve": "fn_1_1238F4"
+  },
+  "CrawlerAttachment": {
+    "UpdateSpinAttachment": "fn_1_4BC10",
+    "UpdateAttachment": "fn_1_4CFE4"
+  },
+  "CrawlerChildren": {
+    "SetChildMode": "fn_1_4BC78",
+    "BeginChildren": "fn_1_11FFEC",
+    "EndChildren": "fn_1_11FFA8",
+    "Current": "fn_1_120118",
+    "Advance": "fn_1_12013C",
+    "Different": "fn_1_120120",
+    "ChildCollider": "fn_1_4B230"
+  },
+  "CrawlerView": {
+    "ControllerFromView": "fn_1_4B750",
+    "FindEffectController": "fn_1_4B770"
+  },
+  "CrawlerOwner": {
+    "ControllerFromHandle": "fn_1_4B708",
+    "ControllerFromView": "fn_1_4B750",
+    "world": "lbl_1_bss_111C0",
+    "Resolve": "fn_1_1238F4"
   }
 }

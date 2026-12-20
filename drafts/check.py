@@ -5,7 +5,7 @@ from rebuild import compile_unit
 from check_rel import section
 
 for path, method, size in [
-    ('Code/Game/AI/BeetleworxCrawlerSpin.cpp', 'CrawlerControl', 0x3C + 0x18C + 0x1A4 + 0xE8),
+    ('Code/Game/AI/BeetleworxCrawlerSpin.cpp', 'CrawlerControl', 0x3C + 0x18C + 0x1A4 + 0x54),
     ('Code/Engine/Components/HealthComponent.cpp', 'HealthDamage', 0x324F04 - 0x324C28),
     ('Code/Game/SceneApp/Brush.cpp', 'BrushStreamUpdate', 1012),
     ('Code/Engine/Components/PlayerPickupComponent.cpp', 'PlayerPickupUpdate', 1416),

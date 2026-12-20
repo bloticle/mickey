@@ -15,7 +15,19 @@ struct Actor {
     ActorEntries entries;
 };
 struct EffectSettings { char unknown[12]; const char* effect; };
-struct ChildList { Handle* handles; unsigned unknown04; };
+struct ChildList {
+    Handle* handles;
+    unsigned short count, unknown06;
+
+    int Find(const Handle& handle) const {
+        for (unsigned short i = 0; i < count; ++i) {
+            Handle current = handles[i];
+            if (current.id == handle.id)
+                return i;
+        }
+        return -1;
+    }
+};
 struct Context { Actor* actor; Event* event; };
 struct SpinSettings { char unknown[0x1C]; float motionScale; };
 struct Motion;
@@ -48,6 +60,8 @@ struct BeetleworxCrawlerSpin {
     char unknownBF[5];
     Handle effectOwner;
     bool deferred;
+    char unknownC9[3];
+    struct SpinAttachment* attachment;
 };
 
 typedef BeetleworxCrawlerSpin Spin;
@@ -129,12 +143,9 @@ void ExitSpin(Spin* self, Context* context) {
 }
 
 // Context and effect member names remain provisional.
-#if defined(DRAFT_CrawlerControl) || defined(RANGE_CrawlerToggle) || defined(RANGE_CrawlerContacts) \
-    || defined(RANGE_CrawlerSwitch) || defined(RANGE_CrawlerMode) || defined(RANGE_CrawlerTarget) || defined(RANGE_CrawlerHandle) \
-    || defined(RANGE_CrawlerEffects) || defined(RANGE_CrawlerDeferred) || defined(RANGE_CrawlerLookup)
 struct World;
 struct Collider;
-#if defined(DRAFT_CrawlerControl) || defined(RANGE_CrawlerToggle) || defined(RANGE_CrawlerContacts)
+#if defined(DRAFT_CrawlerControl) || defined(RANGE_CrawlerToggle) || defined(RANGE_CrawlerContacts) || defined(RANGE_CrawlerChildren)
 #include "EntityCollision.h"
 #endif
 struct ChildIterator { unsigned long long cursor; };
@@ -365,6 +376,9 @@ void ChangePhase(Spin* self, const int& next, Context* context) {
     self->phase = next;
 }
 
+#endif
+
+#ifdef RANGE_CrawlerEntries
 // 0x4B41C. The actor's collection stores indirect records, not raw entities.
 struct ActorEntry { unsigned unknown; Handle handle; };
 struct EntryStart { unsigned index; char opaque[0x3C]; } __attribute__((aligned(16)));
@@ -390,6 +404,58 @@ int ContainsEntity(Spin*, EntityView* entity, Context* context) {
         NextEntry(&it);
     }
     return 0;
+}
+#endif
+
+#ifdef RANGE_CrawlerAttachment
+void UpdateAttachment(SpinAttachment*);
+
+void UpdateSpinAttachment(Spin* self) {
+    if (self->attachment)
+        UpdateAttachment(self->attachment);
+}
+
+#endif
+
+#ifdef DRAFT_CrawlerControl
+int HasChild(Spin* self, const Handle& child) {
+    return self->children.Find(child) != -1;
+}
+
+#endif
+
+#ifdef RANGE_CrawlerChildren
+void SetChildMode(Spin* self, int reset) {
+    ChildIterator it = First(&self->children);
+    ChildIterator end = Limit(&self->children);
+    while (Different(&it, &end)) {
+        Handle child = Current(&it);
+        Collider* collider = ChildCollider(&child);
+        if (collider) {
+            if (reset)
+                collider->ResetContactMode();
+            else
+                collider->SetContactMode(13);
+        }
+        Advance(&it);
+    }
+}
+#endif
+
+#ifdef RANGE_CrawlerOwner
+EffectController* ControllerFromView(EntityView*);
+EffectController* ControllerFromHandle(const Handle& owner) {
+    return ControllerFromView(Lookup(owner));
+}
+#endif
+
+#ifdef RANGE_CrawlerView
+EffectController* FindEffectController(EntityComponents*);
+EffectController* ControllerFromView(EntityView* view) {
+    if (!view)
+        return 0;
+    Entity* owner = static_cast<Entity*>(view);
+    return FindEffectController(reinterpret_cast<EntityComponents*>(owner));
 }
 #endif
 
@@ -474,4 +540,3 @@ void SetDeferred(Spin* self, int enabled) {
 }
 #endif
 }
-#endif

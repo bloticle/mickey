@@ -234,7 +234,7 @@ struct Collider {
 
     virtual void SetLayer(int);
     virtual void SetFilter(unsigned,unsigned,unsigned);
-    virtual void Unknown380(); virtual void Unknown384();
+    virtual void SetContactMode(int); virtual void ResetContactMode();
     virtual void Unknown388(); virtual void Unknown38C();
     virtual void Unknown390(); virtual void Unknown394();
     virtual void Unknown398(); virtual void Unknown39C();

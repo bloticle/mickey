@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 214" width="900" height="214" role="img" aria-labelledby="title desc">
+  <title id="title">Disney Epic Mickey source recovery</title>
+  <desc id="desc">Overall 2.0048%, Game REL 4.1298%, Main DOL 0.0287%. Only linked source bytes are counted.</desc>
+  <defs>
+    <linearGradient id="ink" x2="1" y2="1">
+      <stop stop-color="#192f49"/>
+      <stop offset="1" stop-color="#0c1324"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="214" rx="16" fill="url(#ink)"/>
+  <g fill="#52d8ff" opacity=".13">
+    <path d="M0 0H246Q178 8 140 12T65 22Q38 25 0 50Z"/>
+    <circle cx="25" cy="41" r="4"/><circle cx="52" cy="32" r="2"/>
+  </g>
+  <g fill="#a4e872" opacity=".13" transform="translate(900 224) rotate(180)">
+    <path d="M0 0H212Q124 11 92 13T0 39Z"/>
+    <circle cx="18" cy="42" r="4"/><circle cx="52" cy="25" r="2"/>
+  </g>
+  <g font-family="Segoe UI, Helvetica, Arial, sans-serif" fill="#f4f8ff">
+    <g font-size="14" font-weight="700" letter-spacing="2" fill="#b9cce2">
+      <text x="34" y="36">SOURCE RECOVERY</text>
+      <text x="866" y="36" text-anchor="end">LINKED BYTES</text>
+    </g>
+    <path d="M34 50H866" stroke="#39516b"/>
+    <g transform="translate(0 81)">
+      <text x="34" font-weight="700" font-size="20">Overall</text>
+      <rect x="164" y="-13" width="338" height="12" rx="6" fill="#394960"/>
+      <rect x="164" y="-13" width="6.7761" height="12" rx="6" fill="#ffce67"/>
+      <g font-family="Consolas, monospace" text-anchor="end">
+        <text x="626" font-size="21" font-weight="700" fill="#ffce67">2.0048%</text>
+        <text x="866" font-size="16" fill="#d4e2f1">283,156 / 14,124,120</text>
+      </g>
+    </g>
+    <g transform="translate(0 129)">
+      <text x="34" font-weight="700" font-size="20">Game REL</text>
+      <rect x="164" y="-13" width="338" height="12" rx="6" fill="#394960"/>
+      <rect x="164" y="-13" width="13.9586" height="12" rx="6" fill="#5ce0ff"/>
+      <g font-family="Consolas, monospace" text-anchor="end">
+        <text x="626" font-size="21" font-weight="700" fill="#5ce0ff">4.1298%</text>
+        <text x="866" font-size="16" fill="#d4e2f1">281,056 / 6,805,624</text>
+      </g>
+    </g>
+    <g transform="translate(0 177)">
+      <text x="34" font-weight="700" font-size="20">Main DOL</text>
+      <rect x="164" y="-13" width="338" height="12" rx="6" fill="#394960"/>
+      <rect x="164" y="-13" width="0.0970" height="12" rx="6" fill="#a4e872"/>
+      <g font-family="Consolas, monospace" text-anchor="end">
+        <text x="626" font-size="21" font-weight="700" fill="#a4e872">0.0287%</text>
+        <text x="866" font-size="16" fill="#d4e2f1">2,100 / 7,318,496</text>
+      </g>
+    </g>
+  </g>
+</svg>
