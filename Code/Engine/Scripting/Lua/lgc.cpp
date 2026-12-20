@@ -94,7 +94,8 @@ struct global_State {
     void* mainthread;
     char pad74[0x78 - 0x74];
     UpValMark uvhead;
-    char pad8C[0x100 - 0x98];
+    void* mt[9];
+    char padBC[0x100 - 0xBC];
     void (*gchook)(void*);
 };
 struct lua_State {
@@ -261,6 +262,96 @@ void atomic(lua_State* L) {
     g->sweepgc = &g->rootgc;
     g->gcstate = GCSsweepstring;
     g->estimate = g->totalbytes - udsize;
+}
+#endif
+
+#define GCSsweep 3
+#define SFIXEDBIT 6
+#define GCSWEEPMAX 40
+#define GCSWEEPCOST 10
+#define GCFINALIZECOST 100
+#define NUM_TAGS 9
+
+void GCTM(lua_State*);
+GCObject** sweeplist(lua_State*, GCObject**, lu_mem);
+void markroot(lua_State*);
+lu_mem propagatemark(global_State*);
+void atomic(lua_State*);
+void checkSizes(lua_State*);
+
+#ifdef RANGE_LgcMisc
+#pragma dont_inline on
+void luaC_callGCTM(lua_State* L) {
+    while (G(L)->tmudata)
+        GCTM(L);
+}
+
+void luaC_freeall(lua_State* L) {
+    global_State* g = G(L);
+    int i;
+    g->currentwhite = WHITEBITS | bitmask(SFIXEDBIT);
+    sweeplist(L, &g->rootgc, MAX_LUMEM);
+    for (i = 0; i < g->strt.size; i++)
+        sweeplist(L, &g->strt.hash[i], MAX_LUMEM);
+}
+
+void markmt(global_State* g) {
+    int i;
+    for (i = 0; i < NUM_TAGS; i++)
+        if (g->mt[i]) markobject(g, g->mt[i]);
+}
+#endif
+
+#ifdef RANGE_LgcStep
+#pragma dont_inline on
+lu_mem singlestep(lua_State* L) {
+    global_State* g = G(L);
+    switch (g->gcstate) {
+    case GCSpause: {
+        markroot(L);
+        return 0;
+    }
+    case GCSpropagate: {
+        if (g->gray)
+            return propagatemark(g);
+        else {
+            atomic(L);
+            return 0;
+        }
+    }
+    case GCSsweepstring: {
+        lu_mem old = g->totalbytes;
+        sweeplist(L, &g->strt.hash[g->sweepstrgc++], MAX_LUMEM);
+        if (g->sweepstrgc >= g->strt.size)
+            g->gcstate = GCSsweep;
+        g->estimate -= old - g->totalbytes;
+        return GCSWEEPCOST;
+    }
+    case GCSsweep: {
+        lu_mem old = g->totalbytes;
+        g->sweepgc = sweeplist(L, g->sweepgc, GCSWEEPMAX);
+        if (*g->sweepgc == 0) {
+            checkSizes(L);
+            g->gcstate = GCSfinalize;
+        }
+        g->estimate -= old - g->totalbytes;
+        return GCSWEEPMAX * GCSWEEPCOST;
+    }
+    case GCSfinalize: {
+        if (g->tmudata) {
+            GCTM(L);
+            if (g->estimate > GCFINALIZECOST)
+                g->estimate -= GCFINALIZECOST;
+            return GCFINALIZECOST;
+        } else {
+            g->gcstate = GCSpause;
+            g->gcdept = 0;
+            return 0;
+        }
+    }
+    default:
+        return 0;
+    }
 }
 #endif
 }

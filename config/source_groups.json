@@ -1373,7 +1373,9 @@
   ],
   "Code/Engine/Scripting/Lua/lgc.cpp": [
     "LgcCore",
-    "LgcMark"
+    "LgcMark",
+    "LgcMisc",
+    "LgcStep"
   ],
   "Code/Engine/Scripting/Lua/ltm.cpp": [
     "LtmGet"

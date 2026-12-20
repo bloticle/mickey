@@ -7896,5 +7896,22 @@
     "remarkupvals": "fn_1_40290C",
     "markroot": "fn_1_402834",
     "atomic": "fn_1_402998"
+  },
+  "LgcMisc": {
+    "GCTM": "fn_1_4025CC",
+    "sweeplist": "fn_1_402484",
+    "reallymarkobject": "fn_1_401750",
+    "luaC_callGCTM": "fn_1_4026F4",
+    "luaC_freeall": "fn_1_402738",
+    "markmt": "fn_1_4027C4"
+  },
+  "LgcStep": {
+    "markroot": "fn_1_402834",
+    "propagatemark": "fn_1_4020B8",
+    "atomic": "fn_1_402998",
+    "sweeplist": "fn_1_402484",
+    "checkSizes": "fn_1_40254C",
+    "GCTM": "fn_1_4025CC",
+    "singlestep": "fn_1_402AA8"
   }
 }
