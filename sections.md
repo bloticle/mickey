@@ -2,47 +2,44 @@
 
 Counts cover linked source ranges in the mixed build. Eight bytes of DOL zero-initialized arena state are excluded from file totals. The REL exception index remains unrecovered. Offsets and addresses are hexadecimal. BSS occupies no file bytes.
 
-**167,752 of 14,124,120 file bytes** are attributed to linked source (1.1877%). Both binaries still depend on retail objects.
+**281,008 of 14,124,120 file bytes** are attributed to linked source (1.9896%). Both binaries still depend on retail objects.
 
 | Target | Recovered | Remaining |
 |---|---:|---:|
 | sys/main.dol | 2,100 | 7,316,396 |
-| files/MickeyF213923.213924.rel | 165,652 | 6,639,972 |
+| files/MickeyF213923.213924.rel | 278,908 | 6,526,716 |
 
-Named source files account for 16,140 REL code bytes. Repeated destructor implementations account for another 147,688 bytes. Their class identities remain provisional.
+Named source files account for 62,532 REL code bytes. Repeated destructor implementations account for another 147,688 bytes. [Registered factories](src/unidentified/RegisteredFactories.cpp) account for 66,880 bytes. Their class identities remain provisional.
 
 ## Named REL source ranges
 
 | Source | Code bytes |
 |---|---:|
-| [JPSGeneralEntity.cpp](Code/Engine/Entities/JPSGeneralEntity.cpp) | 6,932 |
+| [RegisteredTypeName.cpp](Code/Engine/RegisteredTypeName.cpp) | 22,792 |
+| [PropertyNames.cpp](Code/Engine/Components/PropertyNames.cpp) | 12,728 |
+| [JPSGeneralEntity.cpp](Code/Engine/Entities/JPSGeneralEntity.cpp) | 7,496 |
+| [Brush.cpp](Code/Game/SceneApp/Brush.cpp) | 3,984 |
+| [ComponentFactories.cpp](Code/Engine/Components/ComponentFactories.cpp) | 2,736 |
+| [MickeyPlayerMotionControllerComponent.cpp](Code/Engine/Components/MickeyPlayerMotionControllerComponent.cpp) | 2,268 |
+| [PaintThinnerCounterComponent.cpp](Code/Engine/Components/PaintThinnerCounterComponent.cpp) | 1,764 |
+| [GuardianManagerComponent.cpp](Code/Engine/Components/GuardianManagerComponent.cpp) | 1,732 |
 | [CameraController.cpp](Code/Game/SceneApp/CameraController.cpp) | 1,520 |
-| [PaintThinnerCounterComponent.cpp](Code/Engine/Components/PaintThinnerCounterComponent.cpp) | 1,464 |
+| [EntityCollision.cpp](Code/Engine/Entities/EntityCollision.cpp) | 1,164 |
+| [EntityTransform.cpp](Code/Engine/Entities/EntityTransform.cpp) | 900 |
+| [HealthComponent.cpp](Code/Engine/Components/HealthComponent.cpp) | 824 |
 | [Archive.cpp](Code/Engine/Archive.cpp) | 784 |
-| [MickeyPlayerMotionHeights.cpp](Code/Engine/Components/MickeyPlayerMotionHeights.cpp) | 640 |
-| [Brush.cpp](Code/Game/SceneApp/Brush.cpp) | 632 |
-| [BrushRelease.cpp](Code/Game/SceneApp/BrushRelease.cpp) | 580 |
-| [JPSGeneralEntityTime.cpp](Code/Engine/Entities/JPSGeneralEntityTime.cpp) | 564 |
-| [PlayerPickupTarget.cpp](Code/Engine/Components/PlayerPickupTarget.cpp) | 456 |
-| [BrushStop.cpp](Code/Game/SceneApp/BrushStop.cpp) | 360 |
-| [BrushStreams.cpp](Code/Game/SceneApp/BrushStreams.cpp) | 328 |
-| [BrushCursor.cpp](Code/Game/SceneApp/BrushCursor.cpp) | 312 |
-| [GuardianManagerComponent.cpp](Code/Engine/Components/GuardianManagerComponent.cpp) | 308 |
-| [BrushStreamSetup.cpp](Code/Game/SceneApp/BrushStreamSetup.cpp) | 284 |
-| [BrushClone.cpp](Code/Game/SceneApp/BrushClone.cpp) | 236 |
-| [BrushContext.cpp](Code/Game/SceneApp/BrushContext.cpp) | 172 |
-| [GuardianManagerIdle.cpp](Code/Engine/Components/GuardianManagerIdle.cpp) | 156 |
-| [MickeyPlayerMotionStop.cpp](Code/Engine/Components/MickeyPlayerMotionStop.cpp) | 148 |
-| [MickeyPlayerMotionControllerComponent.cpp](Code/Engine/Components/MickeyPlayerMotionControllerComponent.cpp) | 128 |
+| [BeetleworxCrawlerSpin.cpp](Code/Game/AI/BeetleworxCrawlerSpin.cpp) | 648 |
+| [PlayerPickupComponent.cpp](Code/Engine/Components/PlayerPickupComponent.cpp) | 520 |
+| [DamageReaction.cpp](Code/Game/AI/DamageReaction.cpp) | 328 |
+| [ProjectileEvent.cpp](Code/Engine/Components/ProjectileEvent.cpp) | 272 |
 | [CameraOverrideComponent.cpp](Code/Engine/Components/CameraOverrideComponent.cpp) | 72 |
-| [PlayerPickupComponent.cpp](Code/Engine/Components/PlayerPickupComponent.cpp) | 64 |
 
 ## files/MickeyF213923.213924.rel
 
 | Region | File offset | Address | Bytes | Recovered |
 |---|---:|---:|---:|---:|
 | header + table | 00000000 |  | 324 | 0 |
-| section 1 (code) | 00000144 |  | 4899484 | 165640 |
+| section 1 (code) | 00000144 |  | 4899484 | 278896 |
 | section 2 | 004AC3E0 |  | 170712 | 0 |
 | section 3 | 004D5EB8 |  | 276 | 4 |
 | section 4 | 004D5FCC |  | 12 | 8 |

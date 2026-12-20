@@ -453,14 +453,1277 @@ Code/Engine/Components/GuardianManagerIdle.cpp:
 Code/Game/SceneApp/BrushRelease.cpp:
     .text start:0x000A9DEC end:0x000AA030
 
-Code/Engine/Components/MickeyPlayerMotionStop.cpp:
-    .text start:0x00096DD4 end:0x00096E68
+Code/Engine/Components/MickeyPlayerMotionJump.cpp:
+    .text start:0x00096C7C end:0x00096E68
+
+Code/Engine/Components/Factory_MoodComponent.cpp:
+    .text start:0x000C8580 end:0x000C85C8
+
+Code/Engine/Components/Factory_TrackingComponent.cpp:
+    .text start:0x000C8AE8 end:0x000C8B78
+
+Code/Engine/Components/Factory_JPSGeneralEntity.cpp:
+    .text start:0x00200F4C end:0x00200F94
+
+Code/Engine/Components/Factory_BeamComponent.cpp:
+    .text start:0x002018C4 end:0x0020199C
+
+Code/Engine/Components/Factory_ShadowComponent.cpp:
+    .text start:0x00201A7C end:0x00201B0C
+
+Code/Engine/Components/Factory_ConversationComponent.cpp:
+    .text start:0x00201B9C end:0x00201BE4
+
+Code/Engine/Components/Factory_RadialEffectComponent.cpp:
+    .text start:0x00201CB4 end:0x00201CFC
+
+Code/Engine/Components/Factory_R3MTEffectsComponent.cpp:
+    .text start:0x00202184 end:0x0020225C
+
+Code/Engine/Components/Factory_SkyboxComponent.cpp:
+    .text start:0x002035D8 end:0x00203620
+
+Code/Engine/Components/Factory_ProjectileComponent.cpp:
+    .text start:0x00204A08 end:0x00204A50
+
+Code/Engine/Components/Factory_SplineTrackerComponent.cpp:
+    .text start:0x00205498 end:0x002054E0
+
+Code/Engine/Components/Factory_PathVolumeComponent.cpp:
+    .text start:0x00205A2C end:0x00205F84
+
+Code/Engine/Components/Factory_AIPathDatabaseComponent.cpp:
+    .text start:0x00206108 end:0x00206150
+
+Code/Engine/Components/Factory_PhysicsJigsawComponent.cpp:
+    .text start:0x002080DC end:0x00208124
+
+Code/Game/SceneApp/BrushFacing.cpp:
+    .text start:0x000A7F70 end:0x000A8188
+
+Code/Game/SceneApp/BrushOrigin.cpp:
+    .text start:0x000A8188 end:0x000A83A8
+
+Code/Engine/Components/GuardianManagerHint.cpp:
+    .text start:0x00085DC0 end:0x00085E70
+
+Code/Engine/Components/GuardianManagerRemove.cpp:
+    .text start:0x00086448 end:0x000864B4
+
+Code/Engine/Components/GuardianManagerVisibility.cpp:
+    .text start:0x00086A9C end:0x00086BA4
+
+Code/Engine/Components/GuardianManagerPending.cpp:
+    .text start:0x00086BA4 end:0x00086CD8
+
+Code/Engine/Components/MotionLedge.cpp:
+    .text start:0x00099FA0 end:0x0009A110
+
+Code/Engine/Components/MotionContacts.cpp:
+    .text start:0x0009B73C end:0x0009B7E4
+
+Code/Engine/Components/MotionMantle.cpp:
+    .text start:0x0009B9FC end:0x0009BA9C
+
+Code/Engine/Components/MotionAir.cpp:
+    .text start:0x0009BBAC end:0x0009BC34
+
+Code/Engine/Components/GuardianHintPriority.cpp:
+    .text start:0x00085934 end:0x00085AD0
 
 Code/Game/SceneApp/BrushClone.cpp:
     .text start:0x000AA7E0 end:0x000AA8CC
 
 Code/Game/SceneApp/BrushStreamSetup.cpp:
     .text start:0x000AA8CC end:0x000AA9E8
+
+Code/Engine/Components/PropertyList_698DC.cpp:
+    .text start:0x000698DC end:0x00069988
+
+Code/Engine/Components/PropertyList_6E888.cpp:
+    .text start:0x0006E888 end:0x0006E934
+
+Code/Engine/Components/PropertyList_72018.cpp:
+    .text start:0x00072018 end:0x000720C4
+
+Code/Engine/Components/PropertyList_760D4.cpp:
+    .text start:0x000760D4 end:0x00076180
+
+Code/Engine/Components/PropertyList_79810.cpp:
+    .text start:0x00079810 end:0x000798BC
+
+Code/Engine/Components/PropertyList_7F908.cpp:
+    .text start:0x0007F908 end:0x0007F9B4
+
+Code/Engine/Components/PropertyList_81124.cpp:
+    .text start:0x00081124 end:0x000811D0
+
+Code/Engine/Components/PropertyList_9E478.cpp:
+    .text start:0x0009E478 end:0x0009E524
+
+Code/Engine/Components/PropertyList_A0B70.cpp:
+    .text start:0x000A0B70 end:0x000A0C1C
+
+Code/Engine/Components/PropertyList_A17E8.cpp:
+    .text start:0x000A17E8 end:0x000A1894
+
+Code/Engine/Components/PropertyList_2DE410.cpp:
+    .text start:0x002DE410 end:0x002DE4BC
+
+Code/Engine/Components/PropertyList_2E0F30.cpp:
+    .text start:0x002E0F30 end:0x002E0FDC
+
+Code/Engine/Components/PropertyList_2E2DC0.cpp:
+    .text start:0x002E2DC0 end:0x002E2E6C
+
+Code/Engine/Components/PropertyList_2E3E28.cpp:
+    .text start:0x002E3E28 end:0x002E3ED4
+
+Code/Engine/Components/PropertyList_2FC0D0.cpp:
+    .text start:0x002FC0D0 end:0x002FC17C
+
+Code/Engine/Components/PropertyList_2FE18C.cpp:
+    .text start:0x002FE18C end:0x002FE238
+
+Code/Engine/Components/PropertyList_2FFD3C.cpp:
+    .text start:0x002FFD3C end:0x002FFDE8
+
+Code/Engine/Components/PropertyList_30481C.cpp:
+    .text start:0x0030481C end:0x003048C8
+
+Code/Engine/Components/PropertyList_310378.cpp:
+    .text start:0x00310378 end:0x00310424
+
+Code/Engine/Components/PropertyList_3117CC.cpp:
+    .text start:0x003117CC end:0x00311878
+
+Code/Engine/Components/PropertyList_314AD0.cpp:
+    .text start:0x00314AD0 end:0x00314B7C
+
+Code/Engine/Components/PropertyList_3163C4.cpp:
+    .text start:0x003163C4 end:0x00316470
+
+Code/Engine/Components/PropertyList_317354.cpp:
+    .text start:0x00317354 end:0x00317400
+
+Code/Engine/Components/PropertyList_318448.cpp:
+    .text start:0x00318448 end:0x003184F4
+
+Code/Engine/Components/PropertyList_31A3F0.cpp:
+    .text start:0x0031A3F0 end:0x0031A49C
+
+Code/Engine/Components/PropertyList_31B3E4.cpp:
+    .text start:0x0031B3E4 end:0x0031B490
+
+Code/Engine/Components/PropertyList_31DEF0.cpp:
+    .text start:0x0031DEF0 end:0x0031DF9C
+
+Code/Engine/Components/PropertyList_323920.cpp:
+    .text start:0x00323920 end:0x003239CC
+
+Code/Engine/Components/PropertyList_325DBC.cpp:
+    .text start:0x00325DBC end:0x00325E68
+
+Code/Engine/Components/PropertyList_3430FC.cpp:
+    .text start:0x003430FC end:0x003431A8
+
+Code/Engine/Components/PropertyList_349608.cpp:
+    .text start:0x00349608 end:0x003496B4
+
+Code/Engine/Components/PropertyList_34C8CC.cpp:
+    .text start:0x0034C8CC end:0x0034C978
+
+Code/Engine/Components/PropertyList_34D4C8.cpp:
+    .text start:0x0034D4C8 end:0x0034D574
+
+Code/Engine/Components/PropertyList_34FFA0.cpp:
+    .text start:0x0034FFA0 end:0x0035004C
+
+Code/Engine/Components/PropertyList_35301C.cpp:
+    .text start:0x0035301C end:0x003530C8
+
+Code/Engine/Components/PropertyList_357CD0.cpp:
+    .text start:0x00357CD0 end:0x00357D7C
+
+Code/Engine/Components/PropertyList_358D34.cpp:
+    .text start:0x00358D34 end:0x00358DE0
+
+Code/Engine/Components/PropertyList_35CAE8.cpp:
+    .text start:0x0035CAE8 end:0x0035CB94
+
+Code/Engine/Components/PropertyList_35DB0C.cpp:
+    .text start:0x0035DB0C end:0x0035DBB8
+
+Code/Engine/Components/PropertyList_360ACC.cpp:
+    .text start:0x00360ACC end:0x00360B78
+
+Code/Engine/Components/PropertyList_363364.cpp:
+    .text start:0x00363364 end:0x00363410
+
+Code/Engine/Components/PropertyList_366884.cpp:
+    .text start:0x00366884 end:0x00366930
+
+Code/Engine/Components/PropertyList_368E10.cpp:
+    .text start:0x00368E10 end:0x00368EBC
+
+Code/Engine/Components/PropertyList_36B868.cpp:
+    .text start:0x0036B868 end:0x0036B914
+
+Code/Engine/Components/PropertyList_36CB10.cpp:
+    .text start:0x0036CB10 end:0x0036CBBC
+
+Code/Engine/Components/PropertyList_36E6B8.cpp:
+    .text start:0x0036E6B8 end:0x0036E764
+
+Code/Engine/Components/PropertyList_3704EC.cpp:
+    .text start:0x003704EC end:0x00370598
+
+Code/Engine/Components/PropertyList_377658.cpp:
+    .text start:0x00377658 end:0x00377704
+
+Code/Engine/Components/PropertyList_37D380.cpp:
+    .text start:0x0037D380 end:0x0037D42C
+
+Code/Engine/Components/PropertyList_3874D4.cpp:
+    .text start:0x003874D4 end:0x00387580
+
+Code/Engine/Components/PropertyList_3890FC.cpp:
+    .text start:0x003890FC end:0x003891A8
+
+Code/Engine/Components/PropertyList_38B454.cpp:
+    .text start:0x0038B454 end:0x0038B500
+
+Code/Engine/Components/PropertyList_38D3D0.cpp:
+    .text start:0x0038D3D0 end:0x0038D47C
+
+Code/Engine/Components/PropertyList_3AA6B4.cpp:
+    .text start:0x003AA6B4 end:0x003AA760
+
+Code/Engine/Components/PropertyList_3ABF00.cpp:
+    .text start:0x003ABF00 end:0x003ABFAC
+
+Code/Engine/Components/PropertyList_3B08FC.cpp:
+    .text start:0x003B08FC end:0x003B09A8
+
+Code/Engine/Components/PropertyList_3B27E8.cpp:
+    .text start:0x003B27E8 end:0x003B2894
+
+Code/Engine/Components/PropertyList_3B4570.cpp:
+    .text start:0x003B4570 end:0x003B461C
+
+Code/Engine/Components/PropertyList_3B565C.cpp:
+    .text start:0x003B565C end:0x003B5708
+
+Code/Engine/Components/PropertyList_3B6C44.cpp:
+    .text start:0x003B6C44 end:0x003B6CF0
+
+Code/Engine/Components/PropertyList_3BB500.cpp:
+    .text start:0x003BB500 end:0x003BB5AC
+
+Code/Engine/Components/PropertyList_3BFCC0.cpp:
+    .text start:0x003BFCC0 end:0x003BFD6C
+
+Code/Engine/Components/PropertyList_3C2464.cpp:
+    .text start:0x003C2464 end:0x003C2510
+
+Code/Engine/Components/PropertyList_3C64C0.cpp:
+    .text start:0x003C64C0 end:0x003C656C
+
+Code/Engine/Components/PropertyList_3C6FB8.cpp:
+    .text start:0x003C6FB8 end:0x003C7064
+
+Code/Engine/Components/PropertyList_3C7B50.cpp:
+    .text start:0x003C7B50 end:0x003C7BFC
+
+Code/Engine/Components/PropertyList_3C902C.cpp:
+    .text start:0x003C902C end:0x003C90D8
+
+Code/Engine/Components/PropertyList_3CAF10.cpp:
+    .text start:0x003CAF10 end:0x003CAFBC
+
+Code/Engine/Components/PropertyList_3D03C0.cpp:
+    .text start:0x003D03C0 end:0x003D046C
+
+Code/Engine/Components/PropertyList_3D2CD8.cpp:
+    .text start:0x003D2CD8 end:0x003D2D84
+
+Code/Engine/Components/PropertyList_3D46F4.cpp:
+    .text start:0x003D46F4 end:0x003D47A0
+
+Code/Engine/Components/PropertyList_3D54B4.cpp:
+    .text start:0x003D54B4 end:0x003D5560
+
+Code/Engine/Components/PropertyList_3D8348.cpp:
+    .text start:0x003D8348 end:0x003D83F4
+
+Code/Engine/Components/PropertyList_3D9DD8.cpp:
+    .text start:0x003D9DD8 end:0x003D9E84
+
+Code/Engine/Entities/EntityTransform.cpp:
+    .text start:0x00296D94 end:0x00296FCC
+
+Code/Engine/Entities/EntityCollision.cpp:
+    .text start:0x00297BE4 end:0x00297FFC
+
+Code/Engine/Components/ProjectileEvent.cpp:
+    .text start:0x0038EF60 end:0x0038F070
+
+Code/Engine/Components/PlayerHealthState.cpp:
+    .text start:0x00324A78 end:0x00324B04
+
+Code/Engine/Components/HealthQuery.cpp:
+    .text start:0x00324B78 end:0x00324C20
+
+Code/Engine/Components/PaintThinnerEvents.cpp:
+    .text start:0x00364138 end:0x00364264
+
+Code/Engine/Components/MickeyMotionReset.cpp:
+    .text start:0x000987FC end:0x000988AC
+
+Code/Engine/Entities/EntityRotation.cpp:
+    .text start:0x002970D0 end:0x00297104
+
+Code/Engine/Components/HealthState.cpp:
+    .text start:0x00324A00 end:0x00324A78
+
+Code/Engine/Components/HealthRules.cpp:
+    .text start:0x00324B04 end:0x00324B78
+
+Code/Engine/Components/HealthValue.cpp:
+    .text start:0x00324C20 end:0x00324C28
+
+Code/Engine/Entities/EntityScale.cpp:
+    .text start:0x00297690 end:0x00297700
+
+Code/Engine/Entities/EntityVisibility.cpp:
+    .text start:0x00297910 end:0x002979B8
+
+Code/Engine/Entities/CollisionData.cpp:
+    .text start:0x00242E28 end:0x00242E9C
+
+unidentified/Registered_56ACC.cpp:
+    .text start:0x00056ACC end:0x00056B24
+
+unidentified/Registered_5992C.cpp:
+    .text start:0x0005992C end:0x00059984
+
+unidentified/Registered_59EE4.cpp:
+    .text start:0x00059EE4 end:0x00059F3C
+
+unidentified/Registered_5A084.cpp:
+    .text start:0x0005A084 end:0x0005A0DC
+
+unidentified/Registered_5A224.cpp:
+    .text start:0x0005A224 end:0x0005A27C
+
+unidentified/Registered_5A3CC.cpp:
+    .text start:0x0005A3CC end:0x0005A424
+
+unidentified/Registered_5FB60.cpp:
+    .text start:0x0005FB60 end:0x0005FBB8
+
+unidentified/Registered_60E80.cpp:
+    .text start:0x00060E80 end:0x00060ED8
+
+unidentified/Registered_619EC.cpp:
+    .text start:0x000619EC end:0x00061A44
+
+unidentified/Registered_68CA4.cpp:
+    .text start:0x00068CA4 end:0x00068CFC
+
+unidentified/Registered_1061E8.cpp:
+    .text start:0x001061E8 end:0x00106240
+
+unidentified/Registered_110480.cpp:
+    .text start:0x00110480 end:0x001104D8
+
+unidentified/Registered_129CBC.cpp:
+    .text start:0x00129CBC end:0x00129D14
+
+unidentified/Registered_129DA0.cpp:
+    .text start:0x00129DA0 end:0x00129DF8
+
+unidentified/Registered_129E0C.cpp:
+    .text start:0x00129E0C end:0x00129E64
+
+unidentified/Registered_129EC4.cpp:
+    .text start:0x00129EC4 end:0x00129F1C
+
+unidentified/Registered_12A4D8.cpp:
+    .text start:0x0012A4D8 end:0x0012A588
+
+unidentified/Registered_12A670.cpp:
+    .text start:0x0012A670 end:0x0012A720
+
+unidentified/Registered_12A780.cpp:
+    .text start:0x0012A780 end:0x0012A7D8
+
+unidentified/Registered_12A864.cpp:
+    .text start:0x0012A864 end:0x0012AB24
+
+unidentified/Registered_12ADC8.cpp:
+    .text start:0x0012ADC8 end:0x0012B3F8
+
+unidentified/Registered_12B43C.cpp:
+    .text start:0x0012B43C end:0x0012B90C
+
+unidentified/Registered_12B978.cpp:
+    .text start:0x0012B978 end:0x0012C058
+
+unidentified/Registered_12C0C4.cpp:
+    .text start:0x0012C0C4 end:0x0012C174
+
+unidentified/Registered_12C1E0.cpp:
+    .text start:0x0012C1E0 end:0x0012C290
+
+unidentified/Registered_12C2FC.cpp:
+    .text start:0x0012C2FC end:0x0012C354
+
+unidentified/Registered_12C504.cpp:
+    .text start:0x0012C504 end:0x0012C6BC
+
+unidentified/Registered_12CA78.cpp:
+    .text start:0x0012CA78 end:0x0012CAD0
+
+unidentified/Registered_12CB44.cpp:
+    .text start:0x0012CB44 end:0x0012CBF4
+
+unidentified/Registered_12CCDC.cpp:
+    .text start:0x0012CCDC end:0x0012CD34
+
+unidentified/Registered_12D060.cpp:
+    .text start:0x0012D060 end:0x0012D320
+
+unidentified/Registered_12D6C0.cpp:
+    .text start:0x0012D6C0 end:0x0012D718
+
+unidentified/Registered_12DB2C.cpp:
+    .text start:0x0012DB2C end:0x0012DB84
+
+unidentified/Registered_12DEFC.cpp:
+    .text start:0x0012DEFC end:0x0012E004
+
+unidentified/Registered_12E660.cpp:
+    .text start:0x0012E660 end:0x0012E6B8
+
+unidentified/Registered_12E6D0.cpp:
+    .text start:0x0012E6D0 end:0x0012E7D8
+
+unidentified/Registered_12E99C.cpp:
+    .text start:0x0012E99C end:0x0012EA4C
+
+unidentified/Registered_12F490.cpp:
+    .text start:0x0012F490 end:0x0012F540
+
+unidentified/Registered_12F558.cpp:
+    .text start:0x0012F558 end:0x0012F660
+
+unidentified/Registered_12F7D4.cpp:
+    .text start:0x0012F7D4 end:0x0012F98C
+
+unidentified/Registered_12FA84.cpp:
+    .text start:0x0012FA84 end:0x0012FDF4
+
+unidentified/Registered_12FE0C.cpp:
+    .text start:0x0012FE0C end:0x0012FEBC
+
+unidentified/Registered_3322C4.cpp:
+    .text start:0x003322C4 end:0x0033268C
+
+unidentified/Registered_332774.cpp:
+    .text start:0x00332774 end:0x003327CC
+
+unidentified/Registered_33284C.cpp:
+    .text start:0x0033284C end:0x003328FC
+
+unidentified/Registered_332968.cpp:
+    .text start:0x00332968 end:0x003329C0
+
+unidentified/Registered_332D58.cpp:
+    .text start:0x00332D58 end:0x00332EB8
+
+unidentified/Registered_332EC0.cpp:
+    .text start:0x00332EC0 end:0x00332F18
+
+unidentified/Registered_332F20.cpp:
+    .text start:0x00332F20 end:0x00333188
+
+unidentified/Registered_3331EC.cpp:
+    .text start:0x003331EC end:0x00333244
+
+unidentified/Registered_33325C.cpp:
+    .text start:0x0033325C end:0x0033346C
+
+unidentified/Registered_333484.cpp:
+    .text start:0x00333484 end:0x0033363C
+
+unidentified/Registered_3336A8.cpp:
+    .text start:0x003336A8 end:0x00333808
+
+unidentified/Registered_33388C.cpp:
+    .text start:0x0033388C end:0x003338E4
+
+unidentified/Registered_333A24.cpp:
+    .text start:0x00333A24 end:0x00333A7C
+
+unidentified/Registered_333A84.cpp:
+    .text start:0x00333A84 end:0x00333D44
+
+unidentified/Registered_333D4C.cpp:
+    .text start:0x00333D4C end:0x00333DFC
+
+unidentified/Registered_333E14.cpp:
+    .text start:0x00333E14 end:0x00333F1C
+
+unidentified/Registered_333F34.cpp:
+    .text start:0x00333F34 end:0x00333F8C
+
+unidentified/Registered_334000.cpp:
+    .text start:0x00334000 end:0x003341B8
+
+unidentified/Registered_3341D0.cpp:
+    .text start:0x003341D0 end:0x00334330
+
+unidentified/Registered_3347D0.cpp:
+    .text start:0x003347D0 end:0x00334988
+
+unidentified/Registered_334A14.cpp:
+    .text start:0x00334A14 end:0x00334C7C
+
+unidentified/Registered_334C94.cpp:
+    .text start:0x00334C94 end:0x00334D44
+
+unidentified/Registered_334D58.cpp:
+    .text start:0x00334D58 end:0x00334EB8
+
+unidentified/Registered_334F44.cpp:
+    .text start:0x00334F44 end:0x00335154
+
+unidentified/Registered_33516C.cpp:
+    .text start:0x0033516C end:0x0033521C
+
+unidentified/Registered_335234.cpp:
+    .text start:0x00335234 end:0x00335394
+
+unidentified/Registered_335534.cpp:
+    .text start:0x00335534 end:0x003355E4
+
+unidentified/Registered_3355EC.cpp:
+    .text start:0x003355EC end:0x00335644
+
+unidentified/Registered_3356D0.cpp:
+    .text start:0x003356D0 end:0x00335830
+
+unidentified/Registered_335838.cpp:
+    .text start:0x00335838 end:0x00335A48
+
+unidentified/Registered_335AD4.cpp:
+    .text start:0x00335AD4 end:0x00335BDC
+
+unidentified/Registered_335CE4.cpp:
+    .text start:0x00335CE4 end:0x00335D3C
+
+unidentified/Registered_335D54.cpp:
+    .text start:0x00335D54 end:0x00335E5C
+
+unidentified/Registered_335E74.cpp:
+    .text start:0x00335E74 end:0x00336084
+
+unidentified/Registered_33608C.cpp:
+    .text start:0x0033608C end:0x00336194
+
+unidentified/Registered_33629C.cpp:
+    .text start:0x0033629C end:0x0033634C
+
+unidentified/Registered_336940.cpp:
+    .text start:0x00336940 end:0x00336998
+
+unidentified/Registered_336AF4.cpp:
+    .text start:0x00336AF4 end:0x00336BFC
+
+unidentified/Registered_336D60.cpp:
+    .text start:0x00336D60 end:0x00336DB8
+
+unidentified/Registered_336E34.cpp:
+    .text start:0x00336E34 end:0x00336E8C
+
+unidentified/Registered_337008.cpp:
+    .text start:0x00337008 end:0x00337060
+
+unidentified/Registered_337068.cpp:
+    .text start:0x00337068 end:0x00337118
+
+unidentified/Registered_337208.cpp:
+    .text start:0x00337208 end:0x003372B8
+
+unidentified/Registered_337488.cpp:
+    .text start:0x00337488 end:0x00337538
+
+unidentified/Registered_337794.cpp:
+    .text start:0x00337794 end:0x00337844
+
+unidentified/Registered_3379A0.cpp:
+    .text start:0x003379A0 end:0x00337A50
+
+unidentified/Registered_337BA4.cpp:
+    .text start:0x00337BA4 end:0x00337C54
+
+unidentified/Registered_337C6C.cpp:
+    .text start:0x00337C6C end:0x00337CC4
+
+unidentified/Registered_337CD8.cpp:
+    .text start:0x00337CD8 end:0x00337D30
+
+unidentified/Registered_337D5C.cpp:
+    .text start:0x00337D5C end:0x00337E0C
+
+unidentified/Registered_337E14.cpp:
+    .text start:0x00337E14 end:0x003380D4
+
+unidentified/Registered_3380EC.cpp:
+    .text start:0x003380EC end:0x003382A4
+
+unidentified/Registered_39A03C.cpp:
+    .text start:0x0039A03C end:0x0039A614
+
+unidentified/Registered_39A750.cpp:
+    .text start:0x0039A750 end:0x0039A8B0
+
+unidentified/Registered_39A924.cpp:
+    .text start:0x0039A924 end:0x0039A9D4
+
+unidentified/Registered_39A9DC.cpp:
+    .text start:0x0039A9DC end:0x0039AA34
+
+unidentified/Registered_39AA3C.cpp:
+    .text start:0x0039AA3C end:0x0039AA94
+
+unidentified/Registered_39AA9C.cpp:
+    .text start:0x0039AA9C end:0x0039ABA4
+
+unidentified/Registered_39AD08.cpp:
+    .text start:0x0039AD08 end:0x0039ADB8
+
+unidentified/Registered_39ADC0.cpp:
+    .text start:0x0039ADC0 end:0x0039AE18
+
+unidentified/Registered_39AE9C.cpp:
+    .text start:0x0039AE9C end:0x0039AEF4
+
+unidentified/Registered_39AEFC.cpp:
+    .text start:0x0039AEFC end:0x0039AF54
+
+unidentified/Registered_39AFD8.cpp:
+    .text start:0x0039AFD8 end:0x0039B088
+
+unidentified/Registered_39B090.cpp:
+    .text start:0x0039B090 end:0x0039B0E8
+
+unidentified/Registered_39B0F0.cpp:
+    .text start:0x0039B0F0 end:0x0039B148
+
+unidentified/Registered_39B150.cpp:
+    .text start:0x0039B150 end:0x0039B1A8
+
+unidentified/Registered_39B1B0.cpp:
+    .text start:0x0039B1B0 end:0x0039B208
+
+unidentified/Registered_39B228.cpp:
+    .text start:0x0039B228 end:0x0039B280
+
+unidentified/Registered_39B31C.cpp:
+    .text start:0x0039B31C end:0x0039B374
+
+unidentified/Registered_39B37C.cpp:
+    .text start:0x0039B37C end:0x0039B3D4
+
+unidentified/Registered_39B3DC.cpp:
+    .text start:0x0039B3DC end:0x0039B434
+
+unidentified/Registered_39B43C.cpp:
+    .text start:0x0039B43C end:0x0039B64C
+
+unidentified/Registered_39B6C0.cpp:
+    .text start:0x0039B6C0 end:0x0039B718
+
+unidentified/Registered_39B8F0.cpp:
+    .text start:0x0039B8F0 end:0x0039BB58
+
+unidentified/Registered_39BBDC.cpp:
+    .text start:0x0039BBDC end:0x0039C104
+
+unidentified/Registered_39C11C.cpp:
+    .text start:0x0039C11C end:0x0039C27C
+
+unidentified/Registered_39C2C0.cpp:
+    .text start:0x0039C2C0 end:0x0039C580
+
+unidentified/Registered_39C588.cpp:
+    .text start:0x0039C588 end:0x0039C5E0
+
+unidentified/Registered_39C7A8.cpp:
+    .text start:0x0039C7A8 end:0x0039C800
+
+unidentified/Registered_39C818.cpp:
+    .text start:0x0039C818 end:0x0039CB88
+
+unidentified/Registered_39CBA0.cpp:
+    .text start:0x0039CBA0 end:0x0039CD00
+
+unidentified/Registered_39CD14.cpp:
+    .text start:0x0039CD14 end:0x0039CD6C
+
+unidentified/Registered_39CD80.cpp:
+    .text start:0x0039CD80 end:0x0039CDD8
+
+unidentified/Registered_39CEC0.cpp:
+    .text start:0x0039CEC0 end:0x0039CF18
+
+unidentified/Registered_39CF98.cpp:
+    .text start:0x0039CF98 end:0x0039D0A0
+
+unidentified/Registered_39D0B8.cpp:
+    .text start:0x0039D0B8 end:0x0039D1C0
+
+unidentified/Registered_39D1D8.cpp:
+    .text start:0x0039D1D8 end:0x0039D288
+
+unidentified/Registered_39D29C.cpp:
+    .text start:0x0039D29C end:0x0039D7C4
+
+unidentified/Registered_39D844.cpp:
+    .text start:0x0039D844 end:0x0039D9A4
+
+unidentified/Registered_39DA28.cpp:
+    .text start:0x0039DA28 end:0x0039DA80
+
+unidentified/Registered_39DAD8.cpp:
+    .text start:0x0039DAD8 end:0x0039DC90
+
+unidentified/Registered_39DCA4.cpp:
+    .text start:0x0039DCA4 end:0x0039DDAC
+
+unidentified/Registered_39DDC4.cpp:
+    .text start:0x0039DDC4 end:0x0039DECC
+
+unidentified/Registered_39DEE0.cpp:
+    .text start:0x0039DEE0 end:0x0039DF38
+
+unidentified/Registered_39DF4C.cpp:
+    .text start:0x0039DF4C end:0x0039DFFC
+
+unidentified/Registered_39E014.cpp:
+    .text start:0x0039E014 end:0x0039E06C
+
+unidentified/Registered_39E084.cpp:
+    .text start:0x0039E084 end:0x0039E0DC
+
+unidentified/Registered_39E0F4.cpp:
+    .text start:0x0039E0F4 end:0x0039E14C
+
+unidentified/Registered_39E164.cpp:
+    .text start:0x0039E164 end:0x0039E214
+
+unidentified/Registered_39E22C.cpp:
+    .text start:0x0039E22C end:0x0039E334
+
+unidentified/Registered_39E34C.cpp:
+    .text start:0x0039E34C end:0x0039E3A4
+
+unidentified/Registered_39E3BC.cpp:
+    .text start:0x0039E3BC end:0x0039E574
+
+unidentified/Registered_39E58C.cpp:
+    .text start:0x0039E58C end:0x0039E5E4
+
+unidentified/Registered_39E5F8.cpp:
+    .text start:0x0039E5F8 end:0x0039E650
+
+unidentified/Registered_39E664.cpp:
+    .text start:0x0039E664 end:0x0039E6BC
+
+unidentified/Registered_39E6D0.cpp:
+    .text start:0x0039E6D0 end:0x0039E7D8
+
+unidentified/Registered_39E8C0.cpp:
+    .text start:0x0039E8C0 end:0x0039E918
+
+unidentified/Registered_39EAEC.cpp:
+    .text start:0x0039EAEC end:0x0039EB44
+
+unidentified/Registered_39EB4C.cpp:
+    .text start:0x0039EB4C end:0x0039EBA4
+
+unidentified/Registered_39EBAC.cpp:
+    .text start:0x0039EBAC end:0x0039EC04
+
+unidentified/Registered_39EC0C.cpp:
+    .text start:0x0039EC0C end:0x0039EC64
+
+unidentified/Registered_39EC84.cpp:
+    .text start:0x0039EC84 end:0x0039ED34
+
+unidentified/Registered_39EDA0.cpp:
+    .text start:0x0039EDA0 end:0x0039EF00
+
+unidentified/Registered_39EF84.cpp:
+    .text start:0x0039EF84 end:0x0039F08C
+
+unidentified/Registered_39F0A4.cpp:
+    .text start:0x0039F0A4 end:0x0039F46C
+
+unidentified/Registered_39F4D8.cpp:
+    .text start:0x0039F4D8 end:0x0039F530
+
+unidentified/Registered_39F5BC.cpp:
+    .text start:0x0039F5BC end:0x0039F7CC
+
+unidentified/Registered_39F7FC.cpp:
+    .text start:0x0039F7FC end:0x0039F8AC
+
+unidentified/Registered_39F8C4.cpp:
+    .text start:0x0039F8C4 end:0x0039FB2C
+
+unidentified/Registered_39FB44.cpp:
+    .text start:0x0039FB44 end:0x0039FDAC
+
+unidentified/Registered_39FDCC.cpp:
+    .text start:0x0039FDCC end:0x0039FF2C
+
+unidentified/Registered_3A0BEC.cpp:
+    .text start:0x003A0BEC end:0x003A0C9C
+
+unidentified/Registered_3A0CC0.cpp:
+    .text start:0x003A0CC0 end:0x003A1030
+
+unidentified/Registered_3A1044.cpp:
+    .text start:0x003A1044 end:0x003A109C
+
+unidentified/Registered_3A191C.cpp:
+    .text start:0x003A191C end:0x003A1B2C
+
+unidentified/Registered_3A1E20.cpp:
+    .text start:0x003A1E20 end:0x003A1E78
+
+unidentified/Registered_3A1E8C.cpp:
+    .text start:0x003A1E8C end:0x003A1EE4
+
+unidentified/Registered_3A1EF8.cpp:
+    .text start:0x003A1EF8 end:0x003A1F50
+
+unidentified/Registered_3A1F64.cpp:
+    .text start:0x003A1F64 end:0x003A206C
+
+unidentified/Registered_3E2EF8.cpp:
+    .text start:0x003E2EF8 end:0x003E2FA8
+
+unidentified/Registered_3E2FC0.cpp:
+    .text start:0x003E2FC0 end:0x003E30C8
+
+unidentified/Registered_3E3134.cpp:
+    .text start:0x003E3134 end:0x003E318C
+
+unidentified/Registered_3E31D0.cpp:
+    .text start:0x003E31D0 end:0x003E3750
+
+unidentified/Registered_3E3768.cpp:
+    .text start:0x003E3768 end:0x003E3870
+
+unidentified/Registered_3E3888.cpp:
+    .text start:0x003E3888 end:0x003E3938
+
+unidentified/Registered_3E394C.cpp:
+    .text start:0x003E394C end:0x003E39A4
+
+unidentified/Registered_3E3A18.cpp:
+    .text start:0x003E3A18 end:0x003E3AC8
+
+unidentified/Registered_3E3AE0.cpp:
+    .text start:0x003E3AE0 end:0x003E3B38
+
+unidentified/Registered_3E3B50.cpp:
+    .text start:0x003E3B50 end:0x003E3DB8
+
+unidentified/Registered_3E3EB8.cpp:
+    .text start:0x003E3EB8 end:0x003E3F10
+
+unidentified/Registered_3E3F18.cpp:
+    .text start:0x003E3F18 end:0x003E4078
+
+unidentified/Registered_3E4080.cpp:
+    .text start:0x003E4080 end:0x003E42E8
+
+unidentified/Registered_3E4300.cpp:
+    .text start:0x003E4300 end:0x003E4358
+
+unidentified/Registered_3E4370.cpp:
+    .text start:0x003E4370 end:0x003E4420
+
+unidentified/Registered_3E4438.cpp:
+    .text start:0x003E4438 end:0x003E4598
+
+unidentified/Registered_3E4620.cpp:
+    .text start:0x003E4620 end:0x003E4728
+
+unidentified/Registered_3E4740.cpp:
+    .text start:0x003E4740 end:0x003E4B08
+
+unidentified/Registered_3E4B8C.cpp:
+    .text start:0x003E4B8C end:0x003E505C
+
+unidentified/Registered_3E5074.cpp:
+    .text start:0x003E5074 end:0x003E5124
+
+unidentified/Registered_3E512C.cpp:
+    .text start:0x003E512C end:0x003E51DC
+
+unidentified/Registered_3E51E4.cpp:
+    .text start:0x003E51E4 end:0x003E523C
+
+unidentified/Registered_3E5244.cpp:
+    .text start:0x003E5244 end:0x003E53A4
+
+unidentified/Registered_3E53AC.cpp:
+    .text start:0x003E53AC end:0x003E545C
+
+unidentified/Registered_3E5464.cpp:
+    .text start:0x003E5464 end:0x003E54BC
+
+unidentified/Registered_3E54F4.cpp:
+    .text start:0x003E54F4 end:0x003E57B4
+
+unidentified/Registered_3E57BC.cpp:
+    .text start:0x003E57BC end:0x003E5814
+
+unidentified/Registered_3E581C.cpp:
+    .text start:0x003E581C end:0x003E58CC
+
+unidentified/Registered_3E58D4.cpp:
+    .text start:0x003E58D4 end:0x003E592C
+
+unidentified/Registered_3E5934.cpp:
+    .text start:0x003E5934 end:0x003E598C
+
+unidentified/Registered_3E5994.cpp:
+    .text start:0x003E5994 end:0x003E59EC
+
+unidentified/Registered_3E59F4.cpp:
+    .text start:0x003E59F4 end:0x003E5AA4
+
+unidentified/Registered_3E5ABC.cpp:
+    .text start:0x003E5ABC end:0x003E5D24
+
+unidentified/Registered_3E5F00.cpp:
+    .text start:0x003E5F00 end:0x003E5F58
+
+unidentified/Registered_3E5F70.cpp:
+    .text start:0x003E5F70 end:0x003E6548
+
+unidentified/Registered_3E6560.cpp:
+    .text start:0x003E6560 end:0x003E6610
+
+unidentified/Registered_3E66A4.cpp:
+    .text start:0x003E66A4 end:0x003E6754
+
+unidentified/Registered_3E6774.cpp:
+    .text start:0x003E6774 end:0x003E687C
+
+unidentified/Registered_3E6884.cpp:
+    .text start:0x003E6884 end:0x003E68DC
+
+unidentified/Registered_3E68E4.cpp:
+    .text start:0x003E68E4 end:0x003E69EC
+
+unidentified/Registered_3E6A04.cpp:
+    .text start:0x003E6A04 end:0x003E6BBC
+
+unidentified/Registered_3E6BD4.cpp:
+    .text start:0x003E6BD4 end:0x003E6DE4
+
+unidentified/Registered_3E6E58.cpp:
+    .text start:0x003E6E58 end:0x003E6F60
+
+unidentified/Registered_3E6FCC.cpp:
+    .text start:0x003E6FCC end:0x003E712C
+
+unidentified/Registered_3E71A0.cpp:
+    .text start:0x003E71A0 end:0x003E71F8
+
+unidentified/Registered_3E7290.cpp:
+    .text start:0x003E7290 end:0x003E72E8
+
+unidentified/Registered_3E72F0.cpp:
+    .text start:0x003E72F0 end:0x003E7348
+
+unidentified/Registered_3E753C.cpp:
+    .text start:0x003E753C end:0x003E78AC
+
+unidentified/Registered_3E78C4.cpp:
+    .text start:0x003E78C4 end:0x003E79CC
+
+unidentified/Registered_3E79E4.cpp:
+    .text start:0x003E79E4 end:0x003E8594
+
+Code/Engine/Components/HealthNotification.cpp:
+    .text start:0x00324DF4 end:0x00324F04
+
+Code/Engine/TypeName_GremlinPlaceOrRemoveItem.cpp:
+    .text start:0x0003D7E8 end:0x0003D910
+
+Code/Engine/TypeName_BeetleworxCannonBerserk.cpp:
+    .text start:0x0003EB28 end:0x0003EC50
+
+Code/Engine/TypeName_BeetleworxCannonPaintThin.cpp:
+    .text start:0x00042C50 end:0x00042D78
+
+Code/Engine/TypeName_BeetleworxCannonRangedAttack.cpp:
+    .text start:0x00044410 end:0x00044538
+
+Code/Engine/TypeName_BeetleworxCannonScare.cpp:
+    .text start:0x00047AC8 end:0x00047BF0
+
+Code/Engine/TypeName_BeetleworxCrawlerSpin.cpp:
+    .text start:0x0004844C end:0x00048574
+
+Code/Engine/TypeName_BeetleworxCrawlerVulnerable.cpp:
+    .text start:0x0004BEF0 end:0x0004C018
+
+Code/Engine/TypeName_BeetleworxFodderKnockback.cpp:
+    .text start:0x0004E218 end:0x0004E340
+
+Code/Engine/TypeName_BeetleworxFodderVulnerable.cpp:
+    .text start:0x0004EB24 end:0x0004EC4C
+
+Code/Engine/TypeName_BeetleworxMeleeThinnedAttack.cpp:
+    .text start:0x00050648 end:0x00050770
+
+Code/Engine/TypeName_BeetleworxShared.cpp:
+    .text start:0x00052510 end:0x00052638
+
+Code/Engine/TypeName_BunnyChildrenFat.cpp:
+    .text start:0x00052C00 end:0x00052D28
+
+Code/Engine/TypeName_BunnyChildrenFleeMickey.cpp:
+    .text start:0x0005321C end:0x00053344
+
+Code/Engine/TypeName_BunnyChildrenHinderMovement.cpp:
+    .text start:0x00053850 end:0x00053978
+
+Code/Engine/TypeName_BunnyChildrenSpatterMeld.cpp:
+    .text start:0x00055704 end:0x0005582C
+
+Code/Engine/TypeName_BunnyChildrenWatchAttraction.cpp:
+    .text start:0x000569A4 end:0x00056ACC
+
+Code/Engine/TypeName_PaintDamageReaction.cpp:
+    .text start:0x00059804 end:0x0005992C
+
+Code/Engine/TypeName_ThinnerDamageReaction.cpp:
+    .text start:0x00059DBC end:0x00059EE4
+
+Code/Engine/TypeName_PhysicalDamageReaction.cpp:
+    .text start:0x00059F5C end:0x0005A084
+
+Code/Engine/TypeName_KnockbackDamageReaction.cpp:
+    .text start:0x0005A0FC end:0x0005A224
+
+Code/Engine/TypeName_SpinDamageReaction.cpp:
+    .text start:0x0005A2A4 end:0x0005A3CC
+
+Code/Engine/TypeName_AnvilDamageReaction.cpp:
+    .text start:0x0005A444 end:0x0005A56C
+
+Code/Engine/TypeName_Stomped.cpp:
+    .text start:0x0005B208 end:0x0005B330
+
+Code/Engine/TypeName_PlayingCardSuitSetup.cpp:
+    .text start:0x0005B8F0 end:0x0005BA18
+
+Code/Engine/TypeName_RobotArmGeneral.cpp:
+    .text start:0x0005C890 end:0x0005C9B8
+
+Code/Engine/TypeName_MeleeSpatterChaseTarget.cpp:
+    .text start:0x0005FA38 end:0x0005FB60
+
+Code/Engine/TypeName_MeleeSpatterCombatStateChange.cpp:
+    .text start:0x0005FEB4 end:0x0005FFDC
+
+Code/Engine/TypeName_SpatterCheer.cpp:
+    .text start:0x000601FC end:0x00060324
+
+Code/Engine/TypeName_TheBlobAnvil.cpp:
+    .text start:0x000607F0 end:0x00060918
+
+Code/Engine/TypeName_TheBlobDeath.cpp:
+    .text start:0x00060D58 end:0x00060E80
+
+Code/Engine/TypeName_TheBlobMeleeAttack.cpp:
+    .text start:0x00061218 end:0x00061340
+
+Code/Engine/TypeName_TheBlobPaintThin.cpp:
+    .text start:0x00061480 end:0x000615A8
+
+Code/Engine/TypeName_TheBlobPhysicalHitReaction.cpp:
+    .text start:0x000618C4 end:0x000619EC
+
+Code/Engine/TypeName_TheBlobThinnerBallAttack.cpp:
+    .text start:0x00061C20 end:0x00061D48
+
+Code/Engine/TypeName_TheBlobVacuum.cpp:
+    .text start:0x00063308 end:0x00063430
+
+Code/Engine/TypeName_TheBlobWatchAttraction.cpp:
+    .text start:0x00065A30 end:0x00065B58
+
+Code/Engine/TypeName_BlotTentacleForcedRetraction.cpp:
+    .text start:0x00065E04 end:0x00065F2C
+
+Code/Engine/TypeName_BlotTentacleReachOut.cpp:
+    .text start:0x0006659C end:0x000666C4
+
+Code/Engine/TypeName_BlotTentacleSweep.cpp:
+    .text start:0x000674E8 end:0x00067610
+
+Code/Engine/TypeName_NPCNoticeMickey.cpp:
+    .text start:0x00068028 end:0x00068150
+
+Code/Engine/TypeName_NPCPuddle.cpp:
+    .text start:0x00068B7C end:0x00068CA4
+
+Code/Engine/TypeName_TronPete.cpp:
+    .text start:0x0010A784 end:0x0010A8AC
+
+Code/Engine/TypeName_AlarmResponse.cpp:
+    .text start:0x0019D00C end:0x0019D134
+
+Code/Engine/TypeName_AttackAttraction.cpp:
+    .text start:0x0019D774 end:0x0019D89C
+
+Code/Engine/TypeName_ChargeAttack.cpp:
+    .text start:0x0019F58C end:0x0019F6B4
+
+Code/Engine/TypeName_ChaseTarget.cpp:
+    .text start:0x001A2168 end:0x001A2290
+
+Code/Engine/TypeName_CombatCooldown.cpp:
+    .text start:0x001A41A8 end:0x001A42D0
+
+Code/Engine/TypeName_CombatStateChange.cpp:
+    .text start:0x001A62D4 end:0x001A63FC
+
+Code/Engine/TypeName_Death.cpp:
+    .text start:0x001A70FC end:0x001A7224
+
+Code/Engine/TypeName_ElectroStunned.cpp:
+    .text start:0x001A7AF0 end:0x001A7C18
+
+Code/Engine/TypeName_Explode.cpp:
+    .text start:0x001A8114 end:0x001A823C
+
+Code/Engine/TypeName_FindTreasure.cpp:
+    .text start:0x001A8984 end:0x001A8AAC
+
+Code/Engine/TypeName_GetBackOnMesh.cpp:
+    .text start:0x001A9128 end:0x001A9250
+
+Code/Engine/TypeName_MeleeAttack.cpp:
+    .text start:0x001A9638 end:0x001A9760
+
+Code/Engine/TypeName_KnockBack.cpp:
+    .text start:0x001AA2CC end:0x001AA3F4
+
+Code/Engine/TypeName_InAir.cpp:
+    .text start:0x001AA438 end:0x001AA560
+
+Code/Engine/TypeName_Patrol.cpp:
+    .text start:0x001AB584 end:0x001AB6AC
+
+Code/Engine/TypeName_RangedAttack.cpp:
+    .text start:0x001ACAC0 end:0x001ACBE8
+
+Code/Engine/TypeName_Repelled.cpp:
+    .text start:0x001AD8D8 end:0x001ADA00
+
+Code/Engine/TypeName_RunHome.cpp:
+    .text start:0x001AE534 end:0x001AE65C
+
+Code/Engine/TypeName_Sleep.cpp:
+    .text start:0x001AEB20 end:0x001AEC48
+
+Code/Engine/TypeName_Spawn.cpp:
+    .text start:0x001AF418 end:0x001AF540
+
+Code/Engine/TypeName_SplinePatrol.cpp:
+    .text start:0x001AF884 end:0x001AF9AC
+
+Code/Engine/TypeName_StuckInGeometry.cpp:
+    .text start:0x001B0728 end:0x001B0850
+
+Code/Engine/TypeName_StandIdle.cpp:
+    .text start:0x001B0D6C end:0x001B0E94
+
+Code/Engine/TypeName_Stunned.cpp:
+    .text start:0x001B0F74 end:0x001B109C
+
+Code/Engine/TypeName_TeamSwitch.cpp:
+    .text start:0x001B1324 end:0x001B144C
+
+Code/Engine/TypeName_Teleport.cpp:
+    .text start:0x001B2894 end:0x001B29BC
+
+Code/Engine/TypeName_Test.cpp:
+    .text start:0x001B2F98 end:0x001B30C0
+
+Code/Engine/TypeName_Wander.cpp:
+    .text start:0x001B3158 end:0x001B3280
+
+Code/Engine/TypeName_WatchAttraction.cpp:
+    .text start:0x001B4674 end:0x001B479C
+
+Code/Engine/TypeName_Conversation.cpp:
+    .text start:0x001B63B0 end:0x001B64D8
+
+Code/Engine/TypeName_Follow.cpp:
+    .text start:0x001B7BB4 end:0x001B7CDC
+
+Code/Engine/TypeName_Paused.cpp:
+    .text start:0x001B84E8 end:0x001B8610
+
+Code/Engine/TypeName_ScriptedIdle.cpp:
+    .text start:0x001B8768 end:0x001B8890
+
+Code/Engine/TypeName_ScriptedMove.cpp:
+    .text start:0x001B8A04 end:0x001B8B2C
+
+Code/Engine/TypeName_Vend.cpp:
+    .text start:0x001B8F0C end:0x001B9034
+
+Code/Game/AI/CrawlerEvents.cpp:
+    .text start:0x0004A490 end:0x0004A5DC
+
+Code/Game/AI/CrawlerPhases.cpp:
+    .text start:0x0004A8D8 end:0x0004AA14
+
+Code/Game/AI/PaintReaction.cpp:
+    .text start:0x00059DA4 end:0x00059DBC
+
+Code/Game/AI/ThinnerReaction.cpp:
+    .text start:0x00059F44 end:0x00059F5C
+
+Code/Game/AI/PhysicalReaction.cpp:
+    .text start:0x0005A0E4 end:0x0005A0FC
+
+Code/Game/AI/KnockbackReaction.cpp:
+    .text start:0x0005A284 end:0x0005A29C
+
+Code/Game/AI/SpinReaction.cpp:
+    .text start:0x0005A42C end:0x0005A444
+
+Code/Game/AI/AnvilReaction.cpp:
+    .text start:0x0005A5B0 end:0x0005A5CC
+
+Code/Game/AI/ReactionBase.cpp:
+    .text start:0x0005737C end:0x00057430
 
 swarm/r00.cpp:
     .text start:0x002847CC end:0x002847F0
@@ -519,8 +1782,6 @@ swarm/r18.cpp:
 swarm/r19.cpp:
     .text start:0x00319718 end:0x00319728
 
-swarm/r20.cpp:
-    .text start:0x00324A00 end:0x00324A10
 
 swarm/r21.cpp:
     .text start:0x0032F868 end:0x0032F878

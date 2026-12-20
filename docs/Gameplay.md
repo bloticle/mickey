@@ -2,17 +2,45 @@
 
 All offsets below refer to the USA Wii release, SEME4Q revision 0, REL 1 `.text` unless noted. The source groups related functions for reading. Names and partial class layouts remain provisional.
 
+## Source map
+
+Each source file groups the recovered behavior for a class or closely related set of routines. The retail link still interleaves these methods with unrecovered code. The build selects ranges from the same source through [source groups](../config/source_groups.json). The ranges describe the current reconstruction and may cross original object boundaries.
+
+| System | Read here | Still missing |
+| --- | --- | --- |
+| Beetleworx | [Crawler spin](../Code/Game/AI/BeetleworxCrawlerSpin.cpp) | Full spin update and child collider control |
+| Damage reactions | [Reaction timer and type identifiers](../Code/Game/AI/DamageReaction.cpp) | Complete damage application and names for the ID domains |
+| Brush | [Input, effects, aiming and streams](../Code/Game/SceneApp/Brush.cpp) | Complete firing update and shared object layout |
+| Player motion | [Movement, ledges, fall damage and jump events](../Code/Engine/Components/MickeyPlayerMotionControllerComponent.cpp) | Full movement loop and mantle query |
+| Guardians | [Release, hint ranking, assignment and visibility](../Code/Engine/Components/GuardianManagerComponent.cpp) | Exact enemy targeting and controller updates |
+| Pickups | [Properties, targeting and delayed activation](../Code/Engine/Components/PlayerPickupComponent.cpp) | Matching attraction and movement updates |
+| Paint and thinner | [Coverage, counter events and transitions](../Code/Engine/Components/PaintThinnerCounterComponent.cpp) | Complete forced status changes |
+| Health | [Player state and eligibility checks](../Code/Engine/Components/HealthComponent.cpp) | Damage application and state names |
+| Entities | [Property dispatch and time](../Code/Engine/Entities/JPSGeneralEntity.cpp), [transforms](../Code/Engine/Entities/EntityTransform.cpp), [collision](../Code/Engine/Entities/EntityCollision.cpp) | Remaining physics and scene interfaces |
+
+See [drafts](../drafts/README.md) for routines that compile but still differ from retail.
+
 ## What ends a double jump?
 
-Start with [movement and height calculations](../Code/Engine/Components/MickeyPlayerMotionHeights.cpp) at `0x97678`. An active double jump ends immediately outside motion states 1 and 2. In those two states, the timer must exceed `LedgeGrabMinDoubleJumpTime` and the player's Y coordinate must fall more than 0.01 below the stored height. The property registration at `0x9431C` identifies the timer setting.
+Start with [movement and height calculations](../Code/Engine/Components/MickeyPlayerMotionControllerComponent.cpp) at `0x97678`. An active double jump ends immediately outside motion states 1 and 2. In those two states, the timer must exceed `LedgeGrabMinDoubleJumpTime` and the player's Y coordinate must fall more than 0.01 below the stored height. The property registration at `0x9431C` identifies the timer setting.
 
-[OnDoubleJumpStop](../Code/Engine/Components/MickeyPlayerMotionStop.cpp) at `0x96DD4` clears the byte at `+0x410` and sends event `0x8025`. [Brush input](Brush.md) handles that event by clearing bit zero. Paint and thinner use separate bits.
+[OnDoubleJumpStop](../Code/Engine/Components/MickeyPlayerMotionControllerComponent.cpp) at `0x96DD4` clears the byte at `+0x410` and sends event `0x8025`. [Brush input](Brush.md) handles that event by clearing bit zero. Paint and thinner use separate bits.
 
 For landing damage, see [SendFallStim](../Code/Engine/Components/MickeyPlayerMotionControllerComponent.cpp) at `0x9CA14`. When the owner has a health component, the routine truncates the amount to an integer and calls `0x324588`, which references the retail string `LoseHealth`. Otherwise it calls the base motion controller.
 
+[Jump events](../Code/Engine/Components/MickeyPlayerMotionControllerComponent.cpp) begin at `0x96C7C`. When `LedgeGrabAllowDuringDoubleJump` is false, the controller records the current height, marks the jump active, sends event `0xA5` and resets the timer. Both paths send event `0x8024` to the owner.
+
+[Ledge checks](../Code/Engine/Components/MickeyPlayerMotionControllerComponent.cpp) accept motion states 2, 3, 6, 7, 10 and 12. The collision switch at `0x99FD8` restores layer 3 when enabled. Disabling it selects layer 18 for body kind 5 and uses a collision filter otherwise.
+
 ## How are guardians selected?
 
-Compare [the two release paths](../Code/Engine/Components/GuardianManagerComponent.cpp). At `0x8225C`, the manager reads the owner's position once and repeats the nearest-enemy lookup for each guardian. At `0x822FC`, it first asks [the idle scan](../Code/Engine/Components/GuardianManagerIdle.cpp) at `0x86CD8` for one guardian. A result of `-1` skips both targeting and release.
+[Hint selection](../Code/Engine/Components/GuardianManagerComponent.cpp) subtracts distance times a falloff factor from each valid hint's priority. Disabled hints cannot win. The strict comparison preserves the first candidate when scores tie.
+
+
+The [guardian manager](../Code/Engine/Components/GuardianManagerComponent.cpp) validates hints at `0x85DC0`. Type 50 accepts any guardian type, but an existing resolved guardian disqualifies the hint. At `0x86BA4` the manager verifies both pending handles and attempts release. Only successful release assigns the hint, sends event `0x801B` and clears the pending pair.
+
+
+Compare [the two release paths](../Code/Engine/Components/GuardianManagerComponent.cpp). At `0x8225C`, the manager reads the owner's position once and repeats the nearest-enemy lookup for each guardian. At `0x822FC`, it first asks [the idle scan](../Code/Engine/Components/GuardianManagerComponent.cpp) at `0x86CD8` for one guardian. A result of `-1` skips both targeting and release.
 
 ## What changes the camera?
 
@@ -20,6 +48,27 @@ Compare [the two release paths](../Code/Engine/Components/GuardianManagerCompone
 
 ## Where do brush effects appear?
 
-[Cursor update](../Code/Game/SceneApp/BrushCursor.cpp) at `0xAA6A8` returns early without a context. An active brush supplies its origin to the cursor. The inactive path uses the default update. Both pass the configured range.
+[Cursor update](../Code/Game/SceneApp/Brush.cpp) at `0xAA6A8` returns early without a context. An active brush supplies its origin to the cursor. The inactive path uses the default update. Both pass the configured range.
 
-[Stream release](../Code/Game/SceneApp/BrushRelease.cpp) begins with projectile lookup helpers at `0xA9DEC`. After release, the code checks the projectile again. When the flag at `+0x58` is set, a name beginning with lowercase `p` selects the paint handle. Other names select the thinner handle. If the effect resolves, the code copies the projectile entity's position to it before attempting activation.
+[Stream release](../Code/Game/SceneApp/Brush.cpp) begins with projectile lookup helpers at `0xA9DEC`. After release, the code checks the projectile again. When the flag at `+0x58` is set, a name beginning with lowercase `p` selects the paint handle. Other names select the thinner handle. If the effect resolves, the code copies the projectile entity's position to it before attempting activation.
+
+
+[Facing](../Code/Game/SceneApp/Brush.cpp) and [origin](../Code/Game/SceneApp/Brush.cpp) start from the owner transform. With a brush attachment, they look for the nozzle in its skeleton or search the scene graph. The first routine extracts a direction from the rotation basis. The second retrieves the translation.
+
+## How does ledge collision change?
+
+The [collision helpers](../Code/Engine/Entities/EntityCollision.cpp) unpack a group above bit 16 and two five-bit indices starting at bits 5 and 10. When the original group is zero, the code assigns a new group to the first body. It still passes the previously read group to the other collider. Restoration reads the saved group and index, defaults both to zero if the record is missing and clears the ignored index.
+
+## What happens when a projectile notifies its target?
+
+The [projectile event routine](../Code/Engine/Components/ProjectileEvent.cpp) creates handles for the owner and target and dispatches event `0x38`. States 8 and 10 skip the following owner action. The symbolic names of those states are unresolved.
+
+## How does a crawler enter and leave its spin?
+
+The [retail behavior index](BehaviorNames.md) ties the name `BeetleworxCrawlerSpin` to the dispatch table at .data+0x51DC. Its [event handler](../Code/Game/AI/BeetleworxCrawlerSpin.cpp) enables spin for event 0x87 and disables it for 0x88. Event 0x6F sets a separate flag. The requirements list gets `ReachMostValuedTarget` only if it is absent.
+
+On entry, the crawler prepares the owner, runs the base behavior and starts the entry action. When a motion controller exists, it receives the scaled setting from the behavior. Exit finishes motion first, switches off the effect and runs the base exit and exit action before clearing the deferred state.
+
+## Why are there several damage IDs?
+
+Paint and thinner exchange positions in two different virtual methods. In [DamageReaction.cpp](../Code/Game/AI/DamageReaction.cpp) the paint behavior returns 1 and 0 while thinner returns 0 and 1. Keeping those values separate avoids assuming they belong to one enumeration. The shared readiness test returns false if the timer has no ticks or if its remaining time is positive.

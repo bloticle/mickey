@@ -1,3 +1,4 @@
+#define RANGE_Brush
 #include <cassert>
 #include "../Code/Game/SceneApp/Brush.cpp"
 

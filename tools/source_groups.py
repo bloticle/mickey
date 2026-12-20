@@ -1,0 +1,26 @@
+"""Map independent retail link ranges to the source file that owns each one."""
+import json
+from pathlib import Path
+
+groups = json.loads(Path('config/source_groups.json').read_text())
+owners = {}
+for source, ranges in groups.items():
+    for unit in ranges:
+        if unit in owners:
+            raise ValueError(f'Duplicate range {unit}')
+        owners[unit] = source
+
+
+def source_for(name):
+    key = Path(name).stem
+    if key.startswith('TypeName_'):
+        return 'Code/Engine/RegisteredTypeName.cpp'
+    if key in owners:
+        return owners[key]
+    if key.startswith('PropertyList_'):
+        return 'Code/Engine/Components/PropertyNames.cpp'
+    if key.startswith('Factory_'):
+        return 'Code/Engine/Components/ComponentFactories.cpp'
+    if name.startswith('Code/Engine/WadFiles/Counter'):
+        return 'Code/Engine/Components/PaintThinnerCounterComponent.cpp'
+    return name

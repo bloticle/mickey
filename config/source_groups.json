@@ -1,0 +1,77 @@
+{
+  "Code/Engine/Entities/EntityTransform.cpp": [
+    "EntityTransform",
+    "EntityRotation",
+    "EntityScale",
+    "EntityVisibility"
+  ],
+  "Code/Engine/Components/HealthComponent.cpp": [
+    "HealthQuery",
+    "PlayerHealthState",
+    "HealthState",
+    "HealthRules",
+    "HealthValue",
+    "HealthNotification"
+  ],
+  "Code/Engine/Components/PlayerPickupComponent.cpp": [
+    "PlayerPickupComponent",
+    "PlayerPickupTarget"
+  ],
+  "Code/Engine/Entities/JPSGeneralEntity.cpp": [
+    "JPSGeneralEntity",
+    "JPSGeneralEntityTime"
+  ],
+  "Code/Engine/Components/PaintThinnerCounterComponent.cpp": [
+    "PaintThinnerEvents"
+  ],
+  "Code/Engine/Components/GuardianManagerComponent.cpp": [
+    "GuardianHintPriority",
+    "GuardianManagerComponent",
+    "GuardianManagerHint",
+    "GuardianManagerRemove",
+    "GuardianManagerVisibility",
+    "GuardianManagerPending",
+    "GuardianManagerIdle"
+  ],
+  "Code/Game/SceneApp/Brush.cpp": [
+    "Brush",
+    "BrushContext",
+    "BrushCursor",
+    "BrushStop",
+    "BrushStreams",
+    "BrushStreamSetup",
+    "BrushClone",
+    "BrushRelease",
+    "BrushFacing",
+    "BrushOrigin",
+    "BrushIndex",
+    "BrushHandle"
+  ],
+  "Code/Engine/Components/MickeyPlayerMotionControllerComponent.cpp": [
+    "MickeyPlayerMotionControllerComponent",
+    "MickeyPlayerMotionJump",
+    "MickeyPlayerMotionHeights",
+    "MickeyMotionReset",
+    "MotionLedge",
+    "MotionContacts",
+    "MotionMantle",
+    "MotionAir"
+  ],
+  "Code/Engine/Entities/EntityCollision.cpp": [
+    "EntityCollision",
+    "CollisionData"
+  ],
+  "Code/Game/AI/BeetleworxCrawlerSpin.cpp": [
+    "CrawlerEvents",
+    "CrawlerPhases"
+  ],
+  "Code/Game/AI/DamageReaction.cpp": [
+    "PaintReaction",
+    "ThinnerReaction",
+    "PhysicalReaction",
+    "KnockbackReaction",
+    "SpinReaction",
+    "AnvilReaction",
+    "ReactionBase"
+  ]
+}

@@ -1,10 +1,17 @@
 # Gameplay drafts
 
-These readable work-in-progress routines are excluded from the verified build and recovery totals. The names describe inferred behavior. The compiler still emits different instructions.
+The DRAFT_ sections at the end of the owning class files are excluded from the verified build and recovery totals. The names describe inferred behavior. The compiler still emits different instructions.
 
-- [Brush stream selection and firing](Game/SceneApp/BrushStreamUpdate.cpp) follows the stream handles, adjusts aim, switches the active stream and checks the projectile interval. The current vector reduction takes three extra instructions. See [the retail trace](../docs/Brush.md).
-- [Pickup update](Engine/Components/PlayerPickupUpdate.cpp) covers delayed activation, movement, detaching the pickup from a parent and the idle bobbing animation. Its direct calls are in retail order, but the compiled code is 28 bytes shorter and register allocation differs throughout.
-- [Pickup attraction](Engine/Components/PlayerPickupAttraction.cpp) checks eligibility and distance before querying a pickup. The paired-single operations and temporary handle still differ.
-- [Forced paint and thinner transitions](Engine/Components/ForceStatusChange.cpp) adjusts the counter and sends a status-change event. The stack temporary and register allocation differ around event dispatch.
+- [Brush stream selection and firing](../Code/Game/SceneApp/Brush.cpp) follows the stream handles, adjusts aim, switches the active stream and checks the projectile interval. The current vector reduction takes three extra instructions. See [the retail trace](../docs/Brush.md).
+- [Pickup update](../Code/Engine/Components/PlayerPickupComponent.cpp) covers delayed activation, movement, detaching the pickup from a parent and the idle bobbing animation. It compiles to the retail size of 1,416 bytes. All 33 direct call targets occur in order, but just 232 of 354 instruction words match at their original positions after local branch resolution.
+- [Pickup attraction](../Code/Engine/Components/PlayerPickupComponent.cpp) checks eligibility and distance before querying a pickup. The paired-single operations and temporary handle still differ.
+- [Forced paint and thinner transitions](../Code/Engine/Components/PaintThinnerCounterComponent.cpp) adjusts the counter and sends a status-change event. The stack temporary and register allocation differ around event dispatch.
+
+- [Guardian targeting](../Code/Engine/Components/GuardianManagerComponent.cpp) tries the camera target first, then scans eligible enemies inside the seek range. Its distance reduction differs from retail.
+- [Mantle query](../Code/Engine/Components/MickeyPlayerMotionControllerComponent.cpp) tries the shape at two heights. The vector arithmetic and register allocation remain unmatched.
+
+- [Health and damage](../Code/Engine/Components/HealthComponent.cpp) includes the two damage totals. The player-only notification now matches retail. The accumulator still differs in register selection.
+
+- [Crawler control](../Code/Game/AI/BeetleworxCrawlerSpin.cpp) covers deferred spin, child collider changes and effects. The event handlers and phase transitions are separate matching ranges.
 
 Run `python drafts/check.py` for a length comparison. Full linked verification is required to promote any of these to a match.

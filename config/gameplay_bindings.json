@@ -130,12 +130,446 @@
     "CastStream": "fn_1_36C8",
     "SetActive": "fn_1_36A440"
   },
-  "MickeyPlayerMotionStop": {
+  "Factory_MoodComponent": {
+    "Allocate": "fn_804FFB1C",
+    "CreateMoodComponent": "fn_1_C8580",
+    "ConstructMoodComponent": "fn_1_9CA8C"
+  },
+  "Factory_TrackingComponent": {
+    "Allocate": "fn_804FFB1C",
+    "CreateTrackingComponent": "fn_1_C8AE8",
+    "ConstructTrackingComponent": "fn_1_A157C",
+    "CreateCursor3DComponent": "fn_1_C8B30",
+    "ConstructCursor3DComponent": "fn_1_70A98"
+  },
+  "Factory_JPSGeneralEntity": {
+    "Allocate": "fn_804FFB1C",
+    "CreateJPSGeneralEntity": "fn_1_200F4C",
+    "ConstructJPSGeneralEntity": "fn_1_1EC390"
+  },
+  "Factory_BeamComponent": {
+    "Allocate": "fn_804FFB1C",
+    "CreateBeamComponent": "fn_1_2018C4",
+    "ConstructBeamComponent": "fn_1_30ED48",
+    "CreatePatrolNodeComponent": "fn_1_20190C",
+    "ConstructPatrolNodeComponent": "fn_1_36B9B0",
+    "CreateStatusComponent": "fn_1_201954",
+    "ConstructStatusComponent": "fn_1_3C4E58"
+  },
+  "Factory_ShadowComponent": {
+    "Allocate": "fn_804FFB1C",
+    "CreateShadowComponent": "fn_1_201A7C",
+    "ConstructShadowComponent": "fn_1_3B46B8",
+    "CreateJPSLightReceiverComponent": "fn_1_201AC4",
+    "ConstructJPSLightReceiverComponent": "fn_1_34C1AC"
+  },
+  "Factory_ConversationComponent": {
+    "Allocate": "fn_804FFB1C",
+    "CreateConversationComponent": "fn_1_201B9C",
+    "ConstructConversationComponent": "fn_1_3130BC"
+  },
+  "Factory_RadialEffectComponent": {
+    "Allocate": "fn_804FFB1C",
+    "CreateRadialEffectComponent": "fn_1_201CB4",
+    "ConstructRadialEffectComponent": "fn_1_3ADEAC"
+  },
+  "Factory_R3MTEffectsComponent": {
+    "Allocate": "fn_804FFB1C",
+    "CreateR3MTEffectsComponent": "fn_1_202184",
+    "ConstructR3MTEffectsComponent": "fn_1_3AA990",
+    "CreateDecalComponent": "fn_1_2021CC",
+    "ConstructDecalComponent": "fn_1_315BA0",
+    "CreateJPSCameraComponent": "fn_1_202214",
+    "ConstructJPSCameraComponent": "fn_1_3470B4"
+  },
+  "Factory_SkyboxComponent": {
+    "Allocate": "fn_804FFB1C",
+    "CreateSkyboxComponent": "fn_1_2035D8",
+    "ConstructSkyboxComponent": "fn_1_3B9F88"
+  },
+  "Factory_ProjectileComponent": {
+    "Allocate": "fn_804FFB1C",
+    "CreateProjectileComponent": "fn_1_204A08",
+    "ConstructProjectileComponent": "fn_1_38C1FC"
+  },
+  "Factory_SplineTrackerComponent": {
+    "Allocate": "fn_804FFB1C",
+    "CreateSplineTrackerComponent": "fn_1_205498",
+    "ConstructSplineTrackerComponent": "fn_1_3C19E8"
+  },
+  "Factory_PathVolumeComponent": {
+    "Allocate": "fn_804FFB1C",
+    "CreatePathVolumeComponent": "fn_1_205A2C",
+    "ConstructPathVolumeComponent": "fn_1_36B244",
+    "CreateSeedPointComponent": "fn_1_205A74",
+    "ConstructSeedPointComponent": "fn_1_3B400C",
+    "CreateRenderProxyComponent": "fn_1_205ABC",
+    "ConstructRenderProxyComponent": "fn_1_3AEF60",
+    "CreatePressurePlateComponent": "fn_1_205B04",
+    "ConstructPressurePlateComponent": "fn_1_38A660",
+    "CreatePhysicsStimulusComponent": "fn_1_205B4C",
+    "ConstructPhysicsStimulusComponent": "fn_1_38661C",
+    "CreatePaintThinnerCounterComponent": "fn_1_205B94",
+    "ConstructPaintThinnerCounterComponent": "fn_1_361B50",
+    "CreateExplodeComponent": "fn_1_205BDC",
+    "ConstructExplodeComponent": "fn_1_319A9C",
+    "CreateUsableComponent": "fn_1_205C24",
+    "ConstructUsableComponent": "fn_1_3D42F4",
+    "CreateAIHintComponent": "fn_1_205C6C",
+    "ConstructAIHintComponent": "fn_1_2E0738",
+    "CreateArsenalComponent": "fn_1_205CB4",
+    "ConstructArsenalComponent": "fn_1_2F9348",
+    "CreateLogicTimerComponent": "fn_1_205CFC",
+    "ConstructLogicTimerComponent": "fn_1_35FFC4",
+    "CreateLogicCaseComponent": "fn_1_205D44",
+    "ConstructLogicCaseComponent": "fn_1_35B118",
+    "CreateLogicCounterComponent": "fn_1_205D8C",
+    "ConstructLogicCounterComponent": "fn_1_35D3F8",
+    "CreateLogicRelayComponent": "fn_1_205DD4",
+    "ConstructLogicRelayComponent": "fn_1_35F1CC",
+    "CreateLogicBranchListenerComponent": "fn_1_205E1C",
+    "ConstructLogicBranchListenerComponent": "fn_1_35A5B0",
+    "CreateLogicBranchComponent": "fn_1_205E64",
+    "ConstructLogicBranchComponent": "fn_1_359470",
+    "CreateLogicCompareComponent": "fn_1_205EAC",
+    "ConstructLogicCompareComponent": "fn_1_35C298",
+    "CreateLifetimeComponent": "fn_1_205EF4",
+    "ConstructLifetimeComponent": "fn_1_3582E0",
+    "CreateTemplateSpawnerComponent": "fn_1_205F3C",
+    "ConstructTemplateSpawnerComponent": "fn_1_3C9DDC"
+  },
+  "Factory_AIPathDatabaseComponent": {
+    "Allocate": "fn_804FFB1C",
+    "CreateAIPathDatabaseComponent": "fn_1_206108",
+    "ConstructAIPathDatabaseComponent": "fn_1_2E23BC"
+  },
+  "Factory_PhysicsJigsawComponent": {
+    "Allocate": "fn_804FFB1C",
+    "CreatePhysicsJigsawComponent": "fn_1_2080DC",
+    "ConstructPhysicsJigsawComponent": "fn_1_371A7C"
+  },
+  "BrushFacing": {
+    "Brush_GetFacing": "fn_1_A7F70",
+    "RetainName": "fn_1_1128",
+    "ReleaseName": "fn_1_ABC",
+    "LookupPart": "fn_1_2987E8",
+    "GetOwnerFacing": "fn_1_2970D0",
+    "GetSkeleton": "fn_1_CD0",
+    "GetJointTransform": "fn_1_2F2FCC",
+    "ExtractFacing": "fn_1_23BBDC",
+    "GetRoot": "fn_1_296A48"
+  },
+  "BrushOrigin": {
+    "RetainName": "fn_1_1128",
+    "ReleaseName": "fn_1_ABC",
+    "LookupPart": "fn_1_2987E8",
+    "GetSkeleton": "fn_1_CD0",
+    "GetJointTransform": "fn_1_2F2FCC",
+    "GetRoot": "fn_1_296A48",
+    "Brush_GetBrushOriginPos": "fn_1_A8188",
+    "ExtractOrigin": "fn_1_23BBB4",
+    "GetPosition": "fn_1_296B00"
+  },
+  "GuardianManagerHint": {
+    "GetHint": "fn_1_81C10",
+    "Hint_GetType": "fn_1_8011C",
+    "Hint_GetGuardian": "fn_1_80034",
+    "Resolve": "fn_1_1238F4",
+    "GuardianManager_IsValidHint": "fn_1_85DC0",
+    "world": "lbl_1_bss_111C0"
+  },
+  "GuardianManagerRemove": {
+    "GetHint": "fn_1_81C10",
+    "Resolve": "fn_1_1238F4",
+    "RemoveGuardian": "fn_1_864B4",
+    "GuardianManager_RemoveGuardians": "fn_1_86448",
+    "world": "lbl_1_bss_111C0"
+  },
+  "GuardianManagerVisibility": {
+    "GetHint": "fn_1_81C10",
+    "Resolve": "fn_1_1238F4",
+    "PlayGuardianAudio": "fn_1_31C4B8",
+    "SetHidden": "fn_1_297700",
+    "GuardianManager_SetGuardiansVisible": "fn_1_86A9C",
+    "world": "lbl_1_bss_111C0",
+    "guardianStrings": "lbl_1_rodata_780"
+  },
+  "GuardianManagerPending": {
+    "GetHint": "fn_1_81C10",
+    "Resolve": "fn_1_1238F4",
+    "Unleash": "fn_1_81FF0",
+    "Hint_Assign": "fn_1_80040",
+    "Dispatch": "fn_1_1F42F4",
+    "GuardianManager_ActivatePendingHint": "fn_1_86BA4",
+    "world": "lbl_1_bss_111C0",
+    "eventBase": "lbl_1_data_9510",
+    "guardianEvent": "lbl_1_data_8F98",
+    "eventManager": "lbl_1_bss_1CFC8"
+  },
+  "MickeyPlayerMotionJump": {
     "OnDoubleJumpStop": "fn_1_96DD4",
     "motionEventTable": "lbl_1_data_9510",
     "entityHandleType": "lbl_1_bss_111C0",
     "eventManager": "lbl_1_bss_1CFC8",
     "InitializeHandle": "fn_1_12397C",
-    "SendEvent": "fn_1_1F3FCC"
+    "SendEvent": "fn_1_1F3FCC",
+    "OnDoubleJumpStart": "fn_1_96C7C",
+    "GetPosition": "fn_1_296B00",
+    "zero": "lbl_1_rodata_8",
+    "motionProperties": "lbl_1_bss_A90"
+  },
+  "MotionLedge": {
+    "Motion_CanLedgeGrabFromState": "fn_1_99FA0",
+    "Motion_SetCollisionWithLedgeGrabEntity": "fn_1_99FD8",
+    "Resolve": "fn_1_1238F4",
+    "RestoreCollision": "fn_1_297F44",
+    "FilterCollision": "fn_1_297D58",
+    "world": "lbl_1_bss_111C0",
+    "ledgeFilter": "lbl_1_rodata_11338"
+  },
+  "MotionContacts": {
+    "Motion_CheckContacts": "fn_1_9B73C",
+    "GetContacts": "fn_1_23F09C"
+  },
+  "MotionMantle": {
+    "Motion_CanMantle": "fn_1_9B9FC",
+    "GetPosition": "fn_1_296B00",
+    "GetRotation": "fn_1_2970D0",
+    "TestMantle": "fn_1_9B7E4"
+  },
+  "MotionAir": {
+    "Motion_FallFromAir": "fn_1_9BBAC",
+    "Motion_EnterAir": "fn_1_9BBEC",
+    "GetBodyState": "fn_802F7DAC",
+    "BaseFallFromAir": "fn_1_30AAA8",
+    "SetMotionState": "fn_1_3061DC",
+    "NotifyOwner": "fn_1_298E74"
+  },
+  "GuardianHintPriority": {
+    "BeginHints": "fn_1_7F9B4",
+    "NextHint": "fn_1_125738",
+    "Retain": "fn_1_1128",
+    "IsValidHint": "fn_1_85DC0",
+    "Distance": "fn_1_296B6C",
+    "Release": "fn_1_ABC",
+    "MakeHandle": "fn_1_12397C",
+    "GetHighestPriorityHint": "fn_1_85934",
+    "world": "lbl_1_bss_111C0",
+    "minPriority": "lbl_1_rodata_438",
+    "zero": "lbl_1_rodata_8",
+    "hintProperties": "lbl_1_bss_934"
+  },
+  "EntityTransform": {
+    "GetNode": "fn_1_54988",
+    "GetRoot": "fn_1_296A44",
+    "SetTranslate": "fn_1_351A80",
+    "SetRotate": "fn_1_351B98",
+    "SetScale": "fn_1_3519E0",
+    "GetObserver": "fn_1_B858",
+    "Notify": "fn_1_309CE4",
+    "GetTranslate": "fn_1_351B90",
+    "GetRotate": "fn_1_351C78",
+    "GetScale": "fn_1_351A78",
+    "GetEntityRotation": "fn_1_296D94",
+    "ApplyTransform": "fn_1_296DB8",
+    "SetTransform": "fn_1_296E44",
+    "SetPose": "fn_1_296E4C",
+    "GetTransform": "fn_1_296E54",
+    "ExportTransform": "fn_1_296F08",
+    "ImportPose": "fn_1_296F68",
+    "ToExternal": "fn_1_23BBE0",
+    "FromExternal": "fn_1_23BBB0",
+    "exportReady": "lbl_1_bss_22F78",
+    "exportScratch": "lbl_1_bss_22F7C",
+    "importReady": "lbl_1_bss_22FE8",
+    "importScratch": "lbl_1_bss_22FEC"
+  },
+  "EntityCollision": {
+    "ReadFilter": "fn_1_297BE4",
+    "GetCollider": "fn_1_3B70C",
+    "WriteFilter": "fn_1_297C98",
+    "GetFilter": "fn_1_242E6C",
+    "FilterCollision": "fn_1_297D58",
+    "FilterSameIndex": "fn_1_297E54",
+    "RestoreCollision": "fn_1_297F44",
+    "nextGroup": "lbl_1_bss_1D390",
+    "defaultIgnore": "lbl_1_data_103DC",
+    "defaultIgnore2": "lbl_1_data_103E0",
+    "GetStoredFilter": "fn_1_242E28"
+  },
+  "ProjectileEvent": {
+    "MakeHandle": "fn_1_12397C",
+    "ResolveTarget": "fn_1_242D78",
+    "Dispatch": "fn_1_1F3FCC",
+    "GetOwnerAction": "fn_1_61170",
+    "TriggerAction": "fn_1_3B50B8",
+    "NotifyProjectileTarget": "fn_1_38EF60",
+    "eventDescriptor": "lbl_1_data_9510",
+    "registryHandle": "lbl_1_bss_111C0",
+    "eventManager": "lbl_1_bss_1CFC8"
+  },
+  "PlayerHealthState": {
+    "Resolve": "fn_1_1238F4",
+    "FindHealth": "fn_1_1329C",
+    "ReadState": "fn_1_324A00",
+    "WriteState": "fn_1_324A08",
+    "ExchangePlayerHealthState": "fn_1_324A78",
+    "registryInstance": "lbl_1_bss_111C0"
+  },
+  "HealthQuery": {
+    "ReadState": "fn_1_324A00",
+    "CheckHealth": "fn_1_324B78",
+    "propertyRegistry": "lbl_1_bss_28264",
+    "threshold": "lbl_1_rodata_1A648"
+  },
+  "PaintThinnerEvents": {
+    "ApplyStatusEvent": "fn_1_363904",
+    "HandleCounterEvent": "fn_1_364138",
+    "counterProperties": "lbl_1_bss_2CB00",
+    "initialValue": "lbl_1_rodata_21368",
+    "minimumValue": "lbl_1_rodata_21348"
+  },
+  "MickeyMotionReset": {
+    "NotifyTarget": "fn_1_2F32BC",
+    "SetMotionFlag": "fn_1_30A62C",
+    "FinishReset": "fn_1_307FA8",
+    "ResetMotion": "fn_1_987FC",
+    "motionGlobals": "lbl_1_bss_27B64"
+  },
+  "EntityRotation": {
+    "GetEntityRotation": "fn_1_296D94",
+    "ConvertRotation": "fn_1_23BBDC",
+    "GetRotation": "fn_1_2970D0"
+  },
+  "HealthState": {
+    "GetPlayerHealthState": "fn_1_324A10",
+    "Resolve": "fn_1_1238F4",
+    "FindHealth": "fn_1_1329C",
+    "ReadState": "fn_1_324A00",
+    "WriteState": "fn_1_324A08",
+    "ExchangePlayerHealthState": "fn_1_324A78",
+    "registryInstance": "lbl_1_bss_111C0"
+  },
+  "HealthRules": {
+    "HasOverrideOrCount": "fn_1_324B04",
+    "IsFlagTwoClear": "fn_1_324B64",
+    "ReadOverride": "fn_1_320ADC",
+    "ReadCount": "fn_1_320B8C"
+  },
+  "HealthValue": {
+    "SetHealthValue": "fn_1_324C20"
+  },
+  "EntityScale": {
+    "GetNode": "fn_1_54988",
+    "SetScale": "fn_1_3519E0",
+    "GetScale": "fn_1_351A78",
+    "zeroScale": "lbl_1_rodata_10B90",
+    "SetEntityScale": "fn_1_297690",
+    "GetEntityScale": "fn_1_2976C4"
+  },
+  "EntityVisibility": {
+    "GetSceneRoot": "fn_1_296A48",
+    "SetApplicationCulled": "fn_1_297910",
+    "IsApplicationCulled": "fn_1_297970"
+  },
+  "CollisionData": {
+    "GetFilter": "fn_1_242E6C",
+    "GetStoredFilter": "fn_1_242E28",
+    "GetConstFilter": "fn_1_242E84"
+  },
+  "HealthNotification": {
+    "AccumulateDamage": "fn_1_324C28",
+    "NotifyPlayerHealth": "fn_1_324DF4",
+    "ReadHealthRecord": "fn_1_324EF8",
+    "CheckHealth": "fn_1_324B78",
+    "GetController": "fn_1_B858",
+    "GetMotionState": "fn_1_306758",
+    "Resolve": "fn_1_1238F4",
+    "Release": "fn_1_ABC",
+    "InitUpdate": "fn_1_20D8A8",
+    "SetOperation": "fn_1_20D964",
+    "SetPlayer": "fn_1_20D9C8",
+    "SetAttribute": "fn_1_20DA2C",
+    "SetValue": "fn_1_20DBD8",
+    "SendUpdate": "fn_1_20DDE0",
+    "DestroyUpdate": "fn_1_20D900",
+    "RoundDamage": "fn_80023DF0",
+    "Intern": "fn_8046F6C0",
+    "threshold": "lbl_1_rodata_1A648",
+    "enabledDamageTypes": "lbl_1_bss_282B4",
+    "registryInstance": "lbl_1_bss_111C0",
+    "healthStrings": "lbl_1_rodata_1A814"
+  },
+  "CrawlerEvents": {
+    "CheckSpin": "fn_1_4B504",
+    "BaseCheck": "fn_1_19ED90",
+    "BaseCanRun": "fn_1_19F034",
+    "ToggleSpin": "fn_1_4B0D8",
+    "behaviorStrings": "lbl_1_rodata_780",
+    "Intern": "fn_8046F6C0",
+    "Release": "fn_1_ABC",
+    "FindRequirement": "fn_1_4A760",
+    "AddRequirement": "fn_1_4A5DC",
+    "CanSpin": "fn_1_4A490",
+    "CheckBaseState": "fn_1_4A494",
+    "HandleSpinEvent": "fn_1_4A498",
+    "CanRun": "fn_1_4A4E8",
+    "HandleCompletion": "fn_1_4A558",
+    "GatherRequirements": "fn_1_4A578"
+  },
+  "CrawlerPhases": {
+    "enterAction": "lbl_1_data_364",
+    "exitAction": "lbl_1_data_368",
+    "scaleFactor": "lbl_1_rodata_EC",
+    "PrepareOwner": "fn_1_18C7C4",
+    "BaseEnter": "fn_1_19F110",
+    "BaseExit": "fn_1_19F274",
+    "PlayAction": "fn_1_4B278",
+    "GetMotion": "fn_1_B858",
+    "SetMotionScale": "fn_1_30C7DC",
+    "FinishMotion": "fn_1_30C724",
+    "SetEffect": "fn_1_4B7F8",
+    "SetDeferred": "fn_1_4B83C",
+    "EnterSpin": "fn_1_4A8D8",
+    "ExitSpin": "fn_1_4A984"
+  },
+  "PaintReaction": {
+    "PaintId": "fn_1_59DA4",
+    "PaintIndex": "fn_1_59DAC",
+    "PaintResult": "fn_1_59DB4"
+  },
+  "ThinnerReaction": {
+    "ThinnerId": "fn_1_59F44",
+    "ThinnerIndex": "fn_1_59F4C",
+    "ThinnerResult": "fn_1_59F54"
+  },
+  "PhysicalReaction": {
+    "PhysicalId": "fn_1_5A0E4",
+    "PhysicalIndex": "fn_1_5A0EC",
+    "PhysicalResult": "fn_1_5A0F4"
+  },
+  "KnockbackReaction": {
+    "KnockbackId": "fn_1_5A284",
+    "KnockbackIndex": "fn_1_5A28C",
+    "KnockbackResult": "fn_1_5A294"
+  },
+  "SpinReaction": {
+    "SpinId": "fn_1_5A42C",
+    "SpinIndex": "fn_1_5A434",
+    "SpinResult": "fn_1_5A43C"
+  },
+  "AnvilReaction": {
+    "AnvilIndex": "fn_1_5A5B0",
+    "AnvilResult": "fn_1_5A5B8",
+    "AnvilEvent": "fn_1_5A5C0"
+  },
+  "ReactionBase": {
+    "ReactionCategory": "fn_1_5737C",
+    "ReactionFlag20": "fn_1_57384",
+    "ReactionFlag24": "fn_1_5738C",
+    "CanReact": "fn_1_57394",
+    "IsWaiting": "fn_1_573A4",
+    "TimerReady": "fn_1_573D8",
+    "zeroTime": "lbl_1_rodata_8"
   }
 }

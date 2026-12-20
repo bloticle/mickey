@@ -1,0 +1,97 @@
+# Retail behavior names
+
+Run `python -m tools.behavior_names` with the extracted USA revision 0 module. Each row links an interned string to two accessors and a dispatch table. The entry at table offset 0x30 points to the second accessor. The two accessors and the initializer reference the same storage.
+
+Offsets are hexadecimal and relative to the indicated REL section. A name identifies a behavior. Its remaining methods may still be unrecovered.
+
+| Name | Literal (.rodata) | First accessor (.text) | Dispatch table (.data) |
+| --- | ---: | ---: | ---: |
+| AlarmResponse | 1257F | 19D00C | 14014 |
+| AnvilDamageReaction | 5869 | 5A444 | 475C |
+| AttackAttraction | 125C7 | 19D774 | 13EC0 |
+| BeetleworxCannonBerserk | 4AE5 | 3EB28 | 5324 |
+| BeetleworxCannonPaintThin | 4D29 | 42C50 | 5280 |
+| BeetleworxCannonRangedAttack | 4DD7 | 44410 | 3CD0 |
+| BeetleworxCannonScare | 509B | 47AC8 | 3D88 |
+| BeetleworxCrawlerSpin | 50CD | 4844C | 51DC |
+| BeetleworxCrawlerVulnerable | 5314 | 4BEF0 | 5138 |
+| BeetleworxFodderKnockback | 5387 | 4E218 | 50B8 |
+| BeetleworxFodderVulnerable | 53C8 | 4EB24 | 503C |
+| BeetleworxMeleeThinnedAttack | 5480 | 50648 | 4F98 |
+| BeetleworxShared | 550A | 52510 | 4F34 |
+| BlotTentacleForcedRetraction | 5E0B | 65E04 | 447C |
+| BlotTentacleReachOut | 5E47 | 6659C | 4418 |
+| BlotTentacleSweep | 5EEC | 674E8 | 43B4 |
+| BunnyChildrenFat | 5567 | 52C00 | 4ED0 |
+| BunnyChildrenFleeMickey | 5580 | 5321C | 4E6C |
+| BunnyChildrenHinderMovement | 559D | 53850 | 4E08 |
+| BunnyChildrenSpatterMeld | 5657 | 55704 | 4DA4 |
+| BunnyChildrenWatchAttraction | 56A6 | 569A4 | 4D40 |
+| ChargeAttack | 126FB | 19F58C | 143A0 |
+| ChaseTarget | 128A2 | 1A2168 | 14A78 |
+| CombatCooldown | 129C7 | 1A41A8 | 142D8 |
+| CombatStateChange | 12A87 | 1A62D4 | 1433C |
+| Conversation | 13130 | 1B63B0 | 13C68 |
+| Death | 12B17 | 1A70FC | 14A10 |
+| ElectroStunned | 12B23 | 1A7AF0 | 13E5C |
+| Explode | 12B3F | 1A8114 | 14210 |
+| FindTreasure | 12B53 | 1A8984 | 13FB0 |
+| Follow | 13221 | 1B7BB4 | 13C04 |
+| GetBackOnMesh | 12B82 | 1A9128 | 13DF8 |
+| GremlinPlaceOrRemoveItem | 4A8F | 3D7E8 | 4350 |
+| InAir | 12C04 | 1AA438 | 148D8 |
+| KnockBack | 12BFA | 1AA2CC | 14940 |
+| KnockbackDamageReaction | 583E | 5A0FC | 486C |
+| MeleeAttack | 12B90 | 1A9638 | 144E0 |
+| MeleeSpatterChaseTarget | 5B7E | 5FA38 | 41A8 |
+| MeleeSpatterCombatStateChange | 5B96 | 5FEB4 | 420C |
+| NPCNoticeMickey | 5F4D | 68028 | 3C6C |
+| NPCPuddle | 5FA2 | 68B7C | 3C08 |
+| PaintDamageReaction | 57FD | 59804 | 49E0 |
+| Patrol | 12C72 | 1AB584 | 14148 |
+| Paused | 13258 | 1B84E8 | 13B3C |
+| PhysicalDamageReaction | 5827 | 59F5C | 48E8 |
+| PlayingCardSuitSetup | 58BA | 5B8F0 | 42EC |
+| RangedAttack | 12CA5 | 1ACAC0 | 14448 |
+| Repelled | 12D1C | 1AD8D8 | 146C0 |
+| RobotArmGeneral | 5983 | 5C890 | 3BA4 |
+| RunHome | 12D7B | 1AE534 | 145F8 |
+| ScriptedIdle | 1325F | 1B8768 | 13CCC |
+| ScriptedMove | 1326C | 1B8A04 | 13D30 |
+| Sleep | 12DBC | 1AEB20 | 14078 |
+| SpatterCheer | 5BB4 | 601FC | 4288 |
+| Spawn | 12E32 | 1AF418 | 141AC |
+| SpinDamageReaction | 5856 | 5A2A4 | 47F0 |
+| SplinePatrol | 12E49 | 1AF884 | 140E4 |
+| StandIdle | 12EAC | 1B0D6C | 147A0 |
+| Stomped | 4229 | 5B208 | 44E0 |
+| StuckInGeometry | 12E92 | 1B0728 | 13D94 |
+| Stunned | 12EB6 | 1B0F74 | 1465C |
+| TeamSwitch | 12EBE | 1B1324 | 13F4C |
+| Teleport | 12FB2 | 1B2894 | 14274 |
+| Test | 12FE1 | 1B2F98 | 14870 |
+| TheBlobAnvil | 5BC1 | 607F0 | 467C |
+| TheBlobDeath | 5BCE | 60D58 | 4CD8 |
+| TheBlobMeleeAttack | 5BDB | 61218 | 4B40 |
+| TheBlobPaintThin | 5BEE | 61480 | 4BCC |
+| TheBlobPhysicalHitReaction | 5BFF | 618C4 | 46E0 |
+| TheBlobThinnerBallAttack | 5C1A | 61C20 | 45B0 |
+| TheBlobVacuum | 5CC3 | 63308 | 4C30 |
+| TheBlobWatchAttraction | 5DE7 | 65A30 | 4548 |
+| ThinnerDamageReaction | 5811 | 59DBC | 4964 |
+| TronPete | 7664 | 10A784 | 386C |
+| Vend | 13279 | 1B8F0C | 13BA0 |
+| Wander | 12FE6 | 1B3158 | 14804 |
+| WatchAttraction | 13058 | 1B4674 | 14724 |
+
+## Crawler spin and damage reactions
+
+Entries below are .text offsets reached through each table. Some classes inherit common methods.
+
+- **AnvilDamageReaction** `+24 → 573D8`, `+68 → 59180`, `+6C → 5A5C0`, `+70 → 5A5B0`, `+74 → 5A5B8`
+- **BeetleworxCrawlerSpin** `+1C → 4A490`, `+20 → 19ED78`, `+24 → 4A494`, `+4C → 4A8D8`, `+50 → 4A984`, `+5C → 4A558`, `+70 → 4A4E8`
+- **KnockbackDamageReaction** `+24 → 573D8`, `+68 → 5A284`, `+6C → 58B9C`, `+70 → 5A28C`, `+74 → 5A294`
+- **PaintDamageReaction** `+24 → 573D8`, `+68 → 59DA4`, `+6C → 58B9C`, `+70 → 59DAC`, `+74 → 59DB4`
+- **PhysicalDamageReaction** `+24 → 573D8`, `+68 → 5A0E4`, `+6C → 58B9C`, `+70 → 5A0EC`, `+74 → 5A0F4`
+- **SpinDamageReaction** `+24 → 573D8`, `+68 → 5A42C`, `+6C → 58B9C`, `+70 → 5A434`, `+74 → 5A43C`
+- **ThinnerDamageReaction** `+24 → 573D8`, `+68 → 59F44`, `+6C → 58B9C`, `+70 → 59F4C`, `+74 → 59F54`

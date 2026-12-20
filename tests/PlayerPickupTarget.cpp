@@ -1,5 +1,6 @@
+#define RANGE_PlayerPickupTarget
 #include <cassert>
-#include "../Code/Engine/Components/PlayerPickupTarget.cpp"
+#include "../Code/Engine/Components/PlayerPickupComponent.cpp"
 
 struct Entity { unsigned id; };
 struct World { Entity entities[3]; };

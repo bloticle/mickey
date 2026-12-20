@@ -17,7 +17,7 @@ def names():
     return re.findall(r'^\| (\d+) \| (\w+) \|', REPORT.read_text(encoding='utf-8'), re.M)
 
 
-def sections(data):
+def sections(data, reference_section=1):
     module, _, _, count, table = struct.unpack_from('>5I', data)
     def body(i):
         pos, length = struct.unpack_from('>2I', data, table + 8*i)
@@ -38,7 +38,7 @@ def sections(data):
                 source, at = slot, 0
                 continue
             at += step
-            if source == 1 and kind not in (0, 201):
+            if source == reference_section and kind not in (0, 201):
                 refs[at & ~3] = (target, slot, kind, addend, at % 4)
     return module, text, pool, refs
 

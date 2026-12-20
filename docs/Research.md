@@ -21,3 +21,18 @@ The module includes recovered global destructor handling, exception registration
 The host tests use g++ on PATH. They check behavior with local fixtures. The full link remains the byte comparison.
 
 The original source spelling, class identities, argument types and translation unit boundaries remain provisional. Matching code generation does not uniquely identify them. EM2 is not used to establish any verified byte counts.
+
+## Comparing REL objects
+
+Run `python -m tools.rel_diff build/BrushOrigin.o 0xA8188 0xA83A8` after building. Supply a complete object text range in REL section offsets with an exclusive end. The comparison resolves local PowerPC REL24 calls and checks import sites, relocation types, targets and addends. Unknown symbols fail the comparison. Use `python tests/rel_diff.py` to test deliberate code, branch and import mutations. A passing object comparison still requires the complete link and retail verification.
+
+## Middleware references
+
+Gamebryo 2.6 and Havok 2012.2 are comparison sources. Neither version is established as the exact revision used by the game.
+
+- Gamebryo's `NiTransform` has rotation, translation and scale in the order used by the [brush attachment queries](../Code/Game/SceneApp/BrushAttachment.h). The node reference count and virtual deletion path also agree with the `NiRefObject` pattern. The Wii offsets and interrupt calls come from the REL.
+- Havok's `hkpCollidable` stores a signed displacement back to its owner. The [ledge contact test](../Code/Engine/Components/MickeyPlayerMotionControllerComponent.cpp) reads a signed byte at +0x10, adds it to the contact body address and checks a type byte at +0x18. The meaning of type 2 is still provisional.
+
+## Behavior name recovery
+
+The [behavior index](BehaviorNames.md) is derived from the original REL. Each entry in `config/type_names.json` records the .text start, .rodata pool base, signed string displacement and .bss storage offset, in decimal. The shared [name implementation](../Code/Engine/RegisteredTypeName.cpp) covers two 68-byte copy functions, an 84-byte initializer and a 76-byte shutdown function. These 296 bytes per type exclude the literal itself and the underlying virtual table. The build still carries those as retail data.
