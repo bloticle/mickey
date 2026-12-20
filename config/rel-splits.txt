@@ -10351,3 +10351,93 @@ Code/Engine/Components/CreateSplineFollower.cpp:
 
 Code/Engine/Components/CreateSplineFollowerWithContext.cpp:
     .text start:0x003BB320 end:0x003BB430
+
+Code/Engine/Components/ComponentBaseInit.cpp:
+    .text start:0x000C84B4 end:0x000C8580
+
+Code/Engine/Components/ComponentBaseContext.cpp:
+    .text start:0x00069C84 end:0x00069D50
+
+Code/Engine/Components/ComponentListenerInit.cpp:
+    .text start:0x00069C74 end:0x00069C84
+
+Code/Engine/Components/InitializeHandle.cpp:
+    .text start:0x0001A54C end:0x0001A558
+
+Code/Engine/Components/HealthChannels.cpp:
+    .text start:0x00204C44 end:0x00204C88
+
+Code/Engine/Components/AudioLinkInit.cpp:
+    .text start:0x000418CC end:0x000418E0
+
+Code/Engine/ReferenceInit_6900.cpp:
+    .text start:0x00006900 end:0x00006964
+
+Code/Engine/ReferenceInit_1EBEC.cpp:
+    .text start:0x0001EBEC end:0x0001EC50
+
+Code/Engine/ReferenceInit_1EC50.cpp:
+    .text start:0x0001EC50 end:0x0001ECB4
+
+Code/Engine/ReferenceInit_26924.cpp:
+    .text start:0x00026924 end:0x00026988
+
+Code/Engine/ReferenceInit_2783C.cpp:
+    .text start:0x0002783C end:0x000278A0
+
+Code/Engine/ReferenceInit_27DE4.cpp:
+    .text start:0x00027DE4 end:0x00027E48
+
+Code/Engine/ReferenceInit_2AC10.cpp:
+    .text start:0x0002AC10 end:0x0002AC74
+
+Code/Engine/ReferenceInit_2ED88.cpp:
+    .text start:0x0002ED88 end:0x0002EDEC
+
+Code/Engine/ReferenceInit_790E0.cpp:
+    .text start:0x000790E0 end:0x00079144
+
+Code/Engine/ReferenceInit_14E4A4.cpp:
+    .text start:0x0014E4A4 end:0x0014E508
+
+Code/Engine/ReferenceInit_150FD8.cpp:
+    .text start:0x00150FD8 end:0x0015103C
+
+Code/Engine/ReferenceInit_2033B4.cpp:
+    .text start:0x002033B4 end:0x00203418
+
+Code/Engine/ReferenceInit_203418.cpp:
+    .text start:0x00203418 end:0x0020347C
+
+Code/Engine/ReferenceInit_20347C.cpp:
+    .text start:0x0020347C end:0x002034E0
+
+Code/Engine/ReferenceInit_203A6C.cpp:
+    .text start:0x00203A6C end:0x00203AD0
+
+Code/Engine/ReferenceInit_204754.cpp:
+    .text start:0x00204754 end:0x002047B8
+
+Code/Engine/ReferenceInit_2052CC.cpp:
+    .text start:0x002052CC end:0x00205330
+
+Code/Engine/ReferenceInit_206364.cpp:
+    .text start:0x00206364 end:0x002063C8
+
+Code/Engine/ReferenceInit_207870.cpp:
+    .text start:0x00207870 end:0x002078D4
+
+Code/Engine/ReferenceInit_207D2C.cpp:
+    .text start:0x00207D2C end:0x00207D90
+
+Code/Engine/ReferenceInit_254F28.cpp:
+    .text start:0x00254F28 end:0x00254F8C
+
+Code/Engine/ReferenceInit_2F5468.cpp:
+    .text start:0x002F5468 end:0x002F54CC
+
+Code/Engine/ReferenceInit_369934.cpp:
+    .text start:0x00369934 end:0x00369998
+
+Code/Engine/ReferenceInit_371C00.cpp:
+    .text start:0x00371C00 end:0x00371C64

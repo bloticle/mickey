@@ -45,6 +45,8 @@ CREATE TABLE property_method(offset INTEGER PRIMARY KEY, method TEXT UNIQUE, add
 CREATE TABLE value_descriptor(getter INTEGER PRIMARY KEY, storage INTEGER UNIQUE,
                               value_table INTEGER UNIQUE, factory INTEGER, descriptor_table INTEGER,
                               component TEXT, property_name TEXT, registration INTEGER, literal INTEGER, specialization TEXT);
+CREATE TABLE component_field(component TEXT, offset INTEGER, value_table INTEGER UNIQUE,
+                             factory INTEGER, context_factory INTEGER, PRIMARY KEY(component, offset));
 CREATE TABLE property_constructor(value_table INTEGER PRIMARY KEY, constructor INTEGER UNIQUE,
                                   initializer INTEGER, explicit_default REAL);
 CREATE TABLE property_storage(storage_table INTEGER PRIMARY KEY, specialization TEXT,
@@ -460,6 +462,52 @@ def index_property_constructors(db):
                    (table, address, initializer, default))
 
 
+def index_component_fields(db):
+    """Require both creation paths to place each concrete property at the same offset."""
+    module, code, refs, symbols = reference()
+    source = 'Code/Engine/Components/ComponentInitialization.cpp'
+    fields = defaultdict(dict)
+    for unit, role, label in db.execute("""SELECT b.unit, b.name, b.label FROM binding b
+                                         JOIN symbol s ON b.label=s.label WHERE s.source=?
+                                         AND b.name IN ('CreateComponent','CreateWithContext')""", (source,)):
+        address = symbols[label][2]
+        table, = db.execute("SELECT label FROM binding WHERE unit=? AND name='componentDispatch'",
+                            (unit,)).fetchone()
+        base = symbols[table][2]
+        component, = db.execute('SELECT DISTINCT name FROM component WHERE name_slot=?',
+                                (base + 0x1EC,)).fetchone()
+        calls = db.execute("""SELECT c.site, p.value_table, v.component FROM call c
+                              JOIN property_constructor p ON p.constructor=c.target
+                              JOIN value_descriptor v USING (value_table)
+                              WHERE c.caller=? ORDER BY c.site""", (address,)).fetchall()
+        if not calls or not any(refs.get(i) == (module, 7, 6, base, 2)
+                                for i in range(address, calls[0][0], 4)):
+            raise ValueError(f'Missing property initialization or dispatch table in {unit}')
+        for site, value_table, owner in calls:
+            # These factories hold the allocation in r30. Find the addi that
+            # supplies the member address in r3 since the previous call.
+            for pc in range(site - 4, address, -4):
+                word = unpack_from('>I', code, pc)[0]
+                if word >> 16 == 0x387E:
+                    offset = word & 0xFFFF
+                    break
+                if word >> 26 == 18:
+                    raise ValueError(f'No member address before call at {site:X}')
+            else:
+                raise ValueError(f'No property offset for {unit}')
+            key = component, offset
+            if component != owner or role in fields[key]:
+                raise ValueError(f'Conflicting property at {component}+{offset:X}')
+            fields[key][role] = value_table, address
+    for (component, offset), pair in fields.items():
+        table, factory = pair['CreateComponent']
+        other, context = pair['CreateWithContext']
+        if table != other:
+            raise ValueError(f'Property mismatch at {component}+{offset:X}')
+        db.execute('INSERT INTO component_field VALUES (?,?,?,?,?)',
+                   (component, offset, table, factory, context))
+
+
 def index_property_methods(db):
     from tools.gameplay_bindings import gameplay_bindings
     header = Path('Code/Engine/Components/ComponentProperties.h').read_text()
@@ -585,6 +633,7 @@ def build(with_references):
         for target in targets or [None]:
             db.execute('INSERT INTO component VALUES (?,?,?,?,?,?,?,?)',
                        (name, slot, getter, reader, storage, target, *evidence))
+    index_component_fields(db)
     unknown = db.execute('SELECT label FROM binding EXCEPT SELECT label FROM symbol').fetchall()
     if unknown:
         raise ValueError(f'Unknown linker labels {unknown}')
@@ -592,7 +641,7 @@ def build(with_references):
     if invalid:
         raise ValueError(f'Unrecognized dispatch targets {invalid}')
     db.commit()
-    for table in ('symbol', 'call', 'relocation', 'component', 'dispatch', 'metadata', 'reader', 'writer', 'property_method', 'value_descriptor', 'property_storage', 'property_constructor', 'value_method', 'descriptor_method', 'property_override', 'prototype_file', 'wiiu_method', 'conflicts'):
+    for table in ('symbol', 'call', 'relocation', 'component', 'dispatch', 'metadata', 'reader', 'writer', 'property_method', 'value_descriptor', 'property_storage', 'property_constructor', 'component_field', 'value_method', 'descriptor_method', 'property_override', 'prototype_file', 'wiiu_method', 'conflicts'):
         print(table, db.execute(f'SELECT count(*) FROM {table}').fetchone()[0])
     with sqlite3.connect(DATABASE) as output:
         db.backup(output)

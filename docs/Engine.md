@@ -25,6 +25,7 @@ python -m tools.engine_index --query "SELECT method,signature FROM wiiu_method W
 | component, dispatch | [Component evidence](ComponentLookup.md) and function pointers from the associated tables through offset 0x30C. These are observed byte offsets from the primary table address. Secondary headers occupy space within this range. |
 | metadata, component_methods | The three metadata methods for each dispatch table, with source paths. Storage offsets are relative to .bss. A count with a base method is the increment added to the base count. |
 | property_method, reader, writer, property_override | Base methods for property queries, typed reads and typed writes. The component_methods view only attaches these names when the target also matches the indexed slot. |
+| component_field | Property offsets independently observed in the registration and context creation paths. |
 | property_constructor | Concrete value constructors, their intermediate initializers and any explicit default assignment. |
 | property_storage | Constructors, destructors and observed base constructor calls for unregistered value tables. |
 | value_descriptor, value_method, descriptor_method | Property registrations and dispatch targets for each value and descriptor. Method offsets are relative to their respective tables. |
@@ -169,6 +170,20 @@ ORDER BY m.offset
 | SplineFollower | 0xD0 | 0x2054E0 | 0x3BB320 |
 
 The callback addresses are REL .text offsets. Field names outside the registered properties remain provisional. PlayerPickup constructs its attraction flag, radius, speed and bobbing flag before clearing the timers and target handle. SplineFollower sets up its initial speed, hold time, orientation, rotation limit, look-at entity and easing flag.
+
+The [shared base initializer](../Code/Engine/Components/ComponentHeader.cpp) temporarily installs the reference-counted object table, clears the object reference count and increments the global object count with interrupts disabled. It then initializes the secondary interface, installs the component dispatch pointers, clears the property array and owner, sets bits 3 through 7 of the flags byte to 0x20 and retains the category name. Both paths leave the low three flag bits intact. Neither reads the additional context argument.
+
+The index checks the dispatch table against the component name slot and follows calls into property constructors. It records a field only when both creation paths agree on its offset and its value table. The offset points to the property wrapper, including its dispatch pointer.
+
+```sql
+SELECT f.component, printf('%X', f.offset) AS field_offset,
+       v.property_name, v.specialization, c.explicit_default
+FROM component_field f JOIN value_descriptor v USING (value_table)
+JOIN property_constructor c USING (value_table)
+WHERE f.component = 'PlayerPickupComponent' ORDER BY f.offset
+```
+
+[ReferenceCount.cpp](../Code/Engine/ReferenceCount.cpp) implements 24 matching reference initializers. Each stores the incoming pointer and retains a non-null target by incrementing the word at offset 4 under interrupt protection. These routines assume fresh storage. They do not release an old pointer. The pointed-to classes remain uncertain.
 
 ### Value construction and cleanup
 

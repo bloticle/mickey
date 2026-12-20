@@ -490,5 +490,39 @@
     "CreateAudioControllerWithContext",
     "CreateSplineFollower",
     "CreateSplineFollowerWithContext"
+  ],
+  "Code/Engine/Components/ComponentHeader.cpp": [
+    "ComponentBaseInit",
+    "ComponentBaseContext",
+    "ComponentListenerInit",
+    "InitializeHandle",
+    "HealthChannels",
+    "AudioLinkInit"
+  ],
+  "Code/Engine/ReferenceCount.cpp": [
+    "ReferenceInit_6900",
+    "ReferenceInit_1EBEC",
+    "ReferenceInit_1EC50",
+    "ReferenceInit_26924",
+    "ReferenceInit_2783C",
+    "ReferenceInit_27DE4",
+    "ReferenceInit_2AC10",
+    "ReferenceInit_2ED88",
+    "ReferenceInit_790E0",
+    "ReferenceInit_14E4A4",
+    "ReferenceInit_150FD8",
+    "ReferenceInit_2033B4",
+    "ReferenceInit_203418",
+    "ReferenceInit_20347C",
+    "ReferenceInit_203A6C",
+    "ReferenceInit_204754",
+    "ReferenceInit_2052CC",
+    "ReferenceInit_206364",
+    "ReferenceInit_207870",
+    "ReferenceInit_207D2C",
+    "ReferenceInit_254F28",
+    "ReferenceInit_2F5468",
+    "ReferenceInit_369934",
+    "ReferenceInit_371C00"
   ]
 }

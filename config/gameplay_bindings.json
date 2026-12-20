@@ -2398,5 +2398,107 @@
     "baseType": "lbl_1_bss_31848",
     "componentDispatch": "lbl_1_data_382B8",
     "zero": "lbl_1_rodata_24908"
+  },
+  "ComponentBaseInit": {
+    "InitBase": "fn_1_C84B4",
+    "objectDispatch": "lbl_1_data_9768",
+    "baseDispatch": "lbl_1_data_E520",
+    "liveObjects": "lbl_807671A8",
+    "InitSecondary": "fn_804288B8",
+    "RetainName": "fn_1_1128"
+  },
+  "ComponentBaseContext": {
+    "InitWithContext": "fn_1_69C84",
+    "objectDispatch": "lbl_1_data_9768",
+    "baseDispatch": "lbl_1_data_E520",
+    "liveObjects": "lbl_807671A8",
+    "InitSecondary": "fn_804288B8",
+    "RetainName": "fn_1_1128"
+  },
+  "ComponentListenerInit": {
+    "InitListener": "fn_1_69C74",
+    "listenerDispatch": "lbl_1_data_16894"
+  },
+  "InitializeHandle": {
+    "InitHandle": "fn_1_1A54C"
+  },
+  "HealthChannels": {
+    "InitChannels": "fn_1_204C44",
+    "zero": "lbl_1_rodata_10B90"
+  },
+  "AudioLinkInit": {
+    "InitAudioLink": "fn_1_418CC"
+  },
+  "ReferenceInit_6900": {
+    "InitLink": "fn_1_6900"
+  },
+  "ReferenceInit_1EBEC": {
+    "InitLink": "fn_1_1EBEC"
+  },
+  "ReferenceInit_1EC50": {
+    "InitLink": "fn_1_1EC50"
+  },
+  "ReferenceInit_26924": {
+    "InitLink": "fn_1_26924"
+  },
+  "ReferenceInit_2783C": {
+    "InitLink": "fn_1_2783C"
+  },
+  "ReferenceInit_27DE4": {
+    "InitLink": "fn_1_27DE4"
+  },
+  "ReferenceInit_2AC10": {
+    "InitLink": "fn_1_2AC10"
+  },
+  "ReferenceInit_2ED88": {
+    "InitLink": "fn_1_2ED88"
+  },
+  "ReferenceInit_790E0": {
+    "InitLink": "fn_1_790E0"
+  },
+  "ReferenceInit_14E4A4": {
+    "InitLink": "fn_1_14E4A4"
+  },
+  "ReferenceInit_150FD8": {
+    "InitLink": "fn_1_150FD8"
+  },
+  "ReferenceInit_2033B4": {
+    "InitLink": "fn_1_2033B4"
+  },
+  "ReferenceInit_203418": {
+    "InitLink": "fn_1_203418"
+  },
+  "ReferenceInit_20347C": {
+    "InitLink": "fn_1_20347C"
+  },
+  "ReferenceInit_203A6C": {
+    "InitLink": "fn_1_203A6C"
+  },
+  "ReferenceInit_204754": {
+    "InitLink": "fn_1_204754"
+  },
+  "ReferenceInit_2052CC": {
+    "InitLink": "fn_1_2052CC"
+  },
+  "ReferenceInit_206364": {
+    "InitLink": "fn_1_206364"
+  },
+  "ReferenceInit_207870": {
+    "InitLink": "fn_1_207870"
+  },
+  "ReferenceInit_207D2C": {
+    "InitLink": "fn_1_207D2C"
+  },
+  "ReferenceInit_254F28": {
+    "InitLink": "fn_1_254F28"
+  },
+  "ReferenceInit_2F5468": {
+    "InitLink": "fn_1_2F5468"
+  },
+  "ReferenceInit_369934": {
+    "InitLink": "fn_1_369934"
+  },
+  "ReferenceInit_371C00": {
+    "InitLink": "fn_1_371C00"
   }
 }

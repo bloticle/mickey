@@ -1,14 +1,10 @@
 #include "Components/PropertyStorage.h"
+#include "Components/ComponentHeader.h"
+#include "ReferenceCount.h"
 #include "NiSystem/NiMemObject.h"
 
 // The registration factory returns the secondary interface. The other
 // creation path passes a context to the base and returns the full object.
-struct ComponentHeader {
-    const char* dispatch;
-    unsigned unknown04;
-    const char* secondary;
-    char unknown0C[0x20];
-};
 // The third interface name is provisional. Its dispatch starts at +0x318.
 struct ListenerHeader : ComponentHeader {
     const char* listener;
@@ -25,11 +21,6 @@ extern Name componentType;
 extern char baseType[];
 extern const char componentDispatch[];
 extern const float zero, one, negativeOne;
-ComponentHeader* InitBase(ComponentHeader*, Name*, void*, unsigned);
-ComponentHeader* InitWithContext(ComponentHeader*, Name*, void*, unsigned, void*);
-const char** InitListener(const char**);
-void InitHandle(unsigned*);
-
 inline void Install(ComponentHeader* self) {
     self->dispatch = componentDispatch;
     self->secondary = componentDispatch + 0x10;
@@ -48,7 +39,8 @@ struct PlayerPickupStorage : ComponentHeader {
     Flag autoAttracts;
     Number radius, speed;
     Flag shouldBob;
-    unsigned link, unknown50, unknown54;
+    ReferenceSlot link;
+    unsigned unknown50, unknown54;
     float elapsed, delay;
     bool pending, attracting;
     float wait, phase, baseline;
@@ -58,7 +50,7 @@ Flag* Construct_PlayerPickupComponent_AutoAttracts(Flag*);
 Number* Construct_PlayerPickupComponent_AutoAttractRadius(Number*);
 Number* Construct_PlayerPickupComponent_AutoAttractSpeed(Number*);
 Flag* Construct_PlayerPickupComponent_ShouldBob(Flag*);
-void InitLink(unsigned*, unsigned);
+ReferenceSlot* InitLink(ReferenceSlot*, ReferenceTarget*);
 
 inline void Initialize(Component* self) {
     Install(self);
@@ -92,7 +84,6 @@ struct HealthStorage : ListenerHeader {
 };
 Integer* Construct_HealthComponent_Health(Integer*);
 Flag* Construct_HealthComponent_InfiniteHealth(Flag*);
-void InitChannels(float*);
 
 inline void Initialize(Component* self) {
     InstallListener(self);
@@ -188,17 +179,16 @@ struct AudioControllerStorage : ListenerHeader {
     float timer;
     Flag effectEnabled;
     char unknown40[16];
-    unsigned link[2];
+    PropertyArray<void*> link;
 };
 Flag* Construct_AudioControllerComponent_Effect_Enabled(Flag*);
-void InitAudioLink(unsigned*, unsigned);
 
 inline void Initialize(Component* self) {
     InstallListener(self);
     self->unknown30 = false;
     self->timer = zero;
     Construct_AudioControllerComponent_Effect_Enabled(&self->effectEnabled);
-    InitAudioLink(self->link, 0);
+    InitAudioLink(&self->link, 0);
 }
 
 #elif defined(RANGE_CreateSplineFollower) || defined(RANGE_CreateSplineFollowerWithContext)

@@ -18,3 +18,12 @@ inline unsigned DecrementReference(unsigned& refs) {
     OSRestoreInterrupts(enabled);
     return remaining;
 }
+
+// Only the first two words are needed when retaining an object.
+struct ReferenceTarget {
+    const void* dispatch;
+    unsigned references;
+};
+struct ReferenceSlot {
+    ReferenceTarget* target;
+};
