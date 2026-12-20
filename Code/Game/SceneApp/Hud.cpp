@@ -1,3 +1,4 @@
+#include "Movie.h"
 #include "Scripting/ScriptArgs.h"
 
 struct Hud;
@@ -106,12 +107,9 @@ int HideReticleOnly(ScriptState* state) {
     ReleaseArgs(&args, -1);
     return 0;
 }
-struct UI;
 struct CursorData { int type, x, y; };
-extern UI* ui;
 int Compare(const char*, const char*);
 void SetVariable(UI*, const char*, const CursorData&, int);
-void CallMovie(UI*, const char*, const char*, const char*);
 void CallBool(UI*, const char*, const char*, bool);
 void CallInt(UI*, const char*, const char*, int);
 

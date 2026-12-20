@@ -5,13 +5,13 @@ typedef int (*ScriptFunction)(ScriptState*);
 extern "C" {
 struct Registry { ScriptState* state; };
 extern Registry* scripts;
-Registry* AllocateRegistry(unsigned);
+void* AllocateStorage(unsigned);
 void InitRegistry(Registry*);
 void RegisterFunction(Registry*, const char*, ScriptFunction);
 
 inline Registry* GetRegistry() {
     if (!scripts) {
-        Registry* registry = AllocateRegistry(sizeof(Registry));
+        Registry* registry = static_cast<Registry*>(AllocateStorage(sizeof(Registry)));
         if (registry)
             registry->state = 0;
         scripts = registry;

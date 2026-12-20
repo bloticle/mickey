@@ -84,7 +84,7 @@ def module(split):
             elif key in registrations:
                 source=source_for(source)
                 aliases=['-i','Code/Engine/Scripting','-sdata','0','-sdata2','0','-D'+key,
-                         '-Dscripts=lbl_1_bss_22A80','-DAllocateRegistry=fn_8000B7FC',
+                         '-Dscripts=lbl_1_bss_22A80','-DAllocateStorage=fn_8000B7FC',
                          '-DInitRegistry=fn_1_2779CC','-DRegisterFunction=fn_1_277D7C']
                 aliases+=[f'-D{k}={v}' for k,v in registrations[key].items()]
             elif key in property_bindings:
@@ -217,6 +217,8 @@ def module(split):
                 aliases+=['-inline','on']
             if source.endswith('/PropertyAccess.cpp') or key in ('TestListener','PlayerAbilityLookup','PlayerEnableGroups','PropertyValue','PropertyReferences','PropertyInfo','PropertyCounts','ApplyDefaults'):
                 aliases+=['-use_lmw_stmw','on']
+            if key=='StartTimer':
+                aliases+=['-opt','noprop']
             if key=='EntityCollision':
                 aliases+=['-i','Code/Engine/Entities']
             if source in pooled:

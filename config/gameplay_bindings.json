@@ -640,7 +640,7 @@
     "MMC_SetLedgeGrabEnabled": "fn_1_9C5E4",
     "MMC_SetWallPushingEnabled": "fn_1_9C754",
     "scripts": "lbl_1_bss_22A80",
-    "AllocateRegistry": "fn_8000B7FC",
+    "AllocateStorage": "fn_8000B7FC",
     "InitRegistry": "fn_1_2779CC",
     "RegisterFunction": "fn_1_277D7C",
     "RegisterMotionScripts": "fn_1_9C8A4"
@@ -3580,5 +3580,371 @@
     "Script_TimerSetMaxRandomInterval": "fn_1_361744",
     "expectedArgs": "lbl_1_data_24070",
     "timerProperties": "lbl_1_bss_2CAA8"
+  },
+  "SetBias": {
+    "SetBias": "fn_1_1CB8"
+  },
+  "GetBias": {
+    "GetBias": "fn_1_1CC0"
+  },
+  "Script_SetCombatIntensityBias": {
+    "Script_SetCombatIntensityBias": "fn_1_25AC",
+    "expectedArgs": "lbl_1_data_10",
+    "combat": "lbl_1_bss_64",
+    "$engine": "Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopFloat",
+    "SetBias": "fn_1_1CB8"
+  },
+  "Script_GetCombatIntensityBias": {
+    "Script_GetCombatIntensityBias": "fn_1_26B4",
+    "expectedArgs": "lbl_1_data_14",
+    "combat": "lbl_1_bss_64",
+    "$engine": "Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PushFloat",
+    "GetBias": "fn_1_1CC0"
+  },
+  "Script_GetScrapperPercent": {
+    "Script_GetScrapperPercent": "fn_1_15AB4",
+    "expectedArgs": "lbl_1_data_124",
+    "playstyle": "lbl_1_bss_7C",
+    "$engine": "Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopHandle PushFloat",
+    "GetScrapperPercent": "fn_1_159FC"
+  },
+  "Script_GetHeroPercent": {
+    "Script_GetHeroPercent": "fn_1_15BC8",
+    "expectedArgs": "lbl_1_data_128",
+    "playstyle": "lbl_1_bss_7C",
+    "$engine": "Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopHandle PushFloat",
+    "GetHeroPercent": "fn_1_15974"
+  },
+  "Script_EnableGuardianSystem": {
+    "Script_EnableGuardianSystem": "fn_1_15CDC",
+    "playstyle": "lbl_1_bss_7C",
+    "$engine": "Count ReleaseArgs PopHandle",
+    "SetGuardianEnabled": "fn_1_16C78"
+  },
+  "Script_DisableGuardianSystem": {
+    "Script_DisableGuardianSystem": "fn_1_15D48",
+    "playstyle": "lbl_1_bss_7C",
+    "$engine": "Count ReleaseArgs PopHandle",
+    "SetGuardianEnabled": "fn_1_16C78"
+  },
+  "Script_SetGuardianSystemVisible": {
+    "Script_SetGuardianSystemVisible": "fn_1_15DB4",
+    "expectedArgs": "lbl_1_data_134",
+    "playstyle": "lbl_1_bss_7C",
+    "$engine": "Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopHandle PopBool",
+    "SetGuardianVisible": "fn_1_16CDC"
+  },
+  "Script_PotentiallyUnhideGuardian": {
+    "Script_PotentiallyUnhideGuardian": "fn_1_15ED0",
+    "expectedArgs": "lbl_1_data_138",
+    "playstyle": "lbl_1_bss_7C",
+    "$engine": "Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopEntityPointer",
+    "SetHidden": "fn_1_297700"
+  },
+  "SetGuardianEnabled": {
+    "SetGuardianEnabled": "fn_1_16C78",
+    "RefreshGuardians": "fn_1_168D4",
+    "RefreshVisibility": "fn_1_16D00"
+  },
+  "SetGuardianVisible": {
+    "SetGuardianVisible": "fn_1_16CDC",
+    "RefreshVisibility": "fn_1_16D00"
+  },
+  "AdjustPoints": {
+    "AdjustPoints": "fn_1_18BF4",
+    "playstyle": "lbl_1_bss_7C"
+  },
+  "AddScrapperPoints": {
+    "AddScrapperPoints": "fn_1_18C18",
+    "AdjustPoints": "fn_1_18BF4"
+  },
+  "AddHeroPoints": {
+    "AddHeroPoints": "fn_1_18C20",
+    "AdjustPoints": "fn_1_18BF4"
+  },
+  "Script_GetPlaythrough": {
+    "Script_GetPlaythrough": "fn_1_1C700",
+    "expectedArgs": "lbl_1_data_13C",
+    "$engine": "Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PushInt",
+    "GetScores": "fn_1_18088"
+  },
+  "Script_SetPlaythrough": {
+    "Script_SetPlaythrough": "fn_1_1C800",
+    "expectedArgs": "lbl_1_data_140",
+    "$engine": "Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopInt",
+    "GetScores": "fn_1_18088"
+  },
+  "Script_AddScrapperPoints": {
+    "Script_AddScrapperPoints": "fn_1_1C904",
+    "expectedArgs": "lbl_1_data_144",
+    "$engine": "Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopHandle PopFloat",
+    "GetScores": "fn_1_18088",
+    "AddScrapperPoints": "fn_1_18C18"
+  },
+  "Script_AddHeroPoints": {
+    "Script_AddHeroPoints": "fn_1_1CA1C",
+    "expectedArgs": "lbl_1_data_148",
+    "$engine": "Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopHandle PopFloat",
+    "GetScores": "fn_1_18088",
+    "AddHeroPoints": "fn_1_18C20"
+  },
+  "Script_StartTrackingLevelScore": {
+    "Script_StartTrackingLevelScore": "fn_1_1CB34",
+    "expectedArgs": "lbl_1_data_14C",
+    "eventTable": "lbl_1_data_89A0",
+    "eventManager": "lbl_1_bss_1CFC8",
+    "$engine": "Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopHandle",
+    "SendEvent": "fn_1_1F3FCC"
+  },
+  "Script_EndTrackingLevelScore": {
+    "Script_EndTrackingLevelScore": "fn_1_1CC68",
+    "expectedArgs": "lbl_1_data_150",
+    "eventTable": "lbl_1_data_8988",
+    "eventManager": "lbl_1_bss_1CFC8",
+    "$engine": "Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopHandle",
+    "SendEvent": "fn_1_1F3FCC"
+  },
+  "Script_StartTrackingCurrentLevelForScoring": {
+    "Script_StartTrackingCurrentLevelForScoring": "fn_1_1CFA4",
+    "expectedArgs": "lbl_1_data_158",
+    "$engine": "ReleaseName Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopName emptyName",
+    "GetScores": "fn_1_18088",
+    "StartTracking": "fn_1_1B7CC"
+  },
+  "Script_EndTrackingCurrentLevelForScoring": {
+    "Script_EndTrackingCurrentLevelForScoring": "fn_1_1D0BC",
+    "expectedArgs": "lbl_1_data_15C",
+    "$engine": "ReleaseName Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopName emptyName",
+    "GetScores": "fn_1_18088",
+    "EndTracking": "fn_1_1BD08"
+  },
+  "Script_StartTrackingCurrentLevelForScoringSD": {
+    "Script_StartTrackingCurrentLevelForScoringSD": "fn_1_1D1D4",
+    "expectedArgs": "lbl_1_data_160",
+    "$engine": "ReleaseName Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopHandle PopName emptyName",
+    "GetScores": "fn_1_18088",
+    "StartTracking": "fn_1_1B7CC"
+  },
+  "Script_EndTrackingCurrentLevelForScoringSD": {
+    "Script_EndTrackingCurrentLevelForScoringSD": "fn_1_1D300",
+    "expectedArgs": "lbl_1_data_164",
+    "$engine": "ReleaseName Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopHandle PopName emptyName",
+    "GetScores": "fn_1_18088",
+    "EndTracking": "fn_1_1BD08"
+  },
+  "Script_GiveCollectible": {
+    "Script_GiveCollectible": "fn_1_111AE4",
+    "expectedArgs": "lbl_1_data_85C",
+    "collection": "lbl_1_bss_11A8",
+    "$engine": "ReleaseName Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopName emptyName",
+    "GiveCollectible": "fn_1_111118"
+  },
+  "Script_HasCollectible": {
+    "Script_HasCollectible": "fn_1_111C10",
+    "expectedArgs": "lbl_1_data_860",
+    "collection": "lbl_1_bss_11A8",
+    "$engine": "ReleaseName Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopName PushBool emptyName",
+    "HasCollectible": "fn_1_110FE0"
+  },
+  "Script_IncrementCollectibleCount": {
+    "Script_IncrementCollectibleCount": "fn_1_111D3C",
+    "expectedArgs": "lbl_1_data_864",
+    "collection": "lbl_1_bss_11A8",
+    "$engine": "ReleaseName Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopName emptyName",
+    "IncrementCollectible": "fn_1_112594"
+  },
+  "Script_GivePlayerAllCollectibles": {
+    "Script_GivePlayerAllCollectibles": "fn_1_111E5C",
+    "expectedArgs": "lbl_1_data_868",
+    "collection": "lbl_1_bss_11A8",
+    "$engine": "Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopHandle",
+    "GiveAll": "fn_1_11137C"
+  },
+  "Script_PlayerHasUnlockedExtra": {
+    "Script_PlayerHasUnlockedExtra": "fn_1_113210",
+    "expectedArgs": "lbl_1_data_870",
+    "extras": "lbl_1_bss_11AC",
+    "$engine": "ReleaseName Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopName PushBool emptyName",
+    "HasExtra": "fn_1_112840"
+  },
+  "Script_Script_UnlockAllExtras": {
+    "Script_Script_UnlockAllExtras": "fn_1_11333C",
+    "expectedArgs": "lbl_1_data_874",
+    "extras": "lbl_1_bss_11AC",
+    "$engine": "Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopHandle",
+    "UnlockAll": "fn_1_113010"
+  },
+  "ActivateTimer": {
+    "ActivateTimer": "fn_1_2112A8",
+    "ShowDisplay": "fn_1_2110BC"
+  },
+  "AddTime": {
+    "AddTime": "fn_1_2112E4"
+  },
+  "SetTime": {
+    "SetTime": "fn_1_2112F4"
+  },
+  "GetTime": {
+    "GetTime": "fn_1_2112FC"
+  },
+  "StartTimer": {
+    "StartTimer": "fn_1_211304",
+    "constants": "lbl_1_rodata_10B90",
+    "ui": "lbl_1_bss_1CFDC",
+    "settings": "lbl_1_bss_FFA8",
+    "CallMovie": "fn_1_20B7F4",
+    "GetSetting": "fn_1_149F94"
+  },
+  "PauseTimer": {
+    "PauseTimer": "fn_1_21141C",
+    "SuspendDisplay": "fn_1_210EE4"
+  },
+  "UnpauseTimer": {
+    "UnpauseTimer": "fn_1_211438",
+    "ResumeDisplay": "fn_1_210FB0"
+  },
+  "StopTimer": {
+    "StopTimer": "fn_1_211458",
+    "ui": "lbl_1_bss_1CFDC",
+    "zero": "lbl_1_rodata_10B90",
+    "CallMovie": "fn_1_20B7F4"
+  },
+  "DismissTimer": {
+    "DismissTimer": "fn_1_2114B4",
+    "CloseTimer": "fn_1_2112B8"
+  },
+  "Script_TimerAddTime": {
+    "Script_TimerAddTime": "fn_1_2115D8",
+    "expectedArgs": "lbl_1_data_FE78",
+    "timer": "lbl_1_bss_1CFF8",
+    "$engine": "Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopFloat",
+    "AddTime": "fn_1_2112E4"
+  },
+  "Script_TimerSetTime": {
+    "Script_TimerSetTime": "fn_1_2116E0",
+    "expectedArgs": "lbl_1_data_FE7C",
+    "timer": "lbl_1_bss_1CFF8",
+    "$engine": "Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopFloat",
+    "SetTime": "fn_1_2112F4"
+  },
+  "Script_TimerGetTime": {
+    "Script_TimerGetTime": "fn_1_2117E8",
+    "expectedArgs": "lbl_1_data_FE80",
+    "timer": "lbl_1_bss_1CFF8",
+    "$engine": "Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PushFloat",
+    "GetTime": "fn_1_2112FC"
+  },
+  "Script_TimerGetState": {
+    "Script_TimerGetState": "fn_1_2118E8",
+    "expectedArgs": "lbl_1_data_FE84",
+    "timer": "lbl_1_bss_1CFF8",
+    "zero": "lbl_1_rodata_10B90",
+    "$engine": "Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PushString",
+    "GetTime": "fn_1_2112FC"
+  },
+  "Script_TimerStart": {
+    "Script_TimerStart": "fn_1_211A2C",
+    "expectedArgs": "lbl_1_data_FE88",
+    "zero": "lbl_1_rodata_10B90",
+    "negativeOne": "lbl_1_rodata_10BD0",
+    "timer": "lbl_1_bss_1CFF8",
+    "$engine": "Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopBool PopFloat",
+    "AppendUnsigned": "fn_1_147508",
+    "StartTimer": "fn_1_211304"
+  },
+  "Script_TimerPause": {
+    "Script_TimerPause": "fn_1_211BE0",
+    "expectedArgs": "lbl_1_data_FE8C",
+    "timer": "lbl_1_bss_1CFF8",
+    "$engine": "Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs",
+    "PauseTimer": "fn_1_21141C"
+  },
+  "Script_TimerUnpause": {
+    "Script_TimerUnpause": "fn_1_211CD8",
+    "expectedArgs": "lbl_1_data_FE90",
+    "timer": "lbl_1_bss_1CFF8",
+    "$engine": "Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs",
+    "UnpauseTimer": "fn_1_211438"
+  },
+  "Script_TimerStop": {
+    "Script_TimerStop": "fn_1_211DD0",
+    "expectedArgs": "lbl_1_data_FE94",
+    "timer": "lbl_1_bss_1CFF8",
+    "$engine": "Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs",
+    "StopTimer": "fn_1_211458"
+  },
+  "NewObjective": {
+    "NewObjective": "fn_1_237CD8",
+    "FindObjective": "fn_1_2381DC",
+    "AllocateStorage": "fn_8000B7FC",
+    "CopyText": "fn_804B3714",
+    "InsertObjective": "fn_1_237D94"
+  },
+  "IncrementObjective": {
+    "IncrementObjective": "fn_1_237FD0",
+    "FindObjective": "fn_1_2381DC"
+  },
+  "ObjectiveComplete": {
+    "ObjectiveComplete": "fn_1_238030",
+    "FindObjective": "fn_1_2381DC"
+  },
+  "ClearObjective": {
+    "ClearObjective": "fn_1_23808C",
+    "FindObjective": "fn_1_2381DC",
+    "DestroyText": "fn_804B3790",
+    "Deallocate": "fn_8000B8A4",
+    "RefreshObjectives": "fn_1_237950"
+  },
+  "ClearAllObjectives": {
+    "ClearAllObjectives": "fn_1_238134",
+    "DestroyText": "fn_804B3790",
+    "Deallocate": "fn_8000B8A4",
+    "FreeList": "fn_1_2A20B4",
+    "RefreshObjectives": "fn_1_237950"
+  },
+  "FindObjective": {
+    "FindObjective": "fn_1_2381DC",
+    "Matches": "fn_804B495C"
+  },
+  "OnObjectiveEvent": {
+    "OnObjectiveEvent": "fn_1_238258",
+    "InitText": "fn_804B36D4",
+    "MatchesLiteral": "fn_804B4934",
+    "DestroyText": "fn_804B3790"
+  },
+  "Script_ObjectiveNew": {
+    "Script_ObjectiveNew": "fn_1_2382C4",
+    "expectedArgs": "lbl_1_data_FFA0",
+    "objectives": "lbl_1_bss_1D388",
+    "$engine": "ReleaseName Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopHandle PopInt PopName emptyName",
+    "NewObjective": "fn_1_237CD8"
+  },
+  "Script_ObjectiveIncrement": {
+    "Script_ObjectiveIncrement": "fn_1_238404",
+    "expectedArgs": "lbl_1_data_FFA4",
+    "objectives": "lbl_1_bss_1D388",
+    "$engine": "ReleaseName Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopHandle PopInt PopName emptyName",
+    "IncrementObjective": "fn_1_237FD0"
+  },
+  "Script_ObjectiveComplete": {
+    "Script_ObjectiveComplete": "fn_1_238544",
+    "expectedArgs": "lbl_1_data_FFA8",
+    "objectives": "lbl_1_bss_1D388",
+    "$engine": "ReleaseName Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopHandle PopName emptyName PushBool",
+    "ObjectiveComplete": "fn_1_238030"
+  },
+  "Script_ObjectiveClear": {
+    "Script_ObjectiveClear": "fn_1_238680",
+    "expectedArgs": "lbl_1_data_FFAC",
+    "objectives": "lbl_1_bss_1D388",
+    "$engine": "ReleaseName Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopHandle PopName emptyName",
+    "ClearObjective": "fn_1_23808C"
+  },
+  "Script_ObjectiveClearAll": {
+    "Script_ObjectiveClearAll": "fn_1_2387B0",
+    "expectedArgs": "lbl_1_data_FFB0",
+    "objectives": "lbl_1_bss_1D388",
+    "$engine": "Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopHandle",
+    "ClearAllObjectives": "fn_1_238134"
   }
 }

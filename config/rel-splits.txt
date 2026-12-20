@@ -11468,3 +11468,183 @@ Code/Engine/Scripting/Script_TimerSetMinRandomInterval.cpp:
 
 Code/Engine/Scripting/Script_TimerSetMaxRandomInterval.cpp:
     .text start:0x00361744 end:0x003618A8
+
+Code/Game/SceneApp/SetBias.cpp:
+    .text start:0x00001CB8 end:0x00001CC0
+
+Code/Game/SceneApp/GetBias.cpp:
+    .text start:0x00001CC0 end:0x00001CC8
+
+Code/Game/SceneApp/Script_SetCombatIntensityBias.cpp:
+    .text start:0x000025AC end:0x000026B4
+
+Code/Game/SceneApp/Script_GetCombatIntensityBias.cpp:
+    .text start:0x000026B4 end:0x000027B4
+
+Code/Game/SceneApp/Script_GetScrapperPercent.cpp:
+    .text start:0x00015AB4 end:0x00015BC8
+
+Code/Game/SceneApp/Script_GetHeroPercent.cpp:
+    .text start:0x00015BC8 end:0x00015CDC
+
+Code/Game/SceneApp/Script_EnableGuardianSystem.cpp:
+    .text start:0x00015CDC end:0x00015D48
+
+Code/Game/SceneApp/Script_DisableGuardianSystem.cpp:
+    .text start:0x00015D48 end:0x00015DB4
+
+Code/Game/SceneApp/Script_SetGuardianSystemVisible.cpp:
+    .text start:0x00015DB4 end:0x00015ED0
+
+Code/Game/SceneApp/Script_PotentiallyUnhideGuardian.cpp:
+    .text start:0x00015ED0 end:0x00015FF4
+
+Code/Game/SceneApp/SetGuardianEnabled.cpp:
+    .text start:0x00016C78 end:0x00016CDC
+
+Code/Game/SceneApp/SetGuardianVisible.cpp:
+    .text start:0x00016CDC end:0x00016D00
+
+Code/Game/SceneApp/AdjustPoints.cpp:
+    .text start:0x00018BF4 end:0x00018C18
+
+Code/Game/SceneApp/AddScrapperPoints.cpp:
+    .text start:0x00018C18 end:0x00018C20
+
+Code/Game/SceneApp/AddHeroPoints.cpp:
+    .text start:0x00018C20 end:0x00018C24
+
+Code/Game/SceneApp/Script_GetPlaythrough.cpp:
+    .text start:0x0001C700 end:0x0001C800
+
+Code/Game/SceneApp/Script_SetPlaythrough.cpp:
+    .text start:0x0001C800 end:0x0001C904
+
+Code/Game/SceneApp/Script_AddScrapperPoints.cpp:
+    .text start:0x0001C904 end:0x0001CA1C
+
+Code/Game/SceneApp/Script_AddHeroPoints.cpp:
+    .text start:0x0001CA1C end:0x0001CB34
+
+Code/Game/SceneApp/Script_StartTrackingLevelScore.cpp:
+    .text start:0x0001CB34 end:0x0001CC68
+
+Code/Game/SceneApp/Script_EndTrackingLevelScore.cpp:
+    .text start:0x0001CC68 end:0x0001CD9C
+
+Code/Game/SceneApp/Script_StartTrackingCurrentLevelForScoring.cpp:
+    .text start:0x0001CFA4 end:0x0001D0BC
+
+Code/Game/SceneApp/Script_EndTrackingCurrentLevelForScoring.cpp:
+    .text start:0x0001D0BC end:0x0001D1D4
+
+Code/Game/SceneApp/Script_StartTrackingCurrentLevelForScoringSD.cpp:
+    .text start:0x0001D1D4 end:0x0001D300
+
+Code/Game/SceneApp/Script_EndTrackingCurrentLevelForScoringSD.cpp:
+    .text start:0x0001D300 end:0x0001D42C
+
+Code/Game/SceneApp/Script_GiveCollectible.cpp:
+    .text start:0x00111AE4 end:0x00111C10
+
+Code/Game/SceneApp/Script_HasCollectible.cpp:
+    .text start:0x00111C10 end:0x00111D3C
+
+Code/Game/SceneApp/Script_IncrementCollectibleCount.cpp:
+    .text start:0x00111D3C end:0x00111E5C
+
+Code/Game/SceneApp/Script_GivePlayerAllCollectibles.cpp:
+    .text start:0x00111E5C end:0x00111F6C
+
+Code/Game/SceneApp/Script_PlayerHasUnlockedExtra.cpp:
+    .text start:0x00113210 end:0x0011333C
+
+Code/Game/SceneApp/Script_Script_UnlockAllExtras.cpp:
+    .text start:0x0011333C end:0x0011344C
+
+Code/Game/SceneApp/ActivateTimer.cpp:
+    .text start:0x002112A8 end:0x002112B8
+
+Code/Game/SceneApp/AddTime.cpp:
+    .text start:0x002112E4 end:0x002112F4
+
+Code/Game/SceneApp/SetTime.cpp:
+    .text start:0x002112F4 end:0x002112FC
+
+Code/Game/SceneApp/GetTime.cpp:
+    .text start:0x002112FC end:0x00211304
+
+Code/Game/SceneApp/StartTimer.cpp:
+    .text start:0x00211304 end:0x0021141C
+
+Code/Game/SceneApp/PauseTimer.cpp:
+    .text start:0x0021141C end:0x00211438
+
+Code/Game/SceneApp/UnpauseTimer.cpp:
+    .text start:0x00211438 end:0x00211458
+
+Code/Game/SceneApp/StopTimer.cpp:
+    .text start:0x00211458 end:0x002114B4
+
+Code/Game/SceneApp/DismissTimer.cpp:
+    .text start:0x002114B4 end:0x002114B8
+
+Code/Game/SceneApp/Script_TimerAddTime.cpp:
+    .text start:0x002115D8 end:0x002116E0
+
+Code/Game/SceneApp/Script_TimerSetTime.cpp:
+    .text start:0x002116E0 end:0x002117E8
+
+Code/Game/SceneApp/Script_TimerGetTime.cpp:
+    .text start:0x002117E8 end:0x002118E8
+
+Code/Game/SceneApp/Script_TimerGetState.cpp:
+    .text start:0x002118E8 end:0x00211A2C
+
+Code/Game/SceneApp/Script_TimerStart.cpp:
+    .text start:0x00211A2C end:0x00211BE0
+
+Code/Game/SceneApp/Script_TimerPause.cpp:
+    .text start:0x00211BE0 end:0x00211CD8
+
+Code/Game/SceneApp/Script_TimerUnpause.cpp:
+    .text start:0x00211CD8 end:0x00211DD0
+
+Code/Game/SceneApp/Script_TimerStop.cpp:
+    .text start:0x00211DD0 end:0x00211EC8
+
+Code/Game/SceneApp/NewObjective.cpp:
+    .text start:0x00237CD8 end:0x00237D94
+
+Code/Game/SceneApp/IncrementObjective.cpp:
+    .text start:0x00237FD0 end:0x00238030
+
+Code/Game/SceneApp/ObjectiveComplete.cpp:
+    .text start:0x00238030 end:0x0023808C
+
+Code/Game/SceneApp/ClearObjective.cpp:
+    .text start:0x0023808C end:0x00238134
+
+Code/Game/SceneApp/ClearAllObjectives.cpp:
+    .text start:0x00238134 end:0x002381DC
+
+Code/Game/SceneApp/FindObjective.cpp:
+    .text start:0x002381DC end:0x00238258
+
+Code/Game/SceneApp/OnObjectiveEvent.cpp:
+    .text start:0x00238258 end:0x002382C4
+
+Code/Game/SceneApp/Script_ObjectiveNew.cpp:
+    .text start:0x002382C4 end:0x00238404
+
+Code/Game/SceneApp/Script_ObjectiveIncrement.cpp:
+    .text start:0x00238404 end:0x00238544
+
+Code/Game/SceneApp/Script_ObjectiveComplete.cpp:
+    .text start:0x00238544 end:0x00238680
+
+Code/Game/SceneApp/Script_ObjectiveClear.cpp:
+    .text start:0x00238680 end:0x002387B0
+
+Code/Game/SceneApp/Script_ObjectiveClearAll.cpp:
+    .text start:0x002387B0 end:0x002388BC

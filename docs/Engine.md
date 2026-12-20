@@ -323,6 +323,18 @@ The [timer properties](../Code/Engine/Components/LogicTimer.h) are ordered by th
 
 CodeWarrior generates an eight-byte signed conversion constant for the integer-to-float cast. Other units reference the same constant at .rodata+0x21360. The [link helper](../tools/literal_exports.py) exports the compiler's local object by name in a separate link input. The original object supplies the text, relocations and constant for independent comparison. The link helper reads no retail data.
 
+## Scene scripts and managers
+
+[Player score](../Code/Game/SceneApp/PlayerScore.cpp) covers combat intensity bias, playthrough selection, playstyle queries and level tracking. Hero points enter the score adjustment unchanged. Scrapper points negate the amount. Both paths test the same playstyle enable byte at offset 0x58 before changing the score at offset 0xB0. The start and end tracking events use IDs 0x800A and 0x800B.
+
+[Collectibles](../Code/Game/SceneApp/Collectibles.cpp) covers the callbacks for granting and checking collectibles, incrementing their counts, granting all collectibles, checking unlocked extras and unlocking all extras. The collection manager implementations remain separate recovery targets.
+
+[Objectives](../Code/Game/SceneApp/Objectives.cpp) maintains an array of pointers to 12-byte entries. Creating a second objective with the same name resets its count and updates its target. Incrementing an unknown objective does nothing. Completion requires an existing entry and an exact count. Removing an entry fills the gap with the last pointer. The single-objective clear path requests a refresh even when lookup fails.
+
+The [countdown timer](../Code/Game/SceneApp/CountdownTimer.cpp) opens the Timer menu and reports Ticking only for positive remaining time. Pausing does not change the remaining time. Negative sound thresholds request TimerMidSFX and TimerLateSFX settings with defaults of 10 and 5. The timer start routine uses CodeWarrior `-opt noprop` to retain the shared constant base across calls. CloseTimer at .text+0x2112B8 remains outside the source splits pending a register allocation match.
+
+The return instructions at .text+0x16CFC, 0x211434 and 0x211454 belong to the preceding conditional tail calls. No independent direct call or REL code or data relocation targets them. The compiled functions include these returns.
+
 ## Memory operators
 
 The [Wii allocation routines](../Code/Engine/NiSystem/NiMemObject.cpp) cover DOL 0x804FFB1C through 0x804FFD90 exclusive. Their names describe the observed scalar and array operations. The scalar path writes flag 0x400 to the tag supplied by the caller. Both paths convert zero bytes to one, then select the fallback allocator or dispatch through the memory manager. The deallocation paths test the allocation origin before dispatching. The memory manager implementation and the remaining tag bits still need recovery.
