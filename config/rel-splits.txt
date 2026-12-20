@@ -12884,3 +12884,25 @@ Code/Engine/ClockControls.cpp:
 
 Code/Engine/ClockTimers.cpp:
     .text start:0x0014B960 end:0x0014BC58
+
+Code/Engine/Scripting/SketchChannel.cpp:
+    .text start:0x001297B8 end:0x001297D0
+
+Code/Engine/Scripting/SketchValues.cpp:
+    .text start:0x000B29AC end:0x000B2ADC
+
+Code/Engine/Scripting/WatchFlag.cpp:
+    .text start:0x0003B00C end:0x0003B024
+
+Code/Engine/Scripting/ColliderBody.cpp:
+    .text start:0x0003B7B4 end:0x0003B7E4
+
+Code/Engine/Scripting/WatchPauseState.cpp:
+    .text start:0x0003B9A8 end:0x0003B9D8
+
+Code/Engine/Scripting/WatchPreviousPause.cpp:
+    .text start:0x0003BB64 end:0x0003BB70
+
+Code/Engine/WorldTimeScale.cpp:
+    .text start:0x00181D38 end:0x00181D90
+    .rodata start:0x00010BA0 end:0x00010BA8

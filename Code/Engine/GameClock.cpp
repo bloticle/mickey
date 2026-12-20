@@ -1,4 +1,5 @@
 #include "GameClock.h"
+#include "Entities/EntityHandle.h"
 
 struct Timer {
     const void* dispatch;
@@ -174,6 +175,24 @@ float RealAge(Timer* timer) {
 double PreciseAge(Timer* timer) {
     GameClock* clock = gameClock;
     return PreciseSeconds(clock, CurrentTime() - timer->stamp);
+}
+#endif
+
+#ifdef RANGE_WorldTimeScale
+struct StepSettings {
+    char unknown00[0x38];
+    float step;
+};
+struct SimulationWorld : World {
+    char unknown6C[0x2C];
+    StepSettings* settings;
+};
+
+void SetTimeScale(World*, float scale) {
+    gameClock->timeScale = scale;
+    unsigned rate = gameClock->frameRate;
+    if (rate)
+        static_cast<SimulationWorld*>(world)->settings->step = scale / rate;
 }
 #endif
 }

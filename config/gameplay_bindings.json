@@ -5978,5 +5978,37 @@
     "SetRealTimer": "fn_1_14BB10",
     "RealAge": "fn_1_14BBB0",
     "PreciseAge": "fn_1_14BC04"
+  },
+  "SketchChannel": {
+    "SetChannel": "fn_1_1297B8"
+  },
+  "SketchValues": {
+    "CurrentValue": "fn_1_B293C",
+    "ResetSketch": "fn_1_B29AC",
+    "DefaultValue": "fn_1_B2A04",
+    "AboveDefault": "fn_1_B2A20",
+    "cursorMargin": "lbl_1_rodata_47C",
+    "UpdateDefault": "fn_1_739B4",
+    "UpdateSketchCursor": "fn_1_B2A6C",
+    "zero": "lbl_1_rodata_8"
+  },
+  "WatchFlag": {
+    "ChangeWatchFlag": "fn_1_3B00C"
+  },
+  "ColliderBody": {
+    "BodyAt": "fn_1_3B7B4"
+  },
+  "WatchPauseState": {
+    "RefreshPause": "fn_1_3B9A8",
+    "SetPaused": "fn_1_3B9B8",
+    "SavePause": "fn_1_3B9C8"
+  },
+  "WatchPreviousPause": {
+    "WasPaused": "fn_1_3BB64"
+  },
+  "WorldTimeScale": {
+    "SetTimeScale": "fn_1_181D38",
+    "gameClock": "lbl_1_bss_FFB8",
+    "$engine": "world"
   }
 }

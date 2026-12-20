@@ -34,21 +34,26 @@ for path, method, size in [
             code_size=length
     print(method,code_size,'method bytes compiled,',size,'retail. Unmatched.')
 
-# These commands share their implementation file with the linked movement routines.
-# Compile only the selected draft and resolve its external calls for comparison.
-source = prepare()['Code/Game/AI/BrainMovement.cpp']
+# Compile each draft with its source file's pooled strings and engine bindings.
+sources = prepare()
 engine = json.loads(Path('config/engine_bindings.json').read_text())
 counts = script_arguments(json.loads(Path('config/gameplay_bindings.json').read_text()))
-for method, draft in json.loads(Path('drafts/Game/BrainMovement.json').read_text()).items():
-    start, end = int(draft['start'], 16), int(draft['end'], 16)
-    bindings = draft['bindings'].copy()
-    bindings['expectedArgs'] = counts[bindings.pop('$argument')]
-    for role in bindings.pop('$engine').split():
-        bindings[role] = engine[role]
-    output = Path('build') / ('draft_' + method + '.o')
-    compile_unit(source, output, '-i', 'build/pooled/Code/Engine', '-i', 'Code/Engine',
-                 '-sdata', '0', '-sdata2', '0', '-opt', 'noprop', '-DDRAFT_' + method,
-                 *(f'-D{name}={label}' for name, label in bindings.items()))
-    size, differences, errors = compare(output, start, end)
-    print(method, size, 'bytes compiled,', end-start, 'retail,',
-          len(differences), 'different words,', len(errors), 'relocation errors. Excluded.')
+for filename, config in [
+    ('Code/Game/AI/BrainMovement.cpp', 'drafts/Game/BrainMovement.json'),
+    ('Code/Engine/Scripting/SketchScripts.cpp', 'drafts/Engine/SketchScripts.json'),
+]:
+    source = sources[filename]
+    for method, draft in json.loads(Path(config).read_text()).items():
+        start, end = int(draft['start'], 16), int(draft['end'], 16)
+        bindings = draft['bindings'].copy()
+        if '$argument' in bindings:
+            bindings['expectedArgs'] = counts[bindings.pop('$argument')]
+        for role in bindings.pop('$engine', '').split():
+            bindings[role] = engine[role]
+        output = Path('build') / ('draft_' + method + '.o')
+        compile_unit(source, output, '-i', 'build/pooled/Code/Engine', '-i', 'Code/Engine',
+                     '-sdata', '0', '-sdata2', '0', '-opt', 'noprop', '-DDRAFT_' + method,
+                     *(f'-D{name}={label}' for name, label in bindings.items()))
+        size, differences, errors = compare(output, start, end)
+        print(method, size, 'bytes compiled,', end-start, 'retail,',
+              len(differences), 'different words,', len(errors), 'relocation errors. Excluded.')

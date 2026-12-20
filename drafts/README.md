@@ -21,3 +21,7 @@ Run `python drafts/check.py` for a length comparison. Full linked verification i
 
 [BrainMovement.cpp](../Code/Game/AI/BrainMovement.cpp) includes four pending callbacks alongside the linked routines. Run `python drafts/check.py` to compile them against the [retail targets and bindings](Game/BrainMovement.json). The two destination commands and the explosion command still differ in register allocation. The facing command now matches the temporary handle setup and still differs in event initialization. None of these four callbacks contributes to the recovery total.
 - [Child bone invalidation](../Code/Engine/Animation/AnimationPose.cpp) at REL text offset 0x2E9764 synchronizes local transforms before changing child flags. The 156-byte loop differs in register allocation. It remains outside the matched pose code.
+
+## Watch sketch
+
+[SketchScripts.cpp](../Code/Engine/Scripting/SketchScripts.cpp) includes the deactivation callback and the sketch value getter. The callback rescales linear and angular velocity on the first body of each eligible actor. It calls the physics setters only when a spatial component changes by more than 0.001. The 22 direct calls between register save and restore target the same functions in order. CodeWarrior emits 1,324 bytes against 1,236 in retail and saves registers starting at r14 instead of r18. The paired-single math and temporary storage still differ. The getter reads the modifier flag two instructions later than retail. Run `python drafts/check.py` to compare both against their [retail ranges](Engine/SketchScripts.json).

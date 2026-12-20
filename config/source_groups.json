@@ -1105,13 +1105,20 @@
     "WatchChildren",
     "Script_ActivateWatchSketch",
     "Script_PauseWatchSketch",
-    "Script_UnpauseWatchSketch"
+    "Script_UnpauseWatchSketch",
+    "SketchChannel",
+    "SketchValues",
+    "WatchFlag",
+    "ColliderBody",
+    "WatchPauseState",
+    "WatchPreviousPause"
   ],
   "Code/Engine/GameClock.cpp": [
     "ClockReset",
     "ClockUpdate",
     "ClockConversions",
     "ClockControls",
-    "ClockTimers"
+    "ClockTimers",
+    "WorldTimeScale"
   ]
 }

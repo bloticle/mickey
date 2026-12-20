@@ -380,6 +380,10 @@ The [property name implementation](../Code/Engine/Components/PropertyNames.cpp) 
 
 [UpdateClock](../Code/Engine/GameClock.cpp) samples the Wii time base every frame. Pausing or waiting for a single step clears both gameplay deltas while real time continues to accumulate. A requested step defaults to 30 Hz when no frame rate is configured. The clock caps the sample interval before applying the time scale, then converts whole ticks back to seconds. Timers can measure scaled, unscaled or real time.
 
-The [watch sketch](../Code/Engine/Scripting/SketchScripts.cpp) resolves the current script owner and applies the watch flag recursively to child entities. A positive scale other than 1 changes the time scale and sends event 120. The pause and resume paths skip the player. Resume checks each affected component before clearing its pause flag. Watch deactivation at 0x3B238 remains unrecovered.
+The [watch sketch](../Code/Engine/Scripting/SketchScripts.cpp) resolves the current script owner and applies the watch flag recursively to child entities. A positive scale other than 1 changes the time scale and sends event 120. The pause and resume paths skip the player. Resume checks each affected component before clearing its pause flag. The component saves its previous pause bit before the watch sets the active pause bit.
+
+[SetTimeScale](../Code/Engine/GameClock.cpp) updates the game clock and, when the frame rate is nonzero, sets the simulation step to the scale divided by the frame rate. Both watch channels remember their starting value and the remaining transition time. Resetting the player's sketch evaluates its indexed default and clears the modifier.
+
+The [deactivation draft](../drafts/README.md#watch-sketch) at 0x3B238 follows the actor loop through velocity adjustment, event 121 and the reset of "Sketch_Watch".
 
 [EnvironmentScripts.cpp](../Code/Engine/Scripting/EnvironmentScripts.cpp) preserves the Wii fog and bloom callbacks. They check the argument count, consume the supplied values and return zero Lua results.

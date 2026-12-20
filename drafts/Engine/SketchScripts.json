@@ -1,0 +1,37 @@
+{
+  "SketchCurrentValue": {
+    "start": "0x000B293C",
+    "end": "0x000B29AC",
+    "bindings": {
+      "CurrentValue": "fn_1_B293C"
+    }
+  },
+  "Script_DeactivateWatchSketch": {
+    "start": "0x0003B238",
+    "end": "0x0003B70C",
+    "bindings": {
+      "directory": "lbl_1_bss_1CFC8",
+      "eventTable": "lbl_1_data_9510",
+      "SendEvent": "fn_1_1F3FCC",
+      "ReadFloat": "fn_1_2786F8",
+      "context": "lbl_1_bss_22658",
+      "normalSpeed": "lbl_1_rodata_0",
+      "SetTimeScale": "fn_1_181D38",
+      "ApplyWatch": "fn_1_3B024",
+      "sketchSettings": "lbl_1_bss_1E4E8",
+      "SetChannel": "fn_1_1297B8",
+      "sketchManager": "lbl_1_bss_68",
+      "SetWatch": "fn_1_6DFC",
+      "$engine": "Resolve ReleaseArgs world Intern ReleaseName",
+      "Script_DeactivateWatchSketch": "fn_1_3B238",
+      "GetActors": "fn_1_18293C",
+      "ReleaseActors": "fn_1_A60",
+      "GetCollider": "fn_1_3B70C",
+      "GetPlayerController": "fn_1_57F8",
+      "FindSketch": "fn_1_8B12C",
+      "ResetSketch": "fn_1_B29AC",
+      "ActivateBody": "fn_802B5994",
+      "tolerance": "lbl_1_rodata_368"
+    }
+  }
+}
