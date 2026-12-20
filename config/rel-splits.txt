@@ -3028,94 +3028,97 @@ unidentified/destructors/Members_3EBAD8.cpp:
     .text start:0x003EBAD8 end:0x003EBC28
 
 Code/Engine/Components/Identity_CF0.cpp:
-    .text start:0x00000CF0 end:0x00000D78
+    .text start:0x00000CD0 end:0x00000D78
+
+Code/Engine/Components/ComponentLookup.cpp:
+    .text start:0x00000D78 end:0x00000E2C
 
 Code/Engine/Components/Identity_E4C.cpp:
-    .text start:0x00000E4C end:0x00000ED4
+    .text start:0x00000E2C end:0x00000ED4
 
 Code/Engine/Components/Identity_1EA0.cpp:
-    .text start:0x00001EA0 end:0x00001F28
+    .text start:0x00001E80 end:0x00001F28
 
 Code/Engine/Components/Identity_34A8.cpp:
-    .text start:0x000034A8 end:0x00003530
+    .text start:0x00003488 end:0x00003530
 
 Code/Engine/Components/Identity_3640.cpp:
-    .text start:0x00003640 end:0x000036C8
+    .text start:0x00003620 end:0x000036C8
 
 Code/Engine/Components/Identity_36E8.cpp:
-    .text start:0x000036E8 end:0x00003770
+    .text start:0x000036C8 end:0x00003770
 
 Code/Engine/Components/Identity_5818.cpp:
-    .text start:0x00005818 end:0x000058A0
+    .text start:0x000057F8 end:0x000058A0
 
 Code/Engine/Components/Identity_6B84.cpp:
-    .text start:0x00006B84 end:0x00006C0C
+    .text start:0x00006B64 end:0x00006C0C
 
 Code/Engine/Components/Identity_B29C.cpp:
-    .text start:0x0000B29C end:0x0000B324
+    .text start:0x0000B27C end:0x0000B324
 
 Code/Engine/Components/Identity_B878.cpp:
-    .text start:0x0000B878 end:0x0000B900
+    .text start:0x0000B858 end:0x0000B900
 
 Code/Engine/Components/Identity_D690.cpp:
-    .text start:0x0000D690 end:0x0000D718
+    .text start:0x0000D670 end:0x0000D718
 
 Code/Engine/Components/Identity_12F44.cpp:
-    .text start:0x00012F44 end:0x00012FCC
+    .text start:0x00012F24 end:0x00012FCC
 
 Code/Engine/Components/Identity_132BC.cpp:
-    .text start:0x000132BC end:0x00013344
+    .text start:0x0001329C end:0x00013344
 
 Code/Engine/Components/Identity_13D84.cpp:
-    .text start:0x00013D84 end:0x00013E0C
+    .text start:0x00013D64 end:0x00013E0C
 
 Code/Engine/Components/Identity_1AE94.cpp:
-    .text start:0x0001AE94 end:0x0001AF1C
+    .text start:0x0001AE74 end:0x0001AF1C
 
 Code/Engine/Components/Identity_1B344.cpp:
-    .text start:0x0001B344 end:0x0001B3CC
+    .text start:0x0001B324 end:0x0001B3CC
 
 Code/Engine/Components/Identity_1B744.cpp:
-    .text start:0x0001B744 end:0x0001B7CC
+    .text start:0x0001B724 end:0x0001B7CC
 
 Code/Engine/Components/Identity_1BB34.cpp:
-    .text start:0x0001BB34 end:0x0001BBBC
+    .text start:0x0001BB14 end:0x0001BBBC
 
 Code/Engine/Components/Identity_1BBDC.cpp:
-    .text start:0x0001BBDC end:0x0001BC64
+    .text start:0x0001BBBC end:0x0001BC64
 
 Code/Engine/Components/Identity_1F5DC.cpp:
-    .text start:0x0001F5DC end:0x0001F664
+    .text start:0x0001F5BC end:0x0001F664
 
 Code/Engine/Components/Identity_3B72C.cpp:
-    .text start:0x0003B72C end:0x0003B7B4
+    .text start:0x0003B70C end:0x0003B7B4
 
 Code/Engine/Components/Identity_3DDCC.cpp:
-    .text start:0x0003DDCC end:0x0003DE54
+    .text start:0x0003DDAC end:0x0003DE54
 
 Code/Engine/Components/Identity_40718.cpp:
-    .text start:0x00040718 end:0x000407A0
+    .text start:0x000406F8 end:0x000407A0
 
 Code/Engine/Components/Identity_40F74.cpp:
-    .text start:0x00040F74 end:0x00040FFC
+    .text start:0x00040F54 end:0x00040FFC
 
 Code/Engine/Components/Identity_4101C.cpp:
-    .text start:0x0004101C end:0x000410A4
+    .text start:0x00040FFC end:0x000410A4
 
 Code/Engine/Components/Identity_41674.cpp:
-    .text start:0x00041674 end:0x000416FC
+    .text start:0x00041654 end:0x000416FC
 
 Code/Engine/Components/Identity_4405C.cpp:
-    .text start:0x0004405C end:0x000440E4
+    .text start:0x0004403C end:0x000440E4
 
 Code/Engine/Components/Identity_4D7FC.cpp:
-    .text start:0x0004D7FC end:0x0004D884
+    .text start:0x0004D7DC end:0x0004D884
 
 Code/Engine/Components/Identity_4D8EC.cpp:
-    .text start:0x0004D8EC end:0x0004D974
+    .text start:0x0004D8CC end:0x0004D974
 
 Code/Engine/Components/Identity_549A8.cpp:
-    .text start:0x000549A8 end:0x00054A30
+    .text start:0x00054988 end:0x00054A30
 
 Code/Engine/Components/Identity_579B0.cpp:
     .text start:0x000579B0 end:0x00057A38
@@ -3127,25 +3130,25 @@ Code/Engine/Components/Identity_5C308.cpp:
     .text start:0x0005C308 end:0x0005C390
 
 Code/Engine/Components/Identity_5C570.cpp:
-    .text start:0x0005C570 end:0x0005C5F8
+    .text start:0x0005C550 end:0x0005C5F8
 
 Code/Engine/Components/Identity_5EEAC.cpp:
-    .text start:0x0005EEAC end:0x0005EF34
+    .text start:0x0005EE8C end:0x0005EF34
 
 Code/Engine/Components/Identity_5F5C4.cpp:
-    .text start:0x0005F5C4 end:0x0005F64C
+    .text start:0x0005F5A4 end:0x0005F64C
 
 Code/Engine/Components/Identity_61190.cpp:
-    .text start:0x00061190 end:0x00061218
+    .text start:0x00061170 end:0x00061218
 
 Code/Engine/Components/Identity_629B4.cpp:
-    .text start:0x000629B4 end:0x00062A3C
+    .text start:0x00062994 end:0x00062A3C
 
 Code/Engine/Components/Identity_658EC.cpp:
-    .text start:0x000658EC end:0x00065974
+    .text start:0x000658CC end:0x00065974
 
 Code/Engine/Components/Identity_66124.cpp:
-    .text start:0x00066124 end:0x000661AC
+    .text start:0x00066104 end:0x000661AC
 
 Code/Engine/Components/Identity_69A94.cpp:
     .text start:0x00069A94 end:0x00069AD8
@@ -3154,10 +3157,10 @@ Code/Engine/Components/Identity_69AD8.cpp:
     .text start:0x00069AD8 end:0x00069B1C
 
 Code/Engine/Components/Identity_6A068.cpp:
-    .text start:0x0006A068 end:0x0006A0F0
+    .text start:0x0006A048 end:0x0006A0F0
 
 Code/Engine/Components/Identity_6A564.cpp:
-    .text start:0x0006A564 end:0x0006A5EC
+    .text start:0x0006A544 end:0x0006A5EC
 
 Code/Engine/Components/Identity_6E934.cpp:
     .text start:0x0006E934 end:0x0006E978
@@ -3172,10 +3175,10 @@ Code/Engine/Components/Identity_72108.cpp:
     .text start:0x00072108 end:0x0007214C
 
 Code/Engine/Components/Identity_7354C.cpp:
-    .text start:0x0007354C end:0x000735D4
+    .text start:0x0007352C end:0x000735D4
 
 Code/Engine/Components/Identity_74550.cpp:
-    .text start:0x00074550 end:0x000745D8
+    .text start:0x00074530 end:0x000745D8
 
 Code/Engine/Components/Identity_76180.cpp:
     .text start:0x00076180 end:0x000761C4
@@ -3190,10 +3193,10 @@ Code/Engine/Components/Identity_798BC.cpp:
     .text start:0x000798BC end:0x00079900
 
 Code/Engine/Components/Identity_7AABC.cpp:
-    .text start:0x0007AABC end:0x0007AB44
+    .text start:0x0007AA9C end:0x0007AB44
 
 Code/Engine/Components/Identity_7D5E0.cpp:
-    .text start:0x0007D5E0 end:0x0007D668
+    .text start:0x0007D5C0 end:0x0007D668
 
 Code/Engine/Components/Identity_7F8C4.cpp:
     .text start:0x0007F8C4 end:0x0007F908
@@ -3208,16 +3211,16 @@ Code/Engine/Components/Identity_811D0.cpp:
     .text start:0x000811D0 end:0x00081214
 
 Code/Engine/Components/Identity_81C30.cpp:
-    .text start:0x00081C30 end:0x00081CB8
+    .text start:0x00081C10 end:0x00081CB8
 
 Code/Engine/Components/Identity_8842C.cpp:
     .text start:0x0008842C end:0x00088470
 
 Code/Engine/Components/Identity_8BE1C.cpp:
-    .text start:0x0008BE1C end:0x0008BEA4
+    .text start:0x0008BDFC end:0x0008BEA4
 
 Code/Engine/Components/Identity_8E75C.cpp:
-    .text start:0x0008E75C end:0x0008E7E4
+    .text start:0x0008E73C end:0x0008E7E4
 
 Code/Engine/Components/Identity_9625C.cpp:
     .text start:0x0009625C end:0x000962A0
@@ -3229,7 +3232,7 @@ Code/Engine/Components/Identity_9E524.cpp:
     .text start:0x0009E524 end:0x0009E568
 
 Code/Engine/Components/Identity_9FF70.cpp:
-    .text start:0x0009FF70 end:0x0009FFF8
+    .text start:0x0009FF50 end:0x0009FFF8
 
 Code/Engine/Components/Identity_A06FC.cpp:
     .text start:0x000A06FC end:0x000A0740
@@ -3247,16 +3250,16 @@ Code/Engine/Components/Identity_A18D8.cpp:
     .text start:0x000A18D8 end:0x000A191C
 
 Code/Engine/Components/Identity_ACC88.cpp:
-    .text start:0x000ACC88 end:0x000ACD10
+    .text start:0x000ACC68 end:0x000ACD10
 
 Code/Engine/Components/Identity_B4610.cpp:
-    .text start:0x000B4610 end:0x000B4698
+    .text start:0x000B45F0 end:0x000B4698
 
 Code/Engine/Components/Identity_C5ABC.cpp:
-    .text start:0x000C5ABC end:0x000C5B44
+    .text start:0x000C5A9C end:0x000C5B44
 
 Code/Engine/Components/Identity_C6318.cpp:
-    .text start:0x000C6318 end:0x000C63A0
+    .text start:0x000C62F8 end:0x000C63A0
 
 Code/Engine/Components/Identity_C9AC4.cpp:
     .text start:0x000C9AC4 end:0x000C9B08
@@ -3313,10 +3316,10 @@ Code/Engine/Components/Identity_CF940.cpp:
     .text start:0x000CF940 end:0x000CF984
 
 Code/Engine/Components/Identity_EAEA8.cpp:
-    .text start:0x000EAEA8 end:0x000EAF30
+    .text start:0x000EAE88 end:0x000EAF30
 
 Code/Engine/Components/Identity_EC088.cpp:
-    .text start:0x000EC088 end:0x000EC110
+    .text start:0x000EC068 end:0x000EC110
 
 Code/Engine/Components/Identity_EF33C.cpp:
     .text start:0x000EF33C end:0x000EF380
@@ -3367,46 +3370,46 @@ Code/Engine/Components/Identity_14CE90.cpp:
     .text start:0x0014CE90 end:0x0014CED4
 
 Code/Engine/Components/Identity_180C24.cpp:
-    .text start:0x00180C24 end:0x00180CAC
+    .text start:0x00180C04 end:0x00180CAC
 
 Code/Engine/Components/Identity_186284.cpp:
-    .text start:0x00186284 end:0x0018630C
+    .text start:0x00186264 end:0x0018630C
 
 Code/Engine/Components/Identity_18EB24.cpp:
-    .text start:0x0018EB24 end:0x0018EBAC
+    .text start:0x0018EB04 end:0x0018EBAC
 
 Code/Engine/Components/Identity_193614.cpp:
     .text start:0x00193614 end:0x0019369C
 
 Code/Engine/Components/Identity_1A8768.cpp:
-    .text start:0x001A8768 end:0x001A87F0
+    .text start:0x001A8748 end:0x001A87F0
 
 Code/Engine/Components/Identity_1AC3B4.cpp:
-    .text start:0x001AC3B4 end:0x001AC43C
+    .text start:0x001AC394 end:0x001AC43C
 
 Code/Engine/Components/Identity_1B129C.cpp:
-    .text start:0x001B129C end:0x001B1324
+    .text start:0x001B127C end:0x001B1324
 
 Code/Engine/Components/Identity_1B1D10.cpp:
-    .text start:0x001B1D10 end:0x001B1D98
+    .text start:0x001B1CF0 end:0x001B1D98
 
 Code/Engine/Components/Identity_1D7214.cpp:
-    .text start:0x001D7214 end:0x001D729C
+    .text start:0x001D71F4 end:0x001D729C
 
 Code/Engine/Components/Identity_1DA4E0.cpp:
-    .text start:0x001DA4E0 end:0x001DA568
+    .text start:0x001DA4C0 end:0x001DA568
 
 Code/Engine/Components/Identity_1DAC24.cpp:
-    .text start:0x001DAC24 end:0x001DACAC
+    .text start:0x001DAC04 end:0x001DACAC
 
 Code/Engine/Components/Identity_1DC0DC.cpp:
-    .text start:0x001DC0DC end:0x001DC164
+    .text start:0x001DC0BC end:0x001DC164
 
 Code/Engine/Components/Identity_1EDB6C.cpp:
     .text start:0x001EDB6C end:0x001EDBB0
 
 Code/Engine/Components/Identity_1F2CEC.cpp:
-    .text start:0x001F2CEC end:0x001F2D74
+    .text start:0x001F2CCC end:0x001F2D74
 
 Code/Engine/Components/Identity_22BB04.cpp:
     .text start:0x0022BB04 end:0x0022BB48
@@ -3415,16 +3418,16 @@ Code/Engine/Components/Identity_2310A8.cpp:
     .text start:0x002310A8 end:0x002310EC
 
 Code/Engine/Components/Identity_24DFD4.cpp:
-    .text start:0x0024DFD4 end:0x0024E05C
+    .text start:0x0024DFB4 end:0x0024E05C
 
 Code/Engine/Components/Identity_262954.cpp:
-    .text start:0x00262954 end:0x002629DC
+    .text start:0x00262934 end:0x002629DC
 
 Code/Engine/Components/Identity_26513C.cpp:
-    .text start:0x0026513C end:0x002651C4
+    .text start:0x0026511C end:0x002651C4
 
 Code/Engine/Components/Identity_2B9D40.cpp:
-    .text start:0x002B9D40 end:0x002B9DC8
+    .text start:0x002B9D20 end:0x002B9DC8
 
 Code/Engine/Components/Identity_2DE3CC.cpp:
     .text start:0x002DE3CC end:0x002DE410
@@ -3481,10 +3484,10 @@ Code/Engine/Components/Identity_2FE730.cpp:
     .text start:0x002FE730 end:0x002FE774
 
 Code/Engine/Components/Identity_2FE8D0.cpp:
-    .text start:0x002FE8D0 end:0x002FE958
+    .text start:0x002FE8B0 end:0x002FE958
 
 Code/Engine/Components/Identity_2FEC84.cpp:
-    .text start:0x002FEC84 end:0x002FED0C
+    .text start:0x002FEC64 end:0x002FED0C
 
 Code/Engine/Components/Identity_2FFDE8.cpp:
     .text start:0x002FFDE8 end:0x002FFE2C
@@ -3637,7 +3640,7 @@ Code/Engine/Components/Identity_359B1C.cpp:
     .text start:0x00359B1C end:0x00359B60
 
 Code/Engine/Components/Identity_359ED4.cpp:
-    .text start:0x00359ED4 end:0x00359F5C
+    .text start:0x00359EB4 end:0x00359F5C
 
 Code/Engine/Components/Identity_35AC0C.cpp:
     .text start:0x0035AC0C end:0x0035AC50
@@ -3646,7 +3649,7 @@ Code/Engine/Components/Identity_35ACD8.cpp:
     .text start:0x0035ACD8 end:0x0035AD1C
 
 Code/Engine/Components/Identity_35B020.cpp:
-    .text start:0x0035B020 end:0x0035B0A8
+    .text start:0x0035B000 end:0x0035B0A8
 
 Code/Engine/Components/Identity_35B864.cpp:
     .text start:0x0035B864 end:0x0035B8A8
@@ -3655,7 +3658,7 @@ Code/Engine/Components/Identity_35B930.cpp:
     .text start:0x0035B930 end:0x0035B974
 
 Code/Engine/Components/Identity_35BE50.cpp:
-    .text start:0x0035BE50 end:0x0035BED8
+    .text start:0x0035BE30 end:0x0035BED8
 
 Code/Engine/Components/Identity_35CAA4.cpp:
     .text start:0x0035CAA4 end:0x0035CAE8
@@ -3664,7 +3667,7 @@ Code/Engine/Components/Identity_35CB94.cpp:
     .text start:0x0035CB94 end:0x0035CBD8
 
 Code/Engine/Components/Identity_35CF54.cpp:
-    .text start:0x0035CF54 end:0x0035CFDC
+    .text start:0x0035CF34 end:0x0035CFDC
 
 Code/Engine/Components/Identity_35DAC8.cpp:
     .text start:0x0035DAC8 end:0x0035DB0C
@@ -3673,7 +3676,7 @@ Code/Engine/Components/Identity_35DBB8.cpp:
     .text start:0x0035DBB8 end:0x0035DBFC
 
 Code/Engine/Components/Identity_35DF28.cpp:
-    .text start:0x0035DF28 end:0x0035DFB0
+    .text start:0x0035DF08 end:0x0035DFB0
 
 Code/Engine/Components/Identity_35F658.cpp:
     .text start:0x0035F658 end:0x0035F69C
@@ -3682,7 +3685,7 @@ Code/Engine/Components/Identity_35F724.cpp:
     .text start:0x0035F724 end:0x0035F768
 
 Code/Engine/Components/Identity_35FDD4.cpp:
-    .text start:0x0035FDD4 end:0x0035FE5C
+    .text start:0x0035FDB4 end:0x0035FE5C
 
 Code/Engine/Components/Identity_360A88.cpp:
     .text start:0x00360A88 end:0x00360ACC
@@ -3691,7 +3694,7 @@ Code/Engine/Components/Identity_360C28.cpp:
     .text start:0x00360C28 end:0x00360C6C
 
 Code/Engine/Components/Identity_3612B4.cpp:
-    .text start:0x003612B4 end:0x0036133C
+    .text start:0x00361294 end:0x0036133C
 
 Code/Engine/Components/Identity_363410.cpp:
     .text start:0x00363410 end:0x00363454
@@ -3706,7 +3709,7 @@ Code/Engine/Components/Identity_366AE8.cpp:
     .text start:0x00366AE8 end:0x00366B2C
 
 Code/Engine/Components/Identity_366DE4.cpp:
-    .text start:0x00366DE4 end:0x00366E6C
+    .text start:0x00366DC4 end:0x00366E6C
 
 Code/Engine/Components/Identity_368EBC.cpp:
     .text start:0x00368EBC end:0x00368F00
@@ -3784,7 +3787,7 @@ Code/Engine/Components/Identity_3891A8.cpp:
     .text start:0x003891A8 end:0x003891EC
 
 Code/Engine/Components/Identity_389C3C.cpp:
-    .text start:0x00389C3C end:0x00389CC4
+    .text start:0x00389C1C end:0x00389CC4
 
 Code/Engine/Components/Identity_38B500.cpp:
     .text start:0x0038B500 end:0x0038B544
@@ -5587,3 +5590,9 @@ swarm/r62.cpp:
 
 swarm/r63.cpp:
     .text start:0x0047CB98 end:0x0047CBC0
+
+Code/Engine/Components/Identity_68E98.cpp:
+    .text start:0x00068E98 end:0x00068EB8
+
+Code/Engine/Components/Identity_77A70.cpp:
+    .text start:0x00077A70 end:0x00077A90

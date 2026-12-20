@@ -28,10 +28,22 @@ def trace():
         if ref != (0, 4, 10, 0x8046F6C0, 0):
             continue
         # Compare the old name with the literal, then store the interned pointer.
-        if word(pc - 12) != 0x7C001840 or word(pc - 8) != 0x41820018:
-            continue
         store = word(pc + 4)
-        if store >> 21 != 0x483 or word(pc - 16) >> 21 != 0x1C3:
+        if store >> 21 != 0x483:
+            continue
+        if word(pc - 12) == 0x7C001840 and word(pc - 8) == 0x41820018:
+            literal = pc - 16
+            arg = 3
+        elif (word(pc - 4) == 0x7C832378 and word(pc - 12) == 0x4182001C
+              and word(pc - 36) == 0x7C072040
+              and word(pc - 44) == (0x80E00000 | (store & 0x1FFFFF))):
+            # Health registration schedules color initialization around the
+            # r7/r4 comparison and moves the literal to r3 just before Intern.
+            literal = pc - 48
+            arg = 4
+        else:
+            continue
+        if word(literal) >> 21 != (14 << 5 | arg):
             continue
         register = (store >> 16) & 31
         first = starts[bisect_right(starts, pc) - 1]
@@ -47,9 +59,9 @@ def trace():
             continue
 
         # A negative low half may be paired with an adjusted high displacement.
-        reg = (word(pc - 16) >> 16) & 31
-        offset = signed(pc - 16)
-        for at in range(pc - 20, max(first - 1, pc - 52), -4):
+        reg = (word(literal) >> 16) & 31
+        offset = signed(literal)
+        for at in range(literal - 4, max(first - 1, literal - 36), -4):
             op = word(at)
             if (op >> 21) & 31 != reg:
                 continue

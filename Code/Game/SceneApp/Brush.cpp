@@ -503,12 +503,9 @@ Entity* CloneStream(Brush* brush, void* source, const void* position, int option
 
 #ifdef RANGE_BrushRelease
 // SEME4Q REL 1 0xA9DEC..0xAA030. Unknown virtual slots retain their offsets.
-struct Entity;
-struct Interface { unsigned tag; };
-struct ComponentBase { char unknown[8]; };
-struct Component : ComponentBase, Interface { char pad0C[0x58-0xC]; unsigned char flag58; };
-struct Handle { unsigned int value; };
-struct Manager { char pad[0x68]; Handle player; };
+#include "Components/ComponentLookup.h"
+#include "Entities/EntityLookup.h"
+struct Component { char unknown[0x58]; unsigned char flag58; };
 struct Brush { char pad[0x134]; Handle paint, thinner; };
 struct EntityBase {
     virtual void slot08();
@@ -549,53 +546,38 @@ struct EntityBase {
     virtual ReturnedName GetName();
     char pad04[4];
 };
-struct Entity : EntityBase, Interface {
-    char pad0C[0xC];
-    Interface** components;
-    char pad1C[0xC];
-    char lookup[0x1C];
-    unsigned char* indices;
-};
+typedef ComponentOwner<EntityBase> Entity;
 struct Vector4 { float x,y,z,w; };
 
 extern "C" {
-extern Manager* streamHandleManager;
 extern unsigned char componentIndex;
 extern const char namePool[];
-void* GetLookup(void*);
-unsigned char LookupIndex(void*, unsigned char);
 void ReleaseProjectile(Component*);
-Interface* ResolveStreamHandle(Manager*, Handle*);
-void* GetPlayerController(Interface*);
+void* GetPlayerController(EntityView*);
 Brush* FindBrush(void*, Name*);
-void GetPosition(Interface*, Vector4*);
-void SetPosition(Interface*, Vector4*);
-void* CastStream(Interface*);
+void GetPosition(EntityView*, Vector4*);
+void SetPosition(EntityView*, Vector4*);
+void* CastStream(EntityView*);
 void SetActive(void*, int, int);
 
-#pragma dont_inline on
-Component* FindProjectile(Entity* entity);
-Component* AsProjectile(Interface* entity) {
+__declspec(noinline) Component* FindProjectile(Entity* entity);
+__declspec(noinline) Component* AsProjectile(EntityView* entity) {
     if (!entity) return 0;
     return FindProjectile(static_cast<Entity*>(entity));
 }
 
 Component* FindProjectile(Entity* entity) {
-    unsigned char id = componentIndex;
-    unsigned char slot = entity->indices ? entity->indices[id] : LookupIndex(GetLookup(entity->lookup), id);
-    if (slot == 0xff) return 0;
-    return static_cast<Component*>(entity->components[slot]);
+    return reinterpret_cast<Component*>(entity->Find<8>(componentIndex));
 }
 
-#pragma dont_inline off
 void ReleaseStreamEntity(Entity* entity) {
     ReleaseProjectile(AsProjectile(entity));
     Component* projectile = AsProjectile(entity);
     if (projectile && projectile->flag58) {
-        Manager* manager = streamHandleManager;
+        World* manager = world;
         Handle player = manager->player;
-        void* controller = GetPlayerController(!player.value ? 0 : ResolveStreamHandle(manager, &player));
-        Interface* effect;
+        void* controller = GetPlayerController(!player.id ? 0 : Resolve(manager, player));
+        EntityView* effect;
         Brush* brush = 0;
         if (controller) {
             Name name = {Intern(namePool + 0x78e0)};
@@ -604,8 +586,8 @@ void ReleaseStreamEntity(Entity* entity) {
         }
         ReturnedName name = entity->GetName();
         Handle* h = name.text[0] == 'p' ? &brush->paint : &brush->thinner;
-        manager = streamHandleManager;
-        effect = !h->value ? 0 : ResolveStreamHandle(manager, h);
+        manager = world;
+        effect = !h->id ? 0 : Resolve(manager, *h);
         ReleaseName(&name);
         if (effect) {
             Vector4 position __attribute__((aligned(16)));

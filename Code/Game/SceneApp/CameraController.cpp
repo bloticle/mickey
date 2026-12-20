@@ -1,3 +1,4 @@
+#include "Components/ComponentLookup.h"
 #include "Entities/EntityLookup.h"
 
 // Controller logic and script commands. Letterbox names have script-wrapper
@@ -43,14 +44,6 @@ struct ReferenceBase { virtual void DeleteThis() = 0; unsigned references; };
 typedef EntityView Entity;
 struct Component { virtual void AddReference() = 0; };
 struct TargetComponent : ReferenceBase, Component {};
-struct GeneralEntity : ReferenceBase, Entity {
-    char unknown0C[12];
-    Component** components;
-    char unknown1C[12];
-    void* componentTypes;
-    char unknown2C[24];
-    unsigned char* fastLookup;
-};
 struct PassHeader { unsigned unknown; };
 struct CameraPass : PassHeader {
     virtual void unknown_08() = 0;
@@ -196,11 +189,9 @@ int CameraPass_IsActive(CameraPass*);
 void Camera_ResetPass(Controller*);
 CameraPass* Camera_GetPass(Controller*);
 void Target_SetActive(TargetComponent*,int);
-void* LookupTypes(void*);
-unsigned char FindIndex(void*, unsigned char);
-TargetComponent* Camera_LookupHandle(const Handle&);
-TargetComponent* Camera_LookupEntity(Entity*);
-TargetComponent* Camera_LookupComponent(GeneralEntity*);
+__declspec(noinline) TargetComponent* Camera_LookupHandle(const Handle&);
+__declspec(noinline) TargetComponent* Camera_LookupEntity(Entity*);
+TargetComponent* Camera_LookupComponent(EntityComponents*);
 
 
 CameraPass* Camera_GetRootPass(Controller*);
@@ -251,13 +242,12 @@ void Camera_UpdateControl(Controller* camera, int enable) {
     }
 }
 
-#pragma dont_inline on
-void Camera_ToggleLetterbox(Controller* camera) {
+__declspec(noinline) void Camera_ToggleLetterbox(Controller* camera) {
     if (!letterboxService->BlocksLetterbox())
         camera->letterbox = !camera->letterbox;
 }
 
-bool Camera_GetLetterbox(const Controller* camera) { return camera->letterbox; }
+__declspec(noinline) bool Camera_GetLetterbox(const Controller* camera) { return camera->letterbox; }
 
 void Camera_SetLetterbox(Controller* camera, bool enabled) {
     if (enabled != Camera_GetLetterbox(camera))
@@ -285,30 +275,24 @@ void Camera_RestoreTarget(Controller* camera) {
     camera->savedTarget.id = 0;
 }
 
-TargetComponent* Camera_LookupHandle(const Handle& handle) {
+__declspec(noinline) TargetComponent* Camera_LookupHandle(const Handle& handle) {
     World* manager = world;
     return Camera_LookupEntity(!handle.id ? 0 : Resolve(manager,handle));
 }
 
-TargetComponent* Camera_LookupEntity(Entity* entity) {
+__declspec(noinline) TargetComponent* Camera_LookupEntity(Entity* entity) {
     if (!entity) return 0;
-    return Camera_LookupComponent(static_cast<GeneralEntity*>(entity));
+    return Camera_LookupComponent(static_cast<EntityComponents*>(entity));
 }
 
-TargetComponent* Camera_LookupComponent(GeneralEntity* entity) {
-    unsigned char id = targetLookup;
-    unsigned char index = entity->fastLookup ? entity->fastLookup[id] :
-        FindIndex(LookupTypes(&entity->componentTypes),id);
-    if (index == 0xff) return 0;
-    return static_cast<TargetComponent*>(entity->components[index]);
+__declspec(noinline) TargetComponent* Camera_LookupComponent(EntityComponents* entity) {
+    return reinterpret_cast<TargetComponent*>(entity->Find<8>(targetLookup));
 }
 
 void Camera_SetTarget(Controller* camera, const Handle& handle) { camera->target.id = handle.id; }
-#pragma dont_inline off
 Handle Camera_GetTarget(const Controller* camera) { return camera->target; }
 
-#pragma dont_inline on
-CameraPass* Camera_AcquirePass(Controller*, PassPool*);
+__declspec(noinline) CameraPass* Camera_AcquirePass(Controller*, PassPool*);
 int PassPool_Count(PassPool*);
 void CameraPass_Release(CameraPass*&);
 CameraPass* PassPool_Acquire(PassPool*);
@@ -321,7 +305,7 @@ void Camera_SwitchPass(Controller* camera) {
     Camera_SetPass(camera,next);
 }
 
-CameraPass* Camera_AcquirePass(Controller* camera, PassPool* pool) {
+__declspec(noinline) CameraPass* Camera_AcquirePass(Controller* camera, PassPool* pool) {
     if (!PassPool_Count(pool)) {
         for (int attempts = 0; attempts < 256; ++attempts) {
             if (!Camera_GetPass(camera)->CanRelease()) break;
@@ -367,15 +351,15 @@ extern Controller* camera;
 extern const float zoomDuration, zero, keep, clearValue, shortBlend;
 extern const ViewConstants angles;
 void PushVector(ScriptArgs*, const CameraPosition&);
-void Camera_ToggleLetterbox(Controller*);
-bool Camera_GetLetterbox(const Controller*);
+__declspec(noinline) void Camera_ToggleLetterbox(Controller*);
+__declspec(noinline) bool Camera_GetLetterbox(const Controller*);
 void Camera_SetLetterbox(Controller*, bool);
 void Camera_SetEnabled(Controller*, int);
 void Camera_SaveTarget(Controller*);
 void Camera_RestoreTarget(Controller*);
 void Camera_SetTarget(Controller*, const Handle&);
 Handle Camera_GetTarget(const Controller*);
-TargetComponent* Camera_LookupHandle(const Handle&);
+__declspec(noinline) TargetComponent* Camera_LookupHandle(const Handle&);
 void Target_SetActive(TargetComponent*, int);
 void Zoom(CameraPass*, int, float);
 void EnableOcclusion(CameraPass*, bool);

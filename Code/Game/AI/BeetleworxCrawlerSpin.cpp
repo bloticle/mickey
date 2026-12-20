@@ -1,3 +1,4 @@
+#include "Components/ComponentLookup.h"
 #include "Entities/EntityLookup.h"
 #include "Name.h"
 
@@ -147,14 +148,6 @@ struct Collider;
 #endif
 struct ChildIterator { unsigned long long cursor; };
 struct EffectController;
-struct EntityComponents {
-    char unknown00[0x18];
-    char** components;
-    char unknown1C[12];
-    char lookup[0x1C];
-    unsigned char* indices;
-};
-
 extern "C" {
 extern unsigned char effectType;
 Collider* GetCollider(EntityView*);
@@ -175,8 +168,6 @@ int Different(ChildIterator*, ChildIterator*);
 void SetDeferred(Spin*, int);
 void StartEffect(EntityView*, Name*, int);
 void StopEffect(EntityView*, Name*, int);
-void* GetLookup(void*);
-unsigned char FindTypeIndex(void*, unsigned char);
 
 inline EntityView* Lookup(const Handle& handle) {
     World* registry = world;
@@ -447,8 +438,7 @@ EffectController* FindEffectController(EntityComponents*);
 EffectController* ControllerFromView(EntityView* view) {
     if (!view)
         return 0;
-    Entity* owner = static_cast<Entity*>(view);
-    return FindEffectController(reinterpret_cast<EntityComponents*>(owner));
+    return FindEffectController(static_cast<EntityComponents*>(view));
 }
 #endif
 
@@ -484,16 +474,7 @@ void UpdateEffect(Spin* self, int enabled) {
 
 #ifdef RANGE_CrawlerLookup
 EffectController* FindEffectController(EntityComponents* entity) {
-    unsigned char type = effectType;
-    unsigned char index = entity->indices
-        ? entity->indices[type]
-        : FindTypeIndex(GetLookup(entity->lookup), type);
-    if (index == 0xFF)
-        return 0;
-    char* component = entity->components[index];
-    if (component)
-        component -= 0x14;
-    return reinterpret_cast<EffectController*>(component);
+    return reinterpret_cast<EffectController*>(entity->Find<0x14>(effectType));
 }
 #endif
 

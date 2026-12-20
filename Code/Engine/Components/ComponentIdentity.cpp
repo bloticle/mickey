@@ -40,32 +40,27 @@ ComponentPath* RootPath(ComponentPath* out, const void*) {
 #else
 #include "Name.h"
 
-struct EntityComponents {
-    char unknown00[0x18];
-    char** components;
-    char unknown1C[12];
-    char lookup[0x1C];
-    unsigned char* indices;
-};
+#include "Components/ComponentLookup.h"
 
 extern "C" {
-void* GetLookup(void*);
-unsigned char FindTypeIndex(void*, unsigned char);
 ComponentPath* RootPath(ComponentPath*, const void*);
+
+#if defined(COMPONENT_VIEW) || defined(COMPONENT_LOOKUP)
+__declspec(noinline) void* LookupComponent(EntityComponents*);
+#endif
+
+#ifdef COMPONENT_VIEW
+void* FromInterface(EntityView* view) {
+    if (!view)
+        return 0;
+    return LookupComponent(static_cast<EntityComponents*>(view));
+}
+#endif
 
 #ifdef COMPONENT_LOOKUP
 extern unsigned char typeId;
 void* LookupComponent(EntityComponents* entity) {
-    unsigned char type = typeId;
-    unsigned char index = entity->indices
-        ? entity->indices[type]
-        : FindTypeIndex(GetLookup(entity->lookup), type);
-    if (index == 0xFF)
-        return 0;
-    char* component = entity->components[index];
-    if (component)
-        component -= INTERFACE_OFFSET;
-    return component;
+    return entity->Find<INTERFACE_OFFSET>(typeId);
 }
 #endif
 

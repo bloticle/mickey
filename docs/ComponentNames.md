@@ -6,12 +6,14 @@ Offsets are hexadecimal and relative to the indicated REL section. Regenerate wi
 
 | Name | Registration .text | Literal .rodata | Storage .bss | Getters .text |
 | --- | ---: | ---: | ---: | --- |
+| `AIBrainComponent` | 2DCA08 | 1B22C | 26C8C | 2DE4BC |
 | `AIHintComponent` | 2E0880 | 1B5A0 | 26D88 | 2E0EEC |
 | `AIPathDatabaseComponent` | 2E250C | 1B6BE | 26E58 | 2E2E6C |
 | `AmmoRechargeComponent` | 2E2F64 | 1B79B | 26EDC | 2E3ED4 |
 | `AnimationComponentGB` | 2F3DCC | 1F2C1 | 278AC | 2F4F1C |
 | `AnimationSyncComponent` | 2F8BA4 | 1F4C5 | 27958 | 2F9074 |
 | `ArsenalComponent` | 2F94A0 | 1F4EA | 27994 | 2FABD0 |
+| `AttractRepelComponent` | 2FB858 | 1F5D7 | 279E0 | 2FC17C |
 | `AudioControllerComponent` | 2FD470 | 1F72E | 27A80 | 2FE238 |
 | `BasicAIControllerComponent` | 2FF06C | 1F89C | 27B00 | 2FFDE8 |
 | `BasicMotionControllerComponent` | 301878 | 1FA97 | 27C2C | 3048C8 |
@@ -26,10 +28,16 @@ Offsets are hexadecimal and relative to the indicated REL section. Regenerate wi
 | `DeathRewardComponent` | 748C8 | 68F6 | 80C | 76180 |
 | `DecalComponent` | 315EEC | 2083E | 27FEC | 316470 |
 | `DynamicallyLitComponent` | 316D3C | 2089F | 2803C | 317400 |
+| `EntityTrackerComponent` | 31748C | 208EE | 280C8 | 3184F4 |
 | `ExplodeComponent` | 319C80 | 20AC7 | 2813C | 31A49C |
 | `FXComponent` | 31AEFC | 20BB7 | 28194 | 31B490 |
 | `GameEventsComponent` | 31D2AC | 20CC5 | 28204 | 31DF9C |
+| `GuardianControllerComponent` | 78274 | 6BA3 | 8B8 | 798BC |
+| `GuardianHintComponent` | 7EFD0 | 71C6 | 960 | 7F9B8 |
+| `GuardianManagerComponent` | 80410 | 72CE | 9E0 | 811D0 |
+| `HealthComponent` | 3214D0 | 20EC4 | 282A0 | 3239CC |
 | `InputOutputComponent` | 324F04 | 211CA | 28358 | 325E68 |
+| `InventoryComponent` | 341DB4 | 21678 | 2C15C | 3431A8 |
 | `JPS Light` | 34980C | 21CCA | 2C520 | 34AE28 |
 | `JPSCameraComponent` | 346420 | 21A36 | 2C318 | 347DBC |
 | `JPSLightBakingComponent` | 3485C0 | 21B96 | 2C3CC | 3496B4 |
@@ -38,6 +46,7 @@ Offsets are hexadecimal and relative to the indicated REL section. Regenerate wi
 | `JPSPrefabComponent` | 34CA04 | 21E8F | 2C654 | 34D574 |
 | `JPSSceneGraphComponent` | 34EA9C | 21FD0 | 2C740 | 35004C |
 | `JPSTransformationComponent` | 351F34 | 221D9 | 2C830 | 3530C8 |
+| `LODComponent` | 3576E8 | 2246E | 2C8A0 | 357D7C |
 | `LifetimeComponent` | 3585A0 | 224D6 | 2C8F4 | 358DE0 |
 | `LogicBranchComponent` | 3595B8 | 22582 | 2C948 | 359A50 |
 | `LogicBranchListenerComponent` | 35A708 | 22674 | 2C984 | 35AC0C |
@@ -69,9 +78,11 @@ Offsets are hexadecimal and relative to the indicated REL section. Regenerate wi
 | `PhysicsStimulusComponent` | 386DA4 | 24384 | 2D3DC | 387580 |
 | `PlayerPickupComponent` | 3885E8 | 24497 | 2D44C | 3891A8 |
 | `PressurePlateComponent` | 38AA78 | 245CC | 2D4E4 | 38B500 |
+| `ProjectileComponent` | 38C58C | 246F5 | 2D590 | 38D47C |
 | `R3MTEffectsComponent` | 3AAC30 | 24AD4 | 31370 | 3ABFAC |
 | `RadialEffectComponent` | 3ADA50 | 24DE7 | 31400 | 3AE23C |
 | `RenderProxyComponent` | 3AF0B0 | 24E88 | 31440 | 3AF524 |
+| `RenderSceneEffectsComponent` | 3AFE70 | 24F65 | 31558 | 3B09A8 |
 | `RotatorComponent` | 3B1AC0 | 2511A | 315DC | 3B2894 |
 | `ScriptComponent` | 3B3A2C | 25223 | 31644 | 3B3E84 |
 | `SeedPointComponent` | 3B415C | 2526A | 31694 | 3B461C |
@@ -82,7 +93,11 @@ Offsets are hexadecimal and relative to the indicated REL section. Regenerate wi
 | `SplineKnotComponent` | 3BEA54 | 2580C | 318EC | 3BFD6C |
 | `SplineTrackerComponent` | 3C1C70 | 259BF | 31954 | 3C2510 |
 | `StatusComponent` | 3C4FFC | 25ADB | 319C4 | 3C52DC |
+| `StimulusReflectComponent` | 3C53D4 | 25AF5 | 31A44 | 3C62B0 |
 | `StimulusSpawnerComponent` | A080C | 890C | DEC | A0C1C |
+| `StunRadiusComponent` | 3C6A78 | 25C6B | 31AC0 | 3C7064 |
+| `TargetableComponent` | 3C74CC | 25CAB | 31B28 | 3C7BFC |
+| `TeamComponent` | 3C8364 | 25CF9 | 31B98 | 3C90D8 |
 | `TemplateSpawnerComponent` | 3C9FDC | 25EB9 | 31C3C | 3CAFBC |
 | `TriggerDamageComponent` | 3CCA7C | 26077 | 31CF0 | 3CD3DC |
 | `TriggerPlaneComponent` | 3CE194 | 26150 | 31D54 | 3CE8B4 |
@@ -91,4 +106,5 @@ Offsets are hexadecimal and relative to the indicated REL section. Regenerate wi
 | `TriggerVolumeProxyComponent` | 3D1DB4 | 262EA | 31E6C | 3D2030 |
 | `TurretComponent` | 3D20B8 | 26329 | 31EF0 | 3D2D84 |
 | `UsableComponent` | 3D3CA4 | 26435 | 31F74 | 3D47A0 |
+| `VendingComponent` | 3D4EA8 | 264B4 | 31FE4 | 3D5560 |
 | `WeaponComponent` | 3D8B74 | 26832 | 321EC | 3D9E84 |

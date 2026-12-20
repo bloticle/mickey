@@ -24,7 +24,9 @@ The engine disables interrupts around each count update and restores the previou
 
 The [name getter index](ComponentNames.md) connects registration code to methods through their shared storage. For example, Mickey's player controller stores its name at .bss+0xA2C and copies it at .text+0x8842C. The motion controller uses .bss+0xB60 and .text+0x9625C.
 
-The [component lookup](../Code/Engine/Components/ComponentIdentity.cpp) reads an entity's cached byte index if available. Otherwise it searches the entity's type lookup. Index 255 means absent. A non-null interface pointer is adjusted by 8 or 20 bytes to reach the component object.
+The [shared component lookup](../Code/Engine/Components/ComponentLookup.h) starts with the entity interface at offset 8. The entity stores component pointers at 0x18, a fallback lookup source at 0x28 and a cached index map at 0x44. When the cache is missing, [FindTypeIndex](../Code/Engine/Components/ComponentLookup.cpp) follows the source recursively. The compiler inlines four recursive calls in the retail routine. Index 255 means absent. A non-null interface pointer is adjusted by 8 or 20 bytes to reach the component object.
+
+The [dispatch table evidence](ComponentLookup.md) connects name getters to type IDs and lookup routines. For example, Health uses the name at .rodata+0x20EC4 and reads its type ID at .bss+0x282E0. Camera targets, brush projectiles and crawler effects all use the shared lookup.
 
 ## Property defaults
 

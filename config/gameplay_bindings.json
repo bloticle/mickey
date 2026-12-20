@@ -32,13 +32,11 @@
     "UpdateDefault": "fn_1_739B4"
   },
   "CameraController": {
-    "$engine": "world Resolve",
+    "$engine": "world Resolve GetLookup FindTypeIndex",
     "CameraPass_IsActive": "fn_1_1DB12C",
     "Camera_ResetPass": "fn_1_B67C",
     "Camera_GetPass": "fn_1_1DA374",
     "Target_SetActive": "fn_1_6EAB0",
-    "LookupTypes": "fn_1_E24",
-    "FindIndex": "fn_1_D78",
     "CameraPass_Configure": "fn_1_1DC760",
     "Camera_GetRootPass": "fn_1_1DA3D4",
     "Player_GetControl": "fn_1_6B64",
@@ -108,17 +106,13 @@
     "GuardianManager_UnleashOneGuardian": "fn_1_822FC"
   },
   "BrushRelease": {
-    "$engine": "Intern ReleaseName",
+    "$engine": "Intern ReleaseName GetLookup FindTypeIndex world Resolve",
     "AsProjectile": "fn_1_A9DEC",
     "FindProjectile": "fn_1_A9E0C",
     "ReleaseStreamEntity": "fn_1_A9E94",
     "componentIndex": "lbl_1_bss_2D5C0",
-    "streamHandleManager": "lbl_1_bss_111C0",
     "namePool": "lbl_1_rodata_780",
-    "GetLookup": "fn_1_E24",
-    "LookupIndex": "fn_1_D78",
     "ReleaseProjectile": "fn_1_38EA78",
-    "ResolveStreamHandle": "fn_1_1238F4",
     "GetPlayerController": "fn_1_57F8",
     "FindBrush": "fn_1_8B120",
     "GetPosition": "fn_1_296B00",
@@ -573,8 +567,7 @@
   "CrawlerLookup": {
     "FindEffectController": "fn_1_4B770",
     "effectType": "lbl_1_bss_27A20",
-    "GetLookup": "fn_1_E24",
-    "FindTypeIndex": "fn_1_D78"
+    "$engine": "GetLookup FindTypeIndex"
   },
   "CrawlerDeferred": {
     "$engine": "world Resolve",
@@ -1085,5 +1078,8 @@
   },
   "NameStorage": {
     "$engine": "arenas arenaMode GetHeader IsStaticText"
+  },
+  "ComponentLookup": {
+    "$engine": "GetLookup FindTypeIndex"
   }
 }

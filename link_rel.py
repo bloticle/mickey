@@ -73,10 +73,15 @@ def module(split):
                 symbol='fn_1_'+key.removeprefix('Identity_')
                 aliases=['-sdata','0','-sdata2','0']
                 if method=='LOOKUP':
-                    type_id,offset=params
+                    type_id,offset,*view=params
                     aliases+=['-DCOMPONENT_LOOKUP','-DLookupComponent='+symbol,
                               '-DtypeId='+type_id,f'-DINTERFACE_OFFSET={offset}',
-                              '-DGetLookup=fn_1_E24','-DFindTypeIndex=fn_1_D78']
+                              *imports('GetLookup','FindTypeIndex')]
+                    if view:
+                        aliases+=['-DCOMPONENT_VIEW','-DFromInterface='+view[0]]
+                elif method=='VIEW':
+                    aliases+=['-DCOMPONENT_VIEW','-DFromInterface='+symbol,
+                              '-DLookupComponent='+params[0]]
                 elif method=='COPY_NAME':
                     aliases+=['-DCOMPONENT_NAME','-DCopyName='+symbol,
                               '-DregisteredName='+params[0],*imports('RetainName')]
