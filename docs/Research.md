@@ -26,6 +26,10 @@ The original source spelling, class identities, argument types and translation u
 
 Run `python -m tools.rel_diff build/BrushOrigin.o 0xA8188 0xA83A8` after building. Supply a complete object text range in REL section offsets with an exclusive end. The comparison resolves local PowerPC REL24 calls and checks import sites, relocation types, targets and addends. Unknown symbols fail the comparison. Use `python tests/rel_diff.py` to test deliberate code, branch and import mutations. A passing object comparison still requires the complete link and retail verification.
 
+### Batch comparison
+
+After a successful build, use `python -m tools.rel_batch --all` to check the text and relocations of every object listed in `config/rel-splits.txt`. To check related methods together, pass one or more source paths, for example `python -m tools.rel_batch Code/Engine/Containers/HashTable.cpp Code/Engine/Containers/Array.cpp`. The command follows the source mappings used by the progress report. It reads existing objects, so rebuild after source or compiler changes. Use full binary verification for module startup code outside the explicit splits, data, padding and relocation stream encoding.
+
 ## Middleware references
 
 Gamebryo 2.6 and Havok 2012.2 are comparison sources. Neither version is established as the exact revision used by the game.
@@ -67,4 +71,6 @@ Cleanup walks live nodes before draining the free list. A table with a backing p
 
 The rebuild at .text+0x138FC4 reserves a temporary array for the current entry count, then saves node pointers by walking a four-word iterator. It clears the bucket count, resizes the bucket array and reinserts the original nodes. The temporary array owns only pointers. This is why the same routine can serve tables whose nodes have different payload sizes. The iterator step at .text+0x13E2E8 follows a link at offset 8 and resets the previous node when moving to a different bucket. That offset is specific to the corresponding layout.
 
-The host test rebuilds a two-bucket table with colliding keys into five buckets and back. It checks that the original nodes, values and free list survive. The test supplies local stand-ins for the beginning iterator and temporary-array insertion. Full REL comparison checks the retail call targets independently.
+The host test rebuilds a two-bucket table with colliding keys into five buckets and back. It checks that the original nodes, values and free list survive. The test uses the recovered beginning iterator and supplies a local stand-in for temporary-array insertion. Full REL comparison checks the retail call targets independently.
+
+The beginning iterator at .text+0x140888 returns the end iterator immediately for a zero-length bucket array. Otherwise it scans for the first nonempty bucket. CodeWarrior with `-opt nocse` reloads the count inside that loop as observed on Wii. The other traversal methods share a single link field but its offset ranges from 4 through 0x5F8. Each binding with an explicit `NODE_LINK_OFFSET` uses an opaque payload of the corresponding size.

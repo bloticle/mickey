@@ -1,10 +1,15 @@
 // Chained hash tables with 16-bit bucket counts. The recovered specializations
-// store a four-byte key and four-byte value. Their actual types vary.
+// use different payload layouts. Only methods that access keys and values
+// directly assume a four-byte key followed by a four-byte value.
 typedef unsigned short Index;
 typedef unsigned Word;
 struct Node {
+#ifdef NODE_LINK_OFFSET
+    char payload[NODE_LINK_OFFSET];
+#else
     Word key;
     Word value;
+#endif
     Node* next;
 };
 typedef unsigned (*Hash)(const Word&);
@@ -226,9 +231,35 @@ void Clear(Table* self) {
     self->size = 0;
 }
 #endif
+
 #ifdef HASH_SIZE
 int Size(Table* self) {
     return self->size;
+}
+#endif
+
+#ifdef HASH_BEGIN
+void End(Iterator*, Table*);
+void Begin(Iterator* out, Table* self) {
+    unsigned bucket;
+    Node* node;
+    Node** heads;
+    if (!self->buckets.count) {
+        End(out, self);
+        return;
+    }
+    heads = self->buckets.data;
+    bucket = 0;
+    node = heads[0];
+    while (!node) {
+        if (++bucket >= self->buckets.count)
+            break;
+        node = heads[Index(bucket)];
+    }
+    out->owner = self;
+    out->bucket = bucket;
+    out->current = node;
+    out->previous = 0;
 }
 #endif
 
@@ -244,7 +275,6 @@ void Advance(Iterator* it) {
     }
 }
 #endif
-
 
 #ifdef HASH_REBUILD
 struct NodeList : Buckets {

@@ -2,20 +2,20 @@
 
 Counts cover linked source ranges in the mixed build. Eight bytes of DOL zero-initialized arena state are excluded from file totals. The REL exception index remains unrecovered. Offsets and addresses are hexadecimal. BSS occupies no file bytes.
 
-**543,752 of 14,124,120 file bytes** are attributed to linked source (3.8498%). Both binaries still depend on retail objects.
+**550,088 of 14,124,120 file bytes** are attributed to linked source (3.8947%). Both binaries still depend on retail objects.
 
 | Target | Recovered | Remaining |
 |---|---:|---:|
 | sys/main.dol | 2,280 | 7,316,216 |
-| files/MickeyF213923.213924.rel | 541,472 | 6,264,152 |
+| files/MickeyF213923.213924.rel | 547,808 | 6,257,816 |
 
-Named source files account for 304,152 REL code bytes. Repeated destructor implementations account for another 168,632 bytes. [Registered factories](src/unidentified/RegisteredFactories.cpp) account for 66,880 bytes. Their class identities remain provisional.
+Named source files account for 310,488 REL code bytes. Repeated destructor implementations account for another 168,632 bytes. [Registered factories](src/unidentified/RegisteredFactories.cpp) account for 66,880 bytes. Their class identities remain provisional.
 
 ## Named REL source ranges
 
 | Source | Code bytes |
 |---|---:|
-| [HashTable.cpp](Code/Engine/Containers/HashTable.cpp) | 107,372 |
+| [HashTable.cpp](Code/Engine/Containers/HashTable.cpp) | 113,708 |
 | [Array.cpp](Code/Engine/Containers/Array.cpp) | 80,072 |
 | [ComponentIdentity.cpp](Code/Engine/Components/ComponentIdentity.cpp) | 26,928 |
 | [PropertyNames.cpp](Code/Engine/Components/PropertyNames.cpp) | 25,624 |
@@ -43,7 +43,7 @@ Named source files account for 304,152 REL code bytes. Repeated destructor imple
 | Region | File offset | Address | Bytes | Recovered |
 |---|---:|---:|---:|---:|
 | header + table | 00000000 |  | 324 | 0 |
-| section 1 (code) | 00000144 |  | 4899484 | 541460 |
+| section 1 (code) | 00000144 |  | 4899484 | 547796 |
 | section 2 | 004AC3E0 |  | 170712 | 0 |
 | section 3 | 004D5EB8 |  | 276 | 4 |
 | section 4 | 004D5FCC |  | 12 | 8 |

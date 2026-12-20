@@ -13,6 +13,10 @@ for source, ranges in groups.items():
 
 def source_for(name):
     key = Path(name).stem
+    if name.startswith('unidentified/Registered_'):
+        return 'unidentified/RegisteredFactories.cpp'
+    if name.startswith('unidentified/destructors/Members_'):
+        return 'unidentified/destructors/MemberCleanup.cpp'
     if key.startswith(('ArrayInsert_', 'ArrayAllocators_')):
         return 'Code/Engine/Containers/Array.cpp'
     if key.startswith('Identity_'):

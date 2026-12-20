@@ -6,6 +6,7 @@
 #define HASH_READ
 #define HASH_REPLACE
 #define HASH_CLEAR
+#define HASH_BEGIN
 #define HASH_SIZE
 #define HASH_ADVANCE
 #define HASH_REBUILD
@@ -26,17 +27,7 @@ Node** Allocate(const Allocator&, unsigned bytes, const Tag&) {
 }
 void FreeBuckets(const Allocator&, Node** data) { std::free(data); }
 void Free(void* data) { ++released; std::free(data); }
-// Host substitutes for two independently linked calls in Rebuild.
-void Begin(Iterator* out, Table* self) {
-    End(out, self);
-    for (unsigned i = 0; i < self->buckets.count; ++i) {
-        if (self->buckets.data[i]) {
-            out->bucket = i;
-            out->current = self->buckets.data[i];
-            return;
-        }
-    }
-}
+// Host substitute for the independently linked temporary array insertion.
 void Insert(NodeList* nodes, unsigned index, Node* const& node) {
     assert(index == nodes->count && index < nodes->capacity);
     nodes->data[nodes->count++] = node;
@@ -50,6 +41,8 @@ int main() {
     Iterator it;
     Position pos;
     Init(&table, 0, 0, hashKey, equalKey);
+    Begin(&it, &table);
+    assert(!it.current && it.bucket == 0);
     Find(&it, &table, 7);
     assert(it.owner == &table && !it.current && !it.previous && it.bucket == 0);
     Read(&pos, &table, 7);
@@ -91,6 +84,8 @@ int main() {
     assert(table.buckets.data[1] == second && second->next == replacement);
     assert(!replacement->next && replacement->value == 77);
     Clear(&table);
+    Begin(&it, &table);
+    assert(!it.current && it.bucket == table.buckets.count);
     assert(keys == 3 && values == 2 && released == 1);
     assert(!table.size && !table.pool && !table.available);
     assert(!table.buckets.data[0] && !table.buckets.data[1]);

@@ -50,6 +50,8 @@ def module(split):
                 source=source_for(source)
                 method=key.split('_')[0].removeprefix('Hash').upper()
                 aliases=['-use_lmw_stmw','on','-sdata','0','-sdata2','0','-DHASH_'+method]
+                if method=='BEGIN':
+                    aliases+=['-opt','nocse']
                 aliases+=[f'-D{k}={v}' for k,v in hash_tables[key].items()]
             elif key in identities:
                 source=source_for(source)

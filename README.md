@@ -22,8 +22,8 @@ The goal is to recover readable C and C++ for Disney Epic Mickey, from the game 
 | Target | Source bytes | File bytes | Recovered |
 | --- | ---: | ---: | ---: |
 | `main.dol` | 2,280 | 7,318,496 | 0.0312% |
-| `MickeyF213923.213924.rel` | 541,472 | 6,805,624 | 7.9562% |
-| **Total** | **543,752** | **14,124,120** | **3.8498%** |
+| `MickeyF213923.213924.rel` | 547,808 | 6,805,624 | 8.0493% |
+| **Total** | **550,088** | **14,124,120** | **3.8947%** |
 
 <!-- progress:end -->
 
@@ -67,6 +67,7 @@ This splits the original DOL and REL, compiles the recovered units, links both t
 | Command | Purpose |
 | --- | --- |
 | `python retail.py verify` | Check the size and SHA-256 of both staged binaries |
+| `python -m tools.rel_batch --all` | Compare code and relocations for every explicit REL object |
 | `python -m tools.compare` | Locate differences in the latest linked outputs |
 | `python audit.py` | Refresh progress after a successful build and test rejection of altered copies |
 | `python tests/run.py` | Run the host behavior tests with g++ on PATH |

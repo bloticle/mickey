@@ -1,5 +1,6 @@
 """Compare a complete CodeWarrior .text section with one retail REL interval."""
 import argparse
+from bisect import bisect_left
 import re
 from functools import cache
 from pathlib import Path
@@ -27,13 +28,19 @@ def reference():
     return module, code, refs, symbols
 
 
+@cache
+def relocation_offsets():
+    return sorted(reference()[2])
+
+
 def compare(obj, start, end):
     module, retail, refs, symbols = reference()
     if not 0 <= start < end <= len(retail) or (start | end) & 3:
         raise ValueError('Expected aligned REL text offsets with an exclusive end')
     expected = retail[start:end]
     actual = bytearray(section(obj, b'.text'))
-    remaining = {p for p in refs if start <= p < end}
+    offsets = relocation_offsets()
+    remaining = set(offsets[bisect_left(offsets, start):bisect_left(offsets, end)])
     errors = []
     try:
         records = section(obj, b'.rela.text')
