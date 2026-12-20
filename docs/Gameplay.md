@@ -20,6 +20,18 @@ Both functions compare the read iterator with the table's end position. The owne
 Managed strings have an eight-byte header immediately before the text. The first word counts references and the upper half of the second word caches the hash bucket.
 The engine disables interrupts around each count update and restores the previous interrupt state. When a release leaves one reference, it calls the table routine at `8046FF50`.
 
+Write strings directly at their call sites. The [pooling tool](../tools/string_pools.py) resolves literals in temporary build copies so independently compiled functions can share the same storage. The REL also contains two writable copies of `"%1%"` at `.data+0xDE94` and `.data+0xDE9C`. The inventory formatter uses the first copy. The damage stimulus starts with an empty alias at `.data+0xDE98`. The [string configuration](../config/string_pools.json) records which copy belongs to each source file.
+
+## Entity controls
+
+[EntityScripts.cpp](../Code/Engine/Scripting/EntityScripts.cpp) shows how the engine handles three different ways of taking an actor out of play.
+
+* `Disable` skips the player and asks each component whether it can be disabled.
+* `DisableMotion` reaches the physics and secondary motion components first. The player has a separate controller call and a flag that gets cleared on disable and set on enable.
+* `SetAppCulled` visits the children recursively before setting the low bit in the parent's flags. `ClearAppCulled` walks the same tree.
+
+The retail `SetSpeed` callback reads the speed and entity and returns without applying the speed. `SetPercentGameSpeed` passes the supplied float directly to the [game clock](../Code/Engine/GameClock.cpp).
+
 ## Component identity
 
 The [name getter index](ComponentNames.md) connects registration code to methods through their shared storage. For example, Mickey's player controller stores its name at .bss+0xA2C and copies it at .text+0x8842C. The motion controller uses .bss+0xB60 and .text+0x9625C.

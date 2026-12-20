@@ -1,6 +1,5 @@
 #include "Scripting/ScriptContext.h"
-#include "Components/ComponentProperties.h"
-#include "Entities/GeneralEntityView.h"
+#include "Entities/ActorView.h"
 
 struct SketchChannel {
     unsigned char current, target, start;
@@ -12,12 +11,6 @@ struct SketchSettings {
 };
 struct WatchState { char unknown[0x54]; bool active; };
 struct SketchManager { char unknown[0x64]; WatchState* watch; };
-struct ChildList;
-struct EntityData {
-    char unknown00[0xD0];
-    unsigned char reserved : 4;
-    unsigned char watch : 1;
-};
 struct Body;
 struct BodyList {
     char unknown00[8];
@@ -60,22 +53,6 @@ struct Actors {
     Handle* data;
     unsigned short count, capacity;
 };
-struct ActorComponent : Unresolved<0x100, 0x174, ComponentBase> {
-    virtual bool AffectedByWatch() = 0;
-};
-struct Actor : Unresolved<0x100, 0x198, ComponentBase> {
-    virtual int ComponentCount() = 0;
-    virtual ActorComponent* ComponentAt(int) = 0;
-};
-struct Pausable : Unresolved<0x1F0, 0x2F8, NamedComponent> {
-    virtual void SetPaused(bool) = 0;
-    virtual void Pause() = 0;
-    virtual bool KeepPaused() = 0;
-    unsigned references;
-};
-
-struct WatchComponent : Pausable, ActorComponent {};
-
 extern "C" {
 extern int expectedArgs;
 extern const float normalSpeed, zero, defaultPause;
@@ -368,8 +345,8 @@ int Script_PauseWatchSketch(ScriptState* state) {
         int components = actor->ComponentCount();
         for (j = 0; j < components; ++j) {
             ActorComponent* component = actor->ComponentAt(j);
-            if (!component || !component->AffectedByWatch()) continue;
-            Pausable* primary = static_cast<WatchComponent*>(component);
+            if (!component || !component->CanDisable()) continue;
+            Pausable* primary = static_cast<ActorComponentView*>(component);
             primary->Pause();
             primary->SetPaused(true);
         }
@@ -404,8 +381,8 @@ int Script_UnpauseWatchSketch(ScriptState*) {
         int components = actor->ComponentCount();
         for (j = 0; j < components; ++j) {
             ActorComponent* component = actor->ComponentAt(j);
-            if (!component || !component->AffectedByWatch()) continue;
-            Pausable* primary = static_cast<WatchComponent*>(component);
+            if (!component || !component->CanDisable()) continue;
+            Pausable* primary = static_cast<ActorComponentView*>(component);
             if (!primary->KeepPaused()) primary->SetPaused(false);
         }
     }

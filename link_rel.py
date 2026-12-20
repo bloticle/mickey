@@ -221,7 +221,7 @@ def module(split):
                 aliases+=['-DRANGE_'+key,'-i',str(Path(source).parent)]
             if key in ('EntityTransform','EntityRotation','MovementLookup'):
                 aliases+=['-inline','on']
-            if source.endswith('/PropertyAccess.cpp') or key in ('DescriptorNames','Scripts_AnimEvent_Type','TestListener','PlayerAbilityLookup','PlayerEnableGroups','PropertyValue','PropertyReferences','PropertyInfo','PropertyCounts','ApplyDefaults'):
+            if source.endswith('/PropertyAccess.cpp') or key in ('DisableEntity','CullHierarchy','DescriptorNames','Scripts_AnimEvent_Type','TestListener','PlayerAbilityLookup','PlayerEnableGroups','PropertyValue','PropertyReferences','PropertyInfo','PropertyCounts','ApplyDefaults'):
                 aliases+=['-use_lmw_stmw','on']
             if (key in ('Script_GetName', 'Script_IsValidHandle', 'Script_Exists', 'Script_IsAlive', 'Script_IsPlayer')
                     or key=='StartTimer' or Path(source).stem in ('BrainScripts', 'GameplayEvents', 'HealthScripts')

@@ -72,6 +72,7 @@ def prepare():
         path = Path(filename)
         source = path.read_text()
         selected = pool
+        writable = CONFIG['data_literals'].get(filename, {})
         used = set()
 
         def translate(match):
@@ -79,6 +80,11 @@ def prepare():
             if not token.startswith('"') or token == '"C"':
                 return token
             literal = json.loads(token)
+            # Short writable strings can have identical copies in different units.
+            if literal in writable:
+                label = writable[literal]
+                used.add(label)
+                return label
             if selected not in pools or literal not in pools[selected]:
                 return token
             used.add(selected)
@@ -91,6 +97,9 @@ def prepare():
             if pool == 'registration' and unit:
                 selected = registry[unit[1]]['scriptNames']
             output.append(TOKEN.sub(translate, part))
+        unused = set(writable.values()) - used
+        if unused:
+            raise ValueError(f'Unused writable strings in {filename}: {sorted(unused)}')
         if not used:
             raise ValueError(f'No pooled literals in {filename}')
         target = ROOT / path
@@ -110,4 +119,16 @@ if __name__ == '__main__':
         for value, offset in strings.items():
             if not pool.startswith(value.encode('ascii') + b'\0', base + offset):
                 raise ValueError(f'Wrong pool entry for {value!r} at {base+offset:X}')
-    print(len(prepare()), 'source files,', sum(map(len, offsets.values())), 'verified strings')
+    from struct import unpack_from
+    from retail import manifest, root
+    name, = [path for path in manifest if path.endswith('.rel')]
+    module = (root / name).read_bytes()
+    table, = unpack_from('>I', module, 16)
+    data, length = unpack_from('>II', module, table + 7 * 8)
+    for filename, literals in CONFIG['data_literals'].items():
+        for value, label in literals.items():
+            offset = int(label.removeprefix('lbl_1_data_'), 16)
+            if not module.startswith(value.encode('ascii') + b'\0', data + offset, data + length):
+                raise ValueError(f'Wrong writable string for {filename} at {label}')
+    count = sum(map(len, offsets.values())) + sum(map(len, CONFIG['data_literals'].values()))
+    print(len(prepare()), 'source files,', count, 'verified strings')

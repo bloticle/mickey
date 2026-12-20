@@ -1,0 +1,595 @@
+#include "Scripting/ScriptArgs.h"
+#include "Entities/ActorView.h"
+
+struct VisibleActor : Unresolved<0x100, 0x164, ComponentBase> {
+    virtual unsigned char IsHidden() = 0;
+};
+struct Rotator : ComponentProperties {
+    char unknown2C[0x20];
+    bool reversed;
+    char unknown4D;
+    bool rotating;
+};
+struct SplineFollower {
+    char unknown00[0x68];
+    bool reversed;
+    char unknown69[3];
+    int progress;
+    char unknown70[11];
+    bool finished;
+};
+struct ShooterProperties {
+    PropertyDescriptor* target;
+    PropertyDescriptor* speed;
+    PropertyDescriptor* unknown08[2];
+    PropertyDescriptor* deliveryMethod;
+};
+struct Trigger : Unresolved<0x310, 0x334, ComponentProperties> {
+    virtual void Activate(EntityView*) = 0;
+};
+struct NamedActor : Unresolved<8, 0x20> {
+    virtual ReturnedName GetName() = 0;
+};
+struct Camera : Unresolved<0x310, 0x340, ComponentProperties> {
+    virtual void Control(EntityView*, float) = 0;
+};
+struct MotionController : Disableable {
+    char unknown04[0x214];
+    unsigned flags;
+};
+
+extern "C" {
+extern int expectedArgs;
+extern const float radiansPerDegree, zero;
+extern ShooterProperties shooterProperties;
+extern PropertyDescriptor* rotatorProperties[];
+extern PropertyDescriptor* spawnerProperties[];
+extern PropertyDescriptor* cameraProperties[];
+Rotator* GetRotator(EntityView*);
+SplineFollower* GetFollower(EntityView*);
+ComponentProperties* GetShooter(EntityView*);
+ComponentProperties* GetSpawner(EntityView*);
+void* GetVulnerability(EntityView*);
+void SetVulnerability(void*, int, float);
+void SetInitialSpeed(SplineFollower*, const float&);
+void SetMaxSpeed(Rotator*, const float&);
+void RotateTo(Rotator*, float);
+int DisableEntity(EntityView*, bool);
+void EnableMotion(EntityView*);
+void DisableMotion(EntityView*);
+void SetMotionDisabled(EntityView*, bool);
+int HideEntity(EntityView*, bool);
+void SetHidden(EntityView*, bool);
+void SetCulled(EntityView*, bool);
+void SetTimeScale(World*, float);
+void PushFloat(ScriptArgs*, float);
+float Distance(EntityView*, EntityView*);
+Trigger* GetTrigger(EntityView*);
+Trigger* GetAlternateTrigger(EntityView*);
+Handle FindEntity(World*, const Name&);
+Camera* GetCamera(EntityView*);
+ComponentProperties* GetCameraControl(EntityView*);
+ChildList* GetChildren(EntityView*);
+JPSGeneralEntity* ChildAt(ChildList*, unsigned);
+unsigned CountChildren(ChildList*);
+EntityData* GetData(EntityView*);
+
+inline EntityView* Player() {
+    World* registry = world;
+    Handle player = registry->player;
+    return player.id == 0 ? 0 : Resolve(registry, player);
+}
+
+#ifdef RANGE_DisableEntity
+int DisableEntity(EntityView* entity, bool disabled) {
+    if (!entity) return 0;
+    if (entity == Player() && disabled) return 0;
+    Actor* actor = reinterpret_cast<Actor*>(entity);
+    int count = actor->ComponentCount();
+    for (int i = 0; i < count; ++i) {
+        ActorComponent* component = actor->ComponentAt(i);
+        if (component && component->CanDisable()) {
+            Pausable* primary = static_cast<ActorComponentView*>(component);
+            primary->SetDisabled(disabled);
+        }
+    }
+    return 0;
+}
+#endif
+
+#ifdef RANGE_CullHierarchy
+__declspec(noinline) void SetCulled(EntityView* entity, bool culled) {
+    if (!entity) return;
+    ChildList* children = GetChildren(entity);
+    if (children) {
+        unsigned count = CountChildren(children);
+        for (unsigned i = 0; i < count; ++i)
+            SetCulled(ChildAt(children, i), culled);
+    }
+    EntityData* data = GetData(entity);
+    if (data) {
+        if (culled) data->flags |= 1;
+        else data->flags &= ~1;
+    }
+}
+#endif
+
+#ifdef RANGE_HideEntity
+int HideEntity(EntityView* entity, bool hide) {
+    SetHidden(entity, hide);
+    return 0;
+}
+#endif
+
+#ifdef RANGE_MotionSwitch
+__declspec(noinline) void SetMotionDisabled(EntityView*, bool);
+void DisableMotion(EntityView* entity) { SetMotionDisabled(entity, true); }
+void EnableMotion(EntityView* entity) { SetMotionDisabled(entity, false); }
+
+void* GetPhysicsMotion(EntityView*);
+void* GetSecondaryMotion(EntityView*);
+void DisablePhysics(void*, bool);
+void DisableSecondary(void*, bool);
+MotionController* GetMotion(EntityView*);
+void DisablePlayerMotion(MotionController*, bool);
+void SetMotionDisabled(EntityView* entity, bool disabled) {
+    if (!entity) return;
+    void* physics = GetPhysicsMotion(entity);
+    if (physics) DisablePhysics(physics, disabled);
+    void* secondary = GetSecondaryMotion(entity);
+    if (secondary) DisableSecondary(secondary, disabled);
+    MotionController* controller = GetMotion(entity);
+    if (controller) {
+        if (entity == Player()) {
+            DisablePlayerMotion(controller, disabled);
+            if (!disabled) controller->flags |= 1;
+            else controller->flags &= ~1;
+        } else {
+            controller->SetDisabled(disabled);
+        }
+    }
+}
+#endif
+
+inline void CheckArguments(ScriptArgs& args, int count, const char* command) {
+    CheckCount(args, count, command, expectedArgs,
+               "Wrong number of arguments passed to %s - got %d, expected %d");
+}
+
+#ifdef RANGE_Script_Enable
+int Script_Enable(ScriptState* state) {
+    ScriptArgs args = {state};
+    CheckArguments(args, 1, "Enable");
+    EntityView* entity;
+    PopEntityPointer(&args, entity);
+    DisableEntity(entity, false);
+    ReleaseArgs(&args, -1);
+    return 0;
+}
+#endif
+
+#ifdef RANGE_Script_Disable
+int Script_Disable(ScriptState* state) {
+    ScriptArgs args = {state};
+    CheckArguments(args, 1, "Disable");
+    EntityView* entity;
+    PopEntityPointer(&args, entity);
+    DisableEntity(entity, true);
+    ReleaseArgs(&args, -1);
+    return 0;
+}
+#endif
+
+#ifdef RANGE_Script_EnableMotion
+int Script_EnableMotion(ScriptState* state) {
+    ScriptArgs args = {state};
+    CheckArguments(args, 1, "EnableMotion");
+    EntityView* entity;
+    PopEntityPointer(&args, entity);
+    EnableMotion(entity);
+    ReleaseArgs(&args, -1);
+    return 0;
+}
+#endif
+
+#ifdef RANGE_Script_DisableMotion
+int Script_DisableMotion(ScriptState* state) {
+    ScriptArgs args = {state};
+    CheckArguments(args, 1, "DisableMotion");
+    EntityView* entity;
+    PopEntityPointer(&args, entity);
+    DisableMotion(entity);
+    ReleaseArgs(&args, -1);
+    return 0;
+}
+#endif
+
+#ifdef RANGE_Script_Hide
+int Script_Hide(ScriptState* state) {
+    ScriptArgs args = {state};
+    CheckArguments(args, 1, "Hide");
+    EntityView* entity;
+    PopEntityPointer(&args, entity);
+    HideEntity(entity, true);
+    ReleaseArgs(&args, -1);
+    return 0;
+}
+#endif
+
+#ifdef RANGE_Script_Unhide
+int Script_Unhide(ScriptState* state) {
+    ScriptArgs args = {state};
+    CheckArguments(args, 1, "Unhide");
+    EntityView* entity;
+    PopEntityPointer(&args, entity);
+    HideEntity(entity, false);
+    ReleaseArgs(&args, -1);
+    return 0;
+}
+#endif
+
+#ifdef RANGE_Script_SetAppCulled
+int Script_SetAppCulled(ScriptState* state) {
+    ScriptArgs args = {state};
+    CheckArguments(args, 1, "SetAppCulled");
+    EntityView* entity;
+    PopEntityPointer(&args, entity);
+    SetCulled(entity, true);
+    ReleaseArgs(&args, -1);
+    return 0;
+}
+#endif
+
+#ifdef RANGE_Script_ClearAppCulled
+int Script_ClearAppCulled(ScriptState* state) {
+    ScriptArgs args = {state};
+    CheckArguments(args, 1, "ClearAppCulled");
+    EntityView* entity;
+    PopEntityPointer(&args, entity);
+    SetCulled(entity, false);
+    ReleaseArgs(&args, -1);
+    return 0;
+}
+#endif
+
+#ifdef RANGE_Script_IsHidden
+int Script_IsHidden(ScriptState* state) {
+    ScriptArgs args = {state};
+    CheckArguments(args, 1, "IsHidden");
+    EntityView* entity;
+    PopEntityPointer(&args, entity);
+    if (!entity) {
+        PushBool(&args, false);
+        ReleaseArgs(&args, -1);
+        return 1;
+    }
+    VisibleActor* actor = reinterpret_cast<VisibleActor*>(entity);
+    PushBool(&args, actor->IsHidden() != 0);
+    ReleaseArgs(&args, -1);
+    return 1;
+}
+#endif
+
+#ifdef RANGE_Script_SetSpeed
+int Script_SetSpeed(ScriptState* state) {
+    ScriptArgs args = {state};
+    CheckArguments(args, 2, "SetSpeed");
+    EntityView* entity;
+    float speed;
+    PopFloat(&args, speed);
+    PopEntityPointer(&args, entity);
+    ReleaseArgs(&args, -1);
+    return 0;
+}
+#endif
+
+#ifdef RANGE_Script_SetPercentGameSpeed
+int Script_SetPercentGameSpeed(ScriptState* state) {
+    ScriptArgs args = {state};
+    CheckArguments(args, 1, "SetPercentGameSpeed");
+    float scale;
+    PopFloat(&args, scale);
+    SetTimeScale(world, scale);
+    ReleaseArgs(&args, -1);
+    return 1;
+}
+#endif
+
+#ifdef RANGE_Script_SetReversed
+int Script_SetReversed(ScriptState* state) {
+    ScriptArgs args = {state};
+    CheckArguments(args, 2, "SetReversed");
+    EntityView* entity;
+    bool reversed;
+    PopBool(&args, reversed);
+    PopEntityPointer(&args, entity);
+    if (entity) {
+        Rotator* rotator = GetRotator(entity);
+        if (rotator) rotator->reversed = reversed;
+        SplineFollower* follower = GetFollower(entity);
+        if (follower) {
+            follower->reversed = reversed;
+            follower->progress = 0;
+            follower->finished = false;
+        }
+    }
+    ReleaseArgs(&args, -1);
+    return 0;
+}
+#endif
+
+#ifdef RANGE_Script_SetVulnerability
+int Script_SetVulnerability(ScriptState* state) {
+    ScriptArgs args = {state};
+    CheckArguments(args, 3, "SetVulnerability");
+    EntityView* entity;
+    int type;
+    float value;
+    PopFloat(&args, value);
+    PopInt(&args, type);
+    PopEntityPointer(&args, entity);
+    if (entity) {
+        void* component = GetVulnerability(entity);
+        if (component) SetVulnerability(component, type, value);
+    }
+    ReleaseArgs(&args, -1);
+    return 0;
+}
+#endif
+
+#ifdef RANGE_Script_SetSplineFollowerInitialSpeed
+int Script_SetSplineFollowerInitialSpeed(ScriptState* state) {
+    ScriptArgs args = {state};
+    CheckArguments(args, 2, "SetSplineFollowerInitialSpeed");
+    EntityView* entity;
+    float speed;
+    PopFloat(&args, speed);
+    PopEntityPointer(&args, entity);
+    if (entity) {
+        SplineFollower* component = GetFollower(entity);
+        if (component) SetInitialSpeed(component, speed);
+    }
+    ReleaseArgs(&args, -1);
+    return 0;
+}
+#endif
+
+#ifdef RANGE_Script_SetRotatorMaxSpeed
+int Script_SetRotatorMaxSpeed(ScriptState* state) {
+    ScriptArgs args = {state};
+    CheckArguments(args, 2, "SetRotatorMaxSpeed");
+    EntityView* entity;
+    float speed;
+    PopFloat(&args, speed);
+    PopEntityPointer(&args, entity);
+    if (entity) {
+        Rotator* component = GetRotator(entity);
+        if (component) SetMaxSpeed(component, speed);
+    }
+    ReleaseArgs(&args, -1);
+    return 0;
+}
+#endif
+
+#ifdef RANGE_Script_SetShooterSpeed
+int Script_SetShooterSpeed(ScriptState* state) {
+    ScriptArgs args = {state};
+    CheckArguments(args, 2, "SetShooterSpeed");
+    EntityView* entity;
+    float speed;
+    PopFloat(&args, speed);
+    PopEntityPointer(&args, entity);
+    if (entity) {
+        ComponentProperties* component = GetShooter(entity);
+        if (component) component->WriteFloat(&shooterProperties.speed->fields[0], speed, 0);
+    }
+    ReleaseArgs(&args, -1);
+    return 0;
+}
+#endif
+
+#ifdef RANGE_Script_SetDeliveryMethod
+int Script_SetDeliveryMethod(ScriptState* state) {
+    ScriptArgs args = {state};
+    CheckArguments(args, 2, "SetDeliveryMethod");
+    EntityView* entity;
+    int deliveryMethod;
+    PopInt(&args, deliveryMethod);
+    PopEntityPointer(&args, entity);
+    if (entity) {
+        ComponentProperties* component = GetShooter(entity);
+        if (component) component->WriteInt(&shooterProperties.deliveryMethod->fields[0], deliveryMethod, 0);
+    }
+    ReleaseArgs(&args, -1);
+    return 0;
+}
+#endif
+
+#ifdef RANGE_Script_SetTarget
+int Script_SetTarget(ScriptState* state) {
+    ScriptArgs args = {state};
+    CheckArguments(args, 2, "SetTarget");
+    EntityView* entity;
+    EntityView* target;
+    PopEntityPointer(&args, target);
+    PopEntityPointer(&args, entity);
+    if (entity) {
+        ComponentProperties* component = GetShooter(entity);
+        if (component) component->WriteEntity(&shooterProperties.target->fields[0], target, 0);
+    }
+    ReleaseArgs(&args, -1);
+    return 0;
+}
+#endif
+
+#ifdef RANGE_Script_SetSpawnDelay
+int Script_SetSpawnDelay(ScriptState* state) {
+    ScriptArgs args = {state};
+    CheckArguments(args, 2, "SetSpawnDelay");
+    EntityView* entity;
+    float delay;
+    PopFloat(&args, delay);
+    PopEntityPointer(&args, entity);
+    if (entity) {
+        ComponentProperties* component = GetSpawner(entity);
+        if (component) component->WriteFloat(&spawnerProperties[6]->fields[0], delay, 0);
+    }
+    ReleaseArgs(&args, -1);
+    return 0;
+}
+#endif
+
+#ifdef RANGE_Script_StartRotateToPosition
+int Script_StartRotateToPosition(ScriptState* state) {
+    ScriptArgs args = {state};
+    CheckArguments(args, 2, "StartRotateToPosition");
+    EntityView* entity;
+    float degrees;
+    PopFloat(&args, degrees);
+    PopEntityPointer(&args, entity);
+    if (entity) {
+        Rotator* rotator = GetRotator(entity);
+        if (rotator) {
+            float angle = degrees;
+            rotator->rotating = true;
+            float radians = radiansPerDegree * angle;
+            rotator->WriteFloat(&rotatorProperties[9]->fields[0], radians, 0);
+        }
+    }
+    ReleaseArgs(&args, -1);
+    return 0;
+}
+#endif
+
+#ifdef RANGE_Script_StopRotateToPosition
+int Script_StopRotateToPosition(ScriptState* state) {
+    ScriptArgs args = {state};
+    CheckArguments(args, 2, "StopRotateToPosition");
+    EntityView* entity;
+    float degrees;
+    PopFloat(&args, degrees);
+    PopEntityPointer(&args, entity);
+    if (entity) {
+        Rotator* rotator = GetRotator(entity);
+        if (rotator) {
+            rotator->rotating = false;
+        }
+    }
+    ReleaseArgs(&args, -1);
+    return 0;
+}
+#endif
+
+#ifdef RANGE_Script_InstantRotateToPosition
+int Script_InstantRotateToPosition(ScriptState* state) {
+    ScriptArgs args = {state};
+    CheckArguments(args, 2, "InstantRotateToPosition");
+    EntityView* entity;
+    float degrees;
+    PopFloat(&args, degrees);
+    PopEntityPointer(&args, entity);
+    if (entity) {
+        Rotator* rotator = GetRotator(entity);
+        if (rotator) {
+            RotateTo(rotator, radiansPerDegree * degrees);
+        }
+    }
+    ReleaseArgs(&args, -1);
+    return 0;
+}
+#endif
+
+#ifdef RANGE_Script_Trigger
+int Script_Trigger(ScriptState* state) {
+    ScriptArgs args = {state};
+    CheckArguments(args, 2, "Trigger");
+    EntityView* entity;
+    Name name = {emptyName};
+    PopName(&args, name);
+    PopEntityPointer(&args, entity);
+    if (entity) {
+        Trigger* trigger = GetTrigger(entity);
+        if (!trigger) trigger = GetAlternateTrigger(entity);
+        if (trigger) {
+            Handle handle = FindEntity(world, name);
+            World* registry = world;
+            trigger->Activate(handle.id == 0 ? 0 : Resolve(registry, handle));
+        }
+    }
+    ReleaseName(&name);
+    ReleaseArgs(&args, -1);
+    return 0;
+}
+#endif
+
+#ifdef RANGE_Script_GetDistanceBetweenEntities
+int Script_GetDistanceBetweenEntities(ScriptState* state) {
+    ScriptArgs args = {state};
+    CheckArguments(args, 2, "Script_GetDistanceBetweenEntities");
+    Handle first, second;
+    PopHandle(&args, second);
+    PopHandle(&args, first);
+    Handle from(Handle::ForWrite);
+    Handle to = second;
+    World* registry = world;
+    from = first;
+    EntityView* a = from.id == 0 ? 0 : Resolve(registry, from);
+    EntityView* b = to.id == 0 ? 0 : Resolve(registry, to);
+    PushFloat(&args, Distance(a, b));
+    ReleaseArgs(&args, -1);
+    return 1;
+}
+#endif
+
+#ifdef RANGE_Script_StartCamControl
+int Script_StartCamControl(ScriptState* state) {
+    ScriptArgs args = {state};
+    CheckArguments(args, 1, "StartCameraControl");
+    EntityView* target;
+    PopEntityPointer(&args, target);
+    if (target) {
+        ReturnedName name = reinterpret_cast<NamedActor*>(target)->GetName();
+        World* registry = world;
+        Handle handle = registry->player;
+        EntityView* player = handle.id == 0 ? 0 : Resolve(registry, handle);
+        if (player) {
+            Camera* camera = GetCamera(player);
+            if (camera) {
+                float blend = zero;
+                ComponentProperties* control = GetCameraControl(target);
+                if (control) control->ReadFloat(&cameraProperties[1]->fields[0], &blend, 0);
+                camera->Control(target, blend);
+            }
+        }
+        ReleaseName(&name);
+    }
+    ReleaseArgs(&args, -1);
+    return 0;
+}
+#endif
+
+#ifdef RANGE_Script_StopCamControl
+int Script_StopCamControl(ScriptState* state) {
+    ScriptArgs args = {state};
+    CheckArguments(args, 1, "StopCameraControl");
+    EntityView* target;
+    PopEntityPointer(&args, target);
+    World* registry = world;
+    Handle handle = registry->player;
+    EntityView* player = handle.id == 0 ? 0 : Resolve(registry, handle);
+    if (player) {
+        Camera* camera = GetCamera(player);
+        if (camera) {
+            float blend = zero;
+            if (target) {
+                ComponentProperties* control = GetCameraControl(target);
+                if (control) control->ReadFloat(&cameraProperties[1]->fields[0], &blend, 0);
+            }
+            camera->Control(0, blend);
+        }
+    }
+    ReleaseArgs(&args, -1);
+    return 0;
+}
+#endif
+}

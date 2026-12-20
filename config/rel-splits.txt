@@ -12987,3 +12987,93 @@ Code/Engine/Scripting/MessageText.cpp:
 
 Code/Engine/Scripting/MessageName.cpp:
     .text start:0x00147884 end:0x0014789C
+
+Code/Engine/Scripting/DisableEntity.cpp:
+    .text start:0x002620EC end:0x002621F8
+
+Code/Engine/Scripting/CullHierarchy.cpp:
+    .text start:0x002677BC end:0x00267870
+
+Code/Engine/Scripting/HideEntity.cpp:
+    .text start:0x00263D10 end:0x00263D34
+
+Code/Engine/Scripting/MotionSwitch.cpp:
+    .text start:0x0029945C end:0x0029956C
+
+Code/Engine/Scripting/Script_Enable.cpp:
+    .text start:0x00263908 end:0x00263A0C
+
+Code/Engine/Scripting/Script_Disable.cpp:
+    .text start:0x00263A0C end:0x00263B10
+
+Code/Engine/Scripting/Script_EnableMotion.cpp:
+    .text start:0x00263B10 end:0x00263C10
+
+Code/Engine/Scripting/Script_DisableMotion.cpp:
+    .text start:0x00263C10 end:0x00263D10
+
+Code/Engine/Scripting/Script_Hide.cpp:
+    .text start:0x00263D34 end:0x00263E38
+
+Code/Engine/Scripting/Script_Unhide.cpp:
+    .text start:0x00263E38 end:0x00263F3C
+
+Code/Engine/Scripting/Script_SetAppCulled.cpp:
+    .text start:0x00267870 end:0x00267974
+
+Code/Engine/Scripting/Script_ClearAppCulled.cpp:
+    .text start:0x00267974 end:0x00267A78
+
+Code/Engine/Scripting/Script_IsHidden.cpp:
+    .text start:0x00263F3C end:0x00264088
+
+Code/Engine/Scripting/Script_SetSpeed.cpp:
+    .text start:0x00264358 end:0x0026445C
+
+Code/Engine/Scripting/Script_SetPercentGameSpeed.cpp:
+    .text start:0x00265368 end:0x00265470
+
+Code/Engine/Scripting/Script_SetReversed.cpp:
+    .text start:0x002637C0 end:0x00263908
+
+Code/Engine/Scripting/Script_SetVulnerability.cpp:
+    .text start:0x00264088 end:0x002641BC
+
+Code/Engine/Scripting/Script_SetSplineFollowerInitialSpeed.cpp:
+    .text start:0x0026445C end:0x00264580
+
+Code/Engine/Scripting/Script_SetRotatorMaxSpeed.cpp:
+    .text start:0x00264580 end:0x002646A4
+
+Code/Engine/Scripting/Script_SetShooterSpeed.cpp:
+    .text start:0x002646A4 end:0x002647E8
+
+Code/Engine/Scripting/Script_SetDeliveryMethod.cpp:
+    .text start:0x00264A6C end:0x00264BB0
+
+Code/Engine/Scripting/Script_SetTarget.cpp:
+    .text start:0x002647E8 end:0x00264928
+
+Code/Engine/Scripting/Script_SetSpawnDelay.cpp:
+    .text start:0x00264928 end:0x00264A6C
+
+Code/Engine/Scripting/Script_StartRotateToPosition.cpp:
+    .text start:0x00264BB0 end:0x00264D08
+
+Code/Engine/Scripting/Script_StopRotateToPosition.cpp:
+    .text start:0x00264D08 end:0x00264E2C
+
+Code/Engine/Scripting/Script_InstantRotateToPosition.cpp:
+    .text start:0x00264E2C end:0x00264F5C
+
+Code/Engine/Scripting/Script_Trigger.cpp:
+    .text start:0x002641BC end:0x00264358
+
+Code/Engine/Scripting/Script_GetDistanceBetweenEntities.cpp:
+    .text start:0x0026763C end:0x002677BC
+
+Code/Engine/Scripting/Script_StartCamControl.cpp:
+    .text start:0x00264F5C end:0x0026511C
+
+Code/Engine/Scripting/Script_StopCamControl.cpp:
+    .text start:0x002651C8 end:0x00265368

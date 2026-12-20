@@ -132,7 +132,7 @@ void RemoveItem(Inventory* inventory, const Name& item, float amount) {
 // REL 0x344518. The event table and format string still use different registers.
 #ifdef DRAFT_ConsumeSketch
 struct SketchUsedEvent : InventoryEvent { Name* key; };
-extern const char sketchTable[], nameFormat[];
+extern const char sketchTable[];
 void AppendItemName(FormatBuffer*, const Name&);
 void AppendMessage(FormatBuffer*, FormatBuffer*);
 bool MessageFailed(FormatBuffer*);
@@ -141,7 +141,7 @@ inline Message& AddItemName(Message& message, const Name& name) {
     if (message.full) return message;
     char text[512];
     FormatBuffer part;
-    InitMessage(&part, text, sizeof(text), nameFormat);
+    InitMessage(&part, text, sizeof(text), "%1%");
     AppendItemName(&part, name);
     if (!message.full) AppendMessage(&message, &part);
     if (MessageFailed(&part)) message.failed = true;

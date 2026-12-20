@@ -63,7 +63,7 @@ struct DamageStimulus {
 };
 
 extern const float zero;
-extern const char emptyAlias[], stimulusTable[];
+extern const char stimulusTable[];
 extern void* directory;
 void AddStimulusType(DamageStimulus*, int, float);
 void SetStimulusPosition(DamageStimulus*, const Vector&, int);
@@ -129,7 +129,7 @@ int Script_Damage(ScriptState* state) {
     event->center.xy = centerXY;
     event->center.zw = (Pair)zero;
     ClearList(event->targets);
-    event->alias.text = Intern(emptyAlias);
+    event->alias.text = Intern("");
     ClearList(event->types);
     ClearList(event->amounts);
     ClearList(event->effectiveAmounts);

@@ -6125,7 +6125,6 @@
     "expectedArgs": "lbl_1_data_18B8C",
     "$engine": "Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopHandle PopFloat Intern DestroyName",
     "zero": "lbl_1_rodata_1A648",
-    "emptyAlias": "lbl_1_data_DE98",
     "stimulusTable": "lbl_1_data_9160",
     "directory": "lbl_1_bss_1CFC8",
     "AddStimulusType": "fn_1_1F558C",
@@ -6204,5 +6203,206 @@
   "MessageName": {
     "AppendItemName": "fn_1_147884",
     "$engine": "AppendString"
+  },
+  "DisableEntity": {
+    "DisableEntity": "fn_1_2620EC",
+    "$engine": "world Resolve"
+  },
+  "CullHierarchy": {
+    "SetCulled": "fn_1_2677BC",
+    "GetChildren": "fn_1_3620",
+    "ChildAt": "fn_1_311F74",
+    "CountChildren": "fn_1_311FF8",
+    "GetData": "fn_1_296A48"
+  },
+  "HideEntity": {
+    "HideEntity": "fn_1_263D10",
+    "SetHidden": "fn_1_297700"
+  },
+  "MotionSwitch": {
+    "DisableMotion": "fn_1_29945C",
+    "EnableMotion": "fn_1_299464",
+    "SetMotionDisabled": "fn_1_29946C",
+    "GetPhysicsMotion": "fn_1_1BBBC",
+    "GetSecondaryMotion": "fn_1_4D8CC",
+    "DisablePhysics": "fn_1_383478",
+    "DisableSecondary": "fn_1_37B220",
+    "GetMotion": "fn_1_B858",
+    "DisablePlayerMotion": "fn_1_30C85C",
+    "$engine": "world Resolve"
+  },
+  "Script_Enable": {
+    "Script_Enable": "fn_1_263908",
+    "$argument": "EnableArgs",
+    "DisableEntity": "fn_1_2620EC",
+    "$engine": "Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopEntityPointer"
+  },
+  "Script_Disable": {
+    "Script_Disable": "fn_1_263A0C",
+    "$argument": "DisableArgs",
+    "DisableEntity": "fn_1_2620EC",
+    "$engine": "Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopEntityPointer"
+  },
+  "Script_EnableMotion": {
+    "Script_EnableMotion": "fn_1_263B10",
+    "$argument": "EnableMotionArgs",
+    "EnableMotion": "fn_1_299464",
+    "$engine": "Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopEntityPointer"
+  },
+  "Script_DisableMotion": {
+    "Script_DisableMotion": "fn_1_263C10",
+    "$argument": "DisableMotionArgs",
+    "DisableMotion": "fn_1_29945C",
+    "$engine": "Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopEntityPointer"
+  },
+  "Script_Hide": {
+    "Script_Hide": "fn_1_263D34",
+    "$argument": "HideArgs",
+    "HideEntity": "fn_1_263D10",
+    "$engine": "Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopEntityPointer"
+  },
+  "Script_Unhide": {
+    "Script_Unhide": "fn_1_263E38",
+    "$argument": "UnhideArgs",
+    "HideEntity": "fn_1_263D10",
+    "$engine": "Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopEntityPointer"
+  },
+  "Script_SetAppCulled": {
+    "Script_SetAppCulled": "fn_1_267870",
+    "$argument": "SetAppCulledArgs",
+    "SetCulled": "fn_1_2677BC",
+    "$engine": "Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopEntityPointer"
+  },
+  "Script_ClearAppCulled": {
+    "Script_ClearAppCulled": "fn_1_267974",
+    "$argument": "ClearAppCulledArgs",
+    "SetCulled": "fn_1_2677BC",
+    "$engine": "Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopEntityPointer"
+  },
+  "Script_IsHidden": {
+    "Script_IsHidden": "fn_1_263F3C",
+    "$argument": "IsHiddenArgs",
+    "$engine": "Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopEntityPointer PushBool"
+  },
+  "Script_SetSpeed": {
+    "Script_SetSpeed": "fn_1_264358",
+    "$argument": "SetSpeedArgs",
+    "$engine": "Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopEntityPointer PopFloat"
+  },
+  "Script_SetPercentGameSpeed": {
+    "Script_SetPercentGameSpeed": "fn_1_265368",
+    "$argument": "SetPercentGameSpeedArgs",
+    "SetTimeScale": "fn_1_181D38",
+    "$engine": "Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopFloat world"
+  },
+  "Script_SetReversed": {
+    "Script_SetReversed": "fn_1_2637C0",
+    "$argument": "SetReversedArgs",
+    "GetRotator": "fn_1_5EE8C",
+    "GetFollower": "fn_1_3DDAC",
+    "$engine": "Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopEntityPointer PopBool"
+  },
+  "Script_SetVulnerability": {
+    "Script_SetVulnerability": "fn_1_264088",
+    "$argument": "SetVulnerabilityArgs",
+    "GetVulnerability": "fn_1_4D7DC",
+    "SetVulnerability": "fn_1_3D80A8",
+    "$engine": "Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopEntityPointer PopInt PopFloat"
+  },
+  "Script_SetSplineFollowerInitialSpeed": {
+    "Script_SetSplineFollowerInitialSpeed": "fn_1_26445C",
+    "$argument": "SetSplineFollowerInitialSpeedArgs",
+    "GetFollower": "fn_1_3DDAC",
+    "SetInitialSpeed": "fn_1_3BA5D8",
+    "$engine": "Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopEntityPointer PopFloat"
+  },
+  "Script_SetRotatorMaxSpeed": {
+    "Script_SetRotatorMaxSpeed": "fn_1_264580",
+    "$argument": "SetRotatorMaxSpeedArgs",
+    "GetRotator": "fn_1_5EE8C",
+    "SetMaxSpeed": "fn_1_3B1AA0",
+    "$engine": "Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopEntityPointer PopFloat"
+  },
+  "Script_SetShooterSpeed": {
+    "Script_SetShooterSpeed": "fn_1_2646A4",
+    "$argument": "SetShooterSpeedArgs",
+    "GetShooter": "fn_1_406F8",
+    "shooterProperties": "lbl_1_bss_31720",
+    "$engine": "Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopEntityPointer PopFloat"
+  },
+  "Script_SetDeliveryMethod": {
+    "Script_SetDeliveryMethod": "fn_1_264A6C",
+    "$argument": "SetDeliveryMethodArgs",
+    "GetShooter": "fn_1_406F8",
+    "shooterProperties": "lbl_1_bss_31720",
+    "$engine": "Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopEntityPointer PopInt"
+  },
+  "Script_SetTarget": {
+    "Script_SetTarget": "fn_1_2647E8",
+    "$argument": "SetTargetArgs",
+    "GetShooter": "fn_1_406F8",
+    "shooterProperties": "lbl_1_bss_31720",
+    "$engine": "Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopEntityPointer"
+  },
+  "Script_SetSpawnDelay": {
+    "Script_SetSpawnDelay": "fn_1_264928",
+    "$argument": "SetSpawnDelayArgs",
+    "GetSpawner": "fn_1_77A70",
+    "spawnerProperties": "lbl_1_bss_31BF8",
+    "$engine": "Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopEntityPointer PopFloat"
+  },
+  "Script_StartRotateToPosition": {
+    "Script_StartRotateToPosition": "fn_1_264BB0",
+    "$argument": "StartRotateToPositionArgs",
+    "GetRotator": "fn_1_5EE8C",
+    "radiansPerDegree": "lbl_1_rodata_10C38",
+    "rotatorProperties": "lbl_1_bss_315A0",
+    "$engine": "Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopEntityPointer PopFloat"
+  },
+  "Script_StopRotateToPosition": {
+    "Script_StopRotateToPosition": "fn_1_264D08",
+    "$argument": "StopRotateToPositionArgs",
+    "GetRotator": "fn_1_5EE8C",
+    "$engine": "Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopEntityPointer PopFloat"
+  },
+  "Script_InstantRotateToPosition": {
+    "Script_InstantRotateToPosition": "fn_1_264E2C",
+    "$argument": "InstantRotateToPositionArgs",
+    "GetRotator": "fn_1_5EE8C",
+    "radiansPerDegree": "lbl_1_rodata_10C38",
+    "RotateTo": "fn_1_3B3710",
+    "$engine": "Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopEntityPointer PopFloat"
+  },
+  "Script_Trigger": {
+    "Script_Trigger": "fn_1_2641BC",
+    "$argument": "TriggerArgs",
+    "GetTrigger": "fn_1_658CC",
+    "GetAlternateTrigger": "fn_1_66104",
+    "FindEntity": "fn_1_182B7C",
+    "$engine": "Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopEntityPointer PopName ReleaseName emptyName world Resolve"
+  },
+  "Script_GetDistanceBetweenEntities": {
+    "Script_GetDistanceBetweenEntities": "fn_1_26763C",
+    "$argument": "Script_GetDistanceBetweenEntitiesArgs",
+    "Distance": "fn_1_296B6C",
+    "$engine": "Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PushFloat PopHandle world Resolve"
+  },
+  "Script_StartCamControl": {
+    "Script_StartCamControl": "fn_1_264F5C",
+    "$argument": "StartCameraControlArgs",
+    "GetCamera": "fn_1_B27C",
+    "GetCameraControl": "fn_1_26511C",
+    "cameraProperties": "lbl_1_bss_27EA8",
+    "zero": "lbl_1_rodata_10B90",
+    "$engine": "Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopEntityPointer ReleaseName world Resolve"
+  },
+  "Script_StopCamControl": {
+    "Script_StopCamControl": "fn_1_2651C8",
+    "$argument": "StopCameraControlArgs",
+    "GetCamera": "fn_1_B27C",
+    "GetCameraControl": "fn_1_26511C",
+    "cameraProperties": "lbl_1_bss_27EA8",
+    "zero": "lbl_1_rodata_10B90",
+    "$engine": "Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopEntityPointer world Resolve"
   }
 }
