@@ -33,7 +33,6 @@ struct AbilityList {
     Ability* operator[](unsigned short index) const { return items[index]; }
 };
 struct Prefix { char prefix[8]; };
-struct EntityView { char unknown; };
 struct PlayerOwner : Prefix, EntityView {};
 struct Player {
     char unknown[0x1C];
@@ -251,13 +250,7 @@ int GetAutoTarget_Player(ScriptState* state) {
         ReleaseArgs(&args, -1);
         return 1;
     }
-    Handle target(Handle::ForWrite);
-    EntityView* selected = player->autoTarget;
-    World* lookup = world;
-    if (!selected)
-        target.id = 0;
-    else
-        GetHandle(&target, lookup, selected);
+    Handle target = HandleFor(player->autoTarget);
     PushHandle(&args, target);
     ReleaseArgs(&args, -1);
     return 1;

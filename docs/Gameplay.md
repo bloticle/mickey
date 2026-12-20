@@ -2,6 +2,17 @@
 
 All offsets below refer to the USA Wii release, SEME4Q revision 0, REL 1 `.text` unless noted. The source groups related functions for reading. Names and partial class layouts remain provisional.
 
+## How the world finds an entity
+
+[World](../Code/Engine/Entities/EntityHandle.h) holds two [hash tables](../Code/Engine/Containers/HashTable.h). The first maps an unsigned ID to an entity interface. The second maps an interface back to its ID. The player handle sits at offset 0x68.
+
+| World offset | Lookup | Table read | Missing result |
+| --- | --- | --- | --- |
+| 0x00 | [Resolve](../Code/Engine/Entities/EntityLookup.cpp) at 0x1238F4 | 0x1377BC | Null interface |
+| 0x20 | [MakeHandle](../Code/Engine/Entities/EntityLookup.cpp) at 0x12397C | 0x137888 | Handle ID zero |
+
+Both functions compare the read iterator with the table's end position. The owner must match the table, the bucket index must equal its 16-bit bucket count, and the current node must be null. A successful read takes the value from offset 4 in the node. The [hash table implementation](../Code/Engine/Containers/HashTable.cpp) shows how the read follows a bucket chain.
+
 ## Component identity
 
 The [name getter index](ComponentNames.md) connects registration code to methods through their shared storage. For example, Mickey's player controller stores its name at .bss+0xA2C and copies it at .text+0x8842C. The motion controller uses .bss+0xB60 and .text+0x9625C.

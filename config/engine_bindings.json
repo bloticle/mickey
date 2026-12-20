@@ -1,7 +1,6 @@
 {
   "world": "lbl_1_bss_111C0",
   "Resolve": "fn_1_1238F4",
-  "GetHandle": "fn_1_12397C",
   "Intern": "fn_8046F6C0",
   "ReleaseName": "fn_1_ABC",
   "CompareNames": "fn_8050388C",
@@ -50,5 +49,6 @@
   "lua_tocfunction": "fn_1_3F64C0",
   "lua_touserdata": "fn_1_3F651C",
   "lua_tothread": "fn_1_3F656C",
-  "lua_pushthread": "fn_1_3F69F4"
+  "lua_pushthread": "fn_1_3F69F4",
+  "MakeHandle": "fn_1_12397C"
 }

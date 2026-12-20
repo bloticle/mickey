@@ -1,4 +1,4 @@
-#include "Entities/EntityHandle.h"
+#include "Entities/EntityLookup.h"
 
 // Controller logic and script commands. Letterbox names have script-wrapper
 // evidence. Remaining pass roles, parameter types and class names are provisional.
@@ -40,7 +40,7 @@ struct LetterboxService {
     virtual int BlocksLetterbox() = 0;
 };
 struct ReferenceBase { virtual void DeleteThis() = 0; unsigned references; };
-struct Entity { virtual void AddReference() = 0; };
+typedef EntityView Entity;
 struct Component { virtual void AddReference() = 0; };
 struct TargetComponent : ReferenceBase, Component {};
 struct GeneralEntity : ReferenceBase, Entity {
@@ -196,7 +196,6 @@ int CameraPass_IsActive(CameraPass*);
 void Camera_ResetPass(Controller*);
 CameraPass* Camera_GetPass(Controller*);
 void Target_SetActive(TargetComponent*,int);
-Entity* Resolve(World*,const Handle&);
 void* LookupTypes(void*);
 unsigned char FindIndex(void*, unsigned char);
 TargetComponent* Camera_LookupHandle(const Handle&);

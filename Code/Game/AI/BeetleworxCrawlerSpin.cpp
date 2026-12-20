@@ -5,7 +5,6 @@
 // State and callback names describe observed behavior.
 struct Event { unsigned short id; };
 struct EntityBase { char unknown[8]; };
-struct EntityView { char tag; };
 struct Entity : EntityBase, EntityView {};
 struct ActorEntries { char opaque; };
 struct Actor {

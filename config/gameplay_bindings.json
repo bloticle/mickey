@@ -16,9 +16,9 @@
     "streamDefaults": "lbl_8070B0A0",
     "FindStreamTemplate": "fn_1_182864",
     "CloneStream": "fn_1_AA7E0",
-    "MakeHandle": "fn_1_12397C",
     "AppendFirst": "fn_1_123A18",
-    "AllocateNode": "fn_1_11E58C"
+    "AllocateNode": "fn_1_11E58C",
+    "$engine": "MakeHandle"
   },
   "BrushCursor": {
     "Brush_UpdateCursor": "fn_1_AA6A8",
@@ -337,14 +337,12 @@
     "NotifyOwner": "fn_1_298E74"
   },
   "GuardianHintPriority": {
-    "$engine": "world",
+    "$engine": "world MakeHandle ReleaseName",
     "BeginHints": "fn_1_7F9B4",
     "NextHint": "fn_1_125738",
     "Retain": "fn_1_1128",
     "IsValidHint": "fn_1_85DC0",
     "Distance": "fn_1_296B6C",
-    "Release": "fn_1_ABC",
-    "MakeHandle": "fn_1_12397C",
     "GetHighestPriorityHint": "fn_1_85934",
     "minPriority": "lbl_1_rodata_438",
     "zero": "lbl_1_rodata_8",
@@ -389,7 +387,6 @@
     "GetStoredFilter": "fn_1_242E28"
   },
   "ProjectileEvent": {
-    "MakeHandle": "fn_1_12397C",
     "ResolveTarget": "fn_1_242D78",
     "Dispatch": "fn_1_1F3FCC",
     "GetOwnerAction": "fn_1_61170",
@@ -397,7 +394,8 @@
     "NotifyProjectileTarget": "fn_1_38EF60",
     "eventDescriptor": "lbl_1_data_9510",
     "registryHandle": "lbl_1_bss_111C0",
-    "eventManager": "lbl_1_bss_1CFC8"
+    "eventManager": "lbl_1_bss_1CFC8",
+    "$engine": "MakeHandle"
   },
   "PlayerHealthState": {
     "$engine": "Resolve",
@@ -713,7 +711,7 @@
     "FindAbility": "fn_1_8B138"
   },
   "PlayerCommands": {
-    "$engine": "world Resolve GetHandle ReleaseName emptyName scriptNames Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopHandle PopBool PopInt PopEntityPointer PopName PushInt PushHandle",
+    "$engine": "world Resolve MakeHandle ReleaseName emptyName scriptNames Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopHandle PopBool PopInt PopEntityPointer PopName PushInt PushHandle",
     "FindPlayer": "fn_1_57F8",
     "PlayerFromHandle": "fn_1_57B0",
     "DisableBrushGroup": "fn_1_89F60",
@@ -1068,5 +1066,17 @@
   },
   "LuaPush": {
     "$engine": "lua_pushboolean lua_pushlightuserdata lua_pushthread"
+  },
+  "EntityLookup": {
+    "$engine": "Resolve MakeHandle",
+    "FindEntity": "fn_1_1377BC",
+    "FindHandle": "fn_1_137888"
+  },
+  "PlayerPickupTarget": {
+    "$engine": "world Resolve MakeHandle",
+    "GetOwner": "fn_1_242DA4",
+    "GetPickup": "fn_1_6A048",
+    "GetEntity": "fn_1_242D78",
+    "IsValid": "fn_1_13D64"
   }
 }

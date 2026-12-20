@@ -1,3 +1,5 @@
+#include "Entities/EntityLookup.h"
+
 // Partial source. Unmatched methods are isolated at the end of this file.
 #if !(defined(DRAFT_PlayerPickupUpdate) || defined(DRAFT_PlayerPickupAttraction))
 #ifdef RANGE_PlayerPickupComponent
@@ -70,9 +72,6 @@ const bool& PlayerPickupComponent::GetShouldBob() const {
 #ifdef RANGE_PlayerPickupTarget
 // Target handle and event callbacks, EM1 REL .text 0x38A0F8..0x38A2C0.
 
-struct Entity;
-struct World;
-struct Handle { unsigned id; Handle() : id(0) {} Handle(const Handle& other) : id(other.id) {} };
 
 struct PickupTargetView {
     char pad[0x5c];
@@ -82,13 +81,11 @@ struct PickupTargetView {
     Handle target;
 };
 extern "C" {
-extern World* world;
-Entity* Resolve(World*, const Handle&);
 __declspec(noinline) int Pickup_HasTarget(const PickupTargetView* self) {
     int valid = self->target.id != 0;
     if (valid) {
         World* manager = world;
-        Entity* entity = self->target.id == 0 ? 0 : Resolve(manager, self->target);
+        EntityView* entity = self->target.id == 0 ? 0 : Resolve(manager, self->target);
         valid = entity != 0;
     }
     return valid;
@@ -101,19 +98,18 @@ __declspec(noinline) void Pickup_ClearMatchingTarget(PickupTargetView* self, con
 }
 
 
-Entity* GetOwner(void*);
-PickupTargetView* GetPickup(Entity*);
-Entity* GetEntity(void*);
-int IsValid(Entity*);
-Handle MakeHandle(World*, Entity*);
-inline Handle GetHandle(World* manager, Entity* entity) {
+EntityView* GetOwner(void*);
+PickupTargetView* GetPickup(EntityView*);
+EntityView* GetEntity(void*);
+int IsValid(EntityView*);
+inline Handle GetHandle(World* manager, EntityView* entity) {
     if (!entity) return Handle();
     return MakeHandle(manager, entity);
 }
 __declspec(noinline) void Pickup_Start(void*, void** args) {
     PickupTargetView* self = GetPickup(GetOwner(args[0]));
     if (!Pickup_HasTarget(self)) {
-        Entity* entity = GetEntity(args[1]);
+        EntityView* entity = GetEntity(args[1]);
         if (IsValid(entity)) {
             World* manager = world;
             Pickup_SetTarget(self, GetHandle(manager, entity));
@@ -124,7 +120,7 @@ __declspec(noinline) void Pickup_Stop(void*, void* const* args) {
     void* arg = *args;
     PickupTargetView* self = GetPickup(GetOwner(arg));
     if (Pickup_HasTarget(self)) {
-        Entity* entity = GetEntity(args[1]);
+        EntityView* entity = GetEntity(args[1]);
         World* manager = world;
         Pickup_ClearMatchingTarget(self, GetHandle(manager, entity));
     }
@@ -146,15 +142,9 @@ __declspec(noinline) void Pickup_SetPendingActivation(PickupTargetView* self, fl
 // Positions are read and written as four floats using paired singles.
 typedef __vec2x32float__ Pair;
 struct Position { Pair xy, zw; };
-struct Handle {
-    unsigned id;
-    Handle() : id(0) {}
-    Handle(const Handle& h) : id(h.id) {}
-};
-struct Entity { virtual void AddReference() = 0; virtual void RemoveReference() = 0; };
 struct RefObject { virtual void DeleteThis() = 0; unsigned refs; };
-struct Owner : RefObject, Entity {
-    // The primary table includes slots from the secondary Entity interface.
+struct Owner : RefObject, EntityView {
+    // The primary table includes slots from the secondary EntityView interface.
     virtual void ownerSlot01C(); virtual void ownerSlot020(); virtual void ownerSlot024(); virtual void ownerSlot028();
     virtual void ownerSlot02C(); virtual void ownerSlot030(); virtual void ownerSlot034(); virtual void ownerSlot038();
     virtual void ownerSlot03C(); virtual void ownerSlot040(); virtual void ownerSlot044(); virtual void ownerSlot048();
@@ -186,7 +176,6 @@ struct Owner : RefObject, Entity {
     virtual void ownerSlot1DC(); virtual unsigned char IsBlocked();
 };
 struct ParentComponent;
-struct World { char pad[0x68]; Handle player; };
 struct Event {
     unsigned short type;
     unsigned target;
@@ -271,38 +260,35 @@ struct Settings {
 extern "C" {
 extern const Constants constants;
 extern Settings settings;
-extern World* world;
 extern void* eventManager;
 extern char eventTable[], baseTable[];
 int CanAttract(Pickup*);
 const unsigned char& ShouldBob(Pickup*);
 const float& AttractSpeed(Pickup*);
-ParentComponent* ParentOf(Entity*);
+ParentComponent* ParentOf(EntityView*);
 Owner* const& GetParent(ParentComponent*);
 void SetParent(ParentComponent*, Owner* const&);
-void RemoveParent(World*,Entity*&);
+void RemoveParent(World*,EntityView*&);
 float DeltaTime(Owner*);
 int HasTarget(Pickup*);
-Handle MakeHandle(World*,Entity*);
-Entity* Resolve(World*, const Handle&);
 void Dispatch(void*,Event*,int);
-void GetPosition(Entity*, Position&);
-void SetPosition(Entity*, const Position&);
+void GetPosition(EntityView*, Position&);
+void SetPosition(EntityView*, const Position&);
 float Length(const Position&);
 void Multiply(Position&, const float&);
-void* GetBody(Entity*);
-void* GetAlternateBody(Entity*);
+void* GetBody(EntityView*);
+void* GetAlternateBody(EntityView*);
 void MoveBody(void*,const Position&);
 void MoveAlternateBody(void*,const Position&);
-int CheckPickup(Pickup*,Entity*);
+int CheckPickup(Pickup*,EntityView*);
 double sin(double);
 }
-inline Entity* player() {
+inline EntityView* player() {
     World* w = world;
     Handle h = w->player;
     return ((unsigned)__cntlzw(h.id) >> 5) ? 0 : Resolve(w,h);
 }
-inline Handle handle(World* w, Entity* e) {
+inline Handle handle(World* w, EntityView* e) {
     return !e ? Handle() : MakeHandle(w,e);
 }
 inline void send(Pickup* self, const Handle& owner) {
@@ -318,7 +304,7 @@ inline void send(Pickup* self, const Handle& owner) {
 extern "C" void PlayerPickupComponent_Update(Pickup* self) {
     register Settings* config = &settings;
     register const Constants* pool = &constants;
-    Entity* parent;
+    EntityView* parent;
     unsigned bob;
     if (self->SkipUpdate() || self->owner->IsBlocked()) return;
     parent = GetParent(ParentOf(self->owner));
@@ -390,7 +376,7 @@ extern "C" void PlayerPickupComponent_Update(Pickup* self) {
             if (!old) return;
             SetParent(link,0);
             if (!special) {
-                Entity* held = old;
+                EntityView* held = old;
                 if (held) held->AddReference();
                 RemoveParent(world,held);
                 if (held) held->RemoveReference();
@@ -413,18 +399,10 @@ extern "C" void PlayerPickupComponent_Update(Pickup* self) {
 // Unmatched. Excluded from retail builds and progress totals.
 #pragma fp_contract on
 #pragma abi_frame_align_16 off
-// Candidate REL .text 0x389464. Entity positions use paired-single arithmetic.
-struct Entity;
+// Candidate REL .text 0x389464. EntityView positions use paired-single arithmetic.
 struct EntityBase { virtual void unknown() = 0; unsigned refs; };
-struct Entity { virtual void unknown() = 0; };
-struct Owner : EntityBase, Entity {};
-struct Handle {
-    unsigned id;
-    Handle() : id(0) {}
-    Handle(const Handle& other) : id(other.id) {}
-};
+struct Owner : EntityBase, EntityView {};
 struct Pickup { char reserved[0x1c]; Owner* owner; };
-struct World { char reserved[0x68]; Handle player; };
 typedef __vec2x32float__ Pair;
 struct __declspec(align(16)) Position { Pair xy, zw; };
 struct Query {
@@ -445,18 +423,15 @@ struct Constants {
     double zero;
 };
 extern "C" {
-extern World* world;
 extern const Constants constants;
 extern const float infinity;
 extern const char pickupDispatch[];
 const bool& GetAutoAttracts(Pickup*);
 const float& GetAutoAttractRadius(Pickup*);
-Entity* Resolve(World*, const Handle&);
-int IsPlayerReady(Entity*, int);
-void GetPosition(Entity*, Position&);
-PlayerComponent* GetPlayerComponent(Entity*);
-int CheckPickup(Pickup*, Entity*);
-Handle MakeHandle(World*, Entity*);
+int IsPlayerReady(EntityView*, int);
+void GetPosition(EntityView*, Position&);
+PlayerComponent* GetPlayerComponent(EntityView*);
+int CheckPickup(Pickup*, EntityView*);
 int TestPickup(PlayerComponent*, Query&);
 }
 inline Query::Query(const Handle& target) {
@@ -468,7 +443,7 @@ inline Query::Query(const Handle& target) {
     dispatch = pickupDispatch;
     pickup = target.id;
 }
-inline Handle GetHandle(World* manager, Entity* e) {
+inline Handle GetHandle(World* manager, EntityView* e) {
     if (!e) return Handle();
     return MakeHandle(manager, e);
 }
@@ -492,7 +467,7 @@ extern "C" int PlayerPickupComponent_CanAttract(Pickup* self) {
     if (GetAutoAttracts(self)) {
         World* manager = world;
         Handle handle = manager->player;
-        Entity* player = ((unsigned)__cntlzw(handle.id) >> 5) ? 0 : Resolve(manager, handle);
+        EntityView* player = ((unsigned)__cntlzw(handle.id) >> 5) ? 0 : Resolve(manager, handle);
         if (IsPlayerReady(player, 1)) {
             float radius = GetAutoAttractRadius(self);
             __declspec(align(16)) Position pickupPosition, playerPosition;

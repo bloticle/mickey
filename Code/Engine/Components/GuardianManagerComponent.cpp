@@ -6,7 +6,6 @@
 #pragma fp_contract on
 #pragma use_lmw_stmw off
 extern "C" {
-extern World* world;
 extern const float minPriority, zero;
 extern Property* hintProperties[];
 void BeginHints(Iterator*);
@@ -14,8 +13,6 @@ Hint* NextHint(Iterator*);
 int IsValidHint(GuardianManager*,Entity*);
 float Distance(Entity*,Entity*);
 void Retain(const Name&);
-void Release(Name&);
-EntityHandle MakeHandle(World*, Entity*);
 }
 inline EntityHandle ToHandle(World* manager, Entity* target) {
     if (!target) return EntityHandle();
@@ -46,14 +43,12 @@ extern "C" EntityHandle GetHighestPriorityHint(GuardianManager* self) {
         hint = NextHint(&it);
     }
     EntityHandle result = ToHandle(world,selected);
-    Release(property);
+    ReleaseName(&property);
     return result;
 }
 #endif
 
 extern "C" {
-extern World* world;
-Entity* Resolve(World*, const EntityHandle&);
 Hint* GetHint(Entity*);
 int Unleash(GuardianManager*, const EntityHandle&, const EntityHandle&, int);
 __declspec(noinline) int GetIndexOfFirstIdleGuardian(GuardianManager*);

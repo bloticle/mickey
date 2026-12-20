@@ -5229,6 +5229,9 @@ Code/Engine/Scripting/Lua/LuaPointers.cpp:
 Code/Engine/Scripting/Lua/LuaPush.cpp:
     .text start:0x003F69A8 end:0x003F6A28
 
+Code/Engine/Entities/EntityLookup.cpp:
+    .text start:0x001238F4 end:0x00123A18
+
 Code/Engine/Scripting/ScriptStack.cpp:
     .text start:0x00278298 end:0x002782C8
 

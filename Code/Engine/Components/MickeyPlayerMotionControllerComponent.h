@@ -2,7 +2,6 @@
 #include "Entities/EntityLookup.h"
 
 struct Prefix { char unknown[8]; };
-struct EntityView { char unknown; };
 struct Owner : Prefix, EntityView {};
 struct Position { float x,y,z,w; } __attribute__((aligned(16)));
 struct Timer { virtual void Reset(float); virtual float Elapsed(); };

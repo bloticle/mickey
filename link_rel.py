@@ -149,10 +149,6 @@ def module(split):
             elif source.endswith('/BrushContext.cpp'):
                 aliases=['-DBrush_Start=fn_1_A9704',
                          '-DFindOwnerComponent=fn_1_6B64','-DSetOwnerMode=fn_1_744D8']
-            elif source.endswith('/PlayerPickupTarget.cpp'):
-                aliases=['-sdata','0','-sdata2','0','-Dworld=lbl_1_bss_111C0','-DResolve=fn_1_1238F4',
-                         '-DGetOwner=fn_1_242DA4','-DGetPickup=fn_1_6A048','-DGetEntity=fn_1_242D78',
-                         '-DIsValid=fn_1_13D64','-DMakeHandle=fn_1_12397C']
             elif source.startswith('Code/Game/SceneApp/Brush'):
                 part=Path(source).stem
                 source='Code/Game/SceneApp/Brush.cpp'

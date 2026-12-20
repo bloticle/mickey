@@ -1,6 +1,8 @@
 #pragma once
 #pragma abi_frame_align_16 off
-struct Entity { virtual void AddReference() = 0; };
+#include "Entities/EntityLookup.h"
+#include "Name.h"
+typedef EntityView Entity;
 struct RefObject { virtual void DeleteThis() = 0; unsigned refs; };
 struct Owner : RefObject, Entity {};
 struct Position {
@@ -8,11 +10,7 @@ struct Position {
     Position() {}
     Position(const Position& p) : x(p.x), y(p.y), z(p.z), w(p.w) {}
 };
-struct EntityHandle {
-    unsigned id;
-    EntityHandle() : id(0) {}
-    EntityHandle(const EntityHandle& other) : id(other.id) {}
-};
+typedef Handle EntityHandle;
 struct Traits { char unknown[0x1c]; float dropoff; };
 struct GuardianManager {
     char unknown00[0x1c];
@@ -28,13 +26,11 @@ struct GuardianManager {
     EntityHandle pendingGuardian, pendingHint;
 };
 
-struct World { char unknown[0x68]; EntityHandle player; };
 struct Hint;
 struct GuardianController;
 
 
 struct Iterator { unsigned data[2]; };
-struct Name { const char* text; };
 struct Property { unsigned unknown; Name name; };
 struct HintInterface {
     virtual void unknown8();
