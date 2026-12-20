@@ -17,6 +17,8 @@ def source_for(name):
         return 'Code/Engine/Containers/Array.cpp'
     if key.startswith('Identity_'):
         return 'Code/Engine/Components/ComponentIdentity.cpp'
+    if name.startswith('Code/Engine/Containers/Hash'):
+        return 'Code/Engine/Containers/HashTable.cpp'
     if key.startswith('FloatFactory_'):
         return 'Code/Engine/Components/FloatFactories.cpp'
     if key.startswith('TypeName_'):

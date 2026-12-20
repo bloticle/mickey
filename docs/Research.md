@@ -56,3 +56,11 @@ For example, the loop at .text+0x6E788 starts at .bss+0x10 plus 0x4C8 and visits
 The [component identity source](../Code/Engine/Components/ComponentIdentity.cpp) spans the DOL and REL. In the executable, 0x80428048 resets a four-byte path and sets its unsigned level to the maximum value. The constructor at 0x8042808C increments that level, copies all four bytes and writes the new byte only when the resulting index fits. The first increment wraps to zero. The two tail calls at 0x804280F4 and 0x804280F8 reach the reset function.
 
 In the REL, 85 methods obtain this initial path using an interface at offset 8 or 20 and append a constant byte. Declaring a nontrivial copy constructor selects the Wii compiler's hidden return pointer for the eight-byte value. The copy constructor body remains unknown and these methods do not call it. The [method bindings](../config/component_identity.json) record the observed offsets and values. The name ComponentPath is descriptive.
+
+## Chained hash tables
+
+[HashTable.cpp](../Code/Engine/Containers/HashTable.cpp) reconstructs the common operations behind the [linked table specializations](../config/hash_tables.json). The table stores a hash callback at offset 4, an equality callback at 8, a free list at 12 and an array of bucket heads at 16. Its bucket count and capacity are 16-bit values. The key and value types are provisional.
+
+The lookup at REL .text+0x12042C returns a four-word iterator containing the table, bucket, current node and previous node. The read-only lookup at 0x120360 omits the previous node. Both report a miss using the bucket count as an end index. Replacement at 0x138ECC puts an incoming node in the old node's position, recycles the old node and decrements the count. A new key goes at the head of the bucket. The replacement routine does not increment the count when it links a new key.
+
+Cleanup walks live nodes before draining the free list. A table with a backing pool releases the pool once. Otherwise it releases individual allocations. Some specializations also call a destructor for the value. The [host tests](../tests/HashTable.cpp) cover collisions, replacement, missing keys, an empty table and pooled cleanup.

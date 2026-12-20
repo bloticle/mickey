@@ -5,6 +5,7 @@ def module(split):
     objects=[]
     jobs=[]
     float_factories=json.loads(Path('config/float_factories.json').read_text())
+    hash_tables=json.loads(Path('config/hash_tables.json').read_text())
     array_calls=json.loads(Path('config/array_insert.json').read_text())
     type_names=json.loads(Path('config/type_names.json').read_text())
     identities=json.loads(Path('config/component_identity.json').read_text())
@@ -45,6 +46,11 @@ def module(split):
             if key.startswith('Members_'):
                 source='src/unidentified/destructors/MemberCleanup.cpp'
                 aliases.append('-D'+key)
+            elif key in hash_tables:
+                source=source_for(source)
+                method=key.split('_')[0].removeprefix('Hash').upper()
+                aliases=['-use_lmw_stmw','on','-sdata','0','-sdata2','0','-DHASH_'+method]
+                aliases+=[f'-D{k}={v}' for k,v in hash_tables[key].items()]
             elif key in identities:
                 source=source_for(source)
                 method,*params=identities[key]
