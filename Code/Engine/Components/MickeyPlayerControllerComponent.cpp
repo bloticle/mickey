@@ -5,7 +5,10 @@ struct World {
     char unknown[0x68];
     Handle player;
 };
-struct Name { const char* text; };
+struct Name {
+    const char* text;
+    const char* GetText() const { return text; }
+};
 // A nontrivial name returned by value uses a caller-owned result slot.
 struct ReturnedName : Name { ReturnedName(const ReturnedName&); };
 // Unknown virtual slots retain their Wii byte offsets.
@@ -28,6 +31,9 @@ struct Ability {
     virtual void Disable(const char*, int) = 0;
     virtual void Slot48() = 0;
     virtual void SetDisabled(bool) = 0;
+    virtual void Slot50() = 0;
+    virtual void Slot54() = 0;
+    virtual int GetEnableValue(int) = 0;
 };
 struct AbilityList {
     Ability** items;
@@ -35,8 +41,13 @@ struct AbilityList {
     unsigned short capacity;
     Ability* operator[](unsigned short index) const { return items[index]; }
 };
+struct Prefix { char prefix[8]; };
+struct EntityView { char unknown; };
+struct PlayerOwner : Prefix, EntityView {};
 struct Player {
-    char unknown[0xD0];
+    char unknown[0x1C];
+    PlayerOwner* owner;
+    char state[0xB0];
     bool stayInCombatIdle;
     char padding[0x17];
     EntityView* autoTarget;
@@ -79,6 +90,57 @@ Ability* FindBlastAbility(Player*, const Name&);
 Ability* FindBrushAbility(Player*, const Name&);
 const char* Intern(const char*);
 int CompareNames(const char*, const char*);
+
+#ifdef RANGE_PlayerEnableGroups
+void EnableBrushGroup(Player* player) {
+    for (int i = 0; i < player->brushGroup.count; ++i) {
+        ReturnedName name = player->brushGroup[i]->GetName();
+        EnableAbility(player, name.GetText(), scriptNames + 0x209A, player->brushGroup[i]->GetEnableValue(0));
+        ReleaseName(&name);
+    }
+}
+
+void EnableBlastGroup(Player* player) {
+    for (int i = 0; i < player->blastGroup.count; ++i) {
+        ReturnedName name = player->blastGroup[i]->GetName();
+        // The Wii controller takes the value from the parallel Brush list.
+        EnableAbility(player, name.GetText(), scriptNames + 0x209A, player->brushGroup[i]->GetEnableValue(0));
+        ReleaseName(&name);
+    }
+}
+#endif
+
+#ifdef RANGE_PlayerEnableSketches
+extern const float defaultSketchAmount;
+void GrantSketch(Inventory*, const Name&, float, int, const Name&);
+
+inline void EnableSketch(Player* player, int i) {
+    ReturnedName name = player->sketches[i]->GetName();
+    EnableAbility(player, name.GetText(), scriptNames + 0x209A, player->sketches[i]->GetEnableValue(0));
+    ReleaseName(&name);
+}
+
+inline void GrantDefaultAmount(Inventory* inventory, const Name& sketch) {
+    Name source = {Intern(0)};
+    GrantSketch(inventory, sketch, defaultSketchAmount, 0, source);
+    ReleaseName(&source);
+}
+
+void EnableAllSketches(Player* player) {
+    PlayerOwner* owner = player->owner;
+    EntityView* entity = owner;
+    Inventory* inventory = FindInventory(entity);
+    for (int i = 0; i < player->sketches.count; ++i) {
+        EnableSketch(player, i);
+
+        ReturnedName sketch = player->sketches[i]->GetName();
+        if (inventory) {
+            GrantDefaultAmount(inventory, sketch);
+        }
+        ReleaseName(&sketch);
+    }
+}
+#endif
 
 #ifdef RANGE_PlayerAbilityGroups
 void DisableBrushGroup(Player* player) {
@@ -241,7 +303,7 @@ int DisableAbility_Player(ScriptState* state) {
         ReleaseArgs(&args, -1);
         return 0;
     }
-    DisableAbility(player, name.text, scriptNames + 0x209A);
+    DisableAbility(player, name.GetText(), scriptNames + 0x209A);
     ReleaseName(&name);
     ReleaseArgs(&args, -1);
     return 0;
@@ -270,7 +332,7 @@ int EnableAbility_Player(ScriptState* state) {
         ReleaseArgs(&args, -1);
         return 0;
     }
-    EnableAbility(player, name.text, scriptNames + 0x209A, value);
+    EnableAbility(player, name.GetText(), scriptNames + 0x209A, value);
     ReleaseName(&name);
     ReleaseArgs(&args, -1);
     return 0;

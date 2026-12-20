@@ -95,8 +95,11 @@ The controller keeps three lists at offsets 0x1C8, 0x1D0 and 0x1D8. The names be
 | `PlayerHasPaintThinnerAbilities` | Looks up `Blast` in the first list, then `Brush` and `Jump` in the second. Each successful lookup receives the same disabled flag. A missing entry skips only that call. |
 | `PlayerHasSketchAbilities` | Applies the disabled flag to every entry in the third list. |
 | `DisableAbilities_Player` | Walks the second list, then the first, calling each ability with the reason `All` and a zero argument. It skips the sketch list. |
+| `EnableAbilities_Player` | Enables the second list, then the first. In both loops the value passed to the enable routine comes from the second list at the current index. |
 
 The lookup at .text+0x8B138 first compares name pointers. If the pointers differ and both are non-null, it compares string contents. It releases the temporary name before returning the matching ability.
+
+The separate sketch routine at .text+0x89E3C enables each sketch and looks up its name again for the inventory call. When the owner has an inventory, the routine passes an amount of 10.0 from .rodata+0x100. The script command `EnableAbilities_Player` does not call this routine.
 
 ## How do scripts control Mickey’s movement?
 

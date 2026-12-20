@@ -812,5 +812,22 @@
     "SetStayInCombatIdleArgs": "lbl_1_data_4BC",
     "PlayerSetDripsVisible": "fn_1_91D8C",
     "PlayerSetDripsVisibleArgs": "lbl_1_data_4C0"
+  },
+  "PlayerEnableGroups": {
+    "scriptNames": "lbl_1_rodata_780",
+    "EnableBrushGroup": "fn_1_89CF4",
+    "EnableBlastGroup": "fn_1_89D98",
+    "ReleaseName": "fn_1_ABC",
+    "EnableAbility": "fn_1_8ECE0"
+  },
+  "PlayerEnableSketches": {
+    "scriptNames": "lbl_1_rodata_780",
+    "ReleaseName": "fn_1_ABC",
+    "EnableAbility": "fn_1_8ECE0",
+    "FindInventory": "fn_1_13D64",
+    "Intern": "fn_8046F6C0",
+    "defaultSketchAmount": "lbl_1_rodata_100",
+    "GrantSketch": "fn_1_343884",
+    "EnableAllSketches": "fn_1_89E3C"
   }
 }
