@@ -242,6 +242,16 @@ def module(split):
                 if source.endswith('/lmath_gap.c'):
                     aliases += ['-lang', 'c99']
                 aliases += [f'-D{k}={v}' for k, v in lua_w3.items()]
+            elif source.endswith('/ltable.c'):
+                aliases += ['-use_lmw_stmw', 'on', '-inline', 'noauto', '-str', 'pool,readonly', '-enum', 'int', '-sdata', '0', '-sdata2', '0',
+                            '-DluaC_barrierback=fn_1_402DFC', '-DluaC_link=fn_1_402E1C', '-DluaG_runerror=fn_1_3FF1A8',
+                            '-DluaM_realloc_=fn_1_406EF0', '-DluaM_toobig=fn_1_406EC0', '-DluaO_log2=fn_1_4081D4',
+                            '-DluaO_rawequalObj=fn_1_408200', '-DluaO_nilobject_=lbl_1_rodata_28418',
+                            '-DluaH_next=fn_1_410C44', '-DluaH_resizearray=fn_1_411524', '-DluaH_new=fn_1_411670',
+                            '-DluaH_free=fn_1_411728', '-DluaH_getnum=fn_1_411960', '-DluaH_getstr=fn_1_4119FC',
+                            '-DluaH_get=fn_1_411A50', '-DluaH_set=fn_1_411B34', '-DluaH_setnum=fn_1_411C00',
+                            '-DluaH_setstr=fn_1_411C9C', '-DluaH_getn=fn_1_411E08',
+                            '-Dfindindex=fn_1_410B38']
             if (key in ('Script_GetName', 'Script_IsValidHandle', 'Script_Exists', 'Script_IsAlive', 'Script_IsPlayer')
                     or key=='StartTimer' or Path(source).stem in ('BrainScripts', 'GameplayEvents', 'HealthScripts')
                     or (key.startswith('Script_') and Path(source).stem in ('BrainMovement', 'MotionScripts', 'AnimationScripts', 'ArsenalComponent'))):

@@ -1344,14 +1344,6 @@
     "LstateFree",
     "LstateClose"
   ],
-  "Code/Engine/Scripting/Lua/ltable.cpp": [
-    "LtableCore",
-    "LtableGetStr",
-    "LtableSet",
-    "LtableSetStr",
-    "LtableGetN",
-    "LtableFindIndex"
-  ],
   "Code/Engine/Scripting/Lua/ldebug.cpp": [
     "LdebugStart"
   ],
@@ -1444,5 +1436,8 @@
   ],
   "Code/Engine/Scripting/Lua/ltablib_iter.c": [
     "LtablibIter"
+  ],
+  "Code/Engine/Scripting/Lua/ltable.c": [
+    "Ltable"
   ]
 }
