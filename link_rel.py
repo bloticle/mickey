@@ -221,7 +221,7 @@ def module(split):
                 aliases+=['-DRANGE_'+key,'-i',str(Path(source).parent)]
             if key in ('EntityTransform','EntityRotation','MovementLookup'):
                 aliases+=['-inline','on']
-            if source.endswith('/PropertyAccess.cpp') or key in ('ShooterPrepare','DisableEntity','CullHierarchy','DescriptorNames','Scripts_AnimEvent_Type','TestListener','PlayerAbilityLookup','PlayerEnableGroups','PropertyValue','PropertyReferences','PropertyInfo','PropertyCounts','ApplyDefaults'):
+            if source.endswith('/PropertyAccess.cpp') or source.endswith('/lauxlib.cpp') or source.endswith('/lbaselib.cpp') or source.endswith('/lmem.cpp') or source.endswith('/ltablib.cpp') or source.endswith('/ldblib.cpp') or source.endswith('/lstring.cpp') or source.endswith('/lstrlib.cpp') or source.endswith('/lstate.cpp') or source.endswith('/ltable.cpp') or source.endswith('/ldebug.cpp') or source.endswith('/ldo.cpp') or source.endswith('/lvm.cpp') or source.endswith('/lobject.cpp') or source.endswith('/lgc.cpp') or source.endswith('/ltm.cpp') or key in ('ShooterPrepare','DisableEntity','CullHierarchy','DescriptorNames','Scripts_AnimEvent_Type','TestListener','PlayerAbilityLookup','PlayerEnableGroups','PropertyValue','PropertyReferences','PropertyInfo','PropertyCounts','ApplyDefaults'):
                 aliases+=['-use_lmw_stmw','on']
             if (key in ('Script_GetName', 'Script_IsValidHandle', 'Script_Exists', 'Script_IsAlive', 'Script_IsPlayer')
                     or key=='StartTimer' or Path(source).stem in ('BrainScripts', 'GameplayEvents', 'HealthScripts')

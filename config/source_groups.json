@@ -119,7 +119,18 @@
     "LuaTypes",
     "LuaNumbers",
     "LuaPointers",
-    "LuaPush"
+    "LuaPush",
+    "LuaCompare",
+    "LuaStrings",
+    "LuaPushStrings",
+    "LuaGet",
+    "LuaSet",
+    "LuaCall",
+    "LuaLoad",
+    "LuaNext",
+    "LuaStart",
+    "LuaStackEdit",
+    "LuaTail"
   ],
   "Code/Engine/Name.cpp": [
     "NameRelease",
@@ -1279,5 +1290,85 @@
     "Script_Shooter_ClearTargetPoint",
     "ShooterPrepare",
     "ShooterPrepareSingle"
+  ],
+  "Code/Engine/Scripting/Lua/lauxlib.cpp": [
+    "LauxCore",
+    "LauxLibs",
+    "LauxRef",
+    "LauxLoadBuf"
+  ],
+  "Code/Engine/Scripting/Lua/lbaselib.cpp": [
+    "LbaseCore",
+    "LbaseIter",
+    "LbaseCall",
+    "LbaseTail",
+    "LbaseLoad",
+    "LbaseCoro"
+  ],
+  "Code/Engine/Scripting/Lua/lmathlib.cpp": [
+    "LmathCore"
+  ],
+  "Code/Engine/Scripting/Lua/lzio.cpp": [
+    "Lzio"
+  ],
+  "Code/Engine/Scripting/Lua/lfunc.cpp": [
+    "LfuncCore"
+  ],
+  "Code/Engine/Scripting/Lua/lmem.cpp": [
+    "Lmem"
+  ],
+  "Code/Engine/Scripting/Lua/ltablib.cpp": [
+    "LtabCore",
+    "LtabSort"
+  ],
+  "Code/Engine/Scripting/Lua/ldblib.cpp": [
+    "LdbCore",
+    "LdbLocals",
+    "LdbHooks",
+    "LdbGetinfo",
+    "LdbTail"
+  ],
+  "Code/Engine/Scripting/Lua/lstring.cpp": [
+    "LstringResize",
+    "LstringUdata"
+  ],
+  "Code/Engine/Scripting/Lua/lstrlib.cpp": [
+    "LstrStart",
+    "LstrMid",
+    "LstrDump",
+    "LstrPatStart"
+  ],
+  "Code/Engine/Scripting/Lua/lstate.cpp": [
+    "LstateStart",
+    "LstateFree",
+    "LstateClose"
+  ],
+  "Code/Engine/Scripting/Lua/ltable.cpp": [
+    "LtableCore",
+    "LtableGetStr",
+    "LtableSet",
+    "LtableSetStr"
+  ],
+  "Code/Engine/Scripting/Lua/ldebug.cpp": [
+    "LdebugStart"
+  ],
+  "Code/Engine/Scripting/Lua/ldo.cpp": [
+    "LdoLimits",
+    "LdoCorrect",
+    "LdoGrow",
+    "LdoResume"
+  ],
+  "Code/Engine/Scripting/Lua/lvm.cpp": [
+    "LvmStart"
+  ],
+  "Code/Engine/Scripting/Lua/lobject.cpp": [
+    "LobjectEq",
+    "LobjectPushstr"
+  ],
+  "Code/Engine/Scripting/Lua/lgc.cpp": [
+    "LgcCore"
+  ],
+  "Code/Engine/Scripting/Lua/ltm.cpp": [
+    "LtmGet"
   ]
 }

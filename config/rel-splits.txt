@@ -5427,6 +5427,171 @@ Code/Engine/Scripting/Lua/LuaPointers.cpp:
 Code/Engine/Scripting/Lua/LuaPush.cpp:
     .text start:0x003F69A8 end:0x003F6A28
 
+Code/Engine/Scripting/Lua/LuaCompare.cpp:
+    .text start:0x003F6130 end:0x003F624C
+
+Code/Engine/Scripting/Lua/LuaStrings.cpp:
+    .text start:0x003F634C end:0x003F64C0
+
+Code/Engine/Scripting/Lua/LuaPushStrings.cpp:
+    .text start:0x003F66BC end:0x003F69A8
+
+Code/Engine/Scripting/Lua/LuaGet.cpp:
+    .text start:0x003F6A28 end:0x003F6CE0
+
+Code/Engine/Scripting/Lua/LuaSet.cpp:
+    .text start:0x003F6CE0 end:0x003F6FE8
+
+Code/Engine/Scripting/Lua/LuaCall.cpp:
+    .text start:0x003F6FE8 end:0x003F72E8
+
+Code/Engine/Scripting/Lua/LuaLoad.cpp:
+    .text start:0x003F72E8 end:0x003F73B0
+
+Code/Engine/Scripting/Lua/LuaNext.cpp:
+    .text start:0x003F74C0 end:0x003F7548
+
+Code/Engine/Scripting/Lua/LuaStart.cpp:
+    .text start:0x003F572C end:0x003F5BA8
+
+Code/Engine/Scripting/Lua/LuaStackEdit.cpp:
+    .text start:0x003F5C78 end:0x003F5F64
+
+Code/Engine/Scripting/Lua/LuaTail.cpp:
+    .text start:0x003F7548 end:0x003F7878
+
+Code/Engine/Scripting/Lua/LauxCore.cpp:
+    .text start:0x003F7878 end:0x003F8174
+
+Code/Engine/Scripting/Lua/LauxLibs.cpp:
+    .text start:0x003F8174 end:0x003F896C
+
+Code/Engine/Scripting/Lua/LauxRef.cpp:
+    .text start:0x003F896C end:0x003F8B30
+
+Code/Engine/Scripting/Lua/LauxLoadBuf.cpp:
+    .text start:0x003F8FB4 end:0x003F9060
+
+Code/Engine/Scripting/Lua/LbaseCore.cpp:
+    .text start:0x003F92F8 end:0x003F9894
+
+Code/Engine/Scripting/Lua/LbaseIter.cpp:
+    .text start:0x003F99D0 end:0x003F9C8C
+
+Code/Engine/Scripting/Lua/LbaseLoad.cpp:
+    .text start:0x003F9C8C end:0x003F9E40
+
+Code/Engine/Scripting/Lua/LbaseCall.cpp:
+    .text start:0x003F9E40 end:0x003FA240
+
+Code/Engine/Scripting/Lua/LbaseTail.cpp:
+    .text start:0x003FA240 end:0x003FA5D0
+
+Code/Engine/Scripting/Lua/LbaseCoro.cpp:
+    .text start:0x003FA5D0 end:0x003FAA58
+
+Code/Engine/Scripting/Lua/LmathCore.cpp:
+    .text start:0x004063C0 end:0x00406B58
+
+Code/Engine/Scripting/Lua/LfuncCore.cpp:
+    .text start:0x00401160 end:0x004013D8
+
+Code/Engine/Scripting/Lua/Lzio.cpp:
+    .text start:0x004160F4 end:0x00416298
+
+Code/Engine/Scripting/Lua/Lmem.cpp:
+    .text start:0x00406E0C end:0x00406F78
+
+Code/Engine/Scripting/Lua/LtabCore.cpp:
+    .text start:0x004120F0 end:0x00412570
+
+Code/Engine/Scripting/Lua/LobjectEq.cpp:
+    .text start:0x00408200 end:0x004082A4
+
+Code/Engine/Scripting/Lua/LobjectPushstr.cpp:
+    .text start:0x004083B8 end:0x00408448
+
+Code/Engine/Scripting/Lua/LstateStart.cpp:
+    .text start:0x0040C454 end:0x0040C74C
+
+Code/Engine/Scripting/Lua/LstateFree.cpp:
+    .text start:0x0040C7F0 end:0x0040C850
+
+Code/Engine/Scripting/Lua/LstateClose.cpp:
+    .text start:0x0040C9E0 end:0x0040CA80
+
+Code/Engine/Scripting/Lua/LstringResize.cpp:
+    .text start:0x0040CA80 end:0x0040CD2C
+
+Code/Engine/Scripting/Lua/LstringUdata.cpp:
+    .text start:0x0040CE24 end:0x0040CECC
+
+Code/Engine/Scripting/Lua/LstrStart.cpp:
+    .text start:0x0040CECC end:0x0040D0A0
+
+Code/Engine/Scripting/Lua/LstrMid.cpp:
+    .text start:0x0040D260 end:0x0040D4F0
+
+Code/Engine/Scripting/Lua/LstrDump.cpp:
+    .text start:0x0040D4F0 end:0x0040D604
+
+Code/Engine/Scripting/Lua/LstrPatStart.cpp:
+    .text start:0x0040D604 end:0x0040D794
+
+Code/Engine/Scripting/Lua/LtableCore.cpp:
+    .text start:0x00411670 end:0x004117F4
+
+Code/Engine/Scripting/Lua/LtableGetStr.cpp:
+    .text start:0x004119FC end:0x00411A50
+
+Code/Engine/Scripting/Lua/LtableSet.cpp:
+    .text start:0x00411B34 end:0x00411C00
+
+Code/Engine/Scripting/Lua/LtableSetStr.cpp:
+    .text start:0x00411C9C end:0x00411D18
+
+Code/Engine/Scripting/Lua/LtabSort.cpp:
+    .text start:0x00412570 end:0x004129B0
+
+Code/Engine/Scripting/Lua/LtmGet.cpp:
+    .text start:0x00412A74 end:0x00412B44
+
+Code/Engine/Scripting/Lua/LvmStart.cpp:
+    .text start:0x00413B40 end:0x00413D48
+
+Code/Engine/Scripting/Lua/LdbCore.cpp:
+    .text start:0x003FCB10 end:0x003FCE20
+
+Code/Engine/Scripting/Lua/LdbGetinfo.cpp:
+    .text start:0x003FCE20 end:0x003FD100
+
+Code/Engine/Scripting/Lua/LdbLocals.cpp:
+    .text start:0x003FD100 end:0x003FD548
+
+Code/Engine/Scripting/Lua/LdbHooks.cpp:
+    .text start:0x003FD548 end:0x003FD834
+
+Code/Engine/Scripting/Lua/LdbTail.cpp:
+    .text start:0x003FD834 end:0x003FDBC4
+
+Code/Engine/Scripting/Lua/LdebugStart.cpp:
+    .text start:0x003FDCC4 end:0x003FDF3C
+
+Code/Engine/Scripting/Lua/LdoLimits.cpp:
+    .text start:0x003FF314 end:0x003FF468
+
+Code/Engine/Scripting/Lua/LdoCorrect.cpp:
+    .text start:0x003FF4F0 end:0x003FF5E0
+
+Code/Engine/Scripting/Lua/LdoGrow.cpp:
+    .text start:0x003FF5E0 end:0x003FF7C4
+
+Code/Engine/Scripting/Lua/LdoResume.cpp:
+    .text start:0x0040054C end:0x004006BC
+
+Code/Engine/Scripting/Lua/LgcCore.cpp:
+    .text start:0x00402C2C end:0x00402EB8
+
 Code/Engine/NameDestroy.cpp:
     .text start:0x00000714 end:0x00000828
 
@@ -5731,9 +5896,6 @@ swarm/r43.cpp:
 
 swarm/r46.cpp:
     .text start:0x003F2E30 end:0x003F2E44
-
-swarm/r47.cpp:
-    .text start:0x003F82C4 end:0x003F82E8
 
 swarm/r48.cpp:
     .text start:0x004013D8 end:0x004013F4
