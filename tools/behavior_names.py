@@ -3,6 +3,7 @@ import json
 from pathlib import Path
 import re
 from retail import root, manifest, sha
+from tools.string_pools import type_offset
 from tools.component_index import sections
 
 
@@ -18,7 +19,8 @@ def recover():
         r'= \.data:0x(\w+); // type:object size:0x(\w+)', Path('config/rel-symbols.txt').read_text())}
     classes = json.loads(Path('config/type_names.json').read_text())
     tables = {}
-    for label, (a, pool, delta, storage) in classes.items():
+    for label, (a, pool, storage) in classes.items():
+        delta = type_offset(label, pool)
         if strings[pool+delta:].split(b'\0', 1)[0] != label.encode('ascii'):
             raise ValueError(f'{label} name does not agree with retail')
         if text[a+156:a+160] != b'\x38\x63' + delta.to_bytes(2, 'big', signed=True):

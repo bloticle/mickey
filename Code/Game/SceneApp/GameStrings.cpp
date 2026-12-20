@@ -16,7 +16,7 @@ extern "C" const SceneConstants sceneConstants = {
 
 // Shared Wii pool for scripts, messages and component registrations.
 // Adjacency preserves suffix sharing, including the empty string.
-extern "C" const char gameStrings[] =
+extern "C" const char gameStrings[27444] =
     "Wrong number of arguments passed to %s - got %d, expected %d\0"
     "AI_ClearTarget\0"
     "AI_SetPermanentTarget\0"
@@ -1360,4 +1360,4 @@ extern "C" const char gameStrings[] =
     "OnPlayerUsedHose\0"
     "OnPlayerUsedSketch\0"
     "OnPlayerUsedFirstPerson\0"
-    "OnPlayerUsedLockOn\0";
+    "OnPlayerUsedLockOn";

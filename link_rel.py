@@ -17,8 +17,9 @@ def module(split):
     engine=json.loads(Path('config/engine_bindings.json').read_text())
 
     gameplay=gameplay_bindings(engine)
-    from tools.string_pools import prepare, registered_type_source, ROOT
+    from tools.string_pools import prepare, registered_type_source, pool_flags, ROOT
     pooled = prepare()
+    string_flags = pool_flags()
 
     def imports(*names):
         return [f'-D{name}={engine[name]}' for name in names]
@@ -54,8 +55,8 @@ def module(split):
                 source='src/unidentified/RegisteredFactories.cpp'
                 aliases=['-D'+Path(u['name']).stem,'-sdata','0','-sdata2','0']
             key=Path(u['name']).stem
-            if key=='GameStrings':
-                aliases=['-sdata','0','-sdata2','0','-DgameStrings=lbl_1_rodata_1A814','-DsceneConstants=lbl_1_rodata_1A7D0']
+            if key in string_flags:
+                aliases=string_flags[key]
             elif key.startswith('Members_'):
                 source='src/unidentified/destructors/MemberCleanup.cpp'
                 aliases.append('-D'+key)
@@ -146,8 +147,8 @@ def module(split):
                     aliases.append(f'-DWriteDefault=fn_1_{start+100:X}')
             elif Path(source).stem.startswith('TypeName_'):
                 key=Path(source).stem.removeprefix('TypeName_')
-                a,base,offset,storage=type_names[key]
-                source=registered_type_source(key,base,offset)
+                a,base,storage=type_names[key]
+                source=registered_type_source(key,base)
                 aliases=['-sdata','0','-sdata2','0',f'-DCopyTypeName=fn_1_{a:X}',
                          f'-DCopyInstanceName=fn_1_{a+68:X}',f'-DInitializeName=fn_1_{a+136:X}',
                          f'-DClearName=fn_1_{a+220:X}',f'-DregisteredName=lbl_1_bss_{storage:X}',

@@ -6394,3 +6394,21 @@ Code/Engine/Components/ObjectArrayAccessor.cpp:
 
 Code/Game/SceneApp/GameStrings.cpp:
     .rodata start:0x0001A7D0 end:0x00021348
+
+Code/Game/SceneApp/EngineStrings.cpp:
+    .rodata start:0x00000780 end:0x0000EF68
+
+Code/Game/SceneApp/EffectStrings.cpp:
+    .rodata start:0x0000FA20 end:0x00010B90
+
+Code/Game/SceneApp/BehaviorStrings.cpp:
+    .rodata start:0x00011540 end:0x0001A648
+
+Code/Game/SceneApp/PlayerStrings.cpp:
+    .rodata start:0x00021628 end:0x00024908
+
+Code/Game/SceneApp/ComponentStrings.cpp:
+    .rodata start:0x00024A38 end:0x00026B40
+
+Code/Engine/Scripting/Lua/LuaApiStrings.cpp:
+    .rodata start:0x00026D80 end:0x00026DA8

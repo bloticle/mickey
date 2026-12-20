@@ -1,36 +1,60 @@
 """Pool named C++ literals for the Wii link. Only build copies contain offsets."""
+from functools import cache
 import json
 from pathlib import Path
 import re
 
 ROOT = Path('build/pooled')
-GAME_POOL = 'lbl_1_rodata_1A814'
-GAME_SOURCE = Path('Code/Game/SceneApp/GameStrings.cpp')
+CONFIG = json.loads(Path('config/string_pools.json').read_text())
 TOKEN = re.compile(r'(?m)^[ \t]*#include[^\n]*|//[^\n]*|/\*[\s\S]*?\*/|"(?:\\.|[^"\\])*"')
 
 
-def game_offsets():
+@cache
+def pool_offsets(filename):
+    """Read one C++ array. Only the final literal has an implicit terminator."""
+    source = Path(filename).read_text()
+    decl = re.search(r'extern "C" const char \w+\[(\d+)\] =\n', source)
+    if not decl:
+        raise ValueError(f'Expected a sized string array in {filename}')
+    size = int(decl[1])
+    lines = source[decl.end():].strip().splitlines()
     offsets = {}
     cursor = 0
-    for line in GAME_SOURCE.read_text().splitlines():
-        line = line.strip().rstrip(';')
-        if not line.startswith('"'):
-            continue
-        if not line.endswith(r'\0"'):
-            raise ValueError(f'Expected a terminated game string: {line}')
-        value = json.loads(line[:-3] + '"')
-        if value in offsets:
-            raise ValueError(f'Duplicate game string: {value}')
-        offsets[value] = cursor
+    for i, line in enumerate(lines):
+        literal = line.strip()
+        final = i == len(lines) - 1
+        ending = '";' if final else r'\0"'
+        if not literal.endswith(ending):
+            raise ValueError(f'Invalid string in {filename}: {line}')
+        value = json.loads(literal[:-len(ending)] + '"')
+        if value and value in offsets:
+            raise ValueError(f'Duplicate string in {filename}: {value}')
+        offsets.setdefault(value, cursor)
         cursor += len(value.encode('ascii')) + 1
-    if cursor + 1 != 0x6B34:
-        raise ValueError('Unexpected game string pool size')
+    if not 0 <= size - cursor < 8:
+        raise ValueError(f'Unexpected padding in {filename}: {size - cursor}')
     return offsets
 
 
-def registered_type_source(name, base, offset):
+def pool_flags():
+    flags = {}
+    for label, path in CONFIG['pools'].items():
+        key = Path(path).stem
+        variable = key[0].lower() + key[1:]
+        flags[key] = ['-sdata', '0', '-sdata2', '0', f'-D{variable}={label}']
+    flags['GameStrings'].append('-DsceneConstants=lbl_1_rodata_1A7D0')
+    flags['BehaviorStrings'].append('-DbehaviorConstants=lbl_1_rodata_11540')
+    return flags
+
+
+def type_offset(name, base):
+    return pool_offsets(CONFIG['pools'][f'lbl_1_rodata_{base:X}'])[name]
+
+
+def registered_type_source(name, base):
     """Specialize the shared initializer for one key in type_names.json."""
     label = f'lbl_1_rodata_{base:X}'
+    offset = type_offset(name, base)
     target = ROOT / 'RegisteredTypeName' / (name + '.cpp')
     target.parent.mkdir(parents=True, exist_ok=True)
     target.write_text(
@@ -41,12 +65,10 @@ def registered_type_source(name, base, offset):
 
 
 def prepare():
-    config = json.loads(Path('config/string_pools.json').read_text())
     registry = json.loads(Path('config/script_registry.json').read_text())
-    pools = config['pools']
-    pools[GAME_POOL] = game_offsets()
+    pools = {label: pool_offsets(path) for label, path in CONFIG['pools'].items()}
     staged = {}
-    for filename, pool in config['sources'].items():
+    for filename, pool in CONFIG['sources'].items():
         path = Path(filename)
         source = path.read_text()
         selected = pool
@@ -82,8 +104,7 @@ def prepare():
 if __name__ == '__main__':
     from tools.float_properties import descriptor_data
     pool, _ = descriptor_data()
-    offsets = json.loads(Path('config/string_pools.json').read_text())['pools']
-    offsets[GAME_POOL] = game_offsets()
+    offsets = {label: pool_offsets(path) for label, path in CONFIG['pools'].items()}
     for label, strings in offsets.items():
         base = int(label.split('_')[-1], 16)
         for value, offset in strings.items():

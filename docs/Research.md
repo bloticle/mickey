@@ -41,7 +41,7 @@ Gamebryo 2.6 and Havok 2012.2 are comparison sources. Neither version is establi
 
 ## Behavior name recovery
 
-The [behavior index](BehaviorNames.md) is derived from the original REL. Each entry in `config/type_names.json` records the .text start, .rodata pool base, signed string displacement and .bss storage offset, in decimal. The shared [name implementation](../Code/Engine/RegisteredTypeName.cpp) covers two 68-byte copy functions, an 84-byte initializer and a 76-byte shutdown function. These 296 bytes per type exclude the literal itself and the underlying virtual table. The build still carries those as retail data.
+The [behavior index](BehaviorNames.md) is derived from the original REL. Each entry in `config/type_names.json` records the .text start, .rodata pool base and .bss storage offset, in decimal. The shared [name implementation](../Code/Engine/RegisteredTypeName.cpp) covers two 68-byte copy functions, an 84-byte initializer and a 76-byte shutdown function. These 296 bytes per type exclude the literal itself and the underlying virtual table. The compiler emits the literal from the matching string pool. The virtual table still comes from the retail object.
 
 ## Array insertion and allocation
 
@@ -87,10 +87,20 @@ The scene graph serialization fallback at REL .text+0x3516F8 ends in a tail bran
 
 Call sites use ordinary C++ literals. [HealthComponent](../Code/Engine/Components/HealthComponent.cpp), for example, interns `"UPDATE"`, `"Player01"` and `"Health"`. Retail loads a shared base address and adds a different displacement for each. Letting each compilation unit emit its own literals changes both the instructions and the REL relocations.
 
-[GameStrings.cpp](../Code/Game/SceneApp/GameStrings.cpp) defines the 27,444-byte read-only pool from REL .rodata+0x1A814 through 0x21348 exclusive. It has 1,344 null-terminated entries including the empty string. The final terminator of the C++ array supplies one additional zero. The syntax here is one ASCII literal per line ending in `\0`. The string order determines the offsets.
+The [pool configuration](../config/string_pools.json) selects a C++ file for each pool. The names describe the contents and the paths are provisional. Each file defines one character array in retail order. Adjacent literals are separated by an explicit null character. The compiler terminates the final string and fills the remaining array space with zeros.
 
-The linked section begins at 0x1A7D0 so the linker can align it to eight bytes without inserting padding before the pool. The preceding 68 bytes are included as typed constants. Their grouping and field meanings are provisional. The combined section accounts for 27,512 bytes.
+| Source | REL pool base | Distinct strings | Linked bytes |
+|---|---:|---:|---:|
+| [EngineStrings.cpp](../Code/Game/SceneApp/EngineStrings.cpp) | 0x780 | 2,728 | 59,368 |
+| [EffectStrings.cpp](../Code/Game/SceneApp/EffectStrings.cpp) | 0xFA20 | 352 | 4,464 |
+| [BehaviorStrings.cpp](../Code/Game/SceneApp/BehaviorStrings.cpp) | 0x115AC | 2,223 | 37,128 |
+| [GameStrings.cpp](../Code/Game/SceneApp/GameStrings.cpp) | 0x1A814 | 1,344 | 27,512 |
+| [PlayerStrings.cpp](../Code/Game/SceneApp/PlayerStrings.cpp) | 0x21628 | 630 | 13,024 |
+| [ComponentStrings.cpp](../Code/Game/SceneApp/ComponentStrings.cpp) | 0x24A38 | 445 | 8,456 |
+| [LuaApiStrings.cpp](../Code/Engine/Scripting/Lua/LuaApiStrings.cpp) | 0x26D80 | 3 | 40 |
 
-[The pooling step](../tools/string_pools.py) reads these literals and the [linker mapping](../config/string_pools.json) for other pools. It writes compilation copies under `build/pooled` before CodeWarrior runs. Includes, comments and language linkage declarations are left alone. Each script registration group selects its own pool. This step reads no original game files. For the shared [type initializer](../Code/Engine/RegisteredTypeName.cpp), the build defines `REGISTERED_TYPE_NAME` in one wrapper per [type name](../config/type_names.json). The keys are the 77 literal names.
+The linker aligns each section to eight bytes. BehaviorStrings and GameStrings include 108 and 68 bytes of preceding constants respectively to keep both pools at their original addresses. The grouping and field meanings of those constants are provisional. The seven sections cover 149,992 bytes including padding.
 
-Run `python -m tools.string_pools` to check the mapped strings against the local retail REL. The build also checks the full binary. Use `python -m tools.rel_batch Code/Game/SceneApp/GameStrings.cpp` after building to compare the compiled read-only section separately. Other pools still use original data and earn no recovery credit from the literal substitutions.
+[The build](../tools/string_pools.py) computes offsets from the arrays and prepares compilation copies under `build/pooled`. Script registration groups select their own pools. The shared [type initializer](../Code/Engine/RegisteredTypeName.cpp) uses the 77 [type names](../config/type_names.json) as lookup keys. This step reads no retail binaries.
+
+Run `python -m tools.string_pools` to compare the source strings to retail. After linking, `python -m tools.rel_batch --all` checks the complete compiled sections, including every terminator and padding byte. Run `python retail.py verify` to compare both linked files.

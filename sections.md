@@ -2,12 +2,12 @@
 
 Counts cover linked source ranges in the mixed build. Eight bytes of DOL zero-initialized arena state are excluded from file totals. The REL exception index remains unrecovered. Offsets and addresses are hexadecimal. BSS occupies no file bytes.
 
-**696,360 of 14,124,120 file bytes** are attributed to linked source (4.9303%). Both binaries still depend on retail objects.
+**818,840 of 14,124,120 file bytes** are attributed to linked source (5.7975%). Both binaries still depend on retail objects.
 
 | Target | Recovered | Remaining |
 |---|---:|---:|
 | sys/main.dol | 2,908 | 7,315,588 |
-| files/MickeyF213923.213924.rel | 693,452 | 6,112,172 |
+| files/MickeyF213923.213924.rel | 815,932 | 5,989,692 |
 
 Named source files account for 428,788 REL code bytes. Repeated destructor implementations account for another 168,632 bytes. [Registered factories](src/unidentified/RegisteredFactories.cpp) account for 66,880 bytes. Their class identities remain provisional.
 
@@ -61,6 +61,12 @@ Named source files account for 428,788 REL code bytes. Repeated destructor imple
 | Source | Data bytes |
 |---|---:|
 | [GameStrings.cpp](Code/Game/SceneApp/GameStrings.cpp) | 27,512 |
+| [EngineStrings.cpp](Code/Game/SceneApp/EngineStrings.cpp) | 59,368 |
+| [EffectStrings.cpp](Code/Game/SceneApp/EffectStrings.cpp) | 4,464 |
+| [BehaviorStrings.cpp](Code/Game/SceneApp/BehaviorStrings.cpp) | 37,128 |
+| [PlayerStrings.cpp](Code/Game/SceneApp/PlayerStrings.cpp) | 13,024 |
+| [ComponentStrings.cpp](Code/Game/SceneApp/ComponentStrings.cpp) | 8,456 |
+| [LuaApiStrings.cpp](Code/Engine/Scripting/Lua/LuaApiStrings.cpp) | 40 |
 
 ## files/MickeyF213923.213924.rel
 
@@ -68,7 +74,7 @@ Named source files account for 428,788 REL code bytes. Repeated destructor imple
 |---|---:|---:|---:|---:|
 | header + table | 00000000 |  | 324 | 0 |
 | section 1 (code) | 00000144 |  | 4899484 | 665928 |
-| section 2 | 004AC3E0 |  | 170712 | 27512 |
+| section 2 | 004AC3E0 |  | 170712 | 149992 |
 | section 3 | 004D5EB8 |  | 276 | 4 |
 | section 4 | 004D5FCC |  | 12 | 8 |
 | section 7 | 004D5FD8 |  | 309600 | 0 |
