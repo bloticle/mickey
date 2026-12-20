@@ -13,7 +13,15 @@ struct NamedComponent : Unresolved<0x100, 0x1EC, ComponentBase> {
 struct PropertyPair { float x, y; };
 struct PropertyTriple { float x, y, z; };
 struct PropertyQuad { float x, y, z, w; };
-struct PropertyMatrix { float values[3][3]; };
+struct PropertyMatrix {
+    PropertyMatrix() {}
+    float values[3][3];
+    void SetColumn(int i, const PropertyTriple& v) {
+        values[0][i] = v.x;
+        values[1][i] = v.y;
+        values[2][i] = v.z;
+    }
+};
 typedef unsigned char PropertyByte;
 typedef unsigned short PropertyUShort;
 // The aggregate labels are provisional. The Wii readers establish the

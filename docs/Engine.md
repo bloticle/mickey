@@ -44,7 +44,7 @@ The index checks the table base reference, header gaps, function relocations and
 
 ## Typed property readers
 
-The [reader implementation](../Code/Engine/Components/ComponentProperties.cpp) covers fourteen slots from 0x270 through 0x2A4. Each specialization uses the [bindings](../config/property_readers.json) for its inherited default, array storage and scalar access. Arrays use a 16-bit element index after a full-width bounds check. The inherited handlers cover 13 of these 14 types. The matrix handler at REL .text+0x1EB008 remains open. The object handler writes zero on a successful lookup even if the lookup returns a value.
+The [reader implementation](../Code/Engine/Components/ComponentProperties.cpp) covers fourteen slots from 0x270 through 0x2A4. Each specialization uses the [bindings](../config/property_readers.json) for its inherited default, array storage and scalar access. Arrays use a 16-bit element index after a full-width bounds check. The inherited handlers cover all 14 reader types in a single range starting at REL .text+0x1EA8D8. The matrix handler at .text+0x1EB008 treats the nine stored floats as three columns. It scales the first by -1.0 (REL .rodata+0x10BD0) and copies the other two unchanged. The empty default constructor mirrors the Gamebryo NiMatrix3 pattern. Retail copies that temporary before overwriting every element. The object handler writes zero on a successful lookup even if the lookup returns a value.
 
 Both name paths use [CopyInternedName](../Code/Engine/Name.h). The name variant retains the incoming pointer before releasing the previous name. Its scalar helper follows the separate name retain routine in the REL.
 

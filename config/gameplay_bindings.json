@@ -1094,10 +1094,11 @@
     "zeroPoint3": "lbl_80767140",
     "DefaultPoint3": "fn_1_1EAE9C",
     "zeroRotation": "lbl_80767190",
-    "DefaultRotation": "fn_1_1EAF44"
-  },
-  "ColorDefaults": {
-    "GetItem": "fn_1_1EA998",
+    "DefaultRotation": "fn_1_1EAF44",
+    "defaultMatrix": "lbl_80767B64",
+    "columnScale": "lbl_1_rodata_10BD0",
+    "ScaleVector": "fn_805AE990",
+    "DefaultMatrix": "fn_1_1EB008",
     "zeroColor": "lbl_80719390",
     "DefaultColor": "fn_1_1EB1AC",
     "zeroColorA": "lbl_807193A8",

@@ -33,7 +33,6 @@ inline void SetQuad(PropertyQuad* out, float x, float y, float z, float w) {
     out->w = w;
 }
 
-#ifndef RANGE_ColorDefaults
 extern "C" {
 extern signed char initialized;
 extern const void* emptyValue;
@@ -191,10 +190,33 @@ int DefaultRotation(PropertyDefaults* self, const Name* name, PropertyQuad* out,
     *out = result;
     return 1;
 }
+
+extern PropertyMatrix defaultMatrix;
+extern const float columnScale;
+void ScaleVector(const PropertyTriple*, PropertyTriple*, float);
+
+int DefaultMatrix(PropertyDefaults* self, const Name* name, PropertyMatrix* out, int index) {
+    const void* value = 0;
+    if (!GetItem(self, name, &value, index, 11))
+        return 0;
+    if (!value) {
+        *out = defaultMatrix;
+        return 1;
+    }
+    const float* data = static_cast<const float*>(value);
+    PropertyTriple first, second, third;
+    SetTriple(&first, data[0], data[1], data[2]);
+    SetTriple(&second, data[3], data[4], data[5]);
+    SetTriple(&third, data[6], data[7], data[8]);
+    // The Wii build assigns a default-constructed matrix before filling all nine entries.
+    *out = PropertyMatrix();
+    PropertyTriple scaled;
+    ScaleVector(&first, &scaled, columnScale);
+    out->SetColumn(0, scaled);
+    out->SetColumn(1, second);
+    out->SetColumn(2, third);
+    return 1;
 }
-#else
-extern "C" {
-int GetItem(PropertyDefaults*, const Name*, const void**, int, int);
 
 extern PropertyTriple zeroColor;
 int DefaultColor(PropertyDefaults* self, const Name* name, PropertyTriple* out, int index) {
@@ -236,4 +258,3 @@ int DefaultObject(PropertyDefaults* self, const Name* name, unsigned* out, int i
     return 1;
 }
 }
-#endif
