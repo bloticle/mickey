@@ -44,3 +44,9 @@ The [behavior index](BehaviorNames.md) is derived from the original REL. Each en
 At REL .text+0x89950, the resize and allocation calls target 0x11FB50 and 0x11FB8C. The same 572-byte routine appears elsewhere with different call targets. [The binding table](../config/array_insert.json) lists these two targets in that order for each instance. CodeWarrior requires `-use_lmw_stmw on` to reproduce the grouped register saves and restores. To compare this example after building, run `python -m tools.rel_diff build/ArrayInsert_89950.o 0x89950 0x89B8C`.
 
 [ArrayAllocators.h](../Code/Engine/Containers/ArrayAllocators.h) records the order of allocator methods within contiguous ranges. Their calls to the Wii executable distinguish byte allocation, resize and release. Only the recovered resize methods establish the four-byte element stride. The byte allocator and release routines can also serve other element types. Exact type names and original translation unit boundaries remain unknown.
+
+## Property descriptor cleanup
+
+[PropertyNames.cpp](../Code/Engine/Components/PropertyNames.cpp) contains both enumeration and shutdown. The shutdown routines clear four interned strings at offsets 4 through 16 in each descriptor, dispatch the virtual destructor in mode 1, then clear two registration names. Each [binding](../config/property_cleanup.json) records the BSS base, descriptor pointer array offset, descriptor count and the two name offsets in release order.
+
+For example, the loop at .text+0x6E788 starts at .bss+0x10 plus 0x4C8 and visits 70 pointers. The enumerator at .text+0x6E888 independently uses .bss+0x4D8 and the same count. The [float defaults](FloatProperties.md) are grouped by the component identifier loaded in the registration function. Those associations are inferred from the Wii code and may be refined as more types are recovered.

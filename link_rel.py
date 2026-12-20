@@ -7,6 +7,7 @@ def module(split):
     float_factories=json.loads(Path('config/float_factories.json').read_text())
     array_calls=json.loads(Path('config/array_insert.json').read_text())
     type_names=json.loads(Path('config/type_names.json').read_text())
+    cleanup=json.loads(Path('config/property_cleanup.json').read_text())
     lists=json.loads(Path('config/property_lists.json').read_text())
     gameplay=json.loads(Path('config/gameplay_bindings.json').read_text())
     for u in m['units']:
@@ -40,7 +41,19 @@ def module(split):
                 source='src/unidentified/RegisteredFactories.cpp'
                 aliases=['-DAllocate=fn_804FFB1C','-D'+Path(u['name']).stem,'-sdata','0','-sdata2','0']
             key=Path(u['name']).stem
-            if key.startswith(('ArrayInsert_', 'ArrayAllocators_')):
+            if key.startswith('Members_'):
+                source='src/unidentified/destructors/MemberCleanup.cpp'
+                aliases.append('-D'+key)
+            elif key in cleanup:
+                source=source_for(source)
+                registry,offset,count,first,second=cleanup[key]
+                address=key.removeprefix('PropertyCleanup_')
+                aliases=['-sdata','0','-sdata2','0','-DCLEAR_PROPERTIES',
+                         '-DAssign=fn_1_69824','-DIntern=fn_8046F6C0','-DRelease=fn_1_ABC',
+                         f'-DClearProperties=fn_1_{address}','-Dregistry='+registry,
+                         f'-DPROPERTY_OFFSET={offset}',f'-DPROPERTY_COUNT={count}',
+                         f'-DFIRST_NAME={first}',f'-DSECOND_NAME={second}']
+            elif key.startswith(('ArrayInsert_', 'ArrayAllocators_')):
                 source=source_for(source)
                 aliases=['-i',str(Path(source).parent),'-sdata','0','-sdata2','0','-use_lmw_stmw','on']
                 if key.startswith('ArrayInsert_'):
