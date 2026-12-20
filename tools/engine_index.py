@@ -44,7 +44,7 @@ CREATE TABLE writer(offset INTEGER PRIMARY KEY, method TEXT, address INTEGER UNI
 CREATE TABLE property_method(offset INTEGER PRIMARY KEY, method TEXT UNIQUE, address INTEGER UNIQUE);
 CREATE TABLE value_descriptor(getter INTEGER PRIMARY KEY, storage INTEGER UNIQUE,
                               value_table INTEGER UNIQUE, factory INTEGER, descriptor_table INTEGER,
-                              component TEXT, property_name TEXT, registration INTEGER, literal INTEGER);
+                              component TEXT, property_name TEXT, registration INTEGER, literal INTEGER, specialization TEXT);
 CREATE INDEX properties_by_owner ON value_descriptor(component, property_name);
 CREATE TABLE property_override(offset INTEGER, address INTEGER, method TEXT,
                                PRIMARY KEY(offset,address));
@@ -241,13 +241,56 @@ def index_readers(db):
         db.execute('INSERT INTO reader VALUES (?,?,?,?,?)', (slot, method, entry, inherited, accessor))
 
 
+def typed_descriptors(rows):
+    """Identify each property family by its primitive getter and check its other slots."""
+    from tools.gameplay_bindings import gameplay_bindings
+    module, _, _, symbols = reference()
+    _, pointers = descriptor_data()
+    units = gameplay_bindings()
+    units['NameCollection'].update(units.pop('NameCollectionAccess'))
+    families = {}
+    for unit, methods in units.items():
+        if 'SCALAR_TYPE' not in methods:
+            continue
+        getter = symbols[methods['PrimitiveName']][2]
+        if getter in families:
+            raise ValueError(f'Ambiguous property family for {getter:X}')
+        families[getter] = unit
+    common = {
+        0x0C: 'IsArrayValue', 0x18: 'PrimitiveName', 0x1C: 'SemanticType',
+        0x20: 'PropertyName', 0x24: 'DisplayName', 0x28: 'Description',
+        0x2C: 'ExternalAsset', 0x34: 'GetDescriptor'
+    }
+    scalar = {
+        0x10: 'ScalarSize', 0x14: 'ResizeScalar', 0x30: 'CloneValue',
+        0x38: 'InitScalar', 0x3C: 'InitElement', 0x40: 'WriteElement',
+        0x48: 'ReadScalar', 0x4C: 'WriteScalar'
+    }
+    collection = {
+        0x10: 'CollectionSize', 0x14: 'ResizeCollection',
+        0x48: 'ReadCollection', 0x4C: 'WriteCollection'
+    }
+    for row in rows:
+        table = row[2]
+        unit = families[pointers[table + 0x18][3]]
+        methods = units[unit]
+        slots = collection if unit.endswith('Collection') else scalar
+        for slot, name in {**common, **slots}.items():
+            if name not in methods and name in ('ReadScalar', 'WriteScalar'):
+                continue
+            address = symbols[methods[name]][2]
+            if pointers.get(table + slot) != (module, 1, 1, address, 0):
+                raise ValueError(f'{unit} {name} differs at .data+{table + slot:X}')
+        yield (*row, unit)
+
+
 def index_value_descriptors(db):
     from tools.property_bindings import bindings
     from tools.source_groups import property_bindings
     symbols = reference()[3]
     expected = {(symbols[method][2], symbols[storage][2])
                 for group in property_bindings.values() for _, method, storage in group}
-    db.executemany('INSERT INTO value_descriptor VALUES (?,?,?,?,?,?,?,?,?)', bindings())
+    db.executemany('INSERT INTO value_descriptor VALUES (?,?,?,?,?,?,?,?,?,?)', typed_descriptors(bindings()))
     observed = set(db.execute('SELECT getter,storage FROM value_descriptor'))
     if observed != expected:
         raise ValueError(f'Check descriptor getter bindings: {sorted(observed ^ expected)[:5]}')

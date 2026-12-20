@@ -128,10 +128,17 @@ struct PropertyCollection : Unresolved<8, 0xC> {
     virtual unsigned Size() = 0;
     virtual void Resize(unsigned) = 0;
 };
-struct NamedValue : Unresolved<0x18, 0x20, PropertyCollection> {
+struct NamedValue : PropertyCollection {
+    virtual const Name* GetPrimitiveName() = 0;
+    virtual const Name* GetSemanticName() = 0;
     virtual const Name* GetName() = 0;
 };
-struct IndexedValue : Unresolved<0x24, 0x38, NamedValue> {
+struct IndexedValue : NamedValue {
+    virtual const Name* GetDisplayLabel() = 0;
+    virtual const Name* GetDescriptionName() = 0;
+    virtual unsigned char UsesExternalAsset() = 0;
+    virtual PropertyValue* Clone() = 0;
+    virtual PropertyDescriptor* GetPropertyDescriptor() = 0;
     virtual void InitValue(const void*) = 0;
     virtual void InitElement(const void*, unsigned) = 0;
     virtual void SetElement(ComponentProperties*, const void*, unsigned) = 0;
@@ -141,7 +148,11 @@ struct PropertyValue : IndexedValue {
     virtual const void* Read(ComponentProperties*) = 0;
     virtual void SetValue(ComponentProperties*, const void*) = 0;
 };
-template<class T> struct PropertyArray { T* data; };
+template<class T> struct PropertyArray {
+    T* data;
+    unsigned short count;
+    unsigned short capacity;
+};
 template<class T> struct ArrayValue : PropertyValue {
     PropertyArray<T> items;
 };

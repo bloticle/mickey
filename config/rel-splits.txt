@@ -9145,3 +9145,57 @@ Code/Engine/Containers/HashReplace_3EDB88.cpp:
 
 Code/Engine/Containers/HashReplace_3EE284.cpp:
     .text start:0x003EE284 end:0x003EE388
+
+Code/Engine/Components/NameScalar.cpp:
+    .text start:0x0013B084 end:0x0013B298
+
+Code/Engine/Components/EntityScalar.cpp:
+    .text start:0x0013B6C0 end:0x0013B89C
+
+Code/Engine/Components/UnsignedScalar.cpp:
+    .text start:0x002B36C8 end:0x002B384C
+
+Code/Engine/Components/Point2Scalar.cpp:
+    .text start:0x002B384C end:0x002B39F0
+
+Code/Engine/Components/Point3Scalar.cpp:
+    .text start:0x002B39F0 end:0x002B3BA8
+
+Code/Engine/Components/MatrixScalar.cpp:
+    .text start:0x002B3BA8 end:0x002B3DAC
+
+Code/Engine/Components/ObjectScalar.cpp:
+    .text start:0x002B3DAC end:0x002B3F30
+
+Code/Engine/Components/ColorScalar.cpp:
+    .text start:0x003A6A7C end:0x003A6C34
+
+Code/Engine/Components/ColorAScalar.cpp:
+    .text start:0x003EC8BC end:0x003ECA88
+
+Code/Engine/Components/NameCollection.cpp:
+    .text start:0x0013B954 end:0x0013BAA0
+
+Code/Engine/Components/IntCollection.cpp:
+    .text start:0x0013C168 end:0x0013C574
+
+Code/Engine/Components/BoolCollection.cpp:
+    .text start:0x0013C8EC end:0x0013CCF4
+
+Code/Engine/Components/FloatCollection.cpp:
+    .text start:0x0013D06C end:0x0013D47C
+
+Code/Engine/Components/Point3Collection.cpp:
+    .text start:0x0033CE54 end:0x0033D2C4
+
+Code/Engine/Components/EntityCollection.cpp:
+    .text start:0x0033D674 end:0x0033DA80
+
+Code/Engine/Components/UnsignedCollection.cpp:
+    .text start:0x0033DDF8 end:0x0033E204
+
+Code/Engine/Components/UShortCollection.cpp:
+    .text start:0x0033E57C end:0x0033E988
+
+Code/Engine/Components/NameCollectionAccess.cpp:
+    .text start:0x0013BC18 end:0x0013BD6C

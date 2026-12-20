@@ -113,17 +113,23 @@ GROUP BY method, offset, target ORDER BY offset
 
 ## Concrete value classes
 
-[PropertyBindings](../Code/Engine/Components/PropertyBindings.cpp) covers 910 descriptor getters. Each loads a distinct pointer from REL .bss. [ScalarProperty](../Code/Engine/Components/ScalarProperty.cpp) implements shared operations for the float, byte and integer families. The scalar clone uses the descriptor factory, then copies the stored value. Access to a live component goes through callback pointers at offsets 0x18 and 0x1C on the descriptor.
+[PropertyBindings](../Code/Engine/Components/PropertyBindings.cpp) covers 910 descriptor getters. Each loads a distinct pointer from REL .bss. [ScalarProperty](../Code/Engine/Components/ScalarProperty.cpp) covers 12 families, including interned names, entity references, points, colors and matrices. The aggregate type names are provisional. The scalar clone uses the descriptor factory, then copies the stored value. Access to a live component goes through callback pointers at offsets 0x18 and 0x1C on the descriptor.
 
 The [registration trace](../tools/property_bindings.py) checks the value table's slot 0x44 and its forwarding method at 0x34. It follows references to the value table back to the factory, checks the descriptor table around slot 0x0C and looks for a name sent to the Wii string interner. 875 property names were resolved. 877 rows have a component name inferred from the registration function. Unknown or ambiguous identifiers retain an address suffix. These names and the contiguous link ranges do not establish original file boundaries.
 
 Run `python -m tools.property_bindings` to check the source and symbol aliases against the local retail evidence. Use `--write` to regenerate the two files after reviewing identification changes. The normal compilation uses the checked-in source and aliases. Rebuild the index to query the registration chain.
 
 ```sql
-SELECT component, property_name, printf('%X', getter) AS getter_text,
+SELECT component, property_name, specialization, printf('%X', getter) AS getter_text,
        printf('%X', storage) AS pointer_bss, printf('%X', factory) AS factory_text
 FROM value_descriptor WHERE component = 'HealthComponent' ORDER BY storage
 ```
+
+The index identifies all 910 bindings by the primitive-name method in dispatch slot 0x18. It verifies the other recovered method addresses against the same retail table. For example, HealthComponent uses IntScalar for Health, FloatScalar for InvulnerableDuration and BoolScalar for InfiniteHealth. A specialization describes shared behavior. It does not establish the original C++ type name.
+
+[ArrayProperty](../Code/Engine/Components/ArrayProperty.cpp) covers eight array families. Each array stores a data pointer, a 16-bit count and a 16-bit capacity. Growing an array fills the new slots with its type-specific default. Interned names require reference management. The inner name resize function at REL .text+0x13BAA0 still comes from the retail object. Its wrapper and element construction match independently.
+
+[PropertyMetadata](../Code/Engine/Components/PropertyMetadata.h) implements the five shared descriptor queries. The semantic type, name, display label and description occupy slots 0x1C through 0x28. The external asset flag follows at 0x2C. Slot 0x34 forwards to the concrete descriptor getter at 0x44.
 
 ## Component initialization and lifetime
 

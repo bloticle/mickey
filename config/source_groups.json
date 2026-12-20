@@ -152,6 +152,26 @@
   "Code/Engine/Components/ScalarProperty.cpp": [
     "FloatScalar",
     "BoolScalar",
-    "IntScalar"
+    "IntScalar",
+    "NameScalar",
+    "EntityScalar",
+    "UnsignedScalar",
+    "Point2Scalar",
+    "Point3Scalar",
+    "MatrixScalar",
+    "ObjectScalar",
+    "ColorScalar",
+    "ColorAScalar"
+  ],
+  "Code/Engine/Components/ArrayProperty.cpp": [
+    "NameCollection",
+    "IntCollection",
+    "BoolCollection",
+    "FloatCollection",
+    "Point3Collection",
+    "EntityCollection",
+    "UnsignedCollection",
+    "UShortCollection",
+    "NameCollectionAccess"
   ]
 }

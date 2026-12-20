@@ -50,7 +50,7 @@ Each source file groups the recovered behavior for a class or closely related se
 | Pickups | [Properties, targeting and delayed activation](../Code/Engine/Components/PlayerPickupComponent.cpp) | Matching attraction and movement updates |
 | Paint and thinner | [Coverage, counter events and transitions](../Code/Engine/Components/PaintThinnerCounterComponent.cpp) | Complete forced status changes |
 | Health | [Player state and eligibility checks](../Code/Engine/Components/HealthComponent.cpp) | Damage application and state names |
-| Component properties | [Typed reads and writes](../Code/Engine/Components/ComponentProperties.cpp), [property access rules](../Code/Engine/Components/PropertyAccess.cpp) | Typed value implementations behind the virtual calls |
+| Component properties | [Typed reads and writes](../Code/Engine/Components/ComponentProperties.cpp), [property access rules](../Code/Engine/Components/PropertyAccess.cpp), [scalar](../Code/Engine/Components/ScalarProperty.cpp) and [array](../Code/Engine/Components/ArrayProperty.cpp) values | Name array resizing and array cloning |
 | Animation | [Sequence properties](../Code/Engine/Components/AnimationComponentGB.cpp) | Playback, event dispatch and sequence transitions |
 | Entities | [Property dispatch and time](../Code/Engine/Entities/JPSGeneralEntity.cpp), [transforms](../Code/Engine/Entities/EntityTransform.cpp), [collision](../Code/Engine/Entities/EntityCollision.cpp) | Remaining physics and scene interfaces |
 
