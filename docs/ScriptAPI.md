@@ -173,7 +173,7 @@ Run `python -m tools.script_arguments` after rebuilding the engine index to refr
 | `DisableMotion` | 1 |  | `263C10` | [EntityScripts.cpp](../Code/Engine/Scripting/EntityScripts.cpp) |
 | `DisableMotion_Player` | 1 | `DisableMotion` | `263C10` | [EntityScripts.cpp](../Code/Engine/Scripting/EntityScripts.cpp) |
 | `DisableMovementInput` | 1 | `Script_DisableMovementInput` | `30B62C` | [MotionScripts.cpp](../Code/Engine/Components/MotionScripts.cpp) |
-| `Display` | - |  | `26DB8C` |  |
+| `Display` | 2 or 3 |  | `26DB8C` |  |
 | `DisplayLevelScore` | 2 |  | `01CD9C` |  |
 | `DriveMotionWithPhysics` | 1 | `Script_DriveMotionWithPhysics` | `30AE90` | [MotionScripts.cpp](../Code/Engine/Components/MotionScripts.cpp) |
 | `Enable` | 1 |  | `263908` | [EntityScripts.cpp](../Code/Engine/Scripting/EntityScripts.cpp) |
@@ -234,7 +234,7 @@ Run `python -m tools.script_arguments` after rebuilding the engine index to refr
 | `GetDialogResponse` | 0 | `GameState::GetDialogResponse` | `1F871C` |  |
 | `GetDistanceBetweenEntities` | 2 | `Script_GetDistanceBetweenEntities` | `26763C` | [EntityScripts.cpp](../Code/Engine/Scripting/EntityScripts.cpp) |
 | `GetElapsedTime` | 0 | `CallF_GetElapsedTime` | `268F98` | [WorldScripts.cpp](../Code/Engine/Scripting/WorldScripts.cpp) |
-| `GetElementCount` | 2 |  | `26710C` |  |
+| `GetElementCount` | 2 |  | `26710C` | [PropertyScripts.cpp](../Code/Engine/Scripting/PropertyScripts.cpp) |
 | `GetEmptyWeapon` | 1 | `Script_GetEmptyWeapon` | `2FB0C8` |  |
 | `GetEntity` | 1 | `Call_GetEntity` | `2693C4` | [WorldScripts.cpp](../Code/Engine/Scripting/WorldScripts.cpp) |
 | `GetEntityGroupSize` | 1 |  | `26D614` | [WorldScripts.cpp](../Code/Engine/Scripting/WorldScripts.cpp) |
@@ -262,13 +262,13 @@ Run `python -m tools.script_arguments` after rebuilding the engine index to refr
 | `GetPlaythrough` | 0 | `MickeyScoreManager_GetPlaythrough` | `01C700` | [PlayerScore.cpp](../Code/Game/SceneApp/PlayerScore.cpp) |
 | `GetPosition` | 1 | `Call_GetPosition` | `26B488` |  |
 | `GetPrefabData` | 1 | `Script_GetPrefabData` | `34E81C` |  |
-| `GetPropertyBool` | - |  | `265654` |  |
-| `GetPropertyEntity` | - |  | `26617C` |  |
-| `GetPropertyFloat` | - |  | `265470` |  |
-| `GetPropertyInt` | - |  | `26582C` |  |
+| `GetPropertyBool` | 2 or 3 |  | `265654` | [PropertyScripts.cpp](../Code/Engine/Scripting/PropertyScripts.cpp) |
+| `GetPropertyEntity` | 2 or 3 |  | `26617C` | [PropertyScripts.cpp](../Code/Engine/Scripting/PropertyScripts.cpp) |
+| `GetPropertyFloat` | 2 or 3 |  | `265470` | [PropertyScripts.cpp](../Code/Engine/Scripting/PropertyScripts.cpp) |
+| `GetPropertyInt` | 2 or 3 |  | `26582C` | [PropertyScripts.cpp](../Code/Engine/Scripting/PropertyScripts.cpp) |
 | `GetPropertyScalar` | 2 | `Call_GetPropertyScalar` | `26A2C4` |  |
-| `GetPropertyString` | - |  | `265B24` |  |
-| `GetPropertyVector` | - |  | `265D10` |  |
+| `GetPropertyString` | 2 or 3 |  | `265B24` | [PropertyScripts.cpp](../Code/Engine/Scripting/PropertyScripts.cpp) |
+| `GetPropertyVector` | 2 or 3 |  | `265D10` |  |
 | `GetRelativePrefabEntity` | 2 | `Script_GetRelativePrefabEntity` | `34DAB8` |  |
 | `GetScrapperPercent` | 1 |  | `015AB4` | [PlayerScore.cpp](../Code/Game/SceneApp/PlayerScore.cpp) |
 | `GetShotsLeft` | 1 | `Script_GetShotsLeft` | `3DB5C0` |  |
@@ -423,7 +423,7 @@ Run `python -m tools.script_arguments` after rebuilding the engine index to refr
 | `SetDefaultCameraValues` | 3 | `MickeyCameraController_SetDefaultCamera` | `010A74` | [CameraController.cpp](../Code/Game/SceneApp/CameraController.cpp) |
 | `SetDeliveryMethod` | 2 |  | `264A6C` | [EntityScripts.cpp](../Code/Engine/Scripting/EntityScripts.cpp) |
 | `SetDrawSilhouettes` | 1 | `SceneApp::IScriptSetDrawSilhouettes` | `03A11C` | [SceneScripts.cpp](../Code/Game/SceneApp/SceneScripts.cpp) |
-| `SetElementCount` | 3 |  | `2672B0` |  |
+| `SetElementCount` | 3 |  | `2672B0` | [PropertyScripts.cpp](../Code/Engine/Scripting/PropertyScripts.cpp) |
 | `SetEmitterSpawnRate` | 3 | `Script_SetEmitterSpawnRate` | `36AF90` |  |
 | `SetEndingGame` | 1 |  | `26C944` | [WorldScripts.cpp](../Code/Engine/Scripting/WorldScripts.cpp) |
 | `SetEntitiesToNotCollide` | 2 | `CharacterRigidBody_SetEntitiesToNotCollide` | `37B45C` |  |
@@ -462,12 +462,12 @@ Run `python -m tools.script_arguments` after rebuilding the engine index to refr
 | `SetPlayerSpawnTransform` | 1 | `SceneApp::IScriptSetPlayerSpawnTransform` | `02EF88` | [SceneScripts.cpp](../Code/Game/SceneApp/SceneScripts.cpp) |
 | `SetPlayerSpawnTransformEntity` | 1 | `SceneApp::IScriptSetPlayerSpawnTransformEntity` | `02F0EC` | [SceneScripts.cpp](../Code/Game/SceneApp/SceneScripts.cpp) |
 | `SetPlaythrough` | 1 | `MickeyScoreManager_SetPlaythrough` | `01C800` | [PlayerScore.cpp](../Code/Game/SceneApp/PlayerScore.cpp) |
-| `SetPropertyBool` | - |  | `266578` |  |
-| `SetPropertyEntity` | - |  | `266F08` |  |
-| `SetPropertyFloat` | - |  | `26639C` |  |
-| `SetPropertyInt` | - |  | `266754` |  |
-| `SetPropertyString` | - |  | `2669D4` |  |
-| `SetPropertyVector` | - |  | `266BD4` |  |
+| `SetPropertyBool` | 3 or 4 |  | `266578` | [PropertyScripts.cpp](../Code/Engine/Scripting/PropertyScripts.cpp) |
+| `SetPropertyEntity` | 3 or 4 |  | `266F08` | [PropertyScripts.cpp](../Code/Engine/Scripting/PropertyScripts.cpp) |
+| `SetPropertyFloat` | 3 or 4 |  | `26639C` | [PropertyScripts.cpp](../Code/Engine/Scripting/PropertyScripts.cpp) |
+| `SetPropertyInt` | 3 or 4 |  | `266754` | [PropertyScripts.cpp](../Code/Engine/Scripting/PropertyScripts.cpp) |
+| `SetPropertyString` | 3 or 4 |  | `2669D4` | [PropertyScripts.cpp](../Code/Engine/Scripting/PropertyScripts.cpp) |
+| `SetPropertyVector` | 3 or 4 |  | `266BD4` | [PropertyScripts.cpp](../Code/Engine/Scripting/PropertyScripts.cpp) |
 | `SetR3MTColorReg` | 3 |  | `3ACC0C` |  |
 | `SetR3MTColorRegOnSubGraph` | 4 |  | `3ACEA4` |  |
 | `SetR3MTConstReg` | 3 |  | `3ACD58` |  |

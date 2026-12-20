@@ -103,6 +103,21 @@ The animation variable setters use a separate ID space. `SetNPCMood` writes vari
 
 The [script registry](../Code/Engine/Scripting/ScriptRegistry.cpp) also publishes integer constants for AI, motion states, stimulus types, moods and other systems. Its 129 assignments define 128 names. The motion state routine repeats one assignment in the Wii binary, so the source preserves both calls.
 
+## Reading and writing entity properties
+
+[PropertyScripts.cpp](../Code/Engine/Scripting/PropertyScripts.cpp) connects Lua to the [entity property interface](../Code/Engine/Entities/EntityProperties.h). The [health and lives scripts](../Code/Engine/Scripting/HealthScripts.cpp) use the same integer slots. Scene loading writes the boolean property `Loaded` through slot `0xE0`.
+
+The getter takes an entity handle and a property name. The setter also takes a value. Both accept a final array index that defaults to zero. The callbacks pop that index first, resolve the owner and compare the interned type name before calling the typed accessor.
+
+| Lua operation | Retail behavior |
+| --- | --- |
+| `GetPropertyInt` and `SetPropertyInt` | Select signed or unsigned 16-bit or 32-bit accessors based on the property's declared type. |
+| `GetPropertyEntity` | Return no values for a missing owner or wrong type. If the type matches but the read fails, push an empty handle. |
+| `SetPropertyVector` | Copy two components for a point, three for a 3D point or RGB color, and four for RGBA. Rotations pass through the game's rotation constructor. |
+| `GetElementCount` | Return zero for a missing entity. The count starts at zero before the virtual call. |
+
+The [script index](ScriptAPI.md) records both accepted argument counts when the two comparisons branch past the same error call. The vector getter is still a draft. Its rotation path returns the four stored floats in the order 1, 2, 3, 0.
+
 ## Property defaults
 
 The [float property index](FloatProperties.md) traces 107 factory registrations. For example, the default for `DynamicRewardLifetime` is 20 and the default for `DynamicRewardPendingTime` is 1.3. The property name, descriptor table, constructor and default all come from the same retail module. These numbers describe initial state before any overrides.

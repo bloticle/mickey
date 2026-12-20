@@ -1,12 +1,6 @@
 #include "Scripting/ScriptArgs.h"
 #include "Components/HealthComponent.h"
-
-struct HealthReader : Unresolved<0x10, 0xA4, EntityView> {
-    virtual int ReadInt(const Name*, int*, unsigned) = 0;
-};
-struct HealthTarget : Unresolved<0xA8, 0xE4, HealthReader> {
-    virtual int WriteInt(const Name*, int, unsigned) = 0;
-};
+#include "Entities/EntityProperties.h"
 
 struct HealthSounds {
     wchar_t dry[18];
@@ -37,11 +31,11 @@ HealthSounds healthSounds = {
 };
 #endif
 
-inline HealthTarget* PopTarget(ScriptArgs& args, Handle& handle) {
+inline EntityProperties* PopTarget(ScriptArgs& args, Handle& handle) {
     PopHandle(&args, handle);
     World* registry = world;
     EntityView* entity = handle.id == 0 ? 0 : Resolve(registry, handle);
-    return static_cast<HealthTarget*>(entity);
+    return static_cast<EntityProperties*>(entity);
 }
 
 #ifdef RANGE_Script_Damage
@@ -137,9 +131,9 @@ int Script_SetHealth(ScriptState* state) {
     Handle handle;
     int value;
     PopInt(&args, value);
-    HealthTarget* target = PopTarget(args, handle);
+    EntityProperties* target = PopTarget(args, handle);
     if (target)
-        target->WriteInt(&propertyRegistry.health->fields[0], value, 0);
+        target->WriteInt(propertyRegistry.health->fields[0], value, 0);
     ReleaseArgs(&args, -1);
     return 0;
 }
@@ -152,8 +146,8 @@ int Script_GetHealth(ScriptState* state) {
                "Wrong number of arguments passed to %s - got %d, expected %d");
     Handle handle;
     int value;
-    HealthTarget* target = PopTarget(args, handle);
-    target->ReadInt(&propertyRegistry.health->fields[0], &value, 0);
+    EntityProperties* target = PopTarget(args, handle);
+    target->ReadInt(propertyRegistry.health->fields[0], value, 0);
     PushInt(&args, value);
     ReleaseArgs(&args, -1);
     return 1;
@@ -167,8 +161,8 @@ int Script_GetLives(ScriptState* state) {
                "Wrong number of arguments passed to %s - got %d, expected %d");
     Handle handle;
     int value;
-    HealthTarget* target = PopTarget(args, handle);
-    target->ReadInt(&propertyRegistry.lives->fields[0], &value, 0);
+    EntityProperties* target = PopTarget(args, handle);
+    target->ReadInt(propertyRegistry.lives->fields[0], value, 0);
     PushInt(&args, value);
     ReleaseArgs(&args, -1);
     return 1;
@@ -183,8 +177,8 @@ int Script_SetLives(ScriptState* state) {
     Handle handle;
     int value;
     PopInt(&args, value);
-    HealthTarget* target = PopTarget(args, handle);
-    target->WriteInt(&propertyRegistry.lives->fields[0], value, 0);
+    EntityProperties* target = PopTarget(args, handle);
+    target->WriteInt(propertyRegistry.lives->fields[0], value, 0);
     ReleaseArgs(&args, -1);
     return 0;
 }
@@ -197,10 +191,10 @@ int Script_AddLife(ScriptState* state) {
                "Wrong number of arguments passed to %s - got %d, expected %d");
     Handle handle;
     int value;
-    HealthTarget* target = PopTarget(args, handle);
-    target->ReadInt(&propertyRegistry.lives->fields[0], &value, 0);
+    EntityProperties* target = PopTarget(args, handle);
+    target->ReadInt(propertyRegistry.lives->fields[0], value, 0);
     ++value;
-    target->WriteInt(&propertyRegistry.lives->fields[0], value, 0);
+    target->WriteInt(propertyRegistry.lives->fields[0], value, 0);
     PlaySound(healthSounds.extraLife, target, 0, 0);
     ReleaseArgs(&args, -1);
     return 0;
@@ -214,10 +208,10 @@ int Script_SubtractLife(ScriptState* state) {
                "Wrong number of arguments passed to %s - got %d, expected %d");
     Handle handle;
     int value;
-    HealthTarget* target = PopTarget(args, handle);
-    target->ReadInt(&propertyRegistry.lives->fields[0], &value, 0);
+    EntityProperties* target = PopTarget(args, handle);
+    target->ReadInt(propertyRegistry.lives->fields[0], value, 0);
     if (value > 0) --value;
-    target->WriteInt(&propertyRegistry.lives->fields[0], value, 0);
+    target->WriteInt(propertyRegistry.lives->fields[0], value, 0);
     PlaySound(healthSounds.lostLife, target, 0, 0);
     ReleaseArgs(&args, -1);
     return 0;

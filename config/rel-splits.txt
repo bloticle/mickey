@@ -13089,3 +13089,42 @@ Code/Engine/Scripting/Script_GetConstraintEntity.cpp:
 
 Code/Engine/Scripting/ConstraintEndpoints.cpp:
     .text start:0x0036F210 end:0x0036F220
+
+Code/Engine/Scripting/Script_GetPropertyFloat.cpp:
+    .text start:0x00265470 end:0x00265654
+
+Code/Engine/Scripting/Script_GetPropertyBool.cpp:
+    .text start:0x00265654 end:0x0026582C
+
+Code/Engine/Scripting/Script_GetPropertyInt.cpp:
+    .text start:0x0026582C end:0x00265B24
+
+Code/Engine/Scripting/Script_GetPropertyString.cpp:
+    .text start:0x00265B24 end:0x00265D10
+
+Code/Engine/Scripting/Script_GetPropertyEntity.cpp:
+    .text start:0x0026617C end:0x0026639C
+
+Code/Engine/Scripting/Script_GetElementCount.cpp:
+    .text start:0x0026710C end:0x002672B0
+
+Code/Engine/Scripting/Script_SetPropertyFloat.cpp:
+    .text start:0x0026639C end:0x00266578
+
+Code/Engine/Scripting/Script_SetPropertyBool.cpp:
+    .text start:0x00266578 end:0x00266754
+
+Code/Engine/Scripting/Script_SetPropertyInt.cpp:
+    .text start:0x00266754 end:0x002669D4
+
+Code/Engine/Scripting/Script_SetPropertyString.cpp:
+    .text start:0x002669D4 end:0x00266BD4
+
+Code/Engine/Scripting/Script_SetPropertyEntity.cpp:
+    .text start:0x00266F08 end:0x0026710C
+
+Code/Engine/Scripting/Script_SetElementCount.cpp:
+    .text start:0x002672B0 end:0x00267444
+
+Code/Engine/Scripting/Script_SetPropertyVector.cpp:
+    .text start:0x00266BD4 end:0x00266F08

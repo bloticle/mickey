@@ -1189,5 +1189,20 @@
     "Script_SetConstraintEntities",
     "Script_GetConstraintEntity",
     "ConstraintEndpoints"
+  ],
+  "Code/Engine/Scripting/PropertyScripts.cpp": [
+    "Script_GetPropertyFloat",
+    "Script_GetPropertyBool",
+    "Script_GetPropertyInt",
+    "Script_GetPropertyString",
+    "Script_GetPropertyEntity",
+    "Script_GetElementCount",
+    "Script_SetPropertyFloat",
+    "Script_SetPropertyBool",
+    "Script_SetPropertyInt",
+    "Script_SetPropertyString",
+    "Script_SetPropertyEntity",
+    "Script_SetElementCount",
+    "Script_SetPropertyVector"
   ]
 }

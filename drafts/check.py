@@ -43,6 +43,7 @@ for filename, config in [
     ('Code/Engine/Components/InventoryComponent.cpp', 'drafts/Engine/InventoryComponent.json'),
     ('Code/Engine/Scripting/GameplayEvents.cpp', 'drafts/Engine/GameplayEvents.json'),
     ('Code/Engine/Scripting/SketchScripts.cpp', 'drafts/Engine/SketchScripts.json'),
+    ('Code/Engine/Scripting/PropertyScripts.cpp', 'drafts/Engine/PropertyScripts.json'),
     ('Code/Engine/Scripting/EntityScripts.cpp', 'drafts/Engine/EntityScripts.json'),
 ]:
     source = sources[filename]

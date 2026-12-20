@@ -6434,5 +6434,84 @@
     "GetOwner": "fn_1_242DA4",
     "FirstEndpoint": "fn_1_36F210",
     "SecondEndpoint": "fn_1_36F218"
+  },
+  "Script_GetPropertyFloat": {
+    "Script_GetPropertyFloat": "fn_1_265470",
+    "floatType": "lbl_807187CC",
+    "zero": "lbl_1_rodata_10B90",
+    "$engine": "world Resolve emptyName PopHandle PopName ReleaseName Count ScriptError ReleaseArgs Intern PopInt PushFloat"
+  },
+  "Script_GetPropertyBool": {
+    "Script_GetPropertyBool": "fn_1_265654",
+    "boolType": "lbl_807187DC",
+    "$engine": "world Resolve emptyName PopHandle PopName ReleaseName Count ScriptError ReleaseArgs Intern PopInt PushBool"
+  },
+  "Script_GetPropertyInt": {
+    "Script_GetPropertyInt": "fn_1_26582C",
+    "intType": "lbl_807187EC",
+    "unsignedType": "lbl_807187FC",
+    "shortType": "lbl_8071880C",
+    "ushortType": "lbl_8071881C",
+    "$engine": "world Resolve emptyName PopHandle PopName ReleaseName Count ScriptError ReleaseArgs Intern PopInt PushInt"
+  },
+  "Script_GetPropertyString": {
+    "Script_GetPropertyString": "fn_1_265B24",
+    "stringType": "lbl_8071882C",
+    "$engine": "world Resolve emptyName PopHandle PopName ReleaseName Count ScriptError ReleaseArgs Intern PopInt PushString"
+  },
+  "Script_GetPropertyEntity": {
+    "Script_GetPropertyEntity": "fn_1_26617C",
+    "entityType": "lbl_807188AC",
+    "$engine": "world Resolve emptyName PopHandle PopName ReleaseName Count ScriptError ReleaseArgs Intern PopInt MakeHandle PushHandle"
+  },
+  "Script_GetElementCount": {
+    "Script_GetElementCount": "fn_1_26710C",
+    "$argument": "GetElementCountArgs",
+    "PushUnsigned": "fn_1_278350",
+    "$engine": "world Resolve emptyName PopHandle PopName ReleaseName Count ScriptError ReleaseArgs InitMessage AppendString AppendInt GetMessage ReleaseMessage PushInt"
+  },
+  "Script_SetPropertyFloat": {
+    "Script_SetPropertyFloat": "fn_1_26639C",
+    "floatType": "lbl_807187CC",
+    "$engine": "world Resolve emptyName PopHandle PopName ReleaseName Count ScriptError ReleaseArgs Intern PopInt PopFloat"
+  },
+  "Script_SetPropertyBool": {
+    "Script_SetPropertyBool": "fn_1_266578",
+    "boolType": "lbl_807187DC",
+    "$engine": "world Resolve emptyName PopHandle PopName ReleaseName Count ScriptError ReleaseArgs Intern PopInt PopBool"
+  },
+  "Script_SetPropertyInt": {
+    "Script_SetPropertyInt": "fn_1_266754",
+    "intType": "lbl_807187EC",
+    "unsignedType": "lbl_807187FC",
+    "shortType": "lbl_8071880C",
+    "ushortType": "lbl_8071881C",
+    "$engine": "world Resolve emptyName PopHandle PopName ReleaseName Count ScriptError ReleaseArgs Intern PopInt"
+  },
+  "Script_SetPropertyString": {
+    "Script_SetPropertyString": "fn_1_2669D4",
+    "stringType": "lbl_8071882C",
+    "$engine": "world Resolve emptyName PopHandle PopName ReleaseName Count ScriptError ReleaseArgs Intern PopInt"
+  },
+  "Script_SetPropertyEntity": {
+    "Script_SetPropertyEntity": "fn_1_266F08",
+    "entityType": "lbl_807188AC",
+    "$engine": "world Resolve emptyName PopHandle PopName ReleaseName Count ScriptError ReleaseArgs Intern PopInt"
+  },
+  "Script_SetElementCount": {
+    "Script_SetElementCount": "fn_1_2672B0",
+    "$argument": "SetElementCountArgs",
+    "$engine": "world Resolve emptyName PopHandle PopName ReleaseName Count ScriptError ReleaseArgs InitMessage AppendString AppendInt GetMessage ReleaseMessage PopInt"
+  },
+  "Script_SetPropertyVector": {
+    "Script_SetPropertyVector": "fn_1_266BD4",
+    "PopVector": "fn_1_278A00",
+    "MakeRotation": "fn_804899E0",
+    "point2Type": "lbl_8071883C",
+    "point3Type": "lbl_8071884C",
+    "rotationType": "lbl_8071885C",
+    "colorType": "lbl_8071887C",
+    "colorAType": "lbl_8071888C",
+    "$engine": "world Resolve emptyName PopHandle PopName ReleaseName Count ScriptError ReleaseArgs Intern PopInt"
   }
 }

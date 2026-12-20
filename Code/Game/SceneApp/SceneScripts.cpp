@@ -378,15 +378,15 @@ int Script_PrintLuaStack(ScriptState* state) {
 
 int FormatText(char*, unsigned, const char*, ...);
 
-inline PropertyEntity* LookupEntity(const Handle& handle) {
+inline EntityProperties* LookupEntity(const Handle& handle) {
     World* registry = world;
-    return handle.id == 0 ? 0 : static_cast<PropertyEntity*>(Resolve(registry, handle));
+    return handle.id == 0 ? 0 : static_cast<EntityProperties*>(Resolve(registry, handle));
 }
 
 // Keep a Lua bool by reference until the property write. Literal flags pass by value.
 extern "C++" {
 template<class Flag>
-inline void SetLoaded(PropertyEntity* entity, Flag loaded, const char* format) {
+inline void SetLoaded(EntityProperties* entity, Flag loaded, const char* format) {
     if (entity) {
         char message[256];
         Name property;
@@ -394,7 +394,7 @@ inline void SetLoaded(PropertyEntity* entity, Flag loaded, const char* format) {
         FormatText(message, sizeof(message), format, name.text);
         ReleaseName(&name);
         property.text = Intern("Loaded");
-        entity->SetBool(property, loaded, 0);
+        entity->WriteBool(property, loaded, 0);
         ReleaseName(&property);
     }
 }

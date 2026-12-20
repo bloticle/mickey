@@ -1,0 +1,17 @@
+{
+  "Script_GetPropertyVector": {
+    "start": "0x00265D10",
+    "end": "0x0026617C",
+    "bindings": {
+      "Script_GetPropertyVector": "fn_1_265D10",
+      "zero": "lbl_1_rodata_10B90",
+      "point2Type": "lbl_8071883C",
+      "point3Type": "lbl_8071884C",
+      "rotationType": "lbl_8071885C",
+      "colorType": "lbl_8071887C",
+      "colorAType": "lbl_8071888C",
+      "$engine": "world Resolve emptyName PopHandle PopName ReleaseName Count ScriptError ReleaseArgs Intern PopInt PushVector"
+    },
+    "flags": []
+  }
+}

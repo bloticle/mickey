@@ -45,12 +45,29 @@ def index_scripts(db):
             WHERE target IN (0x278298, 0x146020, 0x146B50, 0x2782A0) ORDER BY site'''):
         calls[caller].setdefault(target, site)
     db.execute('''CREATE TABLE script_check(callback INTEGER PRIMARY KEY, diagnostic TEXT,
-                  minimum INTEGER, arguments INTEGER, storage INTEGER UNIQUE)''')
+                  minimum INTEGER, arguments INTEGER, storage INTEGER UNIQUE, alternate INTEGER)''')
+    count_sites = {site for site, in db.execute('SELECT site FROM call WHERE target=0x278298')}
     for caller, sites in calls.items():
-        if 0x278298 not in sites or 0x146B50 not in sites:
+        if 0x278298 not in sites:
             continue
         compare = sites[0x278298] + 4
         instruction, count = unpack_from('>HH', code, compare)
+        if 0x146B50 not in sites:
+            # An optional final argument produces two Count calls. Either
+            # successful comparison skips the same fixed diagnostic.
+            error = sites.get(0x2782A0)
+            if error != compare + 40 or compare + 12 not in count_sites:
+                continue
+            second, alternate, branch = unpack_from('>HHI', code, compare + 16)
+            if (instruction, second, branch) != (0x2C03, 0x2C03, 0x41820018):
+                continue
+            if unpack_from('>I', code, compare + 4)[0] != 0x41820028:
+                continue
+            if literal(caller, error - 4) != 'Wrong number of arguments':
+                continue
+            db.execute('INSERT INTO script_check VALUES (?,NULL,0,?,NULL,?)',
+                       (caller, count, alternate))
+            continue
         append = sites[0x146B50]
         diagnostic = literal(caller, append - 4)
         init = sites[0x146020]
@@ -64,7 +81,7 @@ def index_scripts(db):
         storage = address(append, sites[0x2782A0], 7)
         if unpack_from('>I', writable, storage)[0] != count:
             raise ValueError(f'Argument count disagrees with diagnostic for {diagnostic}')
-        db.execute('INSERT INTO script_check VALUES (?,?,?,?,?)',
+        db.execute('INSERT INTO script_check VALUES (?,?,?,?,?,NULL)',
                    (caller, diagnostic, minimum, count, storage))
 
     # Match the declarations by their external symbol, including zero counts.
@@ -80,7 +97,7 @@ def index_scripts(db):
 
 
 def report(db):
-    rows = db.execute("""SELECT r.name, r.callback, c.diagnostic, c.minimum, c.arguments, s.source
+    rows = db.execute("""SELECT r.name, r.callback, c.diagnostic, c.minimum, c.arguments, c.alternate, s.source
         FROM script_registration r LEFT JOIN script_check c ON r.callback=c.callback
         LEFT JOIN symbol s ON s.address=r.callback AND s.binary='REL' AND s.kind='function'
         ORDER BY r.name COLLATE NOCASE, r.site""").fetchall()
@@ -91,8 +108,10 @@ def report(db):
              '', 'Run `python -m tools.script_arguments` after rebuilding the engine index to refresh this table.', '',
              '| Lua binding | Arguments | Diagnostic | Callback | Source |',
              '|---|---:|---|---:|---|']
-    for name, callback, diagnostic, minimum, count, source in rows:
+    for name, callback, diagnostic, minimum, count, alternate, source in rows:
         number = '-' if count is None else str(count) + ('+' if minimum else '')
+        if alternate is not None:
+            number = f'{count} or {alternate}'
         alias = f'`{diagnostic}`' if diagnostic and diagnostic != name else ''
         link = f'[{Path(source).name}](../{source})' if source else ''
         lines.append(f'| `{name}` | {number} | {alias} | `{callback:06X}` | {link} |')

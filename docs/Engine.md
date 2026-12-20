@@ -18,7 +18,7 @@ python -m tools.engine_index --query "SELECT method,signature FROM wiiu_method W
 | Table or view | Evidence and limits |
 | --- | --- |
 | symbol | Configured DOL and REL labels with section, size and source owner where a split covers the symbol. Ownership alone does not prove a byte match. |
-| script_registration, script_check | Lua names, callback offsets, argument checks and diagnostic names. Join on callback. |
+| script_registration, script_check | Join on callback to find a Lua name's argument checks. A nonzero `minimum` makes `arguments` a lower bound. A populated `alternate` gives a second accepted count. These paired checks use immediate constants and have no writable `storage` address. |
 | binding, conflicts | Engine and gameplay JSON aliases. Different names for a single linker symbol merit review. A shared literal pool can legitimately have several views. |
 | call, dependencies | Direct PowerPC branch-and-link instructions and unconditional branches to other known function starts. The latter include potential tail calls. Indirect calls and unresolved destinations are omitted. DOL addresses are virtual and REL code addresses are section offsets. |
 | missing | Calls from source-owned symbols to unowned functions, grouped by target. Caller counts include repeated template instantiations. |
