@@ -2697,8 +2697,11 @@ Code/Engine/Components/InheritValue.cpp:
 Code/Engine/Components/PropertyValue.cpp:
     .text start:0x00145AFC end:0x00145CC4
 
+Code/Engine/Components/AnimationComponentGB.cpp:
+    .text start:0x002F4D40 end:0x002F4F1C
+
 Code/Engine/Components/PropertyLifetime.cpp:
-    .text start:0x001EA1D4 end:0x001EA308
+    .text start:0x001EA0FC end:0x001EA308
 
 Code/Engine/Components/JPSComponentTemplate.cpp:
     .text start:0x001EA8D8 end:0x001EB490

@@ -48,7 +48,7 @@ The [reader implementation](../Code/Engine/Components/ComponentProperties.cpp) c
 
 Both name paths use [CopyInternedName](../Code/Engine/Name.h). The name variant retains the incoming pointer before releasing the previous name. Its scalar helper follows the separate name retain routine in the REL.
 
-The index joins each method by both offset and target. In the 88 indexed tables, 1,318 of the 1,320 entries in this interval use the shared readers. The unsigned and name slots of AnimationComponentGB use component-specific code at 0x2F4E4C and 0x2F4DA0. The aggregate type labels remain provisional. The instructions establish their element widths and copy behavior.
+The index joins each method by both offset and target. In the 88 indexed tables, 1,318 of the 1,320 entries in this interval use the shared readers. The unsigned and name slots of [AnimationComponentGB](../Code/Engine/Components/AnimationComponentGB.cpp) use component-specific code at 0x2F4E4C and 0x2F4DA0. The two arrays expose sequence IDs and names. They share an element count and both skip serialization. The four overrides at slots 0x258, 0x264, 0x27C and 0x288 delegate other properties to their base implementations. The aggregate type labels remain provisional. The instructions establish their element widths and copy behavior.
 
 All 88 tables point to the entity wrapper at .text+0x144B94. Its name lookup, descriptor lookup, array read and scalar read occupy .text+0x144C70 through .text+0x144EEC exclusive. The array accessor is at .text+0x14CE68. The wrapper itself is a draft. The index records its address for dispatch queries and leaves its source field empty until it matches.
 
@@ -64,7 +64,7 @@ WHERE d.target <> r.address
 
 [ComponentProperties](../Code/Engine/Components/ComponentProperties.cpp) implements the 15 writer slots at 0x2B0 through 0x2E8. All 88 indexed tables agree on these targets. The [Wii bindings](../config/property_writers.json) select each entry point, typed body and pair of virtual calls. Scalar numbers travel by value. Names and larger aggregates arrive by address. The entity writer converts the interface pointer back to the object at offset -8, preserving null.
 
-[GetWritableValue](../Code/Engine/Components/PropertyValue.cpp) looks up the descriptor by interned name. It returns an existing instance value if present. Otherwise it tries to copy the inherited property into a newly created value. If there is no inherited property, the descriptor creates an empty instance value. Each new value is appended once. A missing descriptor fails the write.
+[GetWritableValue](../Code/Engine/Components/PropertyValue.cpp) looks up the descriptor by interned name. It returns an existing instance value if present. Otherwise it tries to copy the inherited property into a newly created value. If there is no inherited property, the descriptor creates an empty instance value. Each new value is appended once. [TransferEntry](../Code/Engine/Components/JPSComponentTemplate.cpp) copies the first item into a scalar. For an array it sets the length first, then initializes the elements through slot 0x3C. Empty entries cause no initialization calls. A missing descriptor fails the write.
 
 Arrays grow to index + 1 when necessary. Scalar writes accept only index zero. The index check happens after the writable value lookup, so even a failed scalar write can create an instance value.
 

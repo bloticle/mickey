@@ -1,38 +1,23 @@
 #include "Components/ComponentProperties.h"
 #include "Components/JPSComponentTemplate.h"
 
-#if defined(DRAFT_TransferEntry)
-
-struct PropertySink : Unresolved<8, 0xC> {
-    virtual int IsArray() = 0;
-};
-struct ArraySink : Unresolved<0x10, 0x14, PropertySink> {
-    virtual void SetCount(int) = 0;
-};
-struct ValueSink : Unresolved<0x18, 0x38, ArraySink> {
-    virtual void SetValue(void*) = 0;
-    virtual void SetElement(void*, int) = 0;
-};
+#ifdef RANGE_PropertyLifetime
+#include "NiSystem/NiMemObject.h"
 
 extern "C" {
-void TransferEntry(JPSPropertyTemplate* entry, ValueSink* sink) {
+void TransferEntry(const JPSPropertyTemplate* entry, PropertyValue* sink) {
     int count = entry->count;
     if (count < 1)
         return;
     if (!sink->IsArray()) {
-        sink->SetValue(entry->items[0]);
+        sink->InitValue(entry->items[0]);
     } else {
-        sink->SetCount(count);
+        sink->Resize(count);
         for (int i = 0; i < entry->count; ++i)
-            sink->SetElement(entry->items[(unsigned short)i], i);
+            sink->InitElement(entry->items[(unsigned short)i], i);
     }
 }
-}
 
-#elif defined(RANGE_PropertyLifetime)
-#include "NiSystem/NiMemObject.h"
-
-extern "C" {
 JPSComponentTemplate* InitDefaults(JPSComponentTemplate* self) {
     self->name.text = emptyName;
     memset(&self->id, 0, sizeof(self->id));

@@ -2,14 +2,14 @@
 
 Counts cover linked source ranges in the mixed build. Eight bytes of DOL zero-initialized arena state are excluded from file totals. The REL exception index remains unrecovered. Offsets and addresses are hexadecimal. BSS occupies no file bytes.
 
-**650,408 of 14,124,120 file bytes** are attributed to linked source (4.6049%). Both binaries still depend on retail objects.
+**651,100 of 14,124,120 file bytes** are attributed to linked source (4.6098%). Both binaries still depend on retail objects.
 
 | Target | Recovered | Remaining |
 |---|---:|---:|
 | sys/main.dol | 2,908 | 7,315,588 |
-| files/MickeyF213923.213924.rel | 647,500 | 6,158,124 |
+| files/MickeyF213923.213924.rel | 648,192 | 6,157,432 |
 
-Named source files account for 410,348 REL code bytes. Repeated destructor implementations account for another 168,632 bytes. [Registered factories](src/unidentified/RegisteredFactories.cpp) account for 66,880 bytes. Their class identities remain provisional.
+Named source files account for 411,040 REL code bytes. Repeated destructor implementations account for another 168,632 bytes. [Registered factories](src/unidentified/RegisteredFactories.cpp) account for 66,880 bytes. Their class identities remain provisional.
 
 ## Named REL source ranges
 
@@ -29,8 +29,8 @@ Named source files account for 410,348 REL code bytes. Repeated destructor imple
 | [MickeyPlayerMotionControllerComponent.cpp](Code/Engine/Components/MickeyPlayerMotionControllerComponent.cpp) | 4,012 |
 | [Brush.cpp](Code/Game/SceneApp/Brush.cpp) | 3,984 |
 | [ComponentMetadata.cpp](Code/Engine/Components/ComponentMetadata.cpp) | 3,660 |
+| [JPSComponentTemplate.cpp](Code/Engine/Components/JPSComponentTemplate.cpp) | 3,524 |
 | [Hud.cpp](Code/Game/SceneApp/Hud.cpp) | 3,460 |
-| [JPSComponentTemplate.cpp](Code/Engine/Components/JPSComponentTemplate.cpp) | 3,308 |
 | [BeetleworxCrawlerSpin.cpp](Code/Game/AI/BeetleworxCrawlerSpin.cpp) | 2,796 |
 | [ComponentFactories.cpp](Code/Engine/Components/ComponentFactories.cpp) | 2,736 |
 | [ScriptArgs.cpp](Code/Engine/Scripting/ScriptArgs.cpp) | 2,048 |
@@ -45,6 +45,7 @@ Named source files account for 410,348 REL code bytes. Repeated destructor imple
 | [JPSEntityTemplate.cpp](Code/Engine/Components/JPSEntityTemplate.cpp) | 696 |
 | [PropertyValue.cpp](Code/Engine/Components/PropertyValue.cpp) | 604 |
 | [PlayerPickupComponent.cpp](Code/Engine/Components/PlayerPickupComponent.cpp) | 520 |
+| [AnimationComponentGB.cpp](Code/Engine/Components/AnimationComponentGB.cpp) | 476 |
 | [DamageReaction.cpp](Code/Game/AI/DamageReaction.cpp) | 328 |
 | [EntityLookup.cpp](Code/Engine/Entities/EntityLookup.cpp) | 292 |
 | [ProjectileEvent.cpp](Code/Engine/Components/ProjectileEvent.cpp) | 272 |
@@ -57,7 +58,7 @@ Named source files account for 410,348 REL code bytes. Repeated destructor imple
 | Region | File offset | Address | Bytes | Recovered |
 |---|---:|---:|---:|---:|
 | header + table | 00000000 |  | 324 | 0 |
-| section 1 (code) | 00000144 |  | 4899484 | 647488 |
+| section 1 (code) | 00000144 |  | 4899484 | 648180 |
 | section 2 | 004AC3E0 |  | 170712 | 0 |
 | section 3 | 004D5EB8 |  | 276 | 4 |
 | section 4 | 004D5FCC |  | 12 | 8 |

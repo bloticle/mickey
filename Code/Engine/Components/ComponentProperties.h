@@ -97,7 +97,9 @@ struct PropertyCollection : Unresolved<8, 0xC> {
 struct NamedValue : Unresolved<0x18, 0x20, PropertyCollection> {
     virtual const Name* GetName() = 0;
 };
-struct IndexedValue : Unresolved<0x24, 0x40, NamedValue> {
+struct IndexedValue : Unresolved<0x24, 0x38, NamedValue> {
+    virtual void InitValue(const void*) = 0;
+    virtual void InitElement(const void*, unsigned) = 0;
     virtual void SetElement(ComponentProperties*, const void*, unsigned) = 0;
 };
 struct PropertyValue : Unresolved<0x44, 0x48, IndexedValue> {

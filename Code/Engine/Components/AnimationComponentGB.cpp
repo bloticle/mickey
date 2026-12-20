@@ -1,4 +1,3 @@
-#ifdef DRAFT_AnimationProperties
 // REL .text+0x2F4D40 through 0x2F4F1C (exclusive). Sequence names are provisional.
 #include "Components/ComponentProperties.h"
 
@@ -23,13 +22,13 @@ struct AnimationComponentGB : ComponentProperties {
 
 extern "C" {
 extern PropertyDescriptor* animationProperties[];
-int BaseElementCount(ComponentProperties*, const Name*, unsigned*);
-int BaseReadName(ComponentProperties*, const Name*, Name*, unsigned);
-int BaseReadUnsigned(ComponentProperties*, const Name*, unsigned*, unsigned);
-int BaseSerializable(ComponentProperties*, const Name*, unsigned char*);
+int BaseElementCount(const ComponentProperties*, const Name*, unsigned*);
+int BaseReadName(const ComponentProperties*, const Name*, Name*, unsigned);
+int BaseReadUnsigned(const ComponentProperties*, const Name*, unsigned*, unsigned);
+int BaseSerializable(const ComponentProperties*, const Name*, unsigned char*);
 unsigned SequenceID(AnimationManager*, const char*);
 
-int GetElementCount(AnimationComponentGB* self, const Name* name, unsigned* out) {
+int GetElementCount(const AnimationComponentGB* self, Name* name, unsigned* out) {
     if (name->text == animationProperties[2]->fields[0].text ||
         name->text == animationProperties[3]->fields[0].text) {
         if (self->manager)
@@ -41,7 +40,7 @@ int GetElementCount(AnimationComponentGB* self, const Name* name, unsigned* out)
     return BaseElementCount(self, name, out);
 }
 
-int ReadSequenceName(AnimationComponentGB* self, const Name* name, Name* out, unsigned index) {
+int ReadSequenceName(const AnimationComponentGB* self, Name* name, Name* out, unsigned index) {
     PropertyDescriptor* descriptor = animationProperties[3];
     if (name->text == descriptor->fields[0].text) {
         if (!self->manager || index >= self->manager->list->count)
@@ -52,7 +51,7 @@ int ReadSequenceName(AnimationComponentGB* self, const Name* name, Name* out, un
     return BaseReadName(self, name, out, index);
 }
 
-int ReadSequenceID(AnimationComponentGB* self, const Name* name, unsigned* out, unsigned index) {
+int ReadSequenceID(const AnimationComponentGB* self, Name* name, unsigned* out, unsigned index) {
     PropertyDescriptor* descriptor = animationProperties[2];
     if (name->text == descriptor->fields[0].text) {
         if (!self->manager || index >= self->manager->list->count)
@@ -63,7 +62,7 @@ int ReadSequenceID(AnimationComponentGB* self, const Name* name, unsigned* out, 
     return BaseReadUnsigned(self, name, out, index);
 }
 
-int IsPropertySerializable(AnimationComponentGB* self, const Name* name, unsigned char* out) {
+int IsPropertySerializable(const AnimationComponentGB* self, Name* name, unsigned char* out) {
     if (name->text == animationProperties[2]->fields[0].text ||
         name->text == animationProperties[3]->fields[0].text) {
         *out = 0;
@@ -72,4 +71,3 @@ int IsPropertySerializable(AnimationComponentGB* self, const Name* name, unsigne
     return BaseSerializable(self, name, out);
 }
 }
-#endif

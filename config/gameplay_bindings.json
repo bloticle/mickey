@@ -1123,13 +1123,25 @@
     "ReleaseEntityTemplate": "fn_1_1EB5E0"
   },
   "PropertyLifetime": {
-    "$engine": "emptyName ReleaseName DestroyDefaults",
+    "$engine": "emptyName ReleaseName DestroyDefaults TransferEntry",
     "InitDefaults": "fn_1_1EA1D4",
     "DestroyEntry": "fn_1_1E8E44",
     "FreeEntries": "fn_1_2A1A48"
   },
   "InheritValue": {
-    "$engine": "InheritValue InsertValue FindProperty",
-    "TransferEntry": "fn_1_1EA0FC"
+    "$engine": "InheritValue InsertValue FindProperty TransferEntry"
+  },
+  "AnimationComponentGB": {
+    "$engine": "RetainName ReleaseName",
+    "animationProperties": "lbl_1_bss_278C0",
+    "BaseElementCount": "fn_1_144920",
+    "BaseReadName": "fn_1_ED8",
+    "BaseReadUnsigned": "fn_1_130C90",
+    "BaseSerializable": "fn_1_3516F8",
+    "SequenceID": "fn_803B71F0",
+    "GetElementCount": "fn_1_2F4D40",
+    "ReadSequenceName": "fn_1_2F4DA0",
+    "ReadSequenceID": "fn_1_2F4E4C",
+    "IsPropertySerializable": "fn_1_2F4ED8"
   }
 }

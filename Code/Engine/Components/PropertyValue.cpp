@@ -7,7 +7,7 @@ void InsertValue(PropertyValue***, unsigned, PropertyValue* const&);
 
 #ifdef RANGE_InheritValue
 JPSPropertyTemplate* FindProperty(JPSComponentTemplate*, const Name*);
-void TransferEntry(JPSPropertyTemplate*, PropertyValue*);
+void TransferEntry(const JPSPropertyTemplate*, PropertyValue*);
 
 PropertyValue* InheritValue(ComponentProperties* self, PropertyDescriptor* descriptor) {
     JPSPropertyTemplate* entry = FindProperty(self->defaults, &descriptor->fields[0]);

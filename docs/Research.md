@@ -76,3 +76,7 @@ The rebuild at .text+0x138FC4 reserves a temporary array for the current entry c
 The host test rebuilds a two-bucket table with colliding keys into five buckets and back. It checks that the original nodes, values and free list survive. The test uses the recovered beginning iterator and supplies a local stand-in for temporary-array insertion. Full REL comparison checks the retail call targets independently.
 
 The beginning iterator at .text+0x140888 returns the end iterator immediately for a zero-length bucket array. Otherwise it scans for the first nonempty bucket. CodeWarrior with `-opt nocse` reloads the count inside that loop as observed on Wii. The other traversal methods share a single link field but its offset ranges from 4 through 0x5F8. Each binding with an explicit `NODE_LINK_OFFSET` uses an opaque payload of the corresponding size.
+
+## Parameter qualification and scheduling
+
+Two independent REL comparisons changed when the source-level pointer qualifications changed. At .text+0x1EA0FC a pointer to a const property template lets CodeWarrior load the element count among the register saves. At .text+0x2F4DA0 and .text+0x2F4E4C a pointer to a mutable name places its load after the descriptor loads. Neither reader modifies its name argument. These signatures reproduce the Wii instruction order and relocation sites. The original declarations remain unconfirmed.
