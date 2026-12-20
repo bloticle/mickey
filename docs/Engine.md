@@ -25,6 +25,7 @@ python -m tools.engine_index --query "SELECT method,signature FROM wiiu_method W
 | component, dispatch | [Component evidence](ComponentLookup.md) and function pointers from the associated tables through offset 0x30C. These are observed byte offsets from the primary table address. Secondary headers occupy space within this range. |
 | metadata, component_methods | The three metadata methods for each dispatch table, with source paths. Storage offsets are relative to .bss. A count with a base method is the increment added to the base count. |
 | property_method, reader, writer, property_override | Base methods for property queries, typed reads and typed writes. The component_methods view only attaches these names when the target also matches the indexed slot. |
+| value_descriptor, value_method, descriptor_method | Property registrations and dispatch targets for each value and descriptor. Method offsets are relative to their respective tables. |
 | prototype_file, wiiu_method | Local prototype filename occurrences and a subset of directly encoded Wii U member symbols. The filenames seen so far are basenames. Directory placement, inheritance, slot order and identical implementations require independent EM1 evidence. |
 
 ## Health and property lookup
@@ -131,7 +132,9 @@ The index identifies all 910 bindings by the primitive-name method in dispatch s
 
 All eight array families clone through slot 0x30. The descriptor creates a new value and the clone copies the live entries. Ordinary arrays compact their storage to the source count. Name arrays call a separate sizing routine and copy interned references through a helper. The ordinary growth path can reserve extra capacity, so copying the allocated block would be incorrect.
 
-The index checks the clone and element callbacks on 128 array properties. The Hardware Light Affected Entities property on JPSLightComponent has its own element writer at REL .text+0x3A6FD0. Its two address relocations load the same descriptor storage as the getter at 0x3A6FF0. The writer calls the callback at descriptor offset 0x20 directly. [JPSLightComponent.cpp](../Code/Engine/Components/JPSLightComponent.cpp) implements this override. The name assignment path and the point and name element initializers still use retail code.
+The index checks the clone and element callbacks on 128 array properties. The Hardware Light Affected Entities property on JPSLightComponent has its own element writer at REL .text+0x3A6FD0. Its two address relocations load the same descriptor storage as the getter at 0x3A6FF0. The writer calls the callback at descriptor offset 0x20 directly. [JPSLightComponent.cpp](../Code/Engine/Components/JPSLightComponent.cpp) implements this override. The name initializer looks up the destination slot and calls the name assignment helper at REL .text+0x13B8FC. That helper still uses retail code. Five point arrays share the unrecovered element initializer at REL .text+0x33CDE8.
+
+The value tables contain 16,380 method pointers to 2,141 distinct functions. The index checks both read and write targets across all 12 scalar and eight array families. To inspect the value methods in the query below, replace `JOIN descriptor_method m USING (descriptor_table)` with `JOIN value_method m USING (value_table)`. A recovered entry point can still call unrecovered helpers.
 
 ## Property descriptor methods
 

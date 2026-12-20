@@ -49,7 +49,14 @@ Element DefaultItem();
 Element DefaultItem();
 #endif
 
-#ifdef InitElement
+#ifdef RANGE_NameCollectionElement
+Name* NameAt(Items*, unsigned);
+void SetName(Name*, const Name*);
+
+void InitElement(Value* self, const Name* input, unsigned index) {
+    SetName(NameAt(MutableItems(self), index), input);
+}
+#elif defined(InitElement)
 void InitElement(Value* self, const Element* input, unsigned index) {
     Items* items = MutableItems(self);
     items->data[Index(index)] = *input;

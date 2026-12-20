@@ -11,6 +11,7 @@ struct ScalarDescriptor : PropertyDescriptor {
     const Scalar* (*read)(ComponentProperties*, ScalarValue*);
 };
 
+#ifdef InitElement
 inline void SetComponents(PropertyPair& value, float x, float y) {
     value.x = x;
     value.y = y;
@@ -76,7 +77,10 @@ void ResizeScalar(ScalarValue*, unsigned) {}
 unsigned ScalarSize(ScalarValue*) { return 1; }
 int IsArrayValue(ScalarValue*) { return 0; }
 const Name* PrimitiveName(ScalarValue*) { return &primitiveName; }
+}
+#endif
 
+extern "C" {
 #ifdef WriteScalar
 void WriteScalar(ScalarValue* self, ComponentProperties* owner, const Scalar* input) {
     static_cast<ScalarDescriptor*>(self->Descriptor())->write(owner, self, input);
@@ -89,6 +93,7 @@ const Scalar* ReadScalar(ScalarValue* self, ComponentProperties* owner) {
 }
 
 #endif
+#ifdef GetDescriptor
 PropertyDescriptor* GetDescriptor(ScalarValue* self) {
     return self->Descriptor();
 }
@@ -112,5 +117,6 @@ const Scalar* IntStorage(ScalarValue* self) { return &self->data; }
 #ifdef StoreScalar
 void StoreScalar(ScalarValue* self, const Scalar* input) { self->data = *input; }
 const Scalar* ScalarStorage(ScalarValue* self) { return &self->data; }
+#endif
 #endif
 }

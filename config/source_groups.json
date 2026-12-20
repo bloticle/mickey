@@ -161,7 +161,18 @@
     "MatrixScalar",
     "ObjectScalar",
     "ColorScalar",
-    "ColorAScalar"
+    "ColorAScalar",
+    "ColorAScalarCallbacks",
+    "ColorScalarCallbacks",
+    "EntityScalarWrite",
+    "MatrixScalarWrite",
+    "MatrixScalarRead",
+    "NameScalarRead",
+    "ObjectScalarCallbacks",
+    "Point2ScalarCallbacks",
+    "Point3ScalarWrite",
+    "Point3ScalarRead",
+    "UnsignedScalarCallbacks"
   ],
   "Code/Engine/Components/ArrayProperty.cpp": [
     "NameCollection",
@@ -193,7 +204,8 @@
     "Point3CollectionDefault",
     "EntityCollectionDefault",
     "UnsignedCollectionDefault",
-    "UShortCollectionDefault"
+    "UShortCollectionDefault",
+    "NameCollectionElement"
   ],
   "Code/Engine/Components/DescriptorMethods.cpp": [
     "IsArray_EntityScalar",

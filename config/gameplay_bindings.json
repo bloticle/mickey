@@ -1781,5 +1781,61 @@
     "FreeItems": "fn_1_11E4B8",
     "ReallocateItems": "fn_1_11E3E4",
     "AllocateItems": "fn_1_11E4C0"
+  },
+  "ColorAScalarCallbacks": {
+    "SCALAR_TYPE": "PropertyQuad",
+    "WriteScalar": "fn_1_13B540",
+    "ReadScalar": "fn_1_13B5A8"
+  },
+  "ColorScalarCallbacks": {
+    "SCALAR_TYPE": "PropertyTriple",
+    "WriteScalar": "fn_1_13B480",
+    "ReadScalar": "fn_1_13B4E8"
+  },
+  "EntityScalarWrite": {
+    "SCALAR_TYPE": "JPSGeneralEntity*",
+    "WriteScalar": "fn_1_1243B0"
+  },
+  "MatrixScalarWrite": {
+    "SCALAR_TYPE": "PropertyMatrix",
+    "WriteScalar": "fn_1_13B418"
+  },
+  "MatrixScalarRead": {
+    "SCALAR_TYPE": "PropertyMatrix",
+    "ReadScalar": "fn_1_124358"
+  },
+  "NameScalarRead": {
+    "SCALAR_TYPE": "Name",
+    "ReadScalar": "fn_1_12424C"
+  },
+  "ObjectScalarCallbacks": {
+    "SCALAR_TYPE": "unsigned",
+    "WriteScalar": "fn_1_13B600",
+    "ReadScalar": "fn_1_13B668"
+  },
+  "Point2ScalarCallbacks": {
+    "SCALAR_TYPE": "PropertyPair",
+    "WriteScalar": "fn_1_13B2F0",
+    "ReadScalar": "fn_1_13B358"
+  },
+  "Point3ScalarWrite": {
+    "SCALAR_TYPE": "PropertyTriple",
+    "WriteScalar": "fn_1_13B3B0"
+  },
+  "Point3ScalarRead": {
+    "SCALAR_TYPE": "PropertyTriple",
+    "ReadScalar": "fn_1_124300"
+  },
+  "UnsignedScalarCallbacks": {
+    "SCALAR_TYPE": "unsigned",
+    "WriteScalar": "fn_1_13AFC4",
+    "ReadScalar": "fn_1_13B02C"
+  },
+  "NameCollectionElement": {
+    "SCALAR_TYPE": "Name",
+    "InitElement": "fn_1_13B8B4",
+    "NameAt": "fn_1_69668",
+    "MutableItems": "fn_1_12442C",
+    "SetName": "fn_1_13B8FC"
   }
 }

@@ -2,14 +2,14 @@
 
 Counts cover linked source ranges in the mixed build. Eight bytes of DOL zero-initialized arena state are excluded from file totals. The REL exception index remains unrecovered. Offsets and addresses are hexadecimal. BSS occupies no file bytes.
 
-**1,050,168 of 14,124,120 file bytes** are attributed to linked source (7.4353%). Both binaries still depend on retail objects.
+**1,051,776 of 14,124,120 file bytes** are attributed to linked source (7.4467%). Both binaries still depend on retail objects.
 
 | Target | Recovered | Remaining |
 |---|---:|---:|
 | sys/main.dol | 2,908 | 7,315,588 |
-| files/MickeyF213923.213924.rel | 1,047,260 | 5,758,364 |
+| files/MickeyF213923.213924.rel | 1,048,868 | 5,756,756 |
 
-Named source files account for 491,300 REL code bytes. Another 294,584 bytes come from shared implementations whose class identities are unresolved.
+Named source files account for 492,908 REL code bytes. Another 294,584 bytes come from shared implementations whose class identities are unresolved.
 
 ## Unidentified REL classes
 
@@ -31,15 +31,15 @@ Named source files account for 491,300 REL code bytes. Another 294,584 bytes com
 | [ComponentIdentity.cpp](Code/Engine/Components/ComponentIdentity.cpp) | 29,552 |
 | [PropertyNames.cpp](Code/Engine/Components/PropertyNames.cpp) | 25,624 |
 | [RegisteredTypeName.cpp](Code/Engine/RegisteredTypeName.cpp) | 22,792 |
-| [ArrayProperty.cpp](Code/Engine/Components/ArrayProperty.cpp) | 20,992 |
+| [ArrayProperty.cpp](Code/Engine/Components/ArrayProperty.cpp) | 21,064 |
 | [CameraController.cpp](Code/Game/SceneApp/CameraController.cpp) | 18,240 |
 | [ComponentProperties.cpp](Code/Engine/Components/ComponentProperties.cpp) | 16,968 |
 | [FloatFactories.cpp](Code/Engine/Components/FloatFactories.cpp) | 12,204 |
 | [PropertyBindings.cpp](Code/Engine/Components/PropertyBindings.cpp) | 10,920 |
 | [JPSGeneralEntity.cpp](Code/Engine/Entities/JPSGeneralEntity.cpp) | 7,496 |
+| [ScalarProperty.cpp](Code/Engine/Components/ScalarProperty.cpp) | 7,404 |
 | [PropertyDefaults.cpp](Code/Engine/Components/PropertyDefaults.cpp) | 7,088 |
 | [MickeyPlayerControllerComponent.cpp](Code/Engine/Components/MickeyPlayerControllerComponent.cpp) | 6,112 |
-| [ScalarProperty.cpp](Code/Engine/Components/ScalarProperty.cpp) | 5,868 |
 | [MickeyPlayerMotionControllerComponent.cpp](Code/Engine/Components/MickeyPlayerMotionControllerComponent.cpp) | 4,012 |
 | [Brush.cpp](Code/Game/SceneApp/Brush.cpp) | 3,984 |
 | [ComponentMetadata.cpp](Code/Engine/Components/ComponentMetadata.cpp) | 3,660 |
@@ -94,7 +94,7 @@ Named source files account for 491,300 REL code bytes. Another 294,584 bytes com
 | Region | File offset | Address | Bytes | Recovered |
 |---|---:|---:|---:|---:|
 | header + table | 00000000 |  | 324 | 0 |
-| section 1 (code) | 00000144 |  | 4899484 | 787512 |
+| section 1 (code) | 00000144 |  | 4899484 | 789120 |
 | section 2 | 004AC3E0 |  | 170712 | 149992 |
 | section 3 | 004D5EB8 |  | 276 | 4 |
 | section 4 | 004D5FCC |  | 12 | 8 |

@@ -45,6 +45,8 @@ CREATE TABLE property_method(offset INTEGER PRIMARY KEY, method TEXT UNIQUE, add
 CREATE TABLE value_descriptor(getter INTEGER PRIMARY KEY, storage INTEGER UNIQUE,
                               value_table INTEGER UNIQUE, factory INTEGER, descriptor_table INTEGER,
                               component TEXT, property_name TEXT, registration INTEGER, literal INTEGER, specialization TEXT);
+CREATE TABLE value_method(value_table INTEGER, offset INTEGER, method TEXT,
+                          address INTEGER, PRIMARY KEY(value_table, offset));
 CREATE TABLE descriptor_method(descriptor_table INTEGER, offset INTEGER, method TEXT,
                                address INTEGER, PRIMARY KEY(descriptor_table, offset));
 CREATE INDEX properties_by_owner ON value_descriptor(component, property_name);
@@ -250,6 +252,7 @@ def typed_descriptors(rows):
     _, pointers = descriptor_data()
     units = gameplay_bindings()
     units['NameCollection'].update(units.pop('NameCollectionAccess'))
+    units['NameCollection'].update(units.pop('NameCollectionElement'))
     families = {}
     for unit, methods in units.items():
         if 'SCALAR_TYPE' not in methods or 'PrimitiveName' not in methods:
@@ -258,6 +261,9 @@ def typed_descriptors(rows):
             for part in (unit + 'Init', unit + 'Writer'):
                 if part in units and 'WriteElement' in units[part]:
                     methods['WriteElement'] = units[part]['WriteElement']
+        else:
+            for suffix in ('Callbacks', 'Read', 'Write'):
+                methods.update(units.get(unit + suffix, {}))
         getter = symbols[methods['PrimitiveName']][2]
         if getter in families:
             raise ValueError(f'Ambiguous property family for {getter:X}')
@@ -283,14 +289,12 @@ def typed_descriptors(rows):
         methods = units[unit]
         slots = collection if unit.endswith('Collection') else scalar
         for slot, name in {**common, **slots}.items():
-            if name not in methods and name in ('ReadScalar', 'WriteScalar'):
-                continue
             if name == 'WriteElement' and row[5:7] == ('JPSLightComponent', 'Hardware Light Affected Entities'):
                 # This override loads the registered descriptor directly, bypassing slot 0x44.
                 address = symbols['fn_1_3A6FD0'][2]
                 if refs.get(address) != (module, 8, 6, row[1], 2) or refs.get(address + 8) != (module, 8, 4, row[1], 2):
                     raise ValueError('Hardware light writer references the wrong descriptor')
-            elif name == 'InitElement' and unit in ('NameCollection', 'Point3Collection'):
+            elif name == 'InitElement' and unit == 'Point3Collection':
                 base = symbols[methods['collectionDispatch']][2]
                 address = pointers[base + slot][3]
             else:
@@ -317,6 +321,28 @@ def index_value_descriptors(db):
             raise ValueError(f'Check {column} ownership: {missing[:5]}')
     module = reference()[0]
     _, pointers = descriptor_data()
+    value_methods = ('Destroy', 'IsArray', 'Size', 'Resize', 'PrimitiveType',
+                     'SemanticType', 'Name', 'DisplayName', 'Description', 'ExternalAsset',
+                     'Clone', 'GetDescriptor', 'InitScalar', 'InitElement', 'WriteElement',
+                     'RegisteredDescriptor', 'Read', 'Write')
+    for table, getter in db.execute('SELECT value_table, getter FROM value_descriptor'):
+        for slot, name in enumerate(value_methods, 2):
+            offset = slot * 4
+            target, section, kind, address, field = pointers[table + offset]
+            if (target, section, kind, field) != (module, 1, 1, 0):
+                raise ValueError(f'Invalid {name} pointer at .data+{table + offset:X}')
+            if name == 'RegisteredDescriptor' and address != getter:
+                raise ValueError(f'Value getter mismatch at .data+{table:X}')
+            db.execute('INSERT INTO value_method VALUES (?,?,?,?)', (table, offset, name, address))
+    missing = db.execute('''SELECT DISTINCT m.address FROM value_method m
+                            JOIN value_descriptor v USING (value_table)
+                            LEFT JOIN symbol s ON s.address=m.address AND s.kind='function'
+                              AND s.binary='REL' AND s.section='.text'
+                            WHERE s.source IS NULL
+                              AND NOT (v.specialization='Point3Collection'
+                                       AND m.method='InitElement' AND m.address=0x33CDE8)''').fetchall()
+    if missing:
+        raise ValueError(f'Unowned value methods: {missing[:5]}')
     methods = ('Destroy', 'CreateValue', 'HasAccessor', 'CopyProperty', 'Access',
                'PrimitiveType', 'IsArray', 'ReadDefault')
     for table, factory in db.execute('SELECT descriptor_table, factory FROM value_descriptor'):
@@ -473,7 +499,7 @@ def build(with_references):
     if invalid:
         raise ValueError(f'Unrecognized dispatch targets {invalid}')
     db.commit()
-    for table in ('symbol', 'call', 'relocation', 'component', 'dispatch', 'metadata', 'reader', 'writer', 'property_method', 'value_descriptor', 'descriptor_method', 'property_override', 'prototype_file', 'wiiu_method', 'conflicts'):
+    for table in ('symbol', 'call', 'relocation', 'component', 'dispatch', 'metadata', 'reader', 'writer', 'property_method', 'value_descriptor', 'value_method', 'descriptor_method', 'property_override', 'prototype_file', 'wiiu_method', 'conflicts'):
         print(table, db.execute(f'SELECT count(*) FROM {table}').fetchone()[0])
     with sqlite3.connect(DATABASE) as output:
         db.backup(output)
