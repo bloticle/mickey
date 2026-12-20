@@ -11369,3 +11369,102 @@ Code/Engine/Components/ComponentValuesInit.cpp:
 
 Code/Engine/Components/ComponentObjectInit.cpp:
     .text start:0x0001ECB4 end:0x0001ED18
+
+Code/Engine/Scripting/Script_SetBoolValue.cpp:
+    .text start:0x00359BCC end:0x00359D2C
+
+Code/Engine/Scripting/Script_SetBoolValueThenTest.cpp:
+    .text start:0x00359D2C end:0x00359EB4
+
+Code/Engine/Scripting/Script_ToggleBool.cpp:
+    .text start:0x00359F5C end:0x0035A0EC
+
+Code/Engine/Scripting/Script_ToggleBoolThenTest.cpp:
+    .text start:0x0035A0EC end:0x0035A2A4
+
+Code/Engine/Scripting/Script_BoolThenTest.cpp:
+    .text start:0x0035A2A4 end:0x0035A3F8
+
+Code/Engine/Scripting/Script_BranchListenerThenTest.cpp:
+    .text start:0x0035AEAC end:0x0035B000
+
+Code/Engine/Scripting/Script_TestCaseValue.cpp:
+    .text start:0x0035BCCC end:0x0035BE30
+
+Code/Engine/Scripting/Script_PickCaseRandom.cpp:
+    .text start:0x0035BED8 end:0x0035C02C
+
+Code/Engine/Scripting/Script_PickCaseRandomShuffle.cpp:
+    .text start:0x0035C02C end:0x0035C180
+
+Code/Engine/Scripting/Script_SetCompareValue.cpp:
+    .text start:0x0035CC44 end:0x0035CDA8
+
+Code/Engine/Scripting/Script_SetCompareValueThenCompare.cpp:
+    .text start:0x0035CDA8 end:0x0035CF34
+
+Code/Engine/Scripting/Script_SetInitialValue.cpp:
+    .text start:0x0035CFDC end:0x0035D13C
+
+Code/Engine/Scripting/Script_Compare.cpp:
+    .text start:0x0035D13C end:0x0035D290
+
+Code/Engine/Scripting/Script_CounterAdd.cpp:
+    .text start:0x0035DC68 end:0x0035DF08
+
+Code/Engine/Scripting/Script_CounterSubtract.cpp:
+    .text start:0x0035DFB0 end:0x0035E250
+
+Code/Engine/Scripting/Script_CounterMultiply.cpp:
+    .text start:0x0035E250 end:0x0035E4F0
+
+Code/Engine/Scripting/Script_CounterDivide.cpp:
+    .text start:0x0035E4F0 end:0x0035E79C
+
+Code/Engine/Scripting/Script_CounterSetValue.cpp:
+    .text start:0x0035E79C end:0x0035EA30
+
+Code/Engine/Scripting/Script_CounterSetValueNoFire.cpp:
+    .text start:0x0035EA30 end:0x0035EC5C
+
+Code/Engine/Scripting/Script_CounterSetMinValue.cpp:
+    .text start:0x0035EC5C end:0x0035EDC0
+
+Code/Engine/Scripting/Script_CounterSetMaxValue.cpp:
+    .text start:0x0035EDC0 end:0x0035EF24
+
+Code/Engine/Scripting/Script_RelayEnable.cpp:
+    .text start:0x0035F7D4 end:0x0035F928
+
+Code/Engine/Scripting/Script_RelayDisable.cpp:
+    .text start:0x0035F928 end:0x0035FA7C
+
+Code/Engine/Scripting/Script_RelayToggle.cpp:
+    .text start:0x0035FA7C end:0x0035FC0C
+
+Code/Engine/Scripting/Script_RelayTrigger.cpp:
+    .text start:0x0035FC0C end:0x0035FDB4
+
+Code/Engine/Scripting/Script_TimerEnable.cpp:
+    .text start:0x00360D08 end:0x00360E5C
+
+Code/Engine/Scripting/Script_TimerDisable.cpp:
+    .text start:0x00360E5C end:0x00360FB0
+
+Code/Engine/Scripting/Script_TimerToggle.cpp:
+    .text start:0x00360FB0 end:0x00361140
+
+Code/Engine/Scripting/Script_TimerForceFire.cpp:
+    .text start:0x00361140 end:0x00361294
+
+Code/Engine/Scripting/Script_TimerReset.cpp:
+    .text start:0x0036133C end:0x0036147C
+
+Code/Engine/Scripting/Script_TimerSetInterval.cpp:
+    .text start:0x0036147C end:0x003615E0
+
+Code/Engine/Scripting/Script_TimerSetMinRandomInterval.cpp:
+    .text start:0x003615E0 end:0x00361744
+
+Code/Engine/Scripting/Script_TimerSetMaxRandomInterval.cpp:
+    .text start:0x00361744 end:0x003618A8

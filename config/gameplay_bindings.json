@@ -3351,5 +3351,234 @@
     "InitObject": "fn_1_1ECB4",
     "objectDispatch": "lbl_1_data_9768",
     "liveObjects": "lbl_807671A8"
+  },
+  "Script_SetBoolValue": {
+    "$engine": "world Resolve Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopHandle PopBool",
+    "Script_SetBoolValue": "fn_1_359BCC",
+    "expectedArgs": "lbl_1_data_23FF0",
+    "branchValue": "lbl_1_bss_2C934"
+  },
+  "Script_SetBoolValueThenTest": {
+    "$engine": "world Resolve Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopHandle PopBool",
+    "Script_SetBoolValueThenTest": "fn_1_359D2C",
+    "expectedArgs": "lbl_1_data_23FF4",
+    "branchValue": "lbl_1_bss_2C934",
+    "FindBranch": "fn_1_359EB4",
+    "TestBranch": "fn_1_359864"
+  },
+  "Script_ToggleBool": {
+    "$engine": "world Resolve Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopHandle",
+    "Script_ToggleBool": "fn_1_359F5C",
+    "expectedArgs": "lbl_1_data_23FF8",
+    "branchValue": "lbl_1_bss_2C934"
+  },
+  "Script_ToggleBoolThenTest": {
+    "$engine": "world Resolve Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopHandle",
+    "Script_ToggleBoolThenTest": "fn_1_35A0EC",
+    "expectedArgs": "lbl_1_data_23FFC",
+    "branchValue": "lbl_1_bss_2C934",
+    "FindBranch": "fn_1_359EB4",
+    "TestBranch": "fn_1_359864"
+  },
+  "Script_BoolThenTest": {
+    "$engine": "world Resolve Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopHandle",
+    "Script_BoolThenTest": "fn_1_35A2A4",
+    "expectedArgs": "lbl_1_data_24000",
+    "FindBranch": "fn_1_359EB4",
+    "TestBranch": "fn_1_359864"
+  },
+  "Script_BranchListenerThenTest": {
+    "$engine": "world Resolve Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopHandle",
+    "Script_BranchListenerThenTest": "fn_1_35AEAC",
+    "expectedArgs": "lbl_1_data_24004",
+    "FindListener": "fn_1_35B000",
+    "TestListener": "fn_1_35A9C4"
+  },
+  "Script_TestCaseValue": {
+    "$engine": "world Resolve Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopHandle PopInt",
+    "Script_TestCaseValue": "fn_1_35BCCC",
+    "expectedArgs": "lbl_1_data_24008",
+    "FindCase": "fn_1_35BE30",
+    "TestCase": "fn_1_35B568"
+  },
+  "Script_PickCaseRandom": {
+    "$engine": "world Resolve Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopHandle",
+    "Script_PickCaseRandom": "fn_1_35BED8",
+    "expectedArgs": "lbl_1_data_2400C",
+    "FindCase": "fn_1_35BE30",
+    "PickCaseRandom": "fn_1_35B6E0"
+  },
+  "Script_PickCaseRandomShuffle": {
+    "$engine": "world Resolve Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopHandle",
+    "Script_PickCaseRandomShuffle": "fn_1_35C02C",
+    "expectedArgs": "lbl_1_data_24010",
+    "FindCase": "fn_1_35BE30",
+    "ShuffleCase": "fn_1_35B738"
+  },
+  "Script_SetCompareValue": {
+    "$engine": "world Resolve Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopHandle PopFloat",
+    "Script_SetCompareValue": "fn_1_35CC44",
+    "expectedArgs": "lbl_1_data_24014",
+    "comparison": "lbl_1_bss_2C9E0"
+  },
+  "Script_SetCompareValueThenCompare": {
+    "$engine": "world Resolve Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopHandle PopFloat",
+    "Script_SetCompareValueThenCompare": "fn_1_35CDA8",
+    "expectedArgs": "lbl_1_data_24018",
+    "comparison": "lbl_1_bss_2C9E0",
+    "FindComparison": "fn_1_35CF34",
+    "CompareLogic": "fn_1_35C77C"
+  },
+  "Script_SetInitialValue": {
+    "$engine": "world Resolve Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopHandle PopFloat",
+    "Script_SetInitialValue": "fn_1_35CFDC",
+    "expectedArgs": "lbl_1_data_2401C",
+    "comparison": "lbl_1_bss_2C9E0"
+  },
+  "Script_Compare": {
+    "$engine": "world Resolve Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopHandle",
+    "Script_Compare": "fn_1_35D13C",
+    "expectedArgs": "lbl_1_data_24020",
+    "FindComparison": "fn_1_35CF34",
+    "CompareLogic": "fn_1_35C77C"
+  },
+  "Script_CounterAdd": {
+    "$engine": "world Resolve Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopHandle PopInt",
+    "Script_CounterAdd": "fn_1_35DC68",
+    "expectedArgs": "lbl_1_data_24024",
+    "counter": "lbl_1_bss_2CA24",
+    "FindCounter": "fn_1_35DF08",
+    "EmitCounter80": "fn_1_35DA30",
+    "EmitCounter79": "fn_1_35D99C"
+  },
+  "Script_CounterSubtract": {
+    "$engine": "world Resolve Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopHandle PopInt",
+    "Script_CounterSubtract": "fn_1_35DFB0",
+    "expectedArgs": "lbl_1_data_24028",
+    "counter": "lbl_1_bss_2CA24",
+    "FindCounter": "fn_1_35DF08",
+    "EmitCounter79": "fn_1_35D99C",
+    "EmitCounter80": "fn_1_35DA30"
+  },
+  "Script_CounterMultiply": {
+    "$engine": "world Resolve Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopHandle PopInt",
+    "Script_CounterMultiply": "fn_1_35E250",
+    "expectedArgs": "lbl_1_data_2402C",
+    "counter": "lbl_1_bss_2CA24",
+    "FindCounter": "fn_1_35DF08",
+    "EmitCounter80": "fn_1_35DA30",
+    "EmitCounter79": "fn_1_35D99C"
+  },
+  "Script_CounterDivide": {
+    "$engine": "world Resolve Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopHandle PopInt",
+    "Script_CounterDivide": "fn_1_35E4F0",
+    "expectedArgs": "lbl_1_data_24030",
+    "counter": "lbl_1_bss_2CA24",
+    "FindCounter": "fn_1_35DF08",
+    "EmitCounter79": "fn_1_35D99C",
+    "EmitCounter80": "fn_1_35DA30"
+  },
+  "Script_CounterSetValue": {
+    "$engine": "world Resolve Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopHandle PopInt",
+    "Script_CounterSetValue": "fn_1_35E79C",
+    "expectedArgs": "lbl_1_data_24034",
+    "counter": "lbl_1_bss_2CA24",
+    "FindCounter": "fn_1_35DF08",
+    "EmitCounter79": "fn_1_35D99C",
+    "EmitCounter80": "fn_1_35DA30"
+  },
+  "Script_CounterSetValueNoFire": {
+    "$engine": "world Resolve Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopHandle PopInt",
+    "Script_CounterSetValueNoFire": "fn_1_35EA30",
+    "expectedArgs": "lbl_1_data_24038",
+    "counter": "lbl_1_bss_2CA24"
+  },
+  "Script_CounterSetMinValue": {
+    "$engine": "world Resolve Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopHandle PopInt",
+    "Script_CounterSetMinValue": "fn_1_35EC5C",
+    "expectedArgs": "lbl_1_data_2403C",
+    "counter": "lbl_1_bss_2CA24"
+  },
+  "Script_CounterSetMaxValue": {
+    "$engine": "world Resolve Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopHandle PopInt",
+    "Script_CounterSetMaxValue": "fn_1_35EDC0",
+    "expectedArgs": "lbl_1_data_24040",
+    "counter": "lbl_1_bss_2CA24"
+  },
+  "Script_RelayEnable": {
+    "$engine": "world Resolve Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopHandle",
+    "Script_RelayEnable": "fn_1_35F7D4",
+    "expectedArgs": "lbl_1_data_24044",
+    "relayDisabled": "lbl_1_bss_2CA70"
+  },
+  "Script_RelayDisable": {
+    "$engine": "world Resolve Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopHandle",
+    "Script_RelayDisable": "fn_1_35F928",
+    "expectedArgs": "lbl_1_data_24048",
+    "relayDisabled": "lbl_1_bss_2CA70"
+  },
+  "Script_RelayToggle": {
+    "$engine": "world Resolve Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopHandle",
+    "Script_RelayToggle": "fn_1_35FA7C",
+    "expectedArgs": "lbl_1_data_2404C",
+    "relayDisabled": "lbl_1_bss_2CA70"
+  },
+  "Script_RelayTrigger": {
+    "$engine": "world Resolve Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopHandle",
+    "Script_RelayTrigger": "fn_1_35FC0C",
+    "expectedArgs": "lbl_1_data_24050",
+    "relayDisabled": "lbl_1_bss_2CA70",
+    "FindRelay": "fn_1_35FDB4",
+    "EmitRelay": "fn_1_35F5C0"
+  },
+  "Script_TimerEnable": {
+    "$engine": "world Resolve Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopHandle",
+    "Script_TimerEnable": "fn_1_360D08",
+    "expectedArgs": "lbl_1_data_24054",
+    "timerProperties": "lbl_1_bss_2CAA8"
+  },
+  "Script_TimerDisable": {
+    "$engine": "world Resolve Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopHandle",
+    "Script_TimerDisable": "fn_1_360E5C",
+    "expectedArgs": "lbl_1_data_24058",
+    "timerProperties": "lbl_1_bss_2CAA8"
+  },
+  "Script_TimerToggle": {
+    "$engine": "world Resolve Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopHandle",
+    "Script_TimerToggle": "fn_1_360FB0",
+    "expectedArgs": "lbl_1_data_2405C",
+    "timerProperties": "lbl_1_bss_2CAA8"
+  },
+  "Script_TimerForceFire": {
+    "$engine": "world Resolve Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopHandle",
+    "Script_TimerForceFire": "fn_1_361140",
+    "expectedArgs": "lbl_1_data_24060",
+    "FindTimer": "fn_1_361294",
+    "FireTimer": "fn_1_36088C"
+  },
+  "Script_TimerReset": {
+    "$engine": "world Resolve Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopHandle",
+    "Script_TimerReset": "fn_1_36133C",
+    "expectedArgs": "lbl_1_data_24064",
+    "FindTimer": "fn_1_361294",
+    "SetNewInterval": "fn_1_36075C"
+  },
+  "Script_TimerSetInterval": {
+    "$engine": "world Resolve Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopHandle PopFloat",
+    "Script_TimerSetInterval": "fn_1_36147C",
+    "expectedArgs": "lbl_1_data_24068",
+    "timerProperties": "lbl_1_bss_2CAA8"
+  },
+  "Script_TimerSetMinRandomInterval": {
+    "$engine": "world Resolve Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopHandle PopFloat",
+    "Script_TimerSetMinRandomInterval": "fn_1_3615E0",
+    "expectedArgs": "lbl_1_data_2406C",
+    "timerProperties": "lbl_1_bss_2CAA8"
+  },
+  "Script_TimerSetMaxRandomInterval": {
+    "$engine": "world Resolve Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopHandle PopFloat",
+    "Script_TimerSetMaxRandomInterval": "fn_1_361744",
+    "expectedArgs": "lbl_1_data_24070",
+    "timerProperties": "lbl_1_bss_2CAA8"
   }
 }

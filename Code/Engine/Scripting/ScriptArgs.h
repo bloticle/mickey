@@ -43,10 +43,11 @@ inline Message& AddNumber(Message& message, const int& value) {
     return message;
 }
 
-inline void CheckCount(ScriptArgs& args, int count, const char* name, const int& expected) {
+inline void CheckCount(ScriptArgs& args, int count, const char* name, const int& expected,
+                       const char* format = "Wrong number of arguments passed to %s - got %d, expected %d") {
     if (Count(&args) != count) {
         Message message;
-        InitMessage(&message, message.text, sizeof(message.text), "Wrong number of arguments passed to %s - got %d, expected %d");
+        InitMessage(&message, message.text, sizeof(message.text), format);
         Message& named = AddName(message, name);
         Message& actual = AddNumber(named, Count(&args));
         Message& complete = AddNumber(actual, expected);

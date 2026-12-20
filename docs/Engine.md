@@ -301,7 +301,7 @@ The camera initializer at .text+0x346420 interns nine strings from .rodata+0x216
 
 ## Logic components
 
-The [logic components](../Code/Engine/Components/LogicComponents.cpp) send events with a handle to the owning entity. These names describe observed behavior. The receiver meanings of the counter and alternating timer outputs remain provisional.
+The [logic components](../Code/Engine/Components/LogicComponents.cpp) send events with a handle to the owning entity. These names describe observed behavior. The meanings of the alternating timer outputs at the receiver remain provisional.
 
 | Component | Output IDs and conditions |
 |---|---|
@@ -309,9 +309,15 @@ The [logic components](../Code/Engine/Components/LogicComponents.cpp) send event
 | Branch listener | 81 if all resolved branches are true, 82 if all are false. Mixed values and empty sets produce no event. |
 | Compare | 74 for equality. The lower path sends 72 then 75. The remaining path sends 73 then 75. |
 | Relay | 78 |
-| Counter | 79 and 80 |
+| Counter | 79 at the minimum, 80 at the maximum |
 | Case | 83 plus the selected case number. Random selection uses the remainder after division by the case count. |
 | Timer | 100 followed by 101 or 102. The first firing selects 102. The alternate flag flips after dispatch. |
+
+The [33 logic script callbacks](../Code/Engine/Scripting/LogicScripts.cpp) take an entity handle as the first argument. Two-argument calls pop the value before the handle. An unresolved handle skips the operation. The callbacks share the [argument checker](../Code/Engine/Scripting/ScriptArgs.h) and use the diagnostic string from the player string pool at .rodata+0x21628.
+
+CounterAdd and CounterMultiply test the maximum first. CounterSubtract, CounterDivide and CounterSetValue test the minimum first. Equality triggers the corresponding event, so these paths differ when the bounds coincide. CounterDivide exits on zero input. CounterSetValueNoFire clamps the result without sending either event.
+
+TimerEnable and TimerDisable write the disabled property directly. TimerForceFire sends the events without selecting another interval. TimerReset selects a new interval without firing. RelayTrigger reads the disabled property before emitting the relay event.
 
 The [timer properties](../Code/Engine/Components/LogicTimer.h) are ordered by the descriptor array at .bss+0x2CAA8. Initialization and expiration both select an interval. Random mode interpolates between the minimum and maximum with a divisor of 32767 and a fused multiply-add.
 
