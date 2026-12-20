@@ -154,6 +154,22 @@ WHERE v.component = 'PlayerPickupComponent' AND v.property_name = 'ShouldBob'
 ORDER BY m.offset
 ```
 
+### Component creation
+
+[ComponentInitialization.cpp](../Code/Engine/Components/ComponentInitialization.cpp) covers the registration and context creation paths for seven components. Both paths allocate the same size and initialize properties in the same order. The registration callback returns the object’s secondary interface at offset 8 on success. The other path forwards the second argument to the base constructor and returns the full object. Both return null if allocation fails. The purpose of the forwarded argument remains unknown.
+
+| Component | Size | Registration callback | Context callback |
+| --- | ---: | ---: | ---: |
+| AudioController | 0x58 | 0x203620 | 0x2FDFC8 |
+| LOD | 0x60 | 0x2040F0 | 0x357ADC |
+| Targetable | 0x48 | 0x2042C8 | 0x3C7934 |
+| PlayerPickup | 0x74 | 0x20455C | 0x389F20 |
+| Health | 0x84 | 0x204B78 | 0x322140 |
+| Rotator | 0x58 | 0x204E08 | 0x3B2630 |
+| SplineFollower | 0xD0 | 0x2054E0 | 0x3BB320 |
+
+The callback addresses are REL .text offsets. Field names outside the registered properties remain provisional. PlayerPickup constructs its attraction flag, radius, speed and bobbing flag before clearing the timers and target handle. SplineFollower sets up its initial speed, hold time, orientation, rotation limit, look-at entity and easing flag.
+
 ### Value construction and cleanup
 
 [PropertyStorage.cpp](../Code/Engine/Components/PropertyStorage.cpp) initializes twelve scalar types and releases name and array storage. A name retains its initial reference before releasing the temporary. Ordinary arrays clear the live count, free the buffer if present and reset capacity. Name arrays delegate element cleanup to a separate helper.

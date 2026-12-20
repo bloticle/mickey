@@ -417,7 +417,7 @@ def index_property_constructors(db):
     module, code, refs, symbols = reference()
     pool, _ = descriptor_data()
     properties = json.loads(Path('config/property_tables.json').read_text())['properties']
-    for name, label in db.execute("SELECT name,label FROM binding WHERE name GLOB 'Construct_*'"):
+    for name, label in db.execute("SELECT name,label FROM binding WHERE unit GLOB 'Construct*' AND name GLOB 'Construct_*'"):
         key = name[len('Construct_'):]
         if key not in properties:
             continue

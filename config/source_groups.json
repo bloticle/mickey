@@ -474,5 +474,21 @@
     "ConstructPhysicsRigidBodyDynamicComponent_Invulnerable_To_Crushing_Collision",
     "ConstructDerivedEntityScalar",
     "ConstructPhysicsRigidBodyComponent_Use_Parent_Scene"
+  ],
+  "Code/Engine/Components/ComponentInitialization.cpp": [
+    "CreatePlayerPickup",
+    "CreatePlayerPickupWithContext",
+    "CreateHealth",
+    "CreateHealthWithContext",
+    "CreateLOD",
+    "CreateLODWithContext",
+    "CreateRotator",
+    "CreateRotatorWithContext",
+    "CreateTargetable",
+    "CreateTargetableWithContext",
+    "CreateAudioController",
+    "CreateAudioControllerWithContext",
+    "CreateSplineFollower",
+    "CreateSplineFollowerWithContext"
   ]
 }

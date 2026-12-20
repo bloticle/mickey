@@ -10309,3 +10309,45 @@ Code/Engine/Components/ConstructDerivedEntityScalar.cpp:
 
 Code/Engine/Components/ConstructPhysicsRigidBodyComponent_Use_Parent_Scene.cpp:
     .text start:0x00371C64 end:0x00371D18
+
+Code/Engine/Components/CreatePlayerPickup.cpp:
+    .text start:0x0020455C end:0x00204644
+
+Code/Engine/Components/CreatePlayerPickupWithContext.cpp:
+    .text start:0x00389F20 end:0x0038A00C
+
+Code/Engine/Components/CreateHealth.cpp:
+    .text start:0x00204B78 end:0x00204C44
+
+Code/Engine/Components/CreateHealthWithContext.cpp:
+    .text start:0x00322140 end:0x00322210
+
+Code/Engine/Components/CreateLOD.cpp:
+    .text start:0x002040F0 end:0x002041BC
+
+Code/Engine/Components/CreateLODWithContext.cpp:
+    .text start:0x00357ADC end:0x00357BAC
+
+Code/Engine/Components/CreateRotator.cpp:
+    .text start:0x00204E08 end:0x00204EDC
+
+Code/Engine/Components/CreateRotatorWithContext.cpp:
+    .text start:0x003B2630 end:0x003B2708
+
+Code/Engine/Components/CreateTargetable.cpp:
+    .text start:0x002042C8 end:0x0020436C
+
+Code/Engine/Components/CreateTargetableWithContext.cpp:
+    .text start:0x003C7934 end:0x003C79DC
+
+Code/Engine/Components/CreateAudioController.cpp:
+    .text start:0x00203620 end:0x002036DC
+
+Code/Engine/Components/CreateAudioControllerWithContext.cpp:
+    .text start:0x002FDFC8 end:0x002FE088
+
+Code/Engine/Components/CreateSplineFollower.cpp:
+    .text start:0x002054E0 end:0x002055EC
+
+Code/Engine/Components/CreateSplineFollowerWithContext.cpp:
+    .text start:0x003BB320 end:0x003BB430
