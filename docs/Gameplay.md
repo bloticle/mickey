@@ -56,6 +56,21 @@ Compare [the two release paths](../Code/Engine/Components/GuardianManagerCompone
 
 [Camera controller](../Code/Game/SceneApp/CameraController.cpp) starts at `0xB904`. Follow the alternate pass from setup to teardown to see where the previous pass is saved and restored. The letterbox setter compares the requested state with the current state before toggling. The service can still block that toggle.
 
+The [script handlers](../Code/Game/SceneApp/CameraController.cpp) start at REL .text+0xD7C8. The script stack returns the last argument first. For example, `SetCameraHint(owner, distance, yaw, pitch)` reads pitch first and consumes the owner last. It forwards the hint to the default pass on the global camera.
+
+| Command | Effect on the default pass |
+| --- | --- |
+| `SetCameraHint` | Sets distance, yaw and pitch. Keeps offset and side. |
+| `SetCameraHintDist` | Changes distance alone. |
+| `SetCameraHintYaw`, `SetCameraHintPitch`, `SetCameraHintOffset`, `SetCameraHintSide` | Converts the selected field from degrees to radians and keeps the other four. |
+| `ClearCameraHintAll` | Clears all five fields. The individual clear commands clear just one. |
+
+The pass receives five floats in the order distance, yaw, pitch, offset and side. The wrappers use negative `FLT_MAX` for unchanged fields and positive `FLT_MAX` for cleared fields. Angle conversion multiplies by the single-precision value of pi before dividing by 180.
+
+`StartCameraPivotSnap` treats a negative limit as a request to clear that limit. Zero passes through unchanged. `StartCameraSplinePass` stops the spline when its handle is empty.
+
+Both reset commands clear the camera attributes and reset the default pass. `CameraReset` also looks up the subject of the pass and calls its reset routine if present. `CameraResetSD` consumes a handle and skips that lookup.
+
 ## Where do brush effects appear?
 
 [Cursor update](../Code/Game/SceneApp/Brush.cpp) at `0xAA6A8` returns early without a context. An active brush supplies its origin to the cursor. The inactive path uses the default update. Both pass the configured range.
