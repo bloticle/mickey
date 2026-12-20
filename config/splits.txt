@@ -87,3 +87,36 @@ Code/Engine/Components/InterfaceHooks.cpp:
 
 Code/Engine/Components/InterfaceID.cpp:
     .text start:0x8043C3B8 end:0x8043C3D4
+
+Code/ThirdParty/zlib/adler32.c:
+    .text start:0x80135580 end:0x801359A0
+
+Code/ThirdParty/zlib/crc32.c:
+    .text start:0x801359A0 end:0x801361AC
+    .rodata start:0x80656500 end:0x80658500
+
+Code/ThirdParty/zlib/inffast.c:
+    .text start:0x80138970 end:0x80138E9C
+    .rodata start:0x80658580 end:0x806585D0
+
+Code/ThirdParty/zlib/inflate.c:
+    .text start:0x80138E9C end:0x8013ABAC
+    .rodata start:0x806585D0 end:0x80659050
+    .data start:0x806A9120 end:0x806A919C
+
+Code/ThirdParty/zlib/inftrees.c:
+    .text start:0x8013ABAC end:0x8013B2FC
+    .rodata start:0x80659050 end:0x80659180
+
+Code/ThirdParty/zlib/zutil.c:
+    .text start:0x8013D624 end:0x8013D65C
+    .rodata start:0x80659BB8 end:0x80659C60
+
+Code/ThirdParty/zlib/deflate.c:
+    .text start:0x801361AC end:0x80138970
+    .rodata start:0x80658500 end:0x80658580
+
+Code/ThirdParty/zlib/trees.c:
+    .text start:0x8013B2FC end:0x8013D624
+    .rodata start:0x80659180 end:0x80659BB8
+    .data start:0x806A91A0 end:0x806A91E0

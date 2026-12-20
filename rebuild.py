@@ -37,6 +37,22 @@ def link(split):
                              '-DmemoryManager=lbl_80768140','-DuseFallback=lbl_80768148',
                              '-DAllocateFallback=fn_805032D0','-DIsFallback=fn_80503504',
                              '-DFreeFallback=fn_805034C8')
+            elif name.startswith('Code/ThirdParty/zlib/'):
+                compile_unit(name,out,'-i','Code/ThirdParty/zlib','-Cpp_exceptions','on','-use_lmw_stmw','on','-inline','noauto',
+                             '-str','pool,readonly','-enum','int','-sdata','0','-sdata2','0',
+                             '-Dmalloc=fn_8000B650','-Dfree=fn_8000B8B4',
+                             '-Dz_errmsg=lbl_80659BB8',
+                             '-Dadler32=fn_80135580','-Dcrc32=fn_801359A0',
+                             '-DdeflateInit_=fn_801361AC','-DdeflateInit2_=fn_801361C8',
+                             '-DdeflateReset=fn_8013649C','-Ddeflate=fn_80136688',
+                             '-DdeflateEnd=fn_8013726C',
+                             '-Dinflate_fast=fn_80138970','-DinflateReset=fn_80138E9C',
+                             '-DinflateReset2=fn_80138F28','-DinflateInit2_=fn_8013900C',
+                             '-DinflateInit_=fn_8013913C','-Dinflate=fn_801392F4',
+                             '-DinflateEnd=fn_8013AB24','-Dinflate_table=fn_8013ABAC',
+                             '-D_tr_init=fn_8013B300','-D_tr_stored_block=fn_8013C79C',
+                             '-D_tr_align=fn_8013C830','-D_tr_flush_block=fn_8013CAD8',
+                             '-Dzcalloc=fn_8013D624','-Dzcfree=fn_8013D62C')
             elif name.startswith('math_'):
                 compile_unit('src/math_group.cpp',out,'-DMATH_UNIT=0x'+Path(name).stem[5:])
             else:
