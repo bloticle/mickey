@@ -24,7 +24,7 @@ void SetStompHeightJumpMultiplier(MotionProperties* self, float multiplier) {
 #endif
 
 #if defined(RANGE_MotionScripts) || defined(RANGE_MotionRegistration)
-#include "../Scripting/ScriptRegistry.h"
+#include "../Scripting/ScriptArgs.h"
 extern "C" {
 int ScriptReturnToLastSolidGround(ScriptState*);
 int Script_SetStompHeightJumpMultiplier(ScriptState*);
@@ -32,57 +32,10 @@ int MMC_SetLedgeGrabEnabled(ScriptState*);
 int MMC_SetWallPushingEnabled(ScriptState*);
 
 #ifdef RANGE_MotionScripts
-struct ScriptArgs { ScriptState* state; };
-struct Message {
-    char unknown[0x22];
-    bool full;
-    char padding;
-    char text[1024];
-};
-struct World;
-extern World* world;
 extern int returnCount, stompCount, ledgeCount, wallCount;
-int Count(ScriptArgs*);
-void InitMessage(Message*, char*, unsigned, const char*);
-void AppendString(Message*, const char*);
-void AppendInt(Message*, int);
-const char* GetMessage(Message*);
-void ScriptError(ScriptArgs*, const char*);
-void ReleaseMessage(Message*, int);
-void PopHandle(ScriptArgs*, Handle&);
-void PopBool(ScriptArgs*, bool&);
-void PopFloat(ScriptArgs*, float&);
-void ReleaseArgs(ScriptArgs*, int);
-EntityView* Resolve(World*, const Handle&);
 MotionProperties* FindMotion(EntityView*);
 void ReturnToLastSolidGround(MotionProperties*);
 void SetStompHeightJumpMultiplier(MotionProperties*, float);
-
-inline Message& AddName(Message& message, const char* name) {
-    if (message.full)
-        return message;
-    AppendString(&message, name);
-    return message;
-}
-
-inline Message& AddNumber(Message& message, const int& value) {
-    if (message.full)
-        return message;
-    AppendInt(&message, value);
-    return message;
-}
-
-inline void CheckCount(ScriptArgs& args, int count, const char* name, const int& expected) {
-    if (Count(&args) != count) {
-        Message message;
-        InitMessage(&message, message.text, sizeof(message.text), scriptNames + 0x1F9);
-        Message& named = AddName(message, name);
-        Message& actual = AddNumber(named, Count(&args));
-        Message& complete = AddNumber(actual, expected);
-        ScriptError(&args, GetMessage(&complete));
-        ReleaseMessage(&message, 0);
-    }
-}
 
 inline EntityView* PopEntity(ScriptArgs& args, Handle& handle) {
     PopHandle(&args, handle);

@@ -77,6 +77,15 @@ The [projectile event routine](../Code/Engine/Components/ProjectileEvent.cpp) cr
 
 The [command index](ScriptCommands.md) lists 480 names from the recovered registration routines. Each row gives the callback and registration call offsets in the game REL. Linked callbacks have recovered source.
 
+## How do player scripts choose their target?
+
+[The player controller](../Code/Engine/Components/MickeyPlayerControllerComponent.cpp) handles 13 commands in the block starting at REL .text+0x90CB8. The command names can be misleading.
+
+- `PlayerHasPaintThinnerAbilities` and `PlayerHasSketchAbilities` are setters. They pass the inverse of the supplied boolean to the disable functions and return no values. The `SD` variants consume an extra entity argument but still use the player handle at world offset 0x68.
+- `GetAutoTarget_Player` takes no arguments. It returns integer zero when the player entity or controller is missing. With a controller, it pushes a handle, including an empty handle if the target pointer at 0xE8 is null.
+- `GetSketchCount` uses the supplied entity. The entity, player controller and inventory must all exist before the inventory lookup runs. Any failed check returns a count of zero.
+- `SetStayInCombatIdle` writes a byte at controller offset 0xD0. The setter sits immediately before the script handlers at 0x90CB0.
+
 ## How do scripts control Mickey’s movement?
 
 [The motion controller](../Code/Engine/Components/MickeyPlayerMotionControllerComponent.cpp) registers four functions at .text+0x9C8A4. The handlers check the argument count, pop the last argument first and resolve an entity handle before looking up its motion controller.

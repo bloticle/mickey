@@ -1,0 +1,53 @@
+#pragma once
+#include "../Scripting/ScriptRegistry.h"
+
+struct Handle;
+struct EntityView;
+extern "C" {
+struct ScriptArgs { ScriptState* state; };
+struct Message {
+    char unknown[0x22];
+    bool full;
+    char padding;
+    char text[1024];
+};
+struct World;
+extern World* world;
+int Count(ScriptArgs*);
+void InitMessage(Message*, char*, unsigned, const char*);
+void AppendString(Message*, const char*);
+void AppendInt(Message*, int);
+const char* GetMessage(Message*);
+void ScriptError(ScriptArgs*, const char*);
+void ReleaseMessage(Message*, int);
+void PopHandle(ScriptArgs*, Handle&);
+void PopBool(ScriptArgs*, bool&);
+void PopFloat(ScriptArgs*, float&);
+void ReleaseArgs(ScriptArgs*, int);
+EntityView* Resolve(World*, const Handle&);
+inline Message& AddName(Message& message, const char* name) {
+    if (message.full)
+        return message;
+    AppendString(&message, name);
+    return message;
+}
+
+inline Message& AddNumber(Message& message, const int& value) {
+    if (message.full)
+        return message;
+    AppendInt(&message, value);
+    return message;
+}
+
+inline void CheckCount(ScriptArgs& args, int count, const char* name, const int& expected) {
+    if (Count(&args) != count) {
+        Message message;
+        InitMessage(&message, message.text, sizeof(message.text), scriptNames + 0x1F9);
+        Message& named = AddName(message, name);
+        Message& actual = AddNumber(named, Count(&args));
+        Message& complete = AddNumber(actual, expected);
+        ScriptError(&args, GetMessage(&complete));
+        ReleaseMessage(&message, 0);
+    }
+}
+}

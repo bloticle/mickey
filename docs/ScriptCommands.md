@@ -16,7 +16,7 @@ Offsets are hexadecimal and relative to the indicated REL section. Regenerate wi
 | `ActivateBloom` | 3AFD78 | 3B0CD0 | 25069 |
 | `ActivateFog` | 3AFC80 | 3B0C80 | 2505D |
 | `ActivateForces` | 37137C | 37195C | 23796 |
-| `ActivatePaintBrush` | 90CB8 | 91F14 | 7F56 |
+| `ActivatePaintBrush` | [90CB8](../Code/Engine/Components/MickeyPlayerControllerComponent.cpp) | 91F14 | 7F56 |
 | `ActivateTVSketch` | 3BB70 | 3BFEC | 44BA |
 | `ActivateWatchSketch` | 3B0CC | 3BEAC | 446C |
 | `AddAffectedEntity` | 3715EC | 3719FC | 237B6 |
@@ -108,8 +108,8 @@ Offsets are hexadecimal and relative to the indicated REL section. Regenerate wi
 | `DialogBoxAdvancedNoPause` | 26E684 | 270034 | 18D08 |
 | `DialogBoxNoPause` | 26DEFC | 26FEF4 | 18CC0 |
 | `Disable` | 263A0C | 267B28 | 18271 |
-| `DisableAbilities_Player` | 91324 | 92054 | 7FA9 |
-| `DisableAbility_Player` | 90FC4 | 91FB4 | 7F7E |
+| `DisableAbilities_Player` | [91324](../Code/Engine/Components/MickeyPlayerControllerComponent.cpp) | 92054 | 7FA9 |
+| `DisableAbility_Player` | [90FC4](../Code/Engine/Components/MickeyPlayerControllerComponent.cpp) | 91FB4 | 7F7E |
 | `DisableComponent` | 312EA0 | 313054 | 2052C |
 | `DisableGuardianSystem` | 15D48 | 16194 | 1D9B |
 | `DisableMotion` | 263C10 | 267BC8 | 18286 |
@@ -119,8 +119,8 @@ Offsets are hexadecimal and relative to the indicated REL section. Regenerate wi
 | `DisplayLevelScore` | 1CD9C | 1D6BC | 2390 |
 | `DriveMotionWithPhysics` | 30AE90 | 30BB60 | 200E6 |
 | `Enable` | 263908 | 267AD8 | 1826A |
-| `EnableAbilities_Player` | 91444 | 920A4 | 7FC1 |
-| `EnableAbility_Player` | 9116C | 92004 | 7F94 |
+| `EnableAbilities_Player` | [91444](../Code/Engine/Components/MickeyPlayerControllerComponent.cpp) | 920A4 | 7FC1 |
+| `EnableAbility_Player` | [9116C](../Code/Engine/Components/MickeyPlayerControllerComponent.cpp) | 92004 | 7F94 |
 | `EnableComponent` | 312D4C | 3130A4 | 2051C |
 | `EnableGuardianSystem` | 15CDC | 16144 | 1D86 |
 | `EnableMotion` | 263B10 | 267B78 | 18279 |
@@ -157,7 +157,7 @@ Offsets are hexadecimal and relative to the indicated REL section. Regenerate wi
 | `ForEachEntityInPrefab` | 26D95C | 270124 | 18D41 |
 | `FreezeCamera` | 11604 | 12840 | 1BC6 |
 | `GetActiveWeapon` | 2FAF6C | 2FB700 | 1F581 |
-| `GetAutoTarget_Player` | 90E28 | 91F64 | 7F69 |
+| `GetAutoTarget_Player` | [90E28](../Code/Engine/Components/MickeyPlayerControllerComponent.cpp) | 91F64 | 7F69 |
 | `GetCamera` | 269FFC | 26F314 | 18B38 |
 | `GetCameraPosition` | 114EC | 127F0 | 1BB4 |
 | `GetChildEntityByIndex` | 311BB0 | 311E00 | 20506 |
@@ -209,7 +209,7 @@ Offsets are hexadecimal and relative to the indicated REL section. Regenerate wi
 | `GetRelativePrefabEntity` | 34DAB8 | 34EA14 | 21F5B |
 | `GetScrapperPercent` | 15AB4 | 16054 | 1D08 |
 | `GetShotsLeft` | 3DB5C0 | 3DBF78 | 26AF1 |
-| `GetSketchCount` | 91A1C | 92284 | 7F06 |
+| `GetSketchCount` | [91A1C](../Code/Engine/Components/MickeyPlayerControllerComponent.cpp) | 92284 | 7F06 |
 | `GetTicketCount` | 26B61C | 26EF54 | 18AAE |
 | `GetTurnAroundTime` | 3DB458 | 3DBF28 | 26ADF |
 | `GetUp` | 26BB5C | 26F7C4 | 18C18 |
@@ -265,12 +265,12 @@ Offsets are hexadecimal and relative to the indicated REL section. Regenerate wi
 | `PauseWatchSketch` | 3B7E4 | 3BF4C | 4496 |
 | `PickCaseRandom` | 35BED8 | 35C230 | 22757 |
 | `PickCaseRandomShuffle` | 35C02C | 35C280 | 22766 |
-| `PlayerHasPaintThinnerAbilities` | 91564 | 920F4 | 7FD8 |
-| `PlayerHasPaintThinnerAbilitiesSD` | 9168C | 92144 | 7FF7 |
-| `PlayerHasSketchAbilities` | 917C0 | 92194 | 8018 |
-| `PlayerHasSketchAbilitiesSD` | 918E8 | 921E4 | 8031 |
+| `PlayerHasPaintThinnerAbilities` | [91564](../Code/Engine/Components/MickeyPlayerControllerComponent.cpp) | 920F4 | 7FD8 |
+| `PlayerHasPaintThinnerAbilitiesSD` | [9168C](../Code/Engine/Components/MickeyPlayerControllerComponent.cpp) | 92144 | 7FF7 |
+| `PlayerHasSketchAbilities` | [917C0](../Code/Engine/Components/MickeyPlayerControllerComponent.cpp) | 92194 | 8018 |
+| `PlayerHasSketchAbilitiesSD` | [918E8](../Code/Engine/Components/MickeyPlayerControllerComponent.cpp) | 921E4 | 8031 |
 | `PlayerHasUnlockedExtra` | 113210 | 113504 | EF25 |
-| `PlayerSetDripsVisible` | 91D8C | 922D4 | 7F40 |
+| `PlayerSetDripsVisible` | [91D8C](../Code/Engine/Components/MickeyPlayerControllerComponent.cpp) | 922D4 | 7F40 |
 | `PlayMovieInternal` | 1F8B00 | 1F9880 | 14BA3 |
 | `PotentiallyUnhideGuardian` | 15ED0 | 16234 | 1D5A |
 | `Print` | 277C48 | 26FDB4 | 18C9F |
@@ -397,7 +397,7 @@ Offsets are hexadecimal and relative to the indicated REL section. Regenerate wi
 | `SetSpawnDelay` | 264928 | 2680C8 | 18311 |
 | `SetSpeed` | 264358 | 267EE8 | 182BD |
 | `SetSplineFollowerInitialSpeed` | 26445C | 267F38 | 182C6 |
-| `SetStayInCombatIdle` | 91C14 | 92234 | 804C |
+| `SetStayInCombatIdle` | [91C14](../Code/Engine/Components/MickeyPlayerControllerComponent.cpp) | 92234 | 804C |
 | `SetStompHeightJumpMultiplier` | [9C49C](../Code/Engine/Components/MickeyPlayerMotionControllerComponent.cpp) | 9C954 | 860F |
 | `SetTarget` | 2647E8 | 268028 | 18307 |
 | `SetThinnerMax` | 345BE0 | 3461F0 | 2196D |
