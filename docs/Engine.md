@@ -25,6 +25,7 @@ python -m tools.engine_index --query "SELECT method,signature FROM wiiu_method W
 | component, dispatch | [Component evidence](ComponentLookup.md) and function pointers from the associated tables through offset 0x30C. These are observed byte offsets from the primary table address. Secondary headers occupy space within this range. |
 | metadata, component_methods | The three metadata methods for each dispatch table, with source paths. Storage offsets are relative to .bss. A count with a base method is the increment added to the base count. |
 | property_method, reader, writer, property_override | Base methods for property queries, typed reads and typed writes. The component_methods view only attaches these names when the target also matches the indexed slot. |
+| property_storage | Constructors, destructors and observed base constructor calls for unregistered value tables. |
 | value_descriptor, value_method, descriptor_method | Property registrations and dispatch targets for each value and descriptor. Method offsets are relative to their respective tables. |
 | prototype_file, wiiu_method | Local prototype filename occurrences and a subset of directly encoded Wii U member symbols. The filenames seen so far are basenames. Directory placement, inheritance, slot order and identical implementations require independent EM1 evidence. |
 
@@ -150,6 +151,19 @@ JOIN descriptor_method m USING (descriptor_table)
 JOIN symbol s ON s.address = m.address AND s.kind = 'function'
 WHERE v.component = 'PlayerPickupComponent' AND v.property_name = 'ShouldBob'
 ORDER BY m.offset
+```
+
+### Value construction and cleanup
+
+[PropertyStorage.cpp](../Code/Engine/Components/PropertyStorage.cpp) initializes twelve scalar types and releases name and array storage. A name retains its initial reference before releasing the temporary. Ordinary arrays clear the live count, free the buffer if present and reset capacity. Name arrays delegate element cleanup to a separate helper.
+
+The 30 storage tables contain a zero at slot 0x44. They cover 20 value families before a concrete property supplies a registered descriptor. Ten scalar families have a second table installed after a direct call to the first constructor. For example, the float constructor at REL .text+0x125364 calls 0x13AF78, replacing the table at .data+0xD6D0 with 0xD450. The Base and Derived labels describe the observed construction order. Original class names remain unknown.
+
+```sql
+SELECT specialization, printf('%X', constructor) AS constructor_text,
+       printf('%X', base_constructor) AS base_text
+FROM property_storage WHERE base_constructor IS NOT NULL
+ORDER BY constructor
 ```
 
 [PropertyDefaults.cpp](../Code/Engine/Components/PropertyDefaults.cpp) pairs factory initialization with the default reported to callers. [DescriptorMethods.cpp](../Code/Engine/Components/DescriptorMethods.cpp) handles property access and copying, including the owner adjustment used for secondary interfaces. [DeathRewardPalettes.cpp](../Code/Engine/Components/DeathRewardPalettes.cpp) preserves separate writable names for the factory and default accessor. The two copies of each name have distinct addresses. The neighboring component name shares the aligned section.

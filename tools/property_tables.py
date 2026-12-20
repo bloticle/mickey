@@ -28,12 +28,17 @@ def prepare():
             if (role, key) in seen:
                 raise ValueError(f'Duplicate {role} table for {key}')
             seen.add((role, key))
-            value, descriptor, *addresses = config['properties'][key]
-            objects[key + '_ValueTable'] = value
-            objects[key + '_DescriptorTable'] = descriptor
-            methods[key + '_RegisteredDescriptor'] = getters[key]
-            for name, addr in zip(PROPERTY_METHODS, addresses, strict=True):
-                methods[key + '_' + name] = f'fn_1_{addr:X}'
+            if role == 'STORAGE':
+                value, destroy = config['storage'][key]
+                objects[key + '_ValueTable'] = value
+                methods[key + '_DestroyValue'] = f'fn_1_{destroy:X}'
+            else:
+                value, descriptor, *addresses = config['properties'][key]
+                objects[key + '_ValueTable'] = value
+                objects[key + '_DescriptorTable'] = descriptor
+                methods[key + '_RegisteredDescriptor'] = getters[key]
+                for name, addr in zip(PROPERTY_METHODS, addresses, strict=True):
+                    methods[key + '_' + name] = f'fn_1_{addr:X}'
             for name, addr in zip(FAMILY_METHODS, config['families'][family], strict=True):
                 methods[family + '_' + name] = f'fn_1_{addr:X}'
             if role == 'DESCRIPTOR':
@@ -51,6 +56,8 @@ def prepare():
         path = folder / (unit + '.cpp')
         path.write_text('\n'.join(lines) + '\n')
         units[unit] = str(path)
-    if seen != {(role, key) for key in getters for role in ('VALUE', 'DESCRIPTOR')}:
-        raise ValueError('Every property getter must have one descriptor and one value table')
+    expected = {(role, key) for key in getters for role in ('VALUE', 'DESCRIPTOR')}
+    expected.update(('STORAGE', key) for key in config['storage'])
+    if seen != expected:
+        raise ValueError('Missing or unexpected property dispatch table')
     return units

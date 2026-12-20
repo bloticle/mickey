@@ -429,5 +429,22 @@
     "Default_ShadowComponent_ShadowRotate",
     "Default_ShooterComponent_Replace_With_Index",
     "Default_WeaponComponent_WeaponShots"
+  ],
+  "Code/Engine/Components/PropertyStorage.cpp": [
+    "StoragePrimitives",
+    "StorageName",
+    "StorageEntity",
+    "StorageGeometry",
+    "StorageColor",
+    "StorageColorA",
+    "StorageDestroyFloatCollection",
+    "StorageDestroyBoolCollection",
+    "StorageDestroyIntCollection",
+    "StorageDestroyNameCollection",
+    "StorageDestroyNameScalar",
+    "StorageDestroyUShortCollection",
+    "StorageDestroyUnsignedCollection",
+    "StorageDestroyEntityCollection",
+    "StorageDestroyPoint3Collection"
   ]
 }

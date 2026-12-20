@@ -45,6 +45,8 @@ CREATE TABLE property_method(offset INTEGER PRIMARY KEY, method TEXT UNIQUE, add
 CREATE TABLE value_descriptor(getter INTEGER PRIMARY KEY, storage INTEGER UNIQUE,
                               value_table INTEGER UNIQUE, factory INTEGER, descriptor_table INTEGER,
                               component TEXT, property_name TEXT, registration INTEGER, literal INTEGER, specialization TEXT);
+CREATE TABLE property_storage(storage_table INTEGER PRIMARY KEY, specialization TEXT,
+                              constructor INTEGER UNIQUE, destructor INTEGER, base_constructor INTEGER);
 CREATE TABLE value_method(value_table INTEGER, offset INTEGER, method TEXT,
                           address INTEGER, PRIMARY KEY(value_table, offset));
 CREATE TABLE descriptor_method(descriptor_table INTEGER, offset INTEGER, method TEXT,
@@ -369,6 +371,45 @@ def index_value_descriptors(db):
         raise ValueError(f'Check descriptor split boundaries: {missing[:5]}')
 
 
+def index_property_storage(db):
+    """Find the constructors that install the unregistered value tables."""
+    from tools.property_tables import SOURCE
+    module = reference()[0]
+    _, pointers = descriptor_data()
+    families = dict(db.execute("""SELECT DISTINCT m.address, v.specialization
+                                  FROM value_method m JOIN value_descriptor v USING (value_table)
+                                  WHERE m.method='PrimitiveType'"""))
+    storage = json.loads(Path('config/property_tables.json').read_text())['storage']
+    for key, (table, destroy) in storage.items():
+        family = families[pointers[table + 0x18][3]]
+        if key not in ('Base' + family, 'Derived' + family):
+            raise ValueError(f'Unexpected property family at .data+{table:X}')
+        if table + 0x44 in pointers or pointers[table + 8] != (module, 1, 1, destroy, 0):
+            raise ValueError(f'Check storage dispatch for {key}')
+        if not db.execute("""SELECT 1 FROM symbol WHERE binary='REL' AND section='.data'
+                             AND address=? AND size=80 AND source=?""", (table, SOURCE.as_posix())).fetchone():
+            raise ValueError(f'Check storage table ownership for {key}')
+        owners = db.execute("""SELECT s.address FROM relocation r JOIN symbol s
+                              ON r.site>=s.address AND r.site<s.address+s.size
+                              WHERE r.section='.text' AND r.module=? AND r.slot=7 AND r.kind=6
+                              AND r.target=? AND s.kind='function' AND s.source IS NOT NULL""",
+                            (module, table)).fetchall()
+        if len(owners) != 1:
+            raise ValueError(f'Expected one constructor for {key}, found {owners}')
+        db.execute('INSERT INTO property_storage VALUES (?,?,?,?,NULL)',
+                   (table, family, owners[0][0], destroy))
+    for key, (table, _) in storage.items():
+        if key.startswith('Derived'):
+            base = storage['Base' + key[len('Derived'):]][0]
+            row = db.execute("""SELECT b.constructor FROM property_storage d
+                                JOIN call c ON c.caller=d.constructor
+                                JOIN property_storage b ON b.constructor=c.target
+                                WHERE d.storage_table=? AND b.storage_table=?""", (table, base)).fetchone()
+            if not row:
+                raise ValueError(f'Missing base constructor call for {key}')
+            db.execute('UPDATE property_storage SET base_constructor=? WHERE storage_table=?', (row[0], table))
+
+
 def index_property_methods(db):
     from tools.gameplay_bindings import gameplay_bindings
     header = Path('Code/Engine/Components/ComponentProperties.h').read_text()
@@ -483,6 +524,7 @@ def build(with_references):
     index_writers(db)
     index_property_methods(db)
     index_value_descriptors(db)
+    index_property_storage(db)
     index_property_overrides(db)
     if with_references:
         sources, instances = reference_names()
@@ -499,7 +541,7 @@ def build(with_references):
     if invalid:
         raise ValueError(f'Unrecognized dispatch targets {invalid}')
     db.commit()
-    for table in ('symbol', 'call', 'relocation', 'component', 'dispatch', 'metadata', 'reader', 'writer', 'property_method', 'value_descriptor', 'value_method', 'descriptor_method', 'property_override', 'prototype_file', 'wiiu_method', 'conflicts'):
+    for table in ('symbol', 'call', 'relocation', 'component', 'dispatch', 'metadata', 'reader', 'writer', 'property_method', 'value_descriptor', 'property_storage', 'value_method', 'descriptor_method', 'property_override', 'prototype_file', 'wiiu_method', 'conflicts'):
         print(table, db.execute(f'SELECT count(*) FROM {table}').fetchone()[0])
     with sqlite3.connect(DATABASE) as output:
         db.backup(output)

@@ -10366,3 +10366,78 @@ Code/Engine/Components/UnsignedScalarCallbacks.cpp:
 
 Code/Engine/Components/NameCollectionElement.cpp:
     .text start:0x0013B8B4 end:0x0013B8FC
+
+Code/Engine/Components/StoragePrimitives.cpp:
+    .text start:0x0013AF78 end:0x0013AFC4
+
+Code/Engine/Components/StorageName.cpp:
+    .text start:0x0013B298 end:0x0013B2F0
+
+Code/Engine/Components/StorageEntity.cpp:
+    .text start:0x0013B89C end:0x0013B8B4
+
+Code/Engine/Components/StorageGeometry.cpp:
+    .text start:0x002C7A28 end:0x002C7B0C
+
+Code/Engine/Components/StorageColor.cpp:
+    .text start:0x003A6C34 end:0x003A6C64
+
+Code/Engine/Components/StorageColorA.cpp:
+    .text start:0x003ECA88 end:0x003ECAC0
+
+Code/Engine/Components/StorageDestroyFloatCollection.cpp:
+    .text start:0x0012A7D8 end:0x0012A864
+
+Code/Engine/Components/StorageDestroyBoolCollection.cpp:
+    .text start:0x0012E7D8 end:0x0012E864
+
+Code/Engine/Components/StorageDestroyIntCollection.cpp:
+    .text start:0x00129D14 end:0x00129DA0
+
+Code/Engine/Components/StorageDestroyNameCollection.cpp:
+    .text start:0x0012A720 end:0x0012A780
+
+Code/Engine/Components/StorageDestroyNameScalar.cpp:
+    .text start:0x00129E64 end:0x00129EC4
+
+Code/Engine/Components/StorageDestroyUShortCollection.cpp:
+    .text start:0x00335A48 end:0x00335AD4
+
+Code/Engine/Components/StorageDestroyUnsignedCollection.cpp:
+    .text start:0x00335644 end:0x003356D0
+
+Code/Engine/Components/StorageDestroyEntityCollection.cpp:
+    .text start:0x00334EB8 end:0x00334F44
+
+Code/Engine/Components/StorageDestroyPoint3Collection.cpp:
+    .text start:0x00334988 end:0x00334A14
+
+Code/Engine/Components/PropertyTables_D3B0.cpp:
+    .data start:0x0000D3B0 end:0x0000D770
+
+Code/Engine/Components/PropertyTables_16FD8.cpp:
+    .data start:0x00016FD8 end:0x00017078
+
+Code/Engine/Components/PropertyTables_17198.cpp:
+    .data start:0x00017198 end:0x000172D8
+
+Code/Engine/Components/PropertyTables_17308.cpp:
+    .data start:0x00017308 end:0x00017358
+
+Code/Engine/Components/PropertyTables_17588.cpp:
+    .data start:0x00017588 end:0x000175D8
+
+Code/Engine/Components/PropertyTables_175E8.cpp:
+    .data start:0x000175E8 end:0x000176D8
+
+Code/Engine/Components/PropertyTables_17728.cpp:
+    .data start:0x00017728 end:0x00017778
+
+Code/Engine/Components/PropertyTables_23D38.cpp:
+    .data start:0x00023D38 end:0x00023E78
+
+Code/Engine/Components/PropertyTables_33808.cpp:
+    .data start:0x00033808 end:0x00033858
+
+Code/Engine/Components/PropertyTables_40038.cpp:
+    .data start:0x00040038 end:0x00040088

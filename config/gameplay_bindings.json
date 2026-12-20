@@ -1837,5 +1837,97 @@
     "NameAt": "fn_1_69668",
     "MutableItems": "fn_1_12442C",
     "SetName": "fn_1_13B8FC"
+  },
+  "StoragePrimitives": {
+    "InitFloat": "fn_1_13AF78",
+    "InitBool": "fn_1_13AF94",
+    "InitInt": "fn_1_13AFAC",
+    "floatTable": "lbl_1_data_D6D0",
+    "boolTable": "lbl_1_data_D680",
+    "intTable": "lbl_1_data_D5E0",
+    "zero": "lbl_1_rodata_8"
+  },
+  "StorageName": {
+    "InitName": "fn_1_13B298",
+    "nameTable": "lbl_1_data_D630",
+    "DefaultName": "fn_1_124DA4",
+    "RetainName": "fn_1_1128",
+    "ReleaseName": "fn_1_ABC"
+  },
+  "StorageEntity": {
+    "InitEntity": "fn_1_13B89C",
+    "entityTable": "lbl_1_data_D720"
+  },
+  "StorageGeometry": {
+    "InitUnsigned": "fn_1_2C7A28",
+    "InitPair": "fn_1_2C7A40",
+    "InitTriple": "fn_1_2C7A68",
+    "InitMatrix": "fn_1_2C7A98",
+    "InitObject": "fn_1_2C7AF4",
+    "unsignedTable": "lbl_1_data_17728",
+    "pairTable": "lbl_1_data_17588",
+    "tripleTable": "lbl_1_data_17688",
+    "matrixTable": "lbl_1_data_17638",
+    "objectTable": "lbl_1_data_175E8",
+    "defaultPair": "lbl_80767128",
+    "defaultTriple": "lbl_80767140",
+    "defaultMatrix": "lbl_80767B64"
+  },
+  "StorageColor": {
+    "InitColor": "fn_1_3A6C34",
+    "SCALAR_TYPE": "PropertyTriple",
+    "colorTable": "lbl_1_data_33808",
+    "defaultColor": "lbl_80719390"
+  },
+  "StorageColorA": {
+    "InitColor": "fn_1_3ECA88",
+    "SCALAR_TYPE": "PropertyQuad",
+    "colorTable": "lbl_1_data_40038",
+    "defaultColor": "lbl_807193A8"
+  },
+  "StorageDestroyFloatCollection": {
+    "SCALAR_TYPE": "float",
+    "DestroyStorage": "fn_1_12A7D8",
+    "FreeItems": "fn_1_11FAA4"
+  },
+  "StorageDestroyBoolCollection": {
+    "SCALAR_TYPE": "PropertyByte",
+    "DestroyStorage": "fn_1_12E7D8",
+    "FreeItems": "fn_1_136F40"
+  },
+  "StorageDestroyIntCollection": {
+    "SCALAR_TYPE": "int",
+    "DestroyStorage": "fn_1_129D14",
+    "FreeItems": "fn_1_11F9CC"
+  },
+  "StorageDestroyNameCollection": {
+    "SCALAR_TYPE": "Name",
+    "DestroyStorage": "fn_1_12A720",
+    "DestroyNames": "fn_1_3B5C"
+  },
+  "StorageDestroyNameScalar": {
+    "SCALAR_TYPE": "Name",
+    "DestroyStorage": "fn_1_129E64",
+    "ReleaseName": "fn_1_ABC"
+  },
+  "StorageDestroyUShortCollection": {
+    "SCALAR_TYPE": "PropertyUShort",
+    "DestroyStorage": "fn_1_335A48",
+    "FreeItems": "fn_1_2A1324"
+  },
+  "StorageDestroyUnsignedCollection": {
+    "SCALAR_TYPE": "unsigned",
+    "DestroyStorage": "fn_1_335644",
+    "FreeItems": "fn_1_11FA38"
+  },
+  "StorageDestroyEntityCollection": {
+    "SCALAR_TYPE": "JPSGeneralEntity*",
+    "DestroyStorage": "fn_1_334EB8",
+    "FreeItems": "fn_1_2A15AC"
+  },
+  "StorageDestroyPoint3Collection": {
+    "SCALAR_TYPE": "PropertyTriple",
+    "DestroyStorage": "fn_1_334988",
+    "FreeItems": "fn_1_2A1434"
   }
 }

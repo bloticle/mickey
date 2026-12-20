@@ -28,14 +28,17 @@ struct ValueDispatch {
         key##_Access, type##_DescriptorType, type##_DescriptorArray, key##_ReadDefault \
     };
 
-#define VALUE_TABLE(key, type, writer) \
+#define VALUE_DISPATCH(key, type, writer, getter) \
     ValueDispatch key##_ValueTable = { \
         0, 0, key##_DestroyValue, type##_IsArray, type##_Size, type##_Resize, \
         type##_PrimitiveType, type##_SemanticType, type##_Name, type##_DisplayName, \
         type##_Description, type##_ExternalAsset, type##_Clone, type##_GetDescriptor, \
-        type##_InitScalar, type##_InitElement, writer, key##_RegisteredDescriptor, \
+        type##_InitScalar, type##_InitElement, writer, getter, \
         type##_Read, type##_Write \
     };
+
+#define VALUE_TABLE(key, type, writer) VALUE_DISPATCH(key, type, writer, key##_RegisteredDescriptor)
+#define STORAGE_TABLE(key, type, writer) VALUE_DISPATCH(key, type, writer, 0)
 
 // The build supplies symbol aliases for the selected range. These rows retain
 // the original link order, including descriptors separated from their values.
@@ -2264,5 +2267,67 @@ VALUE_TABLE(R3MTEffectsComponent_R3MTLightDirection, Point3Scalar, Point3Scalar_
 VALUE_TABLE(R3MTEffectsComponent_R3MTProjectionDirection, Point3Scalar, Point3Scalar_WriteElement)
 VALUE_TABLE(Unknown_Lifetime_After_Bounce_3ECAF8, FloatScalar, FloatScalar_WriteElement)
 VALUE_TABLE(Unknown_Restitution_3ECAEC, FloatScalar, FloatScalar_WriteElement)
+#endif
+
+// Storage tables have no registered descriptor until the factory installs one.
+
+#ifdef PropertyTables_D3B0
+STORAGE_TABLE(DerivedBoolScalar, BoolScalar, BoolScalar_WriteElement)
+STORAGE_TABLE(DerivedIntScalar, IntScalar, IntScalar_WriteElement)
+STORAGE_TABLE(DerivedFloatScalar, FloatScalar, FloatScalar_WriteElement)
+STORAGE_TABLE(BaseFloatCollection, FloatCollection, FloatCollection_WriteElement)
+STORAGE_TABLE(BaseBoolCollection, BoolCollection, BoolCollection_WriteElement)
+STORAGE_TABLE(BaseIntCollection, IntCollection, IntCollection_WriteElement)
+STORAGE_TABLE(BaseNameCollection, NameCollection, NameCollection_WriteElement)
+STORAGE_TABLE(BaseIntScalar, IntScalar, IntScalar_WriteElement)
+STORAGE_TABLE(BaseNameScalar, NameScalar, NameScalar_WriteElement)
+STORAGE_TABLE(BaseBoolScalar, BoolScalar, BoolScalar_WriteElement)
+STORAGE_TABLE(BaseFloatScalar, FloatScalar, FloatScalar_WriteElement)
+STORAGE_TABLE(BaseEntityScalar, EntityScalar, EntityScalar_WriteElement)
+#endif
+
+#ifdef PropertyTables_16FD8
+STORAGE_TABLE(DerivedPoint2Scalar, Point2Scalar, Point2Scalar_WriteElement)
+STORAGE_TABLE(DerivedUnsignedScalar, UnsignedScalar, UnsignedScalar_WriteElement)
+#endif
+
+#ifdef PropertyTables_17198
+STORAGE_TABLE(DerivedObjectScalar, ObjectScalar, ObjectScalar_WriteElement)
+STORAGE_TABLE(DerivedNameScalar, NameScalar, NameScalar_WriteElement)
+STORAGE_TABLE(DerivedMatrixScalar, MatrixScalar, MatrixScalar_WriteElement)
+STORAGE_TABLE(DerivedPoint3Scalar, Point3Scalar, Point3Scalar_WriteElement)
+#endif
+
+#ifdef PropertyTables_17308
+STORAGE_TABLE(DerivedEntityScalar, EntityScalar, EntityScalar_WriteElement)
+#endif
+
+#ifdef PropertyTables_17588
+STORAGE_TABLE(BasePoint2Scalar, Point2Scalar, Point2Scalar_WriteElement)
+#endif
+
+#ifdef PropertyTables_175E8
+STORAGE_TABLE(BaseObjectScalar, ObjectScalar, ObjectScalar_WriteElement)
+STORAGE_TABLE(BaseMatrixScalar, MatrixScalar, MatrixScalar_WriteElement)
+STORAGE_TABLE(BasePoint3Scalar, Point3Scalar, Point3Scalar_WriteElement)
+#endif
+
+#ifdef PropertyTables_17728
+STORAGE_TABLE(BaseUnsignedScalar, UnsignedScalar, UnsignedScalar_WriteElement)
+#endif
+
+#ifdef PropertyTables_23D38
+STORAGE_TABLE(BaseUShortCollection, UShortCollection, UShortCollection_WriteElement)
+STORAGE_TABLE(BaseUnsignedCollection, UnsignedCollection, UnsignedCollection_WriteElement)
+STORAGE_TABLE(BaseEntityCollection, EntityCollection, EntityCollection_WriteElement)
+STORAGE_TABLE(BasePoint3Collection, Point3Collection, Point3Collection_WriteElement)
+#endif
+
+#ifdef PropertyTables_33808
+STORAGE_TABLE(BaseColorScalar, ColorScalar, ColorScalar_WriteElement)
+#endif
+
+#ifdef PropertyTables_40038
+STORAGE_TABLE(BaseColorAScalar, ColorAScalar, ColorAScalar_WriteElement)
 #endif
 }
