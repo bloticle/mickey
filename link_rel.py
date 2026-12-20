@@ -1,5 +1,5 @@
 from tools.gameplay_bindings import gameplay_bindings
-from tools.source_groups import descriptor_flags, property_bindings, owners, source_for, property_readers, property_writers
+from tools.source_groups import lifecycle, lifecycle_flags, descriptor_flags, property_bindings, owners, source_for, property_readers, property_writers
 from rebuild import Path, json, sys, compile_unit, run, mw, manifest, sha
 def module(split):
     m=json.loads((split/'config.json').read_text())['modules'][0]
@@ -55,7 +55,10 @@ def module(split):
                 source='src/unidentified/RegisteredFactories.cpp'
                 aliases=['-D'+Path(u['name']).stem,'-sdata','0','-sdata2','0']
             key=Path(u['name']).stem
-            if key in string_flags:
+            if key in lifecycle:
+                source='src/'+source_for(u['name'])
+                aliases=lifecycle_flags(key)
+            elif key in string_flags:
                 aliases=string_flags[key]
             elif key.startswith('Members_'):
                 source='src/unidentified/destructors/MemberCleanup.cpp'

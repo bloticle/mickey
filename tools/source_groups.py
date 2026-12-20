@@ -23,8 +23,42 @@ for source, ranges in groups.items():
         owners[unit] = source
 
 
+lifecycle = json.loads(Path('config/object_lifecycle.json').read_text())
+
+
+def lifecycle_flags(unit):
+    row = lifecycle[unit]
+    method = unit.split('_')[0]
+    flags = ['-sdata', '0', '-sdata2', '0', f'-D{method}=' + row['symbol']]
+    if method == 'Construct':
+        return flags + ['-DInitializeBase=' + row['base'], '-DdispatchTable=' + row['table']]
+    if 'size' in row:
+        flags.append(f"-DOBJECT_SIZE={row['size']}")
+    if method == 'CreateInstance':
+        return flags + ['-DFACTORY', '-DConstruct=' + row['constructor']]
+    if row['release'] == 'callback':
+        flags += ['-DCALLBACK_RELEASE', '-DreleaseStorage=lbl_1_data_45F60']
+    elif row['release'] == 'scalar':
+        flags.append('-DreleaseStorage=fn_8000B8A4')
+    if 'base' in row:
+        flags.append('-DBASE_CLEANUP=' + row['base'])
+    if row.get('inline_base'):
+        flags.append('-DINLINE_BASE')
+    if 'member' in row:
+        flags += ['-DMEMBER_CLEANUP=' + row['member'], f"-DMEMBER_OFFSET={row['member_offset']}"]
+    if 'clear_slot' in row:
+        flags.append(f"-DCLEAR_SLOT={row['clear_slot']}")
+    if not row.get('schedule', True):
+        flags += ['-schedule', 'off']
+    return flags
+
+
 def source_for(name):
     key = Path(name).stem
+    if key in lifecycle:
+        if key.startswith('DestroyObject_'):
+            return 'unidentified/destructors/ObjectCleanup.cpp'
+        return 'unidentified/ObjectConstruction.cpp'
     if name.startswith('unidentified/Registered_'):
         return 'unidentified/RegisteredFactories.cpp'
     if name.startswith('unidentified/destructors/Members_'):

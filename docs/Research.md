@@ -104,3 +104,13 @@ The linker aligns each section to eight bytes. BehaviorStrings and GameStrings i
 [The build](../tools/string_pools.py) computes offsets from the arrays and prepares compilation copies under `build/pooled`. Script registration groups select their own pools. The shared [type initializer](../Code/Engine/RegisteredTypeName.cpp) uses the 77 [type names](../config/type_names.json) as lookup keys. This step reads no retail binaries.
 
 Run `python -m tools.string_pools` to compare the source strings to retail. After linking, `python -m tools.rel_batch --all` checks the complete compiled sections, including every terminator and padding byte. Run `python retail.py verify` to compare both linked files.
+
+## Object construction and cleanup
+
+The [lifecycle bindings](../config/object_lifecycle.json) describe 771 separate entry points. The address in each key is a REL text offset. These boundaries identify functions. Original file boundaries and class names remain unknown.
+
+[ObjectConstruction.cpp](../src/unidentified/ObjectConstruction.cpp) covers 70 allocation callbacks and 96 constructors. The callbacks pass a zero-initialized tag to NiNewObject and skip construction when allocation fails. The constructors call a base initializer before installing a dispatch table. Constructor and table references are bound independently for each entry point.
+
+[ObjectCleanup.cpp](../src/unidentified/destructors/ObjectCleanup.cpp) covers 605 deleting destructors. The release paths are a callback through REL data offset 0x45F60 for 307 functions, a direct call to DOL address 0x8000B8A4 for 159, and sized NiDeleteObject calls for 139. Only a positive deletion mode releases storage. The extra null check in some base calls is consistent with an inlined destructor. A subset clears the word at offset 0x100. Its role is unresolved.
+
+The [compiler flags](../tools/source_groups.py) select these cases. Disabling scheduling reproduces the later null comparison in 214 callback destructors. Run `python -m tools.rel_batch src/unidentified/ObjectConstruction.cpp src/unidentified/destructors/ObjectCleanup.cpp` after building to check each instruction and relocation.
