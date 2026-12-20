@@ -1,0 +1,1332 @@
+{
+  "IsArray_EntityScalar": {
+    "IsArrayValue": "fn_1_124CD4",
+    "IS_ARRAY": 0
+  },
+  "ReadDefault_EntityScalar": {
+    "ReadDefaultValue": "fn_1_124CDC",
+    "SCALAR_TYPE": "JPSGeneralEntity*"
+  },
+  "Primitive_EntityScalar": {
+    "PrimitiveName": "fn_1_124CE8",
+    "primitiveName": "lbl_807188AC"
+  },
+  "IsArray_FloatScalar": {
+    "IsArrayValue": "fn_1_124CF4",
+    "IS_ARRAY": 0
+  },
+  "ReadDefault_MickeyPlayerControllerComponent_Throw_Max_Speed": {
+    "ReadDefaultValue": "fn_1_124CFC",
+    "SCALAR_TYPE": "float",
+    "initialValue": "lbl_1_rodata_8"
+  },
+  "Primitive_FloatScalar": {
+    "PrimitiveName": "fn_1_124D0C",
+    "primitiveName": "lbl_807187CC"
+  },
+  "IsArray_BoolScalar": {
+    "IsArrayValue": "fn_1_124D18",
+    "IS_ARRAY": 0
+  },
+  "ReadDefault_BoolScalar": {
+    "ReadDefaultValue": "fn_1_124D20",
+    "SCALAR_TYPE": "PropertyByte"
+  },
+  "Primitive_BoolScalar": {
+    "PrimitiveName": "fn_1_124D2C",
+    "primitiveName": "lbl_807187DC"
+  },
+  "IsArray_NameScalar": {
+    "IsArrayValue": "fn_1_124D38",
+    "IS_ARRAY": 0
+  },
+  "ReadDefault_NameScalar": {
+    "ReadDefaultValue": "fn_1_124D40",
+    "SCALAR_TYPE": "Name",
+    "EmptyItem": "fn_1_124DA4",
+    "emptyName": "lbl_80696390",
+    "RetainName": "fn_1_1128",
+    "ReleaseName": "fn_1_ABC"
+  },
+  "Primitive_NameScalar": {
+    "PrimitiveName": "fn_1_124DB4",
+    "primitiveName": "lbl_8071882C"
+  },
+  "IsArray_IntScalar": {
+    "IsArrayValue": "fn_1_124DC0",
+    "IS_ARRAY": 0
+  },
+  "ReadDefault_IntScalar": {
+    "ReadDefaultValue": "fn_1_124DC8",
+    "SCALAR_TYPE": "int"
+  },
+  "Primitive_IntScalar": {
+    "PrimitiveName": "fn_1_124DD4",
+    "primitiveName": "lbl_807187EC"
+  },
+  "NameCollectionDefault": {
+    "SCALAR_TYPE": "Name",
+    "defaultItems": "lbl_1_bss_4E08",
+    "ReallocateItems": "fn_1_11E3E4",
+    "AllocateItems": "fn_1_11E4C0",
+    "FreeItems": "fn_1_11E4B8",
+    "SetExactCount": "fn_1_124518",
+    "CopyItem": "fn_1_1244C4",
+    "ReadArrayDefault": "fn_1_124DE8"
+  },
+  "Primitive_NameCollection": {
+    "PrimitiveName": "fn_1_124E7C",
+    "primitiveName": "lbl_8071882C"
+  },
+  "IntCollectionDefault": {
+    "SCALAR_TYPE": "int",
+    "defaultItems": "lbl_1_bss_4E00",
+    "ReallocateItems": "fn_1_11F998",
+    "AllocateItems": "fn_1_11F9D4",
+    "FreeItems": "fn_1_11F9CC",
+    "ReadArrayDefault": "fn_1_124E90"
+  },
+  "Primitive_IntCollection": {
+    "PrimitiveName": "fn_1_124FE0",
+    "primitiveName": "lbl_807187EC"
+  },
+  "BoolCollectionDefault": {
+    "SCALAR_TYPE": "PropertyByte",
+    "defaultItems": "lbl_1_bss_4DF8",
+    "ReallocateItems": "fn_1_136F0C",
+    "AllocateItems": "fn_1_136F48",
+    "FreeItems": "fn_1_136F40",
+    "ReadArrayDefault": "fn_1_124FF4"
+  },
+  "Primitive_BoolCollection": {
+    "PrimitiveName": "fn_1_125144",
+    "primitiveName": "lbl_807187DC"
+  },
+  "FloatCollectionDefault": {
+    "SCALAR_TYPE": "float",
+    "defaultItems": "lbl_1_bss_4DF0",
+    "ReallocateItems": "fn_1_11FA70",
+    "AllocateItems": "fn_1_11FAAC",
+    "FreeItems": "fn_1_11FAA4",
+    "ReadArrayDefault": "fn_1_125158"
+  },
+  "Primitive_FloatCollection": {
+    "PrimitiveName": "fn_1_1252A8",
+    "primitiveName": "lbl_807187CC"
+  },
+  "DescriptorCopy_IntScalar": {
+    "CopyProperty": "fn_1_1252B4",
+    "HasAccessor": "fn_1_12533C",
+    "ReadStorage": "fn_1_124244",
+    "WriteStorage": "fn_1_14260"
+  },
+  "IsArray_NameCollection": {
+    "IsArrayValue": "fn_1_125344",
+    "IS_ARRAY": 1
+  },
+  "IsArray_IntCollection": {
+    "IsArrayValue": "fn_1_12534C",
+    "IS_ARRAY": 1
+  },
+  "IsArray_BoolCollection": {
+    "IsArrayValue": "fn_1_125354",
+    "IS_ARRAY": 1
+  },
+  "IsArray_FloatCollection": {
+    "IsArrayValue": "fn_1_12535C",
+    "IS_ARRAY": 1
+  },
+  "Access_GuardianManagerComponent_NumIdleGuardians": {
+    "AccessValue": "fn_1_129DF8",
+    "ACCESS_OFFSET": 56
+  },
+  "Default_CameraOverrideComponent_SideScrollActive": {
+    "SCALAR_TYPE": "int",
+    "InitializeValue": "fn_1_13AFAC",
+    "valueDispatch": "lbl_1_data_C3B8",
+    "CreateDefault": "fn_1_12B90C",
+    "ReadDefaultValue": "fn_1_12B96C",
+    "INITIAL_VALUE": 2
+  },
+  "Default_CameraOverrideComponent_ScreenLookAheadActive": {
+    "SCALAR_TYPE": "int",
+    "InitializeValue": "fn_1_13AFAC",
+    "valueDispatch": "lbl_1_data_BD28",
+    "CreateDefault": "fn_1_12C058",
+    "ReadDefaultValue": "fn_1_12C0B8",
+    "INITIAL_VALUE": 2
+  },
+  "Default_CameraOverrideComponent_LedgeCheckActive": {
+    "SCALAR_TYPE": "int",
+    "InitializeValue": "fn_1_13AFAC",
+    "valueDispatch": "lbl_1_data_BC38",
+    "CreateDefault": "fn_1_12C174",
+    "ReadDefaultValue": "fn_1_12C1D4",
+    "INITIAL_VALUE": 2
+  },
+  "Default_CameraOverrideComponent_AutoCenterActive": {
+    "SCALAR_TYPE": "int",
+    "InitializeValue": "fn_1_13AFAC",
+    "valueDispatch": "lbl_1_data_BB48",
+    "CreateDefault": "fn_1_12C290",
+    "ReadDefaultValue": "fn_1_12C2F0",
+    "INITIAL_VALUE": 2
+  },
+  "Default_CameraOverrideComponent_LookThroughActive": {
+    "SCALAR_TYPE": "int",
+    "InitializeValue": "fn_1_13AFAC",
+    "valueDispatch": "lbl_1_data_BAA8",
+    "CreateDefault": "fn_1_12C354",
+    "ReadDefaultValue": "fn_1_12C3B4",
+    "INITIAL_VALUE": 2
+  },
+  "Default_CameraOverrideComponent_AutoLevelActive": {
+    "SCALAR_TYPE": "int",
+    "InitializeValue": "fn_1_13AFAC",
+    "valueDispatch": "lbl_1_data_BA58",
+    "CreateDefault": "fn_1_12C3C0",
+    "ReadDefaultValue": "fn_1_12C420",
+    "INITIAL_VALUE": 2
+  },
+  "Default_CameraOverrideComponent_JumpPitchActive": {
+    "SCALAR_TYPE": "int",
+    "InitializeValue": "fn_1_13AFAC",
+    "valueDispatch": "lbl_1_data_BA08",
+    "CreateDefault": "fn_1_12C42C",
+    "ReadDefaultValue": "fn_1_12C48C",
+    "INITIAL_VALUE": 2
+  },
+  "Default_CameraOverrideComponent_GroundPlaneActive": {
+    "SCALAR_TYPE": "int",
+    "InitializeValue": "fn_1_13AFAC",
+    "valueDispatch": "lbl_1_data_B9B8",
+    "CreateDefault": "fn_1_12C498",
+    "ReadDefaultValue": "fn_1_12C4F8",
+    "INITIAL_VALUE": 2
+  },
+  "Default_MickeyPlayerMotionControllerComponent_NewDoubleJump": {
+    "SCALAR_TYPE": "PropertyByte",
+    "InitializeValue": "fn_1_13AF94",
+    "valueDispatch": "lbl_1_data_B6E8",
+    "CreateDefault": "fn_1_12C7C8",
+    "ReadDefaultValue": "fn_1_12C828",
+    "INITIAL_VALUE": 1
+  },
+  "Default_DeathRewardComponent_Animation_NIF_Palette": {
+    "SCALAR_TYPE": "Name",
+    "InitializeValue": "fn_1_13B298",
+    "valueDispatch": "lbl_1_data_A5C8",
+    "CreateDefault": "fn_1_12E8E4",
+    "ReadDefaultValue": "fn_1_12E94C",
+    "NAME_DEFAULT": 1,
+    "initialName": "lbl_1_data_DB1C",
+    "reportedName": "lbl_1_data_DB0C",
+    "Intern": "fn_8046F6C0",
+    "AssignName": "fn_1_69824",
+    "ReleaseName": "fn_1_ABC"
+  },
+  "Default_DeathRewardComponent_Palette_DoubleAmmo": {
+    "SCALAR_TYPE": "Name",
+    "InitializeValue": "fn_1_13B298",
+    "valueDispatch": "lbl_1_data_A3E8",
+    "CreateDefault": "fn_1_12EBA8",
+    "ReadDefaultValue": "fn_1_12EC10",
+    "NAME_DEFAULT": 1,
+    "initialName": "lbl_1_data_DB44",
+    "reportedName": "lbl_1_data_DB2C",
+    "Intern": "fn_8046F6C0",
+    "AssignName": "fn_1_69824",
+    "ReleaseName": "fn_1_ABC"
+  },
+  "Default_DeathRewardComponent_Palette_PaintAmmo": {
+    "SCALAR_TYPE": "Name",
+    "InitializeValue": "fn_1_13B298",
+    "valueDispatch": "lbl_1_data_A398",
+    "CreateDefault": "fn_1_12EC60",
+    "ReadDefaultValue": "fn_1_12ECC8",
+    "NAME_DEFAULT": 1,
+    "initialName": "lbl_1_data_DB6C",
+    "reportedName": "lbl_1_data_DB5C",
+    "Intern": "fn_8046F6C0",
+    "AssignName": "fn_1_69824",
+    "ReleaseName": "fn_1_ABC"
+  },
+  "Default_DeathRewardComponent_Palette_ThinnerAmmo": {
+    "SCALAR_TYPE": "Name",
+    "InitializeValue": "fn_1_13B298",
+    "valueDispatch": "lbl_1_data_A348",
+    "CreateDefault": "fn_1_12ED18",
+    "ReadDefaultValue": "fn_1_12ED80",
+    "NAME_DEFAULT": 1,
+    "initialName": "lbl_1_data_DB98",
+    "reportedName": "lbl_1_data_DB80",
+    "Intern": "fn_8046F6C0",
+    "AssignName": "fn_1_69824",
+    "ReleaseName": "fn_1_ABC"
+  },
+  "Default_DeathRewardComponent_Palette_SmallHealth": {
+    "SCALAR_TYPE": "Name",
+    "InitializeValue": "fn_1_13B298",
+    "valueDispatch": "lbl_1_data_A2F8",
+    "CreateDefault": "fn_1_12EDD0",
+    "ReadDefaultValue": "fn_1_12EE38",
+    "NAME_DEFAULT": 1,
+    "initialName": "lbl_1_data_DBC8",
+    "reportedName": "lbl_1_data_DBB0",
+    "Intern": "fn_8046F6C0",
+    "AssignName": "fn_1_69824",
+    "ReleaseName": "fn_1_ABC"
+  },
+  "Default_DeathRewardComponent_Palette_BigHealth": {
+    "SCALAR_TYPE": "Name",
+    "InitializeValue": "fn_1_13B298",
+    "valueDispatch": "lbl_1_data_A2A8",
+    "CreateDefault": "fn_1_12EE88",
+    "ReadDefaultValue": "fn_1_12EEF0",
+    "NAME_DEFAULT": 1,
+    "initialName": "lbl_1_data_DBF8",
+    "reportedName": "lbl_1_data_DBE0",
+    "Intern": "fn_8046F6C0",
+    "AssignName": "fn_1_69824",
+    "ReleaseName": "fn_1_ABC"
+  },
+  "Default_DeathRewardComponent_Palette_AnvilSketch": {
+    "SCALAR_TYPE": "Name",
+    "InitializeValue": "fn_1_13B298",
+    "valueDispatch": "lbl_1_data_A258",
+    "CreateDefault": "fn_1_12EF40",
+    "ReadDefaultValue": "fn_1_12EFA8",
+    "NAME_DEFAULT": 1,
+    "initialName": "lbl_1_data_DC24",
+    "reportedName": "lbl_1_data_DC10",
+    "Intern": "fn_8046F6C0",
+    "AssignName": "fn_1_69824",
+    "ReleaseName": "fn_1_ABC"
+  },
+  "Default_DeathRewardComponent_Palette_TVSketch": {
+    "SCALAR_TYPE": "Name",
+    "InitializeValue": "fn_1_13B298",
+    "valueDispatch": "lbl_1_data_A208",
+    "CreateDefault": "fn_1_12EFF8",
+    "ReadDefaultValue": "fn_1_12F060",
+    "NAME_DEFAULT": 1,
+    "initialName": "lbl_1_data_DC50",
+    "reportedName": "lbl_1_data_DC38",
+    "Intern": "fn_8046F6C0",
+    "AssignName": "fn_1_69824",
+    "ReleaseName": "fn_1_ABC"
+  },
+  "Default_DeathRewardComponent_Palette_WatchSketch": {
+    "SCALAR_TYPE": "Name",
+    "InitializeValue": "fn_1_13B298",
+    "valueDispatch": "lbl_1_data_A1B8",
+    "CreateDefault": "fn_1_12F0B0",
+    "ReadDefaultValue": "fn_1_12F118",
+    "NAME_DEFAULT": 1,
+    "initialName": "lbl_1_data_DC84",
+    "reportedName": "lbl_1_data_DC68",
+    "Intern": "fn_8046F6C0",
+    "AssignName": "fn_1_69824",
+    "ReleaseName": "fn_1_ABC"
+  },
+  "Default_DeathRewardComponent_Palette_ETicket": {
+    "SCALAR_TYPE": "Name",
+    "InitializeValue": "fn_1_13B298",
+    "valueDispatch": "lbl_1_data_A168",
+    "CreateDefault": "fn_1_12F168",
+    "ReadDefaultValue": "fn_1_12F1D0",
+    "NAME_DEFAULT": 1,
+    "initialName": "lbl_1_data_DCB8",
+    "reportedName": "lbl_1_data_DCA0",
+    "Intern": "fn_8046F6C0",
+    "AssignName": "fn_1_69824",
+    "ReleaseName": "fn_1_ABC"
+  },
+  "Default_DeathRewardComponent_Palette_TenETicket": {
+    "SCALAR_TYPE": "Name",
+    "InitializeValue": "fn_1_13B298",
+    "valueDispatch": "lbl_1_data_A118",
+    "CreateDefault": "fn_1_12F220",
+    "ReadDefaultValue": "fn_1_12F288",
+    "NAME_DEFAULT": 1,
+    "initialName": "lbl_1_data_DCE0",
+    "reportedName": "lbl_1_data_DCD0",
+    "Intern": "fn_8046F6C0",
+    "AssignName": "fn_1_69824",
+    "ReleaseName": "fn_1_ABC"
+  },
+  "Default_DeathRewardComponent_Palette_ThirtyETicket": {
+    "SCALAR_TYPE": "Name",
+    "InitializeValue": "fn_1_13B298",
+    "valueDispatch": "lbl_1_data_A0C8",
+    "CreateDefault": "fn_1_12F2D8",
+    "ReadDefaultValue": "fn_1_12F340",
+    "NAME_DEFAULT": 1,
+    "initialName": "lbl_1_data_DD00",
+    "reportedName": "lbl_1_data_DCF0",
+    "Intern": "fn_8046F6C0",
+    "AssignName": "fn_1_69824",
+    "ReleaseName": "fn_1_ABC"
+  },
+  "Default_GuardianHintComponent_AutoDisableOnProximity": {
+    "SCALAR_TYPE": "PropertyByte",
+    "InitializeValue": "fn_1_13AF94",
+    "valueDispatch": "lbl_1_data_9BB8",
+    "CreateDefault": "fn_1_12F98C",
+    "ReadDefaultValue": "fn_1_12F9F0",
+    "INITIAL_VALUE": 0
+  },
+  "Default_GuardianHintComponent_GuardianHintStartDisabled": {
+    "SCALAR_TYPE": "PropertyByte",
+    "InitializeValue": "fn_1_13AF94",
+    "valueDispatch": "lbl_1_data_9B68",
+    "CreateDefault": "fn_1_12F9FC",
+    "ReadDefaultValue": "fn_1_12FA60",
+    "INITIAL_VALUE": 0
+  },
+  "DescriptorUnbound": {
+    "NoAccessor": 1,
+    "HasAccessor": "fn_1_12FEBC",
+    "CopyUnbound": "fn_1_12FEC4",
+    "UnboundValue": "fn_1_12FEC8"
+  },
+  "IsArray_Point3Scalar": {
+    "IsArrayValue": "fn_1_331828",
+    "IS_ARRAY": 0
+  },
+  "ReadDefault_Point3Scalar": {
+    "ReadDefaultValue": "fn_1_331830",
+    "SCALAR_TYPE": "PropertyTriple",
+    "initialValue": "lbl_80767140",
+    "VECTOR_WIDTH": 3
+  },
+  "Primitive_Point3Scalar": {
+    "PrimitiveName": "fn_1_331854",
+    "primitiveName": "lbl_8071884C"
+  },
+  "Point3CollectionDefault": {
+    "SCALAR_TYPE": "PropertyTriple",
+    "defaultItems": "lbl_1_bss_2C0B8",
+    "ReallocateItems": "fn_1_32F0B0",
+    "AllocateItems": "fn_1_32F0E4",
+    "FreeItems": "fn_1_2A1434",
+    "ReadArrayDefault": "fn_1_331860"
+  },
+  "Primitive_Point3Collection": {
+    "PrimitiveName": "fn_1_3319CC",
+    "primitiveName": "lbl_8071884C"
+  },
+  "EntityCollectionDefault": {
+    "SCALAR_TYPE": "JPSGeneralEntity*",
+    "defaultItems": "lbl_1_bss_2C0B0",
+    "ReallocateItems": "fn_1_2A1578",
+    "AllocateItems": "fn_1_2A15B4",
+    "FreeItems": "fn_1_2A15AC",
+    "ReadArrayDefault": "fn_1_3319D8"
+  },
+  "Primitive_EntityCollection": {
+    "PrimitiveName": "fn_1_331B28",
+    "primitiveName": "lbl_807188AC"
+  },
+  "IsArray_UnsignedScalar": {
+    "IsArrayValue": "fn_1_331B34",
+    "IS_ARRAY": 0
+  },
+  "ReadDefault_UnsignedScalar": {
+    "ReadDefaultValue": "fn_1_331B3C",
+    "SCALAR_TYPE": "unsigned"
+  },
+  "Primitive_UnsignedScalar": {
+    "PrimitiveName": "fn_1_331B48",
+    "primitiveName": "lbl_807187FC"
+  },
+  "UnsignedCollectionDefault": {
+    "SCALAR_TYPE": "unsigned",
+    "defaultItems": "lbl_1_bss_2C0A8",
+    "ReallocateItems": "fn_1_11FA04",
+    "AllocateItems": "fn_1_11FA40",
+    "FreeItems": "fn_1_11FA38",
+    "ReadArrayDefault": "fn_1_331B54"
+  },
+  "Primitive_UnsignedCollection": {
+    "PrimitiveName": "fn_1_331CA4",
+    "primitiveName": "lbl_807187FC"
+  },
+  "UShortCollectionDefault": {
+    "SCALAR_TYPE": "PropertyUShort",
+    "defaultItems": "lbl_1_bss_2C0A0",
+    "ReallocateItems": "fn_1_2A12F0",
+    "AllocateItems": "fn_1_2A132C",
+    "FreeItems": "fn_1_2A1324",
+    "ReadArrayDefault": "fn_1_331CB0"
+  },
+  "Primitive_UShortCollection": {
+    "PrimitiveName": "fn_1_331E00",
+    "primitiveName": "lbl_8071881C"
+  },
+  "DescriptorCopy_EntityScalar": {
+    "CopyProperty": "fn_1_331E0C",
+    "HasAccessor": "fn_1_331E94",
+    "ReadStorage": "fn_1_124424",
+    "WriteStorage": "fn_1_5F16C"
+  },
+  "DescriptorCopy_FloatScalar": {
+    "CopyProperty": "fn_1_331E9C",
+    "HasAccessor": "fn_1_331F24",
+    "ReadStorage": "fn_1_123D8C",
+    "WriteStorage": "fn_1_17B70"
+  },
+  "DescriptorCopy_BoolScalar": {
+    "CopyProperty": "fn_1_331F2C",
+    "HasAccessor": "fn_1_331FB4",
+    "ReadStorage": "fn_1_123FE4",
+    "WriteStorage": "fn_1_130FC"
+  },
+  "DescriptorCopy_UnsignedScalar": {
+    "CopyProperty": "fn_1_331FBC",
+    "HasAccessor": "fn_1_332044",
+    "ReadStorage": "fn_1_331280",
+    "WriteStorage": "fn_1_13006C"
+  },
+  "IsArray_Point3Collection": {
+    "IsArrayValue": "fn_1_33204C",
+    "IS_ARRAY": 1
+  },
+  "IsArray_EntityCollection": {
+    "IsArrayValue": "fn_1_332054",
+    "IS_ARRAY": 1
+  },
+  "IsArray_UnsignedCollection": {
+    "IsArrayValue": "fn_1_33205C",
+    "IS_ARRAY": 1
+  },
+  "IsArray_UShortCollection": {
+    "IsArrayValue": "fn_1_332064",
+    "IS_ARRAY": 1
+  },
+  "Access_AIBrainComponent_Alternate_Target": {
+    "AccessValue": "fn_1_3327CC",
+    "ACCESS_OFFSET": 64,
+    "OWNER_ADJUST": 12
+  },
+  "Default_AIBrainComponent_ShouldSpawn": {
+    "SCALAR_TYPE": "PropertyByte",
+    "InitializeValue": "fn_1_13AF94",
+    "valueDispatch": "lbl_1_data_238D8",
+    "CreateDefault": "fn_1_3327E0",
+    "ReadDefaultValue": "fn_1_332840",
+    "INITIAL_VALUE": 1
+  },
+  "Default_AIBrainComponent_ValidTarget": {
+    "SCALAR_TYPE": "PropertyByte",
+    "InitializeValue": "fn_1_13AF94",
+    "valueDispatch": "lbl_1_data_237E8",
+    "CreateDefault": "fn_1_3328FC",
+    "ReadDefaultValue": "fn_1_33295C",
+    "INITIAL_VALUE": 1
+  },
+  "Access_332EB8": {
+    "AccessValue": "fn_1_332EB8",
+    "ACCESS_OFFSET": 340
+  },
+  "Access_332F18": {
+    "AccessValue": "fn_1_332F18",
+    "ACCESS_OFFSET": 348
+  },
+  "Default_BasicAIControllerComponent_AllowBounce": {
+    "SCALAR_TYPE": "PropertyByte",
+    "InitializeValue": "fn_1_13AF94",
+    "valueDispatch": "lbl_1_data_23068",
+    "CreateDefault": "fn_1_33363C",
+    "ReadDefaultValue": "fn_1_33369C",
+    "INITIAL_VALUE": 1
+  },
+  "Default_BasicAIControllerComponent_ShouldFacePlayer": {
+    "SCALAR_TYPE": "PropertyByte",
+    "InitializeValue": "fn_1_13AF94",
+    "valueDispatch": "lbl_1_data_22ED8",
+    "CreateDefault": "fn_1_333808",
+    "ReadDefaultValue": "fn_1_333868",
+    "INITIAL_VALUE": 1
+  },
+  "Access_HealthComponent_Health": {
+    "AccessValue": "fn_1_333A7C",
+    "ACCESS_OFFSET": 52
+  },
+  "Access_HealthComponent_InfiniteHealth": {
+    "AccessValue": "fn_1_333D44",
+    "ACCESS_OFFSET": 60
+  },
+  "Access_ConversationComponent_TriggerRadius": {
+    "AccessValue": "fn_1_334D44",
+    "ACCESS_OFFSET": 48
+  },
+  "Access_AnimationComponentGB_Active_Sequence_ID": {
+    "AccessValue": "fn_1_3355E4",
+    "ACCESS_OFFSET": 124
+  },
+  "Access_AnimationComponentGB_Start_Active": {
+    "AccessValue": "fn_1_335830",
+    "ACCESS_OFFSET": 132
+  },
+  "Access_AudioControllerComponent_Effect_Enabled": {
+    "AccessValue": "fn_1_336084",
+    "ACCESS_OFFSET": 56
+  },
+  "Access_BasicMotionControllerComponent_Max_Move_Speed": {
+    "AccessValue": "fn_1_336210",
+    "ACCESS_OFFSET": 544
+  },
+  "ReadDefault_BasicMotionControllerComponent_Max_Move_Speed": {
+    "ReadDefaultValue": "fn_1_336218",
+    "SCALAR_TYPE": "float",
+    "initialValue": "lbl_1_rodata_1A758"
+  },
+  "Access_BasicMotionControllerComponent_Character_Gravity_Up": {
+    "AccessValue": "fn_1_336424",
+    "ACCESS_OFFSET": 552
+  },
+  "ReadDefault_BasicMotionControllerComponent_Character_Gravity_Up": {
+    "ReadDefaultValue": "fn_1_33642C",
+    "SCALAR_TYPE": "float",
+    "initialValue": "lbl_1_rodata_1A754"
+  },
+  "Access_BasicMotionControllerComponent_GroundControlAccel": {
+    "AccessValue": "fn_1_3365FC",
+    "ACCESS_OFFSET": 560
+  },
+  "ReadDefault_BasicMotionControllerComponent_GroundControlAccel": {
+    "ReadDefaultValue": "fn_1_336604",
+    "SCALAR_TYPE": "float",
+    "initialValue": "lbl_1_rodata_1A64C"
+  },
+  "Access_BasicMotionControllerComponent_GroundControlAccelStop": {
+    "AccessValue": "fn_1_336678",
+    "ACCESS_OFFSET": 568
+  },
+  "ReadDefault_BasicMotionControllerComponent_GroundControlAccelStop": {
+    "ReadDefaultValue": "fn_1_336680",
+    "SCALAR_TYPE": "float",
+    "initialValue": "lbl_1_rodata_1A750"
+  },
+  "Default_BasicMotionControllerComponent_DoesDamagedLeap": {
+    "SCALAR_TYPE": "PropertyByte",
+    "InitializeValue": "fn_1_13AF94",
+    "valueDispatch": "lbl_1_data_21088",
+    "CreateDefault": "fn_1_336690",
+    "ReadDefaultValue": "fn_1_3366F0",
+    "INITIAL_VALUE": 1
+  },
+  "Access_BasicMotionControllerComponent_Allow_Turn_Rate_Increase": {
+    "AccessValue": "fn_1_336BFC",
+    "ACCESS_OFFSET": 576
+  },
+  "Access_BasicMotionControllerComponent_MaxRelevantDistanceOffGround": {
+    "AccessValue": "fn_1_336E1C",
+    "ACCESS_OFFSET": 584
+  },
+  "ReadDefault_BasicMotionControllerComponent_MaxRelevantDistanceOffGround": {
+    "ReadDefaultValue": "fn_1_336E24",
+    "SCALAR_TYPE": "float",
+    "initialValue": "lbl_1_rodata_1A64C"
+  },
+  "Access_BasicMotionControllerComponent_InputFilterType": {
+    "AccessValue": "fn_1_336E8C",
+    "ACCESS_OFFSET": 592
+  },
+  "Access_BasicMotionControllerComponent_InputLinearVelocity": {
+    "AccessValue": "fn_1_336EF8",
+    "ACCESS_OFFSET": 600
+  },
+  "ReadDefault_BasicMotionControllerComponent_InputLinearVelocity": {
+    "ReadDefaultValue": "fn_1_336F00",
+    "SCALAR_TYPE": "float",
+    "initialValue": "lbl_1_rodata_1A6B0"
+  },
+  "Access_BasicMotionControllerComponent_InputLengthVelocity": {
+    "AccessValue": "fn_1_336F74",
+    "ACCESS_OFFSET": 608
+  },
+  "ReadDefault_BasicMotionControllerComponent_InputLengthVelocity": {
+    "ReadDefaultValue": "fn_1_336F7C",
+    "SCALAR_TYPE": "float",
+    "initialValue": "lbl_1_rodata_1A670"
+  },
+  "Access_BasicMotionControllerComponent_InputRotationVelocity": {
+    "AccessValue": "fn_1_336FF0",
+    "ACCESS_OFFSET": 616
+  },
+  "ReadDefault_BasicMotionControllerComponent_InputRotationVelocity": {
+    "ReadDefaultValue": "fn_1_336FF8",
+    "SCALAR_TYPE": "float",
+    "initialValue": "lbl_1_rodata_1A74C"
+  },
+  "Access_BasicMotionControllerComponent_Ground_UseFixedSpeeds": {
+    "AccessValue": "fn_1_337060",
+    "ACCESS_OFFSET": 624
+  },
+  "Access_BasicMotionControllerComponent_SpeedToStartAutoSlidingOnLedges": {
+    "AccessValue": "fn_1_3371F0",
+    "ACCESS_OFFSET": 632
+  },
+  "ReadDefault_BasicMotionControllerComponent_SpeedToStartAutoSlidingOnLedges": {
+    "ReadDefaultValue": "fn_1_3371F8",
+    "SCALAR_TYPE": "float",
+    "initialValue": "lbl_1_rodata_1A69C"
+  },
+  "Default_BasicMotionControllerComponent_ApplyExternalVelocity": {
+    "SCALAR_TYPE": "PropertyByte",
+    "InitializeValue": "fn_1_1253DC",
+    "valueDispatch": "lbl_1_data_7730",
+    "CreateDefault": "fn_1_337538",
+    "ReadDefaultValue": "fn_1_3375A0",
+    "INITIAL_VALUE": 1,
+    "AccessValue": "fn_1_337598",
+    "ACCESS_OFFSET": 640
+  },
+  "Access_DynamicallyLitComponent_LinkLightsOnceOnly": {
+    "AccessValue": "fn_1_337CC4",
+    "ACCESS_OFFSET": 56,
+    "OWNER_ADJUST": 12
+  },
+  "Access_DynamicallyLitComponent_Dynamic_Light_Layers": {
+    "AccessValue": "fn_1_337D30",
+    "ACCESS_OFFSET": 64,
+    "OWNER_ADJUST": 12
+  },
+  "Access_EntityTrackerComponent_BufferSize": {
+    "AccessValue": "fn_1_337E0C",
+    "ACCESS_OFFSET": 48
+  },
+  "Default_ExplodeComponent_RemoveEntity": {
+    "SCALAR_TYPE": "PropertyByte",
+    "InitializeValue": "fn_1_13AF94",
+    "valueDispatch": "lbl_1_data_20048",
+    "CreateDefault": "fn_1_3382A4",
+    "ReadDefaultValue": "fn_1_338304",
+    "INITIAL_VALUE": 1
+  },
+  "Default_ExplodeComponent_Check_Line_Of_Sight": {
+    "SCALAR_TYPE": "PropertyByte",
+    "InitializeValue": "fn_1_13AF94",
+    "valueDispatch": "lbl_1_data_1FFF8",
+    "CreateDefault": "fn_1_338310",
+    "ReadDefaultValue": "fn_1_338374",
+    "INITIAL_VALUE": 0
+  },
+  "IsArray_MatrixScalar": {
+    "IsArrayValue": "fn_1_399A04",
+    "IS_ARRAY": 0
+  },
+  "ReadDefault_MatrixScalar": {
+    "ReadDefaultValue": "fn_1_399A0C",
+    "SCALAR_TYPE": "PropertyMatrix",
+    "initialValue": "lbl_80767B64"
+  },
+  "Primitive_MatrixScalar": {
+    "PrimitiveName": "fn_1_399A5C",
+    "primitiveName": "lbl_8071886C"
+  },
+  "IsArray_ObjectScalar": {
+    "IsArrayValue": "fn_1_399A68",
+    "IS_ARRAY": 0
+  },
+  "ReadDefault_ObjectScalar": {
+    "ReadDefaultValue": "fn_1_399A70",
+    "SCALAR_TYPE": "unsigned"
+  },
+  "Primitive_ObjectScalar": {
+    "PrimitiveName": "fn_1_399A7C",
+    "primitiveName": "lbl_8071889C"
+  },
+  "IsArray_ColorScalar": {
+    "IsArrayValue": "fn_1_399A88",
+    "IS_ARRAY": 0
+  },
+  "ReadDefault_ColorScalar": {
+    "ReadDefaultValue": "fn_1_399A90",
+    "SCALAR_TYPE": "PropertyTriple",
+    "initialValue": "lbl_80719390",
+    "VECTOR_WIDTH": 3
+  },
+  "Primitive_ColorScalar": {
+    "PrimitiveName": "fn_1_399AB4",
+    "primitiveName": "lbl_8071887C"
+  },
+  "DescriptorCopy_Point3Scalar": {
+    "CopyProperty": "fn_1_399AC0",
+    "HasAccessor": "fn_1_399B48",
+    "ReadStorage": "fn_1_3312A4",
+    "WriteStorage": "fn_1_13067C"
+  },
+  "DescriptorCopy_MatrixScalar": {
+    "CopyProperty": "fn_1_399B50",
+    "HasAccessor": "fn_1_399BD8",
+    "ReadStorage": "fn_1_3999C4",
+    "WriteStorage": "fn_1_1308CC"
+  },
+  "DescriptorCopy_NameScalar": {
+    "CopyProperty": "fn_1_399BE0",
+    "HasAccessor": "fn_1_399C68",
+    "ReadStorage": "fn_1_1242F8",
+    "WriteStorage": "fn_1_13042C"
+  },
+  "DescriptorCopy_ObjectScalar": {
+    "CopyProperty": "fn_1_399C70",
+    "HasAccessor": "fn_1_399CF8",
+    "ReadStorage": "fn_1_3999FC",
+    "WriteStorage": "fn_1_130C68"
+  },
+  "Default_PhysicsPhantomComponent_Phantom_Size": {
+    "SCALAR_TYPE": "PropertyTriple",
+    "InitializeValue": "fn_1_2C7A68",
+    "valueDispatch": "lbl_1_data_33268",
+    "CreateDefault": "fn_1_39A6AC",
+    "ReadDefaultValue": "fn_1_39A724",
+    "POINT_DEFAULT": 1,
+    "horizontal": "lbl_1_rodata_21368",
+    "vertical": "lbl_1_rodata_21368"
+  },
+  "Access_PlayerPickupComponent_AutoAttracts": {
+    "AccessValue": "fn_1_39A9D4",
+    "ACCESS_OFFSET": 44
+  },
+  "Access_PlayerPickupComponent_AutoAttractRadius": {
+    "AccessValue": "fn_1_39AA34",
+    "ACCESS_OFFSET": 52
+  },
+  "Access_PlayerPickupComponent_AutoAttractSpeed": {
+    "AccessValue": "fn_1_39AA94",
+    "ACCESS_OFFSET": 60
+  },
+  "Default_PlayerPickupComponent_ShouldBob": {
+    "SCALAR_TYPE": "PropertyByte",
+    "InitializeValue": "fn_1_1253DC",
+    "valueDispatch": "lbl_1_data_11AE0",
+    "CreateDefault": "fn_1_39ABA4",
+    "ReadDefaultValue": "fn_1_39AC0C",
+    "INITIAL_VALUE": 1,
+    "AccessValue": "fn_1_39AC04",
+    "ACCESS_OFFSET": 68
+  },
+  "Access_39ADB8": {
+    "AccessValue": "fn_1_39ADB8",
+    "ACCESS_OFFSET": 48
+  },
+  "Access_39AE18": {
+    "AccessValue": "fn_1_39AE18",
+    "ACCESS_OFFSET": 64
+  },
+  "Access_39AE84": {
+    "AccessValue": "fn_1_39AE84",
+    "ACCESS_OFFSET": 104
+  },
+  "ReadDefault_39AE8C": {
+    "ReadDefaultValue": "fn_1_39AE8C",
+    "SCALAR_TYPE": "float",
+    "initialValue": "lbl_1_rodata_21368"
+  },
+  "Access_39AEF4": {
+    "AccessValue": "fn_1_39AEF4",
+    "ACCESS_OFFSET": 112
+  },
+  "Access_39AF54": {
+    "AccessValue": "fn_1_39AF54",
+    "ACCESS_OFFSET": 128
+  },
+  "Access_39AFC0": {
+    "AccessValue": "fn_1_39AFC0",
+    "ACCESS_OFFSET": 168
+  },
+  "ReadDefault_39AFC8": {
+    "ReadDefaultValue": "fn_1_39AFC8",
+    "SCALAR_TYPE": "float",
+    "initialValue": "lbl_1_rodata_21368"
+  },
+  "Access_JPSTransformationComponent_Parent_Entity": {
+    "AccessValue": "fn_1_39B088",
+    "ACCESS_OFFSET": 176
+  },
+  "Access_JPSTransformationComponent_Bone_Attach_Name": {
+    "AccessValue": "fn_1_39B0E8",
+    "ACCESS_OFFSET": 184
+  },
+  "Access_JPSTransformationComponent_Bone_Attach_Rotate_Mode": {
+    "AccessValue": "fn_1_39B148",
+    "ACCESS_OFFSET": 192
+  },
+  "Access_JPSTransformationComponent_Bone_Attach_Offset": {
+    "AccessValue": "fn_1_39B1A8",
+    "ACCESS_OFFSET": 200
+  },
+  "Access_JPSTransformationComponent_Bone_Scale_Multiplier": {
+    "AccessValue": "fn_1_39B208",
+    "ACCESS_OFFSET": 216
+  },
+  "Access_LODComponent_High_LOD_Range": {
+    "AccessValue": "fn_1_39B280",
+    "ACCESS_OFFSET": 52
+  },
+  "Access_LODComponent_LowLODUpdateFrequency": {
+    "AccessValue": "fn_1_39B2EC",
+    "ACCESS_OFFSET": 60
+  },
+  "ReadDefault_LODComponent_LowLODUpdateFrequency": {
+    "ReadDefaultValue": "fn_1_39B2F4",
+    "SCALAR_TYPE": "float",
+    "initialValue": "lbl_1_rodata_21368"
+  },
+  "Access_JPSSceneGraphComponent_NIF_File_Path": {
+    "AccessValue": "fn_1_39B374",
+    "ACCESS_OFFSET": 52
+  },
+  "Access_JPSSceneGraphComponent_Scene_Root_Pointer": {
+    "AccessValue": "fn_1_39B3D4",
+    "ACCESS_OFFSET": 60
+  },
+  "Access_JPSSceneGraphComponent_Force_Update": {
+    "AccessValue": "fn_1_39B434",
+    "ACCESS_OFFSET": 68
+  },
+  "Default_JPSSceneGraphComponent_Use_Delta_Time": {
+    "SCALAR_TYPE": "PropertyByte",
+    "InitializeValue": "fn_1_1253DC",
+    "valueDispatch": "lbl_1_data_15250",
+    "CreateDefault": "fn_1_39B64C",
+    "ReadDefaultValue": "fn_1_39B6B4",
+    "INITIAL_VALUE": 1,
+    "AccessValue": "fn_1_39B6AC",
+    "ACCESS_OFFSET": 76
+  },
+  "Default_JPSSceneGraphComponent_StartAnimationUsingGlobalTime": {
+    "SCALAR_TYPE": "PropertyByte",
+    "InitializeValue": "fn_1_13AF94",
+    "valueDispatch": "lbl_1_data_32CC8",
+    "CreateDefault": "fn_1_39B718",
+    "ReadDefaultValue": "fn_1_39B778",
+    "INITIAL_VALUE": 1
+  },
+  "Default_JPSSceneGraphComponent_AnimateWhenThinned": {
+    "SCALAR_TYPE": "PropertyByte",
+    "InitializeValue": "fn_1_13AF94",
+    "valueDispatch": "lbl_1_data_32C78",
+    "CreateDefault": "fn_1_39B784",
+    "ReadDefaultValue": "fn_1_39B7E8",
+    "INITIAL_VALUE": 0
+  },
+  "Default_JPSSceneGraphComponent_PersistentParticleBuffers": {
+    "SCALAR_TYPE": "PropertyByte",
+    "InitializeValue": "fn_1_13AF94",
+    "valueDispatch": "lbl_1_data_32C28",
+    "CreateDefault": "fn_1_39B7F4",
+    "ReadDefaultValue": "fn_1_39B858",
+    "INITIAL_VALUE": 0
+  },
+  "Default_JPSCameraComponent_Inherit_Default_Camera_Properties": {
+    "SCALAR_TYPE": "PropertyByte",
+    "InitializeValue": "fn_1_13AF94",
+    "valueDispatch": "lbl_1_data_32958",
+    "CreateDefault": "fn_1_39BB58",
+    "ReadDefaultValue": "fn_1_39BBB8",
+    "INITIAL_VALUE": 1
+  },
+  "Access_JPSLightComponent_Dynamic_Light_Layers": {
+    "AccessValue": "fn_1_39C580",
+    "ACCESS_OFFSET": 108
+  },
+  "Default_39C5F8": {
+    "SCALAR_TYPE": "PropertyByte",
+    "InitializeValue": "fn_1_13AF94",
+    "valueDispatch": "lbl_1_data_32098",
+    "CreateDefault": "fn_1_39C5F8",
+    "ReadDefaultValue": "fn_1_39C658",
+    "INITIAL_VALUE": 1
+  },
+  "Default_39C664": {
+    "SCALAR_TYPE": "PropertyByte",
+    "InitializeValue": "fn_1_13AF94",
+    "valueDispatch": "lbl_1_data_32048",
+    "CreateDefault": "fn_1_39C664",
+    "ReadDefaultValue": "fn_1_39C6C4",
+    "INITIAL_VALUE": 1
+  },
+  "Default_39C6D0": {
+    "SCALAR_TYPE": "PropertyByte",
+    "InitializeValue": "fn_1_13AF94",
+    "valueDispatch": "lbl_1_data_31FF8",
+    "CreateDefault": "fn_1_39C6D0",
+    "ReadDefaultValue": "fn_1_39C730",
+    "INITIAL_VALUE": 1
+  },
+  "Default_39C73C": {
+    "SCALAR_TYPE": "PropertyByte",
+    "InitializeValue": "fn_1_13AF94",
+    "valueDispatch": "lbl_1_data_31FA8",
+    "CreateDefault": "fn_1_39C73C",
+    "ReadDefaultValue": "fn_1_39C79C",
+    "INITIAL_VALUE": 1
+  },
+  "Access_PhysicsRigidBodyComponent_Is_Painted": {
+    "AccessValue": "fn_1_39CD00",
+    "ACCESS_OFFSET": 64,
+    "OWNER_ADJUST": 12
+  },
+  "Access_PhysicsRigidBodyComponent_Is_Real": {
+    "AccessValue": "fn_1_39CD6C",
+    "ACCESS_OFFSET": 72,
+    "OWNER_ADJUST": 12
+  },
+  "Access_PhysicsRigidBodyComponent_Use_Parent_Scene": {
+    "AccessValue": "fn_1_39CF18",
+    "ACCESS_OFFSET": 80,
+    "OWNER_ADJUST": 12
+  },
+  "Default_PhysicsRigidBodyComponent_CanLedgeGrab": {
+    "SCALAR_TYPE": "PropertyByte",
+    "InitializeValue": "fn_1_13AF94",
+    "valueDispatch": "lbl_1_data_31A08",
+    "CreateDefault": "fn_1_39CF2C",
+    "ReadDefaultValue": "fn_1_39CF8C",
+    "INITIAL_VALUE": 1
+  },
+  "Access_PhysicsRigidBodyDynamicComponent_Is_Mover": {
+    "AccessValue": "fn_1_39D288",
+    "ACCESS_OFFSET": 124,
+    "OWNER_ADJUST": 12
+  },
+  "Default_PhysicsRigidBodyDynamicComponent_Kill_On_Crushing_Collision": {
+    "SCALAR_TYPE": "PropertyByte",
+    "InitializeValue": "fn_1_1253DC",
+    "valueDispatch": "lbl_1_data_14FD0",
+    "CreateDefault": "fn_1_39D7C4",
+    "ReadDefaultValue": "fn_1_39D838",
+    "INITIAL_VALUE": 1,
+    "AccessValue": "fn_1_39D824",
+    "ACCESS_OFFSET": 132,
+    "OWNER_ADJUST": 12
+  },
+  "Default_PhysicsRigidBodyDynamicComponent_Invulnerable_To_Crushing_Collision": {
+    "SCALAR_TYPE": "PropertyByte",
+    "InitializeValue": "fn_1_1253DC",
+    "valueDispatch": "lbl_1_data_14F80",
+    "CreateDefault": "fn_1_39D9A4",
+    "ReadDefaultValue": "fn_1_39DA1C",
+    "INITIAL_VALUE": 0,
+    "AccessValue": "fn_1_39DA08",
+    "ACCESS_OFFSET": 140,
+    "OWNER_ADJUST": 12
+  },
+  "Access_PhysicsRigidBodyCharacterComponent_Entity_Height": {
+    "AccessValue": "fn_1_39DC90",
+    "ACCESS_OFFSET": 144,
+    "OWNER_ADJUST": 12
+  },
+  "Access_LifetimeComponent_Lifetime": {
+    "AccessValue": "fn_1_39DECC",
+    "ACCESS_OFFSET": 52
+  },
+  "Access_LifetimeComponent_Shrink_Over_Lifetime": {
+    "AccessValue": "fn_1_39DF38",
+    "ACCESS_OFFSET": 60
+  },
+  "Access_PaintThinnerCounterComponent_CounterStart": {
+    "AccessValue": "fn_1_39E5E4",
+    "ACCESS_OFFSET": 52
+  },
+  "Access_PaintThinnerCounterComponent_PaintThreshold": {
+    "AccessValue": "fn_1_39E650",
+    "ACCESS_OFFSET": 60
+  },
+  "Access_PaintThinnerCounterComponent_ThinnerThreshold": {
+    "AccessValue": "fn_1_39E6BC",
+    "ACCESS_OFFSET": 68
+  },
+  "Access_PaintThinnerCounterComponent_PreserveStatus": {
+    "AccessValue": "fn_1_39E918",
+    "ACCESS_OFFSET": 76
+  },
+  "Default_PaintThinnerCounterComponent_EffectNormal": {
+    "SCALAR_TYPE": "PropertyTriple",
+    "InitializeValue": "fn_1_2C7A68",
+    "valueDispatch": "lbl_1_data_307E8",
+    "CreateDefault": "fn_1_39E92C",
+    "ReadDefaultValue": "fn_1_39E9AC",
+    "POINT_DEFAULT": 1,
+    "horizontal": "lbl_1_rodata_21348",
+    "vertical": "lbl_1_rodata_21368"
+  },
+  "Default_PaintThinnerCounterComponent_SendZeroHPEvent": {
+    "SCALAR_TYPE": "PropertyByte",
+    "InitializeValue": "fn_1_13AF94",
+    "valueDispatch": "lbl_1_data_30798",
+    "CreateDefault": "fn_1_39E9E0",
+    "ReadDefaultValue": "fn_1_39EA44",
+    "INITIAL_VALUE": 0
+  },
+  "Default_PaintThinnerCounterComponent_PaintThinnerEffect": {
+    "SCALAR_TYPE": "int",
+    "InitializeValue": "fn_1_1253A0",
+    "valueDispatch": "lbl_1_data_28040",
+    "CreateDefault": "fn_1_39EA50",
+    "ReadDefaultValue": "fn_1_39EABC",
+    "INITIAL_VALUE": 0,
+    "AccessValue": "fn_1_39EAB4",
+    "ACCESS_OFFSET": 84
+  },
+  "Access_ParentComponent_Parent_Entity_Deprecated": {
+    "AccessValue": "fn_1_39EB44",
+    "ACCESS_OFFSET": 48
+  },
+  "Access_ParentComponent_Bone_Attach_Name_Deprecated": {
+    "AccessValue": "fn_1_39EBA4",
+    "ACCESS_OFFSET": 56
+  },
+  "Access_ParentComponent_Bone_Attach_Rotate_Mode_Deprecated": {
+    "AccessValue": "fn_1_39EC04",
+    "ACCESS_OFFSET": 64
+  },
+  "Access_ParentComponent_Bone_Attach_Offset_Deprecated": {
+    "AccessValue": "fn_1_39EC64",
+    "ACCESS_OFFSET": 72
+  },
+  "Default_ParticleSystemControllerComponent_WaitForParticlesOnRemove": {
+    "SCALAR_TYPE": "PropertyByte",
+    "InitializeValue": "fn_1_13AF94",
+    "valueDispatch": "lbl_1_data_306A8",
+    "CreateDefault": "fn_1_39ED34",
+    "ReadDefaultValue": "fn_1_39ED94",
+    "INITIAL_VALUE": 1
+  },
+  "Default_ParticleSystemControllerComponent_SmoothRibbonExit": {
+    "SCALAR_TYPE": "PropertyByte",
+    "InitializeValue": "fn_1_13AF94",
+    "valueDispatch": "lbl_1_data_30518",
+    "CreateDefault": "fn_1_39EF00",
+    "ReadDefaultValue": "fn_1_39EF60",
+    "INITIAL_VALUE": 1
+  },
+  "Default_PatrolNodeComponent_AnimationID": {
+    "SCALAR_TYPE": "int",
+    "InitializeValue": "fn_1_13AFAC",
+    "valueDispatch": "lbl_1_data_30068",
+    "CreateDefault": "fn_1_39F46C",
+    "ReadDefaultValue": "fn_1_39F4CC",
+    "INITIAL_VALUE": -1
+  },
+  "Access_PhysicsJigsawComponent_Allow_Nonoverlapping_Painting": {
+    "AccessValue": "fn_1_39FDAC",
+    "ACCESS_OFFSET": 124,
+    "OWNER_ADJUST": 12
+  },
+  "Access_ProjectileComponent_Fuse": {
+    "AccessValue": "fn_1_3A1030",
+    "ACCESS_OFFSET": 52
+  },
+  "Access_ProjectileComponent_ProjectileFlightOrientation": {
+    "AccessValue": "fn_1_3A109C",
+    "ACCESS_OFFSET": 60
+  },
+  "Access_PressurePlateComponent_Weight_Requirement": {
+    "AccessValue": "fn_1_3A1E78",
+    "ACCESS_OFFSET": 48
+  },
+  "Access_PressurePlateComponent_Descent_Rate": {
+    "AccessValue": "fn_1_3A1EE4",
+    "ACCESS_OFFSET": 56
+  },
+  "Access_PressurePlateComponent_Climb_Rate": {
+    "AccessValue": "fn_1_3A1F50",
+    "ACCESS_OFFSET": 64
+  },
+  "Access_PressurePlateComponent_Maximum_Descent_Distance": {
+    "AccessValue": "fn_1_3A206C",
+    "ACCESS_OFFSET": 72
+  },
+  "JPSLightComponent": {
+    "affectedEntities": "lbl_1_bss_2C5C4",
+    "WriteAffectedEntity": "fn_1_3A6FD0"
+  },
+  "IsArray_ColorAScalar": {
+    "IsArrayValue": "fn_1_3E2BD0",
+    "IS_ARRAY": 0
+  },
+  "ReadDefault_ColorAScalar": {
+    "ReadDefaultValue": "fn_1_3E2BD8",
+    "SCALAR_TYPE": "PropertyQuad",
+    "initialValue": "lbl_807193A8",
+    "VECTOR_WIDTH": 4
+  },
+  "Primitive_ColorAScalar": {
+    "PrimitiveName": "fn_1_3E2C04",
+    "primitiveName": "lbl_8071888C"
+  },
+  "IsArray_Point2Scalar": {
+    "IsArrayValue": "fn_1_3E2C10",
+    "IS_ARRAY": 0
+  },
+  "ReadDefault_Point2Scalar": {
+    "ReadDefaultValue": "fn_1_3E2C18",
+    "SCALAR_TYPE": "PropertyPair",
+    "initialValue": "lbl_80767128",
+    "VECTOR_WIDTH": 2
+  },
+  "Primitive_Point2Scalar": {
+    "PrimitiveName": "fn_1_3E2C34",
+    "primitiveName": "lbl_8071883C"
+  },
+  "DescriptorCopy_Point2Scalar": {
+    "CopyProperty": "fn_1_3E2C40",
+    "HasAccessor": "fn_1_3E2CC8",
+    "ReadStorage": "fn_1_3E2B9C",
+    "WriteStorage": "fn_1_130554"
+  },
+  "Default_R3MTEffectsComponent_R3MTAnimLoop": {
+    "SCALAR_TYPE": "PropertyByte",
+    "InitializeValue": "fn_1_13AF94",
+    "valueDispatch": "lbl_1_data_3FE58",
+    "CreateDefault": "fn_1_3E30C8",
+    "ReadDefaultValue": "fn_1_3E3128",
+    "INITIAL_VALUE": 1
+  },
+  "Access_TeamComponent_CurrentTeam": {
+    "AccessValue": "fn_1_3E3938",
+    "ACCESS_OFFSET": 56,
+    "OWNER_ADJUST": 12
+  },
+  "Access_RotatorComponent_Max_Speed": {
+    "AccessValue": "fn_1_3E3F10",
+    "ACCESS_OFFSET": 52
+  },
+  "Access_RotatorComponent_Acceleration": {
+    "AccessValue": "fn_1_3E4078",
+    "ACCESS_OFFSET": 60
+  },
+  "Default_ShadowComponent_ShadowRotate": {
+    "SCALAR_TYPE": "PropertyByte",
+    "InitializeValue": "fn_1_13AF94",
+    "valueDispatch": "lbl_1_data_3EDC8",
+    "CreateDefault": "fn_1_3E4598",
+    "ReadDefaultValue": "fn_1_3E45FC",
+    "INITIAL_VALUE": 0
+  },
+  "Default_ShooterComponent_Replace_With_Index": {
+    "SCALAR_TYPE": "int",
+    "InitializeValue": "fn_1_13AFAC",
+    "valueDispatch": "lbl_1_data_3E908",
+    "CreateDefault": "fn_1_3E4B08",
+    "ReadDefaultValue": "fn_1_3E4B68",
+    "INITIAL_VALUE": -1
+  },
+  "Access_SplineFollowerComponent_InitialSpeed": {
+    "AccessValue": "fn_1_3E5124",
+    "ACCESS_OFFSET": 48
+  },
+  "Access_SplineFollowerComponent_InitialHoldTime": {
+    "AccessValue": "fn_1_3E51DC",
+    "ACCESS_OFFSET": 56
+  },
+  "Access_SplineFollowerComponent_OrientationType": {
+    "AccessValue": "fn_1_3E523C",
+    "ACCESS_OFFSET": 64
+  },
+  "Access_SplineFollowerComponent_RotationLimit": {
+    "AccessValue": "fn_1_3E53A4",
+    "ACCESS_OFFSET": 72
+  },
+  "Access_SplineFollowerComponent_LookAtEntity": {
+    "AccessValue": "fn_1_3E545C",
+    "ACCESS_OFFSET": 80
+  },
+  "Access_SplineFollowerComponent_EaseInOut": {
+    "AccessValue": "fn_1_3E54BC",
+    "ACCESS_OFFSET": 88
+  },
+  "Access_SplineKnotComponent_IncomingHandle": {
+    "AccessValue": "fn_1_3E57B4",
+    "ACCESS_OFFSET": 52
+  },
+  "Access_SplineKnotComponent_OutgoingHandle": {
+    "AccessValue": "fn_1_3E5814",
+    "ACCESS_OFFSET": 68
+  },
+  "Access_SplineKnotComponent_NextStopEntity": {
+    "AccessValue": "fn_1_3E58CC",
+    "ACCESS_OFFSET": 84
+  },
+  "Access_SplineKnotComponent_BranchPathEntity": {
+    "AccessValue": "fn_1_3E592C",
+    "ACCESS_OFFSET": 92
+  },
+  "Access_SplineKnotComponent_MainPathTime": {
+    "AccessValue": "fn_1_3E598C",
+    "ACCESS_OFFSET": 100
+  },
+  "Access_SplineKnotComponent_BranchPathTime": {
+    "AccessValue": "fn_1_3E59EC",
+    "ACCESS_OFFSET": 108
+  },
+  "Access_TargetableComponent_Target_Value": {
+    "AccessValue": "fn_1_3E668C",
+    "ACCESS_OFFSET": 48
+  },
+  "ReadDefault_TargetableComponent_Target_Value": {
+    "ReadDefaultValue": "fn_1_3E6694",
+    "SCALAR_TYPE": "float",
+    "initialValue": "lbl_1_rodata_2490C"
+  },
+  "Access_TargetableComponent_Bone_Target_Name": {
+    "AccessValue": "fn_1_3E6754",
+    "ACCESS_OFFSET": 56
+  },
+  "Access_TriggerVolumeComponent_Delay": {
+    "AccessValue": "fn_1_3E687C",
+    "ACCESS_OFFSET": 104
+  },
+  "Access_TriggerVolumeComponent_Number_Times": {
+    "AccessValue": "fn_1_3E68DC",
+    "ACCESS_OFFSET": 112
+  },
+  "Default_WeaponComponent_WeaponShots": {
+    "SCALAR_TYPE": "int",
+    "InitializeValue": "fn_1_13AFAC",
+    "valueDispatch": "lbl_1_data_3D048",
+    "CreateDefault": "fn_1_3E6F60",
+    "ReadDefaultValue": "fn_1_3E6FC0",
+    "INITIAL_VALUE": -1
+  },
+  "Access_TriggerPlaneComponent_Trigger_Plane_Size": {
+    "AccessValue": "fn_1_3E72E8",
+    "ACCESS_OFFSET": 124
+  },
+  "Access_TriggerPlaneComponent_TrackedEntity": {
+    "AccessValue": "fn_1_3E7348",
+    "ACCESS_OFFSET": 136
+  },
+  "DeathRewardPalettes": {
+    "outlinableHealthType": "lbl_1_data_DAF0",
+    "reportedName_Animation_NIF_Palette": "lbl_1_data_DB0C",
+    "initialName_Animation_NIF_Palette": "lbl_1_data_DB1C",
+    "reportedName_Palette_DoubleAmmo": "lbl_1_data_DB2C",
+    "initialName_Palette_DoubleAmmo": "lbl_1_data_DB44",
+    "reportedName_Palette_PaintAmmo": "lbl_1_data_DB5C",
+    "initialName_Palette_PaintAmmo": "lbl_1_data_DB6C",
+    "reportedName_Palette_ThinnerAmmo": "lbl_1_data_DB80",
+    "initialName_Palette_ThinnerAmmo": "lbl_1_data_DB98",
+    "reportedName_Palette_SmallHealth": "lbl_1_data_DBB0",
+    "initialName_Palette_SmallHealth": "lbl_1_data_DBC8",
+    "reportedName_Palette_BigHealth": "lbl_1_data_DBE0",
+    "initialName_Palette_BigHealth": "lbl_1_data_DBF8",
+    "reportedName_Palette_AnvilSketch": "lbl_1_data_DC10",
+    "initialName_Palette_AnvilSketch": "lbl_1_data_DC24",
+    "reportedName_Palette_TVSketch": "lbl_1_data_DC38",
+    "initialName_Palette_TVSketch": "lbl_1_data_DC50",
+    "reportedName_Palette_WatchSketch": "lbl_1_data_DC68",
+    "initialName_Palette_WatchSketch": "lbl_1_data_DC84",
+    "reportedName_Palette_ETicket": "lbl_1_data_DCA0",
+    "initialName_Palette_ETicket": "lbl_1_data_DCB8",
+    "reportedName_Palette_TenETicket": "lbl_1_data_DCD0",
+    "initialName_Palette_TenETicket": "lbl_1_data_DCE0",
+    "reportedName_Palette_ThirtyETicket": "lbl_1_data_DCF0",
+    "initialName_Palette_ThirtyETicket": "lbl_1_data_DD00"
+  }
+}

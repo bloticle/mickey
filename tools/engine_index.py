@@ -45,6 +45,8 @@ CREATE TABLE property_method(offset INTEGER PRIMARY KEY, method TEXT UNIQUE, add
 CREATE TABLE value_descriptor(getter INTEGER PRIMARY KEY, storage INTEGER UNIQUE,
                               value_table INTEGER UNIQUE, factory INTEGER, descriptor_table INTEGER,
                               component TEXT, property_name TEXT, registration INTEGER, literal INTEGER, specialization TEXT);
+CREATE TABLE descriptor_method(descriptor_table INTEGER, offset INTEGER, method TEXT,
+                               address INTEGER, PRIMARY KEY(descriptor_table, offset));
 CREATE INDEX properties_by_owner ON value_descriptor(component, property_name);
 CREATE TABLE property_override(offset INTEGER, address INTEGER, method TEXT,
                                PRIMARY KEY(offset,address));
@@ -77,7 +79,7 @@ CREATE VIEW missing AS
 
 def ownership():
     spans = defaultdict(list)
-    for area in ('.text', '.rodata'):
+    for area in ('.text', '.rodata', '.data'):
         for name, intervals in ranges(area):
             for start, end in intervals:
                 spans['REL', area].append((start, end, owner_path(name).as_posix()))
@@ -305,6 +307,24 @@ def index_value_descriptors(db):
     expected = {(symbols[method][2], symbols[storage][2])
                 for group in property_bindings.values() for _, method, storage in group}
     db.executemany('INSERT INTO value_descriptor VALUES (?,?,?,?,?,?,?,?,?,?)', typed_descriptors(bindings()))
+    module = reference()[0]
+    _, pointers = descriptor_data()
+    methods = ('Destroy', 'CreateValue', 'HasAccessor', 'CopyProperty', 'Access',
+               'PrimitiveType', 'IsArray', 'ReadDefault')
+    for table, factory in db.execute('SELECT descriptor_table, factory FROM value_descriptor'):
+        for slot, name in enumerate(methods, 2):
+            offset = slot * 4
+            target, section, kind, address, field = pointers[table + offset]
+            if (target, section, kind, field) != (module, 1, 1, 0):
+                raise ValueError(f'Invalid {name} pointer at .data+{table + offset:X}')
+            if name == 'CreateValue' and address != factory:
+                raise ValueError(f'Descriptor factory mismatch at .data+{table:X}')
+            db.execute('INSERT INTO descriptor_method VALUES (?,?,?,?)', (table, offset, name, address))
+    missing = db.execute("""SELECT DISTINCT m.address FROM descriptor_method m
+                            LEFT JOIN symbol s ON s.address=m.address AND s.kind='function'
+                            WHERE s.source IS NULL""").fetchall()
+    if missing:
+        raise ValueError(f'Unowned descriptor methods: {missing[:5]}')
     observed = set(db.execute('SELECT getter,storage FROM value_descriptor'))
     if observed != expected:
         raise ValueError(f'Check descriptor getter bindings: {sorted(observed ^ expected)[:5]}')
@@ -445,7 +465,7 @@ def build(with_references):
     if invalid:
         raise ValueError(f'Unrecognized dispatch targets {invalid}')
     db.commit()
-    for table in ('symbol', 'call', 'relocation', 'component', 'dispatch', 'metadata', 'reader', 'writer', 'property_method', 'value_descriptor', 'property_override', 'prototype_file', 'wiiu_method', 'conflicts'):
+    for table in ('symbol', 'call', 'relocation', 'component', 'dispatch', 'metadata', 'reader', 'writer', 'property_method', 'value_descriptor', 'descriptor_method', 'property_override', 'prototype_file', 'wiiu_method', 'conflicts'):
         print(table, db.execute(f'SELECT count(*) FROM {table}').fetchone()[0])
     with sqlite3.connect(DATABASE) as output:
         db.backup(output)

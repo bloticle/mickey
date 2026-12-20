@@ -17,6 +17,10 @@ def module(split):
     engine=json.loads(Path('config/engine_bindings.json').read_text())
 
     gameplay=gameplay_bindings(engine)
+    descriptors=json.loads(Path('config/descriptor_methods.json').read_text())
+    if gameplay.keys() & descriptors.keys():
+        raise ValueError('Duplicate descriptor binding')
+    gameplay.update(descriptors)
     from tools.string_pools import prepare, registered_type_source, pool_flags, ROOT
     pooled = prepare()
     string_flags = pool_flags()

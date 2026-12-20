@@ -2,6 +2,7 @@
 import argparse
 from pathlib import Path
 import re
+from struct import unpack_from
 
 from tools.rel_diff import compare
 from tools.source_groups import source_for
@@ -23,6 +24,20 @@ def ranges(section='.text'):
 def owner_path(name):
     owner = source_for(name)
     return Path(owner) if owner.startswith('Code/') else Path('src') / owner
+
+
+def literal_data(area):
+    from retail import root, manifest, sha
+    name, = [n for n in manifest if n.endswith('.rel')]
+    path = root / name
+    if sha(path) != manifest[name]['sha256']:
+        raise ValueError('Unexpected retail module')
+    module = path.read_bytes()
+    table, = unpack_from('>I', module, 16)
+    index = {'.rodata': 2, '.data': 7}[area]
+    off, length = unpack_from('>II', module, table + 8 * index)
+    off &= ~1
+    return module[off:off + length]
 
 
 def check(sources):
@@ -52,31 +67,32 @@ def check(sources):
         else:
             matched += 1
             total += size
-    data_size = 0
-    for name, intervals in ranges('.rodata'):
-        path = owner_path(name).resolve()
-        if path not in requested:
-            continue
-        seen.add(path)
-        from check_rel import section
-        from tools.float_properties import descriptor_data
-        obj = Path('build') / (Path(name).stem + '.o')
-        if not path.is_file() or len(intervals) != 1 or not obj.is_file():
-            print(f'{name} needs source, a built object and a single .rodata interval')
-            failed += 1
-            continue
-        start, end = intervals[0]
-        actual = section(obj, b'.rodata')
-        if actual != descriptor_data()[0][start:end]:
-            print(f'{name} .rodata differs from retail at range {start:X}..{end:X}')
-            failed += 1
-        else:
-            matched += 1
-            data_size += len(actual)
+    from check_rel import section
+    totals = {'.rodata': 0, '.data': 0}
+    for area in totals:
+        retail = literal_data(area)
+        for name, intervals in ranges(area):
+            path = owner_path(name).resolve()
+            if path not in requested:
+                continue
+            seen.add(path)
+            obj = Path('build') / (Path(name).stem + '.o')
+            if not path.is_file() or len(intervals) != 1 or not obj.is_file():
+                print(f'{name} needs source, a built object and a single {area} interval')
+                failed += 1
+                continue
+            start, end = intervals[0]
+            actual = section(obj, area.encode())
+            if not 0 <= start < end <= len(retail) or actual != retail[start:end]:
+                print(f'{name} {area} differs from retail at range {start:X}..{end:X}')
+                failed += 1
+            else:
+                matched += 1
+                totals[area] += len(actual)
     for path in sorted(requested - seen):
         print(f'No REL split found for {path.name}')
         failed += 1
-    print(f'{matched} matching objects, {total:,} text bytes, {data_size:,} read-only data bytes, {failed} failures')
+    print(f'{matched} matching objects, {total:,} text bytes, {totals[".rodata"]:,} read-only bytes, {totals[".data"]:,} writable bytes, {failed} failures')
     return matched > 0 and failed == 0
 
 
@@ -87,5 +103,5 @@ if __name__ == '__main__':
     args = parser.parse_args()
     if args.all == bool(args.sources):
         parser.error('choose --all or specify source files')
-    sources = {owner_path(name) for area in ('.text', '.rodata') for name, _ in ranges(area)} if args.all else args.sources
+    sources = {owner_path(name) for area in ('.text', '.rodata', '.data') for name, _ in ranges(area)} if args.all else args.sources
     raise SystemExit(int(not check(sources)))

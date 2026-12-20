@@ -8,7 +8,7 @@ struct PropertyDescriptor {
     virtual void Destroy(int mode) = 0;
     virtual PropertyValue* CreateValue() = 0;
     virtual int HasAccessor() = 0;
-    virtual void Unknown14() = 0;
+    virtual void CopyPropertyValue(ComponentProperties* dest, ComponentProperties* source) = 0;
     virtual PropertyValue* Access(ComponentProperties*) = 0;
     virtual const Name* PrimitiveType() = 0;
     virtual int IsArray() = 0;

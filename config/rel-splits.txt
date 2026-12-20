@@ -9238,3 +9238,690 @@ Code/Engine/Components/NameCollectionInit.cpp:
 
 Code/Engine/Components/NameCollectionStorage.cpp:
     .text start:0x0013BFE4 end:0x0013C11C
+
+Code/Engine/Components/IsArray_EntityScalar.cpp:
+    .text start:0x00124CD4 end:0x00124CDC
+
+Code/Engine/Components/ReadDefault_EntityScalar.cpp:
+    .text start:0x00124CDC end:0x00124CE8
+
+Code/Engine/Components/Primitive_EntityScalar.cpp:
+    .text start:0x00124CE8 end:0x00124CF4
+
+Code/Engine/Components/IsArray_FloatScalar.cpp:
+    .text start:0x00124CF4 end:0x00124CFC
+
+Code/Engine/Components/ReadDefault_MickeyPlayerControllerComponent_Throw_Max_Speed.cpp:
+    .text start:0x00124CFC end:0x00124D0C
+
+Code/Engine/Components/Primitive_FloatScalar.cpp:
+    .text start:0x00124D0C end:0x00124D18
+
+Code/Engine/Components/IsArray_BoolScalar.cpp:
+    .text start:0x00124D18 end:0x00124D20
+
+Code/Engine/Components/ReadDefault_BoolScalar.cpp:
+    .text start:0x00124D20 end:0x00124D2C
+
+Code/Engine/Components/Primitive_BoolScalar.cpp:
+    .text start:0x00124D2C end:0x00124D38
+
+Code/Engine/Components/IsArray_NameScalar.cpp:
+    .text start:0x00124D38 end:0x00124D40
+
+Code/Engine/Components/ReadDefault_NameScalar.cpp:
+    .text start:0x00124D40 end:0x00124DB4
+
+Code/Engine/Components/Primitive_NameScalar.cpp:
+    .text start:0x00124DB4 end:0x00124DC0
+
+Code/Engine/Components/IsArray_IntScalar.cpp:
+    .text start:0x00124DC0 end:0x00124DC8
+
+Code/Engine/Components/ReadDefault_IntScalar.cpp:
+    .text start:0x00124DC8 end:0x00124DD4
+
+Code/Engine/Components/Primitive_IntScalar.cpp:
+    .text start:0x00124DD4 end:0x00124DE0
+
+Code/Engine/Components/NameCollectionDefault.cpp:
+    .text start:0x00124DE8 end:0x00124E7C
+
+Code/Engine/Components/Primitive_NameCollection.cpp:
+    .text start:0x00124E7C end:0x00124E88
+
+Code/Engine/Components/IntCollectionDefault.cpp:
+    .text start:0x00124E90 end:0x00124FE0
+
+Code/Engine/Components/Primitive_IntCollection.cpp:
+    .text start:0x00124FE0 end:0x00124FEC
+
+Code/Engine/Components/BoolCollectionDefault.cpp:
+    .text start:0x00124FF4 end:0x00125144
+
+Code/Engine/Components/Primitive_BoolCollection.cpp:
+    .text start:0x00125144 end:0x00125150
+
+Code/Engine/Components/FloatCollectionDefault.cpp:
+    .text start:0x00125158 end:0x001252A8
+
+Code/Engine/Components/Primitive_FloatCollection.cpp:
+    .text start:0x001252A8 end:0x001252B4
+
+Code/Engine/Components/DescriptorCopy_IntScalar.cpp:
+    .text start:0x001252B4 end:0x00125344
+
+Code/Engine/Components/IsArray_NameCollection.cpp:
+    .text start:0x00125344 end:0x0012534C
+
+Code/Engine/Components/IsArray_IntCollection.cpp:
+    .text start:0x0012534C end:0x00125354
+
+Code/Engine/Components/IsArray_BoolCollection.cpp:
+    .text start:0x00125354 end:0x0012535C
+
+Code/Engine/Components/IsArray_FloatCollection.cpp:
+    .text start:0x0012535C end:0x00125364
+
+Code/Engine/Components/Access_GuardianManagerComponent_NumIdleGuardians.cpp:
+    .text start:0x00129DF8 end:0x00129E00
+
+Code/Engine/Components/Default_CameraOverrideComponent_SideScrollActive.cpp:
+    .text start:0x0012B90C end:0x0012B978
+
+Code/Engine/Components/Default_CameraOverrideComponent_ScreenLookAheadActive.cpp:
+    .text start:0x0012C058 end:0x0012C0C4
+
+Code/Engine/Components/Default_CameraOverrideComponent_LedgeCheckActive.cpp:
+    .text start:0x0012C174 end:0x0012C1E0
+
+Code/Engine/Components/Default_CameraOverrideComponent_AutoCenterActive.cpp:
+    .text start:0x0012C290 end:0x0012C2FC
+
+Code/Engine/Components/Default_CameraOverrideComponent_LookThroughActive.cpp:
+    .text start:0x0012C354 end:0x0012C3C0
+
+Code/Engine/Components/Default_CameraOverrideComponent_AutoLevelActive.cpp:
+    .text start:0x0012C3C0 end:0x0012C42C
+
+Code/Engine/Components/Default_CameraOverrideComponent_JumpPitchActive.cpp:
+    .text start:0x0012C42C end:0x0012C498
+
+Code/Engine/Components/Default_CameraOverrideComponent_GroundPlaneActive.cpp:
+    .text start:0x0012C498 end:0x0012C504
+
+Code/Engine/Components/Default_MickeyPlayerMotionControllerComponent_NewDoubleJump.cpp:
+    .text start:0x0012C7C8 end:0x0012C834
+
+Code/Engine/Components/Default_DeathRewardComponent_Animation_NIF_Palette.cpp:
+    .text start:0x0012E8E4 end:0x0012E99C
+
+Code/Engine/Components/Default_DeathRewardComponent_Palette_DoubleAmmo.cpp:
+    .text start:0x0012EBA8 end:0x0012EC60
+
+Code/Engine/Components/Default_DeathRewardComponent_Palette_PaintAmmo.cpp:
+    .text start:0x0012EC60 end:0x0012ED18
+
+Code/Engine/Components/Default_DeathRewardComponent_Palette_ThinnerAmmo.cpp:
+    .text start:0x0012ED18 end:0x0012EDD0
+
+Code/Engine/Components/Default_DeathRewardComponent_Palette_SmallHealth.cpp:
+    .text start:0x0012EDD0 end:0x0012EE88
+
+Code/Engine/Components/Default_DeathRewardComponent_Palette_BigHealth.cpp:
+    .text start:0x0012EE88 end:0x0012EF40
+
+Code/Engine/Components/Default_DeathRewardComponent_Palette_AnvilSketch.cpp:
+    .text start:0x0012EF40 end:0x0012EFF8
+
+Code/Engine/Components/Default_DeathRewardComponent_Palette_TVSketch.cpp:
+    .text start:0x0012EFF8 end:0x0012F0B0
+
+Code/Engine/Components/Default_DeathRewardComponent_Palette_WatchSketch.cpp:
+    .text start:0x0012F0B0 end:0x0012F168
+
+Code/Engine/Components/Default_DeathRewardComponent_Palette_ETicket.cpp:
+    .text start:0x0012F168 end:0x0012F220
+
+Code/Engine/Components/Default_DeathRewardComponent_Palette_TenETicket.cpp:
+    .text start:0x0012F220 end:0x0012F2D8
+
+Code/Engine/Components/Default_DeathRewardComponent_Palette_ThirtyETicket.cpp:
+    .text start:0x0012F2D8 end:0x0012F390
+
+Code/Engine/Components/Default_GuardianHintComponent_AutoDisableOnProximity.cpp:
+    .text start:0x0012F98C end:0x0012F9FC
+
+Code/Engine/Components/Default_GuardianHintComponent_GuardianHintStartDisabled.cpp:
+    .text start:0x0012F9FC end:0x0012FA6C
+
+Code/Engine/Components/DescriptorUnbound.cpp:
+    .text start:0x0012FEBC end:0x0012FED0
+
+Code/Engine/Components/IsArray_Point3Scalar.cpp:
+    .text start:0x00331828 end:0x00331830
+
+Code/Engine/Components/ReadDefault_Point3Scalar.cpp:
+    .text start:0x00331830 end:0x00331854
+
+Code/Engine/Components/Primitive_Point3Scalar.cpp:
+    .text start:0x00331854 end:0x00331860
+
+Code/Engine/Components/Point3CollectionDefault.cpp:
+    .text start:0x00331860 end:0x003319CC
+
+Code/Engine/Components/Primitive_Point3Collection.cpp:
+    .text start:0x003319CC end:0x003319D8
+
+Code/Engine/Components/EntityCollectionDefault.cpp:
+    .text start:0x003319D8 end:0x00331B28
+
+Code/Engine/Components/Primitive_EntityCollection.cpp:
+    .text start:0x00331B28 end:0x00331B34
+
+Code/Engine/Components/IsArray_UnsignedScalar.cpp:
+    .text start:0x00331B34 end:0x00331B3C
+
+Code/Engine/Components/ReadDefault_UnsignedScalar.cpp:
+    .text start:0x00331B3C end:0x00331B48
+
+Code/Engine/Components/Primitive_UnsignedScalar.cpp:
+    .text start:0x00331B48 end:0x00331B54
+
+Code/Engine/Components/UnsignedCollectionDefault.cpp:
+    .text start:0x00331B54 end:0x00331CA4
+
+Code/Engine/Components/Primitive_UnsignedCollection.cpp:
+    .text start:0x00331CA4 end:0x00331CB0
+
+Code/Engine/Components/UShortCollectionDefault.cpp:
+    .text start:0x00331CB0 end:0x00331E00
+
+Code/Engine/Components/Primitive_UShortCollection.cpp:
+    .text start:0x00331E00 end:0x00331E0C
+
+Code/Engine/Components/DescriptorCopy_EntityScalar.cpp:
+    .text start:0x00331E0C end:0x00331E9C
+
+Code/Engine/Components/DescriptorCopy_FloatScalar.cpp:
+    .text start:0x00331E9C end:0x00331F2C
+
+Code/Engine/Components/DescriptorCopy_BoolScalar.cpp:
+    .text start:0x00331F2C end:0x00331FBC
+
+Code/Engine/Components/DescriptorCopy_UnsignedScalar.cpp:
+    .text start:0x00331FBC end:0x0033204C
+
+Code/Engine/Components/IsArray_Point3Collection.cpp:
+    .text start:0x0033204C end:0x00332054
+
+Code/Engine/Components/IsArray_EntityCollection.cpp:
+    .text start:0x00332054 end:0x0033205C
+
+Code/Engine/Components/IsArray_UnsignedCollection.cpp:
+    .text start:0x0033205C end:0x00332064
+
+Code/Engine/Components/IsArray_UShortCollection.cpp:
+    .text start:0x00332064 end:0x0033206C
+
+Code/Engine/Components/Access_AIBrainComponent_Alternate_Target.cpp:
+    .text start:0x003327CC end:0x003327E0
+
+Code/Engine/Components/Default_AIBrainComponent_ShouldSpawn.cpp:
+    .text start:0x003327E0 end:0x0033284C
+
+Code/Engine/Components/Default_AIBrainComponent_ValidTarget.cpp:
+    .text start:0x003328FC end:0x00332968
+
+Code/Engine/Components/Access_332EB8.cpp:
+    .text start:0x00332EB8 end:0x00332EC0
+
+Code/Engine/Components/Access_332F18.cpp:
+    .text start:0x00332F18 end:0x00332F20
+
+Code/Engine/Components/Default_BasicAIControllerComponent_AllowBounce.cpp:
+    .text start:0x0033363C end:0x003336A8
+
+Code/Engine/Components/Default_BasicAIControllerComponent_ShouldFacePlayer.cpp:
+    .text start:0x00333808 end:0x00333874
+
+Code/Engine/Components/Access_HealthComponent_Health.cpp:
+    .text start:0x00333A7C end:0x00333A84
+
+Code/Engine/Components/Access_HealthComponent_InfiniteHealth.cpp:
+    .text start:0x00333D44 end:0x00333D4C
+
+Code/Engine/Components/Access_ConversationComponent_TriggerRadius.cpp:
+    .text start:0x00334D44 end:0x00334D4C
+
+Code/Engine/Components/Access_AnimationComponentGB_Active_Sequence_ID.cpp:
+    .text start:0x003355E4 end:0x003355EC
+
+Code/Engine/Components/Access_AnimationComponentGB_Start_Active.cpp:
+    .text start:0x00335830 end:0x00335838
+
+Code/Engine/Components/Access_AudioControllerComponent_Effect_Enabled.cpp:
+    .text start:0x00336084 end:0x0033608C
+
+Code/Engine/Components/Access_BasicMotionControllerComponent_Max_Move_Speed.cpp:
+    .text start:0x00336210 end:0x00336218
+
+Code/Engine/Components/ReadDefault_BasicMotionControllerComponent_Max_Move_Speed.cpp:
+    .text start:0x00336218 end:0x00336228
+
+Code/Engine/Components/Access_BasicMotionControllerComponent_Character_Gravity_Up.cpp:
+    .text start:0x00336424 end:0x0033642C
+
+Code/Engine/Components/ReadDefault_BasicMotionControllerComponent_Character_Gravity_Up.cpp:
+    .text start:0x0033642C end:0x0033643C
+
+Code/Engine/Components/Access_BasicMotionControllerComponent_GroundControlAccel.cpp:
+    .text start:0x003365FC end:0x00336604
+
+Code/Engine/Components/ReadDefault_BasicMotionControllerComponent_GroundControlAccel.cpp:
+    .text start:0x00336604 end:0x00336614
+
+Code/Engine/Components/Access_BasicMotionControllerComponent_GroundControlAccelStop.cpp:
+    .text start:0x00336678 end:0x00336680
+
+Code/Engine/Components/ReadDefault_BasicMotionControllerComponent_GroundControlAccelStop.cpp:
+    .text start:0x00336680 end:0x00336690
+
+Code/Engine/Components/Default_BasicMotionControllerComponent_DoesDamagedLeap.cpp:
+    .text start:0x00336690 end:0x003366FC
+
+Code/Engine/Components/Access_BasicMotionControllerComponent_Allow_Turn_Rate_Increase.cpp:
+    .text start:0x00336BFC end:0x00336C04
+
+Code/Engine/Components/Access_BasicMotionControllerComponent_MaxRelevantDistanceOffGround.cpp:
+    .text start:0x00336E1C end:0x00336E24
+
+Code/Engine/Components/ReadDefault_BasicMotionControllerComponent_MaxRelevantDistanceOffGround.cpp:
+    .text start:0x00336E24 end:0x00336E34
+
+Code/Engine/Components/Access_BasicMotionControllerComponent_InputFilterType.cpp:
+    .text start:0x00336E8C end:0x00336E94
+
+Code/Engine/Components/Access_BasicMotionControllerComponent_InputLinearVelocity.cpp:
+    .text start:0x00336EF8 end:0x00336F00
+
+Code/Engine/Components/ReadDefault_BasicMotionControllerComponent_InputLinearVelocity.cpp:
+    .text start:0x00336F00 end:0x00336F10
+
+Code/Engine/Components/Access_BasicMotionControllerComponent_InputLengthVelocity.cpp:
+    .text start:0x00336F74 end:0x00336F7C
+
+Code/Engine/Components/ReadDefault_BasicMotionControllerComponent_InputLengthVelocity.cpp:
+    .text start:0x00336F7C end:0x00336F8C
+
+Code/Engine/Components/Access_BasicMotionControllerComponent_InputRotationVelocity.cpp:
+    .text start:0x00336FF0 end:0x00336FF8
+
+Code/Engine/Components/ReadDefault_BasicMotionControllerComponent_InputRotationVelocity.cpp:
+    .text start:0x00336FF8 end:0x00337008
+
+Code/Engine/Components/Access_BasicMotionControllerComponent_Ground_UseFixedSpeeds.cpp:
+    .text start:0x00337060 end:0x00337068
+
+Code/Engine/Components/Access_BasicMotionControllerComponent_SpeedToStartAutoSlidingOnLedges.cpp:
+    .text start:0x003371F0 end:0x003371F8
+
+Code/Engine/Components/ReadDefault_BasicMotionControllerComponent_SpeedToStartAutoSlidingOnLedges.cpp:
+    .text start:0x003371F8 end:0x00337208
+
+Code/Engine/Components/Default_BasicMotionControllerComponent_ApplyExternalVelocity.cpp:
+    .text start:0x00337538 end:0x003375AC
+
+Code/Engine/Components/Access_DynamicallyLitComponent_LinkLightsOnceOnly.cpp:
+    .text start:0x00337CC4 end:0x00337CD8
+
+Code/Engine/Components/Access_DynamicallyLitComponent_Dynamic_Light_Layers.cpp:
+    .text start:0x00337D30 end:0x00337D44
+
+Code/Engine/Components/Access_EntityTrackerComponent_BufferSize.cpp:
+    .text start:0x00337E0C end:0x00337E14
+
+Code/Engine/Components/Default_ExplodeComponent_RemoveEntity.cpp:
+    .text start:0x003382A4 end:0x00338310
+
+Code/Engine/Components/Default_ExplodeComponent_Check_Line_Of_Sight.cpp:
+    .text start:0x00338310 end:0x00338380
+
+Code/Engine/Components/IsArray_MatrixScalar.cpp:
+    .text start:0x00399A04 end:0x00399A0C
+
+Code/Engine/Components/ReadDefault_MatrixScalar.cpp:
+    .text start:0x00399A0C end:0x00399A5C
+
+Code/Engine/Components/Primitive_MatrixScalar.cpp:
+    .text start:0x00399A5C end:0x00399A68
+
+Code/Engine/Components/IsArray_ObjectScalar.cpp:
+    .text start:0x00399A68 end:0x00399A70
+
+Code/Engine/Components/ReadDefault_ObjectScalar.cpp:
+    .text start:0x00399A70 end:0x00399A7C
+
+Code/Engine/Components/Primitive_ObjectScalar.cpp:
+    .text start:0x00399A7C end:0x00399A88
+
+Code/Engine/Components/IsArray_ColorScalar.cpp:
+    .text start:0x00399A88 end:0x00399A90
+
+Code/Engine/Components/ReadDefault_ColorScalar.cpp:
+    .text start:0x00399A90 end:0x00399AB4
+
+Code/Engine/Components/Primitive_ColorScalar.cpp:
+    .text start:0x00399AB4 end:0x00399AC0
+
+Code/Engine/Components/DescriptorCopy_Point3Scalar.cpp:
+    .text start:0x00399AC0 end:0x00399B50
+
+Code/Engine/Components/DescriptorCopy_MatrixScalar.cpp:
+    .text start:0x00399B50 end:0x00399BE0
+
+Code/Engine/Components/DescriptorCopy_NameScalar.cpp:
+    .text start:0x00399BE0 end:0x00399C70
+
+Code/Engine/Components/DescriptorCopy_ObjectScalar.cpp:
+    .text start:0x00399C70 end:0x00399D00
+
+Code/Engine/Components/Default_PhysicsPhantomComponent_Phantom_Size.cpp:
+    .text start:0x0039A6AC end:0x0039A750
+
+Code/Engine/Components/Access_PlayerPickupComponent_AutoAttracts.cpp:
+    .text start:0x0039A9D4 end:0x0039A9DC
+
+Code/Engine/Components/Access_PlayerPickupComponent_AutoAttractRadius.cpp:
+    .text start:0x0039AA34 end:0x0039AA3C
+
+Code/Engine/Components/Access_PlayerPickupComponent_AutoAttractSpeed.cpp:
+    .text start:0x0039AA94 end:0x0039AA9C
+
+Code/Engine/Components/Default_PlayerPickupComponent_ShouldBob.cpp:
+    .text start:0x0039ABA4 end:0x0039AC18
+
+Code/Engine/Components/Access_39ADB8.cpp:
+    .text start:0x0039ADB8 end:0x0039ADC0
+
+Code/Engine/Components/Access_39AE18.cpp:
+    .text start:0x0039AE18 end:0x0039AE20
+
+Code/Engine/Components/Access_39AE84.cpp:
+    .text start:0x0039AE84 end:0x0039AE8C
+
+Code/Engine/Components/ReadDefault_39AE8C.cpp:
+    .text start:0x0039AE8C end:0x0039AE9C
+
+Code/Engine/Components/Access_39AEF4.cpp:
+    .text start:0x0039AEF4 end:0x0039AEFC
+
+Code/Engine/Components/Access_39AF54.cpp:
+    .text start:0x0039AF54 end:0x0039AF5C
+
+Code/Engine/Components/Access_39AFC0.cpp:
+    .text start:0x0039AFC0 end:0x0039AFC8
+
+Code/Engine/Components/ReadDefault_39AFC8.cpp:
+    .text start:0x0039AFC8 end:0x0039AFD8
+
+Code/Engine/Components/Access_JPSTransformationComponent_Parent_Entity.cpp:
+    .text start:0x0039B088 end:0x0039B090
+
+Code/Engine/Components/Access_JPSTransformationComponent_Bone_Attach_Name.cpp:
+    .text start:0x0039B0E8 end:0x0039B0F0
+
+Code/Engine/Components/Access_JPSTransformationComponent_Bone_Attach_Rotate_Mode.cpp:
+    .text start:0x0039B148 end:0x0039B150
+
+Code/Engine/Components/Access_JPSTransformationComponent_Bone_Attach_Offset.cpp:
+    .text start:0x0039B1A8 end:0x0039B1B0
+
+Code/Engine/Components/Access_JPSTransformationComponent_Bone_Scale_Multiplier.cpp:
+    .text start:0x0039B208 end:0x0039B210
+
+Code/Engine/Components/Access_LODComponent_High_LOD_Range.cpp:
+    .text start:0x0039B280 end:0x0039B288
+
+Code/Engine/Components/Access_LODComponent_LowLODUpdateFrequency.cpp:
+    .text start:0x0039B2EC end:0x0039B2F4
+
+Code/Engine/Components/ReadDefault_LODComponent_LowLODUpdateFrequency.cpp:
+    .text start:0x0039B2F4 end:0x0039B304
+
+Code/Engine/Components/Access_JPSSceneGraphComponent_NIF_File_Path.cpp:
+    .text start:0x0039B374 end:0x0039B37C
+
+Code/Engine/Components/Access_JPSSceneGraphComponent_Scene_Root_Pointer.cpp:
+    .text start:0x0039B3D4 end:0x0039B3DC
+
+Code/Engine/Components/Access_JPSSceneGraphComponent_Force_Update.cpp:
+    .text start:0x0039B434 end:0x0039B43C
+
+Code/Engine/Components/Default_JPSSceneGraphComponent_Use_Delta_Time.cpp:
+    .text start:0x0039B64C end:0x0039B6C0
+
+Code/Engine/Components/Default_JPSSceneGraphComponent_StartAnimationUsingGlobalTime.cpp:
+    .text start:0x0039B718 end:0x0039B784
+
+Code/Engine/Components/Default_JPSSceneGraphComponent_AnimateWhenThinned.cpp:
+    .text start:0x0039B784 end:0x0039B7F4
+
+Code/Engine/Components/Default_JPSSceneGraphComponent_PersistentParticleBuffers.cpp:
+    .text start:0x0039B7F4 end:0x0039B864
+
+Code/Engine/Components/Default_JPSCameraComponent_Inherit_Default_Camera_Properties.cpp:
+    .text start:0x0039BB58 end:0x0039BBC4
+
+Code/Engine/Components/Access_JPSLightComponent_Dynamic_Light_Layers.cpp:
+    .text start:0x0039C580 end:0x0039C588
+
+Code/Engine/Components/Default_39C5F8.cpp:
+    .text start:0x0039C5F8 end:0x0039C664
+
+Code/Engine/Components/Default_39C664.cpp:
+    .text start:0x0039C664 end:0x0039C6D0
+
+Code/Engine/Components/Default_39C6D0.cpp:
+    .text start:0x0039C6D0 end:0x0039C73C
+
+Code/Engine/Components/Default_39C73C.cpp:
+    .text start:0x0039C73C end:0x0039C7A8
+
+Code/Engine/Components/Access_PhysicsRigidBodyComponent_Is_Painted.cpp:
+    .text start:0x0039CD00 end:0x0039CD14
+
+Code/Engine/Components/Access_PhysicsRigidBodyComponent_Is_Real.cpp:
+    .text start:0x0039CD6C end:0x0039CD80
+
+Code/Engine/Components/Access_PhysicsRigidBodyComponent_Use_Parent_Scene.cpp:
+    .text start:0x0039CF18 end:0x0039CF2C
+
+Code/Engine/Components/Default_PhysicsRigidBodyComponent_CanLedgeGrab.cpp:
+    .text start:0x0039CF2C end:0x0039CF98
+
+Code/Engine/Components/Access_PhysicsRigidBodyDynamicComponent_Is_Mover.cpp:
+    .text start:0x0039D288 end:0x0039D29C
+
+Code/Engine/Components/Default_PhysicsRigidBodyDynamicComponent_Kill_On_Crushing_Collision.cpp:
+    .text start:0x0039D7C4 end:0x0039D844
+
+Code/Engine/Components/Default_PhysicsRigidBodyDynamicComponent_Invulnerable_To_Crushing_Collision.cpp:
+    .text start:0x0039D9A4 end:0x0039DA28
+
+Code/Engine/Components/Access_PhysicsRigidBodyCharacterComponent_Entity_Height.cpp:
+    .text start:0x0039DC90 end:0x0039DCA4
+
+Code/Engine/Components/Access_LifetimeComponent_Lifetime.cpp:
+    .text start:0x0039DECC end:0x0039DED4
+
+Code/Engine/Components/Access_LifetimeComponent_Shrink_Over_Lifetime.cpp:
+    .text start:0x0039DF38 end:0x0039DF40
+
+Code/Engine/Components/Access_PaintThinnerCounterComponent_CounterStart.cpp:
+    .text start:0x0039E5E4 end:0x0039E5EC
+
+Code/Engine/Components/Access_PaintThinnerCounterComponent_PaintThreshold.cpp:
+    .text start:0x0039E650 end:0x0039E658
+
+Code/Engine/Components/Access_PaintThinnerCounterComponent_ThinnerThreshold.cpp:
+    .text start:0x0039E6BC end:0x0039E6C4
+
+Code/Engine/Components/Access_PaintThinnerCounterComponent_PreserveStatus.cpp:
+    .text start:0x0039E918 end:0x0039E920
+
+Code/Engine/Components/Default_PaintThinnerCounterComponent_EffectNormal.cpp:
+    .text start:0x0039E92C end:0x0039E9E0
+
+Code/Engine/Components/Default_PaintThinnerCounterComponent_SendZeroHPEvent.cpp:
+    .text start:0x0039E9E0 end:0x0039EA50
+
+Code/Engine/Components/Default_PaintThinnerCounterComponent_PaintThinnerEffect.cpp:
+    .text start:0x0039EA50 end:0x0039EAC8
+
+Code/Engine/Components/Access_ParentComponent_Parent_Entity_Deprecated.cpp:
+    .text start:0x0039EB44 end:0x0039EB4C
+
+Code/Engine/Components/Access_ParentComponent_Bone_Attach_Name_Deprecated.cpp:
+    .text start:0x0039EBA4 end:0x0039EBAC
+
+Code/Engine/Components/Access_ParentComponent_Bone_Attach_Rotate_Mode_Deprecated.cpp:
+    .text start:0x0039EC04 end:0x0039EC0C
+
+Code/Engine/Components/Access_ParentComponent_Bone_Attach_Offset_Deprecated.cpp:
+    .text start:0x0039EC64 end:0x0039EC6C
+
+Code/Engine/Components/Default_ParticleSystemControllerComponent_WaitForParticlesOnRemove.cpp:
+    .text start:0x0039ED34 end:0x0039EDA0
+
+Code/Engine/Components/Default_ParticleSystemControllerComponent_SmoothRibbonExit.cpp:
+    .text start:0x0039EF00 end:0x0039EF6C
+
+Code/Engine/Components/Default_PatrolNodeComponent_AnimationID.cpp:
+    .text start:0x0039F46C end:0x0039F4D8
+
+Code/Engine/Components/Access_PhysicsJigsawComponent_Allow_Nonoverlapping_Painting.cpp:
+    .text start:0x0039FDAC end:0x0039FDC0
+
+Code/Engine/Components/Access_ProjectileComponent_Fuse.cpp:
+    .text start:0x003A1030 end:0x003A1038
+
+Code/Engine/Components/Access_ProjectileComponent_ProjectileFlightOrientation.cpp:
+    .text start:0x003A109C end:0x003A10A4
+
+Code/Engine/Components/Access_PressurePlateComponent_Weight_Requirement.cpp:
+    .text start:0x003A1E78 end:0x003A1E80
+
+Code/Engine/Components/Access_PressurePlateComponent_Descent_Rate.cpp:
+    .text start:0x003A1EE4 end:0x003A1EEC
+
+Code/Engine/Components/Access_PressurePlateComponent_Climb_Rate.cpp:
+    .text start:0x003A1F50 end:0x003A1F58
+
+Code/Engine/Components/Access_PressurePlateComponent_Maximum_Descent_Distance.cpp:
+    .text start:0x003A206C end:0x003A2074
+
+Code/Engine/Components/JPSLightComponent.cpp:
+    .text start:0x003A6FD0 end:0x003A6FF0
+
+Code/Engine/Components/IsArray_ColorAScalar.cpp:
+    .text start:0x003E2BD0 end:0x003E2BD8
+
+Code/Engine/Components/ReadDefault_ColorAScalar.cpp:
+    .text start:0x003E2BD8 end:0x003E2C04
+
+Code/Engine/Components/Primitive_ColorAScalar.cpp:
+    .text start:0x003E2C04 end:0x003E2C10
+
+Code/Engine/Components/IsArray_Point2Scalar.cpp:
+    .text start:0x003E2C10 end:0x003E2C18
+
+Code/Engine/Components/ReadDefault_Point2Scalar.cpp:
+    .text start:0x003E2C18 end:0x003E2C34
+
+Code/Engine/Components/Primitive_Point2Scalar.cpp:
+    .text start:0x003E2C34 end:0x003E2C40
+
+Code/Engine/Components/DescriptorCopy_Point2Scalar.cpp:
+    .text start:0x003E2C40 end:0x003E2CD0
+
+Code/Engine/Components/Default_R3MTEffectsComponent_R3MTAnimLoop.cpp:
+    .text start:0x003E30C8 end:0x003E3134
+
+Code/Engine/Components/Access_TeamComponent_CurrentTeam.cpp:
+    .text start:0x003E3938 end:0x003E394C
+
+Code/Engine/Components/Access_RotatorComponent_Max_Speed.cpp:
+    .text start:0x003E3F10 end:0x003E3F18
+
+Code/Engine/Components/Access_RotatorComponent_Acceleration.cpp:
+    .text start:0x003E4078 end:0x003E4080
+
+Code/Engine/Components/Default_ShadowComponent_ShadowRotate.cpp:
+    .text start:0x003E4598 end:0x003E4608
+
+Code/Engine/Components/Default_ShooterComponent_Replace_With_Index.cpp:
+    .text start:0x003E4B08 end:0x003E4B74
+
+Code/Engine/Components/Access_SplineFollowerComponent_InitialSpeed.cpp:
+    .text start:0x003E5124 end:0x003E512C
+
+Code/Engine/Components/Access_SplineFollowerComponent_InitialHoldTime.cpp:
+    .text start:0x003E51DC end:0x003E51E4
+
+Code/Engine/Components/Access_SplineFollowerComponent_OrientationType.cpp:
+    .text start:0x003E523C end:0x003E5244
+
+Code/Engine/Components/Access_SplineFollowerComponent_RotationLimit.cpp:
+    .text start:0x003E53A4 end:0x003E53AC
+
+Code/Engine/Components/Access_SplineFollowerComponent_LookAtEntity.cpp:
+    .text start:0x003E545C end:0x003E5464
+
+Code/Engine/Components/Access_SplineFollowerComponent_EaseInOut.cpp:
+    .text start:0x003E54BC end:0x003E54C4
+
+Code/Engine/Components/Access_SplineKnotComponent_IncomingHandle.cpp:
+    .text start:0x003E57B4 end:0x003E57BC
+
+Code/Engine/Components/Access_SplineKnotComponent_OutgoingHandle.cpp:
+    .text start:0x003E5814 end:0x003E581C
+
+Code/Engine/Components/Access_SplineKnotComponent_NextStopEntity.cpp:
+    .text start:0x003E58CC end:0x003E58D4
+
+Code/Engine/Components/Access_SplineKnotComponent_BranchPathEntity.cpp:
+    .text start:0x003E592C end:0x003E5934
+
+Code/Engine/Components/Access_SplineKnotComponent_MainPathTime.cpp:
+    .text start:0x003E598C end:0x003E5994
+
+Code/Engine/Components/Access_SplineKnotComponent_BranchPathTime.cpp:
+    .text start:0x003E59EC end:0x003E59F4
+
+Code/Engine/Components/Access_TargetableComponent_Target_Value.cpp:
+    .text start:0x003E668C end:0x003E6694
+
+Code/Engine/Components/ReadDefault_TargetableComponent_Target_Value.cpp:
+    .text start:0x003E6694 end:0x003E66A4
+
+Code/Engine/Components/Access_TargetableComponent_Bone_Target_Name.cpp:
+    .text start:0x003E6754 end:0x003E675C
+
+Code/Engine/Components/Access_TriggerVolumeComponent_Delay.cpp:
+    .text start:0x003E687C end:0x003E6884
+
+Code/Engine/Components/Access_TriggerVolumeComponent_Number_Times.cpp:
+    .text start:0x003E68DC end:0x003E68E4
+
+Code/Engine/Components/Default_WeaponComponent_WeaponShots.cpp:
+    .text start:0x003E6F60 end:0x003E6FCC
+
+Code/Engine/Components/Access_TriggerPlaneComponent_Trigger_Plane_Size.cpp:
+    .text start:0x003E72E8 end:0x003E72F0
+
+Code/Engine/Components/Access_TriggerPlaneComponent_TrackedEntity.cpp:
+    .text start:0x003E7348 end:0x003E7350
+
+Code/Engine/Components/DeathRewardPalettes.cpp:
+    .data start:0x0000DAF0 end:0x0000DD10

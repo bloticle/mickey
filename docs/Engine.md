@@ -131,7 +131,25 @@ The index identifies all 910 bindings by the primitive-name method in dispatch s
 
 All eight array families clone through slot 0x30. The descriptor creates a new value and the clone copies the live entries. Ordinary arrays compact their storage to the source count. Name arrays call a separate sizing routine and copy interned references through a helper. The ordinary growth path can reserve extra capacity, so copying the allocated block would be incorrect.
 
-The index checks the clone and element callbacks on 128 array properties. The Hardware Light Affected Entities property on JPSLightComponent has its own element writer at REL .text+0x3A6FD0. Its two address relocations load the same descriptor storage as the getter at 0x3A6FF0. The writer calls the callback at descriptor offset 0x20 directly. This method, the name assignment path and the point and name element initializers still use retail code.
+The index checks the clone and element callbacks on 128 array properties. The Hardware Light Affected Entities property on JPSLightComponent has its own element writer at REL .text+0x3A6FD0. Its two address relocations load the same descriptor storage as the getter at 0x3A6FF0. The writer calls the callback at descriptor offset 0x20 directly. [JPSLightComponent.cpp](../Code/Engine/Components/JPSLightComponent.cpp) implements this override. The name assignment path and the point and name element initializers still use retail code.
+
+## Property descriptor methods
+
+Each of the 910 descriptor tables has eight method pointers. Together they reference 2,159 distinct functions. Rebuilding the engine index verifies that each pointer targets a function with a source owner. The dispatch tables themselves are still retail data. The 910 registrations describe the currently traced set, so these counts do not establish coverage of every possible game property.
+
+Use the following query to see the implementation behind a property. The getter and the descriptor methods belong to different dispatch tables.
+
+```sql
+SELECT v.component, v.property_name, v.specialization, m.method,
+       printf('%X', m.address) AS rel_text, s.source
+FROM value_descriptor v
+JOIN descriptor_method m USING (descriptor_table)
+JOIN symbol s ON s.address = m.address AND s.kind = 'function'
+WHERE v.component = 'PlayerPickupComponent' AND v.property_name = 'ShouldBob'
+ORDER BY m.offset
+```
+
+[PropertyDefaults.cpp](../Code/Engine/Components/PropertyDefaults.cpp) pairs factory initialization with the default reported to callers. [DescriptorMethods.cpp](../Code/Engine/Components/DescriptorMethods.cpp) handles property access and copying, including the owner adjustment used for secondary interfaces. [DeathRewardPalettes.cpp](../Code/Engine/Components/DeathRewardPalettes.cpp) preserves separate writable names for the factory and default accessor. The two copies of each name have distinct addresses. The neighboring component name shares the aligned section.
 
 [PropertyMetadata](../Code/Engine/Components/PropertyMetadata.h) implements the five shared descriptor queries. The semantic type, name, display label and description occupy slots 0x1C through 0x28. The external asset flag follows at 0x2C. Slot 0x34 forwards to the concrete descriptor getter at 0x44.
 

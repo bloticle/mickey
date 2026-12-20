@@ -1,6 +1,6 @@
 // The name array owns references. Its inner resize loop is still a retail range.
 #include "Components/ComponentProperties.h"
-#if defined(RANGE_NameCollectionAccess) || defined(RANGE_NameCollectionInit) || defined(RANGE_NameCollectionStorage)
+#if defined(RANGE_NameCollectionAccess) || defined(RANGE_NameCollectionInit) || defined(RANGE_NameCollectionStorage) || defined(RANGE_NameCollectionDefault)
 #define RANGE_NameCollection
 #endif
 
@@ -163,9 +163,9 @@ const Items* ReadCollection(Value* self, ComponentProperties* owner) {
 PropertyDescriptor* GetDescriptor(Value* self) { return self->Descriptor(); }
 #endif
 
-#if defined(CloneCollection) || defined(InitCollection)
+#if defined(CloneCollection) || defined(InitCollection) || defined(ReadArrayDefault)
 extern const char collectionDispatch[];
-extern const Items defaultItems;
+extern Items defaultItems;
 Items* AssignItems(Items*, const Items*);
 
 #ifdef RANGE_NameCollection
@@ -291,6 +291,12 @@ void GrowNames(Items* items, int extra) {
     else
         items->data = AllocateItems(ArrayAllocator(), next * sizeof(Element), AllocationTag());
     items->capacity = next;
+}
+#endif
+
+#ifdef ReadArrayDefault
+void ReadArrayDefault(PropertyDescriptor*, Items* out) {
+    CopyItems(out, &defaultItems);
 }
 #endif
 }

@@ -2,14 +2,14 @@
 
 Counts cover linked source ranges in the mixed build. Eight bytes of DOL zero-initialized arena state are excluded from file totals. The REL exception index remains unrecovered. Offsets and addresses are hexadecimal. BSS occupies no file bytes.
 
-**927,468 of 14,124,120 file bytes** are attributed to linked source (6.5666%). Both binaries still depend on retail objects.
+**940,968 of 14,124,120 file bytes** are attributed to linked source (6.6621%). Both binaries still depend on retail objects.
 
 | Target | Recovered | Remaining |
 |---|---:|---:|
 | sys/main.dol | 2,908 | 7,315,588 |
-| files/MickeyF213923.213924.rel | 924,560 | 5,881,064 |
+| files/MickeyF213923.213924.rel | 938,060 | 5,867,564 |
 
-Named source files account for 478,344 REL code bytes. Another 294,584 bytes come from shared implementations whose class identities are unresolved.
+Named source files account for 491,300 REL code bytes. Another 294,584 bytes come from shared implementations whose class identities are unresolved.
 
 ## Unidentified REL classes
 
@@ -31,12 +31,13 @@ Named source files account for 478,344 REL code bytes. Another 294,584 bytes com
 | [ComponentIdentity.cpp](Code/Engine/Components/ComponentIdentity.cpp) | 29,552 |
 | [PropertyNames.cpp](Code/Engine/Components/PropertyNames.cpp) | 25,624 |
 | [RegisteredTypeName.cpp](Code/Engine/RegisteredTypeName.cpp) | 22,792 |
-| [ArrayProperty.cpp](Code/Engine/Components/ArrayProperty.cpp) | 18,464 |
+| [ArrayProperty.cpp](Code/Engine/Components/ArrayProperty.cpp) | 20,992 |
 | [CameraController.cpp](Code/Game/SceneApp/CameraController.cpp) | 18,240 |
 | [ComponentProperties.cpp](Code/Engine/Components/ComponentProperties.cpp) | 16,968 |
 | [FloatFactories.cpp](Code/Engine/Components/FloatFactories.cpp) | 12,204 |
 | [PropertyBindings.cpp](Code/Engine/Components/PropertyBindings.cpp) | 10,920 |
 | [JPSGeneralEntity.cpp](Code/Engine/Entities/JPSGeneralEntity.cpp) | 7,496 |
+| [PropertyDefaults.cpp](Code/Engine/Components/PropertyDefaults.cpp) | 7,088 |
 | [MickeyPlayerControllerComponent.cpp](Code/Engine/Components/MickeyPlayerControllerComponent.cpp) | 6,112 |
 | [ScalarProperty.cpp](Code/Engine/Components/ScalarProperty.cpp) | 5,868 |
 | [MickeyPlayerMotionControllerComponent.cpp](Code/Engine/Components/MickeyPlayerMotionControllerComponent.cpp) | 4,012 |
@@ -44,6 +45,7 @@ Named source files account for 478,344 REL code bytes. Another 294,584 bytes com
 | [ComponentMetadata.cpp](Code/Engine/Components/ComponentMetadata.cpp) | 3,660 |
 | [JPSComponentTemplate.cpp](Code/Engine/Components/JPSComponentTemplate.cpp) | 3,524 |
 | [Hud.cpp](Code/Game/SceneApp/Hud.cpp) | 3,460 |
+| [DescriptorMethods.cpp](Code/Engine/Components/DescriptorMethods.cpp) | 3,308 |
 | [BeetleworxCrawlerSpin.cpp](Code/Game/AI/BeetleworxCrawlerSpin.cpp) | 2,796 |
 | [ComponentFactories.cpp](Code/Engine/Components/ComponentFactories.cpp) | 2,736 |
 | [ScriptArgs.cpp](Code/Engine/Scripting/ScriptArgs.cpp) | 2,048 |
@@ -66,6 +68,7 @@ Named source files account for 478,344 REL code bytes. Another 294,584 bytes com
 | [ComponentLookup.cpp](Code/Engine/Components/ComponentLookup.cpp) | 180 |
 | [PropertyDescriptor.cpp](Code/Engine/Components/PropertyDescriptor.cpp) | 132 |
 | [CameraOverrideComponent.cpp](Code/Engine/Components/CameraOverrideComponent.cpp) | 72 |
+| [JPSLightComponent.cpp](Code/Engine/Components/JPSLightComponent.cpp) | 32 |
 
 ## Named REL read-only data
 
@@ -79,16 +82,22 @@ Named source files account for 478,344 REL code bytes. Another 294,584 bytes com
 | [ComponentStrings.cpp](Code/Game/SceneApp/ComponentStrings.cpp) | 8,456 |
 | [LuaApiStrings.cpp](Code/Engine/Scripting/Lua/LuaApiStrings.cpp) | 40 |
 
+## Named REL writable data
+
+| Source | Data bytes |
+|---|---:|
+| [DeathRewardPalettes.cpp](Code/Engine/Components/DeathRewardPalettes.cpp) | 544 |
+
 ## files/MickeyF213923.213924.rel
 
 | Region | File offset | Address | Bytes | Recovered |
 |---|---:|---:|---:|---:|
 | header + table | 00000000 |  | 324 | 0 |
-| section 1 (code) | 00000144 |  | 4899484 | 774556 |
+| section 1 (code) | 00000144 |  | 4899484 | 787512 |
 | section 2 | 004AC3E0 |  | 170712 | 149992 |
 | section 3 | 004D5EB8 |  | 276 | 4 |
 | section 4 | 004D5FCC |  | 12 | 8 |
-| section 7 | 004D5FD8 |  | 309600 | 0 |
+| section 7 | 004D5FD8 |  | 309600 | 544 |
 | section 8 |  |  | 461836 | 0 |
 | imports | 00521938 |  | 16 | 0 |
 | relocations | 00521948 |  | 1425200 | 0 |
