@@ -1,9 +1,7 @@
 // The name array owns references. Its inner resize loop is still a retail range.
-#ifdef RANGE_NameCollectionAccess
 #include "Components/ComponentProperties.h"
+#if defined(RANGE_NameCollectionAccess) || defined(RANGE_NameCollectionInit) || defined(RANGE_NameCollectionStorage)
 #define RANGE_NameCollection
-#else
-#include "Components/PropertyMetadata.h"
 #endif
 
 typedef SCALAR_TYPE Element;
@@ -14,6 +12,7 @@ typedef unsigned short Index;
 struct ArrayDescriptor : PropertyDescriptor {
     void (*write)(ComponentProperties*, Value*, const Items*);
     const Items* (*read)(ComponentProperties*, Value*);
+    void (*writeElement)(ComponentProperties*, Value*, const Element*, unsigned);
 };
 
 struct AllocationTag {
@@ -50,7 +49,24 @@ Element DefaultItem();
 Element DefaultItem();
 #endif
 
-#ifndef RANGE_NameCollectionAccess
+#ifdef InitElement
+void InitElement(Value* self, const Element* input, unsigned index) {
+    Items* items = MutableItems(self);
+    items->data[Index(index)] = *input;
+}
+#endif
+
+#ifdef InitScalar
+void InitScalar(Value*, const void*) {}
+#endif
+}
+
+#ifdef ExternalAsset
+#include "Components/PropertyMetadata.h"
+#endif
+
+extern "C" {
+#ifdef ResizeCollection
 void ResizeCollection(Value* self, int requested) {
 #ifdef RANGE_NameCollection
     Name initial;
@@ -65,13 +81,15 @@ void ResizeCollection(Value* self, int requested) {
 
 #endif
 
-#ifndef RANGE_NameCollection
+#if defined(ResizeCollection) && !defined(RANGE_NameCollection)
 // Double the capacity unless the request is larger or the index would overflow.
 inline int Growth(Index capacity, Index requested) {
     if (capacity > 0x7fff)
         return 0xffff - capacity;
     return requested > Index(capacity * 2) ? requested - capacity : capacity;
 }
+
+#endif
 
 inline void Grow(Items* items, Index extra) {
     Index next = items->capacity + extra;
@@ -82,6 +100,7 @@ inline void Grow(Items* items, Index extra) {
     items->capacity = next;
 }
 
+#if defined(ResizeCollection) && !defined(RANGE_NameCollection)
 inline void Reserve(Items* items, int requested) {
     Index current = items->capacity;
     if (requested > current) {
@@ -113,7 +132,7 @@ void SetCount(Items* items, int requested, const Element& initial) {
 
 #endif
 
-#if !defined(RANGE_NameCollection) || defined(RANGE_NameCollectionAccess)
+#ifdef CollectionSize
 #ifdef RANGE_NameCollection
 void ConstructItem(const ArrayAllocator&, Name* slot, Name* value) {
     if (slot) {
@@ -142,5 +161,136 @@ const Items* ReadCollection(Value* self, ComponentProperties* owner) {
 }
 
 PropertyDescriptor* GetDescriptor(Value* self) { return self->Descriptor(); }
+#endif
+
+#if defined(CloneCollection) || defined(InitCollection)
+extern const char collectionDispatch[];
+extern const Items defaultItems;
+Items* AssignItems(Items*, const Items*);
+
+#ifdef RANGE_NameCollection
+void SetExactCount(Items*, Index);
+void CopyItem(const ArrayAllocator&, Name*, const Name*);
+#endif
+void FreeItems(const ArrayAllocator&, Element*);
+
+inline void Compact(Items* items) {
+    if (items->count != items->capacity && items->data) {
+        if (items->count)
+            items->data = ReallocateItems(ArrayAllocator(), items->data, items->count, items->count, AllocationTag());
+        else {
+            FreeItems(ArrayAllocator(), items->data);
+            items->data = 0;
+        }
+        items->capacity = items->count;
+    }
+}
+
+#ifndef RANGE_NameCollection
+// Cloning allocates only as many slots as the source currently uses.
+inline void SetExactCount(Items* items, Index size) {
+    if (size > items->count && size > items->capacity) {
+        int extra = size - items->capacity;
+        if (extra > 0)
+            Grow(items, extra);
+    }
+    items->count = size;
+    Compact(items);
+}
+#endif
+
+inline void CopyItems(Items* dest, const Items* source) {
+    SetExactCount(dest, source->count);
+    for (Index i = 0; i < dest->count; ++i) {
+#ifdef RANGE_NameCollection
+        CopyItem(ArrayAllocator(), &dest->data[i], &source->data[i]);
+#else
+        dest->data[i] = source->data[i];
+#endif
+    }
+}
+
+#if defined(InitCollection) && !defined(RANGE_Point3CollectionInit)
+Items* MutableItems(Value* self) { return &self->items; }
+#endif
+
+#ifdef CloneCollection
+Value* CloneCollection(Value* self) {
+    Value* copy = static_cast<Value*>(self->Descriptor()->CreateValue());
+    CopyItems(&copy->items, &self->items);
+    return copy;
+}
+
+#endif
+#endif
+
+#ifdef WriteElement
+void WriteElement(Value* self, ComponentProperties* owner, const Element* input, unsigned index) {
+    ArrayDescriptor* descriptor = static_cast<ArrayDescriptor*>(self->Descriptor());
+    descriptor->writeElement(owner, self, input, index);
+}
+#endif
+
+#ifdef InitCollection
+void InitCollection(Value* self, const Items* source) {
+    CopyItems(&self->items, source);
+}
+#ifdef RANGE_NameCollection
+void CopyItem(const ArrayAllocator&, Name* slot, const Name* source) {
+    CopyInternedName(slot, *source);
+}
+#endif
+#endif
+
+#ifdef CloneCollection
+struct CollectionStorage {
+    const void* dispatch;
+    Items items;
+};
+
+CollectionStorage* InitializeCollection(CollectionStorage* self) {
+    self->dispatch = collectionDispatch;
+    self->items.data = 0;
+    self->items.count = 0;
+    self->items.capacity = 0;
+    AssignItems(&self->items, &defaultItems);
+    return self;
+}
+
+#ifndef RANGE_NameCollection
+Items* AssignItems(Items* dest, const Items* source) {
+    SetExactCount(dest, source->count);
+    for (Index i = 0; i < dest->count; ++i)
+        dest->data[i] = source->data[i];
+    return dest;
+}
+#endif
+#endif
+
+#ifdef RANGE_NameCollectionStorage
+void FreeItems(const ArrayAllocator&, Element*);
+
+void CompactNames(Items* items) {
+    if (items->count != items->capacity && items->data) {
+        if (items->count)
+            items->data = ReallocateItems(ArrayAllocator(), items->data, items->count, items->count, AllocationTag());
+        else {
+            FreeItems(ArrayAllocator(), items->data);
+            items->data = 0;
+        }
+        items->capacity = items->count;
+    }
+}
+
+void GrowNames(Items* items, int extra) {
+    if (extra <= 0)
+        return;
+    Index next = items->capacity + Index(extra);
+    if (items->data)
+        items->data = ReallocateItems(ArrayAllocator(), items->data, items->count, next, AllocationTag());
+    else
+        items->data = AllocateItems(ArrayAllocator(), next * sizeof(Element), AllocationTag());
+    items->capacity = next;
+}
 #endif
 }

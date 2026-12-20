@@ -129,6 +129,10 @@ The index identifies all 910 bindings by the primitive-name method in dispatch s
 
 [ArrayProperty](../Code/Engine/Components/ArrayProperty.cpp) covers eight array families. Each array stores a data pointer, a 16-bit count and a 16-bit capacity. Growing an array fills the new slots with its type-specific default. Interned names require reference management. The inner name resize function at REL .text+0x13BAA0 still comes from the retail object. Its wrapper and element construction match independently.
 
+All eight array families clone through slot 0x30. The descriptor creates a new value and the clone copies the live entries. Ordinary arrays compact their storage to the source count. Name arrays call a separate sizing routine and copy interned references through a helper. The ordinary growth path can reserve extra capacity, so copying the allocated block would be incorrect.
+
+The index checks the clone and element callbacks on 128 array properties. The Hardware Light Affected Entities property on JPSLightComponent has its own element writer at REL .text+0x3A6FD0. Its two address relocations load the same descriptor storage as the getter at 0x3A6FF0. The writer calls the callback at descriptor offset 0x20 directly. This method, the name assignment path and the point and name element initializers still use retail code.
+
 [PropertyMetadata](../Code/Engine/Components/PropertyMetadata.h) implements the five shared descriptor queries. The semantic type, name, display label and description occupy slots 0x1C through 0x28. The external asset flag follows at 0x2C. Slot 0x34 forwards to the concrete descriptor getter at 0x44.
 
 ## Component initialization and lifetime

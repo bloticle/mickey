@@ -9174,28 +9174,67 @@ Code/Engine/Components/ColorAScalar.cpp:
     .text start:0x003EC8BC end:0x003ECA88
 
 Code/Engine/Components/NameCollection.cpp:
-    .text start:0x0013B954 end:0x0013BAA0
+    .text start:0x0013B950 end:0x0013BAA0
 
 Code/Engine/Components/IntCollection.cpp:
-    .text start:0x0013C168 end:0x0013C574
+    .text start:0x0013C11C end:0x0013C8A0
 
 Code/Engine/Components/BoolCollection.cpp:
-    .text start:0x0013C8EC end:0x0013CCF4
+    .text start:0x0013C8A0 end:0x0013D020
 
 Code/Engine/Components/FloatCollection.cpp:
-    .text start:0x0013D06C end:0x0013D47C
+    .text start:0x0013D020 end:0x0013D7A8
 
 Code/Engine/Components/Point3Collection.cpp:
-    .text start:0x0033CE54 end:0x0033D2C4
+    .text start:0x0033CE50 end:0x0033D628
 
 Code/Engine/Components/EntityCollection.cpp:
-    .text start:0x0033D674 end:0x0033DA80
+    .text start:0x0033D628 end:0x0033DDAC
 
 Code/Engine/Components/UnsignedCollection.cpp:
-    .text start:0x0033DDF8 end:0x0033E204
+    .text start:0x0033DDAC end:0x0033E530
 
 Code/Engine/Components/UShortCollection.cpp:
-    .text start:0x0033E57C end:0x0033E988
+    .text start:0x0033E530 end:0x0033ECB4
 
 Code/Engine/Components/NameCollectionAccess.cpp:
-    .text start:0x0013BC18 end:0x0013BD6C
+    .text start:0x0013BC18 end:0x0013BEF4
+
+Code/Engine/Components/IntCollectionInit.cpp:
+    .text start:0x001246B4 end:0x00124888
+
+Code/Engine/Components/BoolCollectionInit.cpp:
+    .text start:0x00124890 end:0x00124A64
+
+Code/Engine/Components/FloatCollectionInit.cpp:
+    .text start:0x00124A6C end:0x00124C40
+
+Code/Engine/Components/Point3CollectionWriter.cpp:
+    .text start:0x0013D7A8 end:0x0013D824
+
+Code/Engine/Components/Point3CollectionInit.cpp:
+    .text start:0x003312B4 end:0x00331420
+
+Code/Engine/Components/EntityCollectionWriter.cpp:
+    .text start:0x00124C50 end:0x00124CCC
+
+Code/Engine/Components/EntityCollectionInit.cpp:
+    .text start:0x00331420 end:0x00331578
+
+Code/Engine/Components/UnsignedCollectionWriter.cpp:
+    .text start:0x0013D8A8 end:0x0013D924
+
+Code/Engine/Components/UnsignedCollectionInit.cpp:
+    .text start:0x00331578 end:0x003316D0
+
+Code/Engine/Components/UShortCollectionWriter.cpp:
+    .text start:0x0013D824 end:0x0013D8A0
+
+Code/Engine/Components/UShortCollectionInit.cpp:
+    .text start:0x003316D0 end:0x00331828
+
+Code/Engine/Components/NameCollectionInit.cpp:
+    .text start:0x0012442C end:0x00124518
+
+Code/Engine/Components/NameCollectionStorage.cpp:
+    .text start:0x0013BFE4 end:0x0013C11C

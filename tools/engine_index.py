@@ -244,14 +244,18 @@ def index_readers(db):
 def typed_descriptors(rows):
     """Identify each property family by its primitive getter and check its other slots."""
     from tools.gameplay_bindings import gameplay_bindings
-    module, _, _, symbols = reference()
+    module, _, refs, symbols = reference()
     _, pointers = descriptor_data()
     units = gameplay_bindings()
     units['NameCollection'].update(units.pop('NameCollectionAccess'))
     families = {}
     for unit, methods in units.items():
-        if 'SCALAR_TYPE' not in methods:
+        if 'SCALAR_TYPE' not in methods or 'PrimitiveName' not in methods:
             continue
+        if unit.endswith('Collection'):
+            for part in (unit + 'Init', unit + 'Writer'):
+                if part in units and 'WriteElement' in units[part]:
+                    methods['WriteElement'] = units[part]['WriteElement']
         getter = symbols[methods['PrimitiveName']][2]
         if getter in families:
             raise ValueError(f'Ambiguous property family for {getter:X}')
@@ -267,7 +271,8 @@ def typed_descriptors(rows):
         0x48: 'ReadScalar', 0x4C: 'WriteScalar'
     }
     collection = {
-        0x10: 'CollectionSize', 0x14: 'ResizeCollection',
+        0x10: 'CollectionSize', 0x14: 'ResizeCollection', 0x30: 'CloneCollection',
+        0x38: 'InitScalar', 0x3C: 'InitElement', 0x40: 'WriteElement',
         0x48: 'ReadCollection', 0x4C: 'WriteCollection'
     }
     for row in rows:
@@ -278,7 +283,16 @@ def typed_descriptors(rows):
         for slot, name in {**common, **slots}.items():
             if name not in methods and name in ('ReadScalar', 'WriteScalar'):
                 continue
-            address = symbols[methods[name]][2]
+            if name == 'WriteElement' and row[5:7] == ('JPSLightComponent', 'Hardware Light Affected Entities'):
+                # This override loads the registered descriptor directly, bypassing slot 0x44.
+                address = symbols['fn_1_3A6FD0'][2]
+                if refs.get(address) != (module, 8, 6, row[1], 2) or refs.get(address + 8) != (module, 8, 4, row[1], 2):
+                    raise ValueError('Hardware light writer references the wrong descriptor')
+            elif name == 'InitElement' and unit in ('NameCollection', 'Point3Collection'):
+                base = symbols[methods['collectionDispatch']][2]
+                address = pointers[base + slot][3]
+            else:
+                address = symbols[methods[name]][2]
             if pointers.get(table + slot) != (module, 1, 1, address, 0):
                 raise ValueError(f'{unit} {name} differs at .data+{table + slot:X}')
         yield (*row, unit)

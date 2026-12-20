@@ -1462,7 +1462,8 @@
     "SetCount": "fn_1_13BAA0",
     "MutableItems": "fn_1_12442C",
     "DefaultItem": "fn_1_124DA4",
-    "DestroyName": "fn_1_714"
+    "DestroyName": "fn_1_714",
+    "InitScalar": "fn_1_13B950"
   },
   "IntCollection": {
     "SCALAR_TYPE": "int",
@@ -1484,7 +1485,15 @@
     "MutableItems": "fn_1_1246B4",
     "ReallocateItems": "fn_1_11F998",
     "AllocateItems": "fn_1_11F9D4",
-    "GetItems": "fn_1_124888"
+    "GetItems": "fn_1_124888",
+    "CloneCollection": "fn_1_13C574",
+    "InitializeCollection": "fn_1_13C6F4",
+    "AssignItems": "fn_1_13C74C",
+    "collectionDispatch": "lbl_1_data_D540",
+    "defaultItems": "lbl_1_bss_4E00",
+    "FreeItems": "fn_1_11F9CC",
+    "InitElement": "fn_1_13C11C",
+    "InitScalar": "fn_1_13C164"
   },
   "BoolCollection": {
     "SCALAR_TYPE": "PropertyByte",
@@ -1506,7 +1515,15 @@
     "MutableItems": "fn_1_124890",
     "ReallocateItems": "fn_1_136F0C",
     "AllocateItems": "fn_1_136F48",
-    "GetItems": "fn_1_124A64"
+    "GetItems": "fn_1_124A64",
+    "CloneCollection": "fn_1_13CCF4",
+    "InitializeCollection": "fn_1_13CE74",
+    "AssignItems": "fn_1_13CECC",
+    "collectionDispatch": "lbl_1_data_D4F0",
+    "defaultItems": "lbl_1_bss_4DF8",
+    "FreeItems": "fn_1_136F40",
+    "InitElement": "fn_1_13C8A0",
+    "InitScalar": "fn_1_13C8E8"
   },
   "FloatCollection": {
     "SCALAR_TYPE": "float",
@@ -1529,7 +1546,15 @@
     "ReallocateItems": "fn_1_11FA70",
     "AllocateItems": "fn_1_11FAAC",
     "GetItems": "fn_1_124C40",
-    "zeroFloat": "lbl_1_rodata_8"
+    "zeroFloat": "lbl_1_rodata_8",
+    "CloneCollection": "fn_1_13D47C",
+    "InitializeCollection": "fn_1_13D5FC",
+    "AssignItems": "fn_1_13D654",
+    "collectionDispatch": "lbl_1_data_D4A0",
+    "defaultItems": "lbl_1_bss_4DF0",
+    "FreeItems": "fn_1_11FAA4",
+    "InitElement": "fn_1_13D020",
+    "InitScalar": "fn_1_13D068"
   },
   "Point3Collection": {
     "SCALAR_TYPE": "PropertyTriple",
@@ -1552,7 +1577,14 @@
     "ReallocateItems": "fn_1_32F0B0",
     "AllocateItems": "fn_1_32F0E4",
     "GetItems": "fn_1_124C48",
-    "zeroPoint": "lbl_80767140"
+    "zeroPoint": "lbl_80767140",
+    "CloneCollection": "fn_1_33D2C4",
+    "InitializeCollection": "fn_1_33D460",
+    "AssignItems": "fn_1_33D4B8",
+    "collectionDispatch": "lbl_1_data_23E28",
+    "defaultItems": "lbl_1_bss_2C0B8",
+    "FreeItems": "fn_1_2A1434",
+    "InitScalar": "fn_1_33CE50"
   },
   "EntityCollection": {
     "SCALAR_TYPE": "JPSGeneralEntity*",
@@ -1574,7 +1606,15 @@
     "MutableItems": "fn_1_331420",
     "ReallocateItems": "fn_1_2A1578",
     "AllocateItems": "fn_1_2A15B4",
-    "GetItems": "fn_1_14CE68"
+    "GetItems": "fn_1_14CE68",
+    "CloneCollection": "fn_1_33DA80",
+    "InitializeCollection": "fn_1_33DC00",
+    "AssignItems": "fn_1_33DC58",
+    "collectionDispatch": "lbl_1_data_23DD8",
+    "defaultItems": "lbl_1_bss_2C0B0",
+    "FreeItems": "fn_1_2A15AC",
+    "InitElement": "fn_1_33D628",
+    "InitScalar": "fn_1_33D670"
   },
   "UnsignedCollection": {
     "SCALAR_TYPE": "unsigned",
@@ -1596,7 +1636,15 @@
     "MutableItems": "fn_1_331578",
     "ReallocateItems": "fn_1_11FA04",
     "AllocateItems": "fn_1_11FA40",
-    "GetItems": "fn_1_13D924"
+    "GetItems": "fn_1_13D924",
+    "CloneCollection": "fn_1_33E204",
+    "InitializeCollection": "fn_1_33E384",
+    "AssignItems": "fn_1_33E3DC",
+    "collectionDispatch": "lbl_1_data_23D88",
+    "defaultItems": "lbl_1_bss_2C0A8",
+    "FreeItems": "fn_1_11FA38",
+    "InitElement": "fn_1_33DDAC",
+    "InitScalar": "fn_1_33DDF4"
   },
   "UShortCollection": {
     "SCALAR_TYPE": "PropertyUShort",
@@ -1618,7 +1666,15 @@
     "MutableItems": "fn_1_3316D0",
     "ReallocateItems": "fn_1_2A12F0",
     "AllocateItems": "fn_1_2A132C",
-    "GetItems": "fn_1_13D8A0"
+    "GetItems": "fn_1_13D8A0",
+    "CloneCollection": "fn_1_33E988",
+    "InitializeCollection": "fn_1_33EB08",
+    "AssignItems": "fn_1_33EB60",
+    "collectionDispatch": "lbl_1_data_23D38",
+    "defaultItems": "lbl_1_bss_2C0A0",
+    "FreeItems": "fn_1_2A1324",
+    "InitElement": "fn_1_33E530",
+    "InitScalar": "fn_1_33E578"
   },
   "NameCollectionAccess": {
     "SCALAR_TYPE": "Name",
@@ -1631,6 +1687,105 @@
     "ReadCollection": "fn_1_13BD04",
     "GetDescriptor": "fn_1_13BD5C",
     "GetItems": "fn_1_1246AC",
-    "RetainName": "fn_1_1128"
+    "RetainName": "fn_1_1128",
+    "CloneCollection": "fn_1_13BD6C",
+    "InitializeCollection": "fn_1_13BE9C",
+    "AssignItems": "fn_1_13BEF4",
+    "collectionDispatch": "lbl_1_data_D590",
+    "defaultItems": "lbl_1_bss_4E08",
+    "SetExactCount": "fn_1_124518",
+    "CopyItem": "fn_1_1244C4",
+    "WriteElement": "fn_1_13BE20"
+  },
+  "IntCollectionInit": {
+    "SCALAR_TYPE": "int",
+    "MutableItems": "fn_1_1246B4",
+    "WriteElement": "fn_1_1246BC",
+    "InitCollection": "fn_1_124738",
+    "ReallocateItems": "fn_1_11F998",
+    "AllocateItems": "fn_1_11F9D4",
+    "FreeItems": "fn_1_11F9CC"
+  },
+  "BoolCollectionInit": {
+    "SCALAR_TYPE": "PropertyByte",
+    "MutableItems": "fn_1_124890",
+    "WriteElement": "fn_1_124898",
+    "InitCollection": "fn_1_124914",
+    "ReallocateItems": "fn_1_136F0C",
+    "AllocateItems": "fn_1_136F48",
+    "FreeItems": "fn_1_136F40"
+  },
+  "FloatCollectionInit": {
+    "SCALAR_TYPE": "float",
+    "MutableItems": "fn_1_124A6C",
+    "WriteElement": "fn_1_124A74",
+    "InitCollection": "fn_1_124AF0",
+    "ReallocateItems": "fn_1_11FA70",
+    "AllocateItems": "fn_1_11FAAC",
+    "FreeItems": "fn_1_11FAA4"
+  },
+  "Point3CollectionWriter": {
+    "SCALAR_TYPE": "PropertyTriple",
+    "WriteElement": "fn_1_13D7A8"
+  },
+  "Point3CollectionInit": {
+    "SCALAR_TYPE": "PropertyTriple",
+    "InitCollection": "fn_1_3312B4",
+    "ReallocateItems": "fn_1_32F0B0",
+    "AllocateItems": "fn_1_32F0E4",
+    "FreeItems": "fn_1_2A1434"
+  },
+  "EntityCollectionWriter": {
+    "SCALAR_TYPE": "JPSGeneralEntity*",
+    "WriteElement": "fn_1_124C50"
+  },
+  "EntityCollectionInit": {
+    "SCALAR_TYPE": "JPSGeneralEntity*",
+    "MutableItems": "fn_1_331420",
+    "InitCollection": "fn_1_331428",
+    "ReallocateItems": "fn_1_2A1578",
+    "AllocateItems": "fn_1_2A15B4",
+    "FreeItems": "fn_1_2A15AC"
+  },
+  "UnsignedCollectionWriter": {
+    "SCALAR_TYPE": "unsigned",
+    "WriteElement": "fn_1_13D8A8"
+  },
+  "UnsignedCollectionInit": {
+    "SCALAR_TYPE": "unsigned",
+    "MutableItems": "fn_1_331578",
+    "InitCollection": "fn_1_331580",
+    "ReallocateItems": "fn_1_11FA04",
+    "AllocateItems": "fn_1_11FA40",
+    "FreeItems": "fn_1_11FA38"
+  },
+  "UShortCollectionWriter": {
+    "SCALAR_TYPE": "PropertyUShort",
+    "WriteElement": "fn_1_13D824"
+  },
+  "UShortCollectionInit": {
+    "SCALAR_TYPE": "PropertyUShort",
+    "MutableItems": "fn_1_3316D0",
+    "InitCollection": "fn_1_3316D8",
+    "ReallocateItems": "fn_1_2A12F0",
+    "AllocateItems": "fn_1_2A132C",
+    "FreeItems": "fn_1_2A1324"
+  },
+  "NameCollectionInit": {
+    "SCALAR_TYPE": "Name",
+    "MutableItems": "fn_1_12442C",
+    "InitCollection": "fn_1_124434",
+    "SetExactCount": "fn_1_124518",
+    "CopyItem": "fn_1_1244C4",
+    "RetainName": "fn_1_1128",
+    "ReleaseName": "fn_1_ABC"
+  },
+  "NameCollectionStorage": {
+    "SCALAR_TYPE": "Name",
+    "CompactNames": "fn_1_13BFE4",
+    "GrowNames": "fn_1_13C078",
+    "FreeItems": "fn_1_11E4B8",
+    "ReallocateItems": "fn_1_11E3E4",
+    "AllocateItems": "fn_1_11E4C0"
   }
 }

@@ -2,14 +2,14 @@
 
 Counts cover linked source ranges in the mixed build. Eight bytes of DOL zero-initialized arena state are excluded from file totals. The REL exception index remains unrecovered. Offsets and addresses are hexadecimal. BSS occupies no file bytes.
 
-**917,028 of 14,124,120 file bytes** are attributed to linked source (6.4926%). Both binaries still depend on retail objects.
+**927,468 of 14,124,120 file bytes** are attributed to linked source (6.5666%). Both binaries still depend on retail objects.
 
 | Target | Recovered | Remaining |
 |---|---:|---:|
 | sys/main.dol | 2,908 | 7,315,588 |
-| files/MickeyF213923.213924.rel | 914,120 | 5,891,504 |
+| files/MickeyF213923.213924.rel | 924,560 | 5,881,064 |
 
-Named source files account for 467,904 REL code bytes. Another 294,584 bytes come from shared implementations whose class identities are unresolved.
+Named source files account for 478,344 REL code bytes. Another 294,584 bytes come from shared implementations whose class identities are unresolved.
 
 ## Unidentified REL classes
 
@@ -31,11 +31,11 @@ Named source files account for 467,904 REL code bytes. Another 294,584 bytes com
 | [ComponentIdentity.cpp](Code/Engine/Components/ComponentIdentity.cpp) | 29,552 |
 | [PropertyNames.cpp](Code/Engine/Components/PropertyNames.cpp) | 25,624 |
 | [RegisteredTypeName.cpp](Code/Engine/RegisteredTypeName.cpp) | 22,792 |
+| [ArrayProperty.cpp](Code/Engine/Components/ArrayProperty.cpp) | 18,464 |
 | [CameraController.cpp](Code/Game/SceneApp/CameraController.cpp) | 18,240 |
 | [ComponentProperties.cpp](Code/Engine/Components/ComponentProperties.cpp) | 16,968 |
 | [FloatFactories.cpp](Code/Engine/Components/FloatFactories.cpp) | 12,204 |
 | [PropertyBindings.cpp](Code/Engine/Components/PropertyBindings.cpp) | 10,920 |
-| [ArrayProperty.cpp](Code/Engine/Components/ArrayProperty.cpp) | 8,024 |
 | [JPSGeneralEntity.cpp](Code/Engine/Entities/JPSGeneralEntity.cpp) | 7,496 |
 | [MickeyPlayerControllerComponent.cpp](Code/Engine/Components/MickeyPlayerControllerComponent.cpp) | 6,112 |
 | [ScalarProperty.cpp](Code/Engine/Components/ScalarProperty.cpp) | 5,868 |
@@ -84,7 +84,7 @@ Named source files account for 467,904 REL code bytes. Another 294,584 bytes com
 | Region | File offset | Address | Bytes | Recovered |
 |---|---:|---:|---:|---:|
 | header + table | 00000000 |  | 324 | 0 |
-| section 1 (code) | 00000144 |  | 4899484 | 764116 |
+| section 1 (code) | 00000144 |  | 4899484 | 774556 |
 | section 2 | 004AC3E0 |  | 170712 | 149992 |
 | section 3 | 004D5EB8 |  | 276 | 4 |
 | section 4 | 004D5FCC |  | 12 | 8 |

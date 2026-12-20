@@ -172,6 +172,19 @@
     "EntityCollection",
     "UnsignedCollection",
     "UShortCollection",
-    "NameCollectionAccess"
+    "NameCollectionAccess",
+    "IntCollectionInit",
+    "BoolCollectionInit",
+    "FloatCollectionInit",
+    "Point3CollectionWriter",
+    "Point3CollectionInit",
+    "EntityCollectionWriter",
+    "EntityCollectionInit",
+    "UnsignedCollectionWriter",
+    "UnsignedCollectionInit",
+    "UShortCollectionWriter",
+    "UShortCollectionInit",
+    "NameCollectionInit",
+    "NameCollectionStorage"
   ]
 }
