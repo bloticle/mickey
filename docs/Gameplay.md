@@ -2,13 +2,17 @@
 
 All offsets below refer to the USA Wii release, SEME4Q revision 0, REL 1 `.text` unless noted. The source groups related functions for reading. Names and partial class layouts remain provisional.
 
+## Property defaults
+
+The [float property index](FloatProperties.md) traces 107 factory registrations. For example, the default for `DynamicRewardLifetime` is 20 and the default for `DynamicRewardPendingTime` is 1.3. The property name, descriptor table, constructor and default all come from the same retail module. These numbers describe initial state before any overrides.
+
 ## Source map
 
 Each source file groups the recovered behavior for a class or closely related set of routines. The retail link still interleaves these methods with unrecovered code. The build selects ranges from the same source through [source groups](../config/source_groups.json). The ranges describe the current reconstruction and may cross original object boundaries.
 
 | System | Read here | Still missing |
 | --- | --- | --- |
-| Beetleworx | [Crawler spin](../Code/Game/AI/BeetleworxCrawlerSpin.cpp) | Full spin update and child collider control |
+| Beetleworx | [Crawler spin](../Code/Game/AI/BeetleworxCrawlerSpin.cpp) | Full spin update, phase changes and impact distribution |
 | Damage reactions | [Reaction timer and type identifiers](../Code/Game/AI/DamageReaction.cpp) | Complete damage application and names for the ID domains |
 | Brush | [Input, effects, aiming and streams](../Code/Game/SceneApp/Brush.cpp) | Complete firing update and shared object layout |
 | Player motion | [Movement, ledges, fall damage and jump events](../Code/Engine/Components/MickeyPlayerMotionControllerComponent.cpp) | Full movement loop and mantle query |

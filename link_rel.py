@@ -4,6 +4,7 @@ def module(split):
     m=json.loads((split/'config.json').read_text())['modules'][0]
     objects=[]
     jobs=[]
+    float_factories=json.loads(Path('config/float_factories.json').read_text())
     array_calls=json.loads(Path('config/array_insert.json').read_text())
     type_names=json.loads(Path('config/type_names.json').read_text())
     lists=json.loads(Path('config/property_lists.json').read_text())
@@ -50,6 +51,15 @@ def module(split):
                 else:
                     aliases+=['-D'+key,'-DResizeBytes=fn_805003CC',
                               '-DAllocateBytes=fn_80500264','-DReleaseBytes=fn_805005C4']
+            elif key in float_factories:
+                source=source_for(source)
+                ctor,table,value,accessor=float_factories[key]
+                start=int(key.removeprefix('FloatFactory_'),16)
+                aliases=['-sdata','0','-sdata2','0','-DAllocate=fn_804FFB1C',
+                         f'-DCreate=fn_1_{start:X}','-DInitialize='+ctor,
+                         '-DdispatchTable='+table,'-DinitialValue='+value]
+                if accessor:
+                    aliases.append(f'-DWriteDefault=fn_1_{start+100:X}')
             elif Path(source).stem.startswith('TypeName_'):
                 key=Path(source).stem.removeprefix('TypeName_')
                 a,base,offset,storage=type_names[key]
