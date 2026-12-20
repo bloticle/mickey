@@ -2646,14 +2646,8 @@ Code/Engine/Components/FloatFactory_3E712C.cpp:
 Code/Engine/Components/FloatFactory_3E8594.cpp:
     .text start:0x003E8594 end:0x003E8608
 
-Code/Engine/Components/ComponentProperties.cpp:
-    .text start:0x00045248 end:0x000454C8
-
 Code/Engine/Components/PropertyValue.cpp:
     .text start:0x00145C0C end:0x00145CC4
-
-Code/Engine/Components/BoolArrayValue.cpp:
-    .text start:0x00124A64 end:0x00124A6C
 
 Code/Engine/Components/PropertyDefaults.cpp:
     .text start:0x001EA8D8 end:0x001EAD3C
@@ -6118,3 +6112,90 @@ Code/Engine/Components/Descriptors_VendingComponent.cpp:
 
 Code/Engine/Components/Descriptors_WeaponComponent.cpp:
     .text start:0x003D9B90 end:0x003D9BAC
+
+Code/Engine/Components/ReadNameProperty.cpp:
+    .text start:0x00000ED4 end:0x00001128
+
+Code/Engine/Components/ReadNameScalarProperty.cpp:
+    .text start:0x00001234 end:0x000012A8
+
+Code/Engine/Components/ReadFloatProperty.cpp:
+    .text start:0x00001F28 end:0x000021A8
+
+Code/Engine/Components/ReadIntProperty.cpp:
+    .text start:0x00013344 end:0x000135C4
+
+Code/Engine/Components/ReadBoolProperty.cpp:
+    .text start:0x00045248 end:0x000454C8
+
+Code/Engine/Components/ReadMatrixProperty.cpp:
+    .text start:0x00097360 end:0x00097668
+
+Code/Engine/Components/ReadPoint3Property.cpp:
+    .text start:0x000CAE9C end:0x000CB140
+
+Code/Engine/Components/NameArrayAccessor.cpp:
+    .text start:0x001246AC end:0x001246B4
+
+Code/Engine/Components/IntArrayAccessor.cpp:
+    .text start:0x00124888 end:0x00124890
+
+Code/Engine/Components/BoolArrayAccessor.cpp:
+    .text start:0x00124A64 end:0x00124A6C
+
+Code/Engine/Components/FloatArrayAccessor.cpp:
+    .text start:0x00124C40 end:0x00124C48
+
+Code/Engine/Components/Point3ArrayAccessor.cpp:
+    .text start:0x00124C48 end:0x00124C50
+
+Code/Engine/Components/MatrixArrayAccessor.cpp:
+    .text start:0x00124CCC end:0x00124CD4
+
+Code/Engine/Components/ReadUnsignedProperty.cpp:
+    .text start:0x00130C8C end:0x00130F0C
+
+Code/Engine/Components/ReadShortProperty.cpp:
+    .text start:0x00130F0C end:0x0013118C
+
+Code/Engine/Components/ReadUShortProperty.cpp:
+    .text start:0x0013118C end:0x0013140C
+
+Code/Engine/Components/ReadPoint2Property.cpp:
+    .text start:0x0013140C end:0x0013169C
+
+Code/Engine/Components/ReadRotationProperty.cpp:
+    .text start:0x0013169C end:0x0013194C
+
+Code/Engine/Components/ReadColorProperty.cpp:
+    .text start:0x0013194C end:0x00131BF0
+
+Code/Engine/Components/ReadColorAProperty.cpp:
+    .text start:0x00131BF0 end:0x00131EA0
+
+Code/Engine/Components/ReadObjectProperty.cpp:
+    .text start:0x00131EA0 end:0x00132120
+
+Code/Engine/Components/UShortArrayAccessor.cpp:
+    .text start:0x0013D8A0 end:0x0013D8A8
+
+Code/Engine/Components/UnsignedArrayAccessor.cpp:
+    .text start:0x0013D924 end:0x0013D92C
+
+Code/Engine/Components/ShortArrayAccessor.cpp:
+    .text start:0x0013D92C end:0x0013D934
+
+Code/Engine/Components/Point2ArrayAccessor.cpp:
+    .text start:0x0013D934 end:0x0013D93C
+
+Code/Engine/Components/RotationArrayAccessor.cpp:
+    .text start:0x0013D93C end:0x0013D944
+
+Code/Engine/Components/ColorArrayAccessor.cpp:
+    .text start:0x0013D944 end:0x0013D94C
+
+Code/Engine/Components/ColorAArrayAccessor.cpp:
+    .text start:0x0013D94C end:0x0013D954
+
+Code/Engine/Components/ObjectArrayAccessor.cpp:
+    .text start:0x0013D954 end:0x0013D95C

@@ -1,5 +1,5 @@
 from tools.gameplay_bindings import gameplay_bindings
-from tools.source_groups import owners, source_for
+from tools.source_groups import owners, source_for, property_readers
 from rebuild import Path, json, sys, compile_unit, run, mw, manifest, sha
 def module(split):
     m=json.loads((split/'config.json').read_text())['modules'][0]
@@ -68,6 +68,11 @@ def module(split):
                          '-Dscripts=lbl_1_bss_22A80','-DAllocateRegistry=fn_8000B7FC',
                          '-DInitRegistry=fn_1_2779CC','-DRegisterFunction=fn_1_277D7C']
                 aliases+=[f'-D{k}={v}' for k,v in registrations[key].items()]
+            elif key in property_readers:
+                source=source_for(source)
+                aliases=['-sdata','0','-sdata2','0','-use_lmw_stmw','on',
+                         *imports('FindValue','RetainName','ReleaseName')]
+                aliases+=[f'-D{k}={v}' for k,v in property_readers[key].items()]
             elif key in metadata:
                 source=source_for(source)
                 aliases=['-sdata','0','-sdata2','0']
@@ -183,7 +188,7 @@ def module(split):
                 aliases+=['-DRANGE_'+key,'-i',str(Path(source).parent)]
             if key in ('EntityTransform','EntityRotation'):
                 aliases+=['-inline','on']
-            if key in ('PlayerAbilityLookup','PlayerEnableGroups','ComponentProperties','PropertyValue'):
+            if key in ('PlayerAbilityLookup','PlayerEnableGroups','PropertyValue'):
                 aliases+=['-use_lmw_stmw','on']
             if key=='EntityCollision':
                 aliases+=['-i','Code/Engine/Entities']

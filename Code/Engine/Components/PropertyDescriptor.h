@@ -12,7 +12,7 @@ struct PropertyDescriptor {
     virtual PropertyValue* Access(ComponentProperties*) = 0;
     virtual void Unknown1C() = 0;
     virtual int IsArray() = 0;
-    virtual void ReadDefault(unsigned char*) = 0;
+    virtual void ReadDefault(void*) = 0;
 
     Name fields[4];
     unsigned unknown14;

@@ -2,14 +2,14 @@
 
 Counts cover linked source ranges in the mixed build. Eight bytes of DOL zero-initialized arena state are excluded from file totals. The REL exception index remains unrecovered. Offsets and addresses are hexadecimal. BSS occupies no file bytes.
 
-**632,904 of 14,124,120 file bytes** are attributed to linked source (4.4810%). Both binaries still depend on retail objects.
+**641,720 of 14,124,120 file bytes** are attributed to linked source (4.5434%). Both binaries still depend on retail objects.
 
 | Target | Recovered | Remaining |
 |---|---:|---:|
 | sys/main.dol | 2,908 | 7,315,588 |
-| files/MickeyF213923.213924.rel | 629,996 | 6,175,628 |
+| files/MickeyF213923.213924.rel | 638,812 | 6,166,812 |
 
-Named source files account for 392,844 REL code bytes. Repeated destructor implementations account for another 168,632 bytes. [Registered factories](src/unidentified/RegisteredFactories.cpp) account for 66,880 bytes. Their class identities remain provisional.
+Named source files account for 401,660 REL code bytes. Repeated destructor implementations account for another 168,632 bytes. [Registered factories](src/unidentified/RegisteredFactories.cpp) account for 66,880 bytes. Their class identities remain provisional.
 
 ## Named REL source ranges
 
@@ -23,6 +23,7 @@ Named source files account for 392,844 REL code bytes. Repeated destructor imple
 | [RegisteredTypeName.cpp](Code/Engine/RegisteredTypeName.cpp) | 22,792 |
 | [CameraController.cpp](Code/Game/SceneApp/CameraController.cpp) | 18,240 |
 | [FloatFactories.cpp](Code/Engine/Components/FloatFactories.cpp) | 12,204 |
+| [ComponentProperties.cpp](Code/Engine/Components/ComponentProperties.cpp) | 9,464 |
 | [JPSGeneralEntity.cpp](Code/Engine/Entities/JPSGeneralEntity.cpp) | 7,496 |
 | [MickeyPlayerControllerComponent.cpp](Code/Engine/Components/MickeyPlayerControllerComponent.cpp) | 6,112 |
 | [MickeyPlayerMotionControllerComponent.cpp](Code/Engine/Components/MickeyPlayerMotionControllerComponent.cpp) | 4,012 |
@@ -41,7 +42,6 @@ Named source files account for 392,844 REL code bytes. Repeated destructor imple
 | [EntityTransform.cpp](Code/Engine/Entities/EntityTransform.cpp) | 900 |
 | [HealthComponent.cpp](Code/Engine/Components/HealthComponent.cpp) | 824 |
 | [Archive.cpp](Code/Engine/Archive.cpp) | 784 |
-| [ComponentProperties.cpp](Code/Engine/Components/ComponentProperties.cpp) | 640 |
 | [PlayerPickupComponent.cpp](Code/Engine/Components/PlayerPickupComponent.cpp) | 520 |
 | [DamageReaction.cpp](Code/Game/AI/DamageReaction.cpp) | 328 |
 | [EntityLookup.cpp](Code/Engine/Entities/EntityLookup.cpp) | 292 |
@@ -50,14 +50,13 @@ Named source files account for 392,844 REL code bytes. Repeated destructor imple
 | [ComponentLookup.cpp](Code/Engine/Components/ComponentLookup.cpp) | 180 |
 | [PropertyDescriptor.cpp](Code/Engine/Components/PropertyDescriptor.cpp) | 132 |
 | [CameraOverrideComponent.cpp](Code/Engine/Components/CameraOverrideComponent.cpp) | 72 |
-| [BoolArrayValue.cpp](Code/Engine/Components/BoolArrayValue.cpp) | 8 |
 
 ## files/MickeyF213923.213924.rel
 
 | Region | File offset | Address | Bytes | Recovered |
 |---|---:|---:|---:|---:|
 | header + table | 00000000 |  | 324 | 0 |
-| section 1 (code) | 00000144 |  | 4899484 | 629984 |
+| section 1 (code) | 00000144 |  | 4899484 | 638800 |
 | section 2 | 004AC3E0 |  | 170712 | 0 |
 | section 3 | 004D5EB8 |  | 276 | 4 |
 | section 4 | 004D5FCC |  | 12 | 8 |

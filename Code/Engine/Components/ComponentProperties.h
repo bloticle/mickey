@@ -10,11 +10,32 @@ struct ComponentBase : Unresolved<0x08, 0x100> {};
 struct NamedComponent : Unresolved<0x100, 0x1EC, ComponentBase> {
     virtual void CopyName(Name*) = 0;
 };
-struct PropertyInterface : Unresolved<0x1F0, 0x274, NamedComponent> {
-    virtual int ReadBool(const Name*, unsigned char*, unsigned) = 0;
+struct PropertyPair { float x, y; };
+struct PropertyTriple { float x, y, z; };
+struct PropertyQuad { float x, y, z, w; };
+struct PropertyMatrix { float values[3][3]; };
+typedef unsigned char PropertyByte;
+typedef unsigned short PropertyUShort;
+// The aggregate labels are provisional. The Wii readers establish the
+// number of elements and the dispatch order, independently of EM2.
+struct PropertyInterface : Unresolved<0x1F0, 0x270, NamedComponent> {
+    virtual int ReadFloat(const Name*, float*, unsigned) = 0;
+    virtual int ReadBool(const Name*, PropertyByte*, unsigned) = 0;
+    virtual int ReadInt(const Name*, int*, unsigned) = 0;
+    virtual int ReadUnsigned(const Name*, unsigned*, unsigned) = 0;
+    virtual int ReadShort(const Name*, short*, unsigned) = 0;
+    virtual int ReadUShort(const Name*, PropertyUShort*, unsigned) = 0;
+    virtual int ReadName(const Name*, Name*, unsigned) = 0;
+    virtual int ReadPoint2(const Name*, PropertyPair*, unsigned) = 0;
+    virtual int ReadPoint3(const Name*, PropertyTriple*, unsigned) = 0;
+    virtual int ReadRotation(const Name*, PropertyQuad*, unsigned) = 0;
+    virtual int ReadMatrix(const Name*, PropertyMatrix*, unsigned) = 0;
+    virtual int ReadColor(const Name*, PropertyTriple*, unsigned) = 0;
+    virtual int ReadColorA(const Name*, PropertyQuad*, unsigned) = 0;
+    virtual int ReadObject(const Name*, unsigned*, unsigned) = 0;
 };
 
-struct TypedComponent : Unresolved<0x278, 0x304, PropertyInterface> {
+struct TypedComponent : Unresolved<0x2A8, 0x304, PropertyInterface> {
     virtual unsigned char GetFastLookupID() const = 0;
 };
 
@@ -47,17 +68,14 @@ struct NamedValue : Unresolved<0x14, 0x20, PropertyCollection> {
     virtual const Name* GetName() = 0;
 };
 struct PropertyValue : Unresolved<0x24, 0x48, NamedValue> {
-    virtual const unsigned char* Read(ComponentProperties*) = 0;
+    virtual const void* Read(ComponentProperties*) = 0;
 };
-struct BoolArray {
-    unsigned char* data;
-};
-struct BoolArrayValue : PropertyValue {
-    BoolArray items;
+template<class T> struct PropertyArray { T* data; };
+template<class T> struct ArrayValue : PropertyValue {
+    PropertyArray<T> items;
 };
 
 extern "C" {
 PropertyValue* FindValue(ComponentProperties*, PropertyDescriptor*, int);
 int DefaultBool(PropertyDefaults*, const Name*, unsigned char*, int);
-BoolArray* GetArray(PropertyValue*);
 }

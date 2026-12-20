@@ -42,6 +42,20 @@ In the USA REL the constructor at 0x322140 writes the table at .data+0x1DD90 to 
 
 The index checks the table base reference, header gaps, function relocations and shared Boolean reader for every paired component. [Dispatch.h](../Code/Engine/Components/Dispatch.h) preserves unresolved slot positions for CodeWarrior. Those placeholders have no recovered signatures and the intermediate C++ bases only describe layout.
 
+## Typed property readers
+
+The [reader implementation](../Code/Engine/Components/ComponentProperties.cpp) covers fourteen slots from 0x270 through 0x2A4. Each specialization uses the [bindings](../config/property_readers.json) for its inherited default, array storage and scalar access. Arrays use a 16-bit element index after a full-width bounds check. The name variant retains the incoming pointer before releasing the previous name. Its scalar helper follows the separate name retain routine in the REL.
+
+The index joins each method by both offset and target. In the 88 indexed tables, 1,230 of the 1,232 entries in this interval use the shared readers. The unsigned and name slots of AnimationComponentGB use component-specific code at 0x2F4E4C and 0x2F4DA0. The aggregate type labels remain provisional. The instructions establish their element widths and copy behavior.
+
+Find overrides with this query.
+
+```sql
+SELECT d.component, r.method, printf('%X', d.target) AS override_address
+FROM dispatch d JOIN reader r ON d.offset = r.offset
+WHERE d.target <> r.address
+```
+
 ## Component metadata
 
 The [shared implementation](../Code/Engine/Components/ComponentMetadata.cpp) handles three observed slots across 88 tables. The [bindings](../config/component_metadata.json) associate each implementation with the type byte, descriptor array or count from EM1. Build splits group adjacent count and lookup functions when possible. Two components can reuse the same functions. These splits do not establish original object boundaries.

@@ -1,0 +1,224 @@
+{
+  "FloatArrayAccessor": {
+    "PROPERTY_TYPE": "float",
+    "GetItems": "fn_1_124C40",
+    "ARRAY_ACCESSOR": 1
+  },
+  "ReadFloatProperty": {
+    "ReadProperty": "fn_1_1F28",
+    "ReadByName": "fn_1_1F2C",
+    "ReadByDescriptor": "fn_1_1FDC",
+    "ReadArray": "fn_1_2108",
+    "ReadScalar": "fn_1_2158",
+    "ReadInherited": "fn_1_1EAA6C",
+    "GetItems": "fn_1_124C40",
+    "PROPERTY_TYPE": "float"
+  },
+  "BoolArrayAccessor": {
+    "PROPERTY_TYPE": "PropertyByte",
+    "GetItems": "fn_1_124A64",
+    "ARRAY_ACCESSOR": 1
+  },
+  "ReadBoolProperty": {
+    "ReadProperty": "fn_1_45248",
+    "ReadByName": "fn_1_4524C",
+    "ReadByDescriptor": "fn_1_452FC",
+    "ReadArray": "fn_1_45428",
+    "ReadScalar": "fn_1_45478",
+    "ReadInherited": "fn_1_1EAAE4",
+    "GetItems": "fn_1_124A64",
+    "PROPERTY_TYPE": "PropertyByte"
+  },
+  "IntArrayAccessor": {
+    "PROPERTY_TYPE": "int",
+    "GetItems": "fn_1_124888",
+    "ARRAY_ACCESSOR": 1
+  },
+  "ReadIntProperty": {
+    "ReadProperty": "fn_1_13344",
+    "ReadByName": "fn_1_13348",
+    "ReadByDescriptor": "fn_1_133F8",
+    "ReadArray": "fn_1_13524",
+    "ReadScalar": "fn_1_13574",
+    "ReadInherited": "fn_1_1EAB5C",
+    "GetItems": "fn_1_124888",
+    "PROPERTY_TYPE": "int"
+  },
+  "UnsignedArrayAccessor": {
+    "PROPERTY_TYPE": "unsigned",
+    "GetItems": "fn_1_13D924",
+    "ARRAY_ACCESSOR": 1
+  },
+  "ReadUnsignedProperty": {
+    "ReadProperty": "fn_1_130C8C",
+    "ReadByName": "fn_1_130C90",
+    "ReadByDescriptor": "fn_1_130D40",
+    "ReadArray": "fn_1_130E6C",
+    "ReadScalar": "fn_1_130EBC",
+    "ReadInherited": "fn_1_1EABD4",
+    "GetItems": "fn_1_13D924",
+    "PROPERTY_TYPE": "unsigned"
+  },
+  "ShortArrayAccessor": {
+    "PROPERTY_TYPE": "short",
+    "GetItems": "fn_1_13D92C",
+    "ARRAY_ACCESSOR": 1
+  },
+  "ReadShortProperty": {
+    "ReadProperty": "fn_1_130F0C",
+    "ReadByName": "fn_1_130F10",
+    "ReadByDescriptor": "fn_1_130FC0",
+    "ReadArray": "fn_1_1310EC",
+    "ReadScalar": "fn_1_13113C",
+    "ReadInherited": "fn_1_1EAC4C",
+    "GetItems": "fn_1_13D92C",
+    "PROPERTY_TYPE": "short"
+  },
+  "UShortArrayAccessor": {
+    "PROPERTY_TYPE": "PropertyUShort",
+    "GetItems": "fn_1_13D8A0",
+    "ARRAY_ACCESSOR": 1
+  },
+  "ReadUShortProperty": {
+    "ReadProperty": "fn_1_13118C",
+    "ReadByName": "fn_1_131190",
+    "ReadByDescriptor": "fn_1_131240",
+    "ReadArray": "fn_1_13136C",
+    "ReadScalar": "fn_1_1313BC",
+    "ReadInherited": "fn_1_1EACC4",
+    "GetItems": "fn_1_13D8A0",
+    "PROPERTY_TYPE": "PropertyUShort"
+  },
+  "NameArrayAccessor": {
+    "PROPERTY_TYPE": "Name",
+    "GetItems": "fn_1_1246AC",
+    "ARRAY_ACCESSOR": 1
+  },
+  "ReadNameProperty": {
+    "ReadProperty": "fn_1_ED4",
+    "ReadByName": "fn_1_ED8",
+    "ReadByDescriptor": "fn_1_F88",
+    "ReadArray": "fn_1_10B4",
+    "ReadScalar": "fn_1_1234",
+    "ReadInherited": "fn_1_1EAD3C",
+    "GetItems": "fn_1_1246AC",
+    "PROPERTY_TYPE": "Name",
+    "ARRAY_ONLY": 1
+  },
+  "ReadNameScalarProperty": {
+    "ReadProperty": "fn_1_ED4",
+    "ReadByName": "fn_1_ED8",
+    "ReadByDescriptor": "fn_1_F88",
+    "ReadArray": "fn_1_10B4",
+    "ReadScalar": "fn_1_1234",
+    "ReadInherited": "fn_1_1EAD3C",
+    "GetItems": "fn_1_1246AC",
+    "PROPERTY_TYPE": "Name",
+    "SCALAR_ONLY": 1
+  },
+  "Point2ArrayAccessor": {
+    "PROPERTY_TYPE": "PropertyPair",
+    "GetItems": "fn_1_13D934",
+    "ARRAY_ACCESSOR": 1
+  },
+  "ReadPoint2Property": {
+    "ReadProperty": "fn_1_13140C",
+    "ReadByName": "fn_1_131410",
+    "ReadByDescriptor": "fn_1_1314C0",
+    "ReadArray": "fn_1_1315EC",
+    "ReadScalar": "fn_1_131644",
+    "ReadInherited": "fn_1_1EAE08",
+    "GetItems": "fn_1_13D934",
+    "PROPERTY_TYPE": "PropertyPair"
+  },
+  "Point3ArrayAccessor": {
+    "PROPERTY_TYPE": "PropertyTriple",
+    "GetItems": "fn_1_124C48",
+    "ARRAY_ACCESSOR": 1
+  },
+  "ReadPoint3Property": {
+    "ReadProperty": "fn_1_CAE9C",
+    "ReadByName": "fn_1_CAEA0",
+    "ReadByDescriptor": "fn_1_CAF50",
+    "ReadArray": "fn_1_CB07C",
+    "ReadScalar": "fn_1_CB0E0",
+    "ReadInherited": "fn_1_1EAE9C",
+    "GetItems": "fn_1_124C48",
+    "PROPERTY_TYPE": "PropertyTriple"
+  },
+  "RotationArrayAccessor": {
+    "PROPERTY_TYPE": "PropertyQuad",
+    "GetItems": "fn_1_13D93C",
+    "ARRAY_ACCESSOR": 1
+  },
+  "ReadRotationProperty": {
+    "ReadProperty": "fn_1_13169C",
+    "ReadByName": "fn_1_1316A0",
+    "ReadByDescriptor": "fn_1_131750",
+    "ReadArray": "fn_1_13187C",
+    "ReadScalar": "fn_1_1318E4",
+    "ReadInherited": "fn_1_1EAF44",
+    "GetItems": "fn_1_13D93C",
+    "PROPERTY_TYPE": "PropertyQuad"
+  },
+  "MatrixArrayAccessor": {
+    "PROPERTY_TYPE": "PropertyMatrix",
+    "GetItems": "fn_1_124CCC",
+    "ARRAY_ACCESSOR": 1
+  },
+  "ReadMatrixProperty": {
+    "ReadProperty": "fn_1_97360",
+    "ReadByName": "fn_1_97364",
+    "ReadByDescriptor": "fn_1_97414",
+    "ReadArray": "fn_1_97540",
+    "ReadScalar": "fn_1_975D8",
+    "ReadInherited": "fn_1_1EB008",
+    "GetItems": "fn_1_124CCC",
+    "PROPERTY_TYPE": "PropertyMatrix"
+  },
+  "ColorArrayAccessor": {
+    "PROPERTY_TYPE": "PropertyTriple",
+    "GetItems": "fn_1_13D944",
+    "ARRAY_ACCESSOR": 1
+  },
+  "ReadColorProperty": {
+    "ReadProperty": "fn_1_13194C",
+    "ReadByName": "fn_1_131950",
+    "ReadByDescriptor": "fn_1_131A00",
+    "ReadArray": "fn_1_131B2C",
+    "ReadScalar": "fn_1_131B90",
+    "ReadInherited": "fn_1_1EB1AC",
+    "GetItems": "fn_1_13D944",
+    "PROPERTY_TYPE": "PropertyTriple"
+  },
+  "ColorAArrayAccessor": {
+    "PROPERTY_TYPE": "PropertyQuad",
+    "GetItems": "fn_1_13D94C",
+    "ARRAY_ACCESSOR": 1
+  },
+  "ReadColorAProperty": {
+    "ReadProperty": "fn_1_131BF0",
+    "ReadByName": "fn_1_131BF4",
+    "ReadByDescriptor": "fn_1_131CA4",
+    "ReadArray": "fn_1_131DD0",
+    "ReadScalar": "fn_1_131E38",
+    "ReadInherited": "fn_1_1EB254",
+    "GetItems": "fn_1_13D94C",
+    "PROPERTY_TYPE": "PropertyQuad"
+  },
+  "ObjectArrayAccessor": {
+    "PROPERTY_TYPE": "unsigned",
+    "GetItems": "fn_1_13D954",
+    "ARRAY_ACCESSOR": 1
+  },
+  "ReadObjectProperty": {
+    "ReadProperty": "fn_1_131EA0",
+    "ReadByName": "fn_1_131EA4",
+    "ReadByDescriptor": "fn_1_131F54",
+    "ReadArray": "fn_1_132080",
+    "ReadScalar": "fn_1_1320D0",
+    "ReadInherited": "fn_1_1EB310",
+    "GetItems": "fn_1_13D954",
+    "PROPERTY_TYPE": "unsigned"
+  }
+}

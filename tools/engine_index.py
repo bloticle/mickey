@@ -37,11 +37,14 @@ CREATE TABLE dispatch(component TEXT, base INTEGER, offset INTEGER, target INTEG
 CREATE INDEX dispatch_target ON dispatch(target);
 CREATE TABLE metadata(method TEXT, address INTEGER PRIMARY KEY, unit TEXT,
                       storage INTEGER, property_count INTEGER, base_method INTEGER);
+CREATE TABLE reader(offset INTEGER PRIMARY KEY, method TEXT, address INTEGER UNIQUE,
+                    inherited INTEGER, array_accessor INTEGER);
 CREATE VIEW component_methods AS
-    SELECT d.component, d.base, d.offset, m.method, s.label, d.target, s.source,
+    SELECT d.component, d.base, d.offset, coalesce(m.method,r.method) AS method, s.label, d.target, s.source,
            m.storage, m.property_count, m.base_method
     FROM dispatch d JOIN symbol s ON d.target=s.address AND s.kind='function'
-                    LEFT JOIN metadata m ON m.address=d.target;
+                    LEFT JOIN metadata m ON m.address=d.target
+                    LEFT JOIN reader r ON r.offset=d.offset AND r.address=d.target;
 CREATE TABLE prototype_file(filename TEXT, file_offset INTEGER);
 CREATE TABLE wiiu_method(owner TEXT, method TEXT, signature TEXT, PRIMARY KEY(owner, signature));
 CREATE VIEW conflicts AS
@@ -207,6 +210,24 @@ def index_metadata(db):
             raise ValueError(f'Unmapped {method} for {missing}')
 
 
+def index_readers(db):
+    from tools.source_groups import property_readers
+    symbols = reference()[3]
+    header = Path('Code/Engine/Components/ComponentProperties.h').read_text()
+    methods = re.findall(r'virtual int (Read\w+)\(const Name\*', header)
+    if len(methods) != 14:
+        raise ValueError('Review the property reader range in ComponentProperties.h')
+    for i, method in enumerate(methods):
+        slot = 0x270 + i * 4
+        fields = property_readers[method + 'Property']
+        entry, inherited, accessor = (symbols[fields[key]][2]
+                                      for key in ('ReadProperty', 'ReadInherited', 'GetItems'))
+        targets = db.execute('SELECT DISTINCT target FROM dispatch WHERE offset=?', (slot,))
+        if entry not in {row[0] for row in targets}:
+            raise ValueError(f'{method} is absent from dispatch offset {slot:X}')
+        db.execute('INSERT INTO reader VALUES (?,?,?,?,?)', (slot, method, entry, inherited, accessor))
+
+
 def index_references(db):
     # Record basename occurrences and directly encoded class members. Do not
     # assign sequel addresses or use substring matches to rename EM1 symbols.
@@ -242,6 +263,7 @@ def build(with_references):
     components = list(component_rows())
     db.executemany('INSERT INTO dispatch VALUES (?,?,?,?)', dispatch_rows(components))
     index_metadata(db)
+    index_readers(db)
     if with_references:
         sources, instances = reference_names()
         index_references(db)
@@ -257,7 +279,7 @@ def build(with_references):
     if invalid:
         raise ValueError(f'Unrecognized dispatch targets {invalid}')
     db.commit()
-    for table in ('symbol', 'call', 'relocation', 'component', 'dispatch', 'metadata', 'prototype_file', 'wiiu_method', 'conflicts'):
+    for table in ('symbol', 'call', 'relocation', 'component', 'dispatch', 'metadata', 'reader', 'prototype_file', 'wiiu_method', 'conflicts'):
         print(table, db.execute(f'SELECT count(*) FROM {table}').fetchone()[0])
     with sqlite3.connect(DATABASE) as output:
         db.backup(output)
@@ -276,7 +298,7 @@ if __name__ == '__main__':
             if args.component:
                 rows = db.execute("""SELECT printf('%X',base) AS data, printf('%X',offset) AS slot,
                                      printf('%X',target) AS code, coalesce(method, CASE offset WHEN 0x1EC THEN 'CopyName'
-                                       WHEN 0x274 THEN 'ReadBool' ELSE label END) AS method, source
+                                       ELSE label END) AS method, source
                                      FROM component_methods WHERE component=? AND source IS NOT NULL
                                      ORDER BY base, offset""", (args.component,))
             else:

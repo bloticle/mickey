@@ -1071,14 +1071,6 @@
   "ComponentLookup": {
     "$engine": "GetLookup FindTypeIndex"
   },
-  "ComponentProperties": {
-    "$engine": "FindValue GetArray DefaultBool",
-    "ReadBool": "fn_1_45248",
-    "ReadByName": "fn_1_4524C",
-    "ReadByDescriptor": "fn_1_452FC",
-    "ReadArray": "fn_1_45428",
-    "ReadScalar": "fn_1_45478"
-  },
   "PropertyValue": {
     "$engine": "FindValue"
   },
@@ -1095,8 +1087,5 @@
     "DefaultUnsigned": "fn_1_1EABD4",
     "DefaultShort": "fn_1_1EAC4C",
     "DefaultUShort": "fn_1_1EACC4"
-  },
-  "BoolArrayValue": {
-    "$engine": "GetArray"
   }
 }
