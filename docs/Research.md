@@ -132,3 +132,9 @@ The [compiler flags](../tools/source_groups.py) select these cases. Disabling sc
 The [binding generator](../tools/property_tables.py) reads [property_tables.json](../config/property_tables.json) and emits linker aliases under `build/pooled/tables` without reading the retail binary. Each property row lists the value and descriptor offsets in .data, followed by .text offsets for value destruction, descriptor destruction, creation, access and default lookup. Each storage row lists its .data table offset and .text destructor offset. Shared methods are grouped by value type. Rebuilding the tables does not establish source coverage of every method they reference.
 
 Run `python -m tools.rel_batch Code/Engine/Components/PropertyTables.cpp` after linking to check placement and all 24,170 pointer relocations. The negative test in `python tests/rel_diff.py` swaps two targets without changing the data bytes and requires the verifier to reject the object.
+
+## Component dispatch tables
+
+The [table builder](../tools/component_dispatch.py) supplies per-component linker aliases to the shared C++ layout. The 89 component tables occupy 72,968 bytes. Eight neighboring dispatch records account for another 432 bytes. Their owning types remain provisional. Some records begin four bytes into an eight-byte alignment boundary. The 86 compilation ranges keep adjacent records in link order so the compiler does not insert padding between them. These ranges do not establish the original source file boundaries.
+
+Run `python -m tools.rel_batch Code/Engine/Components/ComponentDispatch.cpp` after linking. It checks all 73,400 writable bytes and 17,815 relocations. DOL code targets in the REL import records use section 4. REL code targets use section 1. The final binary comparison also checks the serialized relocation stream.

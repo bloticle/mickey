@@ -10441,3 +10441,261 @@ Code/Engine/ReferenceInit_369934.cpp:
 
 Code/Engine/ReferenceInit_371C00.cpp:
     .text start:0x00371C00 end:0x00371C64
+
+Code/Engine/Components/Dispatch_BoneScalerComponent.cpp:
+    .data start:0x00001250 end:0x00001588
+
+Code/Engine/Components/Dispatch_MoodComponent.cpp:
+    .data start:0x000015D8 end:0x00001928
+
+Code/Engine/Components/Dispatch_GuardianControllerComponent.cpp:
+    .data start:0x00001F98 end:0x000022D0
+
+Code/Engine/Components/Dispatch_StimulusSpawnerComponent.cpp:
+    .data start:0x000023C0 end:0x000026F8
+
+Code/Engine/Components/Dispatch_DeathRewardComponent.cpp:
+    .data start:0x00002748 end:0x00002A80
+
+Code/Engine/Components/Dispatch_OutlinableHealthComponent.cpp:
+    .data start:0x00002DF0 end:0x00003128
+
+Code/Engine/Components/Dispatch_MickeyPlayerMotionControllerComponent.cpp:
+    .data start:0x00005B88 end:0x00005F10
+
+Code/Engine/Components/Dispatch_CameraOverrideComponent.cpp:
+    .data start:0x00006920 end:0x00006C40
+
+Code/Engine/Components/Dispatch_Cursor3DComponent.cpp:
+    .data start:0x00007DD8 end:0x000081B8
+
+Code/Engine/Components/Dispatch_MickeyPlayerControllerComponent.cpp:
+    .data start:0x000083E8 end:0x00008770
+
+Code/Engine/Components/Dispatch_GuardianManagerComponent.cpp:
+    .data start:0x00008B58 end:0x00008EA8
+
+Code/Engine/Components/Dispatch_ComponentBase.cpp:
+    .data start:0x0000E520 end:0x0000E838
+
+Code/Engine/Components/Dispatch_AnimationComponentGB.cpp:
+    .data start:0x00011E18 end:0x000121A8
+
+Code/Engine/Components/Dispatch_ExplodeComponent.cpp:
+    .data start:0x00018BC0 end:0x00018F00
+
+Code/Engine/Components/Dispatch_EntityTrackerComponent.cpp:
+    .data start:0x00019018 end:0x00019338
+
+Code/Engine/Components/Dispatch_CameraControlPointComponent.cpp:
+    .data start:0x00019870 end:0x00019B98
+
+Code/Engine/Components/Dispatch_BeamComponent.cpp:
+    .data start:0x00019BE8 end:0x00019F38
+
+Code/Engine/Components/Dispatch_BasicMotionControllerComponent.cpp:
+    .data start:0x0001A118 end:0x0001A4A0
+
+Code/Engine/Components/Dispatch_AudioControllerComponent.cpp:
+    .data start:0x0001ABF8 end:0x0001AF30
+
+Code/Engine/Components/Dispatch_ChildComponent.cpp:
+    .data start:0x0001B098 end:0x0001B3C0
+
+Code/Engine/Components/Dispatch_AnimationSyncComponent.cpp:
+    .data start:0x0001B438 end:0x0001B770
+
+Code/Engine/Components/Dispatch_InputOutputComponent.cpp:
+    .data start:0x0001B798 end:0x0001BB00
+
+Code/Engine/Components/Dispatch_DecalComponent.cpp:
+    .data start:0x0001BE28 end:0x0001C148
+
+Code/Engine/Components/Dispatch_FXComponent.cpp:
+    .data start:0x0001C1E8 end:0x0001C508
+
+Code/Engine/Components/Dispatch_ConversationComponent.cpp:
+    .data start:0x0001C558 end:0x0001C890
+
+Code/Engine/Components/Dispatch_GameEventsComponent.cpp:
+    .data start:0x0001CAE8 end:0x0001CE20
+
+Code/Engine/Components/Dispatch_AmmoRechargeComponent.cpp:
+    .data start:0x0001D028 end:0x0001D360
+
+Code/Engine/Components/Dispatch_AIPathDatabaseComponent.cpp:
+    .data start:0x0001D590 end:0x0001D8B0
+
+Code/Engine/Components/Dispatch_AIHintComponent.cpp:
+    .data start:0x0001D9F0 end:0x0001DD18
+
+Code/Engine/Components/Dispatch_HealthComponent.cpp:
+    .data start:0x0001DD90 end:0x0001E0C8
+
+Code/Engine/Components/Dispatch_BasicPlayerControllerComponent.cpp:
+    .data start:0x0001E298 end:0x0001E618
+
+Code/Engine/Components/Dispatch_BasicAIControllerComponent.cpp:
+    .data start:0x0001E640 end:0x0001E960
+
+Code/Engine/Components/Dispatch_ArsenalComponent.cpp:
+    .data start:0x0001EF58 end:0x0001F298
+
+Code/Engine/Components/Dispatch_PressurePlateComponent.cpp:
+    .data start:0x00024200 end:0x00024520
+
+Code/Engine/Components/Dispatch_PhysicsStimulusComponent.cpp:
+    .data start:0x00024800 end:0x00024B20
+
+Code/Engine/Components/Dispatch_ProjectileComponent.cpp:
+    .data start:0x00024C10 end:0x00024F88
+
+Code/Engine/Components/Dispatch_PhysicsForceComponent.cpp:
+    .data start:0x00025CD8 end:0x00025FF8
+
+Code/Engine/Components/Dispatch_PhysicsConstraintHingedComponent.cpp:
+    .data start:0x00026110 end:0x00026438
+
+Code/Engine/Components/Dispatch_PhysicsConstraintBallAndSocketComponent.cpp:
+    .data start:0x00026488 end:0x00026AD0
+
+Code/Engine/Components/Dispatch_PatrolNodeComponent.cpp:
+    .data start:0x00026BC0 end:0x00026EE0
+
+Code/Engine/Components/Dispatch_PathVolumeComponent.cpp:
+    .data start:0x00027148 end:0x00027468
+
+Code/Engine/Components/Dispatch_ParticleSystemControllerComponent.cpp:
+    .data start:0x000274E0 end:0x00027808
+
+Code/Engine/Components/Dispatch_ParentComponent.cpp:
+    .data start:0x00027948 end:0x00027C68
+
+Code/Engine/Components/Dispatch_PaintThinnerCounterComponent.cpp:
+    .data start:0x00027D08 end:0x00028040
+
+Code/Engine/Components/Dispatch_LogicTimerComponent.cpp:
+    .data start:0x000283B0 end:0x000286D0
+
+Code/Engine/Components/Dispatch_LogicRelayComponent.cpp:
+    .data start:0x00028798 end:0x00028AB8
+
+Code/Engine/Components/Dispatch_LogicCounterComponent.cpp:
+    .data start:0x00028AE0 end:0x00028E00
+
+Code/Engine/Components/Dispatch_LogicCompareComponent.cpp:
+    .data start:0x00028E78 end:0x00029198
+
+Code/Engine/Components/Dispatch_LogicCaseComponent.cpp:
+    .data start:0x000291E8 end:0x00029508
+
+Code/Engine/Components/Dispatch_LogicBranchListenerComponent.cpp:
+    .data start:0x00029530 end:0x00029868
+
+Code/Engine/Components/Dispatch_LogicBranchComponent.cpp:
+    .data start:0x00029890 end:0x00029BB0
+
+Code/Engine/Components/Dispatch_LifetimeComponent.cpp:
+    .data start:0x00029BD8 end:0x00029F10
+
+Code/Engine/Components/Dispatch_JPSPrefabComponent.cpp:
+    .data start:0x0002B7C8 end:0x0002BAF0
+
+Code/Engine/Components/Dispatch_JPSLightReceiverComponent.cpp:
+    .data start:0x0002BC80 end:0x0002BFA0
+
+Code/Engine/Components/Dispatch_JPSLightComponent.cpp:
+    .data start:0x0002C068 end:0x0002C3B8
+
+Code/Engine/Components/Dispatch_JPSCameraComponent.cpp:
+    .data start:0x0002CBF0 end:0x0002CF40
+
+Code/Engine/Components/Dispatch_JPSSceneGraphComponent_2D080.cpp:
+    .data start:0x0002D080 end:0x0002D718
+
+Code/Engine/Components/Dispatch_LODComponent.cpp:
+    .data start:0x0002D998 end:0x0002DCD0
+
+Code/Engine/Components/Dispatch_JPSTransformationComponent.cpp:
+    .data start:0x0002DD20 end:0x0002E040
+
+Code/Engine/Components/Dispatch_PlayerPickupComponent.cpp:
+    .data start:0x0002E348 end:0x0002E668
+
+Code/Engine/Components/Dispatch_PhysicsPhantomComponent.cpp:
+    .data start:0x0002E7D8 end:0x0002EB08
+
+Code/Engine/Components/Dispatch_InventoryComponent.cpp:
+    .data start:0x0002EBE8 end:0x0002EF20
+
+Code/Engine/Components/Dispatch_VendingComponent.cpp:
+    .data start:0x00034338 end:0x00034658
+
+Code/Engine/Components/Dispatch_TurretComponent.cpp:
+    .data start:0x000346D0 end:0x00034A08
+
+Code/Engine/Components/Dispatch_TriggerVolumeProxyComponent.cpp:
+    .data start:0x00034BE8 end:0x00035280
+
+Code/Engine/Components/Dispatch_TriggerPlaneComponent.cpp:
+    .data start:0x00035280 end:0x000355C8
+
+Code/Engine/Components/Dispatch_WeaponComponent.cpp:
+    .data start:0x00035658 end:0x00035990
+
+Code/Engine/Components/Dispatch_TriggerDamageComponent.cpp:
+    .data start:0x00035C38 end:0x00035F80
+
+Code/Engine/Components/Dispatch_TriggerVolumeComponent.cpp:
+    .data start:0x00036048 end:0x00036390
+
+Code/Engine/Components/Dispatch_TargetableComponent.cpp:
+    .data start:0x000364A8 end:0x000367C8
+
+Code/Engine/Components/Dispatch_StimulusReflectComponent.cpp:
+    .data start:0x00036BE0 end:0x00036F18
+
+Code/Engine/Components/Dispatch_StatusComponent.cpp:
+    .data start:0x000371C0 end:0x000374E0
+
+Code/Engine/Components/Dispatch_SplineTrackerComponent.cpp:
+    .data start:0x00037508 end:0x00037898
+
+Code/Engine/Components/Dispatch_SplineKnotComponent.cpp:
+    .data start:0x000379B0 end:0x00037CE8
+
+Code/Engine/Components/Dispatch_SkyboxComponent.cpp:
+    .data start:0x00037F68 end:0x000382B8
+
+Code/Engine/Components/Dispatch_SplineFollowerComponent.cpp:
+    .data start:0x000382B8 end:0x000385D8
+
+Code/Engine/Components/Dispatch_TemplateSpawnerComponent.cpp:
+    .data start:0x000387B8 end:0x00038AD8
+
+Code/Engine/Components/Dispatch_ShooterComponent.cpp:
+    .data start:0x00038D08 end:0x00039028
+
+Code/Engine/Components/Dispatch_ShadowComponent.cpp:
+    .data start:0x000395E8 end:0x00039908
+
+Code/Engine/Components/Dispatch_SeedPointComponent.cpp:
+    .data start:0x000399D0 end:0x00039CF0
+
+Code/Engine/Components/Dispatch_ScriptComponent.cpp:
+    .data start:0x00039D40 end:0x0003A060
+
+Code/Engine/Components/Dispatch_RotatorComponent.cpp:
+    .data start:0x0003A088 end:0x0003A3C0
+
+Code/Engine/Components/Dispatch_RenderSceneEffectsComponent.cpp:
+    .data start:0x0003A5A0 end:0x0003A8C0
+
+Code/Engine/Components/Dispatch_RenderProxyComponent.cpp:
+    .data start:0x0003AA28 end:0x0003AD48
+
+Code/Engine/Components/Dispatch_RadialEffectComponent.cpp:
+    .data start:0x0003B1C8 end:0x0003B4E8
+
+Code/Engine/Components/Dispatch_R3MTEffectsComponent.cpp:
+    .data start:0x0003B560 end:0x0003B880

@@ -35,6 +35,9 @@ CREATE TABLE component(name TEXT, name_slot INTEGER, getter INTEGER, reader INTE
 CREATE TABLE dispatch(component TEXT, base INTEGER, offset INTEGER, target INTEGER,
                       PRIMARY KEY(base, offset));
 CREATE INDEX dispatch_target ON dispatch(target);
+CREATE TABLE interface_forward(component TEXT, base INTEGER, method TEXT, interface_slot INTEGER,
+                               primary_slot INTEGER, entry INTEGER, implementation INTEGER,
+                               PRIMARY KEY(base, interface_slot));
 CREATE TABLE metadata(method TEXT, address INTEGER PRIMARY KEY, unit TEXT,
                       storage INTEGER, property_count INTEGER, base_method INTEGER);
 CREATE TABLE reader(offset INTEGER PRIMARY KEY, method TEXT, address INTEGER UNIQUE,
@@ -196,6 +199,48 @@ def dispatch_rows(components):
             if offset in expected and ref[3] != expected[offset]:
                 raise ValueError(f'Unexpected method for {name} at {offset:X}')
             yield name, base, offset, ref[3]
+
+
+def index_interface_dispatch(db):
+    """Check both sides of each component's secondary-to-primary method pair."""
+    from tools.component_dispatch import SOURCE
+    config = json.loads(Path('config/component_dispatch.json').read_text())
+    module, code, _, symbols = reference()
+    _, pointers = descriptor_data()
+    offsets = dict(zip(config['base'], [8, 12, *range(0x18, 0x318, 4)], strict=True))
+    components = dict(db.execute('SELECT DISTINCT base, component FROM dispatch'))
+    observed = set()
+    for key, entry in config['components'].items():
+        base = symbols[entry['table']][2]
+        owner = components.get(base, 'ComponentBase')
+        if key != owner and key != f'{owner}_{base:X}':
+            raise ValueError(f'Check dispatch identity for {key} at .data+{base:X}')
+        if base in observed or not db.execute("""SELECT 1 FROM symbol WHERE binary='REL'
+                AND section='.data' AND address=? AND source=? AND size>=0x318""",
+                (base, SOURCE.as_posix())).fetchone():
+            raise ValueError(f'Check dispatch ownership for {key}')
+        observed.add(base)
+        methods = config['base'] | entry['overrides']
+        for name, slot in offsets.items():
+            method = name[3:]
+            if not name.startswith('Via') or method not in methods:
+                continue
+            direct = offsets[method]
+            via = symbols[methods[name]][2]
+            target = symbols[methods[method]][2]
+            for offset, address in ((slot, via), (direct, target)):
+                if pointers[base + offset] != (module, 1, 1, address, 0):
+                    raise ValueError(f'Wrong {name} dispatch for {key}')
+            adjust, branch = unpack_from('>II', code, via)
+            # The two name getters take an implicit result pointer before this.
+            expected = 0x3884FFF8 if method in ('GetClassName', 'GetName') else 0x3863FFF8
+            delta = target - (via + 4)
+            if adjust != expected or not -(1 << 25) <= delta < (1 << 25) or branch != (0x48000000 | (delta & 0x3FFFFFC)):
+                raise ValueError(f'Wrong interface adjustment or branch for {key}.{method}')
+            db.execute('INSERT INTO interface_forward VALUES (?,?,?,?,?,?,?)',
+                       (owner, base, method, slot - 0x10, direct, via, target))
+    if observed != set(components) | {0xE520}:
+        raise ValueError('Component dispatch inventory differs from retail')
 
 
 def index_metadata(db):
@@ -620,6 +665,7 @@ def build(with_references):
                         for site, (mod, slot, kind, value, field) in refs.items()))
     components = list(component_rows())
     db.executemany('INSERT INTO dispatch VALUES (?,?,?,?)', dispatch_rows(components))
+    index_interface_dispatch(db)
     index_metadata(db)
     index_readers(db)
     index_writers(db)
@@ -644,7 +690,7 @@ def build(with_references):
     if invalid:
         raise ValueError(f'Unrecognized dispatch targets {invalid}')
     db.commit()
-    for table in ('symbol', 'call', 'relocation', 'component', 'dispatch', 'metadata', 'reader', 'writer', 'property_method', 'value_descriptor', 'property_storage', 'property_constructor', 'component_field', 'value_method', 'descriptor_method', 'property_override', 'prototype_file', 'wiiu_method', 'conflicts'):
+    for table in ('symbol', 'call', 'relocation', 'component', 'dispatch', 'interface_forward', 'metadata', 'reader', 'writer', 'property_method', 'value_descriptor', 'property_storage', 'property_constructor', 'component_field', 'value_method', 'descriptor_method', 'property_override', 'prototype_file', 'wiiu_method', 'conflicts'):
         print(table, db.execute(f'SELECT count(*) FROM {table}').fetchone()[0])
     with sqlite3.connect(DATABASE) as output:
         db.backup(output)

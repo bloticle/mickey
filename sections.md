@@ -2,12 +2,12 @@
 
 Counts cover linked source ranges in the mixed build. Eight bytes of DOL zero-initialized arena state are excluded from file totals. The REL exception index remains unrecovered. Offsets and addresses are hexadecimal. BSS occupies no file bytes.
 
-**1,063,980 of 14,124,120 file bytes** are attributed to linked source (7.5331%). Both binaries still depend on retail objects.
+**1,137,380 of 14,124,120 file bytes** are attributed to linked source (8.0527%). Both binaries still depend on retail objects.
 
 | Target | Recovered | Remaining |
 |---|---:|---:|
 | sys/main.dol | 3,848 | 7,314,648 |
-| files/MickeyF213923.213924.rel | 1,060,132 | 5,745,492 |
+| files/MickeyF213923.213924.rel | 1,133,532 | 5,672,092 |
 
 Named source files account for 505,972 REL code bytes. Another 290,384 bytes come from shared implementations whose class identities are unresolved.
 
@@ -92,6 +92,7 @@ Named source files account for 505,972 REL code bytes. Another 290,384 bytes com
 | Source | Data bytes |
 |---|---:|
 | [PropertyTables.cpp](Code/Engine/Components/PropertyTables.cpp) | 111,600 |
+| [ComponentDispatch.cpp](Code/Engine/Components/ComponentDispatch.cpp) | 73,400 |
 | [DeathRewardPalettes.cpp](Code/Engine/Components/DeathRewardPalettes.cpp) | 544 |
 
 ## files/MickeyF213923.213924.rel
@@ -103,7 +104,7 @@ Named source files account for 505,972 REL code bytes. Another 290,384 bytes com
 | section 2 | 004AC3E0 |  | 170712 | 149992 |
 | section 3 | 004D5EB8 |  | 276 | 4 |
 | section 4 | 004D5FCC |  | 12 | 8 |
-| section 7 | 004D5FD8 |  | 309600 | 112144 |
+| section 7 | 004D5FD8 |  | 309600 | 185544 |
 | section 8 |  |  | 461836 | 0 |
 | imports | 00521938 |  | 16 | 0 |
 | relocations | 00521948 |  | 1425200 | 0 |

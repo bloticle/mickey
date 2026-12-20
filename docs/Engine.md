@@ -25,6 +25,7 @@ python -m tools.engine_index --query "SELECT method,signature FROM wiiu_method W
 | component, dispatch | [Component evidence](ComponentLookup.md) and function pointers from the associated tables through offset 0x30C. These are observed byte offsets from the primary table address. Secondary headers occupy space within this range. |
 | metadata, component_methods | The three metadata methods for each dispatch table, with source paths. Storage offsets are relative to .bss. A count with a base method is the increment added to the base count. |
 | property_method, reader, writer, property_override | Base methods for property queries, typed reads and typed writes. The component_methods view only attaches these names when the target also matches the indexed slot. |
+| interface_forward | Paired secondary and primary method slots with the adjusting entry and the implementation it branches to. |
 | component_field | Property offsets independently observed in the registration and context creation paths. |
 | property_constructor | Concrete value constructors, their intermediate initializers and any explicit default assignment. |
 | property_storage | Constructors, destructors and observed base constructor calls for unregistered value tables. |
@@ -153,6 +154,20 @@ JOIN descriptor_method m USING (descriptor_table)
 JOIN symbol s ON s.address = m.address AND s.kind = 'function'
 WHERE v.component = 'PlayerPickupComponent' AND v.property_name = 'ShouldBob'
 ORDER BY m.offset
+```
+
+### Component dispatch
+
+[ComponentDispatch.cpp](../Code/Engine/Components/ComponentDispatch.cpp) describes the base table and 88 concrete tables. Each record starts with the primary header, destructor and deletion callback. The secondary table begins at byte 0x10. The component's primary methods resume at 0x1A0. [Component bindings](../config/component_dispatch.json) record the shared defaults, overrides, additional slots and any extra interfaces. Two JPSSceneGraphComponent tables use address suffixes to distinguish them. Names beginning with Hook indicate unresolved roles.
+
+The [index](../tools/engine_index.py) checks 67 pairs of methods per table. Each secondary entry adjusts the component pointer by eight bytes and branches to the function in the corresponding primary slot. The class name and name getters receive their result storage in r3, so they adjust r4. Other tracked methods adjust r3. The 5,963 pairs reference 470 distinct forwarding functions. Offsets in the following query are relative to the start of the respective interface.
+
+```sql
+SELECT component, method, printf('%X', interface_slot) AS secondary_offset,
+       printf('%X', primary_slot) AS primary_offset, printf('%X', entry) AS forwarder,
+       printf('%X', implementation) AS target
+FROM interface_forward WHERE component = 'PlayerPickupComponent'
+ORDER BY interface_slot
 ```
 
 ### Component creation

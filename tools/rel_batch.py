@@ -75,6 +75,10 @@ def verify_writable(obj, start, end):
             return f'Unknown writable relocation target {label}'
         target, area, address = symbols[label]
         site = start + offset
+        # DOL .text is section 4 in the module import records. The symbol
+        # reader uses the REL .text index (1) for both address spaces.
+        if target == 0 and area == 1:
+            area = 4
         expected = (target, area, info & 255, address + addend, 0)
         if site not in pending or pointers[site] != expected:
             return f'Incorrect relocation at .data+{site:X} to {label}'

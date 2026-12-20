@@ -22,8 +22,9 @@ def module(split):
         raise ValueError('Duplicate descriptor binding')
     gameplay.update(descriptors)
     from tools.string_pools import prepare, registered_type_source, pool_flags, ROOT
-    from tools import property_tables
+    from tools import property_tables, component_dispatch
     table_sources = property_tables.prepare()
+    table_sources.update(component_dispatch.prepare())
     pooled = prepare()
     string_flags = pool_flags()
 
