@@ -46,22 +46,44 @@ int LightReadOnly(ComponentProperties* self, Name* name, unsigned char* out) {
 #endif
 
 #ifdef RANGE_CameraReadOnly
-extern Name cameraTransient;
+extern Name sceneRootPointer;
 int SceneSerializable(ComponentProperties*, const Name*, unsigned char*);
-extern Name cameraNames[];
+// The camera initializer at .text+0x346420 interns these names at 16-byte intervals.
+struct CameraPropertyNames {
+    char preceding[0x198];
+    Name fieldOfView;
+    char unknown19C[12];
+    Name nearClippingPlane;
+    char unknown1AC[12];
+    Name farClippingPlane;
+    char unknown1BC[12];
+    Name orthographic;
+    char unknown1CC[12];
+    Name playerCamera;
+    char unknown1DC[12];
+    Name aspectRatio;
+    char unknown1EC[12];
+    Name orthographicFrustumWidth;
+    char unknown1FC[12];
+    Name sceneRootPointer;
+    char unknown20C[12];
+    Name inheritDefaultCameraProperties;
+};
+extern CameraPropertyNames cameraNames;
+
 int CameraReadOnly(ComponentProperties* self, const Name* name, unsigned char* out) {
-    if (name->text == cameraNames[0x1E8 / sizeof(Name)].text ||
-        name->text == cameraNames[0x1A8 / sizeof(Name)].text ||
-        name->text == cameraNames[0x1B8 / sizeof(Name)].text ||
-        name->text == cameraNames[0x1C8 / sizeof(Name)].text ||
-        name->text == cameraNames[0x1D8 / sizeof(Name)].text ||
-        name->text == cameraNames[0x1F8 / sizeof(Name)].text ||
-        name->text == cameraNames[0x198 / sizeof(Name)].text ||
-        name->text == cameraNames[0x218 / sizeof(Name)].text) {
+    if (name->text == cameraNames.aspectRatio.text ||
+        name->text == cameraNames.nearClippingPlane.text ||
+        name->text == cameraNames.farClippingPlane.text ||
+        name->text == cameraNames.orthographic.text ||
+        name->text == cameraNames.playerCamera.text ||
+        name->text == cameraNames.orthographicFrustumWidth.text ||
+        name->text == cameraNames.fieldOfView.text ||
+        name->text == cameraNames.inheritDefaultCameraProperties.text) {
         *out = 0;
         return 1;
     }
-    if (name->text == cameraNames[0x208 / sizeof(Name)].text) {
+    if (name->text == cameraNames.sceneRootPointer.text) {
         *out = 1;
         return 1;
     }
@@ -73,7 +95,7 @@ int CameraReadOnly(ComponentProperties* self, const Name* name, unsigned char* o
 }
 
 int CameraSerializable(ComponentProperties* self, Name* name, unsigned char* out) {
-    if (name->text == cameraTransient.text)
+    if (name->text == sceneRootPointer.text)
         *out = 0;
     else
         return SceneSerializable(self, name, out);

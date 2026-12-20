@@ -248,6 +248,17 @@ def index_interface_dispatch(db):
     if observed != set(components) | {0xE520}:
         raise ValueError('Component dispatch inventory differs from retail')
 
+    # A short no-op or tail call can match several components byte for byte.
+    # Check ownership against the actual primary target of the Update slot.
+    mismatches = db.execute('''SELECT s.label, b.unit FROM symbol s
+        LEFT JOIN binding b ON b.label=s.label AND b.unit LIKE 'Update%'
+            AND b.name IN (b.unit, 'EmptyUpdate', 'ForwardUpdate')
+        WHERE s.kind='function' AND s.source='Code/Engine/Components/ComponentUpdate.cpp'
+        AND NOT EXISTS (SELECT 1 FROM interface_forward f WHERE f.method='Update'
+            AND f.implementation=s.address AND b.unit='Update' || f.component)''').fetchall()
+    if mismatches:
+        raise ValueError(f'Incorrect component update bindings: {mismatches[:5]}')
+
 
 def index_metadata(db):
     module, _, refs, symbols = reference()

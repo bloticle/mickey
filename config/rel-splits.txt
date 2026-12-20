@@ -10966,3 +10966,96 @@ Code/Engine/Components/Forward_TurretComponent_GetPropertyNames.cpp:
 
 Code/Engine/Components/Forward_VendingComponent_GetPropertyNames.cpp:
     .text start:0x003F0408 end:0x003F0428
+
+Code/Engine/Components/UpdateCameraOverrideComponent.cpp:
+    .text start:0x0006EA28 end:0x0006EA2C
+
+Code/Engine/Components/UpdateCursor3DComponent.cpp:
+    .text start:0x00072FA4 end:0x00072FB4
+
+Code/Engine/Components/UpdateMoodComponent.cpp:
+    .text start:0x0009EC90 end:0x0009ECA0
+
+Code/Engine/Components/UpdateOutlinableHealthComponent.cpp:
+    .text start:0x000A0754 end:0x000A079C
+
+Code/Engine/Components/UpdateAnimationSyncComponent.cpp:
+    .text start:0x002F9224 end:0x002F9228
+
+Code/Engine/Components/UpdateAudioControllerComponent.cpp:
+    .text start:0x002FE598 end:0x002FE5A8
+
+Code/Engine/Components/UpdateBasicMotionControllerComponent.cpp:
+    .text start:0x00306464 end:0x00306474
+
+Code/Engine/Components/UpdateConversationComponent.cpp:
+    .text start:0x00314BD0 end:0x00314BD4
+
+Code/Engine/Components/UpdateExplodeComponent.cpp:
+    .text start:0x0031A818 end:0x0031A888
+
+Code/Engine/Components/UpdateGameEventsComponent.cpp:
+    .text start:0x0031E4D4 end:0x0031E4E4
+
+Code/Engine/Components/UpdateHealthComponent.cpp:
+    .text start:0x00324130 end:0x00324140
+
+Code/Engine/Components/UpdateJPSPrefabComponent.cpp:
+    .text start:0x0034DA70 end:0x0034DA74
+
+Code/Engine/Components/UpdateJPSSceneGraphComponent.cpp:
+    .text start:0x0035127C end:0x00351378
+
+Code/Engine/Components/UpdateJPSTransformationComponent.cpp:
+    .text start:0x0035335C end:0x003533CC
+
+Code/Engine/Components/UpdateLODComponent.cpp:
+    .text start:0x00357E64 end:0x00357E74
+
+Code/Engine/Components/UpdateLogicTimerComponent.cpp:
+    .text start:0x00360B88 end:0x00360C28
+
+Code/Engine/Components/UpdateParentComponent.cpp:
+    .text start:0x00366AD4 end:0x00366AE4
+
+Code/Engine/Components/UpdatePhysicsConstraintBallAndSocketComponent.cpp:
+    .text start:0x0036DD98 end:0x0036DD9C
+
+Code/Engine/Components/UpdatePhysicsConstraintComponent.cpp:
+    .text start:0x0036EED4 end:0x0036EED8
+
+Code/Engine/Components/UpdatePhysicsConstraintHingedComponent.cpp:
+    .text start:0x0036F864 end:0x0036F868
+
+Code/Engine/Components/UpdatePhysicsPhantomComponent.cpp:
+    .text start:0x00377A48 end:0x00377A5C
+
+Code/Engine/Components/UpdatePhysicsStimulusComponent.cpp:
+    .text start:0x00387700 end:0x00387704
+
+Code/Engine/Components/UpdateRotatorComponent.cpp:
+    .text start:0x003B2B14 end:0x003B2B24
+
+Code/Engine/Components/UpdateSkyboxComponent.cpp:
+    .text start:0x003BA230 end:0x003BA234
+
+Code/Engine/Components/UpdateStatusComponent.cpp:
+    .text start:0x003C5384 end:0x003C5388
+
+Code/Engine/Components/UpdateTemplateSpawnerComponent.cpp:
+    .text start:0x003CB2C0 end:0x003CB36C
+
+Code/Engine/Components/UpdateTriggerPlaneProxyComponent.cpp:
+    .text start:0x003CF354 end:0x003CF358
+
+Code/Engine/Components/UpdateTriggerDamageComponent.cpp:
+    .text start:0x003D0860 end:0x003D0864
+
+Code/Engine/Components/UpdateTriggerVolumeProxyComponent.cpp:
+    .text start:0x003D2074 end:0x003D2078
+
+Code/Engine/Components/UpdateTurretComponent.cpp:
+    .text start:0x003D2F20 end:0x003D2F9C
+
+Code/Engine/Components/UpdateWeaponComponent.cpp:
+    .text start:0x003D9FD4 end:0x003DA024

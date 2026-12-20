@@ -1201,7 +1201,7 @@
   },
   "CameraReadOnly": {
     "CameraReadOnly": "fn_1_348288",
-    "cameraTransient": "lbl_1_bss_2C2F8",
+    "sceneRootPointer": "lbl_1_bss_2C2F8",
     "cameraNames": "lbl_1_bss_2C0F0",
     "CameraSerializable": "fn_1_3483E0",
     "SceneSerializable": "fn_1_3516F8"
@@ -2500,5 +2500,122 @@
   },
   "ReferenceInit_371C00": {
     "InitLink": "fn_1_371C00"
+  },
+  "UpdateCameraOverrideComponent": {
+    "EmptyUpdate": "fn_1_6EA28"
+  },
+  "UpdateCursor3DComponent": {
+    "ForwardUpdate": "fn_1_72FA4"
+  },
+  "UpdateMoodComponent": {
+    "ForwardUpdate": "fn_1_9EC90"
+  },
+  "UpdateOutlinableHealthComponent": {
+    "UpdateOutlinableHealthComponent": "fn_1_A0754",
+    "StepHealth": "fn_1_324140"
+  },
+  "UpdateAnimationSyncComponent": {
+    "EmptyUpdate": "fn_1_2F9224"
+  },
+  "UpdateAudioControllerComponent": {
+    "ForwardUpdate": "fn_1_2FE598"
+  },
+  "UpdateBasicMotionControllerComponent": {
+    "ForwardUpdate": "fn_1_306464"
+  },
+  "UpdateConversationComponent": {
+    "EmptyUpdate": "fn_1_314BD0"
+  },
+  "UpdateExplodeComponent": {
+    "UpdateExplodeComponent": "fn_1_31A818",
+    "zero": "lbl_1_rodata_1A648",
+    "DoExplosion": "fn_1_31A8D4"
+  },
+  "UpdateGameEventsComponent": {
+    "ForwardUpdate": "fn_1_31E4D4"
+  },
+  "UpdateHealthComponent": {
+    "ForwardUpdate": "fn_1_324130"
+  },
+  "UpdateJPSPrefabComponent": {
+    "EmptyUpdate": "fn_1_34DA70"
+  },
+  "UpdateJPSSceneGraphComponent": {
+    "UpdateJPSSceneGraphComponent": "fn_1_35127C",
+    "GetSceneObject": "fn_1_3516F0",
+    "IsActive": "fn_1_3582C8",
+    "UpdateSceneObject": "fn_1_351378",
+    "SetSceneFlag": "fn_1_3AC748"
+  },
+  "UpdateJPSTransformationComponent": {
+    "UpdateJPSTransformationComponent": "fn_1_35335C",
+    "GetTarget": "fn_1_3536E4",
+    "UpdateFirstTransform": "fn_1_3547EC",
+    "UpdateSecondTransform": "fn_1_355C38"
+  },
+  "UpdateLODComponent": {
+    "ForwardUpdate": "fn_1_357E64"
+  },
+  "UpdateLogicTimerComponent": {
+    "UpdateLogicTimerComponent": "fn_1_360B88",
+    "zero": "lbl_1_rodata_21348",
+    "timerProperties": "lbl_1_bss_2CAA8",
+    "FireTimer": "fn_1_36088C",
+    "SetNewInterval": "fn_1_36075C"
+  },
+  "UpdateParentComponent": {
+    "ForwardUpdate": "fn_1_366AD4"
+  },
+  "UpdatePhysicsConstraintBallAndSocketComponent": {
+    "UpdatePhysicsConstraintBallAndSocketComponent": "fn_1_36DD98",
+    "UpdateConstraintBase": "fn_1_36EED4"
+  },
+  "UpdatePhysicsConstraintComponent": {
+    "EmptyUpdate": "fn_1_36EED4"
+  },
+  "UpdatePhysicsConstraintHingedComponent": {
+    "UpdatePhysicsConstraintHingedComponent": "fn_1_36F864",
+    "UpdateConstraintBase": "fn_1_36EED4"
+  },
+  "UpdatePhysicsPhantomComponent": {
+    "UpdatePhysicsPhantomComponent": "fn_1_377A48",
+    "StepPhantom": "fn_1_378514"
+  },
+  "UpdatePhysicsStimulusComponent": {
+    "UpdatePhysicsStimulusComponent": "fn_1_387700",
+    "UpdateStimulus": "fn_1_387750"
+  },
+  "UpdateRotatorComponent": {
+    "ForwardUpdate": "fn_1_3B2B14"
+  },
+  "UpdateSkyboxComponent": {
+    "EmptyUpdate": "fn_1_3BA230"
+  },
+  "UpdateStatusComponent": {
+    "EmptyUpdate": "fn_1_3C5384"
+  },
+  "UpdateTemplateSpawnerComponent": {
+    "UpdateTemplateSpawnerComponent": "fn_1_3CB2C0",
+    "GetNumToSpawn": "fn_1_3CB36C",
+    "SpawnIndividualObject": "fn_1_3CBE28"
+  },
+  "UpdateTriggerPlaneProxyComponent": {
+    "EmptyUpdate": "fn_1_3CF354"
+  },
+  "UpdateTriggerDamageComponent": {
+    "UpdateTriggerDamageComponent": "fn_1_3D0860",
+    "UpdateDamageTrigger": "fn_1_3D0A34"
+  },
+  "UpdateTriggerVolumeProxyComponent": {
+    "EmptyUpdate": "fn_1_3D2074"
+  },
+  "UpdateTurretComponent": {
+    "UpdateTurretComponent": "fn_1_3D2F20",
+    "zero": "lbl_1_rodata_24908",
+    "inactive": "lbl_1_rodata_24958"
+  },
+  "UpdateWeaponComponent": {
+    "UpdateWeaponComponent": "fn_1_3D9FD4",
+    "zero": "lbl_1_rodata_24908"
   }
 }

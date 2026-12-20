@@ -285,6 +285,16 @@ ORDER BY child.component, reader.component
 
 The compiler emits a final return instruction after the motion controller's tail branch. That instruction at .text+0x956C8 has its own split-tool label. No direct callers or REL .text or .data relocations target it. The matched C++ output covers it with the preceding function.
 
+## Component updates
+
+The [frame updates](../Code/Engine/Components/ComponentUpdate.cpp) are grouped by their observed slot at 0x1FC. The engine index checks each binding against the component's secondary forwarder and primary target. The scene graph and light tables share the implementation at .text+0x35127C. Field names describing flags and timers are provisional.
+
+The weapon at .text+0x3D9FD4 subtracts frame time only while its countdown is positive. It can overshoot zero. The explosion at .text+0x31A818 checks its delay before subtracting frame time. The logic timer at .text+0x360B88 checks after subtraction, fires and selects the next interval in the same update. The template spawner at .text+0x3CB2C0 checks its stop condition again after each individual spawn.
+
+CodeWarrior emits a return after the physics phantom tail branch. No direct call or text or data relocation independently targets .text+0x377A58. The next dispatch target begins at .text+0x377A5C.
+
+The camera initializer at .text+0x346420 interns nine strings from .rodata+0x21628 into slots starting at .bss+0x2C288. The [property checks](../Code/Engine/Components/PropertyAccess.cpp) compare the interned pointers. The read-only and serialization checks both use the Scene Root Pointer name at .bss+0x2C2F8.
+
 ## Memory operators
 
 The [Wii allocation routines](../Code/Engine/NiSystem/NiMemObject.cpp) cover DOL 0x804FFB1C through 0x804FFD90 exclusive. Their names describe the observed scalar and array operations. The scalar path writes flag 0x400 to the tag supplied by the caller. Both paths convert zero bytes to one, then select the fallback allocator or dispatch through the memory manager. The deallocation paths test the allocation origin before dispatching. The memory manager implementation and the remaining tag bits still need recovery.

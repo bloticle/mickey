@@ -2,14 +2,14 @@
 
 Counts cover linked source ranges in the mixed build. Eight bytes of DOL zero-initialized arena state are excluded from file totals. The REL exception index remains unrecovered. Offsets and addresses are hexadecimal. BSS occupies no file bytes.
 
-**1,141,228 of 14,124,120 file bytes** are attributed to linked source (8.0800%). Both binaries still depend on retail objects.
+**1,142,528 of 14,124,120 file bytes** are attributed to linked source (8.0892%). Both binaries still depend on retail objects.
 
 | Target | Recovered | Remaining |
 |---|---:|---:|
 | sys/main.dol | 3,848 | 7,314,648 |
-| files/MickeyF213923.213924.rel | 1,137,380 | 5,668,244 |
+| files/MickeyF213923.213924.rel | 1,138,680 | 5,666,944 |
 
-Named source files account for 509,820 REL code bytes. Another 290,384 bytes come from shared implementations whose class identities are unresolved.
+Named source files account for 511,120 REL code bytes. Another 290,384 bytes come from shared implementations whose class identities are unresolved.
 
 ## Unidentified REL classes
 
@@ -59,6 +59,7 @@ Named source files account for 509,820 REL code bytes. Another 290,384 bytes com
 | [PropertyStorage.cpp](Code/Engine/Components/PropertyStorage.cpp) | 1,692 |
 | [lapi.cpp](Code/Engine/Scripting/Lua/lapi.cpp) | 1,488 |
 | [Name.cpp](Code/Engine/Name.cpp) | 1,440 |
+| [ComponentUpdate.cpp](Code/Engine/Components/ComponentUpdate.cpp) | 1,300 |
 | [EntityCollision.cpp](Code/Engine/Entities/EntityCollision.cpp) | 1,164 |
 | [JPSEntityTemplate.cpp](Code/Engine/Components/JPSEntityTemplate.cpp) | 1,140 |
 | [PropertyAccess.cpp](Code/Engine/Components/PropertyAccess.cpp) | 1,096 |
@@ -101,7 +102,7 @@ Named source files account for 509,820 REL code bytes. Another 290,384 bytes com
 | Region | File offset | Address | Bytes | Recovered |
 |---|---:|---:|---:|---:|
 | header + table | 00000000 |  | 324 | 0 |
-| section 1 (code) | 00000144 |  | 4899484 | 801832 |
+| section 1 (code) | 00000144 |  | 4899484 | 803132 |
 | section 2 | 004AC3E0 |  | 170712 | 149992 |
 | section 3 | 004D5EB8 |  | 276 | 4 |
 | section 4 | 004D5FCC |  | 12 | 8 |
