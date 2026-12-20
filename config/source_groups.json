@@ -1024,5 +1024,18 @@
     "AnimationRead",
     "AnimationCleanup",
     "AnimationWrite"
+  ],
+  "Code/Engine/Animation/AnimationComponent.cpp": [
+    "RootSettings",
+    "RootRotation",
+    "RootTranslation",
+    "AnimationTasks",
+    "AnimationTaskManager",
+    "AnimationTypeID",
+    "AnimationShutdown",
+    "DescriptorNames",
+    "AllocationTag",
+    "ConstructName",
+    "AnimationStartup"
   ]
 }

@@ -47,6 +47,31 @@ def compare(obj, start, end):
         if owned != [(address, address + size)]:
             raise ValueError(f'Incorrect literal split for {obj}')
         symbols = {**symbols, local: (module, 2, address)}
+    if Path(obj).stem == 'AnimationStartup':
+        # CodeWarrior addresses the whole block through a local pool symbol.
+        # Verify the split and every public BSS address before resolving it.
+        from tools.rel_batch import ranges
+        spans, = [r for name, r in ranges('.bss') if Path(name).stem == Path(obj).stem]
+        (base, limit), = spans
+        expected_bss = {name: addr - base for name, (mod, area, addr) in symbols.items()
+                        if mod == module and area == 8 and base <= addr < limit}
+        names = section(obj, b'.strtab')
+        entries = {names[n:].split(b'\0', 1)[0].decode(): (value, size, area)
+                   for n, value, size, _, _, area in iter_unpack('>IIIBBH', section(obj, b'.symtab'))}
+        origin, _, pool = entries['...bss.0']
+        buf = Path(obj).read_bytes()
+        table = unpack_from('>I', buf, 32)[0]
+        stride, count = unpack_from('>HH', buf, 46)
+        if not 0 < pool < count or origin or not expected_bss:
+            raise ValueError(f'Invalid BSS pool in {obj}')
+        header = unpack_from('>10I', buf, table + stride * pool)
+        if header[1] != 8 or header[5] != limit - base:  # SHT_NOBITS
+            raise ValueError(f'Wrong BSS section type or size in {obj}')
+        for name, offset in expected_bss.items():
+            value, size, area = entries[name]
+            if area != pool or value != offset or value + size > limit - base:
+                raise ValueError(f'Wrong BSS layout for {name} in {obj}')
+        symbols = {**symbols, '...bss.0': (module, 8, base)}
     offsets = relocation_offsets()
     remaining = set(offsets[bisect_left(offsets, start):bisect_left(offsets, end)])
     errors = []

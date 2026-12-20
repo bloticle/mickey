@@ -5404,5 +5404,127 @@
     "directory": "lbl_1_bss_1CFC8",
     "SendEvent": "fn_1_1F3FCC",
     "$engine": "world MakeHandle"
+  },
+  "RootSettings": {
+    "SetClearTranslation": "fn_1_2E4FA0",
+    "GetClearTranslation": "fn_1_2E4FA8",
+    "SetClearRotation": "fn_1_2E4FB0",
+    "GetClearRotation": "fn_1_2E4FB8",
+    "ReadBool": "fn_1_33126C",
+    "WriteBool": "fn_1_123FD8"
+  },
+  "RootRotation": {
+    "ReadRotation": "fn_1_2E75FC",
+    "WriteRotation": "fn_1_2E7600",
+    "ReadTranslation": "fn_1_2E775C",
+    "WriteTranslation": "fn_1_2E7760",
+    "SetClearTranslation": "fn_1_2E4FA0",
+    "GetClearTranslation": "fn_1_2E4FA8",
+    "SetClearRotation": "fn_1_2E4FB0",
+    "GetClearRotation": "fn_1_2E4FB8"
+  },
+  "RootTranslation": {
+    "ReadRotation": "fn_1_2E75FC",
+    "WriteRotation": "fn_1_2E7600",
+    "ReadTranslation": "fn_1_2E775C",
+    "WriteTranslation": "fn_1_2E7760",
+    "SetClearTranslation": "fn_1_2E4FA0",
+    "GetClearTranslation": "fn_1_2E4FA8",
+    "SetClearRotation": "fn_1_2E4FB0",
+    "GetClearRotation": "fn_1_2E4FB8",
+    "SetAccessors": "fn_1_2E7750"
+  },
+  "AnimationTasks": {
+    "UpdateAnimation": "fn_1_2E8DFC",
+    "BuildVisibleSet": "fn_1_2E8E0C",
+    "GeneratePose": "fn_1_2E8E18",
+    "UpdateTransforms": "fn_1_2E8E80",
+    "animationType": "lbl_1_bss_26FE0",
+    "UpdateGroup": "fn_1_14551C",
+    "CollectVisible": "fn_1_145CC4",
+    "VisibleList": "fn_1_144EF4",
+    "NextVisible": "fn_1_14BC58",
+    "Pose": "fn_1_2E9010",
+    "Transform": "fn_1_2E912C"
+  },
+  "AnimationTaskManager": {
+    "GetTaskManager": "fn_1_2E73BC",
+    "taskManager": "lbl_1_bss_FF7C"
+  },
+  "AnimationTypeID": {
+    "CopyTypeID": "fn_1_2E7974",
+    "MakeTypeID": "fn_1_2E7980"
+  },
+  "AnimationShutdown": {
+    "animation": "lbl_1_bss_26C60",
+    "ShutdownAnimation": "fn_1_2E7994",
+    "$engine": "AssignName ReleaseName Intern"
+  },
+  "DescriptorNames": {
+    "SetNames": "fn_1_2E7840",
+    "$engine": "RetainName ReleaseName"
+  },
+  "AllocationTag": {
+    "InitTag": "fn_1_91BC"
+  },
+  "ConstructName": {
+    "ConstructName": "fn_1_87780",
+    "$engine": "Intern"
+  },
+  "AnimationStartup": {
+    "NewBehavior": "fn_1_2E792C",
+    "NewAnimationList": "fn_1_2E77EC",
+    "NewRadius": "fn_1_2E77A4",
+    "NewTranslation": "fn_1_2E7768",
+    "NewRotation": "fn_1_2E7608",
+    "NewCharacter": "fn_1_2E75B4",
+    "NewVariables": "fn_1_2E7560",
+    "NewTypes": "fn_1_2E750C",
+    "NewBools": "fn_1_2E74B8",
+    "NewIntegers": "fn_1_2E7464",
+    "NewFloats": "fn_1_2E7410",
+    "NewAudio": "fn_1_2E73C8",
+    "ReadRotation": "fn_1_2E75FC",
+    "WriteRotation": "fn_1_2E7600",
+    "ReadTranslation": "fn_1_2E775C",
+    "WriteTranslation": "fn_1_2E7760",
+    "UpdateAnimation": "fn_1_2E8DFC",
+    "BuildVisibleSet": "fn_1_2E8E0C",
+    "GeneratePose": "fn_1_2E8E18",
+    "UpdateTransforms": "fn_1_2E8E80",
+    "StartAnimation": "fn_1_2E4FC0",
+    "RegisterType": "fn_1_1EC2C8",
+    "CopyTypeID": "fn_1_2E7974",
+    "MakeTypeID": "fn_1_2E7980",
+    "InitTag": "fn_1_91BC",
+    "ConstructName": "fn_1_87780",
+    "SetNames": "fn_1_2E7840",
+    "SetAccessors": "fn_1_2E7750",
+    "GetTaskManager": "fn_1_2E73BC",
+    "RegisterTask": "fn_1_148714",
+    "floatName": "lbl_807187CC",
+    "boolName": "lbl_807187DC",
+    "intName": "lbl_807187EC",
+    "stringName": "lbl_8071882C",
+    "$engine": "AssignName DestroyName",
+    "descriptors": "lbl_1_bss_26F40",
+    "componentName": "lbl_1_bss_26FBC",
+    "category": "lbl_1_bss_26FCC",
+    "animationID": "lbl_1_bss_26FD0",
+    "registration": "lbl_1_bss_26FD8",
+    "animationType": "lbl_1_bss_26FE0",
+    "events": "lbl_1_bss_26FF0",
+    "behaviorFile": "lbl_1_bss_2786C",
+    "animationList": "lbl_1_bss_27870",
+    "sphereRadius": "lbl_1_bss_27874",
+    "rootTranslation": "lbl_1_bss_27878",
+    "rootRotation": "lbl_1_bss_2787C",
+    "characterName": "lbl_1_bss_27880",
+    "variables": "lbl_1_bss_27884",
+    "variableTypes": "lbl_1_bss_27888",
+    "boolVariables": "lbl_1_bss_2788C",
+    "integerVariables": "lbl_1_bss_27890",
+    "floatVariables": "lbl_1_bss_27894",
+    "ignoreAudio": "lbl_1_bss_27898"
   }
 }

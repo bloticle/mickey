@@ -12386,3 +12386,37 @@ Code/Engine/Animation/AnimationRead.cpp:
 
 Code/Engine/Animation/AnimationWrite.cpp:
     .text start:0x002F3388 end:0x002F36EC
+
+Code/Engine/Animation/RootSettings.cpp:
+    .text start:0x002E4FA0 end:0x002E4FC0
+
+Code/Engine/Animation/RootRotation.cpp:
+    .text start:0x002E75FC end:0x002E7608
+
+Code/Engine/Animation/RootTranslation.cpp:
+    .text start:0x002E7750 end:0x002E7768
+
+Code/Engine/Animation/AnimationTasks.cpp:
+    .text start:0x002E8DFC end:0x002E8EE8
+
+Code/Engine/Animation/AnimationTaskManager.cpp:
+    .text start:0x002E73BC end:0x002E73C8
+
+Code/Engine/Animation/AnimationTypeID.cpp:
+    .text start:0x002E7974 end:0x002E7994
+
+Code/Engine/Animation/AnimationShutdown.cpp:
+    .text start:0x002E7994 end:0x002E7B58
+
+Code/Engine/Animation/DescriptorNames.cpp:
+    .text start:0x002E7840 end:0x002E792C
+
+Code/Engine/Animation/AllocationTag.cpp:
+    .text start:0x000091BC end:0x000091C4
+
+Code/Engine/Animation/ConstructName.cpp:
+    .text start:0x00087780 end:0x000877B8
+
+Code/Engine/Animation/AnimationStartup.cpp:
+    .text start:0x002E4FC0 end:0x002E73BC
+    .bss start:0x00026C60 end:0x0002789C

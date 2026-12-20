@@ -355,3 +355,13 @@ The return instructions at .text+0x16CFC, 0x211434 and 0x211454 belong to the pr
 ## Memory operators
 
 The [Wii allocation routines](../Code/Engine/NiSystem/NiMemObject.cpp) cover DOL 0x804FFB1C through 0x804FFD90 exclusive. Their names describe the observed scalar and array operations. The scalar path writes flag 0x400 to the tag supplied by the caller. Both paths convert zero bytes to one, then select the fallback allocator or dispatch through the memory manager. The deallocation paths test the allocation origin before dispatching. The memory manager implementation and the remaining tag bits still need recovery.
+
+## Animation component lifecycle
+
+[StartAnimation](../Code/Engine/Animation/AnimationComponent.cpp) at REL text offset 0x2E4FC0 interns 543 names in event ID order. The [event list](../Code/Engine/Animation/AnimationEventList.h) also drives [BuildEvents](../Code/Engine/Animation/AnimationNames.cpp). The two paths share literal addresses through the game string pool.
+
+Startup registers twelve properties. The file path and animation list use external assets. ClearRootTranslation and ClearRootRotation install custom readers and writers for the two settings. The component registers update callbacks for groups 0 through 5, builds the visible set in group 6, and registers pose generation and transform updates for groups 0 through 5. The last two callbacks walk the visible list for their group.
+
+Shutdown at 0x2E7994 releases the event names and diagnostic names, clears four names on each descriptor, destroys all twelve descriptors, and releases the component and category names.
+
+The compiler pools globals in REL BSS from 0x26C60 through 0x2789C exclusive. The [prefix declarations](../config/animation_bss.h) preserve the layout of earlier globals whose types remain unknown. The [object comparison](../tools/rel_diff.py) checks the pool extent and every mapped symbol offset before resolving the local pool reference. This storage contributes no bytes to file progress.
