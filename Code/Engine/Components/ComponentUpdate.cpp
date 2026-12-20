@@ -1,3 +1,4 @@
+#include "Components/LogicTimer.h"
 #include "Components/ComponentHeader.h"
 
 // Shared views of the primary component dispatch table.
@@ -74,16 +75,9 @@ void UpdateTurretComponent(Turret* self) {
 #endif
 
 #ifdef RANGE_UpdateLogicTimerComponent
-struct LogicTimer : ComponentProperties {
-    float remaining;
-};
-extern PropertyDescriptor* timerProperties[];
-void FireTimer(LogicTimer*);
-void SetNewInterval(LogicTimer*);
-
 void UpdateLogicTimerComponent(LogicTimer* self) {
     PropertyByte disabled = 0;
-    const Name* timerDisabled = &timerProperties[0]->fields[0];
+    const Name* timerDisabled = &timerProperties.disabled->fields[0];
     if (PropertyByte(self->ReadBool(timerDisabled, &disabled, 0)) && !disabled) {
         self->remaining -= JPSGeneralEntity_GetDeltaTime(self->owner);
         if (self->remaining <= zero) {

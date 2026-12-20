@@ -215,7 +215,7 @@ def module(split):
                 aliases+=['-DRANGE_'+key,'-i',str(Path(source).parent)]
             if key in ('EntityTransform','EntityRotation'):
                 aliases+=['-inline','on']
-            if source.endswith('/PropertyAccess.cpp') or key in ('PlayerAbilityLookup','PlayerEnableGroups','PropertyValue','PropertyReferences','PropertyInfo','PropertyCounts','ApplyDefaults'):
+            if source.endswith('/PropertyAccess.cpp') or key in ('TestListener','PlayerAbilityLookup','PlayerEnableGroups','PropertyValue','PropertyReferences','PropertyInfo','PropertyCounts','ApplyDefaults'):
                 aliases+=['-use_lmw_stmw','on']
             if key=='EntityCollision':
                 aliases+=['-i','Code/Engine/Entities']
@@ -244,6 +244,8 @@ def module(split):
         raise ValueError('Conflicting output paths')
     with ThreadPoolExecutor(6) as workers:
         list(workers.map(lambda job: compile_unit(*job),jobs))
+    from tools.literal_exports import link_object
+    objects = [link_object(obj) for obj in objects]
     compile_unit('config/rel_layout.c','build/reserve.o')
     objects.append('build/reserve.o')
     Path('build/rel.rsp').write_text('\n'.join(objects)+'\n')

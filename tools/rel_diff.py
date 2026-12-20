@@ -39,6 +39,14 @@ def compare(obj, start, end):
         raise ValueError('Expected aligned REL text offsets with an exclusive end')
     expected = retail[start:end]
     actual = bytearray(section(obj, b'.text'))
+    from tools.literal_exports import EXPORTS, literal_symbol
+    if Path(obj).stem in EXPORTS:
+        local, address, size, *_ = literal_symbol(obj)
+        from tools.rel_batch import ranges
+        owned, = [spans for name, spans in ranges('.rodata') if Path(name).stem == Path(obj).stem]
+        if owned != [(address, address + size)]:
+            raise ValueError(f'Incorrect literal split for {obj}')
+        symbols = {**symbols, local: (module, 2, address)}
     offsets = relocation_offsets()
     remaining = set(offsets[bisect_left(offsets, start):bisect_left(offsets, end)])
     errors = []

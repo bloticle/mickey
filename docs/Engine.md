@@ -295,6 +295,24 @@ CodeWarrior emits a return after the physics phantom tail branch. No direct call
 
 The camera initializer at .text+0x346420 interns nine strings from .rodata+0x21628 into slots starting at .bss+0x2C288. The [property checks](../Code/Engine/Components/PropertyAccess.cpp) compare the interned pointers. The read-only and serialization checks both use the Scene Root Pointer name at .bss+0x2C2F8.
 
+## Logic components
+
+The [logic components](../Code/Engine/Components/LogicComponents.cpp) send events with a handle to the owning entity. These names describe observed behavior. The receiver meanings of the counter and alternating timer outputs remain provisional.
+
+| Component | Output IDs and conditions |
+|---|---|
+| Branch | 76 if BranchValue is true, 77 otherwise |
+| Branch listener | 81 if all resolved branches are true, 82 if all are false. Mixed values and empty sets produce no event. |
+| Compare | 74 for equality. The lower path sends 72 then 75. The remaining path sends 73 then 75. |
+| Relay | 78 |
+| Counter | 79 and 80 |
+| Case | 83 plus the selected case number. Random selection uses the remainder after division by the case count. |
+| Timer | 100 followed by 101 or 102. The alternate flag flips after dispatch. |
+
+The [timer properties](../Code/Engine/Components/LogicTimer.h) are ordered by the descriptor array at .bss+0x2CAA8. Initialization and expiration both select an interval. Random mode interpolates between the minimum and maximum with a divisor of 32767 and a fused multiply-add.
+
+CodeWarrior generates an eight-byte signed conversion constant for the integer-to-float cast. Other units reference the same constant at .rodata+0x21360. The [link helper](../tools/literal_exports.py) exports the compiler's local object by name in a separate link input. The original object supplies the text, relocations and constant for independent comparison. The link helper reads no retail data.
+
 ## Memory operators
 
 The [Wii allocation routines](../Code/Engine/NiSystem/NiMemObject.cpp) cover DOL 0x804FFB1C through 0x804FFD90 exclusive. Their names describe the observed scalar and array operations. The scalar path writes flag 0x400 to the tag supplied by the caller. Both paths convert zero bytes to one, then select the fallback allocator or dispatch through the memory manager. The deallocation paths test the allocation origin before dispatching. The memory manager implementation and the remaining tag bits still need recovery.

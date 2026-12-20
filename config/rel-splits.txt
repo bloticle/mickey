@@ -11059,3 +11059,103 @@ Code/Engine/Components/UpdateTurretComponent.cpp:
 
 Code/Engine/Components/UpdateWeaponComponent.cpp:
     .text start:0x003D9FD4 end:0x003DA024
+
+Code/Engine/Components/EmitBranchTrue.cpp:
+    .text start:0x003598D8 end:0x0035996C
+
+Code/Engine/Components/EmitBranchFalse.cpp:
+    .text start:0x0035996C end:0x00359A00
+
+Code/Engine/Components/EmitAllTrue.cpp:
+    .text start:0x0035AAC8 end:0x0035AB5C
+
+Code/Engine/Components/EmitAllFalse.cpp:
+    .text start:0x0035AB5C end:0x0035ABF0
+
+Code/Engine/Components/EmitLess.cpp:
+    .text start:0x0035C850 end:0x0035C8E4
+
+Code/Engine/Components/EmitEqual.cpp:
+    .text start:0x0035C8E4 end:0x0035C978
+
+Code/Engine/Components/EmitNotEqual.cpp:
+    .text start:0x0035C978 end:0x0035CA0C
+
+Code/Engine/Components/EmitGreater.cpp:
+    .text start:0x0035CA0C end:0x0035CAA0
+
+Code/Engine/Components/EmitCounter79.cpp:
+    .text start:0x0035D99C end:0x0035DA30
+
+Code/Engine/Components/EmitCounter80.cpp:
+    .text start:0x0035DA30 end:0x0035DAC4
+
+Code/Engine/Components/EmitRelay.cpp:
+    .text start:0x0035F5C0 end:0x0035F654
+
+Code/Engine/Components/EmitTimer102.cpp:
+    .text start:0x0036095C end:0x003609F0
+
+Code/Engine/Components/EmitTimer101.cpp:
+    .text start:0x003609F0 end:0x00360A84
+
+Code/Engine/Components/CopyLogicBranch.cpp:
+    .text start:0x00359B7C end:0x00359BC8
+
+Code/Engine/Components/InitLogicBranch.cpp:
+    .text start:0x00359BC8 end:0x00359BCC
+
+Code/Engine/Components/CopyLogicListener.cpp:
+    .text start:0x0035AD38 end:0x0035AD84
+
+Code/Engine/Components/CopyLogicCase.cpp:
+    .text start:0x0035B990 end:0x0035B9DC
+
+Code/Engine/Components/CopyLogicCompare.cpp:
+    .text start:0x0035CBF4 end:0x0035CC40
+
+Code/Engine/Components/InitLogicCompare.cpp:
+    .text start:0x0035CC40 end:0x0035CC44
+
+Code/Engine/Components/CopyLogicCounter.cpp:
+    .text start:0x0035DC18 end:0x0035DC64
+
+Code/Engine/Components/InitLogicCounter.cpp:
+    .text start:0x0035DC64 end:0x0035DC68
+
+Code/Engine/Components/CopyLogicRelay.cpp:
+    .text start:0x0035F784 end:0x0035F7D0
+
+Code/Engine/Components/InitLogicRelay.cpp:
+    .text start:0x0035F7D0 end:0x0035F7D4
+
+Code/Engine/Components/CopyLogicTimer.cpp:
+    .text start:0x00360C88 end:0x00360CD4
+
+Code/Engine/Components/TestBranch.cpp:
+    .text start:0x00359864 end:0x003598D8
+
+Code/Engine/Components/GetBranchValue.cpp:
+    .text start:0x00359A00 end:0x00359A4C
+
+Code/Engine/Components/TestListener.cpp:
+    .text start:0x0035A9C4 end:0x0035AAC8
+
+Code/Engine/Components/EmitCase.cpp:
+    .text start:0x0035B640 end:0x0035B6E0
+
+Code/Engine/Components/PickCaseRandom.cpp:
+    .text start:0x0035B6E0 end:0x0035B738
+
+Code/Engine/Components/CompareLogic.cpp:
+    .text start:0x0035C77C end:0x0035C850
+
+Code/Engine/Components/SetNewInterval.cpp:
+    .text start:0x0036075C end:0x0036088C
+    .rodata start:0x00021360 end:0x00021368
+
+Code/Engine/Components/FireTimer.cpp:
+    .text start:0x0036088C end:0x0036095C
+
+Code/Engine/Components/InitLogicTimer.cpp:
+    .text start:0x00360CD4 end:0x00360D08

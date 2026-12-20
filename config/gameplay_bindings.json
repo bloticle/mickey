@@ -2617,5 +2617,215 @@
   "UpdateWeaponComponent": {
     "UpdateWeaponComponent": "fn_1_3D9FD4",
     "zero": "lbl_1_rodata_24908"
+  },
+  "EmitBranchTrue": {
+    "EmitBranchTrue": "fn_1_3598D8",
+    "eventTable": "lbl_1_data_9510",
+    "world": "lbl_1_bss_111C0",
+    "eventManager": "lbl_1_bss_1CFC8",
+    "InitializeHandle": "fn_1_12397C",
+    "SendEvent": "fn_1_1F3FCC"
+  },
+  "EmitBranchFalse": {
+    "EmitBranchFalse": "fn_1_35996C",
+    "eventTable": "lbl_1_data_9510",
+    "world": "lbl_1_bss_111C0",
+    "eventManager": "lbl_1_bss_1CFC8",
+    "InitializeHandle": "fn_1_12397C",
+    "SendEvent": "fn_1_1F3FCC"
+  },
+  "EmitAllTrue": {
+    "EmitAllTrue": "fn_1_35AAC8",
+    "eventTable": "lbl_1_data_9510",
+    "world": "lbl_1_bss_111C0",
+    "eventManager": "lbl_1_bss_1CFC8",
+    "InitializeHandle": "fn_1_12397C",
+    "SendEvent": "fn_1_1F3FCC"
+  },
+  "EmitAllFalse": {
+    "EmitAllFalse": "fn_1_35AB5C",
+    "eventTable": "lbl_1_data_9510",
+    "world": "lbl_1_bss_111C0",
+    "eventManager": "lbl_1_bss_1CFC8",
+    "InitializeHandle": "fn_1_12397C",
+    "SendEvent": "fn_1_1F3FCC"
+  },
+  "EmitLess": {
+    "EmitLess": "fn_1_35C850",
+    "eventTable": "lbl_1_data_9510",
+    "world": "lbl_1_bss_111C0",
+    "eventManager": "lbl_1_bss_1CFC8",
+    "InitializeHandle": "fn_1_12397C",
+    "SendEvent": "fn_1_1F3FCC"
+  },
+  "EmitEqual": {
+    "EmitEqual": "fn_1_35C8E4",
+    "eventTable": "lbl_1_data_9510",
+    "world": "lbl_1_bss_111C0",
+    "eventManager": "lbl_1_bss_1CFC8",
+    "InitializeHandle": "fn_1_12397C",
+    "SendEvent": "fn_1_1F3FCC"
+  },
+  "EmitNotEqual": {
+    "EmitNotEqual": "fn_1_35C978",
+    "eventTable": "lbl_1_data_9510",
+    "world": "lbl_1_bss_111C0",
+    "eventManager": "lbl_1_bss_1CFC8",
+    "InitializeHandle": "fn_1_12397C",
+    "SendEvent": "fn_1_1F3FCC"
+  },
+  "EmitGreater": {
+    "EmitGreater": "fn_1_35CA0C",
+    "eventTable": "lbl_1_data_9510",
+    "world": "lbl_1_bss_111C0",
+    "eventManager": "lbl_1_bss_1CFC8",
+    "InitializeHandle": "fn_1_12397C",
+    "SendEvent": "fn_1_1F3FCC"
+  },
+  "EmitCounter79": {
+    "EmitCounter79": "fn_1_35D99C",
+    "eventTable": "lbl_1_data_9510",
+    "world": "lbl_1_bss_111C0",
+    "eventManager": "lbl_1_bss_1CFC8",
+    "InitializeHandle": "fn_1_12397C",
+    "SendEvent": "fn_1_1F3FCC"
+  },
+  "EmitCounter80": {
+    "EmitCounter80": "fn_1_35DA30",
+    "eventTable": "lbl_1_data_9510",
+    "world": "lbl_1_bss_111C0",
+    "eventManager": "lbl_1_bss_1CFC8",
+    "InitializeHandle": "fn_1_12397C",
+    "SendEvent": "fn_1_1F3FCC"
+  },
+  "EmitRelay": {
+    "EmitRelay": "fn_1_35F5C0",
+    "eventTable": "lbl_1_data_9510",
+    "world": "lbl_1_bss_111C0",
+    "eventManager": "lbl_1_bss_1CFC8",
+    "InitializeHandle": "fn_1_12397C",
+    "SendEvent": "fn_1_1F3FCC"
+  },
+  "EmitTimer102": {
+    "EmitTimer102": "fn_1_36095C",
+    "eventTable": "lbl_1_data_9510",
+    "world": "lbl_1_bss_111C0",
+    "eventManager": "lbl_1_bss_1CFC8",
+    "InitializeHandle": "fn_1_12397C",
+    "SendEvent": "fn_1_1F3FCC"
+  },
+  "EmitTimer101": {
+    "EmitTimer101": "fn_1_3609F0",
+    "eventTable": "lbl_1_data_9510",
+    "world": "lbl_1_bss_111C0",
+    "eventManager": "lbl_1_bss_1CFC8",
+    "InitializeHandle": "fn_1_12397C",
+    "SendEvent": "fn_1_1F3FCC"
+  },
+  "CopyLogicBranch": {
+    "CopyLogicBranch": "fn_1_359B7C",
+    "ConstructBranch": "fn_1_359514"
+  },
+  "InitLogicBranch": {
+    "InitLogic": "fn_1_359BC8",
+    "InitComponent": "fn_1_1440B0"
+  },
+  "CopyLogicListener": {
+    "CopyLogicListener": "fn_1_35AD38",
+    "ConstructListener": "fn_1_35A65C"
+  },
+  "CopyLogicCase": {
+    "CopyLogicCase": "fn_1_35B990",
+    "ConstructCase": "fn_1_35B1CC"
+  },
+  "CopyLogicCompare": {
+    "CopyLogicCompare": "fn_1_35CBF4",
+    "ConstructCompare": "fn_1_35C33C"
+  },
+  "InitLogicCompare": {
+    "InitLogic": "fn_1_35CC40",
+    "InitComponent": "fn_1_1440B0"
+  },
+  "CopyLogicCounter": {
+    "CopyLogicCounter": "fn_1_35DC18",
+    "ConstructCounter": "fn_1_35D49C"
+  },
+  "InitLogicCounter": {
+    "InitLogic": "fn_1_35DC64",
+    "InitComponent": "fn_1_1440B0"
+  },
+  "CopyLogicRelay": {
+    "CopyLogicRelay": "fn_1_35F784",
+    "ConstructRelay": "fn_1_35F270"
+  },
+  "InitLogicRelay": {
+    "InitLogic": "fn_1_35F7D0",
+    "InitComponent": "fn_1_1440B0"
+  },
+  "CopyLogicTimer": {
+    "CopyLogicTimer": "fn_1_360C88",
+    "ConstructTimer": "fn_1_36007C"
+  },
+  "TestBranch": {
+    "TestBranch": "fn_1_359864",
+    "branchValue": "lbl_1_bss_2C934",
+    "EmitBranchTrue": "fn_1_3598D8",
+    "EmitBranchFalse": "fn_1_35996C"
+  },
+  "GetBranchValue": {
+    "GetBranchValue": "fn_1_359A00",
+    "branchValue": "lbl_1_bss_2C934"
+  },
+  "TestListener": {
+    "TestListener": "fn_1_35A9C4",
+    "listenerArray": "lbl_1_bss_2C970",
+    "FindBranch": "fn_1_359EB4",
+    "GetBranchValue": "fn_1_359A00",
+    "EmitAllTrue": "fn_1_35AAC8",
+    "EmitAllFalse": "fn_1_35AB5C"
+  },
+  "EmitCase": {
+    "EmitCase": "fn_1_35B640",
+    "eventTable": "lbl_1_data_9510",
+    "world": "lbl_1_bss_111C0",
+    "eventManager": "lbl_1_bss_1CFC8",
+    "InitializeHandle": "fn_1_12397C",
+    "SendEvent": "fn_1_1F3FCC"
+  },
+  "PickCaseRandom": {
+    "PickCaseRandom": "fn_1_35B6E0",
+    "RandomInt": "fn_80017940",
+    "EmitCase": "fn_1_35B640"
+  },
+  "CompareLogic": {
+    "CompareLogic": "fn_1_35C77C",
+    "comparison": "lbl_1_bss_2C9E0",
+    "zero": "lbl_1_rodata_21348",
+    "EmitLess": "fn_1_35C850",
+    "EmitEqual": "fn_1_35C8E4",
+    "EmitNotEqual": "fn_1_35C978",
+    "EmitGreater": "fn_1_35CA0C"
+  },
+  "SetNewInterval": {
+    "SetNewInterval": "fn_1_36075C",
+    "timerProperties": "lbl_1_bss_2CAA8",
+    "zero": "lbl_1_rodata_21348",
+    "RandomInt": "fn_80017940",
+    "randomMax": "lbl_1_rodata_21500"
+  },
+  "FireTimer": {
+    "FireTimer": "fn_1_36088C",
+    "EmitTimer101": "fn_1_3609F0",
+    "EmitTimer102": "fn_1_36095C",
+    "eventTable": "lbl_1_data_9510",
+    "world": "lbl_1_bss_111C0",
+    "eventManager": "lbl_1_bss_1CFC8",
+    "InitializeHandle": "fn_1_12397C",
+    "SendEvent": "fn_1_1F3FCC"
+  },
+  "InitLogicTimer": {
+    "InitLogicTimer": "fn_1_360CD4",
+    "InitComponent": "fn_1_1440B0",
+    "SetNewInterval": "fn_1_36075C"
   }
 }
