@@ -40,6 +40,7 @@ engine = json.loads(Path('config/engine_bindings.json').read_text())
 counts = script_arguments(json.loads(Path('config/gameplay_bindings.json').read_text()))
 for filename, config in [
     ('Code/Game/AI/BrainMovement.cpp', 'drafts/Game/BrainMovement.json'),
+    ('Code/Engine/Components/WeaponComponent.cpp', 'drafts/Engine/WeaponComponent.json'),
     ('Code/Engine/Components/InventoryComponent.cpp', 'drafts/Engine/InventoryComponent.json'),
     ('Code/Engine/Scripting/GameplayEvents.cpp', 'drafts/Engine/GameplayEvents.json'),
     ('Code/Engine/Scripting/SketchScripts.cpp', 'drafts/Engine/SketchScripts.json'),

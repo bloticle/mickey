@@ -559,8 +559,7 @@
     "UpdateTriggerPlaneProxyComponent",
     "UpdateTriggerDamageComponent",
     "UpdateTriggerVolumeProxyComponent",
-    "UpdateTurretComponent",
-    "UpdateWeaponComponent"
+    "UpdateTurretComponent"
   ],
   "Code/Engine/Components/LogicComponents.cpp": [
     "EmitBranchTrue",
@@ -1232,5 +1231,27 @@
     "FindBehavior_ShadowBlotGround",
     "FindBehavior_ShadowBlot",
     "FindBehavior_ChaseTarget"
+  ],
+  "Code/Engine/Components/WeaponComponent.cpp": [
+    "UpdateWeaponComponent",
+    "WeaponAttributes",
+    "WeaponCharge",
+    "WeaponShots",
+    "WeaponAnimation",
+    "WeaponShooter",
+    "WeaponFire",
+    "WeaponRefire",
+    "WeaponStop",
+    "Script_FireWeapon",
+    "Script_StopFiringWeapon",
+    "Script_GetTurnAroundTime",
+    "Script_GetShotsLeft",
+    "Script_AddShotsToWeapon",
+    "Script_GetMinRange",
+    "Script_GetMaxRange",
+    "Script_GetMinAngle",
+    "Script_GetMaxAngle",
+    "WeaponVacuum",
+    "WeaponChargeTarget"
   ]
 }

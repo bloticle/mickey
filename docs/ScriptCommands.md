@@ -28,7 +28,7 @@ Offsets are hexadecimal and relative to the indicated REL section. Regenerate wi
 | `AddPaladinPoints` | [1CA1C](../Code/Game/SceneApp/PlayerScore.cpp) | 1D57C | 24AE |
 | `AddPhysicsToWorld` | 37F238 | 37F494 | 23E9D |
 | `AddScrapperPoints` | [1C904](../Code/Game/SceneApp/PlayerScore.cpp) | 1D52C | 249C |
-| `AddShotsToWeapon` | 3DB71C | 3DBFC8 | 26AFE |
+| `AddShotsToWeapon` | [3DB71C](../Code/Engine/Components/WeaponComponent.cpp) | 3DBFC8 | 26AFE |
 | `AddThinnerAmmo` | 2E4D08 | 2E4F18 | 1B92F |
 | `AdjustJigsawAmmoSpawnPosition` | 2621F8 | 268AC8 | 181B4 |
 | `AdvanceBossStage` | [26D398](../Code/Engine/Scripting/WorldScripts.cpp) | 26FAE4 | 188F9 |
@@ -206,7 +206,7 @@ Offsets are hexadecimal and relative to the indicated REL section. Regenerate wi
 | `FireUser2` | [26CD8C](../Code/Engine/Scripting/WorldScripts.cpp) | 26FC74 | 188C5 |
 | `FireUser3` | [26CEC8](../Code/Engine/Scripting/WorldScripts.cpp) | 26FCC4 | 188CF |
 | `FireUser4` | [26D004](../Code/Engine/Scripting/WorldScripts.cpp) | 26FD14 | 188D9 |
-| `FireWeapon` | 3DB1D8 | 3DBE88 | 26AC3 |
+| `FireWeapon` | [3DB1D8](../Code/Engine/Components/WeaponComponent.cpp) | 3DBE88 | 26AC3 |
 | `ForceKamikaze` | 2D4D68 | 2D93F4 | 1AD01 |
 | `ForcePainted` | 276578 | 2772D0 | 1974F |
 | `ForcePaintedPop` | 276858 | 277378 | 1976A |
@@ -250,11 +250,11 @@ Offsets are hexadecimal and relative to the indicated REL section. Regenerate wi
 | `GetLeft` | [26BCC8](../Code/Engine/Scripting/WorldScripts.cpp) | 26F814 | 18C1E |
 | `GetLetterbox` | [D8C0](../Code/Game/SceneApp/CameraController.cpp) | 118F0 | 17C0 |
 | `GetLives` | [32278C](../Code/Engine/Scripting/HealthScripts.cpp) | 3235F0 | 210E4 |
-| `GetMaxAngle` | 3DBCC0 | 3DC108 | 26B33 |
-| `GetMaxRange` | 3DB9F0 | 3DC068 | 26B1B |
+| `GetMaxAngle` | [3DBCC0](../Code/Engine/Components/WeaponComponent.cpp) | 3DC108 | 26B33 |
+| `GetMaxRange` | [3DB9F0](../Code/Engine/Components/WeaponComponent.cpp) | 3DC068 | 26B1B |
 | `GetMaxTickets` | [345E8C](../Code/Engine/Scripting/InventoryScripts.cpp) | 346240 | 2197B |
-| `GetMinAngle` | 3DBB58 | 3DC0B8 | 26B27 |
-| `GetMinRange` | 3DB888 | 3DC018 | 26B0F |
+| `GetMinAngle` | [3DBB58](../Code/Engine/Components/WeaponComponent.cpp) | 3DC0B8 | 26B27 |
+| `GetMinRange` | [3DB888](../Code/Engine/Components/WeaponComponent.cpp) | 3DC018 | 26B0F |
 | `GetName` | [2694F0](../Code/Engine/Scripting/WorldScripts.cpp) | 26F1D4 | 18B12 |
 | `GetObjectType` | 26ADA4 | 26F544 | 18BB8 |
 | `GetPaladinPercent` | [15BC8](../Code/Game/SceneApp/PlayerScore.cpp) | 160A4 | 1D74 |
@@ -271,11 +271,11 @@ Offsets are hexadecimal and relative to the indicated REL section. Regenerate wi
 | `GetPropertyVector` | 265D10 | 2687A8 | 184C4 |
 | `GetRelativePrefabEntity` | 34DAB8 | 34EA14 | 21F5B |
 | `GetScrapperPercent` | [15AB4](../Code/Game/SceneApp/PlayerScore.cpp) | 16054 | 1D08 |
-| `GetShotsLeft` | 3DB5C0 | 3DBF78 | 26AF1 |
+| `GetShotsLeft` | [3DB5C0](../Code/Engine/Components/WeaponComponent.cpp) | 3DBF78 | 26AF1 |
 | `GetSketchCount` | [91A1C](../Code/Engine/Components/MickeyPlayerControllerComponent.cpp) | 92284 | 7F06 |
 | `GetTargetPosition` | 1CF510 | 1CF6D4 | 13942 |
 | `GetTicketCount` | [26B61C](../Code/Engine/Scripting/WorldScripts.cpp) | 26EF54 | 18AAE |
-| `GetTurnAroundTime` | 3DB458 | 3DBF28 | 26ADF |
+| `GetTurnAroundTime` | [3DB458](../Code/Engine/Components/WeaponComponent.cpp) | 3DBF28 | 26ADF |
 | `GetUp` | [26BB5C](../Code/Engine/Scripting/WorldScripts.cpp) | 26F7C4 | 18C18 |
 | `GetVelocity` | [26B888](../Code/Engine/Scripting/WorldScripts.cpp) | 26F724 | 18C02 |
 | `GetVisualScale` | [26BFFC](../Code/Engine/Scripting/WorldScripts.cpp) | 26F8B4 | 18C30 |
@@ -561,7 +561,7 @@ Offsets are hexadecimal and relative to the indicated REL section. Regenerate wi
 | `StopConversation` | 28339C | 283824 | 19B39 |
 | `StopEmitterByName` | 31BFD4 | 31C1FC | 20C59 |
 | `StopEmitters` | 36AE20 | 36B1DC | 23337 |
-| `StopFiringWeapon` | 3DB318 | 3DBED8 | 26ACE |
+| `StopFiringWeapon` | [3DB318](../Code/Engine/Components/WeaponComponent.cpp) | 3DBED8 | 26ACE |
 | `StopRotateToPosition` | [264D08](../Code/Engine/Scripting/EntityScripts.cpp) | 268208 | 18347 |
 | `StoreEndgameData` | [2FBD0](../Code/Game/SceneApp/SceneScripts.cpp) | 3A554 | 431D |
 | `StreamInteriorZone` | [2F6CC](../Code/Game/SceneApp/SceneScripts.cpp) | 3A874 | 43BD |

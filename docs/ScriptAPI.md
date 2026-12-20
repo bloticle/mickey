@@ -28,7 +28,7 @@ Run `python -m tools.script_arguments` after rebuilding the engine index to refr
 | `AddPaladinPoints` | 2 | `MickeyScoreManager_AddHeroPoints` | `01CA1C` | [PlayerScore.cpp](../Code/Game/SceneApp/PlayerScore.cpp) |
 | `AddPhysicsToWorld` | 1 | `RigidBody_AddPhysicsToWorld` | `37F238` |  |
 | `AddScrapperPoints` | 2 | `MickeyScoreManager_AddScrapperPoints` | `01C904` | [PlayerScore.cpp](../Code/Game/SceneApp/PlayerScore.cpp) |
-| `AddShotsToWeapon` | 2 | `Script_AddShotsToWeapon` | `3DB71C` |  |
+| `AddShotsToWeapon` | 2 | `Script_AddShotsToWeapon` | `3DB71C` | [WeaponComponent.cpp](../Code/Engine/Components/WeaponComponent.cpp) |
 | `AddThinnerAmmo` | 2 | `Script_AddThinnerAmmo` | `2E4D08` |  |
 | `AdjustJigsawAmmoSpawnPosition` | 2 |  | `2621F8` |  |
 | `AdvanceBossStage` | 1 |  | `26D398` | [WorldScripts.cpp](../Code/Engine/Scripting/WorldScripts.cpp) |
@@ -206,7 +206,7 @@ Run `python -m tools.script_arguments` after rebuilding the engine index to refr
 | `FireUser2` | 1 |  | `26CD8C` | [WorldScripts.cpp](../Code/Engine/Scripting/WorldScripts.cpp) |
 | `FireUser3` | 1 |  | `26CEC8` | [WorldScripts.cpp](../Code/Engine/Scripting/WorldScripts.cpp) |
 | `FireUser4` | 1 |  | `26D004` | [WorldScripts.cpp](../Code/Engine/Scripting/WorldScripts.cpp) |
-| `FireWeapon` | 1 | `Script_FireWeapon` | `3DB1D8` |  |
+| `FireWeapon` | 1 | `Script_FireWeapon` | `3DB1D8` | [WeaponComponent.cpp](../Code/Engine/Components/WeaponComponent.cpp) |
 | `ForceKamikaze` | 1 | `Script_ForceKamikaze` | `2D4D68` |  |
 | `ForcePainted` | 1+ |  | `276578` |  |
 | `ForcePaintedPop` | 1+ |  | `276858` |  |
@@ -250,11 +250,11 @@ Run `python -m tools.script_arguments` after rebuilding the engine index to refr
 | `GetLeft` | 1 | `Call_GetLeft` | `26BCC8` | [WorldScripts.cpp](../Code/Engine/Scripting/WorldScripts.cpp) |
 | `GetLetterbox` | 0 | `MickeyCameraController_GetLetterbox` | `00D8C0` | [CameraController.cpp](../Code/Game/SceneApp/CameraController.cpp) |
 | `GetLives` | 1 | `Script_GetLives` | `32278C` | [HealthScripts.cpp](../Code/Engine/Scripting/HealthScripts.cpp) |
-| `GetMaxAngle` | 1 | `Script_GetMaxAngle` | `3DBCC0` |  |
-| `GetMaxRange` | 1 | `Script_GetMaxRange` | `3DB9F0` |  |
+| `GetMaxAngle` | 1 | `Script_GetMaxAngle` | `3DBCC0` | [WeaponComponent.cpp](../Code/Engine/Components/WeaponComponent.cpp) |
+| `GetMaxRange` | 1 | `Script_GetMaxRange` | `3DB9F0` | [WeaponComponent.cpp](../Code/Engine/Components/WeaponComponent.cpp) |
 | `GetMaxTickets` | 1 | `Script_GetMaxTickets` | `345E8C` | [InventoryScripts.cpp](../Code/Engine/Scripting/InventoryScripts.cpp) |
-| `GetMinAngle` | 1 | `Script_GetMinAngle` | `3DBB58` |  |
-| `GetMinRange` | 1 | `Script_GetMinRange` | `3DB888` |  |
+| `GetMinAngle` | 1 | `Script_GetMinAngle` | `3DBB58` | [WeaponComponent.cpp](../Code/Engine/Components/WeaponComponent.cpp) |
+| `GetMinRange` | 1 | `Script_GetMinRange` | `3DB888` | [WeaponComponent.cpp](../Code/Engine/Components/WeaponComponent.cpp) |
 | `GetName` | 1 | `Call_GetName` | `2694F0` | [WorldScripts.cpp](../Code/Engine/Scripting/WorldScripts.cpp) |
 | `GetObjectType` | 1 | `Call_GetObjectType` | `26ADA4` |  |
 | `GetPaladinPercent` | 1 | `GetHeroPercent` | `015BC8` | [PlayerScore.cpp](../Code/Game/SceneApp/PlayerScore.cpp) |
@@ -271,11 +271,11 @@ Run `python -m tools.script_arguments` after rebuilding the engine index to refr
 | `GetPropertyVector` | 2 or 3 |  | `265D10` |  |
 | `GetRelativePrefabEntity` | 2 | `Script_GetRelativePrefabEntity` | `34DAB8` |  |
 | `GetScrapperPercent` | 1 |  | `015AB4` | [PlayerScore.cpp](../Code/Game/SceneApp/PlayerScore.cpp) |
-| `GetShotsLeft` | 1 | `Script_GetShotsLeft` | `3DB5C0` |  |
+| `GetShotsLeft` | 1 | `Script_GetShotsLeft` | `3DB5C0` | [WeaponComponent.cpp](../Code/Engine/Components/WeaponComponent.cpp) |
 | `GetSketchCount` | 2 |  | `091A1C` | [MickeyPlayerControllerComponent.cpp](../Code/Engine/Components/MickeyPlayerControllerComponent.cpp) |
 | `GetTargetPosition` | 1 | `Call_GetTargetPosition` | `1CF510` |  |
 | `GetTicketCount` | 0 | `Call_GetTicketCount` | `26B61C` | [WorldScripts.cpp](../Code/Engine/Scripting/WorldScripts.cpp) |
-| `GetTurnAroundTime` | 1 | `Script_GetTurnAroundTime` | `3DB458` |  |
+| `GetTurnAroundTime` | 1 | `Script_GetTurnAroundTime` | `3DB458` | [WeaponComponent.cpp](../Code/Engine/Components/WeaponComponent.cpp) |
 | `GetUp` | 1 | `Call_GetUp` | `26BB5C` | [WorldScripts.cpp](../Code/Engine/Scripting/WorldScripts.cpp) |
 | `GetVelocity` | 1 | `Call_GetVelocity` | `26B888` | [WorldScripts.cpp](../Code/Engine/Scripting/WorldScripts.cpp) |
 | `GetVisualScale` | 1 | `Call_GetVisualScale` | `26BFFC` | [WorldScripts.cpp](../Code/Engine/Scripting/WorldScripts.cpp) |
@@ -561,7 +561,7 @@ Run `python -m tools.script_arguments` after rebuilding the engine index to refr
 | `StopConversation` | 1 | `Script_StopConversation` | `28339C` |  |
 | `StopEmitterByName` | 2 | `Script_StopEmitterByName` | `31BFD4` |  |
 | `StopEmitters` | 1 | `Script_StopEmitters` | `36AE20` |  |
-| `StopFiringWeapon` | 1 | `Script_StopFiringWeapon` | `3DB318` |  |
+| `StopFiringWeapon` | 1 | `Script_StopFiringWeapon` | `3DB318` | [WeaponComponent.cpp](../Code/Engine/Components/WeaponComponent.cpp) |
 | `StopRotateToPosition` | 2 |  | `264D08` | [EntityScripts.cpp](../Code/Engine/Scripting/EntityScripts.cpp) |
 | `StoreEndgameData` | 0 | `SceneApp::IScriptStoreEndgameData` | `02FBD0` | [SceneScripts.cpp](../Code/Game/SceneApp/SceneScripts.cpp) |
 | `StreamInteriorZone` | 1 | `SceneApp::IScriptStreamInterior` | `02F6CC` | [SceneScripts.cpp](../Code/Game/SceneApp/SceneScripts.cpp) |

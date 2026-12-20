@@ -2,14 +2,14 @@
 
 Counts cover linked source ranges in the mixed build. Eight bytes of DOL zero-initialized arena state are excluded from file totals. The REL exception index remains unrecovered. Offsets and addresses are hexadecimal. BSS occupies no file bytes.
 
-**1,344,548 of 14,124,120 file bytes** are attributed to linked source (9.5195%). Both binaries still depend on retail objects.
+**1,350,500 of 14,124,120 file bytes** are attributed to linked source (9.5617%). Both binaries still depend on retail objects.
 
 | Target | Recovered | Remaining |
 |---|---:|---:|
 | sys/main.dol | 3,848 | 7,314,648 |
-| files/MickeyF213923.213924.rel | 1,340,700 | 5,464,924 |
+| files/MickeyF213923.213924.rel | 1,346,652 | 5,458,972 |
 
-Named source files account for 710,096 REL code bytes. Another 290,384 bytes come from shared implementations whose class identities are unresolved.
+Named source files account for 716,040 REL code bytes. Another 290,384 bytes come from shared implementations whose class identities are unresolved.
 
 ## Unidentified REL classes
 
@@ -49,6 +49,7 @@ Named source files account for 710,096 REL code bytes. Another 290,384 bytes com
 | [PropertyScripts.cpp](Code/Engine/Scripting/PropertyScripts.cpp) | 7,016 |
 | [ComponentConstruction.cpp](Code/Engine/Components/ComponentConstruction.cpp) | 6,872 |
 | [MickeyPlayerControllerComponent.cpp](Code/Engine/Components/MickeyPlayerControllerComponent.cpp) | 6,112 |
+| [WeaponComponent.cpp](Code/Engine/Components/WeaponComponent.cpp) | 6,024 |
 | [PropertyConstruction.cpp](Code/Engine/Components/PropertyConstruction.cpp) | 5,476 |
 | [ComponentFactories.cpp](Code/Engine/Components/ComponentFactories.cpp) | 5,396 |
 | [RobotArmGeneralBehavior.cpp](Code/Game/AI/RobotArmGeneralBehavior.cpp) | 5,044 |
@@ -88,7 +89,7 @@ Named source files account for 710,096 REL code bytes. Another 290,384 bytes com
 | [BehaviorLookup.cpp](Code/Game/AI/BehaviorLookup.cpp) | 1,628 |
 | [lapi.cpp](Code/Engine/Scripting/Lua/lapi.cpp) | 1,488 |
 | [Name.cpp](Code/Engine/Name.cpp) | 1,440 |
-| [ComponentUpdate.cpp](Code/Engine/Components/ComponentUpdate.cpp) | 1,300 |
+| [ComponentUpdate.cpp](Code/Engine/Components/ComponentUpdate.cpp) | 1,220 |
 | [EntityCollision.cpp](Code/Engine/Entities/EntityCollision.cpp) | 1,164 |
 | [JPSEntityTemplate.cpp](Code/Engine/Components/JPSEntityTemplate.cpp) | 1,140 |
 | [PropertyAccess.cpp](Code/Engine/Components/PropertyAccess.cpp) | 1,096 |
@@ -122,6 +123,7 @@ Named source files account for 710,096 REL code bytes. Another 290,384 bytes com
 | [GameClock.cpp](Code/Engine/GameClock.cpp) | 24 |
 | [LogicComponents.cpp](Code/Engine/Components/LogicComponents.cpp) | 8 |
 | [AnimationPose.cpp](Code/Engine/Animation/AnimationPose.cpp) | 8 |
+| [WeaponComponent.cpp](Code/Engine/Components/WeaponComponent.cpp) | 8 |
 
 ## Named REL writable data
 
@@ -138,8 +140,8 @@ Named source files account for 710,096 REL code bytes. Another 290,384 bytes com
 | Region | File offset | Address | Bytes | Recovered |
 |---|---:|---:|---:|---:|
 | header + table | 00000000 |  | 324 | 0 |
-| section 1 (code) | 00000144 |  | 4899484 | 1001984 |
-| section 2 | 004AC3E0 |  | 170712 | 150032 |
+| section 1 (code) | 00000144 |  | 4899484 | 1007928 |
+| section 2 | 004AC3E0 |  | 170712 | 150040 |
 | section 3 | 004D5EB8 |  | 276 | 4 |
 | section 4 | 004D5FCC |  | 12 | 8 |
 | section 7 | 004D5FD8 |  | 309600 | 188672 |

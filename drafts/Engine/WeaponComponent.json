@@ -1,0 +1,19 @@
+{
+  "WeaponChargeDestination": {
+    "start": "0x003DAC98",
+    "end": "0x003DAE40",
+    "bindings": {
+      "GetChargeDestination": "fn_1_3DAC98",
+      "GetNode": "fn_1_54988",
+      "GetTarget": "fn_1_3536E4",
+      "GetChargeType": "fn_1_3DA5FC",
+      "PredictTarget": "fn_1_18B2B4",
+      "GetPosition": "fn_1_18A2FC",
+      "Length": "fn_1_1F98C",
+      "Scale": "fn_1_1F96C",
+      "GetChargeDistance": "fn_1_3DA668",
+      "chargeConstants": "lbl_1_rodata_24908"
+    },
+    "flags": []
+  }
+}

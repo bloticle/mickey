@@ -96,6 +96,17 @@ The three adjacent fields starting at 0x78 use floating-point loads and stores. 
 
 The [brain](../Code/Game/AI/Brain.h) stores a behavior array at offset `0x94` and its count at `0x98`. The [lookup](../Code/Game/AI/BehaviorLookup.cpp) compares each behavior's factory with the factory at `0x5C9B8`. The same loop serves [eleven behaviors](BehaviorNames.md#brain-behavior-lookups), including the Shadow Blot's ground and inhale behaviors.
 
+## What happens when a weapon fires?
+
+The [weapon component](../Code/Engine/Components/WeaponComponent.cpp) contains the Lua commands, property accessors, firing logic and timer update. The early Wii prototype supplies the filename. The Wii U symbols suggest names for methods such as `GetShooterToUse` and `CanChargeTarget`. The branch conditions and field offsets come from EM1.
+
+1. `FireWeapon` at `0x3DAEE0` returns false when the shot count is zero. Otherwise it requests a decrement. The value `-1` survives any adjustment, and other counts clamp at zero.
+2. The component sets the attack animation variable when available and clears the previous hit flag and target handle.
+3. Firing method 0 uses a shooter for weapon type 1. The lookup checks the owner first and then the target of its node. After firing, the shooter clears its target property. Method 1 enables a damage volume.
+4. `StopFiringWeapon` at `0x3DB0D4` disables the volume for method 1 and updates the refire timer for every method. The timer interpolates between the configured minimum and maximum using a random integer divided by 32767. Each update subtracts the owner's delta time while the timer is positive.
+
+The Lua wrappers for firing and stopping discard the engine's return value. The shot queries return `-1` if the owner or weapon is missing, so scripts see the same value as they would for unlimited ammunition. The range, angle and turnaround queries default to zero.
+
 ## Movement commands
 
 [Brain movement](../Code/Game/AI/BrainMovement.cpp) builds a type 12 event for `QueueBrainEvent`. Its required arguments are the actor handle and action number. An optional position and target handle default to zero. The callback checks that the actor resolves, then queues the command. `SendReachedPositionEvent` sends type 13 through a different entry point.

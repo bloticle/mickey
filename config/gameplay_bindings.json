@@ -6648,5 +6648,161 @@
   "FindBehavior_ChaseTarget": {
     "FindBehavior": "fn_1_19D4BC",
     "CreateBehavior": "fn_1_1A2290"
+  },
+  "WeaponAttributes": {
+    "properties": "lbl_1_bss_3217C",
+    "zero": "lbl_1_rodata_24908",
+    "GetType": "fn_1_3DA368",
+    "GetDamage": "fn_1_3DA3B8",
+    "GetDamageDir": "fn_1_3DA408",
+    "GetMinRange": "fn_1_3DA458",
+    "GetMaxRange": "fn_1_3DA4AC",
+    "GetMinAngle": "fn_1_3DA500",
+    "GetMaxAngle": "fn_1_3DA554",
+    "GetTurnAroundTime": "fn_1_3DA5A8"
+  },
+  "WeaponCharge": {
+    "properties": "lbl_1_bss_3217C",
+    "zero": "lbl_1_rodata_24908",
+    "GetType": "fn_1_3DA368",
+    "GetChargeType": "fn_1_3DA5FC",
+    "GetChargeDistance": "fn_1_3DA668",
+    "GetWindupIdleTime": "fn_1_3DA6BC"
+  },
+  "WeaponShots": {
+    "properties": "lbl_1_bss_3217C",
+    "GetShotsLeft": "fn_1_3DA8F0",
+    "AddShotsToWeapon": "fn_1_3DA940"
+  },
+  "WeaponAnimation": {
+    "properties": "lbl_1_bss_3217C",
+    "GetNode": "fn_1_54988",
+    "GetTarget": "fn_1_3536E4",
+    "GetSkeleton": "fn_1_CD0",
+    "SetInt": "fn_1_2F35D4",
+    "SetAttackAnimation": "fn_1_3DA9F0",
+    "DidWeaponHit": "fn_1_3DAAB0"
+  },
+  "WeaponShooter": {
+    "GetRefireTimeLeft": "fn_1_3DAE40",
+    "GetShooterToUse": "fn_1_3DAE48",
+    "GetNode": "fn_1_54988",
+    "GetTarget": "fn_1_3536E4",
+    "GetShooter": "fn_1_406F8"
+  },
+  "WeaponFire": {
+    "FireWeapon": "fn_1_3DAEE0",
+    "GetShotsLeft": "fn_1_3DA8F0",
+    "AddShotsToWeapon": "fn_1_3DA940",
+    "SetAttackAnimation": "fn_1_3DA9F0",
+    "properties": "lbl_1_bss_3217C",
+    "GetType": "fn_1_3DA368",
+    "GetShooterToUse": "fn_1_3DAE48",
+    "Shoot": "fn_1_3B9184",
+    "shooterProperties": "lbl_1_bss_31720",
+    "EnableDamageVolume": "fn_1_3DA068"
+  },
+  "WeaponRefire": {
+    "UpdateRefireTimer": "fn_1_3DAFE8",
+    "properties": "lbl_1_bss_3217C",
+    "zero": "lbl_1_rodata_24908",
+    "randomMax": "lbl_1_rodata_249B8",
+    "RandomInt": "fn_80017940"
+  },
+  "WeaponStop": {
+    "ClearRefireTimer": "fn_1_3DB0C4",
+    "StopFiringWeapon": "fn_1_3DB0D4",
+    "HandleWeaponEvent": "fn_1_3DB150",
+    "properties": "lbl_1_bss_3217C",
+    "zero": "lbl_1_rodata_24908",
+    "EnableDamageVolume": "fn_1_3DA068",
+    "UpdateRefireTimer": "fn_1_3DAFE8",
+    "GetSecondaryMotion": "fn_1_4D8CC",
+    "$engine": "world Resolve"
+  },
+  "Script_FireWeapon": {
+    "Script_FireWeapon": "fn_1_3DB1D8",
+    "GetWeapon": "fn_1_40F54",
+    "FireWeapon": "fn_1_3DAEE0",
+    "expectedArgs": "lbl_1_data_33A74",
+    "$engine": "world Resolve Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopHandle"
+  },
+  "Script_StopFiringWeapon": {
+    "Script_StopFiringWeapon": "fn_1_3DB318",
+    "GetWeapon": "fn_1_40F54",
+    "StopFiringWeapon": "fn_1_3DB0D4",
+    "$argument": "Script_StopFiringWeaponArgs",
+    "$engine": "world Resolve Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopHandle"
+  },
+  "Script_GetTurnAroundTime": {
+    "Script_GetTurnAroundTime": "fn_1_3DB458",
+    "GetWeapon": "fn_1_40F54",
+    "GetTurnAroundTime": "fn_1_3DA5A8",
+    "$argument": "Script_GetTurnAroundTimeArgs",
+    "zero": "lbl_1_rodata_24908",
+    "$engine": "world Resolve Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopHandle PushFloat"
+  },
+  "Script_GetShotsLeft": {
+    "Script_GetShotsLeft": "fn_1_3DB5C0",
+    "GetWeapon": "fn_1_40F54",
+    "GetShotsLeft": "fn_1_3DA8F0",
+    "$argument": "Script_GetShotsLeftArgs",
+    "$engine": "world Resolve Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopHandle PushInt"
+  },
+  "Script_AddShotsToWeapon": {
+    "Script_AddShotsToWeapon": "fn_1_3DB71C",
+    "GetWeapon": "fn_1_40F54",
+    "AddShotsToWeapon": "fn_1_3DA940",
+    "$argument": "Script_AddShotsToWeaponArgs",
+    "$engine": "world Resolve Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopHandle PopInt PushInt"
+  },
+  "Script_GetMinRange": {
+    "Script_GetMinRange": "fn_1_3DB888",
+    "GetWeapon": "fn_1_40F54",
+    "GetMinRange": "fn_1_3DA458",
+    "$argument": "Script_GetMinRangeArgs",
+    "zero": "lbl_1_rodata_24908",
+    "$engine": "world Resolve Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopHandle PushFloat"
+  },
+  "Script_GetMaxRange": {
+    "Script_GetMaxRange": "fn_1_3DB9F0",
+    "GetWeapon": "fn_1_40F54",
+    "GetMaxRange": "fn_1_3DA4AC",
+    "$argument": "Script_GetMaxRangeArgs",
+    "zero": "lbl_1_rodata_24908",
+    "$engine": "world Resolve Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopHandle PushFloat"
+  },
+  "Script_GetMinAngle": {
+    "Script_GetMinAngle": "fn_1_3DBB58",
+    "GetWeapon": "fn_1_40F54",
+    "GetMinAngle": "fn_1_3DA500",
+    "$argument": "Script_GetMinAngleArgs",
+    "zero": "lbl_1_rodata_24908",
+    "$engine": "world Resolve Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopHandle PushFloat"
+  },
+  "Script_GetMaxAngle": {
+    "Script_GetMaxAngle": "fn_1_3DBCC0",
+    "GetWeapon": "fn_1_40F54",
+    "GetMaxAngle": "fn_1_3DA554",
+    "$argument": "Script_GetMaxAngleArgs",
+    "zero": "lbl_1_rodata_24908",
+    "$engine": "world Resolve Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopHandle PushFloat"
+  },
+  "WeaponVacuum": {
+    "CanVacuumTarget": "fn_1_3DAAB8",
+    "GetOwnerPose": "fn_1_2968AC",
+    "CastSegment": "fn_1_23C67C"
+  },
+  "WeaponChargeTarget": {
+    "CanChargeTarget": "fn_1_3DAB6C",
+    "GetType": "fn_1_3DA368",
+    "GetNode": "fn_1_54988",
+    "GetTarget": "fn_1_3536E4",
+    "GetChargeDestination": "fn_1_3DAC98",
+    "AdjustDestination": "fn_1_18B220",
+    "GetPosition": "fn_1_18A2FC",
+    "CanReach": "fn_1_18C1EC",
+    "chargeTolerance": "lbl_1_rodata_24954",
+    "$engine": "world MakeHandle"
   }
 }

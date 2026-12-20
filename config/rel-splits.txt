@@ -13200,3 +13200,61 @@ Code/Game/AI/FindBehavior_ShadowBlot.cpp:
 
 Code/Game/AI/FindBehavior_ChaseTarget.cpp:
     .text start:0x0019D4BC end:0x0019D550
+
+Code/Engine/Components/WeaponAttributes.cpp:
+    .text start:0x003DA368 end:0x003DA5FC
+
+Code/Engine/Components/WeaponCharge.cpp:
+    .text start:0x003DA5FC end:0x003DA710
+
+Code/Engine/Components/WeaponShots.cpp:
+    .text start:0x003DA8F0 end:0x003DA9F0
+
+Code/Engine/Components/WeaponAnimation.cpp:
+    .text start:0x003DA9F0 end:0x003DAAB8
+
+Code/Engine/Components/WeaponShooter.cpp:
+    .text start:0x003DAE40 end:0x003DAEE0
+
+Code/Engine/Components/WeaponFire.cpp:
+    .text start:0x003DAEE0 end:0x003DAFE8
+
+Code/Engine/Components/WeaponRefire.cpp:
+    .text start:0x003DAFE8 end:0x003DB0C4
+    .rodata start:0x00024988 end:0x00024990
+
+Code/Engine/Components/WeaponStop.cpp:
+    .text start:0x003DB0C4 end:0x003DB1D8
+
+Code/Engine/Components/Script_FireWeapon.cpp:
+    .text start:0x003DB1D8 end:0x003DB318
+
+Code/Engine/Components/Script_StopFiringWeapon.cpp:
+    .text start:0x003DB318 end:0x003DB458
+
+Code/Engine/Components/Script_GetTurnAroundTime.cpp:
+    .text start:0x003DB458 end:0x003DB5C0
+
+Code/Engine/Components/Script_GetShotsLeft.cpp:
+    .text start:0x003DB5C0 end:0x003DB71C
+
+Code/Engine/Components/Script_AddShotsToWeapon.cpp:
+    .text start:0x003DB71C end:0x003DB888
+
+Code/Engine/Components/Script_GetMinRange.cpp:
+    .text start:0x003DB888 end:0x003DB9F0
+
+Code/Engine/Components/Script_GetMaxRange.cpp:
+    .text start:0x003DB9F0 end:0x003DBB58
+
+Code/Engine/Components/Script_GetMinAngle.cpp:
+    .text start:0x003DBB58 end:0x003DBCC0
+
+Code/Engine/Components/Script_GetMaxAngle.cpp:
+    .text start:0x003DBCC0 end:0x003DBE28
+
+Code/Engine/Components/WeaponVacuum.cpp:
+    .text start:0x003DAAB8 end:0x003DAB6C
+
+Code/Engine/Components/WeaponChargeTarget.cpp:
+    .text start:0x003DAB6C end:0x003DAC98

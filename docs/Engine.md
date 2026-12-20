@@ -324,6 +324,8 @@ The [timer properties](../Code/Engine/Components/LogicTimer.h) are ordered by th
 
 CodeWarrior generates an eight-byte signed conversion constant for the integer-to-float cast. Other units reference the same constant at .rodata+0x21360. The [link helper](../tools/literal_exports.py) exports the compiler's local object by name in a separate link input. The original object supplies the text, relocations and constant for independent comparison. The link helper reads no retail data.
 
+The [weapon refire timer](../Code/Engine/Components/WeaponComponent.cpp) at `.text+0x3DAFE8` emits another copy at `.rodata+0x24988`. The address loads at `.text+0x3C1140`, `0x3CBB40` and `0x3DB074` all reference this copy. Its eight bytes end before the three adjacent angle constants at `.rodata+0x24990`. The timer uses `__fmadds` to preserve the operand order of the retail fused multiply-add.
+
 ## Property descriptor accessors
 
 [DescriptorAccessors.cpp](../Code/Engine/Components/DescriptorAccessors.cpp) covers 43 constructors and 20 groups of storage methods. A descriptor starts with a dispatch pointer, four interned names and an external asset flag. It stores the write and read functions at 0x18 and 0x1C. Collection descriptors also store an indexed writer at 0x20. The constructors differ in when they assign the dispatch pointer.

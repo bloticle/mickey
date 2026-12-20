@@ -24,18 +24,6 @@ void ForwardUpdate(SteppingComponent* self) {
 }
 #endif
 
-#ifdef RANGE_UpdateWeaponComponent
-struct Weapon : ComponentHeader {
-    char unknown2C[12];
-    float refireTimer;
-};
-
-void UpdateWeaponComponent(Weapon* self) {
-    if (self->refireTimer > zero)
-        self->refireTimer -= JPSGeneralEntity_GetDeltaTime(self->owner);
-}
-#endif
-
 #ifdef RANGE_UpdateExplodeComponent
 struct Explosive : ComponentHeader {
     char unknown2C[8];
