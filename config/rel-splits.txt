@@ -5169,6 +5169,15 @@ Code/Engine/Containers/HashBegin_3EEA3C.cpp:
 Code/Engine/Containers/HashBegin_3EEAA4.cpp:
     .text start:0x003EEAA4 end:0x003EEAFC
 
+Code/Engine/Components/MotionSettings.cpp:
+    .text start:0x000978F8 end:0x00097920
+
+Code/Engine/Components/MotionRegistration.cpp:
+    .text start:0x0009C8A4 end:0x0009CA0C
+
+Code/Engine/Components/MotionScripts.cpp:
+    .text start:0x0009C364 end:0x0009C8A4
+
 swarm/r00.cpp:
     .text start:0x002847CC end:0x002847F0
 

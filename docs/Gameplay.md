@@ -73,6 +73,19 @@ The [collision helpers](../Code/Engine/Entities/EntityCollision.cpp) unpack a gr
 
 The [projectile event routine](../Code/Engine/Components/ProjectileEvent.cpp) creates handles for the owner and target and dispatches event `0x38`. States 8 and 10 skip the following owner action. The symbolic names of those states are unresolved.
 
+## How do scripts control Mickey’s movement?
+
+[The motion controller](../Code/Engine/Components/MickeyPlayerMotionControllerComponent.cpp) registers four functions at .text+0x9C8A4. The handlers check the argument count, pop the last argument first and resolve an entity handle before looking up its motion controller.
+
+| Wii script name | Handler | Effect |
+| --- | --- | --- |
+| `ReturnToLastSolidGround` | 0x9C364 | Calls the recovery routine at 0x9C11C on the resolved controller. |
+| `SetStompHeightJumpMultiplier` | 0x9C49C | Forwards a float to the settings object at controller offset 0x64 when present. |
+| `SetLedgeGrabEnabled` | 0x9C5E4 | Sets or clears bit 1 of the word at 0x454, preserving the other flags. |
+| `SetWallPushingEnabled` | 0x9C754 | Writes the boolean at 0x498. |
+
+The ledge and wall handlers explicitly reject a missing entity before component lookup. The other two call the lookup even when the resolved pointer is null. All four release the argument wrapper and return zero script results.
+
 ## How does a crawler enter and leave its spin?
 
 The [retail behavior index](BehaviorNames.md) ties the name `BeetleworxCrawlerSpin` to the dispatch table at .data+0x51DC. Its [event handler](../Code/Game/AI/BeetleworxCrawlerSpin.cpp) enables spin for event 0x87 and disables it for 0x88. Event 0x6F sets a separate flag. The requirements list gets `ReachMostValuedTarget` only if it is absent.

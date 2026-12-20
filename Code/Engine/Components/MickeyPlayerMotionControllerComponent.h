@@ -9,6 +9,7 @@ struct Property { unsigned prefix; unsigned name; };
 extern "C" Property* motionProperties[];
 struct Ledge;
 struct Collider;
+struct StompSettings;
 struct MotionProperties {
     virtual void Unknown008();
     virtual void Unknown00C();
@@ -174,7 +175,9 @@ struct MotionProperties {
     void* body;
     char unknown48[0x14];
     Ledge* ledge;
-    char unknown60[0x364-0x60];
+    char unknown60[4];
+    StompSettings* stomp;
+    char unknown68[0x364-0x68];
     float scale;
     char unknown368[0x40C-0x368];
     float jumpHeight;
@@ -183,6 +186,10 @@ struct MotionProperties {
     Timer timer;
     char unknown41C[0x44C-0x41C];
     float stateTimer;
+    char unknown450[4];
+    unsigned ledgeFlags;
+    char unknown458[0x498-0x458];
+    bool wallPushingEnabled;
 };
 
 #ifdef RANGE_MotionLedge

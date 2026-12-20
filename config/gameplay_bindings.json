@@ -680,5 +680,50 @@
     "ControllerFromView": "fn_1_4B750",
     "world": "lbl_1_bss_111C0",
     "Resolve": "fn_1_1238F4"
+  },
+  "MotionSettings": {
+    "SetStompVector": "fn_1_978F8",
+    "SetStompHeightJumpMultiplier": "fn_1_9790C",
+    "WriteStompVector": "fn_1_224670",
+    "WriteStompMultiplier": "fn_1_224684"
+  },
+  "MotionRegistration": {
+    "scriptNames": "lbl_1_rodata_780",
+    "ScriptReturnToLastSolidGround": "fn_1_9C364",
+    "Script_SetStompHeightJumpMultiplier": "fn_1_9C49C",
+    "MMC_SetLedgeGrabEnabled": "fn_1_9C5E4",
+    "MMC_SetWallPushingEnabled": "fn_1_9C754",
+    "scripts": "lbl_1_bss_22A80",
+    "AllocateRegistry": "fn_8000B7FC",
+    "InitRegistry": "fn_1_2779CC",
+    "RegisterFunction": "fn_1_277D7C",
+    "RegisterMotionScripts": "fn_1_9C8A4"
+  },
+  "MotionScripts": {
+    "scriptNames": "lbl_1_rodata_780",
+    "ScriptReturnToLastSolidGround": "fn_1_9C364",
+    "Script_SetStompHeightJumpMultiplier": "fn_1_9C49C",
+    "MMC_SetLedgeGrabEnabled": "fn_1_9C5E4",
+    "MMC_SetWallPushingEnabled": "fn_1_9C754",
+    "world": "lbl_1_bss_111C0",
+    "returnCount": "lbl_1_data_4D8",
+    "stompCount": "lbl_1_data_4DC",
+    "ledgeCount": "lbl_1_data_4E0",
+    "wallCount": "lbl_1_data_4E4",
+    "Count": "fn_1_278298",
+    "InitMessage": "fn_1_146020",
+    "AppendString": "fn_1_146B50",
+    "AppendInt": "fn_1_1471D4",
+    "GetMessage": "fn_1_146AAC",
+    "ScriptError": "fn_1_2782A0",
+    "ReleaseMessage": "fn_1_146064",
+    "PopHandle": "fn_1_278AA8",
+    "PopBool": "fn_1_27853C",
+    "PopFloat": "fn_1_278750",
+    "ReleaseArgs": "fn_1_277AEC",
+    "Resolve": "fn_1_1238F4",
+    "FindMotion": "fn_1_8BDFC",
+    "ReturnToLastSolidGround": "fn_1_9C11C",
+    "SetStompHeightJumpMultiplier": "fn_1_9790C"
   }
 }

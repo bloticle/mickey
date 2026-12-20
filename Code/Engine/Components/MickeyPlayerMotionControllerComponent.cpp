@@ -1,8 +1,178 @@
 // Partial source. Unmatched methods are isolated at the end of this file.
 #if !(defined(DRAFT_MantleQuery))
 // Partial reconstruction. Input state, jump events, ledge contact and fall damage.
-#if defined(RANGE_MickeyPlayerMotionHeights) || defined(RANGE_MickeyPlayerMotionJump) || defined(RANGE_MotionLedge) || defined(RANGE_MotionMantle) || defined(RANGE_MotionAir)
+#if defined(RANGE_MickeyPlayerMotionHeights) || defined(RANGE_MickeyPlayerMotionJump) || defined(RANGE_MotionLedge) || defined(RANGE_MotionMantle) || defined(RANGE_MotionAir) \
+    || defined(RANGE_MotionSettings) || defined(RANGE_MotionScripts)
 #include "MickeyPlayerMotionControllerComponent.h"
+#endif
+
+#ifdef RANGE_MotionSettings
+extern "C" {
+void WriteStompVector(StompSettings*, const Position&);
+void WriteStompMultiplier(StompSettings*, float);
+
+void SetStompVector(MotionProperties* self, const Position& vector) {
+    if (self->stomp)
+        WriteStompVector(self->stomp, vector);
+}
+
+void SetStompHeightJumpMultiplier(MotionProperties* self, float multiplier) {
+    if (self->stomp)
+        WriteStompMultiplier(self->stomp, multiplier);
+}
+}
+#endif
+
+#if defined(RANGE_MotionScripts) || defined(RANGE_MotionRegistration)
+struct ScriptState;
+typedef int (*ScriptFunction)(ScriptState*);
+extern "C" {
+extern const char scriptNames[];
+int ScriptReturnToLastSolidGround(ScriptState*);
+int Script_SetStompHeightJumpMultiplier(ScriptState*);
+int MMC_SetLedgeGrabEnabled(ScriptState*);
+int MMC_SetWallPushingEnabled(ScriptState*);
+
+#ifdef RANGE_MotionScripts
+struct ScriptArgs { ScriptState* state; };
+struct Message {
+    char unknown[0x22];
+    bool full;
+    char padding;
+    char text[1024];
+};
+struct World;
+extern World* world;
+extern int returnCount, stompCount, ledgeCount, wallCount;
+int Count(ScriptArgs*);
+void InitMessage(Message*, char*, unsigned, const char*);
+void AppendString(Message*, const char*);
+void AppendInt(Message*, int);
+const char* GetMessage(Message*);
+void ScriptError(ScriptArgs*, const char*);
+void ReleaseMessage(Message*, int);
+void PopHandle(ScriptArgs*, Handle&);
+void PopBool(ScriptArgs*, bool&);
+void PopFloat(ScriptArgs*, float&);
+void ReleaseArgs(ScriptArgs*, int);
+EntityView* Resolve(World*, const Handle&);
+MotionProperties* FindMotion(EntityView*);
+void ReturnToLastSolidGround(MotionProperties*);
+void SetStompHeightJumpMultiplier(MotionProperties*, float);
+
+inline Message& AddName(Message& message, const char* name) {
+    if (message.full)
+        return message;
+    AppendString(&message, name);
+    return message;
+}
+
+inline Message& AddNumber(Message& message, const int& value) {
+    if (message.full)
+        return message;
+    AppendInt(&message, value);
+    return message;
+}
+
+inline void CheckCount(ScriptArgs& args, int count, const char* name, const int& expected) {
+    if (Count(&args) != count) {
+        Message message;
+        InitMessage(&message, message.text, sizeof(message.text), scriptNames + 0x1F9);
+        Message& named = AddName(message, name);
+        Message& actual = AddNumber(named, Count(&args));
+        Message& complete = AddNumber(actual, expected);
+        ScriptError(&args, GetMessage(&complete));
+        ReleaseMessage(&message, 0);
+    }
+}
+
+inline EntityView* PopEntity(ScriptArgs& args, Handle& handle) {
+    PopHandle(&args, handle);
+    World* registry = world;
+    return handle.id == 0 ? 0 : Resolve(registry, handle);
+}
+
+int ScriptReturnToLastSolidGround(ScriptState* state) {
+    ScriptArgs args = {state};
+    CheckCount(args, 1, scriptNames + 0x7E03, returnCount);
+    Handle handle = {0};
+    if (MotionProperties* motion = FindMotion(PopEntity(args, handle)))
+        ReturnToLastSolidGround(motion);
+    ReleaseArgs(&args, -1);
+    return 0;
+}
+
+int Script_SetStompHeightJumpMultiplier(ScriptState* state) {
+    ScriptArgs args = {state};
+    CheckCount(args, 2, scriptNames + 0x7E21, stompCount);
+    Handle handle = {0};
+    float multiplier;
+    PopFloat(&args, multiplier);
+    if (MotionProperties* motion = FindMotion(PopEntity(args, handle)))
+        SetStompHeightJumpMultiplier(motion, multiplier);
+    ReleaseArgs(&args, -1);
+    return 0;
+}
+
+int MMC_SetLedgeGrabEnabled(ScriptState* state) {
+    ScriptArgs args = {state};
+    CheckCount(args, 2, scriptNames + 0x7E45, ledgeCount);
+    Handle handle = {0};
+    bool enabled;
+    PopBool(&args, enabled);
+    if (EntityView* entity = PopEntity(args, handle)) {
+        if (MotionProperties* motion = FindMotion(entity)) {
+            if (enabled)
+                motion->ledgeFlags |= 2;
+            else
+                motion->ledgeFlags &= ~2u;
+        }
+    }
+    ReleaseArgs(&args, -1);
+    return 0;
+}
+
+int MMC_SetWallPushingEnabled(ScriptState* state) {
+    ScriptArgs args = {state};
+    CheckCount(args, 2, scriptNames + 0x7E5D, wallCount);
+    Handle handle = {0};
+    bool enabled;
+    PopBool(&args, enabled);
+    if (EntityView* entity = PopEntity(args, handle)) {
+        if (MotionProperties* motion = FindMotion(entity))
+            motion->wallPushingEnabled = enabled;
+    }
+    ReleaseArgs(&args, -1);
+    return 0;
+}
+#endif
+
+#ifdef RANGE_MotionRegistration
+struct Registry { ScriptState* state; };
+extern Registry* scripts;
+Registry* AllocateRegistry(unsigned);
+void InitRegistry(Registry*);
+void RegisterFunction(Registry*, const char*, ScriptFunction);
+
+inline Registry* GetRegistry() {
+    if (!scripts) {
+        Registry* registry = AllocateRegistry(sizeof(Registry));
+        if (registry)
+            registry->state = 0;
+        scripts = registry;
+        InitRegistry(scripts);
+    }
+    return scripts;
+}
+
+void RegisterMotionScripts() {
+    RegisterFunction(GetRegistry(), scriptNames + 0x7E77, ScriptReturnToLastSolidGround);
+    RegisterFunction(GetRegistry(), scriptNames + 0x7E8F, Script_SetStompHeightJumpMultiplier);
+    RegisterFunction(GetRegistry(), scriptNames + 0x7EAC, MMC_SetLedgeGrabEnabled);
+    RegisterFunction(GetRegistry(), scriptNames + 0x7EC0, MMC_SetWallPushingEnabled);
+}
+#endif
+}
 #endif
 
 #ifdef RANGE_MickeyPlayerMotionHeights
