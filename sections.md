@@ -2,14 +2,14 @@
 
 Counts cover linked source ranges in the mixed build. Eight bytes of DOL zero-initialized arena state are excluded from file totals. The REL exception index remains unrecovered. Offsets and addresses are hexadecimal. BSS occupies no file bytes.
 
-**1,337,876 of 14,124,120 file bytes** are attributed to linked source (9.4723%). Both binaries still depend on retail objects.
+**1,344,548 of 14,124,120 file bytes** are attributed to linked source (9.5195%). Both binaries still depend on retail objects.
 
 | Target | Recovered | Remaining |
 |---|---:|---:|
 | sys/main.dol | 3,848 | 7,314,648 |
-| files/MickeyF213923.213924.rel | 1,334,028 | 5,471,596 |
+| files/MickeyF213923.213924.rel | 1,340,700 | 5,464,924 |
 
-Named source files account for 703,424 REL code bytes. Another 290,384 bytes come from shared implementations whose class identities are unresolved.
+Named source files account for 710,096 REL code bytes. Another 290,384 bytes come from shared implementations whose class identities are unresolved.
 
 ## Unidentified REL classes
 
@@ -51,6 +51,7 @@ Named source files account for 703,424 REL code bytes. Another 290,384 bytes com
 | [MickeyPlayerControllerComponent.cpp](Code/Engine/Components/MickeyPlayerControllerComponent.cpp) | 6,112 |
 | [PropertyConstruction.cpp](Code/Engine/Components/PropertyConstruction.cpp) | 5,476 |
 | [ComponentFactories.cpp](Code/Engine/Components/ComponentFactories.cpp) | 5,396 |
+| [RobotArmGeneralBehavior.cpp](Code/Game/AI/RobotArmGeneralBehavior.cpp) | 5,044 |
 | [PlayerScore.cpp](Code/Game/SceneApp/PlayerScore.cpp) | 4,916 |
 | [DescriptorAccessors.cpp](Code/Engine/Components/DescriptorAccessors.cpp) | 4,304 |
 | [MotionScripts.cpp](Code/Engine/Components/MotionScripts.cpp) | 4,216 |
@@ -84,6 +85,7 @@ Named source files account for 703,424 REL code bytes. Another 290,384 bytes com
 | [Collectibles.cpp](Code/Game/SceneApp/Collectibles.cpp) | 1,732 |
 | [BrainMovement.cpp](Code/Game/AI/BrainMovement.cpp) | 1,724 |
 | [PropertyStorage.cpp](Code/Engine/Components/PropertyStorage.cpp) | 1,692 |
+| [BehaviorLookup.cpp](Code/Game/AI/BehaviorLookup.cpp) | 1,628 |
 | [lapi.cpp](Code/Engine/Scripting/Lua/lapi.cpp) | 1,488 |
 | [Name.cpp](Code/Engine/Name.cpp) | 1,440 |
 | [ComponentUpdate.cpp](Code/Engine/Components/ComponentUpdate.cpp) | 1,300 |
@@ -136,7 +138,7 @@ Named source files account for 703,424 REL code bytes. Another 290,384 bytes com
 | Region | File offset | Address | Bytes | Recovered |
 |---|---:|---:|---:|---:|
 | header + table | 00000000 |  | 324 | 0 |
-| section 1 (code) | 00000144 |  | 4899484 | 995312 |
+| section 1 (code) | 00000144 |  | 4899484 | 1001984 |
 | section 2 | 004AC3E0 |  | 170712 | 150032 |
 | section 3 | 004D5EB8 |  | 276 | 4 |
 | section 4 | 004D5FCC |  | 12 | 8 |

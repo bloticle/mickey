@@ -13128,3 +13128,75 @@ Code/Engine/Scripting/Script_SetElementCount.cpp:
 
 Code/Engine/Scripting/Script_SetPropertyVector.cpp:
     .text start:0x00266BD4 end:0x00266F08
+
+Code/Game/AI/RobotArmAttacks.cpp:
+    .text start:0x0005D5FC end:0x0005D674
+
+Code/Game/AI/RobotArmRequests.cpp:
+    .text start:0x0005D674 end:0x0005D7DC
+
+Code/Game/AI/RobotArmSpotlight.cpp:
+    .text start:0x0005D7DC end:0x0005D7FC
+
+Code/Game/AI/Script_SetRobotArmAttackTypeEnabled.cpp:
+    .text start:0x0005D7FC end:0x0005D9C0
+
+Code/Game/AI/Script_SetRobotArmAttackTypeAngleInfo.cpp:
+    .text start:0x0005DA54 end:0x0005DC18
+
+Code/Game/AI/Script_SetRobotArmAttackTypeDelayInfo.cpp:
+    .text start:0x0005DC18 end:0x0005DDDC
+
+Code/Game/AI/Script_SetRobotArmAttackTypeCooldownInfo.cpp:
+    .text start:0x0005DDDC end:0x0005DFA0
+
+Code/Game/AI/Script_RequestRobotArmSmash.cpp:
+    .text start:0x0005DFA0 end:0x0005E174
+
+Code/Game/AI/Script_RequestRobotArmElectrocute.cpp:
+    .text start:0x0005E174 end:0x0005E32C
+
+Code/Game/AI/Script_RequestRobotArmChangeIdle.cpp:
+    .text start:0x0005E32C end:0x0005E4D4
+
+Code/Game/AI/Script_SetRobotArmSpotlightEntity.cpp:
+    .text start:0x0005E4D4 end:0x0005E6D8
+
+Code/Game/AI/Script_SetRobotArmSpotlightStatus.cpp:
+    .text start:0x0005E6D8 end:0x0005E89C
+
+Code/Game/AI/Script_SetRobotArmSpotlightDisabled.cpp:
+    .text start:0x0005E89C end:0x0005EA44
+
+Code/Game/AI/FindBehavior_BeetleworxCannonBerserk.cpp:
+    .text start:0x00042B4C end:0x00042BE0
+
+Code/Game/AI/FindBehavior_BeetleworxCrawlerVulnerable.cpp:
+    .text start:0x0004A1FC end:0x0004A290
+
+Code/Game/AI/FindBehavior_BeetleworxCrawlerSpin.cpp:
+    .text start:0x0004CC0C end:0x0004CCA0
+
+Code/Game/AI/FindBehavior_Stomped.cpp:
+    .text start:0x0004FF20 end:0x0004FFB4
+
+Code/Game/AI/FindBehavior_RobotArmGeneral.cpp:
+    .text start:0x0005D9C0 end:0x0005DA54
+
+Code/Game/AI/FindBehavior_TheBlobVacuum.cpp:
+    .text start:0x00060BA8 end:0x00060C3C
+
+Code/Game/AI/FindBehavior_BlotTentacleReachOut.cpp:
+    .text start:0x000671AC end:0x00067240
+
+Code/Game/AI/FindBehavior_ShadowBlotInhale.cpp:
+    .text start:0x000F043C end:0x000F04D0
+
+Code/Game/AI/FindBehavior_ShadowBlotGround.cpp:
+    .text start:0x000F8EE8 end:0x000F8F7C
+
+Code/Game/AI/FindBehavior_ShadowBlot.cpp:
+    .text start:0x000FB298 end:0x000FB32C
+
+Code/Game/AI/FindBehavior_ChaseTarget.cpp:
+    .text start:0x0019D4BC end:0x0019D550

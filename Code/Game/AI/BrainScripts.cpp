@@ -9,7 +9,6 @@ inline void CheckArguments(ScriptArgs& args, int count, const char* command) {
                "Wrong number of arguments passed to %s - got %d, expected %d");
 }
 
-Brain* FindBrain(EntityView*);
 Brain* GetBrain(EntityView*);
 bool IsInCutscene(Brain*);
 void BarkFound(const Handle&, const Handle&);

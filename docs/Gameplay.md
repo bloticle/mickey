@@ -85,6 +85,17 @@ The three adjacent fields starting at 0x78 use floating-point loads and stores. 
 
 [Event layouts](../Code/Engine/Scripting/EventArgs.h) cover the fields read by the [motion and stimulus](../Code/Engine/Scripting/EventScripts.cpp), [AI, animation and damage](../Code/Engine/Scripting/GameplayEvents.cpp) and [jigsaw](../Code/Engine/Scripting/JigsawEvents.cpp) callbacks. Damage events follow a stimulus pointer at 0x18 to read the instigator, source and alias. Type and field names describe these accesses and may change as more code is recovered.
 
+## How the robot arm chooses attacks
+
+[RobotArmGeneralBehavior.cpp](../Code/Game/AI/RobotArmGeneralBehavior.cpp) uses a filename found in the early EM2 Wii debug build. The EM1 Wii REL registers ten commands at `0x5EA44`. Their callbacks resolve the owner, find its AI brain and look up the arm behavior before changing it.
+
+* Each attack has a bit in a 32-bit mask and an entry in three arrays for angle, delay and cooldown. Enabling a higher index raises the highest recorded attack. Disabling it clears the bit and leaves the high index alone.
+* The four configuration callbacks reject indices of 32 or greater. The retail comparison is signed and has no lower bound check. The C++ preserves that behavior.
+* Smash stores a target handle, a float and an attack number. Electrocute stores an attack number and a flag. Both requests reset the same timer. In state 1 they also send animation event `0xC1` when the skeleton exists. In state 2 they set the current attack to `-1`.
+* The spotlight status accepts 0, 1 or 2. Disabling the spotlight passes the stored status through to the update routine, so the setting survives a disable and enable cycle.
+
+The [brain](../Code/Game/AI/Brain.h) stores a behavior array at offset `0x94` and its count at `0x98`. The [lookup](../Code/Game/AI/BehaviorLookup.cpp) compares each behavior's factory with the factory at `0x5C9B8`. The same loop serves [eleven behaviors](BehaviorNames.md#brain-behavior-lookups), including the Shadow Blot's ground and inhale behaviors.
+
 ## Movement commands
 
 [Brain movement](../Code/Game/AI/BrainMovement.cpp) builds a type 12 event for `QueueBrainEvent`. Its required arguments are the actor handle and action number. An optional position and target handle default to zero. The callback checks that the actor resolves, then queues the command. `SendReachedPositionEvent` sends type 13 through a different entry point.

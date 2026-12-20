@@ -1204,5 +1204,33 @@
     "Script_SetPropertyEntity",
     "Script_SetElementCount",
     "Script_SetPropertyVector"
+  ],
+  "Code/Game/AI/RobotArmGeneralBehavior.cpp": [
+    "RobotArmAttacks",
+    "RobotArmRequests",
+    "RobotArmSpotlight",
+    "Script_SetRobotArmAttackTypeEnabled",
+    "Script_SetRobotArmAttackTypeAngleInfo",
+    "Script_SetRobotArmAttackTypeDelayInfo",
+    "Script_SetRobotArmAttackTypeCooldownInfo",
+    "Script_RequestRobotArmSmash",
+    "Script_RequestRobotArmElectrocute",
+    "Script_RequestRobotArmChangeIdle",
+    "Script_SetRobotArmSpotlightEntity",
+    "Script_SetRobotArmSpotlightStatus",
+    "Script_SetRobotArmSpotlightDisabled"
+  ],
+  "Code/Game/AI/BehaviorLookup.cpp": [
+    "FindBehavior_BeetleworxCannonBerserk",
+    "FindBehavior_BeetleworxCrawlerVulnerable",
+    "FindBehavior_BeetleworxCrawlerSpin",
+    "FindBehavior_Stomped",
+    "FindBehavior_RobotArmGeneral",
+    "FindBehavior_TheBlobVacuum",
+    "FindBehavior_BlotTentacleReachOut",
+    "FindBehavior_ShadowBlotInhale",
+    "FindBehavior_ShadowBlotGround",
+    "FindBehavior_ShadowBlot",
+    "FindBehavior_ChaseTarget"
   ]
 }

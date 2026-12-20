@@ -372,9 +372,9 @@ Run `python -m tools.script_arguments` after rebuilding the engine index to refr
 | `RemoveAffectedEntity` | 2 | `ScriptRemoveAffectedEntity` | `371778` |  |
 | `RemoveItem` | 3 | `Script_RemoveItem` | `345428` | [InventoryScripts.cpp](../Code/Engine/Scripting/InventoryScripts.cpp) |
 | `RemovePhysicsFromWorld` | 1 | `RigidBody_RemovePhysicsFromWorld` | `37F0DC` |  |
-| `RequestRobotArmChangeIdle` | 2 |  | `05E32C` |  |
-| `RequestRobotArmElectrocute` | 3 |  | `05E174` |  |
-| `RequestRobotArmSmash` | 4 |  | `05DFA0` |  |
+| `RequestRobotArmChangeIdle` | 2 |  | `05E32C` | [RobotArmGeneralBehavior.cpp](../Code/Game/AI/RobotArmGeneralBehavior.cpp) |
+| `RequestRobotArmElectrocute` | 3 |  | `05E174` | [RobotArmGeneralBehavior.cpp](../Code/Game/AI/RobotArmGeneralBehavior.cpp) |
+| `RequestRobotArmSmash` | 4 |  | `05DFA0` | [RobotArmGeneralBehavior.cpp](../Code/Game/AI/RobotArmGeneralBehavior.cpp) |
 | `ResetCombatCameraValues` | 0 | `MickeyCameraController_ResetCombatCamera` | `010DC8` | [CameraController.cpp](../Code/Game/SceneApp/CameraController.cpp) |
 | `ResetDefaultCameraValues` | 0 | `MickeyCameraController_ResetDefaultCamera` | `010BA0` | [CameraController.cpp](../Code/Game/SceneApp/CameraController.cpp) |
 | `ResetOverrideTurnRate` | 1 | `Script_ResetOverrideTurnRate` | `30B8D0` | [MotionScripts.cpp](../Code/Engine/Components/MotionScripts.cpp) |
@@ -478,13 +478,13 @@ Run `python -m tools.script_arguments` after rebuilding the engine index to refr
 | `SetR3MTUnlockAnimation` | 1 |  | `3AD664` |  |
 | `SetReticleScriptDriven` | - |  | `007BD8` | [Hud.cpp](../Code/Game/SceneApp/Hud.cpp) |
 | `SetReversed` | 2 |  | `2637C0` | [EntityScripts.cpp](../Code/Engine/Scripting/EntityScripts.cpp) |
-| `SetRobotArmAttackTypeAngleInfo` | 3 |  | `05DA54` |  |
-| `SetRobotArmAttackTypeCooldownInfo` | 3 |  | `05DDDC` |  |
-| `SetRobotArmAttackTypeDelayInfo` | 3 |  | `05DC18` |  |
-| `SetRobotArmAttackTypeEnabled` | 3 |  | `05D7FC` |  |
-| `SetRobotArmSpotlightDisabled` | 2 |  | `05E89C` |  |
-| `SetRobotArmSpotlightEntity` | 2 |  | `05E4D4` |  |
-| `SetRobotArmSpotlightStatus` | 2 |  | `05E6D8` |  |
+| `SetRobotArmAttackTypeAngleInfo` | 3 |  | `05DA54` | [RobotArmGeneralBehavior.cpp](../Code/Game/AI/RobotArmGeneralBehavior.cpp) |
+| `SetRobotArmAttackTypeCooldownInfo` | 3 |  | `05DDDC` | [RobotArmGeneralBehavior.cpp](../Code/Game/AI/RobotArmGeneralBehavior.cpp) |
+| `SetRobotArmAttackTypeDelayInfo` | 3 |  | `05DC18` | [RobotArmGeneralBehavior.cpp](../Code/Game/AI/RobotArmGeneralBehavior.cpp) |
+| `SetRobotArmAttackTypeEnabled` | 3 |  | `05D7FC` | [RobotArmGeneralBehavior.cpp](../Code/Game/AI/RobotArmGeneralBehavior.cpp) |
+| `SetRobotArmSpotlightDisabled` | 2 |  | `05E89C` | [RobotArmGeneralBehavior.cpp](../Code/Game/AI/RobotArmGeneralBehavior.cpp) |
+| `SetRobotArmSpotlightEntity` | 2 |  | `05E4D4` | [RobotArmGeneralBehavior.cpp](../Code/Game/AI/RobotArmGeneralBehavior.cpp) |
+| `SetRobotArmSpotlightStatus` | 2 |  | `05E6D8` | [RobotArmGeneralBehavior.cpp](../Code/Game/AI/RobotArmGeneralBehavior.cpp) |
 | `SetRotatorMaxSpeed` | 2 |  | `264580` | [EntityScripts.cpp](../Code/Engine/Scripting/EntityScripts.cpp) |
 | `SetScriptedReticleLocation` | - |  | `007AF8` | [Hud.cpp](../Code/Game/SceneApp/Hud.cpp) |
 | `SetScriptedReticleType` | - |  | `007C60` | [Hud.cpp](../Code/Game/SceneApp/Hud.cpp) |

@@ -6513,5 +6513,140 @@
     "colorType": "lbl_8071887C",
     "colorAType": "lbl_8071888C",
     "$engine": "world Resolve emptyName PopHandle PopName ReleaseName Count ScriptError ReleaseArgs Intern PopInt"
+  },
+  "RobotArmAttacks": {
+    "SetAttackEnabled": "fn_1_5D5FC",
+    "SetAttackAngle": "fn_1_5D644",
+    "SetAttackDelay": "fn_1_5D654",
+    "SetAttackCooldown": "fn_1_5D664"
+  },
+  "RobotArmRequests": {
+    "RequestSmash": "fn_1_5D674",
+    "RequestElectrocute": "fn_1_5D6FC",
+    "ChangeIdle": "fn_1_5D77C",
+    "GetSkeleton": "fn_1_CD0",
+    "SendAnimationEvent": "fn_1_2F32BC",
+    "SetInt": "fn_1_2F35D4",
+    "zero": "lbl_1_rodata_8"
+  },
+  "RobotArmSpotlight": {
+    "SetSpotlight": "fn_1_5D7DC",
+    "SetSpotlightStatus": "fn_1_5D7E8",
+    "DisableSpotlight": "fn_1_5D7F4",
+    "UpdateSpotlight": "fn_1_5F694"
+  },
+  "Script_SetRobotArmAttackTypeEnabled": {
+    "Script_SetRobotArmAttackTypeEnabled": "fn_1_5D7FC",
+    "SetAttackEnabled": "fn_1_5D5FC",
+    "FindRobotArm": "fn_1_5D9C0",
+    "expectedArgs": "lbl_1_data_41C",
+    "$engine": "world Resolve Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopHandle FindBrain PopBool PopInt"
+  },
+  "Script_SetRobotArmAttackTypeAngleInfo": {
+    "Script_SetRobotArmAttackTypeAngleInfo": "fn_1_5DA54",
+    "SetAttackAngle": "fn_1_5D644",
+    "FindRobotArm": "fn_1_5D9C0",
+    "$argument": "SetRobotArmAttackTypeAngleInfoArgs",
+    "$engine": "world Resolve Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopHandle FindBrain PopFloat PopInt"
+  },
+  "Script_SetRobotArmAttackTypeDelayInfo": {
+    "Script_SetRobotArmAttackTypeDelayInfo": "fn_1_5DC18",
+    "SetAttackDelay": "fn_1_5D654",
+    "FindRobotArm": "fn_1_5D9C0",
+    "$argument": "SetRobotArmAttackTypeDelayInfoArgs",
+    "$engine": "world Resolve Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopHandle FindBrain PopFloat PopInt"
+  },
+  "Script_SetRobotArmAttackTypeCooldownInfo": {
+    "Script_SetRobotArmAttackTypeCooldownInfo": "fn_1_5DDDC",
+    "SetAttackCooldown": "fn_1_5D664",
+    "FindRobotArm": "fn_1_5D9C0",
+    "$argument": "SetRobotArmAttackTypeCooldownInfoArgs",
+    "$engine": "world Resolve Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopHandle FindBrain PopFloat PopInt"
+  },
+  "Script_RequestRobotArmSmash": {
+    "Script_RequestRobotArmSmash": "fn_1_5DFA0",
+    "RequestSmash": "fn_1_5D674",
+    "FindRobotArm": "fn_1_5D9C0",
+    "$argument": "RequestRobotArmSmashArgs",
+    "$engine": "world Resolve Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopHandle FindBrain PopInt PopFloat"
+  },
+  "Script_RequestRobotArmElectrocute": {
+    "Script_RequestRobotArmElectrocute": "fn_1_5E174",
+    "RequestElectrocute": "fn_1_5D6FC",
+    "FindRobotArm": "fn_1_5D9C0",
+    "$argument": "RequestRobotArmElectrocuteArgs",
+    "$engine": "world Resolve Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopHandle FindBrain PopBool PopInt"
+  },
+  "Script_RequestRobotArmChangeIdle": {
+    "Script_RequestRobotArmChangeIdle": "fn_1_5E32C",
+    "ChangeIdle": "fn_1_5D77C",
+    "FindRobotArm": "fn_1_5D9C0",
+    "$argument": "RequestRobotArmChangeIdleArgs",
+    "$engine": "world Resolve Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopHandle FindBrain PopInt"
+  },
+  "Script_SetRobotArmSpotlightEntity": {
+    "Script_SetRobotArmSpotlightEntity": "fn_1_5E4D4",
+    "SetSpotlight": "fn_1_5D7DC",
+    "FindRobotArm": "fn_1_5D9C0",
+    "$argument": "SetRobotArmSpotlightEntityArgs",
+    "$engine": "world Resolve Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopHandle FindBrain"
+  },
+  "Script_SetRobotArmSpotlightStatus": {
+    "Script_SetRobotArmSpotlightStatus": "fn_1_5E6D8",
+    "SetSpotlightStatus": "fn_1_5D7E8",
+    "FindRobotArm": "fn_1_5D9C0",
+    "$argument": "SetRobotArmSpotlightStatusArgs",
+    "$engine": "world Resolve Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopHandle FindBrain PopInt"
+  },
+  "Script_SetRobotArmSpotlightDisabled": {
+    "Script_SetRobotArmSpotlightDisabled": "fn_1_5E89C",
+    "DisableSpotlight": "fn_1_5D7F4",
+    "FindRobotArm": "fn_1_5D9C0",
+    "expectedArgs": "lbl_1_data_440",
+    "$engine": "world Resolve Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopHandle FindBrain PopBool"
+  },
+  "FindBehavior_BeetleworxCannonBerserk": {
+    "FindBehavior": "fn_1_42B4C",
+    "CreateBehavior": "fn_1_3EC50"
+  },
+  "FindBehavior_BeetleworxCrawlerVulnerable": {
+    "FindBehavior": "fn_1_4A1FC",
+    "CreateBehavior": "fn_1_4C018"
+  },
+  "FindBehavior_BeetleworxCrawlerSpin": {
+    "FindBehavior": "fn_1_4CC0C",
+    "CreateBehavior": "fn_1_48574"
+  },
+  "FindBehavior_Stomped": {
+    "FindBehavior": "fn_1_4FF20",
+    "CreateBehavior": "fn_1_5B330"
+  },
+  "FindBehavior_RobotArmGeneral": {
+    "FindBehavior": "fn_1_5D9C0",
+    "CreateBehavior": "fn_1_5C9B8"
+  },
+  "FindBehavior_TheBlobVacuum": {
+    "FindBehavior": "fn_1_60BA8",
+    "CreateBehavior": "fn_1_63430"
+  },
+  "FindBehavior_BlotTentacleReachOut": {
+    "FindBehavior": "fn_1_671AC",
+    "CreateBehavior": "fn_1_666C4"
+  },
+  "FindBehavior_ShadowBlotInhale": {
+    "FindBehavior": "fn_1_F043C",
+    "CreateBehavior": "fn_1_FBBA8"
+  },
+  "FindBehavior_ShadowBlotGround": {
+    "FindBehavior": "fn_1_F8EE8",
+    "CreateBehavior": "fn_1_F9FD4"
+  },
+  "FindBehavior_ShadowBlot": {
+    "FindBehavior": "fn_1_FB298",
+    "CreateBehavior": "fn_1_EF468"
+  },
+  "FindBehavior_ChaseTarget": {
+    "FindBehavior": "fn_1_19D4BC",
+    "CreateBehavior": "fn_1_1A2290"
   }
 }

@@ -84,6 +84,24 @@ Offsets are hexadecimal and relative to the indicated REL section. A name identi
 | Wander | 12FE6 | 1B3158 | 14804 |
 | WatchAttraction | 13058 | 1B4674 | 14724 |
 
+## Brain behavior lookups
+
+The [lookup loop](../Code/Game/AI/BehaviorLookup.cpp) compares a factory address with the result of the virtual method at table offset 0x08. The method at 0x30 and the adjacent name initializer identify the behavior through shared storage.
+
+| Behavior | Lookup (.text) | Factory (.text) | Table (.data) | Name (.rodata) |
+| --- | ---: | ---: | ---: | ---: |
+| BeetleworxCannonBerserk | 42B4C | 3EC50 | 5324 | 4AE5 |
+| BeetleworxCrawlerSpin | 4CC0C | 48574 | 51DC | 50CD |
+| BeetleworxCrawlerVulnerable | 4A1FC | 4C018 | 5138 | 5314 |
+| BlotTentacleReachOut | 671AC | 666C4 | 4418 | 5E47 |
+| ChaseTarget | 19D4BC | 1A2290 | 14A78 | 128A2 |
+| RobotArmGeneral | 5D9C0 | 5C9B8 | 3BA4 | 5983 |
+| ShadowBlot | FB298 | EF468 | 36B0 | CC0F |
+| ShadowBlotGround | F8EE8 | F9FD4 | 3624 | D60C |
+| ShadowBlotInhale | F043C | FBBA8 | 3580 | D6CD |
+| Stomped | 4FF20 | 5B330 | 44E0 | 4229 |
+| TheBlobVacuum | 60BA8 | 63430 | 4C30 | 5CC3 |
+
 ## Crawler spin and damage reactions
 
 Entries below are .text offsets reached through each table. Some classes inherit common methods.
