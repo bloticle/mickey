@@ -55,6 +55,8 @@ def lifecycle_flags(unit):
 
 def source_for(name):
     key = Path(name).stem
+    if key.startswith('PropertyTables_'):
+        return 'Code/Engine/Components/PropertyTables.cpp'
     if key in lifecycle:
         if key.startswith('DestroyObject_'):
             return 'unidentified/destructors/ObjectCleanup.cpp'

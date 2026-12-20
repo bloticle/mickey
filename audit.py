@@ -83,7 +83,10 @@ def audit():
         if not group:
             continue
         lines+=['', f'## Named REL {kind} data', '', '| Source | Data bytes |', '|---|---:|']
-        for path, amount in group.items():
+        data_sources = Counter()
+        for name, amount in group.items():
+            data_sources[source_for(name)] += amount
+        for path, amount in data_sources.most_common():
             lines.append(f'| [{Path(path).name}]({path}) | {amount:,} |')
     with tempfile.TemporaryDirectory() as tmp:
         base = Path(tmp)

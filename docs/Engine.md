@@ -135,7 +135,7 @@ The index checks the clone and element callbacks on 128 array properties. The Ha
 
 ## Property descriptor methods
 
-Each of the 910 descriptor tables has eight method pointers. Together they reference 2,159 distinct functions. Rebuilding the engine index verifies that each pointer targets a function with a source owner. The dispatch tables themselves are still retail data. The 910 registrations describe the currently traced set, so these counts do not establish coverage of every possible game property.
+Each of the 910 descriptor tables has eight method pointers. Together they reference 2,159 distinct functions. Rebuilding the engine index verifies that each pointer targets a function with a source owner. The [dispatch tables](../Code/Engine/Components/PropertyTables.cpp) pair each descriptor with an 18-method value table. Both start with two zero words whose meanings are provisional. The generic method pointers store addresses only. Calls use typed interfaces. The index checks source ownership and size for both tables in each pair. The 910 registrations describe the currently traced set, so these counts do not establish coverage of every possible game property.
 
 Use the following query to see the implementation behind a property. The getter and the descriptor methods belong to different dispatch tables.
 

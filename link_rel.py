@@ -22,6 +22,8 @@ def module(split):
         raise ValueError('Duplicate descriptor binding')
     gameplay.update(descriptors)
     from tools.string_pools import prepare, registered_type_source, pool_flags, ROOT
+    from tools import property_tables
+    table_sources = property_tables.prepare()
     pooled = prepare()
     string_flags = pool_flags()
 
@@ -59,7 +61,10 @@ def module(split):
                 source='src/unidentified/RegisteredFactories.cpp'
                 aliases=['-D'+Path(u['name']).stem,'-sdata','0','-sdata2','0']
             key=Path(u['name']).stem
-            if key in lifecycle:
+            if key in table_sources:
+                source=table_sources[key]
+                aliases=['-i',str(property_tables.SOURCE.parent),'-sdata','0','-sdata2','0']
+            elif key in lifecycle:
                 source='src/'+source_for(u['name'])
                 aliases=lifecycle_flags(key)
             elif key in string_flags:

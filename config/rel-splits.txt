@@ -9925,3 +9925,408 @@ Code/Engine/Components/Access_TriggerPlaneComponent_TrackedEntity.cpp:
 
 Code/Engine/Components/DeathRewardPalettes.cpp:
     .data start:0x0000DAF0 end:0x0000DD10
+
+Code/Engine/Components/PropertyTables_1588.cpp:
+    .data start:0x00001588 end:0x000015D8
+
+Code/Engine/Components/PropertyTables_1980.cpp:
+    .data start:0x00001980 end:0x00001B10
+
+Code/Engine/Components/PropertyTables_1E80.cpp:
+    .data start:0x00001E80 end:0x00001F98
+
+Code/Engine/Components/PropertyTables_22D0.cpp:
+    .data start:0x000022D0 end:0x000023C0
+
+Code/Engine/Components/PropertyTables_26F8.cpp:
+    .data start:0x000026F8 end:0x00002748
+
+Code/Engine/Components/PropertyTables_2A80.cpp:
+    .data start:0x00002A80 end:0x00002DF0
+
+Code/Engine/Components/PropertyTables_3128.cpp:
+    .data start:0x00003128 end:0x00003150
+
+Code/Engine/Components/PropertyTables_5AB0.cpp:
+    .data start:0x00005AB0 end:0x00005B28
+
+Code/Engine/Components/PropertyTables_5F10.cpp:
+    .data start:0x00005F10 end:0x000066B8
+
+Code/Engine/Components/PropertyTables_6C40.cpp:
+    .data start:0x00006C40 end:0x00007B40
+
+Code/Engine/Components/PropertyTables_81B8.cpp:
+    .data start:0x000081B8 end:0x00008370
+
+Code/Engine/Components/PropertyTables_8770.cpp:
+    .data start:0x00008770 end:0x000087E8
+
+Code/Engine/Components/PropertyTables_8A30.cpp:
+    .data start:0x00008A30 end:0x00008AD0
+
+Code/Engine/Components/PropertyTables_8EA8.cpp:
+    .data start:0x00008EA8 end:0x00008F98
+
+Code/Engine/Components/PropertyTables_97A8.cpp:
+    .data start:0x000097A8 end:0x00009D98
+
+Code/Engine/Components/PropertyTables_9DA8.cpp:
+    .data start:0x00009DA8 end:0x0000A758
+
+Code/Engine/Components/PropertyTables_A788.cpp:
+    .data start:0x0000A788 end:0x0000A878
+
+Code/Engine/Components/PropertyTables_A888.cpp:
+    .data start:0x0000A888 end:0x0000B7D8
+
+Code/Engine/Components/PropertyTables_B828.cpp:
+    .data start:0x0000B828 end:0x0000D268
+
+Code/Engine/Components/PropertyTables_D2B0.cpp:
+    .data start:0x0000D2B0 end:0x0000D3A0
+
+Code/Engine/Components/PropertyTables_11900.cpp:
+    .data start:0x00011900 end:0x00011C20
+
+Code/Engine/Components/PropertyTables_11C38.cpp:
+    .data start:0x00011C38 end:0x00011E18
+
+Code/Engine/Components/PropertyTables_121A8.cpp:
+    .data start:0x000121A8 end:0x00012388
+
+Code/Engine/Components/PropertyTables_12878.cpp:
+    .data start:0x00012878 end:0x000128C8
+
+Code/Engine/Components/PropertyTables_13668.cpp:
+    .data start:0x00013668 end:0x00013A28
+
+Code/Engine/Components/PropertyTables_13A40.cpp:
+    .data start:0x00013A40 end:0x00013A90
+
+Code/Engine/Components/PropertyTables_14F80.cpp:
+    .data start:0x00014F80 end:0x000157A0
+
+Code/Engine/Components/PropertyTables_16120.cpp:
+    .data start:0x00016120 end:0x00016170
+
+Code/Engine/Components/PropertyTables_18F00.cpp:
+    .data start:0x00018F00 end:0x00019018
+
+Code/Engine/Components/PropertyTables_19338.cpp:
+    .data start:0x00019338 end:0x000194C8
+
+Code/Engine/Components/PropertyTables_19820.cpp:
+    .data start:0x00019820 end:0x00019870
+
+Code/Engine/Components/PropertyTables_19B98.cpp:
+    .data start:0x00019B98 end:0x00019BE8
+
+Code/Engine/Components/PropertyTables_19F38.cpp:
+    .data start:0x00019F38 end:0x0001A0A0
+
+Code/Engine/Components/PropertyTables_1A4A0.cpp:
+    .data start:0x0001A4A0 end:0x0001ABF8
+
+Code/Engine/Components/PropertyTables_1AF30.cpp:
+    .data start:0x0001AF30 end:0x0001B098
+
+Code/Engine/Components/PropertyTables_1B3C0.cpp:
+    .data start:0x0001B3C0 end:0x0001B438
+
+Code/Engine/Components/PropertyTables_1B770.cpp:
+    .data start:0x0001B770 end:0x0001B798
+
+Code/Engine/Components/PropertyTables_1BB00.cpp:
+    .data start:0x0001BB00 end:0x0001BBA0
+
+Code/Engine/Components/PropertyTables_1BBC8.cpp:
+    .data start:0x0001BBC8 end:0x0001BD58
+
+Code/Engine/Components/PropertyTables_1BD80.cpp:
+    .data start:0x0001BD80 end:0x0001BDA8
+
+Code/Engine/Components/PropertyTables_1BDD0.cpp:
+    .data start:0x0001BDD0 end:0x0001BDF8
+
+Code/Engine/Components/PropertyTables_1C148.cpp:
+    .data start:0x0001C148 end:0x0001C1E8
+
+Code/Engine/Components/PropertyTables_1C508.cpp:
+    .data start:0x0001C508 end:0x0001C558
+
+Code/Engine/Components/PropertyTables_1C890.cpp:
+    .data start:0x0001C890 end:0x0001C9A8
+
+Code/Engine/Components/PropertyTables_1C9D0.cpp:
+    .data start:0x0001C9D0 end:0x0001CAE8
+
+Code/Engine/Components/PropertyTables_1CE20.cpp:
+    .data start:0x0001CE20 end:0x0001CF60
+
+Code/Engine/Components/PropertyTables_1CF88.cpp:
+    .data start:0x0001CF88 end:0x0001D028
+
+Code/Engine/Components/PropertyTables_1D360.cpp:
+    .data start:0x0001D360 end:0x0001D590
+
+Code/Engine/Components/PropertyTables_1D8B0.cpp:
+    .data start:0x0001D8B0 end:0x0001D978
+
+Code/Engine/Components/PropertyTables_1D9A0.cpp:
+    .data start:0x0001D9A0 end:0x0001D9F0
+
+Code/Engine/Components/PropertyTables_1DD18.cpp:
+    .data start:0x0001DD18 end:0x0001DD90
+
+Code/Engine/Components/PropertyTables_1E0C8.cpp:
+    .data start:0x0001E0C8 end:0x0001E280
+
+Code/Engine/Components/PropertyTables_1E618.cpp:
+    .data start:0x0001E618 end:0x0001E640
+
+Code/Engine/Components/PropertyTables_1E960.cpp:
+    .data start:0x0001E960 end:0x0001EB18
+
+Code/Engine/Components/PropertyTables_1EE68.cpp:
+    .data start:0x0001EE68 end:0x0001EF58
+
+Code/Engine/Components/PropertyTables_1F2A8.cpp:
+    .data start:0x0001F2A8 end:0x0001F2D0
+
+Code/Engine/Components/PropertyTables_1F638.cpp:
+    .data start:0x0001F638 end:0x0001F818
+
+Code/Engine/Components/PropertyTables_1FC98.cpp:
+    .data start:0x0001FC98 end:0x0001FD88
+
+Code/Engine/Components/PropertyTables_1FDB0.cpp:
+    .data start:0x0001FDB0 end:0x0001FFB8
+
+Code/Engine/Components/PropertyTables_1FFF8.cpp:
+    .data start:0x0001FFF8 end:0x00023D38
+
+Code/Engine/Components/PropertyTables_24520.cpp:
+    .data start:0x00024520 end:0x00024750
+
+Code/Engine/Components/PropertyTables_24B20.cpp:
+    .data start:0x00024B20 end:0x00024C10
+
+Code/Engine/Components/PropertyTables_24F88.cpp:
+    .data start:0x00024F88 end:0x000251E0
+
+Code/Engine/Components/PropertyTables_255C8.cpp:
+    .data start:0x000255C8 end:0x00025618
+
+Code/Engine/Components/PropertyTables_25AD0.cpp:
+    .data start:0x00025AD0 end:0x00025CD8
+
+Code/Engine/Components/PropertyTables_25FF8.cpp:
+    .data start:0x00025FF8 end:0x00026110
+
+Code/Engine/Components/PropertyTables_26438.cpp:
+    .data start:0x00026438 end:0x00026488
+
+Code/Engine/Components/PropertyTables_26AD0.cpp:
+    .data start:0x00026AD0 end:0x00026BC0
+
+Code/Engine/Components/PropertyTables_26EE0.cpp:
+    .data start:0x00026EE0 end:0x00026F30
+
+Code/Engine/Components/PropertyTables_26F58.cpp:
+    .data start:0x00026F58 end:0x00027138
+
+Code/Engine/Components/PropertyTables_27468.cpp:
+    .data start:0x00027468 end:0x000274E0
+
+Code/Engine/Components/PropertyTables_27808.cpp:
+    .data start:0x00027808 end:0x00027948
+
+Code/Engine/Components/PropertyTables_27C68.cpp:
+    .data start:0x00027C68 end:0x00027D08
+
+Code/Engine/Components/PropertyTables_28040.cpp:
+    .data start:0x00028040 end:0x000283B0
+
+Code/Engine/Components/PropertyTables_286D0.cpp:
+    .data start:0x000286D0 end:0x00028798
+
+Code/Engine/Components/PropertyTables_28AB8.cpp:
+    .data start:0x00028AB8 end:0x00028AE0
+
+Code/Engine/Components/PropertyTables_28E00.cpp:
+    .data start:0x00028E00 end:0x00028E78
+
+Code/Engine/Components/PropertyTables_29198.cpp:
+    .data start:0x00029198 end:0x000291E8
+
+Code/Engine/Components/PropertyTables_29508.cpp:
+    .data start:0x00029508 end:0x00029530
+
+Code/Engine/Components/PropertyTables_29868.cpp:
+    .data start:0x00029868 end:0x00029890
+
+Code/Engine/Components/PropertyTables_29BB0.cpp:
+    .data start:0x00029BB0 end:0x00029BD8
+
+Code/Engine/Components/PropertyTables_29F10.cpp:
+    .data start:0x00029F10 end:0x0002A0A0
+
+Code/Engine/Components/PropertyTables_2A488.cpp:
+    .data start:0x0002A488 end:0x0002A5C8
+
+Code/Engine/Components/PropertyTables_2A9C0.cpp:
+    .data start:0x0002A9C0 end:0x0002AD80
+
+Code/Engine/Components/PropertyTables_2B168.cpp:
+    .data start:0x0002B168 end:0x0002B1E0
+
+Code/Engine/Components/PropertyTables_2B5C0.cpp:
+    .data start:0x0002B5C0 end:0x0002B7C8
+
+Code/Engine/Components/PropertyTables_2BAF0.cpp:
+    .data start:0x0002BAF0 end:0x0002BC80
+
+Code/Engine/Components/PropertyTables_2BFA0.cpp:
+    .data start:0x0002BFA0 end:0x0002C068
+
+Code/Engine/Components/PropertyTables_2C3B8.cpp:
+    .data start:0x0002C3B8 end:0x0002C3E0
+
+Code/Engine/Components/PropertyTables_2C408.cpp:
+    .data start:0x0002C408 end:0x0002C570
+
+Code/Engine/Components/PropertyTables_2C598.cpp:
+    .data start:0x0002C598 end:0x0002C610
+
+Code/Engine/Components/PropertyTables_2C970.cpp:
+    .data start:0x0002C970 end:0x0002CBC8
+
+Code/Engine/Components/PropertyTables_2CF40.cpp:
+    .data start:0x0002CF40 end:0x0002D080
+
+Code/Engine/Components/PropertyTables_2D718.cpp:
+    .data start:0x0002D718 end:0x0002D948
+
+Code/Engine/Components/PropertyTables_2D970.cpp:
+    .data start:0x0002D970 end:0x0002D998
+
+Code/Engine/Components/PropertyTables_2DCD0.cpp:
+    .data start:0x0002DCD0 end:0x0002DD20
+
+Code/Engine/Components/PropertyTables_2E040.cpp:
+    .data start:0x0002E040 end:0x0002E0E0
+
+Code/Engine/Components/PropertyTables_2E108.cpp:
+    .data start:0x0002E108 end:0x0002E220
+
+Code/Engine/Components/PropertyTables_2E248.cpp:
+    .data start:0x0002E248 end:0x0002E270
+
+Code/Engine/Components/PropertyTables_2E298.cpp:
+    .data start:0x0002E298 end:0x0002E2C0
+
+Code/Engine/Components/PropertyTables_2E668.cpp:
+    .data start:0x0002E668 end:0x0002E7A8
+
+Code/Engine/Components/PropertyTables_2EB08.cpp:
+    .data start:0x0002EB08 end:0x0002EBD0
+
+Code/Engine/Components/PropertyTables_2EF20.cpp:
+    .data start:0x0002EF20 end:0x0002F1C8
+
+Code/Engine/Components/PropertyTables_2F208.cpp:
+    .data start:0x0002F208 end:0x00033808
+
+Code/Engine/Components/PropertyTables_33DC0.cpp:
+    .data start:0x00033DC0 end:0x00034338
+
+Code/Engine/Components/PropertyTables_34658.cpp:
+    .data start:0x00034658 end:0x000346D0
+
+Code/Engine/Components/PropertyTables_34A08.cpp:
+    .data start:0x00034A08 end:0x00034B98
+
+Code/Engine/Components/PropertyTables_355C8.cpp:
+    .data start:0x000355C8 end:0x00035618
+
+Code/Engine/Components/PropertyTables_35990.cpp:
+    .data start:0x00035990 end:0x00035C38
+
+Code/Engine/Components/PropertyTables_35F80.cpp:
+    .data start:0x00035F80 end:0x00036048
+
+Code/Engine/Components/PropertyTables_36390.cpp:
+    .data start:0x00036390 end:0x000364A8
+
+Code/Engine/Components/PropertyTables_367C8.cpp:
+    .data start:0x000367C8 end:0x00036840
+
+Code/Engine/Components/PropertyTables_36B90.cpp:
+    .data start:0x00036B90 end:0x00036BE0
+
+Code/Engine/Components/PropertyTables_36F18.cpp:
+    .data start:0x00036F18 end:0x000371C0
+
+Code/Engine/Components/PropertyTables_374E0.cpp:
+    .data start:0x000374E0 end:0x00037508
+
+Code/Engine/Components/PropertyTables_37898.cpp:
+    .data start:0x00037898 end:0x000379B0
+
+Code/Engine/Components/PropertyTables_37CE8.cpp:
+    .data start:0x00037CE8 end:0x00037F68
+
+Code/Engine/Components/PropertyTables_385D8.cpp:
+    .data start:0x000385D8 end:0x000387B8
+
+Code/Engine/Components/PropertyTables_38AD8.cpp:
+    .data start:0x00038AD8 end:0x00038D08
+
+Code/Engine/Components/PropertyTables_39028.cpp:
+    .data start:0x00039028 end:0x00039208
+
+Code/Engine/Components/PropertyTables_39570.cpp:
+    .data start:0x00039570 end:0x000395E8
+
+Code/Engine/Components/PropertyTables_39908.cpp:
+    .data start:0x00039908 end:0x000399D0
+
+Code/Engine/Components/PropertyTables_39CF0.cpp:
+    .data start:0x00039CF0 end:0x00039D40
+
+Code/Engine/Components/PropertyTables_3A060.cpp:
+    .data start:0x0003A060 end:0x0003A088
+
+Code/Engine/Components/PropertyTables_3A3C0.cpp:
+    .data start:0x0003A3C0 end:0x0003A5A0
+
+Code/Engine/Components/PropertyTables_3A8C0.cpp:
+    .data start:0x0003A8C0 end:0x0003AA28
+
+Code/Engine/Components/PropertyTables_3AD48.cpp:
+    .data start:0x0003AD48 end:0x0003AD70
+
+Code/Engine/Components/PropertyTables_3B0D8.cpp:
+    .data start:0x0003B0D8 end:0x0003B1C8
+
+Code/Engine/Components/PropertyTables_3B4E8.cpp:
+    .data start:0x0003B4E8 end:0x0003B560
+
+Code/Engine/Components/PropertyTables_3B880.cpp:
+    .data start:0x0003B880 end:0x0003BB28
+
+Code/Engine/Components/PropertyTables_3BB50.cpp:
+    .data start:0x0003BB50 end:0x0003BBF0
+
+Code/Engine/Components/PropertyTables_3BF10.cpp:
+    .data start:0x0003BF10 end:0x0003BF60
+
+Code/Engine/Components/PropertyTables_3BF68.cpp:
+    .data start:0x0003BF68 end:0x0003E498
+
+Code/Engine/Components/PropertyTables_3E4A8.cpp:
+    .data start:0x0003E4A8 end:0x0003EDB8
+
+Code/Engine/Components/PropertyTables_3EDC8.cpp:
+    .data start:0x0003EDC8 end:0x00040038

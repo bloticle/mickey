@@ -307,6 +307,14 @@ def index_value_descriptors(db):
     expected = {(symbols[method][2], symbols[storage][2])
                 for group in property_bindings.values() for _, method, storage in group}
     db.executemany('INSERT INTO value_descriptor VALUES (?,?,?,?,?,?,?,?,?,?)', typed_descriptors(bindings()))
+    from tools.property_tables import SOURCE
+    for column, width in [('value_table', 80), ('descriptor_table', 40)]:
+        missing = db.execute(f"""SELECT v.{column} FROM value_descriptor v
+                                  LEFT JOIN symbol s ON s.address=v.{column} AND s.binary='REL'
+                                  AND s.section='.data' AND s.size=? AND s.source=?
+                                  WHERE s.source IS NULL""", (width, SOURCE.as_posix())).fetchall()
+        if missing:
+            raise ValueError(f'Check {column} ownership: {missing[:5]}')
     module = reference()[0]
     _, pointers = descriptor_data()
     methods = ('Destroy', 'CreateValue', 'HasAccessor', 'CopyProperty', 'Access',

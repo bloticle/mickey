@@ -116,3 +116,11 @@ The [lifecycle bindings](../config/object_lifecycle.json) describe 771 separate 
 [ObjectCleanup.cpp](../src/unidentified/destructors/ObjectCleanup.cpp) covers 605 deleting destructors. The release paths are a callback through REL data offset 0x45F60 for 307 functions, a direct call to DOL address 0x8000B8A4 for 159, and sized NiDeleteObject calls for 139. Only a positive deletion mode releases storage. The extra null check in some base calls is consistent with an inlined destructor. A subset clears the word at offset 0x100. Its role is unresolved.
 
 The [compiler flags](../tools/source_groups.py) select these cases. Disabling scheduling reproduces the later null comparison in 214 callback destructors. Run `python -m tools.rel_batch src/unidentified/ObjectConstruction.cpp src/unidentified/destructors/ObjectCleanup.cpp` after building to check each instruction and relocation.
+
+## Property dispatch tables
+
+[PropertyTables.cpp](../Code/Engine/Components/PropertyTables.cpp) defines 910 pairs across 135 writable ranges totaling 109,200 bytes. Six original symbol sizes extended beyond the final table in their range. The splits preserve those tails separately as unrecovered data.
+
+The [binding generator](../tools/property_tables.py) reads [property_tables.json](../config/property_tables.json) and emits linker aliases under `build/pooled/tables` without reading the retail binary. Each property row lists the value and descriptor offsets in .data, followed by .text offsets for value destruction, descriptor destruction, creation, access and default lookup. Shared methods are grouped by value type. Rebuilding the tables does not establish source coverage of every method they reference.
+
+Run `python -m tools.rel_batch Code/Engine/Components/PropertyTables.cpp` after linking to check placement and all 23,660 pointer relocations. The negative test in `python tests/rel_diff.py` swaps two targets without changing the data bytes and requires the verifier to reject the object.

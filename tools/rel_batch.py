@@ -2,7 +2,9 @@
 import argparse
 from pathlib import Path
 import re
-from struct import unpack_from
+from struct import unpack_from, iter_unpack
+from functools import cache
+from bisect import bisect_left
 
 from tools.rel_diff import compare
 from tools.source_groups import source_for
@@ -38,6 +40,47 @@ def literal_data(area):
     off, length = unpack_from('>II', module, table + 8 * index)
     off &= ~1
     return module[off:off + length]
+
+
+@cache
+def writable_offsets():
+    from tools.float_properties import descriptor_data
+    return sorted(descriptor_data()[1])
+
+
+def verify_writable(obj, start, end):
+    """Check pointer targets as well as the zero-filled bytes at their sites."""
+    from check_rel import section
+    from tools.float_properties import descriptor_data
+    from tools.rel_diff import reference
+    module, _, _, symbols = reference()
+    pointers = descriptor_data()[1]
+    offsets = writable_offsets()
+    pending = set(offsets[bisect_left(offsets, start):bisect_left(offsets, end)])
+    names = section(obj, b'.strtab')
+    entries = []
+    for index, value, size, info, _, area in iter_unpack('>IIIBBH', section(obj, b'.symtab')):
+        name = names[index:].split(b'\0', 1)[0].decode()
+        entries.append(name)
+        if area and info == 0x11 and name.startswith('lbl_1_data_'):
+            if symbols.get(name) != (module, 7, start + value) or start + value + size > end:
+                return f'Incorrect writable symbol placement for {name}'
+    try:
+        records = section(obj, b'.rela.data')
+    except ValueError:
+        records = b''
+    for offset, info, addend in iter_unpack('>IIi', records):
+        label = entries[info >> 8]
+        if label not in symbols:
+            return f'Unknown writable relocation target {label}'
+        target, area, address = symbols[label]
+        site = start + offset
+        expected = (target, area, info & 255, address + addend, 0)
+        if site not in pending or pointers[site] != expected:
+            return f'Incorrect relocation at .data+{site:X} to {label}'
+        pending.remove(site)
+    if pending:
+        return f'Missing relocation at .data+{min(pending):X}'
 
 
 def check(sources):
@@ -83,6 +126,12 @@ def check(sources):
                 continue
             start, end = intervals[0]
             actual = section(obj, area.encode())
+            if area == '.data':
+                issue = verify_writable(obj, start, end)
+                if issue:
+                    print(f'{name} {issue}')
+                    failed += 1
+                    continue
             if not 0 <= start < end <= len(retail) or actual != retail[start:end]:
                 print(f'{name} {area} differs from retail at range {start:X}..{end:X}')
                 failed += 1
