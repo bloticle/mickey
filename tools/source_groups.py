@@ -19,6 +19,8 @@ def source_for(name):
         return 'unidentified/destructors/MemberCleanup.cpp'
     if key.startswith(('ArrayInsert_', 'ArrayAllocators_')):
         return 'Code/Engine/Containers/Array.cpp'
+    if key.startswith('Scripts_'):
+        return 'Code/Engine/Scripting/ScriptRegistry.cpp'
     if key.startswith('Identity_'):
         return 'Code/Engine/Components/ComponentIdentity.cpp'
     if name.startswith('Code/Engine/Containers/Hash'):

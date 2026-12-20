@@ -5178,6 +5178,180 @@ Code/Engine/Components/MotionRegistration.cpp:
 Code/Engine/Components/MotionScripts.cpp:
     .text start:0x0009C364 end:0x0009C8A4
 
+Code/Engine/Scripting/Scripts_SetCombatIntensityBias.cpp:
+    .text start:0x000027B4 end:0x0000287C
+
+Code/Engine/Scripting/Scripts_HideHud.cpp:
+    .text start:0x00008134 end:0x0000856C
+
+Code/Engine/Scripting/Scripts_ToggleLetterbox.cpp:
+    .text start:0x00011840 end:0x000128A8
+
+Code/Engine/Scripting/Scripts_GetScrapperPercent.cpp:
+    .text start:0x00015FF4 end:0x0001624C
+
+Code/Engine/Scripting/Scripts_SetPlaythrough.cpp:
+    .text start:0x0001D42C end:0x0001D814
+
+Code/Engine/Scripting/Scripts_ActivateWatchSketch.cpp:
+    .text start:0x0003BE4C end:0x0003C144
+
+Code/Engine/Scripting/Scripts_SetRobotArmAttackTypeEnabled.cpp:
+    .text start:0x0005EA44 end:0x0005ED8C
+
+Code/Engine/Scripting/Scripts_SetBlotTentacleThreeStayHiddenTime.cpp:
+    .text start:0x00067420 end:0x000674E8
+
+Code/Engine/Scripting/Scripts_SetBoneScale.cpp:
+    .text start:0x0006A7F4 end:0x0006A8BC
+
+Code/Engine/Scripting/Scripts_ActivatePaintBrush.cpp:
+    .text start:0x00091EB4 end:0x000922EC
+
+Code/Engine/Scripting/Scripts_QueueDropdownCounter.cpp:
+    .text start:0x000EE73C end:0x000EE860
+
+Code/Engine/Scripting/Scripts_GiveCollectible.cpp:
+    .text start:0x00111F6C end:0x001120E4
+
+Code/Engine/Scripting/Scripts_SetUnlockedExtra.cpp:
+    .text start:0x0011344C end:0x00113570
+
+Code/Engine/Scripting/Scripts_FaceEntity.cpp:
+    .text start:0x00185920 end:0x00185C20
+
+Code/Engine/Scripting/Scripts_Bark.cpp:
+    .text start:0x001E7610 end:0x001E76D8
+
+Code/Engine/Scripting/Scripts_GetDialogResponse.cpp:
+    .text start:0x001F9730 end:0x001F9B18
+
+Code/Engine/Scripting/Scripts_InitGlobal.cpp:
+    .text start:0x00209ED8 end:0x0020A040
+
+Code/Engine/Scripting/Scripts_TimerAddTime.cpp:
+    .text start:0x00211EC8 end:0x00212170
+
+Code/Engine/Scripting/Scripts_ObjectiveNew.cpp:
+    .text start:0x002388BC end:0x00238A74
+
+Code/Engine/Scripting/Scripts_Enable.cpp:
+    .text start:0x00267A78 end:0x00268B80
+
+Code/Engine/Scripting/Scripts__self.cpp:
+    .text start:0x0026EC74 end:0x0027018C
+
+Code/Engine/Scripting/Scripts_ForcePainted.cpp:
+    .text start:0x0027726C end:0x00277534
+
+Code/Engine/Scripting/Scripts_FireSequencesOnRole.cpp:
+    .text start:0x002836C4 end:0x00283890
+
+Code/Engine/Scripting/Scripts_AddPaintAmmo.cpp:
+    .text start:0x002E4E68 end:0x002E4F30
+
+Code/Engine/Scripting/Scripts_AnimGBSequence.cpp:
+    .text start:0x002F8848 end:0x002F8A50
+
+Code/Engine/Scripting/Scripts_GetActiveWeapon.cpp:
+    .text start:0x002FB6A0 end:0x002FB858
+
+Code/Engine/Scripting/Scripts_MultiPosSoundStart.cpp:
+    .text start:0x002FEFA4 end:0x002FF06C
+
+Code/Engine/Scripting/Scripts_AIController_SetDisabled.cpp:
+    .text start:0x00301610 end:0x003017C8
+
+Code/Engine/Scripting/Scripts_SetExternalVelocity.cpp:
+    .text start:0x0030BA10 end:0x0030BDF8
+
+Code/Engine/Scripting/Scripts_GetChildEntityByName.cpp:
+    .text start:0x00311D50 end:0x00311E18
+
+Code/Engine/Scripting/Scripts_DisableComponent.cpp:
+    .text start:0x00312FF4 end:0x003130BC
+
+Code/Engine/Scripting/Scripts_StartEmitterByName.cpp:
+    .text start:0x0031C14C end:0x0031C264
+
+Code/Engine/Scripting/Scripts_AudioPostEventOn.cpp:
+    .text start:0x003206EC end:0x003209E4
+
+Code/Engine/Scripting/Scripts_Damage.cpp:
+    .text start:0x003234A0 end:0x003238D8
+
+Code/Engine/Scripting/Scripts_AddItem.cpp:
+    .text start:0x00346000 end:0x00346258
+
+Code/Engine/Scripting/Scripts_GetRelativePrefabEntity.cpp:
+    .text start:0x0034E9B4 end:0x0034EA7C
+
+Code/Engine/Scripting/Scripts_SetParentEntity.cpp:
+    .text start:0x003575B0 end:0x003576C8
+
+Code/Engine/Scripting/Scripts_SetBoolValue.cpp:
+    .text start:0x0035A3F8 end:0x0035A5B0
+
+Code/Engine/Scripting/Scripts_TestCaseValue.cpp:
+    .text start:0x0035C180 end:0x0035C298
+
+Code/Engine/Scripting/Scripts_SetCompareValue.cpp:
+    .text start:0x0035D290 end:0x0035D3F8
+
+Code/Engine/Scripting/Scripts_CounterAdd.cpp:
+    .text start:0x0035EF24 end:0x0035F1CC
+
+Code/Engine/Scripting/Scripts_RelayEnable.cpp:
+    .text start:0x0035FE5C end:0x0035FFC4
+
+Code/Engine/Scripting/Scripts_TimerEnable.cpp:
+    .text start:0x003618A8 end:0x00361B50
+
+Code/Engine/Scripting/Scripts_StartEmitters.cpp:
+    .text start:0x0036B12C end:0x0036B244
+
+Code/Engine/Scripting/Scripts_ActivateForces.cpp:
+    .text start:0x003718FC end:0x00371A64
+
+Code/Engine/Scripting/Scripts_Jigsaw_GetPercentagePainted.cpp:
+    .text start:0x00376174 end:0x0037628C
+
+Code/Engine/Scripting/Scripts_SetCharacterWantsCollisionEventsSet.cpp:
+    .text start:0x0037B5C8 end:0x0037B690
+
+Code/Engine/Scripting/Scripts_CanEntitiesCollide.cpp:
+    .text start:0x0037F394 end:0x0037F4AC
+
+Code/Engine/Scripting/Scripts_ProjectileComponent_CalculateLobVelocity.cpp:
+    .text start:0x003925A8 end:0x00392670
+
+Code/Engine/Scripting/Scripts_SetR3MTColorReg.cpp:
+    .text start:0x003AD7A4 end:0x003ADA4C
+
+Code/Engine/Scripting/Scripts_BeginFogChanges.cpp:
+    .text start:0x003B09F0 end:0x003B0CE8
+
+Code/Engine/Scripting/Scripts_SetShadowScale.cpp:
+    .text start:0x003B5D84 end:0x003B5E4C
+
+Code/Engine/Scripting/Scripts_Shooter_DropBombs.cpp:
+    .text start:0x003B9C1C end:0x003B9E24
+
+Code/Engine/Scripting/Scripts_SplineFollower_HasSplinePath.cpp:
+    .text start:0x003BE724 end:0x003BE97C
+
+Code/Engine/Scripting/Scripts_SplineKnotComponent_GetNextSplineKnot.cpp:
+    .text start:0x003C0614 end:0x003C06DC
+
+Code/Engine/Scripting/Scripts_IsOpponent.cpp:
+    .text start:0x003C97D8 end:0x003C98F0
+
+Code/Engine/Scripting/Scripts_ForceSpawn.cpp:
+    .text start:0x003C9D14 end:0x003C9DDC
+
+Code/Engine/Scripting/Scripts_FireWeapon.cpp:
+    .text start:0x003DBE28 end:0x003DC120
+
 swarm/r00.cpp:
     .text start:0x002847CC end:0x002847F0
 

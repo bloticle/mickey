@@ -24,10 +24,8 @@ void SetStompHeightJumpMultiplier(MotionProperties* self, float multiplier) {
 #endif
 
 #if defined(RANGE_MotionScripts) || defined(RANGE_MotionRegistration)
-struct ScriptState;
-typedef int (*ScriptFunction)(ScriptState*);
+#include "../Scripting/ScriptRegistry.h"
 extern "C" {
-extern const char scriptNames[];
 int ScriptReturnToLastSolidGround(ScriptState*);
 int Script_SetStompHeightJumpMultiplier(ScriptState*);
 int MMC_SetLedgeGrabEnabled(ScriptState*);
@@ -148,23 +146,6 @@ int MMC_SetWallPushingEnabled(ScriptState* state) {
 #endif
 
 #ifdef RANGE_MotionRegistration
-struct Registry { ScriptState* state; };
-extern Registry* scripts;
-Registry* AllocateRegistry(unsigned);
-void InitRegistry(Registry*);
-void RegisterFunction(Registry*, const char*, ScriptFunction);
-
-inline Registry* GetRegistry() {
-    if (!scripts) {
-        Registry* registry = AllocateRegistry(sizeof(Registry));
-        if (registry)
-            registry->state = 0;
-        scripts = registry;
-        InitRegistry(scripts);
-    }
-    return scripts;
-}
-
 void RegisterMotionScripts() {
     RegisterFunction(GetRegistry(), scriptNames + 0x7E77, ScriptReturnToLastSolidGround);
     RegisterFunction(GetRegistry(), scriptNames + 0x7E8F, Script_SetStompHeightJumpMultiplier);

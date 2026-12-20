@@ -8,6 +8,7 @@ def module(split):
     hash_tables=json.loads(Path('config/hash_tables.json').read_text())
     array_calls=json.loads(Path('config/array_insert.json').read_text())
     type_names=json.loads(Path('config/type_names.json').read_text())
+    registrations=json.loads(Path('config/script_registry.json').read_text())
     identities=json.loads(Path('config/component_identity.json').read_text())
     cleanup=json.loads(Path('config/property_cleanup.json').read_text())
     lists=json.loads(Path('config/property_lists.json').read_text())
@@ -53,6 +54,12 @@ def module(split):
                 if method=='BEGIN':
                     aliases+=['-opt','nocse']
                 aliases+=[f'-D{k}={v}' for k,v in hash_tables[key].items()]
+            elif key in registrations:
+                source=source_for(source)
+                aliases=['-i','Code/Engine/Scripting','-sdata','0','-sdata2','0','-D'+key,
+                         '-Dscripts=lbl_1_bss_22A80','-DAllocateRegistry=fn_8000B7FC',
+                         '-DInitRegistry=fn_1_2779CC','-DRegisterFunction=fn_1_277D7C']
+                aliases+=[f'-D{k}={v}' for k,v in registrations[key].items()]
             elif key in identities:
                 source=source_for(source)
                 method,*params=identities[key]

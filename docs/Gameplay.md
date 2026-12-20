@@ -73,6 +73,10 @@ The [collision helpers](../Code/Engine/Entities/EntityCollision.cpp) unpack a gr
 
 The [projectile event routine](../Code/Engine/Components/ProjectileEvent.cpp) creates handles for the owner and target and dispatches event `0x38`. States 8 and 10 skip the following owner action. The symbolic names of those states are unresolved.
 
+## Wii script commands
+
+The [command index](ScriptCommands.md) lists 480 names from the recovered registration routines. Each row gives the callback and registration call offsets in the game REL. Linked callbacks have recovered source.
+
 ## How do scripts control Mickey’s movement?
 
 [The motion controller](../Code/Engine/Components/MickeyPlayerMotionControllerComponent.cpp) registers four functions at .text+0x9C8A4. The handlers check the argument count, pop the last argument first and resolve an entity handle before looking up its motion controller.
