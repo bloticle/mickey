@@ -13,10 +13,17 @@ def callbacks():
     module, text, refs, symbols = reference()
     pool, _ = descriptor_data()
     groups = json.loads(Path('config/script_registry.json').read_text())
-    motion = gameplay_bindings()['MotionRegistration']
+    gameplay = gameplay_bindings()
+    groups['RegisterSceneScripts'] = gameplay['RegisterSceneScripts']
+    motion = gameplay['MotionRegistration']
     groups['MotionRegistration'] = motion
     register = symbols[motion['RegisterFunction']][2]
     remaining = set(groups)
+    # The USA REL has 602 direct branch-and-link calls to RegisterFunction.
+    # Compare sites too, since several Lua names refer to the same callback.
+    sites = {pc for pc in range(0, len(text) - 3, 4)
+             if pc not in refs and unpack_from('>I', text, pc)[0] ==
+             (0x48000001 | ((register - pc) & 0x03FFFFFC))}
 
     def word(pc):
         return unpack_from('>I', text, pc)[0]
@@ -69,12 +76,15 @@ def callbacks():
             if label not in expected.values() or (group != 'MotionRegistration' and
                                                    expected.get('Script_' + name) != label):
                 raise ValueError(f'Unexpected callback {name} at {pc:X}')
+            sites.remove(pc)
             found.add(label)
             yield name, target, pc, offset
         entries = {v for k, v in expected.items()
                    if k.startswith(('Script_', 'MMC_', 'ScriptReturn'))}
         if not entries or entries != found:
             raise ValueError(f'Missing callbacks for {group}')
+    if sites:
+        raise ValueError(f'Uncovered script registration sites: {sorted(sites)}')
     if remaining:
         raise ValueError(f'Missing splits for {sorted(remaining)}')
 
@@ -84,7 +94,7 @@ def report():
     linked = [(lo, hi, owner_path(unit)) for unit, spans in ranges() for lo, hi in spans]
     lines = [
         '# Wii script commands', '',
-        f'This index covers {len(rows)} registrations from the [script registry](../Code/Engine/Scripting/ScriptRegistry.cpp) and [motion controller](../Code/Engine/Components/MickeyPlayerMotionControllerComponent.cpp). More registration routines remain unrecovered.', '',
+        f'This index covers {len(rows)} registrations from the [script registry](../Code/Engine/Scripting/ScriptRegistry.cpp), [scene scripts](../Code/Game/SceneApp/SceneScripts.cpp) and [motion controller](../Code/Engine/Components/MickeyPlayerMotionControllerComponent.cpp).', '',
         'Each row follows the Wii call to the registration function. The command comes from its string argument and the handler from its function pointer. A linked handler address opens the recovered source. Plain addresses still point into retail code.', '',
         'Offsets are hexadecimal and relative to the indicated REL section. Regenerate with `python -m tools.script_index`.', '',
         '| Command | Handler .text | Registration call .text | Name .rodata |',

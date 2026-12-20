@@ -11852,3 +11852,63 @@ Code/Game/SceneApp/Script_LoadNIFImpl.cpp:
 
 Code/Game/SceneApp/Script_UnloadNIFImpl.cpp:
     .text start:0x00039F74 end:0x0003A11C
+
+Code/Engine/Scripting/Scripts_SetCannonFleeEnabled.cpp:
+    .text start:0x00042BE0 end:0x00042C50
+
+Code/Engine/Scripting/Scripts_RaiseDeathEvent.cpp:
+    .text start:0x00077D10 end:0x00078274
+
+Code/Engine/Scripting/Scripts_GuardianController_SetTarget.cpp:
+    .text start:0x0007EF60 end:0x0007EFD0
+
+Code/Engine/Scripting/Scripts_GetTargetPosition.cpp:
+    .text start:0x001CF678 end:0x001CF6E8
+
+Code/Engine/Scripting/Scripts_MotionStateEvent_Instigator.cpp:
+    .text start:0x001F4E34 end:0x001F558C
+
+Code/Engine/Scripting/Scripts_Rumble.cpp:
+    .text start:0x00218C88 end:0x00218CF8
+
+Code/Engine/Scripting/Scripts_ResetSaveGameSlot.cpp:
+    .text start:0x00260718 end:0x00260788
+
+Code/Engine/Scripting/Scripts_StimulusEvent_Instigator.cpp:
+    .text start:0x0028A364 end:0x0028B094
+
+Code/Engine/Scripting/Scripts_Kill.cpp:
+    .text start:0x002992A4 end:0x00299318
+
+Code/Engine/Scripting/Scripts_AI_ClearTarget.cpp:
+    .text start:0x002D9254 end:0x002DCA08
+
+Code/Engine/Scripting/Scripts_AIHintEnable.cpp:
+    .text start:0x002E2200 end:0x002E23BC
+
+Code/Engine/Scripting/Scripts_AnimEvent_Type.cpp:
+    .text start:0x002F39A8 end:0x002F3D18
+
+Code/Engine/Scripting/Scripts_FindNearestAttraction.cpp:
+    .text start:0x002FD280 end:0x002FD460
+
+Code/Engine/Scripting/Scripts_GetIsQuestGiver.cpp:
+    .text start:0x00315204 end:0x00315BA0
+
+Code/Engine/Scripting/Scripts_BranchListenerThenTest.cpp:
+    .text start:0x0035B0A8 end:0x0035B118
+
+Code/Engine/Scripting/Scripts_PaintThinnerCounterReset.cpp:
+    .text start:0x003658B4 end:0x00365BC0
+
+Code/Engine/Scripting/Scripts_PlayerPickup_SetPendingActivation.cpp:
+    .text start:0x0038A3E8 end:0x0038A458
+
+Code/Engine/Animation/BuildAttributes.cpp:
+    .text start:0x002EB980 end:0x002EBA10
+
+Code/Engine/Animation/BuildVariables.cpp:
+    .text start:0x002EBA10 end:0x002EBF00
+
+Code/Engine/Animation/BuildEvents.cpp:
+    .text start:0x002EBF00 end:0x002EE150

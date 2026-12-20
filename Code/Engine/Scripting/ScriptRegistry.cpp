@@ -3,6 +3,14 @@
 #include "ScriptRegistry.h"
 
 extern "C" {
+void PushInteger(Registry*, int);
+void SetGlobal(Registry*, const char*, int);
+
+inline void RegisterConstant(const char* name, int value) {
+    PushInteger(GetRegistry(), value);
+    SetGlobal(GetRegistry(), name, 0);
+}
+
 
 #ifdef Scripts_SetCombatIntensityBias
 int Script_SetCombatIntensityBias(ScriptState*);
@@ -1305,6 +1313,471 @@ void RegisterScripts() {
     RegisterFunction(GetRegistry(), "GetMaxRange", Script_GetMaxRange);
     RegisterFunction(GetRegistry(), "GetMinAngle", Script_GetMinAngle);
     RegisterFunction(GetRegistry(), "GetMaxAngle", Script_GetMaxAngle);
+}
+#endif
+
+#ifdef Scripts_SetCannonFleeEnabled
+int Script_SetCannonFleeEnabled(ScriptState*);
+
+void RegisterScripts() {
+    RegisterFunction(GetRegistry(), "SetCannonFleeEnabled", Script_SetCannonFleeEnabled);
+}
+#endif
+
+#ifdef Scripts_RaiseDeathEvent
+int Script_RaiseDeathEvent(ScriptState*);
+
+void RegisterScripts() {
+    RegisterConstant("DET_Stomp", 0);
+    RegisterConstant("DET_Suicide", 1);
+    RegisterConstant("DET_HP", 2);
+    RegisterConstant("DET_Script", 3);
+    RegisterConstant("DET_DamageLeap", 4);
+    RegisterConstant("DET_PuddleDestroyed", 5);
+    RegisterConstant("DET_Fall", 6);
+    RegisterConstant("DET_Eaten", 7);
+    RegisterConstant("DET_Anvil", 8);
+    RegisterFunction(GetRegistry(), "RaiseDeathEvent", Script_RaiseDeathEvent);
+}
+#endif
+
+#ifdef Scripts_GuardianController_SetTarget
+int Script_GuardianController_SetTarget(ScriptState*);
+
+void RegisterScripts() {
+    RegisterFunction(GetRegistry(), "GuardianController_SetTarget", Script_GuardianController_SetTarget);
+}
+#endif
+
+#ifdef Scripts_GetTargetPosition
+int Script_GetTargetPosition(ScriptState*);
+
+void RegisterScripts() {
+    RegisterFunction(GetRegistry(), "GetTargetPosition", Script_GetTargetPosition);
+}
+#endif
+
+#ifdef Scripts_MotionStateEvent_Instigator
+int Script_MotionStateEvent_Instigator(ScriptState*);
+int Script_MotionStateEvent_State(ScriptState*);
+
+void RegisterScripts() {
+    RegisterConstant("MT_CHARACTER_DOUBLEJUMPING", 5);
+    RegisterConstant("MT_CHARACTER_DOUBLEJUMPING", 5);
+    RegisterConstant("MT_CHARACTER_STOMPING", 6);
+    RegisterConstant("MT_CHARACTER_DAMAGED_LEAP", 7);
+    RegisterConstant("MT_CHARACTER_LEDGE_GRAB", 8);
+    RegisterConstant("MT_CHARACTER_WAIT_FOR_ANIMATION", 9);
+    RegisterConstant("MT_CHARACTER_KNOCKBACK", 10);
+    RegisterConstant("MT_CHARACTER_SLIDING", 3);
+    RegisterConstant("HK_CHARACTER_ON_GROUND", 0);
+    RegisterConstant("HK_CHARACTER_JUMPING", 1);
+    RegisterConstant("HK_CHARACTER_IN_AIR", 2);
+    RegisterConstant("HK_CHARACTER_CLIMBING", 3);
+    RegisterFunction(GetRegistry(), "MotionStateEvent_Instigator", Script_MotionStateEvent_Instigator);
+    RegisterFunction(GetRegistry(), "MotionStateEvent_State", Script_MotionStateEvent_State);
+}
+#endif
+
+#ifdef Scripts_Rumble
+int Script_Rumble(ScriptState*);
+
+void RegisterScripts() {
+    RegisterFunction(GetRegistry(), "Rumble", Script_Rumble);
+}
+#endif
+
+#ifdef Scripts_ResetSaveGameSlot
+int Script_ResetSaveGameSlot(ScriptState*);
+
+void RegisterScripts() {
+    RegisterFunction(GetRegistry(), "ResetSaveGameSlot", Script_ResetSaveGameSlot);
+}
+#endif
+
+#ifdef Scripts_StimulusEvent_Instigator
+int Script_StimulusEvent_Instigator(ScriptState*);
+int Script_StimulusEvent_Source(ScriptState*);
+int Script_StimulusEvent_EffectiveAmount(ScriptState*);
+int Script_StimulusEvent_DirectHit(ScriptState*);
+int Script_StimulusEvent_Direction(ScriptState*);
+int Script_StimulusEvent_HasStimulusType(ScriptState*);
+int Script_StimulusEvent_SourceStimulusAlias(ScriptState*);
+int Script_StimulusEvent_Center(ScriptState*);
+int Script_StimulusSphere(ScriptState*);
+int Script_StimulusSphereWithAlias(ScriptState*);
+int Script_StimulusEntity(ScriptState*);
+int Script_StimulusEntityWithAlias(ScriptState*);
+int Script_StimulusEntityWithAliasCalculateDirectionInRadius(ScriptState*);
+int Script_StimulusEntityWithAliasInEntityDirectionInRadius(ScriptState*);
+
+void RegisterScripts() {
+    RegisterConstant("ST_THINNER", 0);
+    RegisterConstant("ST_PAINT", 1);
+    RegisterConstant("ST_PHYSICAL", 2);
+    RegisterConstant("ST_KNOCKBACK", 3);
+    RegisterConstant("ST_CONTACT", 4);
+    RegisterConstant("ST_BREAKABLE", 5);
+    RegisterConstant("ST_DAMAGE_LEAP", 6);
+    RegisterConstant("ST_MAGIC", 7);
+    RegisterConstant("ST_SPIN", 8);
+    RegisterConstant("ST_FRIENDLY", 9);
+    RegisterConstant("ST_STUN", 10);
+    RegisterConstant("ST_SLOW", 11);
+    RegisterConstant("ST_DRAIN_THINNER", 12);
+    RegisterConstant("ST_DRAIN_PAINT", 13);
+    RegisterConstant("ST_ELECTRO_STUN", 14);
+    RegisterFunction(GetRegistry(), "StimulusEvent_Instigator", Script_StimulusEvent_Instigator);
+    RegisterFunction(GetRegistry(), "StimulusEvent_Source", Script_StimulusEvent_Source);
+    RegisterFunction(GetRegistry(), "StimulusEvent_EffectiveAmount", Script_StimulusEvent_EffectiveAmount);
+    RegisterFunction(GetRegistry(), "StimulusEvent_DirectHit", Script_StimulusEvent_DirectHit);
+    RegisterFunction(GetRegistry(), "StimulusEvent_Direction", Script_StimulusEvent_Direction);
+    RegisterFunction(GetRegistry(), "StimulusEvent_HasStimulusType", Script_StimulusEvent_HasStimulusType);
+    RegisterFunction(GetRegistry(), "StimulusEvent_SourceStimulusAlias", Script_StimulusEvent_SourceStimulusAlias);
+    RegisterFunction(GetRegistry(), "StimulusEvent_Center", Script_StimulusEvent_Center);
+    RegisterFunction(GetRegistry(), "StimulusSphere", Script_StimulusSphere);
+    RegisterFunction(GetRegistry(), "StimulusSphereWithAlias", Script_StimulusSphereWithAlias);
+    RegisterFunction(GetRegistry(), "StimulusEntity", Script_StimulusEntity);
+    RegisterFunction(GetRegistry(), "StimulusEntityWithAlias", Script_StimulusEntityWithAlias);
+    RegisterFunction(GetRegistry(), "StimulusEntityWithAliasCalculateDirectionInRadius", Script_StimulusEntityWithAliasCalculateDirectionInRadius);
+    RegisterFunction(GetRegistry(), "StimulusEntityWithAliasInEntityDirectionInRadius", Script_StimulusEntityWithAliasInEntityDirectionInRadius);
+}
+#endif
+
+#ifdef Scripts_Kill
+int Script_Kill(ScriptState*);
+
+void RegisterScripts() {
+    RegisterFunction(GetRegistry(), "Kill", Script_Kill);
+}
+#endif
+
+#ifdef Scripts_AI_ClearTarget
+int Script_AI_ClearTarget(ScriptState*);
+int Script_AI_SetPermanentTarget(ScriptState*);
+int Script_AI_SetSeeThroughDynamic(ScriptState*);
+int Script_QueueBrainEvent(ScriptState*);
+int Script_ForceKamikaze(ScriptState*);
+int Script_GoToPoint(ScriptState*);
+int Script_GoToEntity(ScriptState*);
+int Script_FacePoint(ScriptState*);
+int Script_SendReachedPositionEvent(ScriptState*);
+int Script_IsInCutscene(ScriptState*);
+int Script_Bark_CharacterFound(ScriptState*);
+int Script_Bark_CharacterHit(ScriptState*);
+int Script_BrainEvent_Instigator(ScriptState*);
+int Script_BrainEvent_Message(ScriptState*);
+int Script_BrainEvent_Vector(ScriptState*);
+int Script_BrainEvent_Entity(ScriptState*);
+int Script_TargetSetEvent_NewTarget(ScriptState*);
+int Script_TargetSetEvent_OldTarget(ScriptState*);
+int Script_AIBehaviorExitEvent_BehaviorName(ScriptState*);
+int Script_AIBB_GetTarget(ScriptState*);
+int Script_AIBB_SetTarget(ScriptState*);
+int Script_AIBB_GetReevaluateRequired(ScriptState*);
+int Script_AIBB_SetReevaluateRequired(ScriptState*);
+int Script_AIBB_GetRecentlyAttacked(ScriptState*);
+int Script_AIBB_SetRecentlyAttacked(ScriptState*);
+int Script_AIBB_GetTargetHint(ScriptState*);
+int Script_AIBB_SetTargetHint(ScriptState*);
+int Script_AIBB_GetRepellent(ScriptState*);
+int Script_AIBB_SetRepellent(ScriptState*);
+int Script_AIBB_GetAttraction(ScriptState*);
+int Script_AIBB_SetAttraction(ScriptState*);
+int Script_AIBB_GetStun(ScriptState*);
+int Script_AIBB_SetStun(ScriptState*);
+int Script_AIBB_GetCanSeePlayer(ScriptState*);
+int Script_AIBB_SetCanSeePlayer(ScriptState*);
+int Script_AIBB_GetMostValuedTarget(ScriptState*);
+int Script_AIBB_SetMostValuedTarget(ScriptState*);
+int Script_AIBB_GetCanReachMostValuedTarget(ScriptState*);
+int Script_AIBB_SetCanReachMostValuedTarget(ScriptState*);
+int Script_AIBB_GetLastAttackedTime(ScriptState*);
+int Script_AIBB_SetLastAttackedTime(ScriptState*);
+int Script_AIBB_GetKamikazeChaseStarted(ScriptState*);
+int Script_AIBB_SetKamikazeChaseStarted(ScriptState*);
+int Script_AIBB_GetHasChaseStarted(ScriptState*);
+int Script_AIBB_SetHasChaseStarted(ScriptState*);
+int Script_AIBB_GetHasScaredPlayer(ScriptState*);
+int Script_AIBB_SetHasScaredPlayer(ScriptState*);
+int Script_AI_GetBehaviorAttribute_Float(ScriptState*);
+int Script_AI_GetBehaviorAttribute_String(ScriptState*);
+int Script_AI_GetBehaviorAttribute_Int(ScriptState*);
+
+void RegisterScripts() {
+    RegisterFunction(GetRegistry(), "AI_ClearTarget", Script_AI_ClearTarget);
+    RegisterFunction(GetRegistry(), "AI_SetPermanentTarget", Script_AI_SetPermanentTarget);
+    RegisterFunction(GetRegistry(), "AI_SetSeeThroughDynamic", Script_AI_SetSeeThroughDynamic);
+    RegisterFunction(GetRegistry(), "QueueBrainEvent", Script_QueueBrainEvent);
+    RegisterFunction(GetRegistry(), "ForceKamikaze", Script_ForceKamikaze);
+    RegisterFunction(GetRegistry(), "GoToPoint", Script_GoToPoint);
+    RegisterFunction(GetRegistry(), "GoToEntity", Script_GoToEntity);
+    RegisterFunction(GetRegistry(), "FacePoint", Script_FacePoint);
+    RegisterFunction(GetRegistry(), "SendReachedPositionEvent", Script_SendReachedPositionEvent);
+    RegisterFunction(GetRegistry(), "IsInCutscene", Script_IsInCutscene);
+    RegisterConstant("BRAIN_GotoPoint", 0);
+    RegisterConstant("BRAIN_GotoEntity", 1);
+    RegisterConstant("BRAIN_FacePoint", 2);
+    RegisterConstant("BRAIN_FaceEntity", 3);
+    RegisterConstant("BRAIN_Explode", 4);
+    RegisterConstant("BRAIN_ExplodeImmediate", 5);
+    RegisterConstant("BRAIN_Tired", 6);
+    RegisterConstant("BRAIN_Disable", 7);
+    RegisterConstant("BRAIN_Enable", 8);
+    RegisterConstant("BRAIN_BounceOffWall", 9);
+    RegisterConstant("BRAIN_KamikazeInbound", 10);
+    RegisterConstant("BRAIN_EnterCutscene", 11);
+    RegisterConstant("BRAIN_ExitCutscene", 12);
+    RegisterConstant("BRAIN_Pause", 13);
+    RegisterConstant("BRAIN_Unpause", 14);
+    RegisterConstant("BRAIN_CustomBehaviorOne", 15);
+    RegisterConstant("BRAIN_CustomBehaviorTwo", 16);
+    RegisterConstant("BRAIN_Sleep", 17);
+    RegisterConstant("BRAIN_ToggleFollowEntity", 18);
+    RegisterConstant("BRAIN_StartFollowEntity", 19);
+    RegisterConstant("BRAIN_StopFollowEntity", 20);
+    RegisterConstant("BRAIN_StartConversation", 21);
+    RegisterConstant("BRAIN_StopConversation", 22);
+    RegisterConstant("BRAIN_StartSelling", 23);
+    RegisterConstant("BRAIN_StopSelling", 24);
+    RegisterConstant("BRAIN_SetNextPatrolNode", 25);
+    RegisterConstant("BRAIN_ResumePatrol", 26);
+    RegisterFunction(GetRegistry(), "Bark_CharacterFound", Script_Bark_CharacterFound);
+    RegisterFunction(GetRegistry(), "Bark_CharacterHit", Script_Bark_CharacterHit);
+    RegisterFunction(GetRegistry(), "BrainEvent_Instigator", Script_BrainEvent_Instigator);
+    RegisterFunction(GetRegistry(), "BrainEvent_Message", Script_BrainEvent_Message);
+    RegisterFunction(GetRegistry(), "BrainEvent_Vector", Script_BrainEvent_Vector);
+    RegisterFunction(GetRegistry(), "BrainEvent_Entity", Script_BrainEvent_Entity);
+    RegisterFunction(GetRegistry(), "TargetSetEvent_NewTarget", Script_TargetSetEvent_NewTarget);
+    RegisterFunction(GetRegistry(), "TargetSetEvent_OldTarget", Script_TargetSetEvent_OldTarget);
+    RegisterFunction(GetRegistry(), "AIBehaviorExitEvent_BehaviorName", Script_AIBehaviorExitEvent_BehaviorName);
+    RegisterConstant("AIBP_None", 0);
+    RegisterConstant("AIBP_Idle", 1);
+    RegisterConstant("AIBP_LowPriorityAttraction", 2);
+    RegisterConstant("AIBP_RunHome", 3);
+    RegisterConstant("AIBP_Patrol", 4);
+    RegisterConstant("AIBP_ChaseTarget", 5);
+    RegisterConstant("AIBP_AlarmResponse", 6);
+    RegisterConstant("AIBP_NPCNoticePlayer", 7);
+    RegisterConstant("AIBP_Greet", 8);
+    RegisterConstant("AIBP_ExtractAmmo", 9);
+    RegisterConstant("AIBP_Cheer", 10);
+    RegisterConstant("AIBP_Meld", 11);
+    RegisterConstant("AIBP_CombatStateLeave", 12);
+    RegisterConstant("AIBP_AttackPriority1", 13);
+    RegisterConstant("AIBP_AttackPriority2", 14);
+    RegisterConstant("AIBP_Alarm", 15);
+    RegisterConstant("AIBP_ReactToAnvilDrop", 16);
+    RegisterConstant("AIBP_CombatStateEnter", 17);
+    RegisterConstant("AIBP_EmergeFromPuddle", 18);
+    RegisterConstant("AIBP_WatchTV", 19);
+    RegisterConstant("AIBP_AttractAttack", 20);
+    RegisterConstant("AIBP_Follow", 21);
+    RegisterConstant("AIBP_FindTreasure", 22);
+    RegisterConstant("AIBP_Charmed", 23);
+    RegisterConstant("AIBP_Flee", 24);
+    RegisterConstant("AIBP_GetBackOnMesh", 25);
+    RegisterConstant("AIBP_InAir", 26);
+    RegisterConstant("AIBP_Spawn", 27);
+    RegisterConstant("AIBP_Knockback", 28);
+    RegisterConstant("AIBP_Stunned", 29);
+    RegisterConstant("AIBP_ElectroStunned", 30);
+    RegisterConstant("AIBP_Blind", 31);
+    RegisterConstant("AIBP_HitReaction", 32);
+    RegisterConstant("AIBP_Stomped", 33);
+    RegisterConstant("AIBP_AttackBoosted", 34);
+    RegisterConstant("AIBP_Berserk", 35);
+    RegisterConstant("AIBP_StunnedPriority2", 36);
+    RegisterConstant("AIBP_TeamSwitch", 37);
+    RegisterConstant("AIBP_Explode", 38);
+    RegisterConstant("AIBP_FastExplode", 39);
+    RegisterConstant("AIBP_Paused", 40);
+    RegisterConstant("AIBP_StuckInGeometry", 41);
+    RegisterConstant("AIBP_Conversation", 42);
+    RegisterConstant("AIBP_ScriptedIdle", 43);
+    RegisterConstant("AIBP_ScriptedMove", 44);
+    RegisterConstant("AIBP_Death", 45);
+    RegisterFunction(GetRegistry(), "AIBB_GetTarget", Script_AIBB_GetTarget);
+    RegisterFunction(GetRegistry(), "AIBB_SetTarget", Script_AIBB_SetTarget);
+    RegisterFunction(GetRegistry(), "AIBB_GetReevaluateRequired", Script_AIBB_GetReevaluateRequired);
+    RegisterFunction(GetRegistry(), "AIBB_SetReevaluateRequired", Script_AIBB_SetReevaluateRequired);
+    RegisterFunction(GetRegistry(), "AIBB_GetRecentlyAttacked", Script_AIBB_GetRecentlyAttacked);
+    RegisterFunction(GetRegistry(), "AIBB_SetRecentlyAttacked", Script_AIBB_SetRecentlyAttacked);
+    RegisterFunction(GetRegistry(), "AIBB_GetTargetHint", Script_AIBB_GetTargetHint);
+    RegisterFunction(GetRegistry(), "AIBB_SetTargetHint", Script_AIBB_SetTargetHint);
+    RegisterFunction(GetRegistry(), "AIBB_GetRepellent", Script_AIBB_GetRepellent);
+    RegisterFunction(GetRegistry(), "AIBB_SetRepellent", Script_AIBB_SetRepellent);
+    RegisterFunction(GetRegistry(), "AIBB_GetAttraction", Script_AIBB_GetAttraction);
+    RegisterFunction(GetRegistry(), "AIBB_SetAttraction", Script_AIBB_SetAttraction);
+    RegisterFunction(GetRegistry(), "AIBB_GetStun", Script_AIBB_GetStun);
+    RegisterFunction(GetRegistry(), "AIBB_SetStun", Script_AIBB_SetStun);
+    RegisterFunction(GetRegistry(), "AIBB_GetCanSeePlayer", Script_AIBB_GetCanSeePlayer);
+    RegisterFunction(GetRegistry(), "AIBB_SetCanSeePlayer", Script_AIBB_SetCanSeePlayer);
+    RegisterFunction(GetRegistry(), "AIBB_GetMostValuedTarget", Script_AIBB_GetMostValuedTarget);
+    RegisterFunction(GetRegistry(), "AIBB_SetMostValuedTarget", Script_AIBB_SetMostValuedTarget);
+    RegisterFunction(GetRegistry(), "AIBB_GetCanReachMostValuedTarget", Script_AIBB_GetCanReachMostValuedTarget);
+    RegisterFunction(GetRegistry(), "AIBB_SetCanReachMostValuedTarget", Script_AIBB_SetCanReachMostValuedTarget);
+    RegisterFunction(GetRegistry(), "AIBB_GetLastAttackedTime", Script_AIBB_GetLastAttackedTime);
+    RegisterFunction(GetRegistry(), "AIBB_SetLastAttackedTime", Script_AIBB_SetLastAttackedTime);
+    RegisterFunction(GetRegistry(), "AIBB_GetKamikazeChaseStarted", Script_AIBB_GetKamikazeChaseStarted);
+    RegisterFunction(GetRegistry(), "AIBB_SetKamikazeChaseStarted", Script_AIBB_SetKamikazeChaseStarted);
+    RegisterFunction(GetRegistry(), "AIBB_GetHasChaseStarted", Script_AIBB_GetHasChaseStarted);
+    RegisterFunction(GetRegistry(), "AIBB_SetHasChaseStarted", Script_AIBB_SetHasChaseStarted);
+    RegisterFunction(GetRegistry(), "AIBB_GetHasScaredPlayer", Script_AIBB_GetHasScaredPlayer);
+    RegisterFunction(GetRegistry(), "AIBB_SetHasScaredPlayer", Script_AIBB_SetHasScaredPlayer);
+    RegisterFunction(GetRegistry(), "AI_GetBehaviorAttribute_Float", Script_AI_GetBehaviorAttribute_Float);
+    RegisterFunction(GetRegistry(), "AI_GetBehaviorAttribute_String", Script_AI_GetBehaviorAttribute_String);
+    RegisterFunction(GetRegistry(), "AI_GetBehaviorAttribute_Int", Script_AI_GetBehaviorAttribute_Int);
+}
+#endif
+
+#ifdef Scripts_AIHintEnable
+void InitAIHints();
+int Script_AIHintEnable(ScriptState*);
+int Script_AIHintGetClosest(ScriptState*);
+int Script_AIHintIsType(ScriptState*);
+int Script_AIHintGetEntityOfInterest(ScriptState*);
+int Script_AIHintUsed(ScriptState*);
+
+void RegisterScripts() {
+    InitAIHints();
+    RegisterFunction(GetRegistry(), "AIHintEnable", Script_AIHintEnable);
+    RegisterFunction(GetRegistry(), "AIHintGetClosest", Script_AIHintGetClosest);
+    RegisterFunction(GetRegistry(), "AIHintIsType", Script_AIHintIsType);
+    RegisterFunction(GetRegistry(), "AIHintGetEntityOfInterest", Script_AIHintGetEntityOfInterest);
+    RegisterFunction(GetRegistry(), "AIHintUsed", Script_AIHintUsed);
+}
+#endif
+
+#ifdef Scripts_AnimEvent_Type
+int Script_AnimEvent_Type(ScriptState*);
+int Script_AnimEvent(ScriptState*);
+int Script_AnimVarFloat(ScriptState*);
+int Script_AnimVarInt(ScriptState*);
+int Script_AnimVarIntGet(ScriptState*);
+int Script_AnimGetEventString(ScriptState*);
+int Script_SetNPCMood(ScriptState*);
+int Script_SetNPCState(ScriptState*);
+#include "../Animation/AnimationTable.h"
+void InitMap(void*, const char*);
+void ReleaseMap(void*, int);
+void ReleaseArray(AnimationTable*, int);
+void BuildAttributes(AnimationTable*);
+void BuildVariables(AnimationTable*);
+void BuildEvents(AnimationTable*);
+
+inline void InitTable(AnimationTable* table, AnimationTable*& result) {
+    table->data = 0;
+    result = table;
+    table->size = 0;
+    table->capacity = 0x80000000;
+    struct Key { char value; char padding[3]; };
+    Key empty;
+    empty.value = 0;
+    InitMap(table->map, &empty.value);
+}
+
+inline void ReleaseTable(AnimationTable* table) {
+    ReleaseMap(table->map, -1);
+    ReleaseArray(table, -1);
+}
+
+void RegisterScripts() {
+    RegisterFunction(GetRegistry(), "AnimEvent_Type", Script_AnimEvent_Type);
+    RegisterFunction(GetRegistry(), "AnimEvent", Script_AnimEvent);
+    RegisterFunction(GetRegistry(), "AnimVarFloat", Script_AnimVarFloat);
+    RegisterFunction(GetRegistry(), "AnimVarInt", Script_AnimVarInt);
+    RegisterFunction(GetRegistry(), "AnimVarIntGet", Script_AnimVarIntGet);
+    RegisterFunction(GetRegistry(), "AnimGetEventString", Script_AnimGetEventString);
+    RegisterFunction(GetRegistry(), "SetNPCMood", Script_SetNPCMood);
+    RegisterFunction(GetRegistry(), "SetNPCState", Script_SetNPCState);
+    struct Tables { AnimationTable events, variables, attributes; } tables;
+    AnimationTable* attr;
+    InitTable(&tables.attributes, attr);
+    AnimationTable* vars;
+    InitTable(&tables.variables, vars);
+    AnimationTable* ids;
+    InitTable(&tables.events, ids);
+    BuildAttributes(attr);
+    BuildVariables(vars);
+    BuildEvents(ids);
+    ReleaseTable(ids);
+    ReleaseTable(vars);
+    ReleaseTable(attr);
+}
+#endif
+
+#ifdef Scripts_FindNearestAttraction
+int Script_FindNearestAttraction(ScriptState*);
+int Script_FindNearestRepelGoal(ScriptState*);
+
+void RegisterScripts() {
+    RegisterFunction(GetRegistry(), "FindNearestAttraction", Script_FindNearestAttraction);
+    RegisterFunction(GetRegistry(), "FindNearestRepelGoal", Script_FindNearestRepelGoal);
+    RegisterConstant("ARP_Low", 0);
+    RegisterConstant("ARP_High", 1);
+}
+#endif
+
+#ifdef Scripts_GetIsQuestGiver
+int Script_GetIsQuestGiver(ScriptState*);
+int Script_SetIsQuestGiver(ScriptState*);
+int Script_DisableAutoQuestGiver(ScriptState*);
+int Script_IsAutoQuestGiverDisabled(ScriptState*);
+
+void RegisterScripts() {
+    RegisterFunction(GetRegistry(), "GetIsQuestGiver", Script_GetIsQuestGiver);
+    RegisterFunction(GetRegistry(), "SetIsQuestGiver", Script_SetIsQuestGiver);
+    RegisterFunction(GetRegistry(), "DisableAutoQuestGiver", Script_DisableAutoQuestGiver);
+    RegisterFunction(GetRegistry(), "IsAutoQuestGiverDisabled", Script_IsAutoQuestGiverDisabled);
+    RegisterConstant("MOOD_Negative", 0);
+    RegisterConstant("MOOD_Positive", 1);
+    RegisterConstant("MOOD_CustomMood1", 2);
+    RegisterConstant("MOOD_CustomMood2", 3);
+    RegisterConstant("MOOD_CustomMood3", 4);
+    RegisterConstant("MOOD_CustomMood4", 5);
+    RegisterConstant("MOOD_CustomMood5", 6);
+    RegisterConstant("REACTION_Negative", 0);
+    RegisterConstant("REACTION_Positive", 1);
+    RegisterConstant("REACTION_Shrug", 2);
+    RegisterConstant("REACTION_CustomReaction1", 3);
+    RegisterConstant("REACTION_CustomReaction2", 4);
+    RegisterConstant("REACTION_CustomReaction3", 5);
+    RegisterConstant("REACTION_CustomReaction4", 6);
+    RegisterConstant("REACTION_CustomReaction5", 7);
+}
+#endif
+
+#ifdef Scripts_BranchListenerThenTest
+int Script_BranchListenerThenTest(ScriptState*);
+
+void RegisterScripts() {
+    RegisterFunction(GetRegistry(), "BranchListenerThenTest", Script_BranchListenerThenTest);
+}
+#endif
+
+#ifdef Scripts_PaintThinnerCounterReset
+int Script_PaintThinnerCounterReset(ScriptState*);
+int Script_PaintThinnerCounter_GetPaintedPercentage(ScriptState*);
+int Script_PaintThinnerCounter_GetThinnedPercentage(ScriptState*);
+int Script_PaintThinnerCounter_GetStatus(ScriptState*);
+
+void RegisterScripts() {
+    RegisterConstant("PTCS_Neutral", 0);
+    RegisterConstant("PTCS_Paint", 1);
+    RegisterConstant("PTCS_Thinner", 2);
+    RegisterFunction(GetRegistry(), "PaintThinnerCounterReset", Script_PaintThinnerCounterReset);
+    RegisterFunction(GetRegistry(), "PaintThinnerCounter_GetPaintedPercentage", Script_PaintThinnerCounter_GetPaintedPercentage);
+    RegisterFunction(GetRegistry(), "PaintThinnerCounter_GetThinnedPercentage", Script_PaintThinnerCounter_GetThinnedPercentage);
+    RegisterFunction(GetRegistry(), "PaintThinnerCounter_GetStatus", Script_PaintThinnerCounter_GetStatus);
+}
+#endif
+
+#ifdef Scripts_PlayerPickup_SetPendingActivation
+int Script_PlayerPickup_SetPendingActivation(ScriptState*);
+
+void RegisterScripts() {
+    RegisterFunction(GetRegistry(), "PlayerPickup_SetPendingActivation", Script_PlayerPickup_SetPendingActivation);
 }
 #endif
 }

@@ -215,7 +215,7 @@ def module(split):
                 aliases+=['-DRANGE_'+key,'-i',str(Path(source).parent)]
             if key in ('EntityTransform','EntityRotation'):
                 aliases+=['-inline','on']
-            if source.endswith('/PropertyAccess.cpp') or key in ('TestListener','PlayerAbilityLookup','PlayerEnableGroups','PropertyValue','PropertyReferences','PropertyInfo','PropertyCounts','ApplyDefaults'):
+            if source.endswith('/PropertyAccess.cpp') or key in ('Scripts_AnimEvent_Type','TestListener','PlayerAbilityLookup','PlayerEnableGroups','PropertyValue','PropertyReferences','PropertyInfo','PropertyCounts','ApplyDefaults'):
                 aliases+=['-use_lmw_stmw','on']
             if key=='StartTimer':
                 aliases+=['-opt','noprop']

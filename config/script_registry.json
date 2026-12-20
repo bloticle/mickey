@@ -708,5 +708,192 @@
     "Script_GetMaxRange": "fn_1_3DB9F0",
     "Script_GetMinAngle": "fn_1_3DBB58",
     "Script_GetMaxAngle": "fn_1_3DBCC0"
+  },
+  "Scripts_SetCannonFleeEnabled": {
+    "scriptNames": "lbl_1_rodata_780",
+    "RegisterScripts": "fn_1_42BE0",
+    "Script_SetCannonFleeEnabled": "fn_1_429B4"
+  },
+  "Scripts_RaiseDeathEvent": {
+    "scriptNames": "lbl_1_rodata_780",
+    "RegisterScripts": "fn_1_77D10",
+    "PushInteger": "fn_1_2782C8",
+    "SetGlobal": "fn_1_2781F8",
+    "Script_RaiseDeathEvent": "fn_1_77B94"
+  },
+  "Scripts_GuardianController_SetTarget": {
+    "scriptNames": "lbl_1_rodata_780",
+    "RegisterScripts": "fn_1_7EF60",
+    "Script_GuardianController_SetTarget": "fn_1_7ED58"
+  },
+  "Scripts_GetTargetPosition": {
+    "scriptNames": "lbl_1_rodata_115AC",
+    "RegisterScripts": "fn_1_1CF678",
+    "Script_GetTargetPosition": "fn_1_1CF510"
+  },
+  "Scripts_MotionStateEvent_Instigator": {
+    "scriptNames": "lbl_1_rodata_115AC",
+    "RegisterScripts": "fn_1_1F4E34",
+    "PushInteger": "fn_1_2782C8",
+    "SetGlobal": "fn_1_2781F8",
+    "Script_MotionStateEvent_Instigator": "fn_1_1F4C1C",
+    "Script_MotionStateEvent_State": "fn_1_1F4D2C"
+  },
+  "Scripts_Rumble": {
+    "scriptNames": "lbl_1_rodata_115AC",
+    "RegisterScripts": "fn_1_218C88",
+    "Script_Rumble": "fn_1_218B18"
+  },
+  "Scripts_ResetSaveGameSlot": {
+    "scriptNames": "lbl_1_rodata_115AC",
+    "RegisterScripts": "fn_1_260718",
+    "Script_ResetSaveGameSlot": "fn_1_260620"
+  },
+  "Scripts_StimulusEvent_Instigator": {
+    "scriptNames": "lbl_1_rodata_115AC",
+    "RegisterScripts": "fn_1_28A364",
+    "PushInteger": "fn_1_2782C8",
+    "SetGlobal": "fn_1_2781F8",
+    "Script_StimulusEvent_Instigator": "fn_1_288C30",
+    "Script_StimulusEvent_Source": "fn_1_288D38",
+    "Script_StimulusEvent_EffectiveAmount": "fn_1_288E40",
+    "Script_StimulusEvent_DirectHit": "fn_1_2890A8",
+    "Script_StimulusEvent_Direction": "fn_1_288FA8",
+    "Script_StimulusEvent_HasStimulusType": "fn_1_2891A8",
+    "Script_StimulusEvent_SourceStimulusAlias": "fn_1_289300",
+    "Script_StimulusEvent_Center": "fn_1_289400",
+    "Script_StimulusSphere": "fn_1_289500",
+    "Script_StimulusSphereWithAlias": "fn_1_2896DC",
+    "Script_StimulusEntity": "fn_1_2898D4",
+    "Script_StimulusEntityWithAlias": "fn_1_289ACC",
+    "Script_StimulusEntityWithAliasCalculateDirectionInRadius": "fn_1_289CE0",
+    "Script_StimulusEntityWithAliasInEntityDirectionInRadius": "fn_1_289FF0"
+  },
+  "Scripts_Kill": {
+    "scriptNames": "lbl_1_rodata_115AC",
+    "RegisterScripts": "fn_1_2992A4",
+    "Script_Kill": "fn_1_299180"
+  },
+  "Scripts_AI_ClearTarget": {
+    "scriptNames": "lbl_1_rodata_1A814",
+    "RegisterScripts": "fn_1_2D9254",
+    "Script_AI_ClearTarget": "fn_1_2D469C",
+    "Script_AI_SetPermanentTarget": "fn_1_2D47F0",
+    "Script_AI_SetSeeThroughDynamic": "fn_1_2D49A0",
+    "Script_QueueBrainEvent": "fn_1_2D4B18",
+    "Script_ForceKamikaze": "fn_1_2D4D68",
+    "Script_GoToPoint": "fn_1_2D4F20",
+    "Script_GoToEntity": "fn_1_2D5158",
+    "Script_FacePoint": "fn_1_2D53A4",
+    "Script_SendReachedPositionEvent": "fn_1_2D555C",
+    "Script_IsInCutscene": "fn_1_2D56D4",
+    "PushInteger": "fn_1_2782C8",
+    "SetGlobal": "fn_1_2781F8",
+    "Script_Bark_CharacterFound": "fn_1_2D5838",
+    "Script_Bark_CharacterHit": "fn_1_2D5964",
+    "Script_BrainEvent_Instigator": "fn_1_2D5A90",
+    "Script_BrainEvent_Message": "fn_1_2D5BA0",
+    "Script_BrainEvent_Vector": "fn_1_2D5CA8",
+    "Script_BrainEvent_Entity": "fn_1_2D5DB0",
+    "Script_TargetSetEvent_NewTarget": "fn_1_2D5EB8",
+    "Script_TargetSetEvent_OldTarget": "fn_1_2D5FC0",
+    "Script_AIBehaviorExitEvent_BehaviorName": "fn_1_2D60C8",
+    "Script_AIBB_GetTarget": "fn_1_2D61D0",
+    "Script_AIBB_SetTarget": "fn_1_2D635C",
+    "Script_AIBB_GetReevaluateRequired": "fn_1_2D64D8",
+    "Script_AIBB_SetReevaluateRequired": "fn_1_2D6660",
+    "Script_AIBB_GetRecentlyAttacked": "fn_1_2D67D8",
+    "Script_AIBB_SetRecentlyAttacked": "fn_1_2D6960",
+    "Script_AIBB_GetTargetHint": "fn_1_2D6AD8",
+    "Script_AIBB_SetTargetHint": "fn_1_2D6C64",
+    "Script_AIBB_GetRepellent": "fn_1_2D6DE0",
+    "Script_AIBB_SetRepellent": "fn_1_2D6F6C",
+    "Script_AIBB_GetAttraction": "fn_1_2D70E8",
+    "Script_AIBB_SetAttraction": "fn_1_2D7274",
+    "Script_AIBB_GetStun": "fn_1_2D73F0",
+    "Script_AIBB_SetStun": "fn_1_2D757C",
+    "Script_AIBB_GetCanSeePlayer": "fn_1_2D76F8",
+    "Script_AIBB_SetCanSeePlayer": "fn_1_2D7880",
+    "Script_AIBB_GetMostValuedTarget": "fn_1_2D79F8",
+    "Script_AIBB_SetMostValuedTarget": "fn_1_2D7B84",
+    "Script_AIBB_GetCanReachMostValuedTarget": "fn_1_2D7D00",
+    "Script_AIBB_SetCanReachMostValuedTarget": "fn_1_2D7E88",
+    "Script_AIBB_GetLastAttackedTime": "fn_1_2D8000",
+    "Script_AIBB_SetLastAttackedTime": "fn_1_2D8188",
+    "Script_AIBB_GetKamikazeChaseStarted": "fn_1_2D8300",
+    "Script_AIBB_SetKamikazeChaseStarted": "fn_1_2D8488",
+    "Script_AIBB_GetHasChaseStarted": "fn_1_2D8600",
+    "Script_AIBB_SetHasChaseStarted": "fn_1_2D8788",
+    "Script_AIBB_GetHasScaredPlayer": "fn_1_2D8900",
+    "Script_AIBB_SetHasScaredPlayer": "fn_1_2D8A88",
+    "Script_AI_GetBehaviorAttribute_Float": "fn_1_2D8C00",
+    "Script_AI_GetBehaviorAttribute_String": "fn_1_2D8E1C",
+    "Script_AI_GetBehaviorAttribute_Int": "fn_1_2D9038"
+  },
+  "Scripts_AIHintEnable": {
+    "scriptNames": "lbl_1_rodata_1A814",
+    "RegisterScripts": "fn_1_2E2200",
+    "InitAIHints": "fn_1_2E1D50",
+    "Script_AIHintEnable": "fn_1_2E16A0",
+    "Script_AIHintGetClosest": "fn_1_2E196C",
+    "Script_AIHintIsType": "fn_1_2E17E8",
+    "Script_AIHintGetEntityOfInterest": "fn_1_2E1A9C",
+    "Script_AIHintUsed": "fn_1_2E1BFC"
+  },
+  "Scripts_AnimEvent_Type": {
+    "scriptNames": "lbl_1_rodata_1A814",
+    "RegisterScripts": "fn_1_2F39A8",
+    "Script_AnimEvent_Type": "fn_1_2EA3E0",
+    "Script_AnimEvent": "fn_1_2E99C4",
+    "Script_AnimVarFloat": "fn_1_2E9B3C",
+    "Script_AnimVarInt": "fn_1_2E9CC4",
+    "Script_AnimVarIntGet": "fn_1_2E9E4C",
+    "Script_AnimGetEventString": "fn_1_2E9FD0",
+    "Script_SetNPCMood": "fn_1_2EA0E8",
+    "Script_SetNPCState": "fn_1_2EA264",
+    "InitMap": "fn_8014652C",
+    "ReleaseMap": "fn_1_22A4D0",
+    "ReleaseArray": "fn_1_22A3EC",
+    "BuildAttributes": "fn_1_2EB980",
+    "BuildVariables": "fn_1_2EBA10",
+    "BuildEvents": "fn_1_2EBF00"
+  },
+  "Scripts_FindNearestAttraction": {
+    "scriptNames": "lbl_1_rodata_1A814",
+    "RegisterScripts": "fn_1_2FD280",
+    "Script_FindNearestAttraction": "fn_1_2FCED0",
+    "Script_FindNearestRepelGoal": "fn_1_2FD09C",
+    "PushInteger": "fn_1_2782C8",
+    "SetGlobal": "fn_1_2781F8"
+  },
+  "Scripts_GetIsQuestGiver": {
+    "scriptNames": "lbl_1_rodata_1A814",
+    "RegisterScripts": "fn_1_315204",
+    "Script_GetIsQuestGiver": "fn_1_314C80",
+    "Script_SetIsQuestGiver": "fn_1_314DE8",
+    "Script_DisableAutoQuestGiver": "fn_1_314F44",
+    "Script_IsAutoQuestGiverDisabled": "fn_1_3150A0",
+    "PushInteger": "fn_1_2782C8",
+    "SetGlobal": "fn_1_2781F8"
+  },
+  "Scripts_BranchListenerThenTest": {
+    "scriptNames": "lbl_1_rodata_21628",
+    "RegisterScripts": "fn_1_35B0A8",
+    "Script_BranchListenerThenTest": "fn_1_35AEAC"
+  },
+  "Scripts_PaintThinnerCounterReset": {
+    "scriptNames": "lbl_1_rodata_21628",
+    "RegisterScripts": "fn_1_3658B4",
+    "PushInteger": "fn_1_2782C8",
+    "SetGlobal": "fn_1_2781F8",
+    "Script_PaintThinnerCounterReset": "fn_1_365340",
+    "Script_PaintThinnerCounter_GetPaintedPercentage": "fn_1_36548C",
+    "Script_PaintThinnerCounter_GetThinnedPercentage": "fn_1_3655F4",
+    "Script_PaintThinnerCounter_GetStatus": "fn_1_36575C"
+  },
+  "Scripts_PlayerPickup_SetPendingActivation": {
+    "scriptNames": "lbl_1_rodata_21628",
+    "RegisterScripts": "fn_1_38A3E8",
+    "Script_PlayerPickup_SetPendingActivation": "fn_1_38A2C0"
   }
 }

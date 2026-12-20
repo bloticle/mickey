@@ -30,6 +30,12 @@ The [dispatch table evidence](ComponentLookup.md) connects name getters to type 
 
 The [script registry](../Code/Engine/Scripting/ScriptRegistry.cpp) lists script names beside their callbacks. Follow a name such as `"ShowHud"` into [Hud.cpp](../Code/Game/SceneApp/Hud.cpp) to see its argument checks and UI calls. The [pooling step](Research.md#shared-wii-strings) preserves the original string addresses.
 
+## Animation and Lua constants
+
+[AnimationNames.cpp](../Code/Engine/Animation/AnimationNames.cpp) gives the animation IDs in retail order. Attributes, variables and events each start at zero. The tables contain 3 attributes, 73 variables and 543 events. For example, `VAR_In_Conversation` is variable 72 and `EVENT_PaintThinner` is event 542.
+
+The [script registry](../Code/Engine/Scripting/ScriptRegistry.cpp) also publishes integer constants for AI, motion states, stimulus types, moods and other systems. Its 129 assignments define 128 names. The motion state routine repeats one assignment in the Wii binary, so the source preserves both calls.
+
 ## Property defaults
 
 The [float property index](FloatProperties.md) traces 107 factory registrations. For example, the default for `DynamicRewardLifetime` is 20 and the default for `DynamicRewardPendingTime` is 1.3. The property name, descriptor table, constructor and default all come from the same retail module. These numbers describe initial state before any overrides.
@@ -116,7 +122,7 @@ The [projectile event routine](../Code/Engine/Components/ProjectileEvent.cpp) cr
 
 ## Wii script commands
 
-The [command index](ScriptCommands.md) lists 480 names from the recovered registration routines. Each row gives the callback and registration call offsets in the game REL. Linked callbacks have recovered source.
+The [command index](ScriptCommands.md) lists all 602 direct registrations in the Wii REL. Each row gives the callback and registration call offsets in the game REL. Linked callbacks have recovered source.
 
 ### How the engine reads a script argument
 

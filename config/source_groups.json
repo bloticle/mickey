@@ -841,5 +841,10 @@
     "Script_SetNIFLoaded",
     "Script_LoadNIFImpl",
     "Script_UnloadNIFImpl"
+  ],
+  "Code/Engine/Animation/AnimationNames.cpp": [
+    "BuildAttributes",
+    "BuildVariables",
+    "BuildEvents"
   ]
 }
