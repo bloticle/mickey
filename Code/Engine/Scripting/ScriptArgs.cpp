@@ -7,7 +7,6 @@ extern const char scriptStrings[];
 struct EntityDirectory;
 extern EntityDirectory* directory;
 void LookupSymbol(ScriptArgs*, const char*);
-void RetainName(Name*);
 Handle FindNamedHandle(EntityDirectory*, const Name&);
 void AssignText(void*, const char*);
 

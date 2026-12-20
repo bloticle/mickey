@@ -13,6 +13,13 @@ All offsets below refer to the USA Wii release, SEME4Q revision 0, REL 1 `.text`
 
 Both functions compare the read iterator with the table's end position. The owner must match the table, the bucket index must equal its 16-bit bucket count, and the current node must be null. A successful read takes the value from offset 4 in the node. The [hash table implementation](../Code/Engine/Containers/HashTable.cpp) shows how the read follows a bucket chain.
 
+## Interned names
+
+[Name.h](../Code/Engine/Name.h) shares the one-pointer name type across gameplay, scripting and the component registry.
+[Name.cpp](../Code/Engine/Name.cpp) skips the empty sentinel and strings below the active arena.
+Managed strings have an eight-byte header immediately before the text. The first word counts references and the upper half of the second word caches the hash bucket.
+The engine disables interrupts around each count update and restores the previous interrupt state. When a release leaves one reference, it calls the table routine at `8046FF50`.
+
 ## Component identity
 
 The [name getter index](ComponentNames.md) connects registration code to methods through their shared storage. For example, Mickey's player controller stores its name at .bss+0xA2C and copies it at .text+0x8842C. The motion controller uses .bss+0xB60 and .text+0x9625C.

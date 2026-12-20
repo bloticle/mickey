@@ -1,3 +1,5 @@
+#include "Name.h"
+
 // Partial source. Unmatched methods are isolated at the end of this file.
 #if !(defined(DRAFT_BrushStreamUpdate))
 // Recovered brush methods. Range selectors preserve the original REL link order.
@@ -344,13 +346,12 @@ void Brush_Stop(BrushStopView* brush) {
 
 #ifdef RANGE_BrushStreams
 // Recovered stream lifetime callbacks. Names are provisional.
-struct StreamName { const char* text; };
 struct Handle { unsigned int value; };
 struct StreamList { Handle* head; Handle* tail; };
 struct StreamIterator { StreamList *list; Handle *current; };
 struct StreamOwner {
     unsigned char unknown00[0xDC];
-    StreamName names[2];
+    Name names[2];
     unsigned char unknownE4[0x170 - 0xE4];
     StreamList streams[2];
 };
@@ -361,9 +362,7 @@ struct StreamEntity : EntityBase, Component {};
 
 extern "C" {
 extern HandleManager* streamHandleManager;
-void RetainName(StreamName*);
-void ReleaseName(StreamName*);
-void SetupStreamList(StreamOwner*, StreamName*, StreamList*);
+void SetupStreamList(StreamOwner*, Name*, StreamList*);
 Component* ResolveStreamHandle(HandleManager*, Handle*);
 void AdvanceStreamIterator(StreamIterator*);
 void ReleaseStreamEntity(void*);
@@ -371,11 +370,11 @@ void Brush_ReleaseStreamList(StreamOwner*, StreamList*);
 
 void Brush_SetupStreams(StreamOwner* owner) {
     RetainName(&owner->names[0]);
-    StreamName first = owner->names[0];
+    Name first = owner->names[0];
     SetupStreamList(owner, &first, &owner->streams[0]);
     ReleaseName(&first);
     RetainName(&owner->names[1]);
-    StreamName second = owner->names[1];
+    Name second = owner->names[1];
     SetupStreamList(owner, &second, &owner->streams[1]);
     ReleaseName(&second);
 }
@@ -409,7 +408,6 @@ void Brush_EmptyHook(StreamOwner*) {}
 // SEME4Q REL 1 0xAA8CC..0xAA9E8. List and handle layouts are partial.
 #pragma use_lmw_stmw on
 struct Brush;
-struct StreamName { const char* text; };
 struct EntityBase { char unknown[8]; };
 struct Interface { unsigned int tag; };
 struct Entity : EntityBase, Interface {};
@@ -454,7 +452,7 @@ inline Handle GetHandle(EntityManager* manager, Interface* stream) {
     return MakeHandle(manager, stream);
 }
 
-void Brush_SetupStreamList(Brush* brush, const StreamName* name, StreamList* list) {
+void Brush_SetupStreamList(Brush* brush, const Name* name, StreamList* list) {
     void* source = FindStreamTemplate(streamHandleManager, name->text);
     for (int i = 0; i < 8; ++i) {
         Interface* stream = CloneStream(brush, source, streamDefaults, 0,
@@ -509,7 +507,6 @@ struct Interface { unsigned tag; };
 struct ComponentBase { char unknown[8]; };
 struct Component : ComponentBase, Interface { char pad0C[0x58-0xC]; unsigned char flag58; };
 struct Handle { unsigned int value; };
-struct Name { const char* text; Name(const Name&); Name(const char* p): text(p) {} };
 struct Manager { char pad[0x68]; Handle player; };
 struct Brush { char pad[0x134]; Handle paint, thinner; };
 struct EntityBase {
@@ -548,7 +545,7 @@ struct EntityBase {
     virtual void slot1FC(); virtual void slot200(); virtual void slot204(); virtual void slot208();
     virtual void slot20C(); virtual void slot210(); virtual void slot214(); virtual void slot218();
     virtual void slot21C(); virtual void slot220(); virtual void slot224();
-    virtual Name GetName();
+    virtual ReturnedName GetName();
     char pad04[4];
 };
 struct Entity : EntityBase, Interface {
@@ -569,9 +566,7 @@ unsigned char LookupIndex(void*, unsigned char);
 void ReleaseProjectile(Component*);
 Interface* ResolveStreamHandle(Manager*, Handle*);
 void* GetPlayerController(Interface*);
-const char* Intern(const char*);
 Brush* FindBrush(void*, Name*);
-void ReleaseName(Name*);
 void GetPosition(Interface*, Vector4*);
 void SetPosition(Interface*, Vector4*);
 void* CastStream(Interface*);
@@ -602,11 +597,11 @@ void ReleaseStreamEntity(Entity* entity) {
         Interface* effect;
         Brush* brush = 0;
         if (controller) {
-            Name name(Intern(namePool + 0x78e0));
+            Name name = {Intern(namePool + 0x78e0)};
             brush = FindBrush(controller, &name);
             ReleaseName(&name);
         }
-        Name name = entity->GetName();
+        ReturnedName name = entity->GetName();
         Handle* h = name.text[0] == 'p' ? &brush->paint : &brush->thinner;
         manager = streamHandleManager;
         effect = !h->value ? 0 : ResolveStreamHandle(manager, h);
@@ -629,8 +624,6 @@ void ReleaseStreamEntity(Entity* entity) {
 extern "C" {
 int OSDisableInterrupts();
 void OSRestoreInterrupts(int);
-void RetainName(Name*);
-void ReleaseName(Name*);
 Interface* LookupPart(Interface*,Name*);
 void GetOwnerFacing(Interface*,Basis*);
 void* GetSkeleton(Interface*);
@@ -739,7 +732,6 @@ struct Entity : EntityBase, Interface {};
 struct Stream;
 struct Manager;
 struct Handle { unsigned int id; };
-struct Name { const char* text; };
 struct FloatSetting { char pad[0x1c]; float value; };
 struct IntSetting { char pad[0x18]; int value; };
 struct Owner { char pad[0x1c]; Entity *entity; };
@@ -807,11 +799,8 @@ extern const char namePool[];
 void UpdateStreamState(void*, unsigned, int);
 int Brush_GetBrushStreamIndex(Brush*);
 Interface* ResolveStreamHandle(Manager*, Handle*);
-void RetainName(Name*);
-void ReleaseName(Name*);
 void* LookupPart(Interface*, Name*);
 void* AsBrushPart(void*);
-const char* Intern(const char*);
 Entity* LookupNamedEntity(void*, Name*);
 void AssignHandle(Handle*, Manager*, Interface*);
 void* AsStreamProperty(Interface*);

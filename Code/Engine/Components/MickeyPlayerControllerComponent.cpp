@@ -1,7 +1,5 @@
 #include "Scripting/ScriptArgs.h"
 
-// A nontrivial name returned by value uses a caller-owned result slot.
-struct ReturnedName : Name { ReturnedName(const ReturnedName&); };
 // Unknown virtual slots retain their Wii byte offsets.
 struct Ability {
     virtual void Slot8() = 0;

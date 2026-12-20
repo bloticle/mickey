@@ -245,9 +245,8 @@
     "ConstructPhysicsJigsawComponent": "fn_1_371A7C"
   },
   "BrushFacing": {
-    "$engine": "ReleaseName",
+    "$engine": "ReleaseName RetainName",
     "Brush_GetFacing": "fn_1_A7F70",
-    "RetainName": "fn_1_1128",
     "LookupPart": "fn_1_2987E8",
     "GetOwnerFacing": "fn_1_2970D0",
     "GetSkeleton": "fn_1_CD0",
@@ -256,8 +255,7 @@
     "GetRoot": "fn_1_296A48"
   },
   "BrushOrigin": {
-    "$engine": "ReleaseName",
-    "RetainName": "fn_1_1128",
+    "$engine": "ReleaseName RetainName",
     "LookupPart": "fn_1_2987E8",
     "GetSkeleton": "fn_1_CD0",
     "GetJointTransform": "fn_1_2F2FCC",
@@ -337,10 +335,9 @@
     "NotifyOwner": "fn_1_298E74"
   },
   "GuardianHintPriority": {
-    "$engine": "world MakeHandle ReleaseName",
+    "$engine": "world MakeHandle ReleaseName RetainName",
     "BeginHints": "fn_1_7F9B4",
     "NextHint": "fn_1_125738",
-    "Retain": "fn_1_1128",
     "IsValidHint": "fn_1_85DC0",
     "Distance": "fn_1_296B6C",
     "GetHighestPriorityHint": "fn_1_85934",
@@ -467,14 +464,13 @@
     "GetConstFilter": "fn_1_242E84"
   },
   "HealthNotification": {
-    "$engine": "Resolve Intern",
+    "$engine": "Resolve Intern ReleaseName",
     "AccumulateDamage": "fn_1_324C28",
     "NotifyPlayerHealth": "fn_1_324DF4",
     "ReadHealthRecord": "fn_1_324EF8",
     "CheckHealth": "fn_1_324B78",
     "GetController": "fn_1_B858",
     "GetMotionState": "fn_1_306758",
-    "Release": "fn_1_ABC",
     "InitUpdate": "fn_1_20D8A8",
     "SetOperation": "fn_1_20D964",
     "SetPlayer": "fn_1_20D9C8",
@@ -1018,9 +1014,8 @@
     "PushPointer": "fn_1_27836C"
   },
   "ScriptConversions": {
-    "$engine": "Intern ReleaseName CompareNames PopBool PopFloat PopInt PopName PushHandle lua_isnumber lua_isstring lua_pushlightuserdata lua_pushnil lua_settop lua_toboolean lua_tolstring lua_tonumber lua_topointer lua_type",
+    "$engine": "Intern ReleaseName CompareNames PopBool PopFloat PopInt PopName PushHandle lua_isnumber lua_isstring lua_pushlightuserdata lua_pushnil lua_settop lua_toboolean lua_tolstring lua_tonumber lua_topointer lua_type RetainName",
     "LookupSymbol": "fn_1_2781E8",
-    "RetainName": "fn_1_1128",
     "numericZero": "lbl_1_rodata_10C28",
     "scriptStrings": "lbl_1_rodata_115AC",
     "AssignText": "fn_804B4828",
@@ -1078,5 +1073,18 @@
     "GetPickup": "fn_1_6A048",
     "GetEntity": "fn_1_242D78",
     "IsValid": "fn_1_13D64"
+  },
+  "NameRelease": {
+    "$engine": "emptyName ReleaseName",
+    "arenas": "lbl_80768CF0",
+    "arenaMode": "lbl_80768D2D",
+    "names": "lbl_80719588",
+    "HashName": "fn_8046F980",
+    "RemoveName": "fn_8046FF50"
+  },
+  "NameRetain": {
+    "$engine": "emptyName RetainName",
+    "arenas": "lbl_80768CF0",
+    "arenaMode": "lbl_80768D2D"
   }
 }

@@ -38,6 +38,8 @@ ComponentPath* RootPath(ComponentPath* out, const void*) {
 }
 }
 #else
+#include "Name.h"
+
 struct EntityComponents {
     char unknown00[0x18];
     char** components;
@@ -45,12 +47,10 @@ struct EntityComponents {
     char lookup[0x1C];
     unsigned char* indices;
 };
-struct Name { const char* text; };
 
 extern "C" {
 void* GetLookup(void*);
 unsigned char FindTypeIndex(void*, unsigned char);
-void Retain(const Name&);
 ComponentPath* RootPath(ComponentPath*, const void*);
 
 #ifdef COMPONENT_LOOKUP
@@ -72,7 +72,7 @@ void* LookupComponent(EntityComponents* entity) {
 #ifdef COMPONENT_NAME
 extern Name registeredName;
 void CopyName(Name* out) {
-    Retain(registeredName);
+    RetainName(&registeredName);
     out->text = registeredName.text;
 }
 #endif

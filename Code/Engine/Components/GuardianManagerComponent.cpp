@@ -12,7 +12,6 @@ void BeginHints(Iterator*);
 Hint* NextHint(Iterator*);
 int IsValidHint(GuardianManager*,Entity*);
 float Distance(Entity*,Entity*);
-void Retain(const Name&);
 }
 inline EntityHandle ToHandle(World* manager, Entity* target) {
     if (!target) return EntityHandle();
@@ -25,8 +24,8 @@ extern "C" EntityHandle GetHighestPriorityHint(GuardianManager* self) {
     BeginHints(&it);
     Hint* hint = NextHint(&it);
     Entity* owner = self->owner;
-    const Name& source = hintProperties[4]->name;
-    Retain(source);
+    Name& source = hintProperties[4]->name;
+    RetainName(&source);
     Name property = source;
     while (hint) {
         Entity* target = hint->owner;

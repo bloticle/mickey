@@ -1,7 +1,8 @@
 #ifdef CLEAR_PROPERTIES
+#include "Name.h"
+
 // The registry holds an array of descriptor pointers and two interned names.
 // Their relative positions vary between component registrations.
-struct Name { const char* text; };
 struct Descriptor {
     virtual void Destroy(int mode);
     Name fields[4];
@@ -10,14 +11,12 @@ struct Descriptor {
 extern "C" {
 extern char registry[];
 Name* Assign(Name*, const char*);
-const char* Intern(const char*);
-void Release(Name*);
 
 inline void ClearName(Name& name) {
     if (name.text) {
         Name old = name;
         name.text = Intern(0);
-        Release(&old);
+        ReleaseName(&old);
     }
 }
 

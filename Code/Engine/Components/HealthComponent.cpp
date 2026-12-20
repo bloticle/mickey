@@ -1,3 +1,5 @@
+#include "Name.h"
+
 // Health state and player lookup. The gameplay meaning of the state byte
 // is still uncertain. It can override the usual health and property checks.
 #include "HealthComponent.h"
@@ -121,7 +123,6 @@ struct EntityBase { char unknown[8]; };
 struct Owner : EntityBase, EntityInterface {};
 struct HealthOwner { char unknown00[0x1C]; Owner* owner; };
 struct Controller;
-struct Name { const char* text; };
 // The message constructor at 0x20D8A8 constructs four 16-byte fields.
 struct UpdateField { unsigned unknown[4]; };
 struct PlayerUpdate { UpdateField fields[4]; };
@@ -165,8 +166,6 @@ int AccumulateDamage(HealthOwner* self, const DamageSource* source, int& total) 
 
 #endif
 
-const char* Intern(const char*);
-void Release(Name*);
 void InitUpdate(PlayerUpdate*);
 void SetOperation(PlayerUpdate*, const Name&);
 void SetPlayer(PlayerUpdate*, const Name&);
@@ -187,13 +186,13 @@ void NotifyPlayerHealth(HealthOwner* self, int value) {
     InitUpdate(&message);
     Name operation = {Intern(healthStrings + 0x6673)}; // UPDATE
     SetOperation(&message, operation);
-    Release(&operation);
+    ReleaseName(&operation);
     Name recipient = {Intern(healthStrings + 0x667A)}; // Player01
     SetPlayer(&message, recipient);
-    Release(&recipient);
+    ReleaseName(&recipient);
     Name attribute = {Intern(healthStrings + 0x66D1)}; // Health
     SetAttribute(&message, attribute);
-    Release(&attribute);
+    ReleaseName(&attribute);
     SetValue(&message, value);
     SendUpdate(&message);
     DestroyUpdate(&message, -1);

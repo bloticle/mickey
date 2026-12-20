@@ -1,4 +1,5 @@
 #pragma once
+#include "Name.h"
 
 // Partial Wii layouts. The transform follows the NiTransform field order.
 // Only members used by the brush attachment queries are represented.
@@ -9,7 +10,6 @@ struct Transform { float rotation[9], translation[3], scale; };
 struct Base { char unknown[8]; };
 struct Interface { unsigned tag; };
 struct Entity : Base, Interface {};
-struct Name { const char* text; };
 struct Brush { char pad00[0x10]; Entity* owner; char pad14[0xD0]; Name brush, nozzle; };
 struct Node {
     virtual void slot08(); virtual void DeleteThis();
