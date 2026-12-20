@@ -6,6 +6,9 @@
 #define HASH_READ
 #define HASH_REPLACE
 #define HASH_CLEAR
+#define HASH_SIZE
+#define HASH_ADVANCE
+#define HASH_REBUILD
 #include "../Code/Engine/Containers/HashTable.cpp"
 
 static int keys, values, released;
@@ -23,6 +26,21 @@ Node** Allocate(const Allocator&, unsigned bytes, const Tag&) {
 }
 void FreeBuckets(const Allocator&, Node** data) { std::free(data); }
 void Free(void* data) { ++released; std::free(data); }
+// Host substitutes for two independently linked calls in Rebuild.
+void Begin(Iterator* out, Table* self) {
+    End(out, self);
+    for (unsigned i = 0; i < self->buckets.count; ++i) {
+        if (self->buckets.data[i]) {
+            out->bucket = i;
+            out->current = self->buckets.data[i];
+            return;
+        }
+    }
+}
+void Insert(NodeList* nodes, unsigned index, Node* const& node) {
+    assert(index == nodes->count && index < nodes->capacity);
+    nodes->data[nodes->count++] = node;
+}
 void DestroyKey(Word*, int mode) { assert(mode == -1); ++keys; }
 void DestroyValue(Word*, int mode) { assert(mode == -1); ++values; }
 }
@@ -57,6 +75,21 @@ int main() {
     assert(pos.current == replacement && pos.current->value == 77);
     Find(&it, &table, 9);
     assert(!it.current && !it.previous && it.bucket == table.buckets.count);
+    Rebuild(&table, 2);
+    assert(table.buckets.count == 5 && table.size == 2);
+    assert(table.buckets.data[1] == replacement && table.buckets.data[3] == second);
+    assert(table.available == first && !replacement->next && !second->next);
+    Begin(&it, &table);
+    assert(it.bucket == 1 && it.current == replacement);
+    Advance(&it);
+    assert(it.bucket == 3 && it.current == second && !it.previous);
+    Advance(&it);
+    assert(it.bucket == 5 && !it.current && !it.previous);
+
+    Rebuild(&table, 1);
+    assert(table.buckets.count == 2 && table.buckets.capacity == 2);
+    assert(table.buckets.data[1] == second && second->next == replacement);
+    assert(!replacement->next && replacement->value == 77);
     Clear(&table);
     assert(keys == 3 && values == 2 && released == 1);
     assert(!table.size && !table.pool && !table.available);

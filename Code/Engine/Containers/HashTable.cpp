@@ -226,4 +226,107 @@ void Clear(Table* self) {
     self->size = 0;
 }
 #endif
+#ifdef HASH_SIZE
+int Size(Table* self) {
+    return self->size;
+}
+#endif
+
+#ifdef HASH_ADVANCE
+void Advance(Iterator* it) {
+    it->previous = it->current;
+    it->current = it->current->next;
+    while (!it->current) {
+        it->previous = 0;
+        if (++it->bucket >= it->owner->buckets.count)
+            return;
+        it->current = it->owner->buckets.data[Index(it->bucket)];
+    }
+}
+#endif
+
+
+#ifdef HASH_REBUILD
+struct NodeList : Buckets {
+    static int Growth(Index capacity, Index requested) {
+        if (capacity > 0x7FFF)
+            return 0xFFFF - capacity;
+        return requested > Index(capacity * 2) ? requested - capacity : capacity;
+    }
+
+    void Reserve(int requested) {
+        Index current = capacity;
+        if (requested > current) {
+            int extra = Growth(current, requested);
+            if (extra > 0) {
+                Index next = capacity + Index(extra);
+                if (data)
+                    data = Resize(Allocator(), data, count, next, Tag());
+                else
+                    data = Allocate(Allocator(), next * sizeof(Node*), Tag());
+                capacity = next;
+            }
+        }
+    }
+
+    void ReleaseStorage() {
+        FreeBuckets(Allocator(), data);
+    }
+
+    void Clear() {
+        if (data) {
+            count = 0;
+            ReleaseStorage();
+            data = 0;
+        }
+        capacity = 0;
+    }
+};
+
+int Size(Table*);
+void Begin(Iterator*, Table*);
+void End(Iterator*, Table*);
+void Advance(Iterator*);
+void Insert(NodeList*, unsigned index, Node* const&);
+unsigned Replace(Table*, Node*);
+
+inline bool SamePosition(const Position& a, const Position& b) {
+    return (a.owner == b.owner && a.bucket == b.bucket) && a.current == b.current;
+}
+
+inline bool SameIterator(const Iterator& a, const Iterator& b) {
+    return SamePosition(a, b) && a.previous == b.previous;
+}
+
+inline bool AtEnd(const Iterator& it, Table* self) {
+    Iterator end;
+    End(&end, self);
+    return SameIterator(it, end);
+}
+
+void Rebuild(Table* self, int level) {
+    NodeList nodes;
+    nodes.data = 0;
+    nodes.count = 0;
+    nodes.capacity = 0;
+    nodes.Reserve(Size(self));
+
+    // Save node pointers before replacing the bucket array.
+    Iterator it = {};
+    Iterator first;
+    Begin(&first, self);
+    it = first;
+    while (!AtEnd(it, self)) {
+        Insert(&nodes, nodes.count, it.current);
+        Advance(&it);
+    }
+
+    self->buckets.count = 0;
+    self->buckets.SetCount(BucketCount(level));
+    for (int i = 0; i < nodes.count; ++i)
+        Replace(self, nodes.data[Index(i)]);
+    nodes.Clear();
+}
+#endif
+
 }
