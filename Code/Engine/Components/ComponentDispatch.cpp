@@ -17,7 +17,7 @@ template<unsigned Count> struct AdditionalInterface {
     F(ViaAddReference) F(ViaRemoveReference) F(ViaGetInterfaceType) \
     F(ViaGetClassName) F(ViaGetTemplateID) F(ViaSetTemplateID) \
     F(ViaGetName) F(ViaSetName) F(ViaIsAnimated) \
-    F(ViaUpdate) F(ViaBuildVisibleSet) F(ViaHook044) \
+    F(ViaInitialize) F(ViaUpdate) F(ViaBuildVisibleSet) \
     F(ViaGetPropertyNames) F(ViaCanResetProperty) F(ViaResetProperty) \
     F(ViaMakePropertyUnique) F(ViaSupportsAddition) F(ViaAddProperty) \
     F(ViaMakeCollection) F(ViaRemoveProperty) F(ViaGetDisplayName) \
@@ -56,8 +56,8 @@ template<unsigned Count> struct AdditionalInterface {
     F(Hook1D0) F(Hook1D4) F(Hook1D8) \
     F(SetTemplateID) F(GetTemplateID) F(AddReference) \
     F(RemoveReference) F(GetClassName) F(GetName) \
-    F(SetName) F(Update) F(BuildVisibleSet) \
-    F(Hook200) F(Hook204) F(GetPropertyNames) \
+    F(SetName) F(Initialize) F(Update) \
+    F(Hook200) F(BuildVisibleSet) F(GetPropertyNames) \
     F(CanResetProperty) F(ResetProperty) F(MakePropertyUnique) \
     F(SupportsAddition) F(AddProperty) F(Hook220) \
     F(MakeCollection) F(RemoveProperty) F(GetDisplayName) \

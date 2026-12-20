@@ -55,6 +55,8 @@ def lifecycle_flags(unit):
 
 def source_for(name):
     key = Path(name).stem
+    if key.startswith('Forward_'):
+        return 'Code/Engine/Components/InterfaceForwarding.cpp'
     if key.startswith('Dispatch_'):
         return 'Code/Engine/Components/ComponentDispatch.cpp'
     if key.startswith('PropertyTables_'):

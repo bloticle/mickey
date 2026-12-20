@@ -25,6 +25,7 @@ def module(split):
     from tools import property_tables, component_dispatch
     table_sources = property_tables.prepare()
     table_sources.update(component_dispatch.prepare())
+    table_sources.update(component_dispatch.forwarding_sources())
     pooled = prepare()
     string_flags = pool_flags()
 

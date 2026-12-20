@@ -239,6 +239,12 @@ def index_interface_dispatch(db):
                 raise ValueError(f'Wrong interface adjustment or branch for {key}.{method}')
             db.execute('INSERT INTO interface_forward VALUES (?,?,?,?,?,?,?)',
                        (owner, base, method, slot - 0x10, direct, via, target))
+    missing = db.execute('''SELECT DISTINCT f.entry FROM interface_forward f
+                            LEFT JOIN symbol s ON f.entry=s.address AND s.kind='function'
+                              AND s.size=8 AND s.source='Code/Engine/Components/InterfaceForwarding.cpp'
+                            WHERE s.source IS NULL''').fetchall()
+    if missing:
+        raise ValueError(f'Unowned component forwarders: {missing[:5]}')
     if observed != set(components) | {0xE520}:
         raise ValueError('Component dispatch inventory differs from retail')
 

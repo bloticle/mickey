@@ -160,7 +160,7 @@ ORDER BY m.offset
 
 [ComponentDispatch.cpp](../Code/Engine/Components/ComponentDispatch.cpp) describes the base table and 88 concrete tables. Each record starts with the primary header, destructor and deletion callback. The secondary table begins at byte 0x10. The component's primary methods resume at 0x1A0. [Component bindings](../config/component_dispatch.json) record the shared defaults, overrides, additional slots and any extra interfaces. Two JPSSceneGraphComponent tables use address suffixes to distinguish them. Names beginning with Hook indicate unresolved roles.
 
-The [index](../tools/engine_index.py) checks 67 pairs of methods per table. Each secondary entry adjusts the component pointer by eight bytes and branches to the function in the corresponding primary slot. The class name and name getters receive their result storage in r3, so they adjust r4. Other tracked methods adjust r3. The 5,963 pairs reference 470 distinct forwarding functions. Offsets in the following query are relative to the start of the respective interface.
+The [index](../tools/engine_index.py) checks 68 pairs of methods per table. Each secondary entry adjusts the component pointer by eight bytes and branches to the function in the corresponding primary slot. The class name and name getters receive their result storage in r3, so they adjust r4. Other tracked methods adjust r3. The 6,052 pairs reference 481 distinct [forwarding functions](../Code/Engine/Components/InterfaceForwarding.cpp). Offsets in the following query are relative to the start of the respective interface.
 
 ```sql
 SELECT component, method, printf('%X', interface_slot) AS secondary_offset,
@@ -169,6 +169,10 @@ SELECT component, method, printf('%X', interface_slot) AS secondary_offset,
 FROM interface_forward WHERE component = 'PlayerPickupComponent'
 ORDER BY interface_slot
 ```
+
+The primary slots at 0x1F8, 0x1FC and 0x204 are provisionally named Initialize, Update and BuildVisibleSet. PaintThinnerCounterComponent’s frame update and the shared base methods establish the latter two slots. The earlier slot leads to setup code, including the health component’s damage settings. Of its 72 distinct implementations, 64 call the base routine at REL .text+0x1440B0 directly. Wii U symbols suggest the same Initialize signature for 62 component names also found in this Wii inventory. The Wii parameter types remain provisional.
+
+The forwarding functions recover the eight-byte adjustment and branch. Their targets can still depend on retail code. To find those targets, join `interface_forward.implementation` to `symbol.address` with `kind='function'` and filter for a null source.
 
 ### Component creation
 

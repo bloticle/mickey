@@ -68,3 +68,29 @@ def table_source(config, component):
         lines.insert(0, '#define NEIGHBOR')
     cleanup = ['#undef ' + line.split()[1] for line in lines if line.startswith('#define ')]
     return ['namespace Range_' + component + ' {', *lines, '}', *cleanup]
+
+FORWARD_SOURCE = SOURCE.with_name('InterfaceForwarding.cpp')
+
+
+def forwarding_sources():
+    """Share each forwarded method's binding with both sides of its dispatch table."""
+    config = json.loads(Path('config/component_dispatch.json').read_text())
+    folder = Path('build/pooled/tables')
+    folder.mkdir(parents=True, exist_ok=True)
+    units = {}
+    seen = set()
+    for unit, body in re.findall(r'#ifdef (Forward_\w+)\n(.*?)#endif', FORWARD_SOURCE.read_text(), re.S):
+        lines = [f'#define {unit}']
+        for owner, name in re.findall(r'FORWARD\((\w+), (\w+)\)', body):
+            methods = config['base'] | config['components'][owner]['overrides']
+            entry = methods['Via' + name]
+            if entry in seen:
+                raise ValueError(f'Duplicate interface forwarder {entry}')
+            seen.add(entry)
+            lines.append(f'#define {owner}_Via{name} {entry}')
+            lines.append(f'#define {owner}_{name} {methods[name]}')
+        lines.append('#include "InterfaceForwarding.cpp"')
+        path = folder / (unit + '.cpp')
+        path.write_text('\n'.join(lines) + '\n')
+        units[unit] = str(path)
+    return units

@@ -10699,3 +10699,270 @@ Code/Engine/Components/Dispatch_RadialEffectComponent.cpp:
 
 Code/Engine/Components/Dispatch_R3MTEffectsComponent.cpp:
     .data start:0x0003B560 end:0x0003B880
+
+Code/Engine/Components/Forward_GuardianManagerComponent_GetPropertyNames.cpp:
+    .text start:0x00142CCC end:0x00142CF4
+
+Code/Engine/Components/Forward_MickeyPlayerControllerComponent_GetPropertyNames.cpp:
+    .text start:0x00142D5C end:0x00142D84
+
+Code/Engine/Components/Forward_Cursor3DComponent_GetPropertyNames.cpp:
+    .text start:0x00142DCC end:0x00142DF4
+
+Code/Engine/Components/Forward_CameraOverrideComponent_GetPropertyNames.cpp:
+    .text start:0x00142E44 end:0x00142E6C
+
+Code/Engine/Components/Forward_MickeyPlayerMotionControllerComponent_GetPropertyNames.cpp:
+    .text start:0x00142E94 end:0x00142EBC
+
+Code/Engine/Components/Forward_OutlinableHealthComponent_GetPropertyNames.cpp:
+    .text start:0x00143104 end:0x0014312C
+
+Code/Engine/Components/Forward_DeathRewardComponent_GetPropertyNames.cpp:
+    .text start:0x00143154 end:0x00143174
+
+Code/Engine/Components/Forward_StimulusSpawnerComponent_GetPropertyNames.cpp:
+    .text start:0x00143194 end:0x001431B4
+
+Code/Engine/Components/Forward_GuardianControllerComponent_GetPropertyNames.cpp:
+    .text start:0x001431D4 end:0x001431FC
+
+Code/Engine/Components/Forward_MoodComponent_GetPropertyNames.cpp:
+    .text start:0x001432EC end:0x00143314
+
+Code/Engine/Components/Forward_ComponentBase_WriteFloat.cpp:
+    .text start:0x00143344 end:0x00143564
+
+Code/Engine/Components/Forward_ComponentBase_GetPropertyNames.cpp:
+    .text start:0x0014E0D8 end:0x0014E0F8
+
+Code/Engine/Components/Forward_AnimationComponentGB_ReadUnsigned.cpp:
+    .text start:0x002D4564 end:0x002D45B4
+
+Code/Engine/Components/Forward_ArsenalComponent_GetPropertyNames.cpp:
+    .text start:0x00340E64 end:0x00340E84
+
+Code/Engine/Components/Forward_BasicAIControllerComponent_GetPropertyNames.cpp:
+    .text start:0x00340F34 end:0x00340F54
+
+Code/Engine/Components/Forward_BasicPlayerControllerComponent_GetPropertyNames.cpp:
+    .text start:0x00340F74 end:0x00340F9C
+
+Code/Engine/Components/Forward_HealthComponent_GetPropertyNames.cpp:
+    .text start:0x00340FDC end:0x00341004
+
+Code/Engine/Components/Forward_AIHintComponent_GetPropertyNames.cpp:
+    .text start:0x0034100C end:0x0034102C
+
+Code/Engine/Components/Forward_AIPathDatabaseComponent_GetPropertyNames.cpp:
+    .text start:0x00341044 end:0x00341064
+
+Code/Engine/Components/Forward_AmmoRechargeComponent_GetPropertyNames.cpp:
+    .text start:0x0034107C end:0x003410A4
+
+Code/Engine/Components/Forward_GameEventsComponent_GetPropertyNames.cpp:
+    .text start:0x003410C4 end:0x003410EC
+
+Code/Engine/Components/Forward_ConversationComponent_GetPropertyNames.cpp:
+    .text start:0x00341124 end:0x0034114C
+
+Code/Engine/Components/Forward_FXComponent_GetPropertyNames.cpp:
+    .text start:0x0034117C end:0x00341194
+
+Code/Engine/Components/Forward_DecalComponent_GetPropertyNames.cpp:
+    .text start:0x003411AC end:0x003411CC
+
+Code/Engine/Components/Forward_InputOutputComponent_GetPropertyNames.cpp:
+    .text start:0x003411DC end:0x003411FC
+
+Code/Engine/Components/Forward_AnimationSyncComponent_GetPropertyNames.cpp:
+    .text start:0x00341234 end:0x0034125C
+
+Code/Engine/Components/Forward_ChildComponent_GetPropertyNames.cpp:
+    .text start:0x00341284 end:0x003412A4
+
+Code/Engine/Components/Forward_AudioControllerComponent_GetPropertyNames.cpp:
+    .text start:0x003412CC end:0x003412F4
+
+Code/Engine/Components/Forward_BasicMotionControllerComponent_GetPropertyNames.cpp:
+    .text start:0x0034131C end:0x00341344
+
+Code/Engine/Components/Forward_BeamComponent_IsPropertySerializable.cpp:
+    .text start:0x0034136C end:0x003413A4
+
+Code/Engine/Components/Forward_CameraControlPointComponent_GetPropertyNames.cpp:
+    .text start:0x003413CC end:0x003413EC
+
+Code/Engine/Components/Forward_EntityTrackerComponent_GetPropertyNames.cpp:
+    .text start:0x003414B4 end:0x003414DC
+
+Code/Engine/Components/Forward_ExplodeComponent_GetPropertyNames.cpp:
+    .text start:0x003414FC end:0x00341524
+
+Code/Engine/Components/Forward_InventoryComponent_GetPropertyNames.cpp:
+    .text start:0x003A91C4 end:0x003A91E4
+
+Code/Engine/Components/Forward_PhysicsPhantomComponent_GetPropertyNames.cpp:
+    .text start:0x003A9204 end:0x003A9234
+
+Code/Engine/Components/Forward_PlayerPickupComponent_GetPropertyNames.cpp:
+    .text start:0x003A9274 end:0x003A9294
+
+Code/Engine/Components/Forward_JPSTransformationComponent_CanResetProperty.cpp:
+    .text start:0x003A92B4 end:0x003A92E4
+
+Code/Engine/Components/Forward_LODComponent_GetPropertyNames.cpp:
+    .text start:0x003A930C end:0x003A9334
+
+Code/Engine/Components/Forward_JPSSceneGraphComponent_2D3CC_Destroy.cpp:
+    .text start:0x003A935C end:0x003A9364
+
+Code/Engine/Components/Forward_JPSSceneGraphComponent_2D080_IsPropertyReadOnly.cpp:
+    .text start:0x003A936C end:0x003A9394
+
+Code/Engine/Components/Forward_JPSCameraComponent_IsPropertySerializable.cpp:
+    .text start:0x003A93AC end:0x003A93EC
+
+Code/Engine/Components/Forward_JPSLightComponent_IsPropertyReadOnly.cpp:
+    .text start:0x003A94CC end:0x003A952C
+
+Code/Engine/Components/Forward_JPSLightReceiverComponent_GetPropertyNames.cpp:
+    .text start:0x003A9554 end:0x003A956C
+
+Code/Engine/Components/Forward_JPSPrefabComponent_IsPropertyReadOnly.cpp:
+    .text start:0x003A957C end:0x003A95AC
+
+Code/Engine/Components/Forward_LifetimeComponent_GetPropertyNames.cpp:
+    .text start:0x003A98BC end:0x003A98DC
+
+Code/Engine/Components/Forward_LogicBranchComponent_GetPropertyNames.cpp:
+    .text start:0x003A9904 end:0x003A9924
+
+Code/Engine/Components/Forward_LogicBranchListenerComponent_GetPropertyNames.cpp:
+    .text start:0x003A9934 end:0x003A9954
+
+Code/Engine/Components/Forward_LogicCaseComponent_GetPropertyNames.cpp:
+    .text start:0x003A9974 end:0x003A9994
+
+Code/Engine/Components/Forward_LogicCompareComponent_GetPropertyNames.cpp:
+    .text start:0x003A99A4 end:0x003A99C4
+
+Code/Engine/Components/Forward_LogicCounterComponent_GetPropertyNames.cpp:
+    .text start:0x003A99D4 end:0x003A99F4
+
+Code/Engine/Components/Forward_LogicRelayComponent_GetPropertyNames.cpp:
+    .text start:0x003A9A04 end:0x003A9A24
+
+Code/Engine/Components/Forward_LogicTimerComponent_GetPropertyNames.cpp:
+    .text start:0x003A9A34 end:0x003A9A5C
+
+Code/Engine/Components/Forward_PaintThinnerCounterComponent_GetPropertyNames.cpp:
+    .text start:0x003A9A6C end:0x003A9A94
+
+Code/Engine/Components/Forward_ParentComponent_GetPropertyNames.cpp:
+    .text start:0x003A9AB4 end:0x003A9ADC
+
+Code/Engine/Components/Forward_ParticleSystemControllerComponent_GetPropertyNames.cpp:
+    .text start:0x003A9B04 end:0x003A9B2C
+
+Code/Engine/Components/Forward_PathVolumeComponent_GetPropertyNames.cpp:
+    .text start:0x003A9B5C end:0x003A9B74
+
+Code/Engine/Components/Forward_PatrolNodeComponent_GetPropertyNames.cpp:
+    .text start:0x003A9B84 end:0x003A9BA4
+
+Code/Engine/Components/Forward_PhysicsConstraintComponent_Update.cpp:
+    .text start:0x003A9BBC end:0x003A9BD4
+
+Code/Engine/Components/Forward_PhysicsConstraintBallAndSocketComponent_GetPropertyNames.cpp:
+    .text start:0x003A9BE4 end:0x003A9C04
+
+Code/Engine/Components/Forward_PhysicsConstraintHingedComponent_GetPropertyNames.cpp:
+    .text start:0x003A9C14 end:0x003A9C3C
+
+Code/Engine/Components/Forward_PhysicsForceComponent_GetPropertyNames.cpp:
+    .text start:0x003A9C5C end:0x003A9C84
+
+Code/Engine/Components/Forward_ProjectileComponent_GetPropertyNames.cpp:
+    .text start:0x003A9EA4 end:0x003A9ECC
+
+Code/Engine/Components/Forward_PhysicsStimulusComponent_GetPropertyNames.cpp:
+    .text start:0x003A9EFC end:0x003A9F24
+
+Code/Engine/Components/Forward_PressurePlateComponent_GetPropertyNames.cpp:
+    .text start:0x003A9F9C end:0x003A9FBC
+
+Code/Engine/Components/Forward_R3MTEffectsComponent_IsPropertyReadOnly.cpp:
+    .text start:0x003EFBC0 end:0x003EFBE8
+
+Code/Engine/Components/Forward_RadialEffectComponent_GetPropertyNames.cpp:
+    .text start:0x003EFBF8 end:0x003EFC20
+
+Code/Engine/Components/Forward_RenderProxyComponent_GetPropertyNames.cpp:
+    .text start:0x003EFCE8 end:0x003EFD08
+
+Code/Engine/Components/Forward_RenderSceneEffectsComponent_GetPropertyNames.cpp:
+    .text start:0x003EFD18 end:0x003EFD38
+
+Code/Engine/Components/Forward_RotatorComponent_GetPropertyNames.cpp:
+    .text start:0x003EFD58 end:0x003EFD78
+
+Code/Engine/Components/Forward_ScriptComponent_GetPropertyNames.cpp:
+    .text start:0x003EFDA0 end:0x003EFDC0
+
+Code/Engine/Components/Forward_SeedPointComponent_GetPropertyNames.cpp:
+    .text start:0x003EFDD8 end:0x003EFDF0
+
+Code/Engine/Components/Forward_ShadowComponent_GetPropertyNames.cpp:
+    .text start:0x003EFE00 end:0x003EFE28
+
+Code/Engine/Components/Forward_ShooterComponent_GetPropertyNames.cpp:
+    .text start:0x003EFEE8 end:0x003EFF10
+
+Code/Engine/Components/Forward_TemplateSpawnerComponent_GetPropertyNames.cpp:
+    .text start:0x003EFF28 end:0x003EFF48
+
+Code/Engine/Components/Forward_SplineFollowerComponent_GetPropertyNames.cpp:
+    .text start:0x003EFF68 end:0x003EFF90
+
+Code/Engine/Components/Forward_SkyboxComponent_BuildVisibleSet.cpp:
+    .text start:0x003EFFB0 end:0x003EFFD8
+
+Code/Engine/Components/Forward_SplineKnotComponent_GetPropertyNames.cpp:
+    .text start:0x003EFFE8 end:0x003F0018
+
+Code/Engine/Components/Forward_SplineTrackerComponent_GetPropertyNames.cpp:
+    .text start:0x003F0038 end:0x003F0060
+
+Code/Engine/Components/Forward_StatusComponent_GetPropertyNames.cpp:
+    .text start:0x003F00C0 end:0x003F00E8
+
+Code/Engine/Components/Forward_StimulusReflectComponent_GetPropertyNames.cpp:
+    .text start:0x003F0100 end:0x003F0128
+
+Code/Engine/Components/Forward_TargetableComponent_GetPropertyNames.cpp:
+    .text start:0x003F01D8 end:0x003F01F8
+
+Code/Engine/Components/Forward_TriggerVolumeComponent_GetPropertyNames.cpp:
+    .text start:0x003F0218 end:0x003F0238
+
+Code/Engine/Components/Forward_TriggerDamageComponent_GetPropertyNames.cpp:
+    .text start:0x003F0248 end:0x003F0270
+
+Code/Engine/Components/Forward_WeaponComponent_GetPropertyNames.cpp:
+    .text start:0x003F0298 end:0x003F02C0
+
+Code/Engine/Components/Forward_TriggerPlaneComponent_GetPropertyNames.cpp:
+    .text start:0x003F02E0 end:0x003F0310
+
+Code/Engine/Components/Forward_TriggerPlaneProxyComponent_Update.cpp:
+    .text start:0x003F0340 end:0x003F0358
+
+Code/Engine/Components/Forward_TriggerVolumeProxyComponent_Update.cpp:
+    .text start:0x003F0370 end:0x003F0388
+
+Code/Engine/Components/Forward_TurretComponent_GetPropertyNames.cpp:
+    .text start:0x003F03B8 end:0x003F03E0
+
+Code/Engine/Components/Forward_VendingComponent_GetPropertyNames.cpp:
+    .text start:0x003F0408 end:0x003F0428
