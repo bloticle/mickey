@@ -79,7 +79,7 @@ Offsets are hexadecimal and relative to the indicated REL section. Regenerate wi
 | `AIHintUsed` | 2E1BFC | 2E23A4 | 1B698 |
 | `AllowJumpBoost` | [30B110](../Code/Engine/Components/MotionScripts.cpp) | 30BC00 | 20113 |
 | `AllowMoveBackwards` | [30B258](../Code/Engine/Components/MotionScripts.cpp) | 30BC50 | 20122 |
-| `AnimEvent` | 2E99C4 | 2F3A58 | 1F23A |
+| `AnimEvent` | [2E99C4](../Code/Engine/Animation/AnimationScripts.cpp) | 2F3A58 | 1F23A |
 | `AnimEvent_Type` | [2EA3E0](../Code/Engine/Scripting/GameplayEvents.cpp) | 2F3A08 | 1EBFB |
 | `AnimGBGetIdle` | 2F8298 | 2F8998 | 1F46C |
 | `AnimGBReset` | 2F80B4 | 2F88F8 | 1F452 |
@@ -87,10 +87,10 @@ Offsets are hexadecimal and relative to the indicated REL section. Regenerate wi
 | `AnimGBSequenceEndedName` | [2F856C](../Code/Engine/Scripting/GameplayEvents.cpp) | 2F89E8 | 1F47A |
 | `AnimGBSequenceGetSequenceDuration` | 2F8674 | 2F8A38 | 1F492 |
 | `AnimGBSetIdle` | 2F8408 | 2F8948 | 1F45E |
-| `AnimGetEventString` | 2E9FD0 | 2F3B98 | 1F26A |
-| `AnimVarFloat` | 2E9B3C | 2F3AA8 | 1F244 |
-| `AnimVarInt` | 2E9CC4 | 2F3AF8 | 1F251 |
-| `AnimVarIntGet` | 2E9E4C | 2F3B48 | 1F25C |
+| `AnimGetEventString` | [2E9FD0](../Code/Engine/Animation/AnimationScripts.cpp) | 2F3B98 | 1F26A |
+| `AnimVarFloat` | [2E9B3C](../Code/Engine/Animation/AnimationScripts.cpp) | 2F3AA8 | 1F244 |
+| `AnimVarInt` | [2E9CC4](../Code/Engine/Animation/AnimationScripts.cpp) | 2F3AF8 | 1F251 |
+| `AnimVarIntGet` | [2E9E4C](../Code/Engine/Animation/AnimationScripts.cpp) | 2F3B48 | 1F25C |
 | `ApplyAngularImpulse` | 262F20 | 268578 | 1822B |
 | `ApplyForce` | 2630B0 | 268438 | 1823F |
 | `ApplyImpulse` | 262C20 | 2684D8 | 1821E |
@@ -451,8 +451,8 @@ Offsets are hexadecimal and relative to the indicated REL section. Regenerate wi
 | `SetMap` | 1F94D4 | 1F9AB0 | 14BFD |
 | `SetNextPatrolNode` | 301200 | 301760 | 1FA4D |
 | `SetNIFLoaded` | [39C18](../Code/Game/SceneApp/SceneScripts.cpp) | 3AAF4 | 423F |
-| `SetNPCMood` | 2EA0E8 | 2F3BE8 | 1F27D |
-| `SetNPCState` | 2EA264 | 2F3C38 | 1F288 |
+| `SetNPCMood` | [2EA0E8](../Code/Engine/Animation/AnimationScripts.cpp) | 2F3BE8 | 1F27D |
+| `SetNPCState` | [2EA264](../Code/Engine/Animation/AnimationScripts.cpp) | 2F3C38 | 1F288 |
 | `SetOverrideTurnRate` | [30B780](../Code/Engine/Components/MotionScripts.cpp) | 30BD90 | 2016B |
 | `SetPaintMax` | 345938 | 3461A0 | 21961 |
 | `SetParent` | 357304 | 357660 | 22458 |

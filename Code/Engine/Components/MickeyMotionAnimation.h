@@ -1,4 +1,5 @@
 #pragma once
+#include "Animation/AnimationEvents.h"
 
 // Provisional interface through the last observed virtual call.
 typedef unsigned int u32;
@@ -175,7 +176,7 @@ struct Actor {
     virtual void reserved169();
     virtual void play(void*, float, int);
     char pad004[0x174];
-    void* eventTarget;
+    Skeleton* skeleton;
     char pad17c[0x98];
     u32 flags;
     char pad218[4];

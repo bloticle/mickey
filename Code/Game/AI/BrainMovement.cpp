@@ -281,7 +281,10 @@ int Script_FacePoint(ScriptState* state) {
     PopEntityPointer(&args, actor);
     if (!actor) return Finish(args);
     BrainCommand event;
-    StartCommand(event, HandleFor(actor));
+    event.actor = HandleFor(actor).id;
+    event.type = 12;
+    event.activator = 0;
+    event.dispatchTable = brainEventType;
     event.target = 0;
     event.action = BrainCommand::FacePoint;
     event.position = position;

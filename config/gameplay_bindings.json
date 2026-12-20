@@ -393,7 +393,7 @@
     "minimumValue": "lbl_1_rodata_21348"
   },
   "MickeyMotionReset": {
-    "NotifyTarget": "fn_1_2F32BC",
+    "SendAnimationEvent": "fn_1_2F32BC",
     "AllowMoveBackwards": "fn_1_30A62C",
     "FinishReset": "fn_1_307FA8",
     "ResetMotion": "fn_1_987FC",
@@ -5314,5 +5314,95 @@
     "ResetOverrideTurnRate": "fn_1_30C724",
     "GetMotion": "fn_1_B858",
     "$engine": "Resolve Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopHandle world"
+  },
+  "Script_AnimEvent": {
+    "Script_AnimEvent": "fn_1_2E99C4",
+    "$argument": "Script_AnimEventArgs",
+    "SendAnimationEvent": "fn_1_2F32BC",
+    "GetSkeleton": "fn_1_CD0",
+    "$engine": "Resolve Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopHandle PopInt world"
+  },
+  "Script_AnimVarFloat": {
+    "Script_AnimVarFloat": "fn_1_2E9B3C",
+    "$argument": "Script_AnimVarFloatArgs",
+    "SetFloat": "fn_1_2F3388",
+    "GetSkeleton": "fn_1_CD0",
+    "$engine": "Resolve Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopHandle PopFloat PopInt world"
+  },
+  "Script_AnimVarInt": {
+    "Script_AnimVarInt": "fn_1_2E9CC4",
+    "$argument": "Script_AnimVarIntArgs",
+    "SetInt": "fn_1_2F35D4",
+    "GetSkeleton": "fn_1_CD0",
+    "$engine": "Resolve Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopHandle PopInt world"
+  },
+  "Script_AnimVarIntGet": {
+    "Script_AnimVarIntGet": "fn_1_2E9E4C",
+    "$argument": "Script_AnimVarIntGetArgs",
+    "GetInt": "fn_1_2F3774",
+    "GetSkeleton": "fn_1_CD0",
+    "$engine": "Resolve Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopHandle PopInt PushInt world"
+  },
+  "Script_AnimGetEventString": {
+    "Script_AnimGetEventString": "fn_1_2E9FD0",
+    "$argument": "Script_AnimGetEventStringArgs",
+    "EventName": "fn_1_2E4F30",
+    "$engine": "ReleaseName Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopInt PushString"
+  },
+  "Script_SetNPCMood": {
+    "Script_SetNPCMood": "fn_1_2EA0E8",
+    "$argument": "Script_SetNPCMoodArgs",
+    "SetInt": "fn_1_2F35D4",
+    "GetSkeleton": "fn_1_CD0",
+    "$engine": "Resolve Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopHandle PopInt world"
+  },
+  "Script_SetNPCState": {
+    "Script_SetNPCState": "fn_1_2EA264",
+    "$argument": "Script_SetNPCStateArgs",
+    "SetInt": "fn_1_2F35D4",
+    "GetSkeleton": "fn_1_CD0",
+    "$engine": "Resolve Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopHandle PopInt world"
+  },
+  "AnimationEventName": {
+    "EventName": "fn_1_2E4F30",
+    "eventNames": "lbl_1_bss_26FF0",
+    "$engine": "Intern RetainName"
+  },
+  "AnimationMood": {
+    "HandleMoodEvent": "fn_1_2E9950",
+    "SetInt": "fn_1_2F35D4",
+    "BaseHandleEvent": "fn_1_350B00"
+  },
+  "AnimationTrigger": {
+    "SendAnimationEvent": "fn_1_2F32BC",
+    "NotifyEvent": "fn_1_2F0560"
+  },
+  "AnimationRead": {
+    "GetFloat": "fn_1_2F36EC",
+    "GetInt": "fn_1_2F3774",
+    "FindIndex": "fn_8013F64C",
+    "zero": "lbl_1_rodata_1A648"
+  },
+  "AnimationCleanup": {
+    "ReleaseEventNames": "fn_1_340C2C",
+    "ReleaseNames": "fn_1_340C48",
+    "ReleaseBuffers": "fn_1_340C64",
+    "eventNames": "lbl_1_bss_26FF0",
+    "names": "lbl_1_bss_26DF8",
+    "buffers": "lbl_1_bss_26DA8",
+    "DestroyBuffer": "fn_1_9DC",
+    "DestroyArray": "fn_8000D5EC",
+    "$engine": "DestroyName"
+  },
+  "AnimationWrite": {
+    "SetFloat": "fn_1_2F3388",
+    "SetBool": "fn_1_2F34C0",
+    "SetInt": "fn_1_2F35D4",
+    "FindIndex": "fn_8013F64C",
+    "zero": "lbl_1_rodata_1A648",
+    "changeTable": "lbl_1_data_1F818",
+    "directory": "lbl_1_bss_1CFC8",
+    "SendEvent": "fn_1_1F3FCC",
+    "$engine": "world MakeHandle"
   }
 }

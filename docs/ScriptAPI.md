@@ -79,7 +79,7 @@ Run `python -m tools.script_arguments` after rebuilding the engine index to refr
 | `AIHintUsed` | 2 | `Script_AIHintUsed` | `2E1BFC` |  |
 | `AllowJumpBoost` | 2 | `Script_AllowJumpBoost` | `30B110` | [MotionScripts.cpp](../Code/Engine/Components/MotionScripts.cpp) |
 | `AllowMoveBackwards` | 2 | `Script_AllowMoveBackwards` | `30B258` | [MotionScripts.cpp](../Code/Engine/Components/MotionScripts.cpp) |
-| `AnimEvent` | 2 | `Script_AnimEvent` | `2E99C4` |  |
+| `AnimEvent` | 2 | `Script_AnimEvent` | `2E99C4` | [AnimationScripts.cpp](../Code/Engine/Animation/AnimationScripts.cpp) |
 | `AnimEvent_Type` | 1 |  | `2EA3E0` | [GameplayEvents.cpp](../Code/Engine/Scripting/GameplayEvents.cpp) |
 | `AnimGBGetIdle` | 1 | `Script_GetIdle` | `2F8298` |  |
 | `AnimGBReset` | 1 | `Script_AnimGBReset` | `2F80B4` |  |
@@ -87,10 +87,10 @@ Run `python -m tools.script_arguments` after rebuilding the engine index to refr
 | `AnimGBSequenceEndedName` | 1 | `AnimGBSequenceEnded_SequenceName` | `2F856C` | [GameplayEvents.cpp](../Code/Engine/Scripting/GameplayEvents.cpp) |
 | `AnimGBSequenceGetSequenceDuration` | 2 | `Script_AnimGBSequenceGetSequenceDuration` | `2F8674` |  |
 | `AnimGBSetIdle` | 2 | `Script_SetIdle` | `2F8408` |  |
-| `AnimGetEventString` | 1 | `Script_AnimGetEventString` | `2E9FD0` |  |
-| `AnimVarFloat` | 3 | `Script_AnimVarFloat` | `2E9B3C` |  |
-| `AnimVarInt` | 3 | `Script_AnimVarInt` | `2E9CC4` |  |
-| `AnimVarIntGet` | 2 | `Script_AnimVarIntGet` | `2E9E4C` |  |
+| `AnimGetEventString` | 1 | `Script_AnimGetEventString` | `2E9FD0` | [AnimationScripts.cpp](../Code/Engine/Animation/AnimationScripts.cpp) |
+| `AnimVarFloat` | 3 | `Script_AnimVarFloat` | `2E9B3C` | [AnimationScripts.cpp](../Code/Engine/Animation/AnimationScripts.cpp) |
+| `AnimVarInt` | 3 | `Script_AnimVarInt` | `2E9CC4` | [AnimationScripts.cpp](../Code/Engine/Animation/AnimationScripts.cpp) |
+| `AnimVarIntGet` | 2 | `Script_AnimVarIntGet` | `2E9E4C` | [AnimationScripts.cpp](../Code/Engine/Animation/AnimationScripts.cpp) |
 | `ApplyAngularImpulse` | 4 |  | `262F20` |  |
 | `ApplyForce` | 4+ |  | `2630B0` |  |
 | `ApplyImpulse` | 4+ |  | `262C20` |  |
@@ -451,8 +451,8 @@ Run `python -m tools.script_arguments` after rebuilding the engine index to refr
 | `SetMap` | 3 | `GameState::SetMapInfo` | `1F94D4` |  |
 | `SetNextPatrolNode` | 2 |  | `301200` |  |
 | `SetNIFLoaded` | 2 |  | `039C18` | [SceneScripts.cpp](../Code/Game/SceneApp/SceneScripts.cpp) |
-| `SetNPCMood` | 2 | `Script_SetNPCMood` | `2EA0E8` |  |
-| `SetNPCState` | 2 | `Script_SetNPCState` | `2EA264` |  |
+| `SetNPCMood` | 2 | `Script_SetNPCMood` | `2EA0E8` | [AnimationScripts.cpp](../Code/Engine/Animation/AnimationScripts.cpp) |
+| `SetNPCState` | 2 | `Script_SetNPCState` | `2EA264` | [AnimationScripts.cpp](../Code/Engine/Animation/AnimationScripts.cpp) |
 | `SetOverrideTurnRate` | 2 | `Script_SetOverrideTurnRate` | `30B780` | [MotionScripts.cpp](../Code/Engine/Components/MotionScripts.cpp) |
 | `SetPaintMax` | 3 | `Script_SetPaintMax` | `345938` |  |
 | `SetParent` | 2 | `Call_SetParent` | `357304` |  |

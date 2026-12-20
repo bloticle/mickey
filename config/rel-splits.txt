@@ -5689,7 +5689,7 @@ swarm/r21.cpp:
 swarm/r22.cpp:
     .text start:0x00331264 end:0x003312B4
 
-swarm/r24.cpp:
+Code/Engine/Animation/AnimationCleanup.cpp:
     .text start:0x00340C2C end:0x00340C80
 
 swarm/r25.cpp:
@@ -12161,3 +12161,228 @@ Code/Engine/Components/Script_SetOverrideTurnRate.cpp:
 
 Code/Engine/Components/Script_ResetOverrideTurnRate.cpp:
     .text start:0x0030B8D0 end:0x0030BA10
+
+Code/Engine/Components/ConstructDescriptor_92C8.cpp:
+    .text start:0x000695B4 end:0x00069608
+
+Code/Engine/Components/StorageAccessors_69608.cpp:
+    .text start:0x00069608 end:0x00069668
+
+Code/Engine/Components/ConstructDescriptor_91D8.cpp:
+    .text start:0x00069678 end:0x000696CC
+
+Code/Engine/Components/StorageAccessors_696CC.cpp:
+    .text start:0x000696CC end:0x0006972C
+
+Code/Engine/Components/ConstructDescriptor_9340.cpp:
+    .text start:0x0006E608 end:0x0006E650
+
+Code/Engine/Components/StorageAccessors_6E650.cpp:
+    .text start:0x0006E650 end:0x0006E664
+
+Code/Engine/Components/ConstructDescriptor_94A8.cpp:
+    .text start:0x0006E664 end:0x0006E6AC
+
+Code/Engine/Components/StorageAccessors_6E6AC.cpp:
+    .text start:0x0006E6AC end:0x0006E6C0
+
+Code/Engine/Components/ConstructDescriptor_9318.cpp:
+    .text start:0x0006E6C0 end:0x0006E708
+
+Code/Engine/Components/StorageAccessors_6E708.cpp:
+    .text start:0x0006E708 end:0x0006E71C
+
+Code/Engine/Components/ConstructDescriptor_9430.cpp:
+    .text start:0x0006E71C end:0x0006E764
+
+Code/Engine/Components/StorageAccessors_6E764.cpp:
+    .text start:0x0006E764 end:0x0006E778
+
+Code/Engine/Components/ConstructDescriptor_9368.cpp:
+    .text start:0x00075D50 end:0x00075D98
+
+Code/Engine/Components/StorageAccessors_75D98.cpp:
+    .text start:0x00075D98 end:0x00075DAC
+
+Code/Engine/Components/ConstructDescriptor_9228.cpp:
+    .text start:0x00075DAC end:0x00075E00
+
+Code/Engine/Components/StorageAccessors_75E00.cpp:
+    .text start:0x00075E00 end:0x00075E60
+
+Code/Engine/Components/ConstructDescriptor_9278.cpp:
+    .text start:0x00075E60 end:0x00075EB4
+
+Code/Engine/Components/StorageAccessors_75EB4.cpp:
+    .text start:0x00075EB4 end:0x00075F14
+
+Code/Engine/Components/ConstructDescriptor_9390.cpp:
+    .text start:0x00080940 end:0x00080988
+
+Code/Engine/Components/ConstructDescriptor_1FD88.cpp:
+    .text start:0x002DDA1C end:0x002DDA64
+
+Code/Engine/Components/ConstructDescriptor_1D978.cpp:
+    .text start:0x002E2BB8 end:0x002E2C00
+
+Code/Engine/Components/StorageAccessors_2E2C00.cpp:
+    .text start:0x002E2C00 end:0x002E2C14
+
+Code/Engine/Components/ConstructDescriptor_1F638.cpp:
+    .text start:0x002E73C8 end:0x002E7410
+
+Code/Engine/Components/ConstructDescriptor_1F660.cpp:
+    .text start:0x002E7410 end:0x002E7464
+
+Code/Engine/Components/ConstructDescriptor_1F688.cpp:
+    .text start:0x002E7464 end:0x002E74B8
+
+Code/Engine/Components/ConstructDescriptor_1F6B0.cpp:
+    .text start:0x002E74B8 end:0x002E750C
+
+Code/Engine/Components/ConstructDescriptor_1F6D8.cpp:
+    .text start:0x002E750C end:0x002E7560
+
+Code/Engine/Components/ConstructDescriptor_1F700.cpp:
+    .text start:0x002E7560 end:0x002E75B4
+
+Code/Engine/Components/ConstructDescriptor_1F728.cpp:
+    .text start:0x002E75B4 end:0x002E75FC
+
+Code/Engine/Components/ConstructDescriptor_1F870.cpp:
+    .text start:0x002E7708 end:0x002E7750
+
+Code/Engine/Components/ConstructDescriptor_1F7A0.cpp:
+    .text start:0x002E77A4 end:0x002E77EC
+
+Code/Engine/Components/ConstructDescriptor_1F7C8.cpp:
+    .text start:0x002E77EC end:0x002E7840
+
+Code/Engine/Components/ConstructDescriptor_1F7F0.cpp:
+    .text start:0x002E792C end:0x002E7974
+
+Code/Engine/Components/ConstructDescriptor_1F848.cpp:
+    .text start:0x002F46BC end:0x002F4704
+
+Code/Engine/Components/ConstructDescriptor_1BD58.cpp:
+    .text start:0x002F470C end:0x002F4760
+
+Code/Engine/Components/StorageAccessors_2F4760.cpp:
+    .text start:0x002F4760 end:0x002F47C0
+
+Code/Engine/Components/ConstructDescriptor_1BDA8.cpp:
+    .text start:0x002F47CC end:0x002F4814
+
+Code/Engine/Components/StorageAccessors_2F4814.cpp:
+    .text start:0x002F4814 end:0x002F4828
+
+Code/Engine/Components/ConstructDescriptor_1F898.cpp:
+    .text start:0x002F4830 end:0x002F4878
+
+Code/Engine/Components/ConstructDescriptor_1C9A8.cpp:
+    .text start:0x002FDDD0 end:0x002FDE24
+
+Code/Engine/Components/StorageAccessors_2FDE24.cpp:
+    .text start:0x002FDE24 end:0x002FDE84
+
+Code/Engine/Components/ConstructDescriptor_1F8C0.cpp:
+    .text start:0x00303F4C end:0x00303F94
+
+Code/Engine/Components/ConstructDescriptor_1CF60.cpp:
+    .text start:0x00317D9C end:0x00317DF0
+
+Code/Engine/Components/StorageAccessors_317DF0.cpp:
+    .text start:0x00317DF0 end:0x00317E64
+
+Code/Engine/Components/ConstructDescriptor_93B8.cpp:
+    .text start:0x00321F60 end:0x00321FA8
+
+Code/Engine/Components/ConstructDescriptor_1BBA0.cpp:
+    .text start:0x003258C0 end:0x00325914
+
+Code/Engine/Components/StorageAccessors_325914.cpp:
+    .text start:0x00325914 end:0x00325974
+
+Code/Engine/Components/ConstructDescriptor_1F8E8.cpp:
+    .text start:0x00342D80 end:0x00342DC8
+
+Code/Engine/Components/ConstructDescriptor_2CBC8.cpp:
+    .text start:0x00349270 end:0x003492B8
+
+Code/Engine/Components/ConstructDescriptor_2C3E0.cpp:
+    .text start:0x0034A6B0 end:0x0034A704
+
+Code/Engine/Components/ConstructDescriptor_2C570.cpp:
+    .text start:0x0034A750 end:0x0034A798
+
+Code/Engine/Components/StorageAccessors_34A798.cpp:
+    .text start:0x0034A798 end:0x0034A7AC
+
+Code/Engine/Components/ConstructDescriptor_2D948.cpp:
+    .text start:0x0034FA5C end:0x0034FAA4
+
+Code/Engine/Components/StorageAccessors_34FAA4.cpp:
+    .text start:0x0034FAA4 end:0x0034FAB8
+
+Code/Engine/Components/ConstructDescriptor_2E0E0.cpp:
+    .text start:0x0034FAC4 end:0x0034FB0C
+
+Code/Engine/Components/ConstructDescriptor_2E220.cpp:
+    .text start:0x00352BD8 end:0x00352C20
+
+Code/Engine/Components/StorageAccessors_352C20.cpp:
+    .text start:0x00352C20 end:0x00352C34
+
+Code/Engine/Components/ConstructDescriptor_2E270.cpp:
+    .text start:0x00352C40 end:0x00352C88
+
+Code/Engine/Components/ConstructDescriptor_26F30.cpp:
+    .text start:0x0036C898 end:0x0036C8E0
+
+Code/Engine/Components/ConstructDescriptor_3BB28.cpp:
+    .text start:0x003ABD20 end:0x003ABD68
+
+Code/Engine/Components/StorageAccessors_3ABD68.cpp:
+    .text start:0x003ABD68 end:0x003ABD7C
+
+Code/Engine/Components/ConstructDescriptor_35618.cpp:
+    .text start:0x003CE4BC end:0x003CE504
+
+Code/Engine/Components/StorageAccessors_3CE504.cpp:
+    .text start:0x003CE504 end:0x003CE518
+
+Code/Engine/Animation/Script_AnimEvent.cpp:
+    .text start:0x002E99C4 end:0x002E9B3C
+
+Code/Engine/Animation/Script_AnimVarFloat.cpp:
+    .text start:0x002E9B3C end:0x002E9CC4
+
+Code/Engine/Animation/Script_AnimVarInt.cpp:
+    .text start:0x002E9CC4 end:0x002E9E4C
+
+Code/Engine/Animation/Script_AnimVarIntGet.cpp:
+    .text start:0x002E9E4C end:0x002E9FD0
+
+Code/Engine/Animation/Script_AnimGetEventString.cpp:
+    .text start:0x002E9FD0 end:0x002EA0E8
+
+Code/Engine/Animation/Script_SetNPCMood.cpp:
+    .text start:0x002EA0E8 end:0x002EA264
+
+Code/Engine/Animation/Script_SetNPCState.cpp:
+    .text start:0x002EA264 end:0x002EA3E0
+
+Code/Engine/Animation/AnimationEventName.cpp:
+    .text start:0x002E4F30 end:0x002E4FA0
+
+Code/Engine/Animation/AnimationMood.cpp:
+    .text start:0x002E9950 end:0x002E99C4
+
+Code/Engine/Animation/AnimationTrigger.cpp:
+    .text start:0x002F32BC end:0x002F3348
+
+Code/Engine/Animation/AnimationRead.cpp:
+    .text start:0x002F36EC end:0x002F37F8
+
+Code/Engine/Animation/AnimationWrite.cpp:
+    .text start:0x002F3388 end:0x002F36EC

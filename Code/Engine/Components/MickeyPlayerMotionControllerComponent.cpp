@@ -231,11 +231,10 @@ void OnDoubleJumpStop(MotionProperties* self) {
 
 extern "C" {
 extern MotionGlobals motionGlobals;
-void NotifyTarget(void*, int);
 void AllowMoveBackwards(Actor*, bool);
 void FinishReset(Actor*, int);
 void ResetMotion(Actor* self, int notify) {
-    if (self->eventTarget && notify) NotifyTarget(self->eventTarget, 17);
+    if (self->skeleton && notify) SendAnimationEvent(self->skeleton, StopRunSkid);
     self->pending = 0;
     self->state = 0;
     AllowMoveBackwards(self, false);

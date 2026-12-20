@@ -19,4 +19,4 @@ Run `python drafts/check.py` for a length comparison. Full linked verification i
 
 ## AI movement
 
-[BrainMovement.cpp](../Code/Game/AI/BrainMovement.cpp) includes four pending callbacks alongside the linked routines. Run `python drafts/check.py` to compile them against the [retail targets and bindings](Game/BrainMovement.json). The two destination commands and the explosion command still differ in register allocation. The facing command also differs in how the temporary handle is passed. None of these four callbacks contributes to the recovery total.
+[BrainMovement.cpp](../Code/Game/AI/BrainMovement.cpp) includes four pending callbacks alongside the linked routines. Run `python drafts/check.py` to compile them against the [retail targets and bindings](Game/BrainMovement.json). The two destination commands and the explosion command still differ in register allocation. The facing command now matches the temporary handle setup and still differs in event initialization. None of these four callbacks contributes to the recovery total.

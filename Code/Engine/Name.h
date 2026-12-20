@@ -6,7 +6,10 @@ struct Name {
 };
 
 // A nontrivial copy constructor selects the Wii caller-owned return slot.
-struct ReturnedName : Name { ReturnedName(const ReturnedName&); };
+struct ReturnedName : Name {
+    explicit ReturnedName(const char* retained) { text = retained; }
+    ReturnedName(const ReturnedName&);
+};
 
 extern "C" {
 extern const char* const emptyName;

@@ -324,6 +324,12 @@ The [timer properties](../Code/Engine/Components/LogicTimer.h) are ordered by th
 
 CodeWarrior generates an eight-byte signed conversion constant for the integer-to-float cast. Other units reference the same constant at .rodata+0x21360. The [link helper](../tools/literal_exports.py) exports the compiler's local object by name in a separate link input. The original object supplies the text, relocations and constant for independent comparison. The link helper reads no retail data.
 
+## Property descriptor accessors
+
+[DescriptorAccessors.cpp](../Code/Engine/Components/DescriptorAccessors.cpp) covers 43 constructors and 20 groups of storage methods. A descriptor starts with a dispatch pointer, four interned names and an external asset flag. It stores the write and read functions at 0x18 and 0x1C. Collection descriptors also store an indexed writer at 0x20. The constructors differ in when they assign the dispatch pointer.
+
+[Descriptor bindings](../config/descriptor_methods.json) identify each constructor by the offset of its dispatch table in the Wii REL data section. Storage groups use the read method offset in the text section. These offsets identify distinct implementations while the original template and property names remain uncertain.
+
 ## Scene scripts and managers
 
 The [Lua script reference](ScriptAPI.md) lists 602 names from direct registration calls to 595 distinct callbacks. Seven names share implementations with other bindings. Error messages sometimes use a different name. For example, the callback registered as `SaveGameToMemory` reports `SceneApp::IScriptSaveCheckpoint`.

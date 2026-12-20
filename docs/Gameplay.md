@@ -52,6 +52,10 @@ The movement controller limits a requested value to the configured maximum, upda
 
 [AnimationNames.cpp](../Code/Engine/Animation/AnimationNames.cpp) gives the animation IDs in retail order. Attributes, variables and events each start at zero. The tables contain 3 attributes, 73 variables and 543 events. For example, `VAR_In_Conversation` is variable 72 and `EVENT_PaintThinner` is event 542.
 
+[AnimationScripts.cpp](../Code/Engine/Animation/AnimationScripts.cpp) connects the Lua calls to the skeleton and behavior graph. Event IDs above 542 return `INVALID_EVENT`. For a valid ID the lookup retains the interned name, and the Lua callback releases it after pushing the text. The [movement reset](../Code/Engine/Components/MickeyPlayerMotionControllerComponent.cpp) sends event 17, `EVENT_Stop_Run_Skid`, when the skeleton is present and notification is requested.
+
+The animation variable setters use a separate ID space. `SetNPCMood` writes variable 17, `VAR_Mood_Type`, and `SetNPCState` writes variable 48, `VAR_NPC_State`. When the graph and variable map exist, the setters send a change event even if no local slot matches the ID. The float setter converts NaN to zero. The getter paths return zero for an absent graph, map or slot.
+
 The [script registry](../Code/Engine/Scripting/ScriptRegistry.cpp) also publishes integer constants for AI, motion states, stimulus types, moods and other systems. Its 129 assignments define 128 names. The motion state routine repeats one assignment in the Wii binary, so the source preserves both calls.
 
 ## Property defaults
