@@ -29,3 +29,7 @@ Run `python drafts/check.py` for a length comparison. Full linked verification i
 ## Damage events
 
 The [effective amount callback](../Code/Engine/Scripting/GameplayEvents.cpp) compiles to the retail length of 372 bytes. Five instruction words differ because the compiler exchanges the registers for the stimulus pointer and the number of stimulus types. All relocations match. The [comparison](Engine/GameplayEvents.json) runs with the other gameplay drafts.
+
+## Inventory
+
+[InventoryComponent.cpp](../Code/Engine/Components/InventoryComponent.cpp) includes two pending routines. RemoveItem clamps the remaining amount to zero, reports changed counts and refreshes the power-up display. Ten words differ around the temporary handles and item name. ConsumeSketch decrements the indexed count and sends event 0x8018 when it reaches zero. Six words differ in the setup of the event and the format string. Both drafts compile to their [retail sizes](Engine/InventoryComponent.json) with matching relocations.

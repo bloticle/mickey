@@ -61,7 +61,6 @@ void EnableBrushGroup(Player*);
 void EnableBlastGroup(Player*);
 void DisablePaintThinner(Player*, bool);
 void DisableSketches(Player*, bool);
-int CountSketches(Inventory*, const Name&);
 void SetDripsVisible(Player*, bool, int);
 
 Ability* FindAbility(Player*, const AbilityList&, const Name&);

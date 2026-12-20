@@ -1,0 +1,41 @@
+{
+  "InventoryRemove": {
+    "start": "0x00344324",
+    "end": "0x00344518",
+    "bindings": {
+      "RemoveItem": "fn_1_344324",
+      "InitItemEvent": "fn_1_344298",
+      "ticketTable": "lbl_1_data_2EBD0",
+      "directory": "lbl_1_bss_1CFC8",
+      "ui": "lbl_1_bss_1CFDC",
+      "SendEvent": "fn_1_1F3FCC",
+      "ReleaseEvent": "fn_1_193C",
+      "CallMovie": "fn_1_20B7F4",
+      "ActivePowerup": "fn_1_344BF0",
+      "inventoryProperties": "lbl_1_bss_2C108",
+      "zero": "lbl_1_rodata_21348",
+      "$engine": "RetainName ReleaseName DestroyName CompareNames world MakeHandle"
+    }
+  },
+  "ConsumeSketch": {
+    "start": "0x00344518",
+    "end": "0x00344724",
+    "bindings": {
+      "ConsumeSketch": "fn_1_344518",
+      "FindSketchIndex": "fn_1_343724",
+      "inventoryProperties": "lbl_1_bss_2C108",
+      "sketchTable": "lbl_1_data_94F8",
+      "directory": "lbl_1_bss_1CFC8",
+      "nameFormat": "lbl_1_data_DE94",
+      "SendEvent": "fn_1_1F3FCC",
+      "AppendItemName": "fn_1_147884",
+      "AppendMessage": "fn_1_146B14",
+      "MessageFailed": "fn_1_146AA4",
+      "$engine": "InitMessage GetMessage ReleaseMessage Intern ReleaseName"
+    },
+    "flags": [
+      "-use_lmw_stmw",
+      "on"
+    ]
+  }
+}

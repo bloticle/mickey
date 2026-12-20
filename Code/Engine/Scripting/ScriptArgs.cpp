@@ -9,6 +9,36 @@ void LookupSymbol(ScriptArgs*, const char*);
 Handle FindNamedHandle(EntityDirectory*, const Name&);
 void AssignText(void*, const char*);
 
+#ifdef RANGE_MessageText
+bool MessageFailed(FormatBuffer* message) { return message->failed; }
+
+__declspec(noinline) const char* GetMessage(FormatBuffer* message) {
+    if (!message->full) {
+        char* read = message->begin;
+        char* write = read;
+        while (read != message->end) {
+            if (read[0] == '%' && read[1] == '%') ++read;
+            *write++ = *read++;
+        }
+        *write = 0;
+        message->full = true;
+    }
+    return message->begin;
+}
+
+void AppendMessage(FormatBuffer* message, FormatBuffer* other) {
+    AppendString(message, GetMessage(other));
+}
+#endif
+
+#ifdef RANGE_MessageName
+void AppendItemName(FormatBuffer* message, const Name& name) {
+    const char* text = name.text;
+    if (message->full) return;
+    AppendString(message, text);
+}
+#endif
+
 #pragma dont_inline on
 #ifdef RANGE_ScriptStack
 int Count(ScriptArgs* args) {

@@ -34,26 +34,11 @@ void Velocity(EntityView*, ScriptVector&);
 void GetBasisAxis(EntityView*, ScriptVector&, int);
 float GetEntityScale(EntityView*);
 void SetEntityScale(EntityView*, float);
-int ReadTickets(Inventory*);
-void ResetTickets(Inventory*);
 
 #ifdef RANGE_GameSession
 bool WasQuit(Session* game) { return game->quit; }
 void SetEnding(Session* game, bool ending) { game->ending = ending; }
 bool WasEnd(Session* game) { return game->ending; }
-#endif
-
-#ifdef RANGE_TicketCount
-extern const float zero;
-
-int ReadTickets(Inventory* inventory) {
-    float amount;
-    inventory->ReadFloat(&inventoryProperties.tickets->fields[0], &amount, 0);
-    return (int)amount;
-}
-void ResetTickets(Inventory* inventory) {
-    SetItemCount(inventory, inventoryProperties.tickets->fields[0], zero);
-}
 #endif
 
 #ifdef RANGE_DialogOptions

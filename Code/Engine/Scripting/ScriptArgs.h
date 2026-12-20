@@ -5,20 +5,25 @@
 
 extern "C" {
 struct ScriptArgs { ScriptState* state; };
-struct Message {
-    char unknown[0x22];
+struct FormatBuffer {
+    char* begin;
+    unsigned unknown04;
+    char* end;
+    char unknown0C[0x16];
     bool full;
-    char padding;
+    bool failed;
+};
+struct Message : FormatBuffer {
     char text[1024];
 };
 int Count(ScriptArgs*);
-void InitMessage(Message*, char*, unsigned, const char*);
-void AppendString(Message*, const char*);
-void AppendUnsigned(Message*, unsigned);
-void AppendInt(Message*, int);
-const char* GetMessage(Message*);
+void InitMessage(FormatBuffer*, char*, unsigned, const char*);
+void AppendString(FormatBuffer*, const char*);
+void AppendUnsigned(FormatBuffer*, unsigned);
+void AppendInt(FormatBuffer*, int);
+const char* GetMessage(FormatBuffer*);
 void ScriptError(ScriptArgs*, const char*);
-void ReleaseMessage(Message*, int);
+void ReleaseMessage(FormatBuffer*, int);
 void PopHandle(ScriptArgs*, Handle&);
 void PopBool(ScriptArgs*, bool&);
 void PopFloat(ScriptArgs*, float&);

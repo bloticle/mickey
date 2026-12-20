@@ -93,6 +93,12 @@ The scene graph serialization fallback at REL .text+0x3516F8 ends in a tail bran
 
 The movement notification at REL .text+0x18E7D8 ends with a virtual tail call followed by a return at 0x18E7F4. The return has no independent direct call or REL relocation targeting it. CodeWarrior emits both instructions from the listener check. The original split label remains in the symbol inventory. The movement lookup at 0x18AFA0 stays out of line so that both following wrappers call the same implementation.
 
+## Message formatting
+
+The [formatting helpers](../Code/Engine/Scripting/ScriptArgs.cpp) use a flag at offset 0x22 to avoid processing an already finalized buffer. GetMessage collapses doubled percent signs and adds the terminator in place. AppendItemName outputs the text of an interned name while the buffer is open.
+
+The REL function at 0x147884 includes the return at 0x147898. CodeWarrior emits that instruction after a tail branch even though control has already left the function. No direct call or relocation to 0x147898 was found. The combined 24 bytes match the compiler output.
+
 ## Shared Wii strings
 
 The first entry in the game string pool at .rodata+0x1A814 is the script argument error format. In `BrainScripts.cpp` and `GameplayEvents.cpp`, CodeWarrior Wii 1.3 with `-opt noprop` preserves the local format pointer in `CheckCount`. With propagation enabled, 50 callbacks move the low relocation for this pointer two instructions later. The source and flag combination reproduces the Wii instruction and relocation order. The exact original compiler options remain uncertain.

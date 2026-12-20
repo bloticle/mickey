@@ -110,7 +110,9 @@
     "ScriptStack",
     "ScriptValues",
     "ScriptConversions",
-    "ScriptEntities"
+    "ScriptEntities",
+    "MessageText",
+    "MessageName"
   ],
   "Code/Engine/Scripting/Lua/lapi.cpp": [
     "LuaStack",
@@ -1084,7 +1086,6 @@
     "Script_AdvanceBossStage",
     "Script_GetEntityGroupSize",
     "GameSession",
-    "TicketCount",
     "DialogOptions",
     "DialogChoices"
   ],
@@ -1142,5 +1143,15 @@
     "Script_GetMaxTickets",
     "Script_SetPaintMax",
     "Script_SetThinnerMax"
+  ],
+  "Code/Engine/Components/InventoryComponent.cpp": [
+    "TicketCount",
+    "SketchIndex",
+    "InventorySetCount",
+    "InventoryQueries",
+    "InventoryPowerups",
+    "UsePowerup",
+    "InventoryRefill",
+    "InitItemEvent"
   ]
 }

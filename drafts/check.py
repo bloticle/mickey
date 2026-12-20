@@ -40,6 +40,7 @@ engine = json.loads(Path('config/engine_bindings.json').read_text())
 counts = script_arguments(json.loads(Path('config/gameplay_bindings.json').read_text()))
 for filename, config in [
     ('Code/Game/AI/BrainMovement.cpp', 'drafts/Game/BrainMovement.json'),
+    ('Code/Engine/Components/InventoryComponent.cpp', 'drafts/Engine/InventoryComponent.json'),
     ('Code/Engine/Scripting/GameplayEvents.cpp', 'drafts/Engine/GameplayEvents.json'),
     ('Code/Engine/Scripting/SketchScripts.cpp', 'drafts/Engine/SketchScripts.json'),
 ]:
@@ -53,7 +54,8 @@ for filename, config in [
             bindings[role] = engine[role]
         output = Path('build') / ('draft_' + method + '.o')
         compile_unit(source, output, '-i', 'build/pooled/Code/Engine', '-i', 'Code/Engine',
-                     '-sdata', '0', '-sdata2', '0', '-opt', 'noprop', '-DDRAFT_' + method,
+                     '-sdata', '0', '-sdata2', '0', *draft.get('flags', ['-opt', 'noprop']),
+                     '-DDRAFT_' + method,
                      *(f'-D{name}={label}' for name, label in bindings.items()))
         size, differences, errors = compare(output, start, end)
         print(method, size, 'bytes compiled,', end-start, 'retail,',

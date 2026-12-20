@@ -40,6 +40,21 @@ SubtractLife decrements a positive life count. It still writes the count and pla
 
 [InventoryComponent.h](../Code/Engine/Components/InventoryComponent.h) ties those callbacks to the ticket counter, player pickup checks and default sketch grants. The first six descriptors form two groups of three for paint and thinner. The seventh holds the ticket count.
 
+[InventoryComponent.cpp](../Code/Engine/Components/InventoryComponent.cpp) handles the underlying item counts. It looks up sketches by interned name in the Sketch collection. A missing sketch ends the write. Otherwise the component reads SketchMax at the same index and converts the capped amount to an integer for SketchCount. For ordinary items it appends "Max" to the item name, checks that property and writes a floating-point count.
+
+## Which power-up wins?
+
+The inventory reads all four power-up amounts before choosing the first one with at least one unit. Registration stores in the retail REL establish the following priority. The order applies to both the active name query and the use action.
+
+| Priority | Property | Descriptor offset | Registration store |
+|---|---|---|---|
+| 1 | BigBall | 0x20 | 0x342674 |
+| 2 | SuperSaturated | 0x24 | 0x342734 |
+| 3 | ThinnerShockwave | 0x28 | 0x3427F4 |
+| 4 | LongRange | 0x2C | 0x3428B4 |
+
+UsePowerup clears the selected amount to zero before passing its template and the inventory owner to the world. Other active power-ups keep their counts. The template table starts at REL .bss+0x2C1C0.
+
 ## AI targets and blackboard
 
 The [brain scripts](../Code/Game/AI/BrainScripts.cpp) expose 14 pairs of blackboard getters and setters. A missing actor or brain makes every getter push integer zero, including the ones that normally return a handle, a boolean or a float. Setters leave the state alone in that case.

@@ -6135,5 +6135,74 @@
     "ReleaseTypes": "fn_1_19E40",
     "ReleaseTargets": "fn_1_19DC0",
     "ReleaseEvent": "fn_1_193C"
+  },
+  "SketchIndex": {
+    "FindSketchIndex": "fn_1_343724",
+    "inventoryProperties": "lbl_1_bss_2C108",
+    "$engine": "emptyName RetainName ReleaseName"
+  },
+  "InventorySetCount": {
+    "SetItemCount": "fn_1_344724",
+    "FindSketchIndex": "fn_1_343724",
+    "ComparePrefix": "fn_80503890",
+    "inventoryProperties": "lbl_1_bss_2C108",
+    "CopyText": "fn_804B3714",
+    "AppendText": "fn_804B4A08",
+    "GetText": "fn_804B4548",
+    "DestroyText": "fn_804B3790",
+    "zero": "lbl_1_rodata_21348",
+    "$engine": "Intern RetainName ReleaseName"
+  },
+  "InventoryQueries": {
+    "HasItem": "fn_1_344990",
+    "ReadMaximum": "fn_1_3449EC",
+    "ItemCount": "fn_1_344AB0",
+    "CountSketches": "fn_1_344AE8",
+    "FindSketchIndex": "fn_1_343724",
+    "inventoryProperties": "lbl_1_bss_2C108",
+    "CopyText": "fn_804B3714",
+    "AppendText": "fn_804B4A08",
+    "GetText": "fn_804B4548",
+    "DestroyText": "fn_804B3790",
+    "zero": "lbl_1_rodata_21348",
+    "$engine": "Intern ReleaseName"
+  },
+  "InventoryPowerups": {
+    "IsPowerup": "fn_1_344B4C",
+    "ActivePowerup": "fn_1_344BF0",
+    "inventoryProperties": "lbl_1_bss_2C108",
+    "one": "lbl_1_rodata_21368",
+    "noPowerup": "lbl_1_bss_2C17C",
+    "$engine": "CompareNames"
+  },
+  "UsePowerup": {
+    "UsePowerup": "fn_1_344D34",
+    "SpawnPowerup": "fn_1_1828C4",
+    "powerupTemplates": "lbl_1_bss_2C1C0",
+    "inventoryProperties": "lbl_1_bss_2C108",
+    "one": "lbl_1_rodata_21368",
+    "zero": "lbl_1_rodata_21348",
+    "$engine": "world"
+  },
+  "InventoryRefill": {
+    "RefillPaint": "fn_1_344FD4",
+    "RefillThinner": "fn_1_34505C",
+    "GetMaxTickets": "fn_1_3450E4",
+    "inventoryProperties": "lbl_1_bss_2C108",
+    "zero": "lbl_1_rodata_21348"
+  },
+  "InitItemEvent": {
+    "InitItemEvent": "fn_1_344298",
+    "itemTable": "lbl_1_data_2F1C8",
+    "$engine": "RetainName"
+  },
+  "MessageText": {
+    "MessageFailed": "fn_1_146AA4",
+    "AppendMessage": "fn_1_146B14",
+    "$engine": "GetMessage AppendString"
+  },
+  "MessageName": {
+    "AppendItemName": "fn_1_147884",
+    "$engine": "AppendString"
   }
 }

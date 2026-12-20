@@ -1,6 +1,9 @@
 // The Wii script names identify the callbacks. Each group keeps the
 // original registration order.
 #include "ScriptRegistry.h"
+#if defined(Scripts_AnimEvent_Type)
+#include "../Animation/AnimationTable.h"
+#endif
 
 extern "C" {
 void PushInteger(Registry*, int);
@@ -1658,7 +1661,6 @@ int Script_AnimVarIntGet(ScriptState*);
 int Script_AnimGetEventString(ScriptState*);
 int Script_SetNPCMood(ScriptState*);
 int Script_SetNPCState(ScriptState*);
-#include "../Animation/AnimationTable.h"
 void InitMap(void*, const char*);
 void ReleaseMap(void*, int);
 void ReleaseArray(AnimationTable*, int);

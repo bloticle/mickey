@@ -12794,7 +12794,7 @@ Code/Engine/Scripting/Script_GetEntityGroupSize.cpp:
 Code/Engine/Scripting/GameSession.cpp:
     .text start:0x001F78B0 end:0x001F78C8
 
-Code/Engine/Scripting/TicketCount.cpp:
+Code/Engine/Components/TicketCount.cpp:
     .text start:0x00345198 end:0x00345208
 
 Code/Engine/Scripting/DialogOptions.cpp:
@@ -12960,3 +12960,30 @@ Code/Engine/Scripting/Script_SetThinnerMax.cpp:
 
 Code/Engine/Scripting/Script_Damage.cpp:
     .text start:0x0032227C end:0x003224D4
+
+Code/Engine/Components/SketchIndex.cpp:
+    .text start:0x00343724 end:0x00343844
+
+Code/Engine/Components/InventorySetCount.cpp:
+    .text start:0x00344724 end:0x00344990
+
+Code/Engine/Components/InventoryQueries.cpp:
+    .text start:0x00344990 end:0x00344B4C
+
+Code/Engine/Components/InventoryPowerups.cpp:
+    .text start:0x00344B4C end:0x00344D34
+
+Code/Engine/Components/UsePowerup.cpp:
+    .text start:0x00344D34 end:0x00344FD4
+
+Code/Engine/Components/InventoryRefill.cpp:
+    .text start:0x00344FD4 end:0x00345138
+
+Code/Engine/Components/InitItemEvent.cpp:
+    .text start:0x00344298 end:0x00344324
+
+Code/Engine/Scripting/MessageText.cpp:
+    .text start:0x00146AA4 end:0x00146B50
+
+Code/Engine/Scripting/MessageName.cpp:
+    .text start:0x00147884 end:0x0014789C
