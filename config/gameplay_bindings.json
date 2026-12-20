@@ -694,7 +694,7 @@
     "SetCombatIdle": "fn_1_90CB0",
     "DisableAbility": "fn_1_8F05C",
     "EnableAbility": "fn_1_8ECE0",
-    "FindInventory": "fn_1_13D64",
+    "GetInventory": "fn_1_13D64",
     "CountSketches": "fn_1_344AE8",
     "ActivatePaintBrush": "fn_1_90CB8",
     "ActivatePaintBrushArgs": "lbl_1_data_490",
@@ -732,9 +732,9 @@
   "PlayerEnableSketches": {
     "$engine": "Intern ReleaseName scriptNames",
     "EnableAbility": "fn_1_8ECE0",
-    "FindInventory": "fn_1_13D64",
+    "GetInventory": "fn_1_13D64",
     "defaultSketchAmount": "lbl_1_rodata_100",
-    "GrantSketch": "fn_1_343884",
+    "AddItem": "fn_1_343884",
     "EnableAllSketches": "fn_1_89E3C"
   },
   "Hud": {
@@ -1042,7 +1042,7 @@
     "GetOwner": "fn_1_242DA4",
     "GetPickup": "fn_1_6A048",
     "GetEntity": "fn_1_242D78",
-    "IsValid": "fn_1_13D64"
+    "GetInventory": "fn_1_13D64"
   },
   "NameRelease": {
     "$engine": "emptyName ReleaseName arenas arenaMode names HashName RemoveName"
@@ -5797,7 +5797,7 @@
     "ReadTickets": "fn_1_345198",
     "ResetTickets": "fn_1_3451EC",
     "inventoryProperties": "lbl_1_bss_2C108",
-    "SetAmount": "fn_1_344724",
+    "SetItemCount": "fn_1_344724",
     "zero": "lbl_1_rodata_21348"
   },
   "DialogOptions": {
@@ -6010,5 +6010,130 @@
     "SetTimeScale": "fn_1_181D38",
     "gameClock": "lbl_1_bss_FFB8",
     "$engine": "world"
+  },
+  "HealthSounds": {
+    "animationDivisor": "lbl_1_data_23E78",
+    "healthSounds": "lbl_1_data_23E7C"
+  },
+  "Script_SetHealth": {
+    "Script_SetHealth": "fn_1_3224D4",
+    "$argument": "Script_SetHealthArgs",
+    "$engine": "Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopHandle world Resolve PopInt",
+    "propertyRegistry": "lbl_1_bss_28264"
+  },
+  "Script_GetHealth": {
+    "Script_GetHealth": "fn_1_322634",
+    "$argument": "Script_GetHealthArgs",
+    "$engine": "Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopHandle world Resolve PushInt",
+    "propertyRegistry": "lbl_1_bss_28264"
+  },
+  "Script_GetLives": {
+    "Script_GetLives": "fn_1_32278C",
+    "$argument": "Script_GetLivesArgs",
+    "$engine": "Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopHandle world Resolve PushInt",
+    "propertyRegistry": "lbl_1_bss_28264"
+  },
+  "Script_SetLives": {
+    "Script_SetLives": "fn_1_3228E8",
+    "$argument": "Script_SetLivesArgs",
+    "$engine": "Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopHandle world Resolve PopInt",
+    "propertyRegistry": "lbl_1_bss_28264"
+  },
+  "Script_AddLife": {
+    "Script_AddLife": "fn_1_322A44",
+    "$argument": "Script_AddLifeArgs",
+    "$engine": "Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopHandle world Resolve",
+    "propertyRegistry": "lbl_1_bss_28264",
+    "healthSounds": "lbl_1_data_23E7C",
+    "PlaySound": "fn_1_31C320"
+  },
+  "Script_SubtractLife": {
+    "Script_SubtractLife": "fn_1_322BE4",
+    "$argument": "Script_SubtractLifeArgs",
+    "$engine": "Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopHandle world Resolve",
+    "propertyRegistry": "lbl_1_bss_28264",
+    "healthSounds": "lbl_1_data_23E7C",
+    "PlaySound": "fn_1_31C320"
+  },
+  "Script_DamageEvent_HasStimulusType": {
+    "Script_DamageEvent_HasStimulusType": "fn_1_323128",
+    "$argument": "DamageEvent_HasStimulusTypeArgs",
+    "$engine": "Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopPointer PopInt PushBool"
+  },
+  "Script_AddItem": {
+    "Script_AddItem": "fn_1_345258",
+    "$argument": "Script_AddItemArgs",
+    "$engine": "Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopHandle world Resolve PopFloat PopName emptyName ReleaseName Intern",
+    "GetInventory": "fn_1_13D64",
+    "AddItem": "fn_1_343884"
+  },
+  "Script_RemoveItem": {
+    "Script_RemoveItem": "fn_1_345428",
+    "$argument": "Script_RemoveItemArgs",
+    "$engine": "Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopHandle world Resolve PopFloat PopName emptyName ReleaseName",
+    "GetInventory": "fn_1_13D64",
+    "RemoveItem": "fn_1_344324"
+  },
+  "Script_SetItemCount": {
+    "Script_SetItemCount": "fn_1_3455D4",
+    "$argument": "Script_SetItemCountArgs",
+    "$engine": "Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopHandle world Resolve PopFloat PopName emptyName ReleaseName",
+    "GetInventory": "fn_1_13D64",
+    "SetItemCount": "fn_1_344724"
+  },
+  "Script_HasItem": {
+    "Script_HasItem": "fn_1_345780",
+    "$argument": "Script_HasItemArgs",
+    "$engine": "Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopHandle world Resolve PopFloat PopName emptyName ReleaseName PushBool",
+    "GetInventory": "fn_1_13D64",
+    "HasItem": "fn_1_344990"
+  },
+  "Script_GetMaxTickets": {
+    "Script_GetMaxTickets": "fn_1_345E8C",
+    "$argument": "Script_GetMaxTicketsArgs",
+    "$engine": "Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopHandle world Resolve PushInt",
+    "GetInventory": "fn_1_13D64",
+    "GetMaxTickets": "fn_1_3450E4"
+  },
+  "Script_StimulusEvent_EffectiveAmount": {
+    "Script_StimulusEvent_EffectiveAmount": "fn_1_288E40",
+    "$argument": "StimulusEvent_EffectiveAmountArgs",
+    "$engine": "Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage PopPointer PopInt PushFloat",
+    "noAmount": "lbl_1_rodata_10B90"
+  },
+  "Script_StimulusEvent_HasStimulusType": {
+    "Script_StimulusEvent_HasStimulusType": "fn_1_2891A8",
+    "$argument": "StimulusEvent_HasStimulusTypeArgs",
+    "$engine": "Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage PopPointer PopInt PushBool"
+  },
+  "Script_SetPaintMax": {
+    "Script_SetPaintMax": "fn_1_345938",
+    "$argument": "Script_SetPaintMaxArgs",
+    "$engine": "Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopHandle PopFloat emptyName RetainName ReleaseName world Resolve",
+    "GetInventory": "fn_1_13D64",
+    "inventoryProperties": "lbl_1_bss_2C108"
+  },
+  "Script_SetThinnerMax": {
+    "Script_SetThinnerMax": "fn_1_345BE0",
+    "$argument": "Script_SetThinnerMaxArgs",
+    "$engine": "Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopHandle PopFloat emptyName RetainName ReleaseName world Resolve",
+    "GetInventory": "fn_1_13D64",
+    "inventoryProperties": "lbl_1_bss_2C108"
+  },
+  "Script_Damage": {
+    "Script_Damage": "fn_1_32227C",
+    "expectedArgs": "lbl_1_data_18B8C",
+    "$engine": "Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopHandle PopFloat Intern DestroyName",
+    "zero": "lbl_1_rodata_1A648",
+    "emptyAlias": "lbl_1_data_DE98",
+    "stimulusTable": "lbl_1_data_9160",
+    "directory": "lbl_1_bss_1CFC8",
+    "AddStimulusType": "fn_1_1F558C",
+    "SetStimulusPosition": "fn_1_1F5614",
+    "SendEvent": "fn_1_1F3FCC",
+    "ReleaseAmounts": "fn_1_1522C",
+    "ReleaseTypes": "fn_1_19E40",
+    "ReleaseTargets": "fn_1_19DC0",
+    "ReleaseEvent": "fn_1_193C"
   }
 }

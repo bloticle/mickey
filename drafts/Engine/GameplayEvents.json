@@ -1,0 +1,12 @@
+{
+  "Script_DamageEvent_EffectiveAmount": {
+    "start": "0x00322FB4",
+    "end": "0x00323128",
+    "bindings": {
+      "Script_DamageEvent_EffectiveAmount": "fn_1_322FB4",
+      "$argument": "DamageEvent_EffectiveAmountArgs",
+      "$engine": "Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopPointer PopInt PushFloat",
+      "noDamage": "lbl_1_rodata_1A648"
+    }
+  }
+}

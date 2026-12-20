@@ -1,3 +1,4 @@
+#include "Components/InventoryComponent.h"
 #include "Entities/EntityLookup.h"
 
 // Partial source. Unmatched methods are isolated at the end of this file.
@@ -101,7 +102,6 @@ __declspec(noinline) void Pickup_ClearMatchingTarget(PickupTargetView* self, con
 EntityView* GetOwner(void*);
 PickupTargetView* GetPickup(EntityView*);
 EntityView* GetEntity(void*);
-int IsValid(EntityView*);
 inline Handle GetHandle(World* manager, EntityView* entity) {
     if (!entity) return Handle();
     return MakeHandle(manager, entity);
@@ -110,7 +110,7 @@ __declspec(noinline) void Pickup_Start(void*, void** args) {
     PickupTargetView* self = GetPickup(GetOwner(args[0]));
     if (!Pickup_HasTarget(self)) {
         EntityView* entity = GetEntity(args[1]);
-        if (IsValid(entity)) {
+        if (GetInventory(entity)) {
             World* manager = world;
             Pickup_SetTarget(self, GetHandle(manager, entity));
         }

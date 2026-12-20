@@ -22,8 +22,8 @@ Run `python -m tools.script_arguments` after rebuilding the engine index to refr
 | `ActivateWatchSketch` | - |  | `03B0CC` | [SketchScripts.cpp](../Code/Engine/Scripting/SketchScripts.cpp) |
 | `AddAffectedEntity` | 2 | `ScriptAddAffectedEntity` | `3715EC` |  |
 | `AddHeroPoints` | 2 | `MickeyScoreManager_AddHeroPoints` | `01CA1C` | [PlayerScore.cpp](../Code/Game/SceneApp/PlayerScore.cpp) |
-| `AddItem` | 3 | `Script_AddItem` | `345258` |  |
-| `AddLife` | 1 | `Script_AddLife` | `322A44` |  |
+| `AddItem` | 3 | `Script_AddItem` | `345258` | [InventoryScripts.cpp](../Code/Engine/Scripting/InventoryScripts.cpp) |
+| `AddLife` | 1 | `Script_AddLife` | `322A44` | [HealthScripts.cpp](../Code/Engine/Scripting/HealthScripts.cpp) |
 | `AddPaintAmmo` | 2 | `Script_AddPaintAmmo` | `2E4BA8` |  |
 | `AddPaladinPoints` | 2 | `MickeyScoreManager_AddHeroPoints` | `01CA1C` | [PlayerScore.cpp](../Code/Game/SceneApp/PlayerScore.cpp) |
 | `AddPhysicsToWorld` | 1 | `RigidBody_AddPhysicsToWorld` | `37F238` |  |
@@ -147,9 +147,9 @@ Run `python -m tools.script_arguments` after rebuilding the engine index to refr
 | `CreateMetric` | 1 | `SceneApp::IScriptCreateMetric` | `0300BC` | [SceneScripts.cpp](../Code/Game/SceneApp/SceneScripts.cpp) |
 | `CSGOnPhantom` | 2 |  | `277020` |  |
 | `CSGOperation` | 5 |  | `277130` |  |
-| `Damage` | 2 | `Script_Damage` | `32227C` |  |
+| `Damage` | 2 | `Script_Damage` | `32227C` | [HealthScripts.cpp](../Code/Engine/Scripting/HealthScripts.cpp) |
 | `DamageEvent_EffectiveAmount` | 2 |  | `322FB4` |  |
-| `DamageEvent_HasStimulusType` | 2 |  | `323128` |  |
+| `DamageEvent_HasStimulusType` | 2 |  | `323128` | [GameplayEvents.cpp](../Code/Engine/Scripting/GameplayEvents.cpp) |
 | `DamageEvent_Instigator` | 1 |  | `322D8C` | [GameplayEvents.cpp](../Code/Engine/Scripting/GameplayEvents.cpp) |
 | `DamageEvent_Source` | 1 |  | `322EA0` | [GameplayEvents.cpp](../Code/Engine/Scripting/GameplayEvents.cpp) |
 | `DamageEvent_SourceStimulusAlias` | 1 |  | `32328C` | [GameplayEvents.cpp](../Code/Engine/Scripting/GameplayEvents.cpp) |
@@ -244,15 +244,15 @@ Run `python -m tools.script_arguments` after rebuilding the engine index to refr
 | `GetHeading` | 1 | `Call_GetHeading` | `26C238` |  |
 | `GetHeadingToPosition` | 2 | `Call_GetHeadingToPosition` | `26C6D0` |  |
 | `GetHeadingToTarget` | 2 | `Call_GetHeadingToTarget` | `26C540` |  |
-| `GetHealth` | 1 | `Script_GetHealth` | `322634` |  |
+| `GetHealth` | 1 | `Script_GetHealth` | `322634` | [HealthScripts.cpp](../Code/Engine/Scripting/HealthScripts.cpp) |
 | `GetHeroPercent` | 1 |  | `015BC8` | [PlayerScore.cpp](../Code/Game/SceneApp/PlayerScore.cpp) |
 | `GetIsQuestGiver` | 1 | `Script_GetIsQuestGiver` | `314C80` |  |
 | `GetLeft` | 1 | `Call_GetLeft` | `26BCC8` | [WorldScripts.cpp](../Code/Engine/Scripting/WorldScripts.cpp) |
 | `GetLetterbox` | 0 | `MickeyCameraController_GetLetterbox` | `00D8C0` | [CameraController.cpp](../Code/Game/SceneApp/CameraController.cpp) |
-| `GetLives` | 1 | `Script_GetLives` | `32278C` |  |
+| `GetLives` | 1 | `Script_GetLives` | `32278C` | [HealthScripts.cpp](../Code/Engine/Scripting/HealthScripts.cpp) |
 | `GetMaxAngle` | 1 | `Script_GetMaxAngle` | `3DBCC0` |  |
 | `GetMaxRange` | 1 | `Script_GetMaxRange` | `3DB9F0` |  |
-| `GetMaxTickets` | 1 | `Script_GetMaxTickets` | `345E8C` |  |
+| `GetMaxTickets` | 1 | `Script_GetMaxTickets` | `345E8C` | [InventoryScripts.cpp](../Code/Engine/Scripting/InventoryScripts.cpp) |
 | `GetMinAngle` | 1 | `Script_GetMinAngle` | `3DBB58` |  |
 | `GetMinRange` | 1 | `Script_GetMinRange` | `3DB888` |  |
 | `GetName` | 1 | `Call_GetName` | `2694F0` | [WorldScripts.cpp](../Code/Engine/Scripting/WorldScripts.cpp) |
@@ -289,7 +289,7 @@ Run `python -m tools.script_arguments` after rebuilding the engine index to refr
 | `GrabCameraNif` | 4 | `MickeyCameraController_CutNif` | `00F814` | [CameraController.cpp](../Code/Game/SceneApp/CameraController.cpp) |
 | `GuardianController_SetTarget` | 2+ |  | `07ED58` |  |
 | `HasCollectible` | 1 | `PlayerHasCollectible` | `111C10` | [Collectibles.cpp](../Code/Game/SceneApp/Collectibles.cpp) |
-| `HasItem` | 3 | `Script_HasItem` | `345780` |  |
+| `HasItem` | 3 | `Script_HasItem` | `345780` | [InventoryScripts.cpp](../Code/Engine/Scripting/InventoryScripts.cpp) |
 | `Hide` | 1 |  | `263D34` |  |
 | `HideDropdownCounter` | 0 | `DropDownCounter_HideDropdownCounter` | `0EE640` |  |
 | `HideHud` | 0 |  | `0073BC` | [Hud.cpp](../Code/Game/SceneApp/Hud.cpp) |
@@ -370,7 +370,7 @@ Run `python -m tools.script_arguments` after rebuilding the engine index to refr
 | `ReleaseCamera` | 2 | `MickeyCameraController_EndCut` | `00F968` | [CameraController.cpp](../Code/Game/SceneApp/CameraController.cpp) |
 | `ReleaseSecondaryCameraTarget` | 1 | `MickeyCameraController_ReleaseSecondaryCameraTarget` | `00F238` | [CameraController.cpp](../Code/Game/SceneApp/CameraController.cpp) |
 | `RemoveAffectedEntity` | 2 | `ScriptRemoveAffectedEntity` | `371778` |  |
-| `RemoveItem` | 3 | `Script_RemoveItem` | `345428` |  |
+| `RemoveItem` | 3 | `Script_RemoveItem` | `345428` | [InventoryScripts.cpp](../Code/Engine/Scripting/InventoryScripts.cpp) |
 | `RemovePhysicsFromWorld` | 1 | `RigidBody_RemovePhysicsFromWorld` | `37F0DC` |  |
 | `RequestRobotArmChangeIdle` | 2 |  | `05E32C` |  |
 | `RequestRobotArmElectrocute` | 3 |  | `05E174` |  |
@@ -439,14 +439,14 @@ Run `python -m tools.script_arguments` after rebuilding the engine index to refr
 | `SetGroundPlaneActive` | 1 | `MickeyCameraController_SetGroundPlaneActive` | `0116FC` |  |
 | `SetGuardianSystemVisible` | 2 | `MickeyPlaystyleManager_SetGuardianSystemVisible` | `015DB4` | [PlayerScore.cpp](../Code/Game/SceneApp/PlayerScore.cpp) |
 | `SetHeading` | 2 | `Call_SetHeading` | `26C3B0` |  |
-| `SetHealth` | 2 | `Script_SetHealth` | `3224D4` |  |
+| `SetHealth` | 2 | `Script_SetHealth` | `3224D4` | [HealthScripts.cpp](../Code/Engine/Scripting/HealthScripts.cpp) |
 | `SetHudFor2D` | 2 | `GameState::SetHudFor2D` | `1F93B8` |  |
 | `SetInitialValue` | 2 | `Script_SetInitialValue` | `35CFDC` | [LogicScripts.cpp](../Code/Engine/Scripting/LogicScripts.cpp) |
 | `SetIsQuestGiver` | 2 | `Script_SetIsQuestGiver` | `314DE8` |  |
-| `SetItemCount` | 3 | `Script_SetItemCount` | `3455D4` |  |
+| `SetItemCount` | 3 | `Script_SetItemCount` | `3455D4` | [InventoryScripts.cpp](../Code/Engine/Scripting/InventoryScripts.cpp) |
 | `SetLedgeGrabEnabled` | 2 | `MMC_SetLedgeGrabEnabled` | `09C5E4` | [MickeyPlayerMotionControllerComponent.cpp](../Code/Engine/Components/MickeyPlayerMotionControllerComponent.cpp) |
 | `SetLetterbox` | 1 | `MickeyCameraController_SetLetterbox` | `00D9C4` | [CameraController.cpp](../Code/Game/SceneApp/CameraController.cpp) |
-| `SetLives` | 2 | `Script_SetLives` | `3228E8` |  |
+| `SetLives` | 2 | `Script_SetLives` | `3228E8` | [HealthScripts.cpp](../Code/Engine/Scripting/HealthScripts.cpp) |
 | `SetLookAtTarget` | 2 | `AI_SetLookAtTarget` | `18518C` |  |
 | `SetMap` | 3 | `GameState::SetMapInfo` | `1F94D4` |  |
 | `SetNextPatrolNode` | 2 |  | `301200` |  |
@@ -454,7 +454,7 @@ Run `python -m tools.script_arguments` after rebuilding the engine index to refr
 | `SetNPCMood` | 2 | `Script_SetNPCMood` | `2EA0E8` | [AnimationScripts.cpp](../Code/Engine/Animation/AnimationScripts.cpp) |
 | `SetNPCState` | 2 | `Script_SetNPCState` | `2EA264` | [AnimationScripts.cpp](../Code/Engine/Animation/AnimationScripts.cpp) |
 | `SetOverrideTurnRate` | 2 | `Script_SetOverrideTurnRate` | `30B780` | [MotionScripts.cpp](../Code/Engine/Components/MotionScripts.cpp) |
-| `SetPaintMax` | 3 | `Script_SetPaintMax` | `345938` |  |
+| `SetPaintMax` | 3 | `Script_SetPaintMax` | `345938` | [InventoryScripts.cpp](../Code/Engine/Scripting/InventoryScripts.cpp) |
 | `SetParent` | 2 | `Call_SetParent` | `357304` |  |
 | `SetParentEntity` | 2 | `Call_SetParentEntity` | `35714C` |  |
 | `SetPercentGameSpeed` | 1 |  | `265368` |  |
@@ -498,7 +498,7 @@ Run `python -m tools.script_arguments` after rebuilding the engine index to refr
 | `SetStayInCombatIdle` | 2 | `MickeyPlayerController_SetStayInCombatIdle` | `091C14` | [MickeyPlayerControllerComponent.cpp](../Code/Engine/Components/MickeyPlayerControllerComponent.cpp) |
 | `SetStompHeightJumpMultiplier` | 2 | `Script_SetStompHeightJumpMultiplier` | `09C49C` | [MickeyPlayerMotionControllerComponent.cpp](../Code/Engine/Components/MickeyPlayerMotionControllerComponent.cpp) |
 | `SetTarget` | 2 |  | `2647E8` |  |
-| `SetThinnerMax` | 3 | `Script_SetThinnerMax` | `345BE0` |  |
+| `SetThinnerMax` | 3 | `Script_SetThinnerMax` | `345BE0` | [InventoryScripts.cpp](../Code/Engine/Scripting/InventoryScripts.cpp) |
 | `SetTicketsVisible` | 1 |  | `1F9628` |  |
 | `SetTransformation` | 3 | `Call_SetTransformation` | `26B29C` |  |
 | `SetTravelCameraValues` | 3 | `MickeyCameraController_SetTravelCamera` | `010EC4` | [CameraController.cpp](../Code/Game/SceneApp/CameraController.cpp) |
@@ -550,8 +550,8 @@ Run `python -m tools.script_arguments` after rebuilding the engine index to refr
 | `StimulusEvent_Center` | 1 |  | `289400` | [EventScripts.cpp](../Code/Engine/Scripting/EventScripts.cpp) |
 | `StimulusEvent_DirectHit` | 1 |  | `2890A8` | [EventScripts.cpp](../Code/Engine/Scripting/EventScripts.cpp) |
 | `StimulusEvent_Direction` | 1 |  | `288FA8` | [EventScripts.cpp](../Code/Engine/Scripting/EventScripts.cpp) |
-| `StimulusEvent_EffectiveAmount` | 2 |  | `288E40` |  |
-| `StimulusEvent_HasStimulusType` | 2 |  | `2891A8` |  |
+| `StimulusEvent_EffectiveAmount` | 2 |  | `288E40` | [EventScripts.cpp](../Code/Engine/Scripting/EventScripts.cpp) |
+| `StimulusEvent_HasStimulusType` | 2 |  | `2891A8` | [EventScripts.cpp](../Code/Engine/Scripting/EventScripts.cpp) |
 | `StimulusEvent_Instigator` | 1 |  | `288C30` | [EventScripts.cpp](../Code/Engine/Scripting/EventScripts.cpp) |
 | `StimulusEvent_Source` | 1 |  | `288D38` | [EventScripts.cpp](../Code/Engine/Scripting/EventScripts.cpp) |
 | `StimulusEvent_SourceStimulusAlias` | 1 |  | `289300` | [EventScripts.cpp](../Code/Engine/Scripting/EventScripts.cpp) |
@@ -566,7 +566,7 @@ Run `python -m tools.script_arguments` after rebuilding the engine index to refr
 | `StoreEndgameData` | 0 | `SceneApp::IScriptStoreEndgameData` | `02FBD0` | [SceneScripts.cpp](../Code/Game/SceneApp/SceneScripts.cpp) |
 | `StreamInteriorZone` | 1 | `SceneApp::IScriptStreamInterior` | `02F6CC` | [SceneScripts.cpp](../Code/Game/SceneApp/SceneScripts.cpp) |
 | `StreamPart` | 1 | `SceneApp::IScriptStreamZones` | `02F5A0` | [SceneScripts.cpp](../Code/Game/SceneApp/SceneScripts.cpp) |
-| `SubtractLife` | 1 | `Script_SubtractLife` | `322BE4` |  |
+| `SubtractLife` | 1 | `Script_SubtractLife` | `322BE4` | [HealthScripts.cpp](../Code/Engine/Scripting/HealthScripts.cpp) |
 | `TargetSetEvent_NewTarget` | 1 |  | `2D5EB8` | [GameplayEvents.cpp](../Code/Engine/Scripting/GameplayEvents.cpp) |
 | `TargetSetEvent_OldTarget` | 1 |  | `2D5FC0` | [GameplayEvents.cpp](../Code/Engine/Scripting/GameplayEvents.cpp) |
 | `TeleportToEntity` | 2+ | `Call_TeleportToEntity` | `26B098` |  |

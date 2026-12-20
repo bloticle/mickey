@@ -14,6 +14,16 @@ struct Stimulus : EventHeader {
     EventVector direction, center;
     char unknown40[8];
     const char* alias;
+    int* types;
+    unsigned short count, capacity;
+    char unknown54[8];
+    float* effectiveAmounts;
+
+    int FindType(int type) const {
+        for (unsigned short i = 0; i < count; ++i)
+            if (types[i] == type) return i;
+        return -1;
+    }
 };
 struct DamageEvent : EventHeader {
     char unknown10[8];

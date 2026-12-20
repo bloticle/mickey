@@ -2,14 +2,14 @@
 
 Counts cover linked source ranges in the mixed build. Eight bytes of DOL zero-initialized arena state are excluded from file totals. The REL exception index remains unrecovered. Offsets and addresses are hexadecimal. BSS occupies no file bytes.
 
-**1,309,880 of 14,124,120 file bytes** are attributed to linked source (9.2741%). Both binaries still depend on retail objects.
+**1,317,548 of 14,124,120 file bytes** are attributed to linked source (9.3284%). Both binaries still depend on retail objects.
 
 | Target | Recovered | Remaining |
 |---|---:|---:|
 | sys/main.dol | 3,848 | 7,314,648 |
-| files/MickeyF213923.213924.rel | 1,306,032 | 5,499,592 |
+| files/MickeyF213923.213924.rel | 1,313,700 | 5,491,924 |
 
-Named source files account for 675,708 REL code bytes. Another 290,384 bytes come from shared implementations whose class identities are unresolved.
+Named source files account for 683,096 REL code bytes. Another 290,384 bytes come from shared implementations whose class identities are unresolved.
 
 ## Unidentified REL classes
 
@@ -56,14 +56,16 @@ Named source files account for 675,708 REL code bytes. Another 290,384 bytes com
 | [MickeyPlayerMotionControllerComponent.cpp](Code/Engine/Components/MickeyPlayerMotionControllerComponent.cpp) | 4,012 |
 | [Brush.cpp](Code/Game/SceneApp/Brush.cpp) | 3,984 |
 | [InterfaceForwarding.cpp](Code/Engine/Components/InterfaceForwarding.cpp) | 3,896 |
+| [GameplayEvents.cpp](Code/Engine/Scripting/GameplayEvents.cpp) | 3,824 |
 | [ComponentMetadata.cpp](Code/Engine/Components/ComponentMetadata.cpp) | 3,716 |
+| [EventScripts.cpp](Code/Engine/Scripting/EventScripts.cpp) | 3,600 |
 | [JPSComponentTemplate.cpp](Code/Engine/Components/JPSComponentTemplate.cpp) | 3,524 |
-| [GameplayEvents.cpp](Code/Engine/Scripting/GameplayEvents.cpp) | 3,468 |
+| [InventoryScripts.cpp](Code/Engine/Scripting/InventoryScripts.cpp) | 3,496 |
 | [Hud.cpp](Code/Game/SceneApp/Hud.cpp) | 3,460 |
 | [LogicComponents.cpp](Code/Engine/Components/LogicComponents.cpp) | 3,416 |
 | [DescriptorMethods.cpp](Code/Engine/Components/DescriptorMethods.cpp) | 3,308 |
 | [ComponentInitialization.cpp](Code/Engine/Components/ComponentInitialization.cpp) | 2,972 |
-| [EventScripts.cpp](Code/Engine/Scripting/EventScripts.cpp) | 2,896 |
+| [HealthScripts.cpp](Code/Engine/Scripting/HealthScripts.cpp) | 2,832 |
 | [BeetleworxCrawlerSpin.cpp](Code/Game/AI/BeetleworxCrawlerSpin.cpp) | 2,796 |
 | [CountdownTimer.cpp](Code/Game/SceneApp/CountdownTimer.cpp) | 2,772 |
 | [GameClock.cpp](Code/Engine/GameClock.cpp) | 2,680 |
@@ -124,17 +126,18 @@ Named source files account for 675,708 REL code bytes. Another 290,384 bytes com
 | [ComponentDispatch.cpp](Code/Engine/Components/ComponentDispatch.cpp) | 74,248 |
 | [ScriptArguments.cpp](Code/Engine/Scripting/ScriptArguments.cpp) | 2,000 |
 | [DeathRewardPalettes.cpp](Code/Engine/Components/DeathRewardPalettes.cpp) | 544 |
+| [HealthScripts.cpp](Code/Engine/Scripting/HealthScripts.cpp) | 280 |
 
 ## files/MickeyF213923.213924.rel
 
 | Region | File offset | Address | Bytes | Recovered |
 |---|---:|---:|---:|---:|
 | header + table | 00000000 |  | 324 | 0 |
-| section 1 (code) | 00000144 |  | 4899484 | 967596 |
+| section 1 (code) | 00000144 |  | 4899484 | 974984 |
 | section 2 | 004AC3E0 |  | 170712 | 150032 |
 | section 3 | 004D5EB8 |  | 276 | 4 |
 | section 4 | 004D5FCC |  | 12 | 8 |
-| section 7 | 004D5FD8 |  | 309600 | 188392 |
+| section 7 | 004D5FD8 |  | 309600 | 188672 |
 | section 8 |  |  | 461836 | 0 |
 | imports | 00521938 |  | 16 | 0 |
 | relocations | 00521948 |  | 1425200 | 0 |

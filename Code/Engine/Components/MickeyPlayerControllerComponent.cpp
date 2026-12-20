@@ -1,3 +1,4 @@
+#include "Components/InventoryComponent.h"
 #include "Scripting/ScriptArgs.h"
 
 // Unknown virtual slots retain their Wii byte offsets.
@@ -45,7 +46,6 @@ struct Player {
     AbilityList sketches;
 };
 struct Brush;
-struct Inventory;
 
 extern "C" {
 // The ability commands use the shared "All" reason string.
@@ -61,7 +61,6 @@ void EnableBrushGroup(Player*);
 void EnableBlastGroup(Player*);
 void DisablePaintThinner(Player*, bool);
 void DisableSketches(Player*, bool);
-Inventory* FindInventory(EntityView*);
 int CountSketches(Inventory*, const Name&);
 void SetDripsVisible(Player*, bool, int);
 
@@ -90,7 +89,6 @@ void EnableBlastGroup(Player* player) {
 
 #ifdef RANGE_PlayerEnableSketches
 extern const float defaultSketchAmount;
-void GrantSketch(Inventory*, const Name&, float, int, const Name&);
 
 inline void EnableSketch(Player* player, int i) {
     ReturnedName name = player->sketches[i]->GetName();
@@ -100,14 +98,14 @@ inline void EnableSketch(Player* player, int i) {
 
 inline void GrantDefaultAmount(Inventory* inventory, const Name& sketch) {
     Name source = {Intern(0)};
-    GrantSketch(inventory, sketch, defaultSketchAmount, 0, source);
+    AddItem(inventory, sketch, defaultSketchAmount, 0, source);
     ReleaseName(&source);
 }
 
 void EnableAllSketches(Player* player) {
     PlayerOwner* owner = player->owner;
     EntityView* entity = owner;
-    Inventory* inventory = FindInventory(entity);
+    Inventory* inventory = GetInventory(entity);
     for (int i = 0; i < player->sketches.count; ++i) {
         EnableSketch(player, i);
 
@@ -427,7 +425,7 @@ int GetSketchCount(ScriptState* state) {
         ReleaseArgs(&args, -1);
         return 1;
     }
-    Inventory* inventory = FindInventory(entity);
+    Inventory* inventory = GetInventory(entity);
     if (!inventory) {
         PushInt(&args, 0);
         ReleaseName(&name);

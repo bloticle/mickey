@@ -179,4 +179,41 @@ int Script_DeathEvent_DeathType(ScriptState* state) {
     return 1;
 }
 #endif
+
+extern const float noDamage;
+void PushFloat(ScriptArgs*, float);
+
+// REL 0x322FB4. Register allocation differs for the stimulus and type count.
+#ifdef DRAFT_Script_DamageEvent_EffectiveAmount
+int Script_DamageEvent_EffectiveAmount(ScriptState* state) {
+    ScriptArgs args = {state};
+    CheckArguments(args, 2, "DamageEvent_EffectiveAmount");
+    const void* pointer;
+    int type;
+    PopInt(&args, type);
+    PopPointer(&args, pointer);
+    const DamageEvent* event = static_cast<const DamageEvent*>(pointer);
+    const Stimulus* stimulus = event->stimulus;
+    int index = stimulus->FindType(type);
+    PushFloat(&args, index == -1 ? noDamage : stimulus->effectiveAmounts[(unsigned short)index]);
+    ReleaseArgs(&args, -1);
+    return 1;
+}
+#endif
+
+#ifdef RANGE_Script_DamageEvent_HasStimulusType
+int Script_DamageEvent_HasStimulusType(ScriptState* state) {
+    ScriptArgs args = {state};
+    CheckArguments(args, 2, "DamageEvent_HasStimulusType");
+    const void* pointer;
+    int type;
+    PopInt(&args, type);
+    PopPointer(&args, pointer);
+    const DamageEvent* event = static_cast<const DamageEvent*>(pointer);
+    int index = event->stimulus->FindType(type);
+    PushBool(&args, index != -1);
+    ReleaseArgs(&args, -1);
+    return 1;
+}
+#endif
 }

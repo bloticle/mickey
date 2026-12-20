@@ -8,4 +8,9 @@ struct Health : ComponentProperties {
     char reserved32[0x44-0x32];
     float health;
 };
-struct QueryRegistry { char reserved[0x10]; PropertyDescriptor* descriptor; };
+struct QueryRegistry {
+    PropertyDescriptor* health;
+    char unknown04[8];
+    PropertyDescriptor* lives;
+    PropertyDescriptor* descriptor;
+};

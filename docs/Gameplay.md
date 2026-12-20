@@ -30,6 +30,16 @@ The [dispatch table evidence](ComponentLookup.md) connects name getters to type 
 
 The [script registry](../Code/Engine/Scripting/ScriptRegistry.cpp) lists script names beside their callbacks. Follow a name such as `"ShowHud"` into [Hud.cpp](../Code/Game/SceneApp/Hud.cpp) to see its argument checks and UI calls. The [pooling step](Research.md#shared-wii-strings) preserves the original string addresses.
 
+## Health, lives and inventory
+
+[HealthScripts.cpp](../Code/Engine/Scripting/HealthScripts.cpp) shows two ways scripts change health. SetHealth writes an integer property directly. Damage sends event 15 with the target handle and an amount for stimulus type 2. The event owns three lists for stimulus types, amounts and effective amounts. [EventArgs.h](../Code/Engine/Scripting/EventArgs.h) searches the type list and uses its index to read the corresponding result.
+
+SubtractLife decrements a positive life count. It still writes the count and plays the loss sound when the count is already zero. The six writable sound names occupy 276 bytes in the REL, including the final alignment padding. The spelling "Play_Mickey_Losses_Life" comes directly from retail.
+
+[InventoryScripts.cpp](../Code/Engine/Scripting/InventoryScripts.cpp) resolves the supplied entity for item operations. SetPaintMax and SetThinnerMax consume the handle argument but look up the player through the world. Each writes the segment amount and maximum before clamping the current supply. Raising the limit leaves the current supply unchanged.
+
+[InventoryComponent.h](../Code/Engine/Components/InventoryComponent.h) ties those callbacks to the ticket counter, player pickup checks and default sketch grants. The first six descriptors form two groups of three for paint and thinner. The seventh holds the ticket count.
+
 ## AI targets and blackboard
 
 The [brain scripts](../Code/Game/AI/BrainScripts.cpp) expose 14 pairs of blackboard getters and setters. A missing actor or brain makes every getter push integer zero, including the ones that normally return a handle, a boolean or a float. Setters leave the state alone in that case.

@@ -25,3 +25,7 @@ Run `python drafts/check.py` for a length comparison. Full linked verification i
 ## Watch sketch
 
 [SketchScripts.cpp](../Code/Engine/Scripting/SketchScripts.cpp) includes the deactivation callback and the sketch value getter. The callback rescales linear and angular velocity on the first body of each eligible actor. It calls the physics setters only when a spatial component changes by more than 0.001. The 22 direct calls between register save and restore target the same functions in order. CodeWarrior emits 1,324 bytes against 1,236 in retail and saves registers starting at r14 instead of r18. The paired-single math and temporary storage still differ. The getter reads the modifier flag two instructions later than retail. Run `python drafts/check.py` to compare both against their [retail ranges](Engine/SketchScripts.json).
+
+## Damage events
+
+The [effective amount callback](../Code/Engine/Scripting/GameplayEvents.cpp) compiles to the retail length of 372 bytes. Five instruction words differ because the compiler exchanges the registers for the stimulus pointer and the number of stimulus types. All relocations match. The [comparison](Engine/GameplayEvents.json) runs with the other gameplay drafts.

@@ -12906,3 +12906,57 @@ Code/Engine/Scripting/WatchPreviousPause.cpp:
 Code/Engine/WorldTimeScale.cpp:
     .text start:0x00181D38 end:0x00181D90
     .rodata start:0x00010BA0 end:0x00010BA8
+
+Code/Engine/Scripting/HealthSounds.cpp:
+    .data start:0x00023E78 end:0x00023F90
+
+Code/Engine/Scripting/Script_SetHealth.cpp:
+    .text start:0x003224D4 end:0x00322634
+
+Code/Engine/Scripting/Script_GetHealth.cpp:
+    .text start:0x00322634 end:0x0032278C
+
+Code/Engine/Scripting/Script_GetLives.cpp:
+    .text start:0x0032278C end:0x003228E8
+
+Code/Engine/Scripting/Script_SetLives.cpp:
+    .text start:0x003228E8 end:0x00322A44
+
+Code/Engine/Scripting/Script_AddLife.cpp:
+    .text start:0x00322A44 end:0x00322BE4
+
+Code/Engine/Scripting/Script_SubtractLife.cpp:
+    .text start:0x00322BE4 end:0x00322D8C
+
+Code/Engine/Scripting/Script_DamageEvent_HasStimulusType.cpp:
+    .text start:0x00323128 end:0x0032328C
+
+Code/Engine/Scripting/Script_AddItem.cpp:
+    .text start:0x00345258 end:0x00345428
+
+Code/Engine/Scripting/Script_RemoveItem.cpp:
+    .text start:0x00345428 end:0x003455D4
+
+Code/Engine/Scripting/Script_SetItemCount.cpp:
+    .text start:0x003455D4 end:0x00345780
+
+Code/Engine/Scripting/Script_HasItem.cpp:
+    .text start:0x00345780 end:0x00345938
+
+Code/Engine/Scripting/Script_GetMaxTickets.cpp:
+    .text start:0x00345E8C end:0x00346000
+
+Code/Engine/Scripting/Script_StimulusEvent_EffectiveAmount.cpp:
+    .text start:0x00288E40 end:0x00288FA8
+
+Code/Engine/Scripting/Script_StimulusEvent_HasStimulusType.cpp:
+    .text start:0x002891A8 end:0x00289300
+
+Code/Engine/Scripting/Script_SetPaintMax.cpp:
+    .text start:0x00345938 end:0x00345BE0
+
+Code/Engine/Scripting/Script_SetThinnerMax.cpp:
+    .text start:0x00345BE0 end:0x00345E8C
+
+Code/Engine/Scripting/Script_Damage.cpp:
+    .text start:0x0032227C end:0x003224D4

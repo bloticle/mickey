@@ -144,4 +144,37 @@ int Script_StimulusEvent_Center(ScriptState* state) {
     return 1;
 }
 #endif
+
+extern const float noAmount;
+void PushFloat(ScriptArgs*, float);
+
+#ifdef RANGE_Script_StimulusEvent_EffectiveAmount
+int Script_StimulusEvent_EffectiveAmount(ScriptState* state) {
+    ScriptArgs args = {state};
+    CheckArguments(args, 2, "StimulusEvent_EffectiveAmount");
+    const void* pointer;
+    int type;
+    PopInt(&args, type);
+    PopPointer(&args, pointer);
+    const Stimulus* event = static_cast<const Stimulus*>(pointer);
+    int index = event->FindType(type);
+    PushFloat(&args, index == -1 ? noAmount : event->effectiveAmounts[(unsigned short)index]);
+    return 1;
+}
+#endif
+
+#ifdef RANGE_Script_StimulusEvent_HasStimulusType
+int Script_StimulusEvent_HasStimulusType(ScriptState* state) {
+    ScriptArgs args = {state};
+    CheckArguments(args, 2, "StimulusEvent_HasStimulusType");
+    const void* pointer;
+    int type;
+    PopInt(&args, type);
+    PopPointer(&args, pointer);
+    const Stimulus* event = static_cast<const Stimulus*>(pointer);
+    int index = event->FindType(type);
+    PushBool(&args, index != -1);
+    return 1;
+}
+#endif
 }

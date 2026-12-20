@@ -104,6 +104,8 @@ Use quoted literals for shared read-only text in gameplay code. Run `python -m t
 
 Writable names can require separate storage. [DeathRewardPalettes.cpp](../Code/Engine/Components/DeathRewardPalettes.cpp) defines two copies of each palette name. [PropertyDefaults.cpp](../Code/Engine/Components/PropertyDefaults.cpp) uses one during creation and the other when querying a default. Combining them would change the addresses used by those functions.
 
+The [health sound table](../Code/Engine/Scripting/HealthScripts.cpp) uses six writable UTF-16 names at REL .data+0x23E7C. Splitting there aligned the table to the next eight-byte boundary and increased the linked section by eight bytes. The preceding word at 0x23E78 is a writable 1.0f divisor used by the animation routine at .text+0x2E912C. Compiling the divisor and the table together keeps the names at their observed addresses. This grouping reflects linker alignment. The original source file boundary is unknown.
+
 The [pool configuration](../config/string_pools.json) selects a C++ file for each pool. The names describe the contents and the paths are provisional. Each file defines one character array in retail order. Adjacent literals are separated by an explicit null character. The compiler terminates the final string and fills the remaining array space with zeros.
 
 | Source | REL pool base | Distinct strings | Linked bytes |

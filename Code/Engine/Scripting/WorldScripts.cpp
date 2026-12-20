@@ -1,6 +1,6 @@
 #include "GameClock.h"
 #include "Scripting/ScriptContext.h"
-#include "Components/ComponentProperties.h"
+#include "Components/InventoryComponent.h"
 
 struct Session {
     char unknown00[0x66];
@@ -34,9 +34,8 @@ void Velocity(EntityView*, ScriptVector&);
 void GetBasisAxis(EntityView*, ScriptVector&, int);
 float GetEntityScale(EntityView*);
 void SetEntityScale(EntityView*, float);
-PropertyInterface* GetInventory(EntityView*);
-int ReadTickets(PropertyInterface*);
-void ResetTickets(PropertyInterface*);
+int ReadTickets(Inventory*);
+void ResetTickets(Inventory*);
 
 #ifdef RANGE_GameSession
 bool WasQuit(Session* game) { return game->quit; }
@@ -45,17 +44,15 @@ bool WasEnd(Session* game) { return game->ending; }
 #endif
 
 #ifdef RANGE_TicketCount
-extern PropertyDescriptor* inventoryProperties[];
 extern const float zero;
-void SetAmount(PropertyInterface*, const Name*, float);
 
-int ReadTickets(PropertyInterface* inventory) {
+int ReadTickets(Inventory* inventory) {
     float amount;
-    inventory->ReadFloat(&inventoryProperties[6]->fields[0], &amount, 0);
+    inventory->ReadFloat(&inventoryProperties.tickets->fields[0], &amount, 0);
     return (int)amount;
 }
-void ResetTickets(PropertyInterface* inventory) {
-    SetAmount(inventory, &inventoryProperties[6]->fields[0], zero);
+void ResetTickets(Inventory* inventory) {
+    SetItemCount(inventory, inventoryProperties.tickets->fields[0], zero);
 }
 #endif
 
@@ -282,7 +279,7 @@ int Script_GetTicketCount(ScriptState* state) {
     int tickets = 0;
     EntityView* player = Player();
     if (player) {
-        PropertyInterface* inventory = GetInventory(player);
+        Inventory* inventory = GetInventory(player);
         if (inventory) tickets = ReadTickets(inventory);
     }
     PushInt(&args, tickets);
@@ -296,7 +293,7 @@ int Script_ResetTicketCount(ScriptState* state) {
     CheckArguments(args, 0, "Call_ResetTicketCount");
     EntityView* player = Player();
     if (player) {
-        PropertyInterface* inventory = GetInventory(player);
+        Inventory* inventory = GetInventory(player);
         if (inventory) ResetTickets(inventory);
     }
     return Finish(args, 0);

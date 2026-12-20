@@ -900,7 +900,9 @@
     "Script_StimulusEvent_Direction",
     "Script_StimulusEvent_DirectHit",
     "Script_StimulusEvent_SourceStimulusAlias",
-    "Script_StimulusEvent_Center"
+    "Script_StimulusEvent_Center",
+    "Script_StimulusEvent_EffectiveAmount",
+    "Script_StimulusEvent_HasStimulusType"
   ],
   "Code/Engine/Scripting/GameplayEvents.cpp": [
     "Script_BrainEvent_Instigator",
@@ -915,7 +917,8 @@
     "Script_DamageEvent_Instigator",
     "Script_DamageEvent_Source",
     "Script_DamageEvent_SourceStimulusAlias",
-    "Script_DeathEvent_DeathType"
+    "Script_DeathEvent_DeathType",
+    "Script_DamageEvent_HasStimulusType"
   ],
   "Code/Engine/Scripting/JigsawEvents.cpp": [
     "Script_JigsawStateChangedEvent_Position",
@@ -1120,5 +1123,24 @@
     "ClockControls",
     "ClockTimers",
     "WorldTimeScale"
+  ],
+  "Code/Engine/Scripting/HealthScripts.cpp": [
+    "HealthSounds",
+    "Script_SetHealth",
+    "Script_GetHealth",
+    "Script_GetLives",
+    "Script_SetLives",
+    "Script_AddLife",
+    "Script_SubtractLife",
+    "Script_Damage"
+  ],
+  "Code/Engine/Scripting/InventoryScripts.cpp": [
+    "Script_AddItem",
+    "Script_RemoveItem",
+    "Script_SetItemCount",
+    "Script_HasItem",
+    "Script_GetMaxTickets",
+    "Script_SetPaintMax",
+    "Script_SetThinnerMax"
   ]
 }
