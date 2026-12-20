@@ -1,4 +1,5 @@
 #include "Name.h"
+#include "ReferenceCount.h"
 
 // Partial source. Unmatched methods are isolated at the end of this file.
 #if !(defined(DRAFT_BrushStreamUpdate))
@@ -622,8 +623,6 @@ void ReleaseStreamEntity(Entity* entity) {
 #include "BrushAttachment.h"
 
 extern "C" {
-int OSDisableInterrupts();
-void OSRestoreInterrupts(int);
 Interface* LookupPart(Interface*,Name*);
 void GetOwnerFacing(Interface*,Basis*);
 void* GetSkeleton(Interface*);
@@ -636,16 +635,12 @@ void GetPosition(Interface*,Vector4*);
 
 inline void Retain(Node* node) {
     if (node) {
-        bool state = OSDisableInterrupts();
-        ++node->refs;
-        OSRestoreInterrupts(state);
+        IncrementReference(node->refs);
     }
 }
 inline void Release(Node* node) {
     if (node) {
-        bool state = OSDisableInterrupts();
-        unsigned remaining = --node->refs;
-        OSRestoreInterrupts(state);
+        unsigned remaining = DecrementReference(node->refs);
         if (!remaining) node->DeleteThis();
     }
 }

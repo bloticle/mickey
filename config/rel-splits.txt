@@ -5229,6 +5229,15 @@ Code/Engine/Scripting/Lua/LuaPointers.cpp:
 Code/Engine/Scripting/Lua/LuaPush.cpp:
     .text start:0x003F69A8 end:0x003F6A28
 
+Code/Engine/NameDestroy.cpp:
+    .text start:0x00000714 end:0x00000828
+
+Code/Engine/NameStorage.cpp:
+    .text start:0x00000924 end:0x000009DC
+
+Code/Engine/NameAssignment.cpp:
+    .text start:0x00069824 end:0x000698D8
+
 Code/Engine/NameRelease.cpp:
     .text start:0x00000ABC end:0x00000CD0
 

@@ -3,8 +3,9 @@ import json
 from pathlib import Path
 
 
-def gameplay_bindings():
-    engine = json.loads(Path('config/engine_bindings.json').read_text())
+def gameplay_bindings(engine=None):
+    if engine is None:
+        engine = json.loads(Path('config/engine_bindings.json').read_text())
     units = json.loads(Path('config/gameplay_bindings.json').read_text())
     for unit, symbols in units.items():
         for name in symbols.pop('$engine', '').split():

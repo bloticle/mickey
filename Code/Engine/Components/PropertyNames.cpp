@@ -10,7 +10,6 @@ struct Descriptor {
 
 extern "C" {
 extern char registry[];
-Name* Assign(Name*, const char*);
 
 inline void ClearName(Name& name) {
     if (name.text) {
@@ -21,10 +20,10 @@ inline void ClearName(Name& name) {
 }
 
 inline void ClearDescriptor(Descriptor* descriptor) {
-    Assign(&descriptor->fields[0], 0);
-    Assign(&descriptor->fields[1], 0);
-    Assign(&descriptor->fields[2], 0);
-    Assign(&descriptor->fields[3], 0);
+    AssignName(&descriptor->fields[0], 0);
+    AssignName(&descriptor->fields[1], 0);
+    AssignName(&descriptor->fields[2], 0);
+    AssignName(&descriptor->fields[3], 0);
     if (descriptor)
         descriptor->Destroy(1);
 }

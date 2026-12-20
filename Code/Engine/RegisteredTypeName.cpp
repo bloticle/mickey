@@ -17,7 +17,7 @@ void CopyInstanceName(Name* out) {
     out->text = registeredName.text;
 }
 
-inline void AssignName(const char* text) {
+inline void AssignRegisteredName(const char* text) {
     const char* current = registeredName.text;
     if (current != text) {
         Name previous = {current};
@@ -26,6 +26,6 @@ inline void AssignName(const char* text) {
     }
 }
 
-void InitializeName() { AssignName(names + NAME_OFFSET); }
-void ClearName() { AssignName(0); }
+void InitializeName() { AssignRegisteredName(names + NAME_OFFSET); }
+void ClearName() { AssignRegisteredName(0); }
 }

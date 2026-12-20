@@ -13,8 +13,9 @@ def module(split):
     identities=json.loads(Path('config/component_identity.json').read_text())
     cleanup=json.loads(Path('config/property_cleanup.json').read_text())
     lists=json.loads(Path('config/property_lists.json').read_text())
-    gameplay=gameplay_bindings()
     engine=json.loads(Path('config/engine_bindings.json').read_text())
+
+    gameplay=gameplay_bindings(engine)
 
     def imports(*names):
         return [f'-D{name}={engine[name]}' for name in names]
@@ -91,7 +92,7 @@ def module(split):
                 registry,offset,count,first,second=cleanup[key]
                 address=key.removeprefix('PropertyCleanup_')
                 aliases=['-sdata','0','-sdata2','0','-DCLEAR_PROPERTIES',
-                         '-DAssign=fn_1_69824',*imports('Intern','ReleaseName'),
+                         *imports('AssignName','Intern','ReleaseName'),
                          f'-DClearProperties=fn_1_{address}','-Dregistry='+registry,
                          f'-DPROPERTY_OFFSET={offset}',f'-DPROPERTY_COUNT={count}',
                          f'-DFIRST_NAME={first}',f'-DSECOND_NAME={second}']

@@ -13,5 +13,6 @@ extern const char* const emptyName;
 const char* Intern(const char*);
 void RetainName(Name*);
 void ReleaseName(Name*);
+Name* AssignName(Name*, const char*);
 int CompareNames(const char*, const char*);
 }

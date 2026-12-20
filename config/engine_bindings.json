@@ -51,5 +51,17 @@
   "lua_tothread": "fn_1_3F656C",
   "lua_pushthread": "fn_1_3F69F4",
   "MakeHandle": "fn_1_12397C",
-  "RetainName": "fn_1_1128"
+  "RetainName": "fn_1_1128",
+  "arenas": "lbl_80768CF0",
+  "arenaMode": "lbl_80768D2D",
+  "names": "lbl_80719588",
+  "HashName": "fn_8046F980",
+  "RemoveName": "fn_8046FF50",
+  "DestroyName": "fn_1_714",
+  "DropReference": "fn_1_7D4",
+  "NameBucket": "fn_1_828",
+  "GetHeader": "fn_1_924",
+  "IsStaticText": "fn_1_988",
+  "FreeName": "fn_804FFC94",
+  "AssignName": "fn_1_69824"
 }

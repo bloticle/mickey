@@ -395,12 +395,11 @@
     "$engine": "MakeHandle"
   },
   "PlayerHealthState": {
-    "$engine": "Resolve",
+    "$engine": "world Resolve",
     "FindHealth": "fn_1_1329C",
     "ReadState": "fn_1_324A00",
     "WriteState": "fn_1_324A08",
-    "ExchangePlayerHealthState": "fn_1_324A78",
-    "registryInstance": "lbl_1_bss_111C0"
+    "ExchangePlayerHealthState": "fn_1_324A78"
   },
   "HealthQuery": {
     "ReadState": "fn_1_324A00",
@@ -428,13 +427,12 @@
     "GetRotation": "fn_1_2970D0"
   },
   "HealthState": {
-    "$engine": "Resolve",
+    "$engine": "world Resolve",
     "GetPlayerHealthState": "fn_1_324A10",
     "FindHealth": "fn_1_1329C",
     "ReadState": "fn_1_324A00",
     "WriteState": "fn_1_324A08",
-    "ExchangePlayerHealthState": "fn_1_324A78",
-    "registryInstance": "lbl_1_bss_111C0"
+    "ExchangePlayerHealthState": "fn_1_324A78"
   },
   "HealthRules": {
     "HasOverrideOrCount": "fn_1_324B04",
@@ -464,7 +462,7 @@
     "GetConstFilter": "fn_1_242E84"
   },
   "HealthNotification": {
-    "$engine": "Resolve Intern ReleaseName",
+    "$engine": "world Resolve Intern ReleaseName",
     "AccumulateDamage": "fn_1_324C28",
     "NotifyPlayerHealth": "fn_1_324DF4",
     "ReadHealthRecord": "fn_1_324EF8",
@@ -481,7 +479,6 @@
     "RoundDamage": "fn_80023DF0",
     "threshold": "lbl_1_rodata_1A648",
     "enabledDamageTypes": "lbl_1_bss_282B4",
-    "registryInstance": "lbl_1_bss_111C0",
     "healthStrings": "lbl_1_rodata_1A814"
   },
   "CrawlerEvents": {
@@ -1075,16 +1072,18 @@
     "IsValid": "fn_1_13D64"
   },
   "NameRelease": {
-    "$engine": "emptyName ReleaseName",
-    "arenas": "lbl_80768CF0",
-    "arenaMode": "lbl_80768D2D",
-    "names": "lbl_80719588",
-    "HashName": "fn_8046F980",
-    "RemoveName": "fn_8046FF50"
+    "$engine": "emptyName ReleaseName arenas arenaMode names HashName RemoveName"
   },
   "NameRetain": {
-    "$engine": "emptyName RetainName",
-    "arenas": "lbl_80768CF0",
-    "arenaMode": "lbl_80768D2D"
+    "$engine": "emptyName RetainName arenas arenaMode"
+  },
+  "NameDestroy": {
+    "$engine": "emptyName names RemoveName NameBucket GetHeader IsStaticText DestroyName DropReference FreeName"
+  },
+  "NameAssignment": {
+    "$engine": "emptyName names RemoveName NameBucket GetHeader IsStaticText AssignName Intern DropReference"
+  },
+  "NameStorage": {
+    "$engine": "arenas arenaMode GetHeader IsStaticText"
   }
 }

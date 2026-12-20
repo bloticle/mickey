@@ -1,14 +1,12 @@
+#include "Entities/EntityLookup.h"
 #include "Name.h"
 
 // Health state and player lookup. The gameplay meaning of the state byte
 // is still uncertain. It can override the usual health and property checks.
 #include "HealthComponent.h"
 
-struct StateRegistry { unsigned char reserved[0x68]; unsigned handle; };
 extern "C" {
-extern StateRegistry* registryInstance;
-void* Resolve(StateRegistry*, unsigned*);
-Health* FindHealth(void*);
+Health* FindHealth(EntityView*);
 extern QueryRegistry propertyRegistry;
 extern const float threshold;
 const bool& ReadOverride(Health*);
@@ -25,9 +23,9 @@ __declspec(noinline) void WriteState(Health* self, int value) {
 
 int GetPlayerHealthState() {
     int result = 0;
-    StateRegistry* registry = registryInstance;
-    unsigned handle = registry->handle;
-    void* entry = handle == 0 ? 0 : Resolve(registry, &handle);
+    World* registry = world;
+    Handle handle = registry->player;
+    EntityView* entry = handle.id == 0 ? 0 : Resolve(registry, handle);
     Health* state = FindHealth(entry);
     if (state)
         result = ReadState(state);
@@ -43,11 +41,11 @@ void WriteState(Health*, int);
 
 int ExchangePlayerHealthState(int value) {
     int previous = 0;
-    StateRegistry* registry = registryInstance;
-    unsigned handle = registry->handle;
-    void* entry;
-    if (handle == 0) entry = 0;
-    else entry = Resolve(registry, &handle);
+    World* registry = world;
+    Handle handle = registry->player;
+    EntityView* entry;
+    if (handle.id == 0) entry = 0;
+    else entry = Resolve(registry, handle);
     Health* state = FindHealth(entry);
     if (state) {
         previous = ReadState(state);
@@ -118,9 +116,8 @@ struct DamageSource {
     }
 };
 
-struct EntityInterface { char unknown; };
 struct EntityBase { char unknown[8]; };
-struct Owner : EntityBase, EntityInterface {};
+struct Owner : EntityBase, EntityView {};
 struct HealthOwner { char unknown00[0x1C]; Owner* owner; };
 struct Controller;
 // The message constructor at 0x20D8A8 constructs four 16-byte fields.
@@ -131,7 +128,7 @@ extern "C" {
 extern unsigned char enabledDamageTypes[];
 extern const char healthStrings[];
 int CheckHealth(Health*, int);
-Controller* GetController(EntityInterface*);
+Controller* GetController(EntityView*);
 int GetMotionState(Controller*);
 double RoundDamage(double);
 
@@ -175,10 +172,10 @@ void SendUpdate(PlayerUpdate*);
 void DestroyUpdate(PlayerUpdate*, int);
 
 void NotifyPlayerHealth(HealthOwner* self, int value) {
-    StateRegistry* registry = registryInstance;
-    unsigned handle = registry->handle;
-    void* player = handle == 0 ? 0 : Resolve(registry, &handle);
-    EntityInterface* owner = self->owner;
+    World* registry = world;
+    Handle handle = registry->player;
+    EntityView* player = handle.id == 0 ? 0 : Resolve(registry, handle);
+    EntityView* owner = self->owner;
     if (owner != player)
         return;
 

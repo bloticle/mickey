@@ -121,6 +121,9 @@
   ],
   "Code/Engine/Name.cpp": [
     "NameRelease",
-    "NameRetain"
+    "NameRetain",
+    "NameDestroy",
+    "NameStorage",
+    "NameAssignment"
   ]
 }

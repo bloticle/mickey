@@ -1,4 +1,5 @@
 #include "Name.h"
+#include "ReferenceCount.h"
 
 // Managed strings store the reference count and bucket metadata before the text.
 struct NameHeader {
@@ -15,8 +16,6 @@ extern "C" {
 extern Arena* arenas[];
 extern unsigned char arenaMode;
 extern NameTable* names;
-int OSDisableInterrupts();
-void OSRestoreInterrupts(int);
 unsigned strlen(const char*);
 unsigned HashName(const char*, unsigned);
 void RemoveName(NameTable*, Name*, unsigned);
@@ -49,9 +48,7 @@ void ReleaseName(Name* name) {
     const char* text = ReadText(name);
     NameHeader* header = Header(text);
     unsigned bucket = Bucket(text);
-    bool enabled = OSDisableInterrupts() != 0;
-    unsigned remaining = --header->refs;
-    OSRestoreInterrupts(enabled);
+    unsigned remaining = DecrementReference(header->refs);
     // The table itself holds the last reference.
     if (remaining == 1)
         RemoveName(names, name, bucket);
@@ -66,9 +63,63 @@ void RetainName(Name* name) {
     if (IsStatic(name->text))
         return;
     NameHeader* header = Header(ReadText(name));
-    bool enabled = OSDisableInterrupts() != 0;
-    ++header->refs;
-    OSRestoreInterrupts(enabled);
+    IncrementReference(header->refs);
+}
+#endif
+
+#if defined(RANGE_NameDestroy) || defined(RANGE_NameAssignment)
+unsigned DropReference(NameHeader*);
+unsigned NameBucket(Name*);
+NameHeader* GetHeader(const Name*);
+bool IsStaticText(const char*);
+void FreeName(void*, unsigned);
+
+inline void ReleaseStorage(Name* name) {
+    if (name->text == emptyName || IsStaticText(name->text))
+        return;
+    NameHeader* header = GetHeader(name);
+    unsigned bucket = NameBucket(name);
+    if (DropReference(header) == 1)
+        RemoveName(names, name, bucket);
+}
+#endif
+
+#ifdef RANGE_NameDestroy
+Name* DestroyName(Name* name, int mode) {
+    if (name) {
+        ReleaseStorage(name);
+        if (mode > 0)
+            FreeName(name, sizeof(Name));
+    }
+    return name;
+}
+
+unsigned DropReference(NameHeader* header) {
+    return DecrementReference(header->refs);
+}
+#endif
+
+#ifdef RANGE_NameStorage
+NameHeader* GetHeader(const Name* name) {
+    const char* text = ReadText(name);
+    if (IsStatic(text))
+        return (NameHeader*)text;
+    return (NameHeader*)text - 1;
+}
+
+bool IsStaticText(const char* text) {
+    return IsStatic(text);
+}
+#endif
+
+#ifdef RANGE_NameAssignment
+Name* AssignName(Name* name, const char* text) {
+    if (name->text != text) {
+        Name previous = *name;
+        name->text = Intern(text);
+        ReleaseStorage(&previous);
+    }
+    return name;
 }
 #endif
 }
