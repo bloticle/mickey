@@ -40,5 +40,15 @@
   "lua_tolstring": "fn_1_3F634C",
   "lua_tonumber": "fn_1_3F624C",
   "lua_topointer": "fn_1_3F65A4",
-  "lua_type": "fn_1_3F5FB8"
+  "lua_type": "fn_1_3F5FB8",
+  "index2adr": "fn_1_3F572C",
+  "lua_remove": "fn_1_3F5C18",
+  "luaV_tonumber": "fn_1_413B40",
+  "lua_typename": "fn_1_3F5FF4",
+  "lua_isuserdata": "fn_1_3F60F4",
+  "lua_tointeger": "fn_1_3F6298",
+  "lua_tocfunction": "fn_1_3F64C0",
+  "lua_touserdata": "fn_1_3F651C",
+  "lua_tothread": "fn_1_3F656C",
+  "lua_pushthread": "fn_1_3F69F4"
 }

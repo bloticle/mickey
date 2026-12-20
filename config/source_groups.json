@@ -111,5 +111,12 @@
     "ScriptValues",
     "ScriptConversions",
     "ScriptEntities"
+  ],
+  "Code/Engine/Scripting/Lua/lapi.cpp": [
+    "LuaStack",
+    "LuaTypes",
+    "LuaNumbers",
+    "LuaPointers",
+    "LuaPush"
   ]
 }

@@ -1049,5 +1049,24 @@
     "IsNumber": "fn_1_278BF0",
     "StepCollector": "fn_1_278C20",
     "Collect": "fn_1_278C30"
+  },
+  "LuaStack": {
+    "$engine": "lua_gettop lua_settop index2adr lua_remove"
+  },
+  "LuaTypes": {
+    "$engine": "lua_iscfunction lua_isnumber lua_isstring lua_pushvalue lua_type index2adr luaV_tonumber lua_typename lua_isuserdata",
+    "absent": "lbl_1_rodata_28418",
+    "typeNames": "lbl_1_rodata_28F60",
+    "typeStrings": "lbl_1_rodata_26D80"
+  },
+  "LuaNumbers": {
+    "$engine": "lua_toboolean lua_tonumber index2adr luaV_tonumber lua_tointeger",
+    "zeroNumber": "lbl_1_rodata_26D70"
+  },
+  "LuaPointers": {
+    "$engine": "lua_pushnil lua_pushnumber lua_topointer index2adr lua_tocfunction lua_touserdata lua_tothread"
+  },
+  "LuaPush": {
+    "$engine": "lua_pushboolean lua_pushlightuserdata lua_pushthread"
   }
 }

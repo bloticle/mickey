@@ -3,6 +3,13 @@
 
 // Lua API calls made by the Wii script bridge.
 extern "C" {
+void lua_remove(ScriptState*, int);
+const char* lua_typename(ScriptState*, int);
+int lua_isuserdata(ScriptState*, int);
+int lua_tointeger(ScriptState*, int);
+ScriptFunction lua_tocfunction(ScriptState*, int);
+ScriptState* lua_tothread(ScriptState*, int);
+int lua_pushthread(ScriptState*);
 int lua_gettop(ScriptState*);
 void lua_settop(ScriptState*, int);
 int luaL_error(ScriptState*, const char*, ...);

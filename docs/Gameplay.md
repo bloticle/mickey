@@ -92,6 +92,14 @@ The [projectile event routine](../Code/Engine/Components/ProjectileEvent.cpp) cr
 
 The [command index](ScriptCommands.md) lists 480 names from the recovered registration routines. Each row gives the callback and registration call offsets in the game REL. Linked callbacks have recovered source.
 
+### How the engine reads a script argument
+
+The [argument bridge](../Code/Engine/Scripting/ScriptArgs.cpp) sits between the gameplay handlers and the [Lua stack](../Code/Engine/Scripting/Lua/lapi.cpp). On Wii each Lua stack slot occupies 16 bytes. The type tag starts at offset 8. The engine reads the last argument at index -1 and usually removes it by setting the top to -2.
+
+The bridge changes how scripts interpret some values. Lua treats numeric zero as true. The engine's boolean reader checks for numbers first and treats zero as false. It also compares strings against `true` and `false` before falling back to Lua's boolean conversion.
+
+An entity argument can be a name or a pointer value. For a name, the engine looks up a handle in the entity directory and releases the temporary name. For a pointer, it uses the raw 32-bit value as the handle ID. An empty handle produces a null entity.
+
 ## How does the scripted reticle work?
 
 [The HUD handlers](../Code/Game/SceneApp/Hud.cpp) write three integers to `_global.P1_CURSOR_DATA`. The first is the type value 7, followed by X and Y. Omitted coordinates default to zero. The two position commands use the same data but invoke different methods on `Cursor`.
