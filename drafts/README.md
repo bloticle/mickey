@@ -2,6 +2,7 @@
 
 The DRAFT_ sections at the end of the owning class files are excluded from the verified build and recovery totals. The names describe inferred behavior. The compiler still emits different instructions.
 
+- [Property transfer](../Code/Engine/Components/JPSComponentTemplate.cpp) at REL .text+0x1EA0FC sends the first element to scalar targets and resizes array targets before filling each element. CodeWarrior schedules the element-count load later than retail.
 - [Animation sequence properties](../Code/Engine/Components/AnimationComponentGB.cpp) expose two arrays sharing a count. One returns interned names and the other resolves IDs from those names. Both skip serialization. The two indexed readers load the requested name earlier than retail, shifting the descriptor relocations.
 - [Brush stream selection and firing](../Code/Game/SceneApp/Brush.cpp) follows the stream handles, adjusts aim, switches the active stream and checks the projectile interval. The current vector reduction takes three extra instructions. See [the retail trace](../docs/Brush.md).
 - [Pickup update](../Code/Engine/Components/PlayerPickupComponent.cpp) covers delayed activation, movement, detaching the pickup from a parent and the idle bobbing animation. It compiles to the retail size of 1,416 bytes. All 33 direct call targets occur in order, but just 232 of 354 instruction words match at their original positions after local branch resolution.

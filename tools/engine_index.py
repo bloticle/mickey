@@ -234,16 +234,17 @@ def index_references(db):
     files = re.compile(rb'(?:^|(?<=\x00))([\w./\\: -]+\.(?:cpp|h|hpp|inl|c))\x00')
     db.executemany('INSERT INTO prototype_file VALUES (?,?)',
                    ((m[1].decode(), m.start(1)) for m in files.finditer(prototype_module())))
-    member = re.compile(rb'^([A-Za-z_]\w*?)__(\d+)([A-Za-z_]\w*)$')
+    member = re.compile(rb'^([A-Za-z_]\w*?)__(?P<scope>Q2_9MouseTrap)?(\d+)([A-Za-z_]\w*)$')
     def methods():
         for table in wiiu_strings():
             for label in table.split(b'\x00'):
                 m = member.match(label)
                 if not m:
                     continue
-                size = int(m[2])
-                if size and m[3][size:].startswith((b'F', b'CF', b'SF')):
-                    yield m[3][:size].decode(), m[1].decode(), label.decode()
+                size = int(m[3])
+                if size and m[4][size:].startswith((b'F', b'CF', b'SF')):
+                    scope = 'MouseTrap::' if m['scope'] else ''
+                    yield scope + m[4][:size].decode(), m[1].decode(), label.decode()
     db.executemany('INSERT OR IGNORE INTO wiiu_method VALUES (?,?,?)', methods())
 
 

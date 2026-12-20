@@ -1074,9 +1074,9 @@
   "PropertyValue": {
     "$engine": "FindValue"
   },
-  "PropertyDefaults": {
-    "$engine": "DefaultBool RetainName ReleaseName emptyName",
-    "FindEntry": "fn_1_1EA8D8",
+  "JPSComponentTemplate": {
+    "$engine": "DefaultBool RetainName ReleaseName emptyName UpdateEntityPointer FindEntity",
+    "FindProperty": "fn_1_1EA8D8",
     "GetLength": "fn_1_1EA934",
     "GetItem": "fn_1_1EA998",
     "initialized": "lbl_1_bss_1CF70",
@@ -1103,6 +1103,30 @@
     "DefaultColor": "fn_1_1EB1AC",
     "zeroColorA": "lbl_807193A8",
     "DefaultColorA": "fn_1_1EB254",
-    "DefaultObject": "fn_1_1EB310"
+    "DefaultObject": "fn_1_1EB310",
+    "DefaultEntity": "fn_1_1EB36C",
+    "FixupEntityPointers": "fn_1_1EB424",
+    "registry": "lbl_1_bss_1CF90"
+  },
+  "PropertyReferences": {
+    "$engine": "FindEntityTemplate UpdateEntityPointer",
+    "registry": "lbl_1_bss_1CF90"
+  },
+  "PropertyRegistry": {
+    "$engine": "FindEntityTemplate FindEntity"
+  },
+  "JPSEntityTemplate": {
+    "$engine": "emptyName ReleaseName DestroyDefaults",
+    "InitEntityTemplate": "fn_1_1EB490",
+    "DestroyEntityTemplate": "fn_1_1EB50C",
+    "FreeDefaults": "fn_1_2A1AB4",
+    "RetainEntityTemplate": "fn_1_1EB5D0",
+    "ReleaseEntityTemplate": "fn_1_1EB5E0"
+  },
+  "PropertyLifetime": {
+    "$engine": "emptyName ReleaseName DestroyDefaults",
+    "InitDefaults": "fn_1_1EA1D4",
+    "DestroyEntry": "fn_1_1E8E44",
+    "FreeEntries": "fn_1_2A1A48"
   }
 }

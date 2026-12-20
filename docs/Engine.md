@@ -38,7 +38,7 @@ In the USA REL the constructor at 0x322140 writes the table at .data+0x1DD90 to 
 | 0x308 | 0x322124 | Returns 11 descriptors |
 | 0x30C | 0x32212C | Indexes the pointer array at .bss+0x28264 |
 
-[Health](../Code/Engine/Components/HealthComponent.cpp) reads the name from descriptor 4. [ComponentProperties](../Code/Engine/Components/ComponentProperties.cpp) compares interned name pointers, checks for an instance value and then consults [inherited defaults](../Code/Engine/Components/PropertyDefaults.cpp). A missing scalar may fall back to the descriptor default at index zero. An empty array has no such element.
+[Health](../Code/Engine/Components/HealthComponent.cpp) reads the name from descriptor 4. [ComponentProperties](../Code/Engine/Components/ComponentProperties.cpp) compares interned name pointers, checks for an instance value and then consults [inherited defaults](../Code/Engine/Components/JPSComponentTemplate.cpp). A missing scalar may fall back to the descriptor default at index zero. An empty array has no such element.
 
 The index checks the table base reference, header gaps, function relocations and shared Boolean reader for every paired component. [Dispatch.h](../Code/Engine/Components/Dispatch.h) preserves unresolved slot positions for CodeWarrior. Those placeholders have no recovered signatures and the intermediate C++ bases only describe layout.
 
@@ -56,6 +56,24 @@ Find overrides with this query.
 SELECT d.component, r.method, printf('%X', d.target) AS override_address
 FROM dispatch d JOIN reader r ON d.offset = r.offset
 WHERE d.target <> r.address
+```
+
+## Entity templates and inherited properties
+
+[JPSEntityTemplate](../Code/Engine/Components/JPSEntityTemplate.cpp) owns an array of component templates. On the last release it releases its parent, destroys the component templates in reverse order and frees their storage. The Wii deletion calls use sizes 0x28 for the entity template and 0x1C for the [component template](../Code/Engine/Components/JPSComponentTemplate.h).
+
+The component template walks properties of type 15 to fix up entity pointers. A zero ID clears the cached pointer. A nonzero ID that fails to resolve stops the current property's loop, leaving later elements alone. A read through DefaultEntity performs a fresh lookup. The four-byte ID and pointer fields are separate in the Wii data.
+
+The early debug build contains JPSEntityTemplate.cpp and JPSTemplateManager.cpp. The Wii U names provide additional evidence for the property, component and entity template types. In particular, the GetPropertyData overloads include both NiObject and JPSGeneralEntity pointer outputs. The paths here are reconstructed. The names of the two ID fields and the exact original class boundaries remain provisional.
+
+The index keeps MouseTrap-qualified Wii U methods separate from unqualified owners. Use this query after building it with --references.
+
+```sql
+SELECT owner, method, count(*) AS signatures
+FROM wiiu_method
+WHERE owner IN ('MouseTrap::JPSPropertyTemplate', 'MouseTrap::JPSComponentTemplate',
+                'MouseTrap::JPSEntityTemplate', 'MouseTrap::JPSTemplateManager')
+GROUP BY owner, method ORDER BY owner, method
 ```
 
 ## Component metadata

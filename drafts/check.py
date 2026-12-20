@@ -5,6 +5,7 @@ from rebuild import compile_unit
 from check_rel import section
 
 for path, method, size in [
+    ('Code/Engine/Components/JPSComponentTemplate.cpp', 'TransferEntry', 216),
     ('Code/Engine/Components/AnimationComponentGB.cpp', 'AnimationProperties', 476),
     ('Code/Game/AI/BeetleworxCrawlerSpin.cpp', 'CrawlerControl', 0x3C + 0x18C + 0x1A4 + 0x54),
     ('Code/Engine/Components/HealthComponent.cpp', 'HealthDamage', 0x324F04 - 0x324C28),

@@ -2,7 +2,7 @@
 #include "Components/Dispatch.h"
 #include "Components/PropertyDescriptor.h"
 
-struct PropertyDefaults;
+struct JPSComponentTemplate;
 
 // Offsets from the primary dispatch pointer. These ranges describe the
 // observed Wii slots, not an inferred hierarchy of original base classes.
@@ -55,7 +55,7 @@ struct ComponentProperties : TypedComponent {
     PropertyValue** values;
     unsigned short count;
     char unknown1A[0xE];
-    PropertyDefaults* defaults;
+    JPSComponentTemplate* defaults;
 
     PropertyDescriptor* FindDescriptor(const Name* name) {
         unsigned length = GetPropertyDescCount();
@@ -85,5 +85,5 @@ template<class T> struct ArrayValue : PropertyValue {
 
 extern "C" {
 PropertyValue* FindValue(ComponentProperties*, PropertyDescriptor*, int);
-int DefaultBool(PropertyDefaults*, const Name*, unsigned char*, int);
+int DefaultBool(JPSComponentTemplate*, const Name*, unsigned char*, int);
 }

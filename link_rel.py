@@ -188,7 +188,7 @@ def module(split):
                 aliases+=['-DRANGE_'+key,'-i',str(Path(source).parent)]
             if key in ('EntityTransform','EntityRotation'):
                 aliases+=['-inline','on']
-            if key in ('PlayerAbilityLookup','PlayerEnableGroups','PropertyValue'):
+            if key in ('PlayerAbilityLookup','PlayerEnableGroups','PropertyValue','PropertyReferences'):
                 aliases+=['-use_lmw_stmw','on']
             if key=='EntityCollision':
                 aliases+=['-i','Code/Engine/Entities']

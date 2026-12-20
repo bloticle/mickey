@@ -125,5 +125,12 @@
     "NameDestroy",
     "NameStorage",
     "NameAssignment"
+  ],
+  "Code/Engine/Components/JPSEntityTemplate.cpp": [
+    "PropertyReferences",
+    "PropertyRegistry"
+  ],
+  "Code/Engine/Components/JPSComponentTemplate.cpp": [
+    "PropertyLifetime"
   ]
 }

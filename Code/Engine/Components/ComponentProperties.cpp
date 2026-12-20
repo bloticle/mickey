@@ -19,7 +19,7 @@ inline void CopyValue(Name* out, const Name& value) {
 }
 
 extern "C" {
-int ReadInherited(PropertyDefaults*, const Name*, ValueType*, int);
+int ReadInherited(JPSComponentTemplate*, const Name*, ValueType*, int);
 PropertyArray<ValueType>* GetItems(PropertyValue*);
 
 __declspec(noinline) int ReadByName(ComponentProperties*, const Name*, ValueType*, unsigned);

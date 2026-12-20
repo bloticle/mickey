@@ -2649,8 +2649,20 @@ Code/Engine/Components/FloatFactory_3E8594.cpp:
 Code/Engine/Components/PropertyValue.cpp:
     .text start:0x00145C0C end:0x00145CC4
 
-Code/Engine/Components/PropertyDefaults.cpp:
-    .text start:0x001EA8D8 end:0x001EB36C
+Code/Engine/Components/PropertyLifetime.cpp:
+    .text start:0x001EA1D4 end:0x001EA308
+
+Code/Engine/Components/JPSComponentTemplate.cpp:
+    .text start:0x001EA8D8 end:0x001EB490
+
+Code/Engine/Components/PropertyReferences.cpp:
+    .text start:0x001E9F18 end:0x001E9FB0
+
+Code/Engine/Components/JPSEntityTemplate.cpp:
+    .text start:0x001EB490 end:0x001EB634
+
+Code/Engine/Components/PropertyRegistry.cpp:
+    .text start:0x001F1694 end:0x001F1710
 
 Code/Engine/Components/PropertyDescriptor.cpp:
     .text start:0x0014361C end:0x001436A0
