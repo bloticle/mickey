@@ -1,5 +1,15 @@
 #include "Components/ComponentProperties.h"
 
+#ifdef DRAFT_EntityReader
+#include "Entities/EntityLookup.h"
+// Only the eight-byte displacement to the entity interface is established.
+struct EntityBase {
+    virtual void Destroy() = 0;
+    unsigned references;
+};
+struct JPSGeneralEntity : EntityBase, EntityView {};
+#endif
+
 // Each retail specialization has its own default reader and array accessor.
 // The name scalar is separated from the array reader by RetainName in the REL.
 typedef PROPERTY_TYPE ValueType;
@@ -28,9 +38,26 @@ __declspec(noinline) unsigned char ReadArray(ComponentProperties*, PropertyValue
 __declspec(noinline) unsigned char ReadScalar(ComponentProperties*, PropertyValue*, ValueType*);
 
 #ifndef SCALAR_ONLY
+#ifdef DRAFT_EntityReader
+void WriteEntity(ComponentProperties*, const Name*, ValueType*, unsigned);
+int ReadProperty(ComponentProperties* self, const Name* name, EntityView** out, unsigned index) {
+    ValueType entity;
+    if ((unsigned char)ReadByName(self, name, &entity, index)) {
+        *out = static_cast<EntityView*>(entity);
+        if (*out && !HandleFor(*out).id) {
+            entity = 0;
+            *out = 0;
+            WriteEntity(self, name, &entity, index);
+        }
+        return 1;
+    }
+    return 0;
+}
+#elif !defined(RANGE_ReadEntityProperty)
 int ReadProperty(ComponentProperties* self, const Name* name, ValueType* out, unsigned index) {
     return ReadByName(self, name, out, index);
 }
+#endif
 
 int ReadByName(ComponentProperties* self, const Name* name, ValueType* out, unsigned index) {
     PropertyDescriptor* descriptor = self->FindDescriptor(name);

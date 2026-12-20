@@ -2,14 +2,14 @@
 
 Counts cover linked source ranges in the mixed build. Eight bytes of DOL zero-initialized arena state are excluded from file totals. The REL exception index remains unrecovered. Offsets and addresses are hexadecimal. BSS occupies no file bytes.
 
-**644,600 of 14,124,120 file bytes** are attributed to linked source (4.5638%). Both binaries still depend on retail objects.
+**645,244 of 14,124,120 file bytes** are attributed to linked source (4.5684%). Both binaries still depend on retail objects.
 
 | Target | Recovered | Remaining |
 |---|---:|---:|
 | sys/main.dol | 2,908 | 7,315,588 |
-| files/MickeyF213923.213924.rel | 641,692 | 6,163,932 |
+| files/MickeyF213923.213924.rel | 642,336 | 6,163,288 |
 
-Named source files account for 404,540 REL code bytes. Repeated destructor implementations account for another 168,632 bytes. [Registered factories](src/unidentified/RegisteredFactories.cpp) account for 66,880 bytes. Their class identities remain provisional.
+Named source files account for 405,184 REL code bytes. Repeated destructor implementations account for another 168,632 bytes. [Registered factories](src/unidentified/RegisteredFactories.cpp) account for 66,880 bytes. Their class identities remain provisional.
 
 ## Named REL source ranges
 
@@ -23,7 +23,7 @@ Named source files account for 404,540 REL code bytes. Repeated destructor imple
 | [RegisteredTypeName.cpp](Code/Engine/RegisteredTypeName.cpp) | 22,792 |
 | [CameraController.cpp](Code/Game/SceneApp/CameraController.cpp) | 18,240 |
 | [FloatFactories.cpp](Code/Engine/Components/FloatFactories.cpp) | 12,204 |
-| [ComponentProperties.cpp](Code/Engine/Components/ComponentProperties.cpp) | 9,464 |
+| [ComponentProperties.cpp](Code/Engine/Components/ComponentProperties.cpp) | 10,108 |
 | [JPSGeneralEntity.cpp](Code/Engine/Entities/JPSGeneralEntity.cpp) | 7,496 |
 | [MickeyPlayerControllerComponent.cpp](Code/Engine/Components/MickeyPlayerControllerComponent.cpp) | 6,112 |
 | [MickeyPlayerMotionControllerComponent.cpp](Code/Engine/Components/MickeyPlayerMotionControllerComponent.cpp) | 4,012 |
@@ -57,7 +57,7 @@ Named source files account for 404,540 REL code bytes. Repeated destructor imple
 | Region | File offset | Address | Bytes | Recovered |
 |---|---:|---:|---:|---:|
 | header + table | 00000000 |  | 324 | 0 |
-| section 1 (code) | 00000144 |  | 4899484 | 641680 |
+| section 1 (code) | 00000144 |  | 4899484 | 642324 |
 | section 2 | 004AC3E0 |  | 170712 | 0 |
 | section 3 | 004D5EB8 |  | 276 | 4 |
 | section 4 | 004D5FCC |  | 12 | 8 |

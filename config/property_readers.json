@@ -220,5 +220,22 @@
     "ReadInherited": "fn_1_1EB310",
     "GetItems": "fn_1_13D954",
     "PROPERTY_TYPE": "unsigned"
+  },
+  "EntityArrayAccessor": {
+    "PROPERTY_TYPE": "JPSGeneralEntity*",
+    "GetItems": "fn_1_14CE68",
+    "ARRAY_ACCESSOR": 1
+  },
+  "ReadEntityProperty": {
+    "ReadProperty": "fn_1_144B94",
+    "ReadByName": "fn_1_144C70",
+    "ReadByDescriptor": "fn_1_144D20",
+    "ReadArray": "fn_1_144E4C",
+    "ReadScalar": "fn_1_144E9C",
+    "ReadInherited": "fn_1_1EB36C",
+    "GetItems": "fn_1_14CE68",
+    "WriteEntity": "fn_1_5F064",
+    "PROPERTY_TYPE": "JPSGeneralEntity*",
+    "RANGE_ReadEntityProperty": 1
   }
 }

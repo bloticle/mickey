@@ -44,11 +44,13 @@ The index checks the table base reference, header gaps, function relocations and
 
 ## Typed property readers
 
-The [reader implementation](../Code/Engine/Components/ComponentProperties.cpp) covers fourteen slots from 0x270 through 0x2A4. Each specialization uses the [bindings](../config/property_readers.json) for its inherited default, array storage and scalar access. Arrays use a 16-bit element index after a full-width bounds check. The inherited handlers cover all 14 reader types in a single range starting at REL .text+0x1EA8D8. The matrix handler at .text+0x1EB008 treats the nine stored floats as three columns. It scales the first by -1.0 (REL .rodata+0x10BD0) and copies the other two unchanged. The empty default constructor mirrors the Gamebryo NiMatrix3 pattern. Retail copies that temporary before overwriting every element. The object handler writes zero on a successful lookup even if the lookup returns a value.
+The [reader implementation](../Code/Engine/Components/ComponentProperties.cpp) covers fourteen complete slots from 0x270 through 0x2A4 and the inner operations of the entity reader at 0x2A8. Each specialization uses the [bindings](../config/property_readers.json) for its inherited default, array storage and scalar access. Arrays use a 16-bit element index after a full-width bounds check. The inherited handlers cover all 15 reader types in a single range starting at REL .text+0x1EA8D8. The matrix handler at .text+0x1EB008 treats the nine stored floats as three columns. It scales the first by -1.0 (REL .rodata+0x10BD0) and copies the other two unchanged. The empty default constructor mirrors the Gamebryo NiMatrix3 pattern. Retail copies that temporary before overwriting every element. The object handler writes zero on a successful lookup even if the lookup returns a value.
 
 Both name paths use [CopyInternedName](../Code/Engine/Name.h). The name variant retains the incoming pointer before releasing the previous name. Its scalar helper follows the separate name retain routine in the REL.
 
-The index joins each method by both offset and target. In the 88 indexed tables, 1,230 of the 1,232 entries in this interval use the shared readers. The unsigned and name slots of AnimationComponentGB use component-specific code at 0x2F4E4C and 0x2F4DA0. The aggregate type labels remain provisional. The instructions establish their element widths and copy behavior.
+The index joins each method by both offset and target. In the 88 indexed tables, 1,318 of the 1,320 entries in this interval use the shared readers. The unsigned and name slots of AnimationComponentGB use component-specific code at 0x2F4E4C and 0x2F4DA0. The aggregate type labels remain provisional. The instructions establish their element widths and copy behavior.
+
+All 88 tables point to the entity wrapper at .text+0x144B94. Its name lookup, descriptor lookup, array read and scalar read occupy .text+0x144C70 through .text+0x144EEC exclusive. The array accessor is at .text+0x14CE68. The wrapper itself is a draft. The index records its address for dispatch queries and leaves its source field empty until it matches.
 
 Find overrides with this query.
 

@@ -1,10 +1,11 @@
 from pathlib import Path
-import sys, struct
+import sys, struct, json
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from rebuild import compile_unit
 from check_rel import section
 
 for path, method, size in [
+    ('Code/Engine/Components/ComponentProperties.cpp', 'EntityReader', 856),
     ('Code/Engine/Components/JPSComponentTemplate.cpp', 'TransferEntry', 216),
     ('Code/Engine/Components/AnimationComponentGB.cpp', 'AnimationProperties', 476),
     ('Code/Game/AI/BeetleworxCrawlerSpin.cpp', 'CrawlerControl', 0x3C + 0x18C + 0x1A4 + 0x54),
@@ -17,7 +18,13 @@ for path, method, size in [
     ('Code/Engine/Components/MickeyPlayerMotionControllerComponent.cpp', 'MantleQuery', 536),
 ]:
     extra = ['-i', 'Code/Engine', '-i', 'Code/Engine/Components', '-DDRAFT_' + method]
-    if method == 'AnimationProperties':
+    if method == 'EntityReader':
+        from tools.source_groups import property_readers
+        engine = json.loads(Path('config/engine_bindings.json').read_text())
+        extra += ['-use_lmw_stmw', 'on']
+        extra += [f'-D{k}={engine[k]}' for k in ('FindValue', 'world', 'MakeHandle', 'RetainName', 'ReleaseName')]
+        extra += [f'-D{k}={v}' for k, v in property_readers['ReadEntityProperty'].items()]
+    elif method == 'AnimationProperties':
         extra += [
             '-DanimationProperties=lbl_1_bss_278C0',
             '-DBaseElementCount=fn_1_144920',
@@ -47,7 +54,8 @@ for path, method, size in [
         if names[offset:].startswith(b'ForceStatusChange__'):
             code_size=length
     print(method,code_size,'method bytes compiled,',size,'retail. Unmatched.')
-    if method == 'AnimationProperties':
+    if method in ('EntityReader', 'AnimationProperties', 'TransferEntry'):
         from tools.rel_diff import compare
-        _, words, errors = compare(output, 0x2F4D40, 0x2F4F1C)
+        start = {'EntityReader': 0x144B94, 'AnimationProperties': 0x2F4D40, 'TransferEntry': 0x1EA0FC}[method]
+        _, words, errors = compare(output, start, start + size)
         print('  Differing words', len(words), 'relocation diagnostics', len(errors))

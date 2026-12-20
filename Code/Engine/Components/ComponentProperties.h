@@ -3,6 +3,8 @@
 #include "Components/PropertyDescriptor.h"
 
 struct JPSComponentTemplate;
+struct JPSGeneralEntity;
+struct EntityView;
 
 // Offsets from the primary dispatch pointer. These ranges describe the
 // observed Wii slots, not an inferred hierarchy of original base classes.
@@ -41,9 +43,10 @@ struct PropertyInterface : Unresolved<0x1F0, 0x270, NamedComponent> {
     virtual int ReadColor(const Name*, PropertyTriple*, unsigned) = 0;
     virtual int ReadColorA(const Name*, PropertyQuad*, unsigned) = 0;
     virtual int ReadObject(const Name*, unsigned*, unsigned) = 0;
+    virtual int ReadEntity(const Name*, EntityView**, unsigned) = 0;
 };
 
-struct TypedComponent : Unresolved<0x2A8, 0x304, PropertyInterface> {
+struct TypedComponent : Unresolved<0x2AC, 0x304, PropertyInterface> {
     virtual unsigned char GetFastLookupID() const = 0;
 };
 

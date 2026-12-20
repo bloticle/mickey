@@ -6185,6 +6185,12 @@ Code/Engine/Components/ReadColorProperty.cpp:
 Code/Engine/Components/ReadColorAProperty.cpp:
     .text start:0x00131BF0 end:0x00131EA0
 
+Code/Engine/Components/ReadEntityProperty.cpp:
+    .text start:0x00144C70 end:0x00144EEC
+
+Code/Engine/Components/EntityArrayAccessor.cpp:
+    .text start:0x0014CE68 end:0x0014CE70
+
 Code/Engine/Components/ReadObjectProperty.cpp:
     .text start:0x00131EA0 end:0x00132120
 

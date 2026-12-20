@@ -2,11 +2,13 @@
 
 - 383 pack directories yielded 71,607 entries with no executable filenames. Nested archives, ARC files and unnamed payloads still need inspection.
 - The initial DTK split generated 1,739 DOL and 141 REL object files. Recovered ranges are now tracked in the [section report](../sections.md). Four warnings correspond to two distinct self-relocations targeting empty section 6 at +0x1C2C. The HA/LO records at file offsets 0x521980 and 0x521988 must survive linking. Check their instructions at section 1 offsets 0x74 and 0x78 before relying on generated objects.
-- All 16 SDK tags identify 0x4302_145. The compiler used below produces matching code for the exception unit. Its historical use is unconfirmed.
+- The retail DOL contains 16 RVL SDK tags with `0x4302_145`. The local Wii 1.0 compiler reports 4.3 build 145. These tags describe linked SDK libraries. The REL contains no such tag, and the compiler revision for the game sources remains unconfirmed.
 
 ## Mixed-source build
 
-Use the Wii/1.3 directory from the [compiler package](https://files.decomp.dev/compilers_20251118.zip) under local/Wii/1.3. The archive SHA-256 is 69b0d4980a2eccea4ae6e70b486714b5190cb6c75e3bc7b8fb5878a8854d0d1c. Keep the tools local. The compiler reports 4.3 build 172.
+Use the Wii/1.3 directory from the [compiler package](https://files.decomp.dev/compilers_20251118.zip) under local/Wii/1.3. The archive SHA-256 is 69b0d4980a2eccea4ae6e70b486714b5190cb6c75e3bc7b8fb5878a8854d0d1c. Keep the tools local. Both the compiler and linker report 4.3 build 172, built April 23, 2010. Check the installed pair with `local/Wii/1.3/mwcceppc.exe -version` and `local/Wii/1.3/mwldeppc.exe -version`.
+
+Compiler comparisons need a function that distinguishes the candidate versions. For example, the entity property wrapper draft at REL .text+0x144B94 produced the same 216-byte length and 21 differing words against the 220-byte retail range with Wii 1.0, 1.1, 1.3, 1.5, 1.6 and 1.7. This comparison used the wrapper alone with the standard reader flags and optimization level 4. It does not identify a preferred compiler.
 
 Run `python rebuild.py --fresh` after extraction. It splits both targets, compiles recovered units, links the DOL and module, and checks the two output hashes. Use `python rebuild.py` for source-only edits. Run `python audit.py` to update section counts after a verified build and test rejection of altered copies.
 

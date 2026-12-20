@@ -215,7 +215,7 @@ def index_readers(db):
     symbols = reference()[3]
     header = Path('Code/Engine/Components/ComponentProperties.h').read_text()
     methods = re.findall(r'virtual int (Read\w+)\(const Name\*', header)
-    if len(methods) != 14:
+    if len(methods) != 15:
         raise ValueError('Review the property reader range in ComponentProperties.h')
     for i, method in enumerate(methods):
         slot = 0x270 + i * 4
