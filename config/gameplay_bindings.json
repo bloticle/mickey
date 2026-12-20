@@ -613,5 +613,38 @@
     "StopEffect": "fn_1_31BB54",
     "world": "lbl_1_bss_111C0",
     "Resolve": "fn_1_1238F4"
+  },
+  "CrawlerToggle": {
+    "ToggleSpin": "fn_1_4B0D8",
+    "FirstChildActive": "fn_1_4B594",
+    "IsActive": "fn_1_37B7BC",
+    "SetDeferred": "fn_1_4B83C",
+    "BeginChildren": "fn_1_11FFEC",
+    "EndChildren": "fn_1_11FFA8",
+    "Current": "fn_1_120118",
+    "Advance": "fn_1_12013C",
+    "Different": "fn_1_120120",
+    "ChildCollider": "fn_1_4B230"
+  },
+  "CrawlerContacts": {
+    "UpdateDeferredContacts": "fn_1_4B95C",
+    "GetHandlePosition": "fn_1_296850",
+    "GetBasisAxis": "fn_1_296FCC",
+    "BeginChildren": "fn_1_11FFEC",
+    "EndChildren": "fn_1_11FFA8",
+    "Current": "fn_1_120118",
+    "Advance": "fn_1_12013C",
+    "Different": "fn_1_120120",
+    "ChildCollider": "fn_1_4B230",
+    "world": "lbl_1_bss_111C0",
+    "Resolve": "fn_1_1238F4"
+  },
+  "CrawlerMode": {
+    "IsSpinPhase": "fn_1_4B5D0"
+  },
+  "CrawlerSwitch": {
+    "SetEffect": "fn_1_4B7F8",
+    "UpdateEffect": "fn_1_4B5F4",
+    "UpdateController": "fn_1_4B6B8"
   }
 }

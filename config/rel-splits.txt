@@ -1740,6 +1740,18 @@ Code/Game/AI/CrawlerLookup.cpp:
 Code/Game/AI/CrawlerDeferred.cpp:
     .text start:0x0004B83C end:0x0004B95C
 
+Code/Game/AI/CrawlerToggle.cpp:
+    .text start:0x0004B0D8 end:0x0004B230
+
+Code/Game/AI/CrawlerContacts.cpp:
+    .text start:0x0004B95C end:0x0004BA84
+
+Code/Game/AI/CrawlerMode.cpp:
+    .text start:0x0004B5D0 end:0x0004B5F4
+
+Code/Game/AI/CrawlerSwitch.cpp:
+    .text start:0x0004B7F8 end:0x0004B83C
+
 swarm/r00.cpp:
     .text start:0x002847CC end:0x002847F0
 

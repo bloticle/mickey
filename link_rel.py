@@ -54,7 +54,7 @@ def module(split):
                          f'-Ddescriptors={table}',f'-DPROPERTY_COUNT={count}']
             elif Path(source).stem in gameplay:
                 bindings=gameplay[Path(source).stem]
-                aliases=['-i','Code/Engine/Components','-i','Code/Game/SceneApp','-sdata','0','-sdata2','0']+[f'-D{k}={v}' for k,v in bindings.items()]
+                aliases=['-i','Code/Engine/Components','-i','Code/Engine/Entities','-i','Code/Game/SceneApp','-sdata','0','-sdata2','0']+[f'-D{k}={v}' for k,v in bindings.items()]
                 if Path(source).stem.startswith('Factory_'):
                     aliases.append('-D'+Path(source).stem)
                     source='Code/Engine/Components/ComponentFactories.cpp'

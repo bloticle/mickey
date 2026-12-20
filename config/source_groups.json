@@ -68,7 +68,11 @@
     "CrawlerHandle",
     "CrawlerEffects",
     "CrawlerLookup",
-    "CrawlerDeferred"
+    "CrawlerDeferred",
+    "CrawlerToggle",
+    "CrawlerContacts",
+    "CrawlerMode",
+    "CrawlerSwitch"
   ],
   "Code/Game/AI/DamageReaction.cpp": [
     "PaintReaction",

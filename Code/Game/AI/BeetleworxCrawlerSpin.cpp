@@ -5,14 +5,17 @@ struct EntityBase { char unknown[8]; };
 struct EntityView { char tag; };
 struct Entity : EntityBase, EntityView {};
 struct Handle { unsigned id; };
+struct ActorEntries { char opaque; };
 struct Actor {
     char unknown[0x28];
     Entity* owner;
     char unknown2C[0x28];
     Handle target;
+    char unknown58[0x30];
+    ActorEntries entries;
 };
 struct EffectSettings { char unknown[12]; const char* effect; };
-struct ChildList { Handle* handles; unsigned count; unsigned capacity; };
+struct ChildList { Handle* handles; unsigned unknown04; };
 struct Context { Actor* actor; Event* event; };
 struct SpinSettings { char unknown[0x1C]; float motionScale; };
 struct Motion;
@@ -29,13 +32,16 @@ struct BeetleworxCrawlerSpin {
     virtual void slot60(); virtual void slot64(); virtual void slot68(); virtual void slot6C();
     virtual void slot70(); virtual void slot74();
     virtual int CheckContext(Context*, void*);
-    char unknown04[0x68-4];
+    char unknown04[0x60-4];
+    int phase;
+    char unknown64[4];
     SpinSettings* settings;
     EffectSettings* effects;
     char unknown70[0xA4-0x70];
     SpinSettings* contactSettings;
     char unknownA8[8];
     ChildList children;
+    int previousPhase;
     bool received6F;
     char unknownBD;
     bool started;
@@ -123,10 +129,12 @@ void ExitSpin(Spin* self, Context* context) {
 }
 
 // Context and effect member names remain provisional.
-#if defined(DRAFT_CrawlerControl) || defined(RANGE_CrawlerTarget) || defined(RANGE_CrawlerHandle) || defined(RANGE_CrawlerEffects) || defined(RANGE_CrawlerDeferred) || defined(RANGE_CrawlerLookup)
+#if defined(DRAFT_CrawlerControl) || defined(RANGE_CrawlerToggle) || defined(RANGE_CrawlerContacts) \
+    || defined(RANGE_CrawlerSwitch) || defined(RANGE_CrawlerMode) || defined(RANGE_CrawlerTarget) || defined(RANGE_CrawlerHandle) \
+    || defined(RANGE_CrawlerEffects) || defined(RANGE_CrawlerDeferred) || defined(RANGE_CrawlerLookup)
 struct World;
 struct Collider;
-#ifdef DRAFT_CrawlerControl
+#if defined(DRAFT_CrawlerControl) || defined(RANGE_CrawlerToggle) || defined(RANGE_CrawlerContacts)
 #include "EntityCollision.h"
 #endif
 struct ChildIterator { unsigned long long cursor; };
@@ -191,12 +199,13 @@ int CheckSpin(Spin* self, Context* context) {
 
 #ifdef DRAFT_CrawlerControl
 __declspec(noinline) int FirstChildActive(Spin* self) {
-    const Handle* handle = self->children.handles;
-    Collider* first = ChildCollider(handle);
+    Collider* first = ChildCollider(self->children.handles);
     return first ? IsActive(first) : 0;
 }
+#endif
 
-
+#ifdef RANGE_CrawlerToggle
+int FirstChildActive(Spin*);
 void ToggleSpin(Spin* self, int enabled) {
     if (enabled && !FirstChildActive(self)) {
         SetDeferred(self, 1);
@@ -211,7 +220,9 @@ void ToggleSpin(Spin* self, int enabled) {
         if (collider) {
             // A deferred start still needs cancellation even if the collider
             // already reports the requested state.
-            if ((self->deferred && !enabled) || enabled != IsActive(collider))
+            if (self->deferred && !enabled)
+                collider->Toggle(0, &self->effectOwner, 0, 0, 0);
+            else if (static_cast<unsigned>(enabled) != IsActive(collider))
                 collider->Toggle(0, &self->effectOwner, 0, 0, 0);
         }
         Advance(&it);
@@ -220,9 +231,15 @@ void ToggleSpin(Spin* self, int enabled) {
         self->deferred = false;
 }
 
+#endif
+
+#if defined(RANGE_CrawlerContacts) || defined(DRAFT_CrawlerControl)
+struct SpinVector { float x, y, z, w; } __attribute__((aligned(16)));
+#endif
+
+#ifdef RANGE_CrawlerContacts
 // 0x4B95C. The deferred path uses the owner's third basis vector and
 // current position. Reacquire both for each child, as in the retail loop.
-struct SpinVector { float x, y, z, w; } __attribute__((aligned(16)));
 void GetHandlePosition(const Handle&, SpinVector&);
 void GetBasisAxis(EntityView*, SpinVector&, unsigned);
 
@@ -238,14 +255,17 @@ void UpdateDeferredContacts(Spin* self) {
             SpinVector position, forward;
             GetHandlePosition(self->effectOwner, position);
             GetBasisAxis(Lookup(self->effectOwner), forward, 2);
-            collider->ApplyContact(1, position, forward,
-                                   self->contactSettings->motionScale,
+            float scale = self->contactSettings->motionScale;
+            collider->ApplyContact(1, position, forward, scale,
                                    self->effectOwner, 0);
         }
         Advance(&it);
     }
 }
 
+#endif
+
+#ifdef DRAFT_CrawlerControl
 // 0x4BA84. The impact record uses parallel type and magnitude arrays.
 // The child that originated the impact is excluded from distribution.
 struct Impact {
@@ -263,7 +283,7 @@ struct Impact {
 
     int Find(int type) const {
         for (unsigned short i = 0; i < count; ++i)
-            if (types[i] == type)
+            if (type == types[i])
                 return i;
         return -1;
     }
@@ -278,11 +298,14 @@ void DistributeImpact(Spin* self, const Impact& impact) {
         if (child.id != impact.origin.id) {
             Collider* collider = ChildCollider(&child);
             if (collider) {
-                int type = impact.Find(1) != -1;
+                bool hasPrimary = impact.Find(1) != -1;
+                int type = 0;
+                if (hasPrimary)
+                    type = 1;
                 int index = impact.Find(type);
                 float amount = index == -1 ? zeroMagnitude
                                           : impact.magnitudes[(unsigned short)index];
-                collider->ApplyContact(type, impact.position, impact.direction,
+                collider->ApplyContact(hasPrimary, impact.position, impact.direction,
                                        amount, impact.source, 0);
             }
         }
@@ -290,6 +313,99 @@ void DistributeImpact(Spin* self, const Impact& impact) {
     }
 }
 
+#endif
+
+#ifdef DRAFT_CrawlerControl
+// 0x4B278. Phase zero bypasses the normal spin exit notification.
+struct TransitionSettings {
+    int action, event;
+    float value;
+    bool flag;
+    float weight;
+    bool enabled;
+};
+struct Transition;
+extern const float transitionValue, transitionWeight;
+void* Allocate(unsigned, unsigned*);
+Transition* InitTransition(void*, const TransitionSettings&);
+void SubmitTransition(Spin*, Context*, Transition*, int);
+int IsSpinPhase(Spin*, const int&);
+void SetEffect(Spin*, int);
+
+inline void QueueTransition(Spin* self, Context* context, int action, int event) {
+    TransitionSettings settings;
+    settings.value = transitionValue;
+    settings.flag = false;
+    settings.weight = transitionWeight;
+    settings.event = event;
+    settings.action = action;
+    settings.enabled = true;
+    unsigned tag = 0;
+    Transition* transition = static_cast<Transition*>(Allocate(0x48, &tag));
+    if (transition)
+        transition = InitTransition(transition, settings);
+    SubmitTransition(self, context, transition, 1);
+}
+
+void ChangePhase(Spin* self, const int& next, Context* context) {
+    if (self->phase == next)
+        return;
+
+    if (next && static_cast<unsigned>(self->phase) - 5 <= 2 && !IsSpinPhase(self, next)) {
+        SetEffect(self, 0);
+        QueueTransition(self, context, 0x77, 0xC1);
+    }
+    if (next == 7 && !IsSpinPhase(self, self->phase)) {
+        SetEffect(self, 1);
+        QueueTransition(self, context, 0xA8, 0x75);
+    }
+    self->received6F = false;
+    self->unknownBD = 0;
+    self->previousPhase = self->phase;
+    self->phase = next;
+}
+
+// 0x4B41C. The actor's collection stores indirect records, not raw entities.
+struct ActorEntry { unsigned unknown; Handle handle; };
+struct EntryStart { unsigned index; char opaque[0x3C]; } __attribute__((aligned(16)));
+struct EntryCursor { char opaque[0x50]; } __attribute__((aligned(16)));
+void InitCursor(EntryStart*);
+void BeginEntries(EntryCursor*, ActorEntries*, EntryStart*);
+ActorEntry** CurrentEntry(EntryCursor*);
+void NextEntry(EntryCursor*);
+unsigned long long EndEntries(ActorEntries*);
+int HasEntry(EntryCursor*, const unsigned long long&);
+
+int ContainsEntity(Spin*, EntityView* entity, Context* context) {
+    ActorEntries* entries = &context->actor->entries;
+    EntryCursor it;
+    EntryStart start;
+    InitCursor(&start);
+    start.index = 0;
+    BeginEntries(&it, entries, &start);
+    while (HasEntry(&it, EndEntries(entries))) {
+        Handle handle = (*CurrentEntry(&it))->handle;
+        if (entity == Lookup(handle))
+            return 1;
+        NextEntry(&it);
+    }
+    return 0;
+}
+#endif
+
+#ifdef RANGE_CrawlerMode
+int IsSpinPhase(Spin*, const int& phase) {
+    return static_cast<unsigned>(phase) - 5 <= 2;
+}
+#endif
+
+#ifdef RANGE_CrawlerSwitch
+void UpdateEffect(Spin*, int);
+void UpdateController(Spin*, int);
+void SetEffect(Spin* self, int enabled) {
+    UpdateEffect(self, enabled);
+    UpdateController(self, enabled);
+}
 #endif
 
 #ifdef RANGE_CrawlerEffects
