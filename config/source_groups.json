@@ -1184,6 +1184,10 @@
     "Script_Trigger",
     "Script_GetDistanceBetweenEntities",
     "Script_StartCamControl",
-    "Script_StopCamControl"
+    "Script_StopCamControl",
+    "Script_ZeroCharacterVelocity",
+    "Script_SetConstraintEntities",
+    "Script_GetConstraintEntity",
+    "ConstraintEndpoints"
   ]
 }

@@ -90,25 +90,9 @@ inline void ReleaseStimulus(DamageStimulus* event) {
     ReleaseEvent(event, 0);
 }
 
-inline void CheckDamageArgs(ScriptArgs& args, int count, const char* name,
-                            const int& expected, const char* format) {
-    if (Count(&args) != count) {
-        Message storage;
-        Message* message = &storage;
-        const char* diagnosticFormat = format;
-        InitMessage(message, message->text, sizeof(message->text), diagnosticFormat);
-        Message& named = AddName(*message, name);
-        Message& actual = AddNumber(named, Count(&args));
-        Message& complete = AddNumber(actual, expected);
-        ScriptError(&args, GetMessage(&complete));
-        Message* cleanup = &storage;
-        if (cleanup) ReleaseMessage(cleanup, 0);
-    }
-}
-
 int Script_Damage(ScriptState* state) {
     ScriptArgs args = {state};
-    CheckDamageArgs(args, 2, "Script_Damage", expectedArgs,
+    CheckAlignedArgs(args, 2, "Script_Damage", expectedArgs,
                "Wrong number of arguments passed to %s - got %d, expected %d");
     Handle target;
     float amount;

@@ -1,3 +1,4 @@
+#include "Components/Collider.h"
 #include "Scripting/ScriptContext.h"
 #include "Entities/ActorView.h"
 
@@ -11,17 +12,6 @@ struct SketchSettings {
 };
 struct WatchState { char unknown[0x54]; bool active; };
 struct SketchManager { char unknown[0x64]; WatchState* watch; };
-struct Body;
-struct BodyList {
-    char unknown00[8];
-    Body** data;
-    int count;
-};
-struct Collider : Unresolved<0x310, 0x368, ComponentProperties> {
-    virtual Body* GetBody(int) = 0;
-    char unknown2C[0x30];
-    BodyList* bodies;
-};
 struct PauseState : Unresolved<0x1F0, 0x2F0, NamedComponent> {
     virtual void Refresh() = 0;
     char unknown04[0x1C];
@@ -205,28 +195,10 @@ inline EntityView* Player() {
 
 // REL 0x3B238. The paired velocity operations still differ in register allocation.
 #ifdef DRAFT_Script_DeactivateWatchSketch
-typedef __vec2x32float__ Pair;
-struct Velocity {
-    union {
-        struct { Pair xy, zw; };
-        struct { float x, y, z, w; };
-    };
-} __attribute__((aligned(16)));
-
-struct Motion : Unresolved<8, 0x48> {
-    virtual void SetLinearVelocity(const Velocity&) = 0;
-    virtual void SetAngularVelocity(const Velocity&) = 0;
-};
-struct Body {
-    char unknown00[0xE0];
-    char motion[0xD0];
-    Velocity linear, angular;
-};
 struct PlayerController;
 extern const Pair tolerance;
 Collider* GetCollider(EntityView*);
 float JPSGeneralEntity_GetRelativeTimeDilationFactor(JPSGeneralEntity*);
-void ActivateBody(Body*);
 PlayerController* GetPlayerController(EntityView*);
 Sketch* FindSketch(PlayerController*, const Name&);
 void ResetSketch(Sketch*);

@@ -1,3 +1,4 @@
+#include "Components/Collider.h"
 #include "Scripting/ScriptArgs.h"
 #include "Entities/ActorView.h"
 
@@ -30,8 +31,15 @@ struct Trigger : Unresolved<0x310, 0x334, ComponentProperties> {
 struct NamedActor : Unresolved<8, 0x20> {
     virtual ReturnedName GetName() = 0;
 };
+struct Constraint : ComponentProperties {
+    char unknown2C[0x10];
+    void* first;
+    void* second;
+};
 struct Camera : Unresolved<0x310, 0x340, ComponentProperties> {
     virtual void Control(EntityView*, float) = 0;
+    char unknown2C[0x90];
+    Constraint* constraint;
 };
 struct MotionController : Disableable {
     char unknown04[0x214];
@@ -40,6 +48,10 @@ struct MotionController : Disableable {
 
 extern "C" {
 extern int expectedArgs;
+MotionController* GetMotion(EntityView*);
+void SetVelocity(MotionController*, const PropertyTriple&, bool);
+Collider* GetPhysicsMotion(EntityView*);
+const bool* GetMotionLock(Collider*);
 extern const float radiansPerDegree, zero;
 extern ShooterProperties shooterProperties;
 extern PropertyDescriptor* rotatorProperties[];
@@ -126,11 +138,9 @@ __declspec(noinline) void SetMotionDisabled(EntityView*, bool);
 void DisableMotion(EntityView* entity) { SetMotionDisabled(entity, true); }
 void EnableMotion(EntityView* entity) { SetMotionDisabled(entity, false); }
 
-void* GetPhysicsMotion(EntityView*);
 void* GetSecondaryMotion(EntityView*);
 void DisablePhysics(void*, bool);
 void DisableSecondary(void*, bool);
-MotionController* GetMotion(EntityView*);
 void DisablePlayerMotion(MotionController*, bool);
 void SetMotionDisabled(EntityView* entity, bool disabled) {
     if (!entity) return;
@@ -588,6 +598,233 @@ int Script_StopCamControl(ScriptState* state) {
             camera->Control(0, blend);
         }
     }
+    ReleaseArgs(&args, -1);
+    return 0;
+}
+#endif
+
+#ifdef RANGE_Script_ZeroCharacterVelocity
+int Script_ZeroCharacterVelocity(ScriptState* state) {
+    ScriptArgs args = {state};
+    CheckArguments(args, 1, "ZeroCharacterVelocity");
+    EntityView* entity;
+    PopEntityPointer(&args, entity);
+    if (!entity) {
+        ReleaseArgs(&args, -1);
+        return 0;
+    }
+    MotionController* controller = GetMotion(entity);
+    if (controller) {
+        PropertyTriple velocity = {zero, zero, zero};
+        SetVelocity(controller, velocity, true);
+    }
+    ReleaseArgs(&args, -1);
+    return 0;
+}
+#endif
+
+// Retail uses paired negation. Unary minus on Pair crashes this compiler.
+#ifdef DRAFT_Script_Reverse
+int Script_Reverse(ScriptState* state) {
+    ScriptArgs args = {state};
+    CheckAlignedArgs(args, 1, "Reverse", expectedArgs,
+                     "Wrong number of arguments passed to %s - got %d, expected %d");
+    EntityView* entity;
+    PopEntityPointer(&args, entity);
+    if (entity) {
+        Collider* collider = GetPhysicsMotion(entity);
+        if (collider && !*GetMotionLock(collider)) {
+            Body* body = collider->GetBody(0);
+            if (body) {
+                Velocity linear;
+                linear.xy = body->linear.xy * (Pair)-1.0f;
+                linear.zw = body->linear.zw * (Pair)-1.0f;
+                ActivateBody(body);
+                reinterpret_cast<Motion*>(body->motion)->SetLinearVelocity(linear);
+
+                Velocity angular;
+                angular.xy = body->angular.xy * (Pair)-1.0f;
+                angular.zw = body->angular.zw * (Pair)-1.0f;
+                ActivateBody(body);
+                reinterpret_cast<Motion*>(body->motion)->SetAngularVelocity(angular);
+            }
+        }
+        Rotator* rotator = GetRotator(entity);
+        if (rotator) rotator->reversed = !rotator->reversed;
+        SplineFollower* follower = GetFollower(entity);
+        if (follower) {
+            follower->reversed = !follower->reversed;
+            follower->progress = 0;
+            follower->finished = false;
+        }
+    }
+    ReleaseArgs(&args, -1);
+    return 0;
+}
+#endif
+
+Constraint* GetConstraint(EntityView*);
+void SetEndpoints(Constraint*, EntityView*, EntityView*);
+EntityView* FirstEndpoint(Constraint*);
+EntityView* SecondEndpoint(Constraint*);
+
+#ifdef RANGE_ConstraintEndpoints
+EntityView* GetOwner(void*);
+
+EntityView* FirstEndpoint(Constraint* constraint) {
+    return GetOwner(constraint->first);
+}
+
+EntityView* SecondEndpoint(Constraint* constraint) {
+    return GetOwner(constraint->second);
+}
+#endif
+
+#ifdef RANGE_Script_SetConstraintEntities
+int Script_SetConstraintEntities(ScriptState* state) {
+    ScriptArgs args = {state};
+    CheckMinimum(args, 2, "SetConstraintEntities", expectedArgs,
+                 "Too few arguments passed to %s - got %d, needed %d");
+    EntityView* owner = 0;
+    EntityView* first = 0;
+    EntityView* second = 0;
+    int count = Count(&args);
+    if (count > 2) {
+        second = 0;
+        PopEntityPointer(&args, second);
+    }
+    if (count > 1) {
+        first = 0;
+        PopEntityPointer(&args, first);
+    }
+    if (count > 0) {
+        owner = 0;
+        PopEntityPointer(&args, owner);
+    }
+    Constraint* constraint = GetConstraint(owner);
+    if (constraint) SetEndpoints(constraint, first, second);
+    EntityView* player = Player();
+    if (player && (first == player || second == player)) {
+        Camera* camera = GetCamera(player);
+        if (camera) camera->constraint = constraint;
+    }
+    ReleaseArgs(&args, -1);
+    return 0;
+}
+#endif
+
+#ifdef RANGE_Script_GetConstraintEntity
+int Script_GetConstraintEntity(ScriptState* state) {
+    ScriptArgs args = {state};
+    CheckArguments(args, 2, "GetConstraintEntity");
+    Handle owner, endpoint;
+    PopHandle(&args, endpoint);
+    PopHandle(&args, owner);
+    World* registry = world;
+    EntityView* entity = owner.id == 0 ? 0 : Resolve(registry, owner);
+    if (entity) {
+        Constraint* constraint = GetConstraint(entity);
+        if (constraint) {
+            registry = world;
+            EntityView* current = endpoint.id == 0 ? 0 : Resolve(registry, endpoint);
+            EntityView* other = current == FirstEndpoint(constraint)
+                              ? SecondEndpoint(constraint) : FirstEndpoint(constraint);
+            Handle result = HandleFor(other);
+            PushHandle(&args, result);
+            ReleaseArgs(&args, -1);
+            return 1;
+        }
+    }
+    PushInt(&args, 0);
+    ReleaseArgs(&args, -1);
+    return 1;
+}
+#endif
+
+#if defined(DRAFT_Script_SetPhysicsVelocity) || defined(DRAFT_Script_ApplyAngularImpulse) || defined(DRAFT_Script_ApplyTorque)
+// This lookup adjusts the component interface by 20 bytes. The body-list
+// lookup in Reverse uses a different view.
+struct PhysicsSlotsC0 : Unresolved<8, 0xC0> {};
+struct PhysicsSlots180 : Unresolved<0xC0, 0x180, PhysicsSlotsC0> {};
+struct PhysicsSlots240 : Unresolved<0x180, 0x240, PhysicsSlots180> {};
+struct PhysicsSlots300 : Unresolved<0x240, 0x300, PhysicsSlots240> {};
+struct PhysicsController : Unresolved<0x300, 0x39C, PhysicsSlots300> {
+    virtual void SetVelocity(const Velocity&) = 0;
+    char unknown04[0x24];
+    JPSGeneralEntity* owner;
+};
+PhysicsController* GetPhysicsController(EntityView*);
+void ApplyAngularImpulse(PhysicsController*, const Velocity&);
+void ApplyTorque(PhysicsController*, const Velocity&, float);
+float JPSGeneralEntity_GetDeltaTime(JPSGeneralEntity*);
+
+inline EntityView* ReadPhysicsVector(ScriptArgs& args, Velocity& vector) {
+    EntityView* entity;
+    float x, y, z;
+    PopFloat(&args, z);
+    PopFloat(&args, y);
+    PopFloat(&args, x);
+    PopEntityPointer(&args, entity);
+    vector.x = x;
+    vector.y = y;
+    vector.z = z;
+    vector.w = zero;
+    return entity;
+}
+#endif
+
+#ifdef DRAFT_Script_SetPhysicsVelocity
+int Script_SetPhysicsVelocity(ScriptState* state) {
+    ScriptArgs args = {state};
+    CheckAlignedArgs(args, 4, "SetPhysicsVelocity", expectedArgs,
+                     "Wrong number of arguments passed to %s - got %d, expected %d");
+    Velocity velocity;
+    EntityView* entity = ReadPhysicsVector(args, velocity);
+    if (!entity) {
+        ReleaseArgs(&args, -1);
+        return 0;
+    }
+    PhysicsController* controller = GetPhysicsController(entity);
+    if (controller)
+        controller->SetVelocity(velocity);
+    ReleaseArgs(&args, -1);
+    return 0;
+}
+#endif
+
+#ifdef DRAFT_Script_ApplyAngularImpulse
+int Script_ApplyAngularImpulse(ScriptState* state) {
+    ScriptArgs args = {state};
+    CheckAlignedArgs(args, 4, "ApplyAngularImpulse", expectedArgs,
+                     "Wrong number of arguments passed to %s - got %d, expected %d");
+    Velocity impulse;
+    EntityView* entity = ReadPhysicsVector(args, impulse);
+    if (!entity) {
+        ReleaseArgs(&args, -1);
+        return 0;
+    }
+    PhysicsController* controller = GetPhysicsController(entity);
+    if (controller)
+        ApplyAngularImpulse(controller, impulse);
+    ReleaseArgs(&args, -1);
+    return 0;
+}
+#endif
+
+#ifdef DRAFT_Script_ApplyTorque
+int Script_ApplyTorque(ScriptState* state) {
+    ScriptArgs args = {state};
+    CheckAlignedArgs(args, 4, "ApplyTorque", expectedArgs,
+                     "Wrong number of arguments passed to %s - got %d, expected %d");
+    Velocity torque;
+    EntityView* entity = ReadPhysicsVector(args, torque);
+    if (!entity) {
+        ReleaseArgs(&args, -1);
+        return 0;
+    }
+    PhysicsController* controller = GetPhysicsController(entity);
+    if (controller)
+        ApplyTorque(controller, torque, JPSGeneralEntity_GetDeltaTime(controller->owner));
     ReleaseArgs(&args, -1);
     return 0;
 }

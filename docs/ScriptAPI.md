@@ -228,7 +228,7 @@ Run `python -m tools.script_arguments` after rebuilding the engine index to refr
 | `GetConfigVariableBool` | 1 | `Call_GetConfigVariableBool` | `26A69C` |  |
 | `GetConfigVariableFloat` | 1 | `Call_GetConfigVariableFloat` | `26A8D8` |  |
 | `GetConfigVariableString` | 1 | `Call_GetConfigVariableString` | `26A464` |  |
-| `GetConstraintEntity` | 2 |  | `267444` |  |
+| `GetConstraintEntity` | 2 |  | `267444` | [EntityScripts.cpp](../Code/Engine/Scripting/EntityScripts.cpp) |
 | `GetCurrentCameraOverride` | 0 | `MickeyCameraController_GetLastCameraOverride` | `0112EC` | [CameraController.cpp](../Code/Game/SceneApp/CameraController.cpp) |
 | `GetCurrentTeam` | 1 | `TeamComponent_GetCurrentTeam` | `3C9444` |  |
 | `GetDialogResponse` | 0 | `GameState::GetDialogResponse` | `1F871C` |  |
@@ -417,7 +417,7 @@ Run `python -m tools.script_arguments` after rebuilding the engine index to refr
 | `SetCompareValue` | 2 | `Script_SetCompareValue` | `35CC44` | [LogicScripts.cpp](../Code/Engine/Scripting/LogicScripts.cpp) |
 | `SetCompareValueThenCompare` | 2 | `Script_SetCompareValueThenCompare` | `35CDA8` | [LogicScripts.cpp](../Code/Engine/Scripting/LogicScripts.cpp) |
 | `SetConfigVariableString` | 3 | `Call_SetConfigVariableString` | `26AB34` |  |
-| `SetConstraintEntities` | 2+ |  | `262760` |  |
+| `SetConstraintEntities` | 2+ |  | `262760` | [EntityScripts.cpp](../Code/Engine/Scripting/EntityScripts.cpp) |
 | `SetCurrentTeam` | 2+ | `TeamComponent_SetCurrentTeam` | `3C95BC` |  |
 | `SetCutSceneCameraRatio` | 2 | `MickeyCameraController_SetCutSceneCameraRatio` | `00FD68` | [CameraController.cpp](../Code/Game/SceneApp/CameraController.cpp) |
 | `SetDefaultCameraValues` | 3 | `MickeyCameraController_SetDefaultCamera` | `010A74` | [CameraController.cpp](../Code/Game/SceneApp/CameraController.cpp) |
@@ -608,5 +608,5 @@ Run `python -m tools.script_arguments` after rebuilding the engine index to refr
 | `WaitForLevelToLoad` | 0 | `SceneApp::IScriptWaitForLevelLoad` | `02FF84` | [SceneScripts.cpp](../Code/Game/SceneApp/SceneScripts.cpp) |
 | `YesNoDialogBox` | - |  | `26E68C` | [WorldScripts.cpp](../Code/Engine/Scripting/WorldScripts.cpp) |
 | `YesNoDialogBoxNoPause` | - |  | `26E694` | [WorldScripts.cpp](../Code/Engine/Scripting/WorldScripts.cpp) |
-| `ZeroCharacterVelocity` | 1 |  | `26247C` |  |
+| `ZeroCharacterVelocity` | 1 |  | `26247C` | [EntityScripts.cpp](../Code/Engine/Scripting/EntityScripts.cpp) |
 | `ZoomToLevel` | 1 | `MickeyCameraController_ZoomTo` | `00DACC` | [CameraController.cpp](../Code/Game/SceneApp/CameraController.cpp) |

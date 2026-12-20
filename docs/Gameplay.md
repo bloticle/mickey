@@ -32,6 +32,14 @@ Write strings directly at their call sites. The [pooling tool](../tools/string_p
 
 The retail `SetSpeed` callback reads the speed and entity and returns without applying the speed. `SetPercentGameSpeed` passes the supplied float directly to the [game clock](../Code/Engine/GameClock.cpp).
 
+### Physics constraints
+
+`SetConstraintEntities` at `0x262760` takes a constraint owner, a first endpoint and an optional second endpoint. The third argument defaults to null. When either endpoint is the player, the callback also writes the constraint pointer to the player's camera component. That write can clear a previous pointer if the owner has no constraint.
+
+`GetConstraintEntity` at `0x267444` takes the owner and a reference entity. It returns the second endpoint when the reference equals the first endpoint. Every other reference selects the first endpoint, including an unrelated entity. A missing owner or constraint produces integer zero. A missing selected endpoint produces an empty entity handle.
+
+`ZeroCharacterVelocity` at `0x26247C` passes a three-float zero vector and a true flag to the motion controller. The physics vector commands and `Reverse` remain [drafts](../drafts/Engine/EntityScripts.json). The [collider layout](../Code/Engine/Components/Collider.h) puts linear and angular velocity at body offsets `0x1B0` and `0x1C0`.
+
 ## Component identity
 
 The [name getter index](ComponentNames.md) connects registration code to methods through their shared storage. For example, Mickey's player controller stores its name at .bss+0xA2C and copies it at .text+0x8842C. The motion controller uses .bss+0xB60 and .text+0x9625C.

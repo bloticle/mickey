@@ -228,7 +228,7 @@ Offsets are hexadecimal and relative to the indicated REL section. Regenerate wi
 | `GetConfigVariableBool` | 26A69C | 26F454 | 18B73 |
 | `GetConfigVariableFloat` | 26A8D8 | 26F4A4 | 18B89 |
 | `GetConfigVariableString` | 26A464 | 26F404 | 18B5B |
-| `GetConstraintEntity` | 267444 | 2685C8 | 183CD |
+| `GetConstraintEntity` | [267444](../Code/Engine/Scripting/EntityScripts.cpp) | 2685C8 | 183CD |
 | `GetCurrentCameraOverride` | [112EC](../Code/Game/SceneApp/CameraController.cpp) | 127A0 | 1B9B |
 | `GetCurrentTeam` | 3C9444 | 3C98D8 | 25DF9 |
 | `GetDialogResponse` | 1F871C | 1F9790 | 14B76 |
@@ -417,7 +417,7 @@ Offsets are hexadecimal and relative to the indicated REL section. Regenerate wi
 | `SetCompareValue` | [35CC44](../Code/Engine/Scripting/LogicScripts.cpp) | 35D2F0 | 2281F |
 | `SetCompareValueThenCompare` | [35CDA8](../Code/Engine/Scripting/LogicScripts.cpp) | 35D340 | 2282F |
 | `SetConfigVariableString` | 26AB34 | 26F4F4 | 18BA0 |
-| `SetConstraintEntities` | 262760 | 268348 | 181FB |
+| `SetConstraintEntities` | [262760](../Code/Engine/Scripting/EntityScripts.cpp) | 268348 | 181FB |
 | `SetCurrentTeam` | 3C95BC | 3C9888 | 25DEA |
 | `SetCutSceneCameraRatio` | [FD68](../Code/Game/SceneApp/CameraController.cpp) | 121B0 | 19D4 |
 | `SetDefaultCameraValues` | [10A74](../Code/Game/SceneApp/CameraController.cpp) | 124D0 | 1AC1 |
@@ -608,5 +608,5 @@ Offsets are hexadecimal and relative to the indicated REL section. Regenerate wi
 | `WaitForLevelToLoad` | [2FF84](../Code/Game/SceneApp/SceneScripts.cpp) | 3A784 | 4392 |
 | `YesNoDialogBox` | [26E68C](../Code/Engine/Scripting/WorldScripts.cpp) | 26FF44 | 18CD1 |
 | `YesNoDialogBoxNoPause` | [26E694](../Code/Engine/Scripting/WorldScripts.cpp) | 26FF94 | 18CE0 |
-| `ZeroCharacterVelocity` | 26247C | 268398 | 181D2 |
+| `ZeroCharacterVelocity` | [26247C](../Code/Engine/Scripting/EntityScripts.cpp) | 268398 | 181D2 |
 | `ZoomToLevel` | [DACC](../Code/Game/SceneApp/CameraController.cpp) | 11990 | 17DA |

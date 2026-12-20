@@ -82,4 +82,20 @@ inline void CheckCount(ScriptArgs& args, int count, const char* name, const int&
         ReleaseMessage(&message, 0);
     }
 }
+
+inline void CheckAlignedArgs(ScriptArgs& args, int count, const char* name,
+                            const int& expected, const char* format) {
+    if (Count(&args) != count) {
+        Message storage;
+        Message* message = &storage;
+        const char* diagnosticFormat = format;
+        InitMessage(message, message->text, sizeof(message->text), diagnosticFormat);
+        Message& named = AddName(*message, name);
+        Message& actual = AddNumber(named, Count(&args));
+        Message& complete = AddNumber(actual, expected);
+        ScriptError(&args, GetMessage(&complete));
+        Message* cleanup = &storage;
+        if (cleanup) ReleaseMessage(cleanup, 0);
+    }
+}
 }

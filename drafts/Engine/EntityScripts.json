@@ -1,0 +1,55 @@
+{
+  "Script_Reverse": {
+    "start": "0x0026358C",
+    "end": "0x002637C0",
+    "bindings": {
+      "Script_Reverse": "fn_1_26358C",
+      "$argument": "ReverseArgs",
+      "GetPhysicsMotion": "fn_1_1BBBC",
+      "GetMotionLock": "fn_1_37FB08",
+      "ActivateBody": "fn_802B5994",
+      "GetRotator": "fn_1_5EE8C",
+      "GetFollower": "fn_1_3DDAC",
+      "$engine": "Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopEntityPointer"
+    },
+    "flags": []
+  },
+  "Script_SetPhysicsVelocity": {
+    "start": "0x002625C0",
+    "end": "0x0026275C",
+    "bindings": {
+      "Script_SetPhysicsVelocity": "fn_1_2625C0",
+      "$argument": "SetPhysicsVelocityArgs",
+      "GetPhysicsController": "fn_1_3B70C",
+      "zero": "lbl_1_rodata_10B90",
+      "$engine": "Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopEntityPointer PopFloat"
+    },
+    "flags": []
+  },
+  "Script_ApplyAngularImpulse": {
+    "start": "0x00262F20",
+    "end": "0x002630B0",
+    "bindings": {
+      "Script_ApplyAngularImpulse": "fn_1_262F20",
+      "$argument": "ApplyAngularImpulseArgs",
+      "GetPhysicsController": "fn_1_3B70C",
+      "zero": "lbl_1_rodata_10B90",
+      "ApplyAngularImpulse": "fn_1_37F628",
+      "$engine": "Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopEntityPointer PopFloat"
+    },
+    "flags": []
+  },
+  "Script_ApplyTorque": {
+    "start": "0x002633EC",
+    "end": "0x0026358C",
+    "bindings": {
+      "Script_ApplyTorque": "fn_1_2633EC",
+      "$argument": "ApplyTorqueArgs",
+      "GetPhysicsController": "fn_1_3B70C",
+      "zero": "lbl_1_rodata_10B90",
+      "ApplyTorque": "fn_1_37F878",
+      "$engine": "Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopEntityPointer PopFloat"
+    },
+    "flags": []
+  }
+}

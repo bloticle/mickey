@@ -6404,5 +6404,35 @@
     "cameraProperties": "lbl_1_bss_27EA8",
     "zero": "lbl_1_rodata_10B90",
     "$engine": "Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopEntityPointer world Resolve"
+  },
+  "Script_ZeroCharacterVelocity": {
+    "Script_ZeroCharacterVelocity": "fn_1_26247C",
+    "$argument": "ZeroCharacterVelocityArgs",
+    "GetMotion": "fn_1_B858",
+    "SetVelocity": "fn_1_30A564",
+    "zero": "lbl_1_rodata_10B90",
+    "$engine": "Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopEntityPointer"
+  },
+  "Script_SetConstraintEntities": {
+    "Script_SetConstraintEntities": "fn_1_262760",
+    "AppendUnsigned": "fn_1_147508",
+    "GetConstraint": "fn_1_262934",
+    "SetEndpoints": "fn_1_36EF2C",
+    "GetCamera": "fn_1_B27C",
+    "$argument": "SetConstraintEntitiesMinimumArgs",
+    "$engine": "world Resolve Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopEntityPointer"
+  },
+  "Script_GetConstraintEntity": {
+    "Script_GetConstraintEntity": "fn_1_267444",
+    "GetConstraint": "fn_1_262934",
+    "FirstEndpoint": "fn_1_36F210",
+    "SecondEndpoint": "fn_1_36F218",
+    "$argument": "GetConstraintEntityArgs",
+    "$engine": "world Resolve Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopHandle PushHandle MakeHandle PushInt"
+  },
+  "ConstraintEndpoints": {
+    "GetOwner": "fn_1_242DA4",
+    "FirstEndpoint": "fn_1_36F210",
+    "SecondEndpoint": "fn_1_36F218"
   }
 }
