@@ -1,52 +1,45 @@
-"""Render the README chart from the same verified byte counts as sections.md."""
+"""Draw the GitHub progress banners from the audited linked byte counts."""
 from pathlib import Path
+
+
+def render(label, amount, size, color):
+    if size <= 0 or not 0 <= amount <= size:
+        raise ValueError(f'Invalid recovery count for {label}')
+    ratio = amount / size
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" width="248" height="96" viewBox="0 0 248 96" role="img" aria-labelledby="title">
+  <title id="title">{label} source recovery {ratio:.4%} ({amount:,} of {size:,} bytes)</title>
+  <defs>
+    <linearGradient id="ink" x2="1" y2="1">
+      <stop stop-color="#203148"/>
+      <stop offset="1" stop-color="#0b1120"/>
+    </linearGradient>
+    <clipPath id="track"><rect x="16" y="74" width="216" height="7" rx="3.5"/></clipPath>
+  </defs>
+  <rect width="248" height="96" rx="10" fill="url(#ink)"/>
+  <g fill="{color}">
+    <path d="M157 0H238Q248 0 248 10V54Q242 40 238 42T231 32Q230 21 211 20L217 18Q201 12 186 13L194 10L144 5L173 4Z"/>
+    <circle cx="215" cy="27" r="3"/><circle cx="225" cy="42" r="2"/>
+    <circle cx="202" cy="20" r="1.5"/><circle cx="233" cy="52" r="1"/>
+  </g>
+  <g font-family="Segoe UI, Helvetica, Arial, sans-serif" font-weight="700">
+    <text x="16" y="26" font-size="13" letter-spacing="2" fill="#e8f1fa">{label}</text>
+    <text x="14" y="62" font-size="35" fill="{color}">{ratio:.4%}</text>
+  </g>
+  <g clip-path="url(#track)">
+    <rect x="16" y="74" width="216" height="7" fill="#41536b"/>
+    <rect x="16" y="74" width="{216 * ratio:.5f}" height="7" fill="{color}"/>
+  </g>
+</svg>
+'''
 
 
 def write_banner(counts, manifest):
     total = sum(target['size'] for target in manifest.values())
-    rows = [('Overall', sum(counts.values()), total, '#ffce67')]
-    for name, amount in sorted(counts.items()):
-        label, color = ('Game REL', '#5ce0ff') if name.endswith('.rel') else ('Main DOL', '#a4e872')
-        rows.append((label, amount, manifest[name]['size'], color))
-
-    summary = ', '.join(f'{label} {amount / size:.4%}' for label, amount, size, _ in rows)
-    height = 70 + 48 * len(rows)
-    svg = [f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 {height}" width="900" height="{height}" role="img" aria-labelledby="title desc">
-  <title id="title">Disney Epic Mickey source recovery</title>
-  <desc id="desc">{summary}. Only linked source bytes are counted.</desc>
-  <defs>
-    <linearGradient id="ink" x2="1" y2="1">
-      <stop stop-color="#192f49"/>
-      <stop offset="1" stop-color="#0c1324"/>
-    </linearGradient>
-  </defs>
-  <rect width="900" height="{height}" rx="16" fill="url(#ink)"/>
-  <g fill="#52d8ff" opacity=".13">
-    <path d="M0 0H246Q178 8 140 12T65 22Q38 25 0 50Z"/>
-    <circle cx="25" cy="41" r="4"/><circle cx="52" cy="32" r="2"/>
-  </g>
-  <g fill="#a4e872" opacity=".13" transform="translate(900 {height + 10}) rotate(180)">
-    <path d="M0 0H212Q124 11 92 13T0 39Z"/>
-    <circle cx="18" cy="42" r="4"/><circle cx="52" cy="25" r="2"/>
-  </g>
-  <g font-family="Segoe UI, Helvetica, Arial, sans-serif" fill="#f4f8ff">
-    <g font-size="14" font-weight="700" letter-spacing="2" fill="#b9cce2">
-      <text x="34" y="36">SOURCE RECOVERY</text>
-      <text x="866" y="36" text-anchor="end">LINKED BYTES</text>
-    </g>
-    <path d="M34 50H866" stroke="#39516b"/>''']
-    for i, (label, amount, size, color) in enumerate(rows):
-        if not 0 <= amount <= size:
-            raise ValueError(f'Invalid recovery count for {label}')
-        ratio = amount / size
-        svg.append(f'''    <g transform="translate(0 {81 + i * 48})">
-      <text x="34" font-weight="700" font-size="20">{label}</text>
-      <rect x="164" y="-13" width="338" height="12" rx="6" fill="#394960"/>
-      <rect x="164" y="-13" width="{338 * ratio:.4f}" height="12" rx="6" fill="{color}"/>
-      <g font-family="Consolas, monospace" text-anchor="end">
-        <text x="626" font-size="21" font-weight="700" fill="{color}">{ratio:.4%}</text>
-        <text x="866" font-size="16" fill="#d4e2f1">{amount:,} / {size:,}</text>
-      </g>
-    </g>''')
-    svg += ['  </g>', '</svg>']
-    Path('docs/progress.svg').write_text('\n'.join(svg) + '\n', encoding='utf-8')
+    cards = {'progress': ('OVERALL', sum(counts.values()), total, '#ffcb58')}
+    for name, amount in counts.items():
+        if name.endswith('.rel'):
+            cards['progress-rel'] = ('GAME REL', amount, manifest[name]['size'], '#4fdcff')
+        else:
+            cards['progress-dol'] = ('MAIN DOL', amount, manifest[name]['size'], '#a6ed6d')
+    for slug, values in cards.items():
+        Path(f'docs/{slug}.svg').write_text(render(*values), encoding='utf-8')

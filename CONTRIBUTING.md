@@ -5,7 +5,7 @@ Use the USA Wii revision 0 executables as the authority. Start with the [build i
 1. Choose a function or contiguous group and record the module, section and offsets. Check existing splits for overlap.
 2. Write readable C or C++. Keep names provisional until supported by retail references. Document the evidence for inferred types and source paths.
 3. Compare instructions and relocations. Keep unmatched routines in [drafts](drafts) with the remaining differences documented.
-4. Run `python rebuild.py --fresh` after editing splits or symbols. Run `python audit.py` only after a successful link. Include the regenerated README table, `docs/progress.svg` banner and `sections.md` report with any relevant tests.
+4. Run `python rebuild.py --fresh` after editing splits or symbols. Run `python audit.py` only after a successful link. Include the regenerated README table, `docs/progress*.svg` banners and `sections.md` report with any relevant tests.
 
 The optional sequel references can help identify names. Set `EM2_GCM` to the prototype disc path and `EM2_RPX` to the Wii U executable path, then run `python -m tools.references`. Check every layout, offset and behavior against the original game.
 

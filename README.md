@@ -4,7 +4,9 @@
 
 **A matching decompilation of the original Wii release**
 
-[![Source recovery by linked bytes for the overall project, game REL and main DOL](docs/progress.svg)](sections.md)
+[![Overall source recovery](docs/progress.svg)](sections.md)
+[![Game REL source recovery](docs/progress-rel.svg)](sections.md#filesmickeyf213923213924rel)
+[![Main DOL source recovery](docs/progress-dol.svg)](sections.md#sysmaindol)
 
 ![Platform](https://img.shields.io/badge/Wii-SEME4Q%20%C2%B7%20USA%20rev%200-1287b8?style=flat-square)
 ![Language](https://img.shields.io/badge/PowerPC-C%20%2F%20C%2B%2B-343b49?style=flat-square)
