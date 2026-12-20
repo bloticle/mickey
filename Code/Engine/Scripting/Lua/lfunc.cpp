@@ -173,4 +173,77 @@ UpVal* luaF_findupval(ScriptState* L, LuaValue* level) {
     return uv;
 }
 #endif
+
+#define LUA_TDEADKEY 11
+struct TStringTail {
+    CommonHeader;
+    unsigned char reserved;
+    unsigned int hash;
+    unsigned int len;
+};
+struct LocVarTail {
+    TStringTail* varname;
+    int startpc;
+    int endpc;
+};
+struct ProtoTail {
+    CommonHeader;
+    void* k;
+    unsigned int* code;
+    ProtoTail** p;
+    int* lineinfo;
+    LocVarTail* locvars;
+    TStringTail** upvalues;
+    TStringTail* source;
+    int sizeupvalues;
+    int sizek;
+    int sizecode;
+    int sizelineinfo;
+    int sizep;
+    int sizelocvars;
+    char pad3C[0x4C - 0x3C];
+};
+struct NodeTail {
+    LuaValue i_val;
+    struct {
+        union { GCObject* gc; void* p; double n; int b; } value;
+        int tt;
+        NodeTail* next;
+    } i_key;
+};
+
+#ifdef RANGE_LfuncTail
+#pragma dont_inline on
+void luaF_freeproto(ScriptState* L, ProtoTail* f) {
+    luaM_realloc_(L, f->code, f->sizecode * sizeof(unsigned int), 0);
+    luaM_realloc_(L, f->p, f->sizep * sizeof(ProtoTail*), 0);
+    luaM_realloc_(L, f->k, f->sizek * sizeof(LuaValue), 0);
+    luaM_realloc_(L, f->lineinfo, f->sizelineinfo * sizeof(int), 0);
+    luaM_realloc_(L, f->locvars, f->sizelocvars * sizeof(LocVarTail), 0);
+    luaM_realloc_(L, f->upvalues, f->sizeupvalues * sizeof(TStringTail*), 0);
+    luaM_realloc_(L, f, sizeof(ProtoTail), 0);
+}
+
+void luaF_freeclosure(ScriptState* L, CClosure* c) {
+    int size = c->isC ? (0x28 + 0x10 * (c->nupvalues - 1)) : (0x18 + 0x04 * (c->nupvalues - 1));
+    luaM_realloc_(L, c, size, 0);
+}
+
+const char* luaF_getlocalname(const ProtoTail* f, int local_number, int pc) {
+    int i;
+    for (i = 0; i < f->sizelocvars && f->locvars[i].startpc <= pc; i++) {
+        if (pc < f->locvars[i].endpc) {
+            local_number--;
+            if (local_number == 0)
+                return (const char*)(f->locvars[i].varname + 1);
+        }
+    }
+    return 0;
+}
+
+void removeentry(NodeTail* n) {
+    if (n->i_key.tt >= 4)
+        n->i_key.tt = LUA_TDEADKEY;
+}
+#endif
 }

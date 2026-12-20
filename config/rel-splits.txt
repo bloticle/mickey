@@ -5496,6 +5496,9 @@ Code/Engine/Scripting/Lua/LmathCore.cpp:
 Code/Engine/Scripting/Lua/LfuncCore.cpp:
     .text start:0x00401160 end:0x004013D8
 
+Code/Engine/Scripting/Lua/LfuncTail.cpp:
+    .text start:0x004015C8 end:0x00401750
+
 Code/Engine/Scripting/Lua/Lzio.cpp:
     .text start:0x004160F4 end:0x00416298
 
@@ -5537,6 +5540,9 @@ Code/Engine/Scripting/Lua/LstrDump.cpp:
 
 Code/Engine/Scripting/Lua/LstrPatStart.cpp:
     .text start:0x0040D604 end:0x0040D794
+
+Code/Engine/Scripting/Lua/LtableFindIndex.cpp:
+    .text start:0x00410B38 end:0x00410C44
 
 Code/Engine/Scripting/Lua/LtableCore.cpp:
     .text start:0x00411670 end:0x004117F4
@@ -5600,6 +5606,9 @@ Code/Engine/Scripting/Lua/LdoParser.cpp:
 
 Code/Engine/Scripting/Lua/LdoProtParser.cpp:
     .text start:0x004008A4 end:0x00400920
+
+Code/Engine/Scripting/Lua/LgcMark.cpp:
+    .text start:0x00402834 end:0x00402AA8
 
 Code/Engine/Scripting/Lua/LgcCore.cpp:
     .text start:0x00402C2C end:0x00402EB8

@@ -192,4 +192,39 @@ int luaH_getn(Table* t) {
     }
 }
 #endif
+
+#define LUA_TDEADKEY 11
+#define gnode(t, i) (&(t)->node[i])
+#define gcvalue(o) ((o)->value.gc)
+#define iscollectable(o) (ttype(o) >= 4)
+typedef TValue* StkId;
+int arrayindex(const TValue*);
+Node* mainposition(const Table*, const TValue*);
+int luaO_rawequalObj(const TValue*, const TValue*);
+
+#ifdef RANGE_LtableFindIndex
+#pragma dont_inline on
+int findindex(void* L, Table* t, StkId key) {
+    int i;
+    if (ttisnil(key)) return -1;
+    i = arrayindex(key);
+    if (0 < i && i <= t->sizearray)
+        return i - 1;
+    else {
+        Node* n = mainposition(t, key);
+        do {
+            if (luaO_rawequalObj(gkey(n), key) ||
+                (ttype(gkey(n)) == LUA_TDEADKEY && iscollectable(key) &&
+                 gcvalue(gkey(n)) == gcvalue(key))) {
+                i = (int)(n - gnode(t, 0));
+                return i + t->sizearray;
+            } else {
+                n = gnext(n);
+            }
+        } while (n);
+        luaG_runerror(L, ltableErr + 0);
+        return 0;
+    }
+}
+#endif
 }

@@ -58,6 +58,17 @@ struct stringtable {
     unsigned int nuse;
     int size;
 };
+struct UpValMark {
+    CommonHeader;
+    TValue* v;
+    union {
+        TValue value;
+        struct {
+            UpValMark* prev;
+            UpValMark* next;
+        } l;
+    } u;
+};
 struct global_State {
     stringtable strt;
     void* frealloc;
@@ -78,6 +89,13 @@ struct global_State {
     lu_mem gcdept;
     int gcpause;
     int gcstepmul;
+    void* panic;
+    TValue l_registry;
+    void* mainthread;
+    char pad74[0x78 - 0x74];
+    UpValMark uvhead;
+    char pad8C[0x100 - 0x98];
+    void (*gchook)(void*);
 };
 struct lua_State {
     CommonHeader;
@@ -85,6 +103,8 @@ struct lua_State {
     TValue* top;
     TValue* base;
     global_State* l_G;
+    char pad14[0x48 - 0x14];
+    TValue l_gt;
 };
 
 #define G(L) ((L)->l_G)
@@ -179,6 +199,68 @@ void luaC_linkupval(lua_State* L, UpVal* uv) {
             makewhite(g, o);
         }
     }
+}
+#endif
+
+#define otherwhite(g) ((g)->currentwhite ^ WHITEBITS)
+#define markobject(g, t) { if (iswhite(obj2gco(t))) reallymarkobject(g, obj2gco(t)); }
+#define markvalue(g, o) { if (iscollectable(o) && iswhite(gcvalue(o))) reallymarkobject(g, gcvalue(o)); }
+
+void markmt(global_State*);
+lu_mem propagateall(global_State*);
+size_t luaC_separateudata(lua_State*, int);
+void marktmu(global_State*);
+void cleartable(GCObject*);
+void remarkupvals(global_State*);
+
+#ifdef RANGE_LgcMark
+#pragma dont_inline on
+void markroot(lua_State* L) {
+    global_State* g = L->l_G;
+    g->gray = 0;
+    g->grayagain = 0;
+    g->weak = 0;
+    markobject(g, g->mainthread);
+    markvalue(g, &((lua_State*)g->mainthread)->l_gt);
+    markvalue(g, &L->l_G->l_registry);
+    markmt(g);
+    if (L->l_G->gchook)
+        L->l_G->gchook(L);
+    g->gcstate = GCSpropagate;
+}
+
+void remarkupvals(global_State* g) {
+    UpValMark* uv;
+    for (uv = g->uvhead.u.l.next; uv != &g->uvhead; uv = uv->u.l.next) {
+        if (isgray(obj2gco(uv)))
+            markvalue(g, uv->v);
+    }
+}
+
+void atomic(lua_State* L) {
+    global_State* g = L->l_G;
+    size_t udsize;
+    remarkupvals(g);
+    propagateall(g);
+    g->gray = g->weak;
+    g->weak = 0;
+    markobject(g, L);
+    markmt(g);
+    if (L->l_G->gchook)
+        L->l_G->gchook(L);
+    propagateall(g);
+    g->gray = g->grayagain;
+    g->grayagain = 0;
+    propagateall(g);
+    udsize = luaC_separateudata(L, 0);
+    marktmu(g);
+    udsize += propagateall(g);
+    cleartable(g->weak);
+    g->currentwhite = (lu_byte)otherwhite(g);
+    g->sweepstrgc = 0;
+    g->sweepgc = &g->rootgc;
+    g->gcstate = GCSsweepstring;
+    g->estimate = g->totalbytes - udsize;
 }
 #endif
 }
