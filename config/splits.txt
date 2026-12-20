@@ -126,9 +126,33 @@ Code/ThirdParty/Revolution/OSArena.c:
     .sdata start:0x806FCD30 end:0x806FCD38
     .sbss start:0x806FD418 end:0x806FD420
 
+Code/ThirdParty/Revolution/OSAudioSystem.c:
+    .text start:0x80599EA0 end:0x8059A360
+    .data start:0x806D94C0 end:0x806D9540
+
 Code/ThirdParty/Revolution/OSCache.c:
     .text start:0x8059A360 end:0x8059A888
     .data start:0x806D9540 end:0x806D96C8
+
+Code/ThirdParty/Revolution/OSContext.c:
+    .text start:0x8059A890 end:0x8059B158
+    .data start:0x806D96C8 end:0x806D9880
+
+Code/ThirdParty/Revolution/OSInterrupt.c:
+    .text start:0x8059E8E0 end:0x8059F0B0
+    .data start:0x806DA9C0 end:0x806DA9F0
+    .sbss start:0x806FD448 end:0x806FD460
+
+Code/ThirdParty/Revolution/OSMemory.c:
+    .text start:0x8059FDD0 end:0x805A056C
+    .data start:0x806DAA40 end:0x806DAA50
+    .sbss start:0x806FD460 end:0x806FD468
+
+Code/ThirdParty/MSL/time_part.c:
+    .text start:0x8001C148 end:0x8001C8D8
+    .rodata start:0x8064C8E8 end:0x8064C91C
+    .sdata2 start:0x806FDBE8 end:0x806FDBF0
+    .bss start:0x806FFE98 end:0x806FFEE0
 
 Code/ThirdParty/Revolution/OSError.c:
     .text start:0x8059B160 end:0x8059B81C
@@ -154,12 +178,37 @@ Code/ThirdParty/Revolution/OSMessage.c:
 Code/ThirdParty/Revolution/OSMutex.c:
     .text start:0x805A0570 end:0x805A0984
 
+Code/ThirdParty/Revolution/OSSemaphore.c:
+    .text start:0x805A1E00 end:0x805A1E58
+
 Code/ThirdParty/Revolution/OSSync.c:
     .text start:0x805A1E60 end:0x805A1EE0
 
 Code/ThirdParty/Revolution/OSTime.c:
     .text start:0x805A35E0 end:0x805A3A0C
     .data start:0x806DACB8 end:0x806DAD18
+
+Code/ThirdParty/Revolution/EXIBios.c:
+    .text start:0x805A6090 end:0x805A7988
+    .data start:0x806E6E58 end:0x806E6EA0
+    .bss start:0x8076C8D0 end:0x8076C990
+    .sbss start:0x806FD508 end:0x806FD510
+
+Code/ThirdParty/Revolution/EXIUart.c:
+    .text start:0x805A7990 end:0x805A7CCC
+    .sbss start:0x806FD510 end:0x806FD520
+
+Code/ThirdParty/Revolution/EXICommon.c:
+    .text start:0x805A7CD0 end:0x805A7E58
+
+Code/ThirdParty/Revolution/SISamplingRate.c:
+    .text start:0x805A9450 end:0x805A9538
+    .data start:0x806E6F10 end:0x806E6FA8
+    .sbss start:0x806FD530 end:0x806FD538
+
+Code/ThirdParty/Revolution/GXFrameBuf.c:
+    .text start:0x805B26C0 end:0x805B3298
+    .sdata2 start:0x806FEFA0 end:0x806FEFB0
 
 Code/ThirdParty/Revolution/GXLight.c:
     .text start:0x805B32A0 end:0x805B3724
@@ -169,6 +218,58 @@ Code/ThirdParty/Revolution/GXPixel.c:
     .text start:0x805B5380 end:0x805B59A0
     .data start:0x806E8438 end:0x806E8458
     .sdata2 start:0x806FEFF0 end:0x806FF028
+
+Code/ThirdParty/Revolution/GXPerf.c:
+    .text start:0x805B6170 end:0x805B6BD4
+    .data start:0x806E8458 end:0x806E8598
+
+Code/ThirdParty/Revolution/dvdfs.c:
+    .text start:0x805B6BE0 end:0x805B76B8
+    .data start:0x806E8598 end:0x806E8738
+    .sdata start:0x806FCE30 end:0x806FCE40
+    .sbss start:0x806FD668 end:0x806FD688
+
+Code/ThirdParty/Revolution/dvdqueue.c:
+    .text start:0x805BC5F0 end:0x805BC870
+    .bss start:0x807727F0 end:0x80772810
+
+Code/ThirdParty/Revolution/dvdidutils.c:
+    .text start:0x805BD290 end:0x805BD380
+
+Code/ThirdParty/Revolution/dvdfatal.c:
+    .text start:0x805BD380 end:0x805BD4E8
+    .sdata start:0x806FCE58 end:0x806FCE60
+    .sbss start:0x806FD748 end:0x806FD750
+
+Code/ThirdParty/Revolution/ai.c:
+    .text start:0x805BFE30 end:0x805C040C
+    .data start:0x806EA418 end:0x806EA460
+    .sdata start:0x806FCE78 end:0x806FCE80
+    .sbss start:0x806FD780 end:0x806FD7C0
+
+Code/ThirdParty/Revolution/dsp.c:
+    .text start:0x805CACC0 end:0x805CAF5C
+    .data start:0x806EE380 end:0x806EE400
+    .sdata start:0x806FCE98 end:0x806FCEA0
+    .sbss start:0x806FD908 end:0x806FD910
+
+Code/ThirdParty/Revolution/dsp_debug.c:
+    .text start:0x805CAF60 end:0x805CAFB0
+
+Code/ThirdParty/Revolution/dsp_task.c:
+    .text start:0x805CAFB0 end:0x805CB848
+    .data start:0x806EE400 end:0x806EE540
+    .sbss start:0x806FD910 end:0x806FD928
+
+Code/ThirdParty/Revolution/scapi.c:
+    .text start:0x805D16D0 end:0x805D1B78
+
+Code/ThirdParty/Revolution/ipcMain.c:
+    .text start:0x805D2AC0 end:0x805D2BA8
+    .sbss start:0x806FD960 end:0x806FD978
+
+Code/ThirdParty/MSL/arith.c:
+    .text start:0x8000FFC0 end:0x80010224
 
 Code/ThirdParty/MSL/strtod_atof.c:
     .text start:0x8001B4A0 end:0x8001B584

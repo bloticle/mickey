@@ -63,12 +63,29 @@ def link(split):
                              '-D__TRK_access_console=fn_8002838C',
                              '-Dstrlwr=fn_800249FC','-Dstricmp=fn_80024A50',
                              '-Dstrcmpi=fn_80024AF8','-Dwcsicmp=fn_80024B9C',
+                             '-D__msl_add=fn_8001002C',
+                             '-D__msl_ladd=fn_8001008C','-D__msl_ldiv=fn_80010150',
+                             '-D__msl_lmod=fn_800101C8','-D__msl_lmul=fn_800100EC',
+                             '-D__msl_mod=fn_800101C8',
+                             '-Dabs=fn_8000FFC0','-Ddiv=fn_8000FFD0','-Dldiv=fn_80010150',
+                             '-Dtime2tm=fn_8001C26C','-D__tm2time=fn_8001C440',
                              '-D__empty_str=lbl_806FDBC0')
             elif name.startswith('Code/ThirdParty/Revolution/GX'):
                 compile_unit(name,out,'-i','Code/ThirdParty/Revolution',
                              '-use_lmw_stmw','off','-inline','noauto',
                              '-str','pool,readonly','-enum','int','-sdata','8','-sdata2','8',
                              '-Dsqrt=fn_800071F0',
+                             '-D__GetImageTileCount=fn_805B3860',
+                             '-DGXAdjustForOverscan=fn_805B26C0','-DGXSetDispCopySrc=fn_805B2820',
+                             '-DGXSetTexCopySrc=fn_805B2860','-DGXSetDispCopyDst=fn_805B28A0',
+                             '-DGXSetTexCopyDst=fn_805B28D0','-DGXSetDispCopyFrame2Field=fn_805B29E0',
+                             '-DGXSetCopyClamp=fn_805B2A00','-DGXGetYScaleFactor=fn_805B2A30',
+                             '-DGXSetDispCopyYScale=fn_805B2C60','-DGXSetCopyClear=fn_805B2D30',
+                             '-DGXSetCopyFilter=fn_805B2DB0','-DGXSetDispCopyGamma=fn_805B2FA0',
+                             '-DGXCopyDisp=fn_805B2FC0','-DGXCopyTex=fn_805B3100',
+                             '-DGXClearBoundingBox=fn_805B3260',
+                             '-DGXSetGPMetric=fn_805B6170','-DGXReadGPMetric=fn_805B6990',
+                             '-DGXClearGPMetric=fn_805B6B20','-DGXReadXfRasMetric=fn_805B6B30',
                              '-DGXInitLightAttn=fn_805B32A0','-DGXInitLightPos=fn_805B32C0',
                              '-DGXInitLightDir=fn_805B32D0','-DGXInitSpecularDir=fn_805B32F0',
                              '-DGXInitLightColor=fn_805B3400','-DGXLoadLightObjImm=fn_805B3410',
@@ -81,6 +98,46 @@ def link(split):
                              '-DGXSetDither=fn_805B5890','-DGXSetDstAlpha=fn_805B58C0',
                              '-DGXSetFieldMask=fn_805B58F0','-DGXSetFieldMode=fn_805B5930',
                              alignment=16)
+            elif name=='Code/ThirdParty/Revolution/EXIBios.c':
+                compile_unit(name,out,'-use_lmw_stmw','off','-inline','auto','-opt','noschedule',
+                             '-str','reuse','-enum','int','-sdata','8','-sdata2','8',
+                             
+                             
+                             '-D__OSGetInterruptHandler=fn_8059E970',
+                             
+                             
+                             '-DOSGetAppType=fn_80599190',
+                             
+                             alignment=16)
+            elif name=='Code/ThirdParty/Revolution/dvdfs.c':
+                compile_unit(name,out,'-use_lmw_stmw','off','-inline','noauto','-ipa','file',
+                             '-str','reuse','-enum','int','-sdata','8','-sdata2','8',
+                             
+                             
+                             '-DOSWakeupThread=fn_805A33B0',
+                             '-DDVDReadAbsAsyncPrio=fn_805BB720','-DDVDCancel=fn_805BBE30',
+                             '-D_current_locale=lbl_8069F790',
+                             alignment=16)
+            elif name=='Code/ThirdParty/Revolution/SISamplingRate.c':
+                compile_unit(name,out,'-use_lmw_stmw','off','-inline','noauto',
+                             '-str','reuse','-enum','int','-sdata','8','-sdata2','8',
+                             
+                             
+                             
+                             alignment=16)
+            elif name=='Code/ThirdParty/Revolution/dvdqueue.c':
+                compile_unit(name,out,'-use_lmw_stmw','off','-inline','auto','-ipa','file',
+                             '-str','reuse','-enum','int','-sdata','8','-sdata2','8',
+                             
+                             alignment=16)
+            elif name.startswith('Code/ThirdParty/Revolution/dvd'):
+                compile_unit(name,out,'-use_lmw_stmw','off','-inline','noauto','-ipa','file',
+                             '-str','reuse','-enum','int','-sdata','8','-sdata2','8',
+                             
+                             '-Dstrncmp=fn_80019340',
+                             '-DSCGetProductGameRegion=fn_805D1D80',
+                             
+                             alignment=16)
             elif name.startswith('Code/ThirdParty/Revolution/'):
                 compile_unit(name,out,'-use_lmw_stmw','off','-inline','auto',
                              '-str','reuse','-enum','int','-sdata','8','-sdata2','8',
@@ -90,17 +147,54 @@ def link(split):
                              '-DOSSetAlarmTag=fn_80599A70','-DOSCancelAlarms=fn_80599A80',
                              '-DOSAllocFromHeap=fn_80599BE0','-DOSFreeToHeap=fn_80599CE0',
                              '-DOSAllocFromMEM2ArenaLo=fn_80599E60',
+                             
+                             
+                             '-DIPCReInit=fn_805D2B10',
+                             
+                             
+                             
+                             '-DOSGetIPCBufferHi=fn_805A3C60','-DOSGetIPCBufferLo=fn_805A3C70',
+                             '-DOSInitSemaphore=fn_805A1E00',
+                             
+                             '-DEXIAttach=fn_805A6A40','-DEXIDetach=fn_805A6B60',
+                             
+                             
+                             
+                             
+                             
+                             
+                             
+                             
+                             '-DSCFindByteArrayItem=fn_805D0BA0','-DSCReplaceByteArrayItem=fn_805D0C80',
+                             '-DSCFindU8Item=fn_805D0DB0','-DSCFindS8Item=fn_805D0E90',
+                             '-DSCFindU32Item=fn_805D0F70','-DSCReplaceU8Item=fn_805D1050',
+                             '-DSCGetProductArea=fn_805D1CF0',
+                             '-D__DSP_debug_printf=fn_805CAF60',
+                             '-D__DSPHandler=fn_805CAFB0',
+                             '-D__DSP_boot_task=fn_805CB590',
+                             '-D__DSP_insert_task=fn_805CB720',
+                             '-D__DSP_rude_task_pending=lbl_806FD910',
+                             '-D__DSP_rude_task=lbl_806FD914',
+                             '-D__DSP_tmp_task=lbl_806FD918',
+                             '-D__DSP_last_task=lbl_806FD91C',
+                             '-D__DSP_first_task=lbl_806FD920',
+                             '-D__DSP_curr_task=lbl_806FD924',
                              '-DDCStoreRange=fn_8059A3E0','-DDCStoreRangeNoSync=fn_8059A440',
                              '-DLCEnable=fn_8059A5E0',
+                             '-DOSGetCurrentContext=fn_8059AB60','-DOSSaveContext=fn_8059AB70',
+                             '-DOSSwitchStack=fn_8059ACE0','-DOSSwitchFiber=fn_8059AD10',
+                             '-DOSInitContext=fn_8059AD70',
+                             '-D__OSGetInterruptHandler=fn_8059E970','-D__OSDispatchInterrupt=fn_8059EDB0',
+                             '-DConfig24MBWrapper=fn_805A0450',
                              '-DOSInitMessageQueue=fn_8059FAF0','-DOSSendMessage=fn_8059FB50',
                              '-DOSReceiveMessage=fn_8059FC20','-DOSJamMessage=fn_8059FD00',
                              '-DOSInitMutex=fn_805A0570','-DOSLockMutex=fn_805A05B0',
                              '-DOSUnlockMutex=fn_805A0690','-D__OSUnlockAllMutex=fn_805A0760',
                              '-DOSTryLockMutex=fn_805A07D0','-DOSInitCond=fn_805A0890',
                              '-DOSWaitCond=fn_805A08A0','-DOSSignalCond=fn_805A0980',
-                             '-D__OSSystemCallVectorStart=fn_805A1E60',
+                             
                              '-DOSGetCurrentThread=fn_805A2190','-D__OSGetEffectivePriority=fn_805A2290',
-                             '-D__OSPromoteThread=fn_805A2480','-DOSWakeupThread=fn_805A33B0',
+                             '-D__OSSystemCallVectorStart=fn_805A1E60','-D__OSPromoteThread=fn_805A2480','-DOSWakeupThread=fn_805A33B0',
                              '-D__OSTimeToSystemTime=fn_805A3680','-DOSTicksToCalendarTime=fn_805A36E0',
                              '-D__DVDTestAlarm=fn_805BC5B0',
                              '-D__OSFpscrEnableBits=lbl_806FCD38',
@@ -130,6 +224,7 @@ def link(split):
             objects.append(unit['object'])
     Path('build/main.rsp').write_text('\n'.join(objects)+'\n')
     lcf=(split/'ldscript.lcf').read_text().replace('(_db_stack_addr + 0x1f) & ~0x1f','_db_stack_addr')
+    lcf=lcf.replace('FORCEACTIVE\n{\n','FORCEACTIVE\n{\n    fn_805B6990\n    fn_805B6B30\n')
     Path('build/main.lcf').write_text(lcf)
     run(mw/'mwldeppc.exe','-nodefaults','-fp','hardware','-lcf','build/main.lcf','-o','build/main.elf','@build/main.rsp')
     out=Path('build/SEME4Q/sys/main.dol')
