@@ -93,6 +93,9 @@ The scene graph serialization fallback at REL .text+0x3516F8 ends in a tail bran
 
 ## Shared Wii strings
 
+The first entry in the game string pool at .rodata+0x1A814 is the script argument error format. In `BrainScripts.cpp` and `GameplayEvents.cpp`, CodeWarrior Wii 1.3 with `-opt noprop` preserves the local format pointer in `CheckCount`. With propagation enabled, 50 callbacks move the low relocation for this pointer two instructions later. The source and flag combination reproduces the Wii instruction and relocation order. The exact original compiler options remain uncertain.
+
+
 Call sites use ordinary C++ literals. [HealthComponent](../Code/Engine/Components/HealthComponent.cpp), for example, interns `"UPDATE"`, `"Player01"` and `"Health"`. Retail loads a shared base address and adds a different displacement for each. Letting each compilation unit emit its own literals changes both the instructions and the REL relocations.
 
 The [pool configuration](../config/string_pools.json) selects a C++ file for each pool. The names describe the contents and the paths are provisional. Each file defines one character array in retail order. Adjacent literals are separated by an explicit null character. The compiler terminates the final string and fills the remaining array space with zeros.

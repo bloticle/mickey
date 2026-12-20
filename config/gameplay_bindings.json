@@ -4832,5 +4832,338 @@
     "GetMemoryRouter": "fn_801567A8",
     "ReserveArray": "fn_8013EDAC",
     "AddName": "fn_1_2EB7D8"
+  },
+  "Script_AI_ClearTarget": {
+    "Script_AI_ClearTarget": "fn_1_2D469C",
+    "$argument": "AI_ClearTargetArgs",
+    "$engine": "Resolve Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopHandle FindBrain world",
+    "ClearTarget": "fn_1_2DF0E4"
+  },
+  "Script_AI_SetPermanentTarget": {
+    "Script_AI_SetPermanentTarget": "fn_1_2D47F0",
+    "$argument": "AI_SetPermanentTargetArgs",
+    "$engine": "Resolve Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopHandle FindBrain world",
+    "SetPermanentTarget": "fn_1_2DF104"
+  },
+  "Script_AI_SetSeeThroughDynamic": {
+    "Script_AI_SetSeeThroughDynamic": "fn_1_2D49A0",
+    "$argument": "AI_SetSeeThroughDynamicArgs",
+    "$engine": "Resolve Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopHandle PopBool FindBrain world",
+    "SetSightMask": "fn_1_2DF0FC"
+  },
+  "Script_IsInCutscene": {
+    "Script_IsInCutscene": "fn_1_2D56D4",
+    "$argument": "Script_IsInCutsceneArgs",
+    "$engine": "Resolve Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopHandle PushBool world",
+    "GetBrain": "fn_1_1D57F8",
+    "IsInCutscene": "fn_1_2E00F4"
+  },
+  "Script_Bark_CharacterFound": {
+    "Script_Bark_CharacterFound": "fn_1_2D5838",
+    "$argument": "Bark_CharacterFoundArgs",
+    "$engine": "Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopHandle",
+    "BarkFound": "fn_1_2E0328"
+  },
+  "Script_Bark_CharacterHit": {
+    "Script_Bark_CharacterHit": "fn_1_2D5964",
+    "$argument": "Bark_CharacterHitArgs",
+    "$engine": "Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopHandle",
+    "BarkHit": "fn_1_2E039C"
+  },
+  "Script_AIBB_GetTarget": {
+    "Script_AIBB_GetTarget": "fn_1_2D61D0",
+    "$argument": "AIBB_GetTargetArgs",
+    "$engine": "Resolve Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopHandle PushInt PushHandle FindBrain world"
+  },
+  "Script_AIBB_SetTarget": {
+    "Script_AIBB_SetTarget": "fn_1_2D635C",
+    "$argument": "AIBB_SetTargetArgs",
+    "$engine": "Resolve Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopHandle FindBrain world"
+  },
+  "Script_AIBB_GetReevaluateRequired": {
+    "Script_AIBB_GetReevaluateRequired": "fn_1_2D64D8",
+    "$argument": "AIBB_GetReevaluateRequiredArgs",
+    "$engine": "Resolve Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopHandle PushBool PushInt FindBrain world"
+  },
+  "Script_AIBB_SetReevaluateRequired": {
+    "Script_AIBB_SetReevaluateRequired": "fn_1_2D6660",
+    "$argument": "AIBB_SetReevaluateRequiredArgs",
+    "$engine": "Resolve Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopHandle PopBool FindBrain world"
+  },
+  "Script_AIBB_GetRecentlyAttacked": {
+    "Script_AIBB_GetRecentlyAttacked": "fn_1_2D67D8",
+    "$argument": "AIBB_GetRecentlyAttackedArgs",
+    "$engine": "Resolve Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopHandle PushBool PushInt FindBrain world"
+  },
+  "Script_AIBB_SetRecentlyAttacked": {
+    "Script_AIBB_SetRecentlyAttacked": "fn_1_2D6960",
+    "$argument": "AIBB_SetRecentlyAttackedArgs",
+    "$engine": "Resolve Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopHandle PopBool FindBrain world"
+  },
+  "Script_AIBB_GetTargetHint": {
+    "Script_AIBB_GetTargetHint": "fn_1_2D6AD8",
+    "$argument": "AIBB_GetTargetHintArgs",
+    "$engine": "Resolve Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopHandle PushInt PushHandle FindBrain world"
+  },
+  "Script_AIBB_SetTargetHint": {
+    "Script_AIBB_SetTargetHint": "fn_1_2D6C64",
+    "$argument": "AIBB_SetTargetHintArgs",
+    "$engine": "Resolve Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopHandle FindBrain world"
+  },
+  "Script_AIBB_GetRepellent": {
+    "Script_AIBB_GetRepellent": "fn_1_2D6DE0",
+    "$argument": "AIBB_GetRepellentArgs",
+    "$engine": "Resolve Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopHandle PushInt PushHandle FindBrain world"
+  },
+  "Script_AIBB_SetRepellent": {
+    "Script_AIBB_SetRepellent": "fn_1_2D6F6C",
+    "$argument": "AIBB_SetRepellentArgs",
+    "$engine": "Resolve Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopHandle FindBrain world"
+  },
+  "Script_AIBB_GetAttraction": {
+    "Script_AIBB_GetAttraction": "fn_1_2D70E8",
+    "$argument": "AIBB_GetAttractionArgs",
+    "$engine": "Resolve Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopHandle PushInt PushHandle FindBrain world"
+  },
+  "Script_AIBB_SetAttraction": {
+    "Script_AIBB_SetAttraction": "fn_1_2D7274",
+    "$argument": "AIBB_SetAttractionArgs",
+    "$engine": "Resolve Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopHandle FindBrain world"
+  },
+  "Script_AIBB_GetStun": {
+    "Script_AIBB_GetStun": "fn_1_2D73F0",
+    "$argument": "AIBB_GetStunArgs",
+    "$engine": "Resolve Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopHandle PushInt PushHandle FindBrain world"
+  },
+  "Script_AIBB_SetStun": {
+    "Script_AIBB_SetStun": "fn_1_2D757C",
+    "$argument": "AIBB_SetStunArgs",
+    "$engine": "Resolve Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopHandle FindBrain world"
+  },
+  "Script_AIBB_GetCanSeePlayer": {
+    "Script_AIBB_GetCanSeePlayer": "fn_1_2D76F8",
+    "$argument": "AIBB_GetCanSeePlayerArgs",
+    "$engine": "Resolve Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopHandle PushBool PushInt FindBrain world"
+  },
+  "Script_AIBB_SetCanSeePlayer": {
+    "Script_AIBB_SetCanSeePlayer": "fn_1_2D7880",
+    "$argument": "AIBB_SetCanSeePlayerArgs",
+    "$engine": "Resolve Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopHandle PopBool FindBrain world"
+  },
+  "Script_AIBB_GetMostValuedTarget": {
+    "Script_AIBB_GetMostValuedTarget": "fn_1_2D79F8",
+    "$argument": "AIBB_GetMostValuedTargetArgs",
+    "$engine": "Resolve Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopHandle PushInt PushHandle FindBrain world"
+  },
+  "Script_AIBB_SetMostValuedTarget": {
+    "Script_AIBB_SetMostValuedTarget": "fn_1_2D7B84",
+    "$argument": "AIBB_SetMostValuedTargetArgs",
+    "$engine": "Resolve Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopHandle FindBrain world"
+  },
+  "Script_AIBB_GetCanReachMostValuedTarget": {
+    "Script_AIBB_GetCanReachMostValuedTarget": "fn_1_2D7D00",
+    "$argument": "AIBB_GetCanReachMostValuedTargetArgs",
+    "$engine": "Resolve Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopHandle PushBool PushInt FindBrain world"
+  },
+  "Script_AIBB_SetCanReachMostValuedTarget": {
+    "Script_AIBB_SetCanReachMostValuedTarget": "fn_1_2D7E88",
+    "$argument": "AIBB_SetCanReachMostValuedTargetArgs",
+    "$engine": "Resolve Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopHandle PopBool FindBrain world"
+  },
+  "Script_AIBB_GetLastAttackedTime": {
+    "Script_AIBB_GetLastAttackedTime": "fn_1_2D8000",
+    "$argument": "AIBB_GetLastAttackedTimeArgs",
+    "$engine": "Resolve Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopHandle PushInt PushFloat FindBrain world"
+  },
+  "Script_AIBB_SetLastAttackedTime": {
+    "Script_AIBB_SetLastAttackedTime": "fn_1_2D8188",
+    "$argument": "AIBB_SetLastAttackedTimeArgs",
+    "$engine": "Resolve Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopHandle PopFloat FindBrain world"
+  },
+  "Script_AIBB_GetKamikazeChaseStarted": {
+    "Script_AIBB_GetKamikazeChaseStarted": "fn_1_2D8300",
+    "$argument": "AIBB_GetKamikazeChaseStartedArgs",
+    "$engine": "Resolve Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopHandle PushInt PushFloat FindBrain world"
+  },
+  "Script_AIBB_SetKamikazeChaseStarted": {
+    "Script_AIBB_SetKamikazeChaseStarted": "fn_1_2D8488",
+    "$argument": "AIBB_SetKamikazeChaseStartedArgs",
+    "$engine": "Resolve Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopHandle PopFloat FindBrain world"
+  },
+  "Script_AIBB_GetHasChaseStarted": {
+    "Script_AIBB_GetHasChaseStarted": "fn_1_2D8600",
+    "$argument": "AIBB_GetHasChaseStartedArgs",
+    "$engine": "Resolve Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopHandle PushInt PushFloat FindBrain world"
+  },
+  "Script_AIBB_SetHasChaseStarted": {
+    "Script_AIBB_SetHasChaseStarted": "fn_1_2D8788",
+    "$argument": "AIBB_SetHasChaseStartedArgs",
+    "$engine": "Resolve Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopHandle PopFloat FindBrain world"
+  },
+  "Script_AIBB_GetHasScaredPlayer": {
+    "Script_AIBB_GetHasScaredPlayer": "fn_1_2D8900",
+    "$argument": "AIBB_GetHasScaredPlayerArgs",
+    "$engine": "Resolve Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopHandle PushBool PushInt FindBrain world"
+  },
+  "Script_AIBB_SetHasScaredPlayer": {
+    "Script_AIBB_SetHasScaredPlayer": "fn_1_2D8A88",
+    "$argument": "AIBB_SetHasScaredPlayerArgs",
+    "$engine": "Resolve Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopHandle PopBool FindBrain world"
+  },
+  "Script_AI_GetBehaviorAttribute_Float": {
+    "Script_AI_GetBehaviorAttribute_Float": "fn_1_2D8C00",
+    "$argument": "AI_GetBehaviorAttribute_FloatArgs",
+    "$engine": "Resolve ReleaseName Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopHandle PopName PushInt RetainName PushFloat FindBrain emptyName world",
+    "ReadFloat": "fn_1_2DF284"
+  },
+  "Script_AI_GetBehaviorAttribute_String": {
+    "Script_AI_GetBehaviorAttribute_String": "fn_1_2D8E1C",
+    "$argument": "AI_GetBehaviorAttribute_StringArgs",
+    "$engine": "Resolve ReleaseName Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopHandle PopName PushInt RetainName PushString FindBrain emptyName world",
+    "ReadString": "fn_1_2DF350"
+  },
+  "Script_AI_GetBehaviorAttribute_Int": {
+    "Script_AI_GetBehaviorAttribute_Int": "fn_1_2D9038",
+    "$argument": "AI_GetBehaviorAttribute_IntArgs",
+    "$engine": "Resolve ReleaseName Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopHandle PopName PushInt RetainName FindBrain emptyName world",
+    "ReadInt": "fn_1_2DF414"
+  },
+  "Brain": {
+    "ClearTarget": "fn_1_2DF0E4",
+    "GetSightMask": "fn_1_2DF0F4",
+    "SetSightMask": "fn_1_2DF0FC",
+    "SetPermanentTarget": "fn_1_2DF104",
+    "UpdateTarget": "fn_1_2DF5E8",
+    "$engine": "world Resolve"
+  },
+  "Script_MotionStateEvent_Instigator": {
+    "Script_MotionStateEvent_Instigator": "fn_1_1F4C1C",
+    "expectedArgs": "lbl_1_data_FDEC",
+    "$engine": "Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PushHandle PopPointer"
+  },
+  "Script_MotionStateEvent_State": {
+    "Script_MotionStateEvent_State": "fn_1_1F4D2C",
+    "expectedArgs": "lbl_1_data_FDF0",
+    "$engine": "Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PushInt PopPointer"
+  },
+  "Script_Event_Instigator": {
+    "Script_Event_Instigator": "fn_1_2691A4",
+    "$argument": "Call_GetEventInstigatorArgs",
+    "$engine": "Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PushHandle PopPointer"
+  },
+  "Script_Event_Activator": {
+    "Script_Event_Activator": "fn_1_2692B4",
+    "$argument": "Call_GetEventActivatorArgs",
+    "$engine": "Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PushHandle PopPointer"
+  },
+  "Script_BaseEvent_Type": {
+    "Script_BaseEvent_Type": "fn_1_26AF90",
+    "$argument": "BaseEvent_TypeArgs",
+    "$engine": "Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PushInt PopPointer"
+  },
+  "Script_StimulusEvent_Instigator": {
+    "Script_StimulusEvent_Instigator": "fn_1_288C30",
+    "$argument": "StimulusEvent_InstigatorArgs",
+    "$engine": "Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage PushHandle PopPointer"
+  },
+  "Script_StimulusEvent_Source": {
+    "Script_StimulusEvent_Source": "fn_1_288D38",
+    "$argument": "StimulusEvent_SourceArgs",
+    "$engine": "Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage PushHandle PopPointer"
+  },
+  "Script_StimulusEvent_Direction": {
+    "Script_StimulusEvent_Direction": "fn_1_288FA8",
+    "$argument": "StimulusEvent_DirectionArgs",
+    "$engine": "Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage PopPointer PushVector"
+  },
+  "Script_StimulusEvent_DirectHit": {
+    "Script_StimulusEvent_DirectHit": "fn_1_2890A8",
+    "$argument": "StimulusEvent_DirectHitArgs",
+    "$engine": "Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage PushBool PopPointer"
+  },
+  "Script_StimulusEvent_SourceStimulusAlias": {
+    "Script_StimulusEvent_SourceStimulusAlias": "fn_1_289300",
+    "$argument": "StimulusEvent_SourceStimulusAliasArgs",
+    "$engine": "Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage PushString PopPointer"
+  },
+  "Script_StimulusEvent_Center": {
+    "Script_StimulusEvent_Center": "fn_1_289400",
+    "$argument": "StimulusEvent_CenterArgs",
+    "$engine": "Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage PopPointer PushVector"
+  },
+  "Script_BrainEvent_Instigator": {
+    "Script_BrainEvent_Instigator": "fn_1_2D5A90",
+    "$argument": "BrainEvent_InstigatorArgs",
+    "$engine": "Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PushHandle PopPointer"
+  },
+  "Script_BrainEvent_Message": {
+    "Script_BrainEvent_Message": "fn_1_2D5BA0",
+    "$argument": "BrainEvent_MessageArgs",
+    "$engine": "Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PushInt PopPointer"
+  },
+  "Script_BrainEvent_Vector": {
+    "Script_BrainEvent_Vector": "fn_1_2D5CA8",
+    "$argument": "BrainEvent_VectorArgs",
+    "$engine": "Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopPointer PushVector"
+  },
+  "Script_BrainEvent_Entity": {
+    "Script_BrainEvent_Entity": "fn_1_2D5DB0",
+    "$argument": "BrainEvent_EntityArgs",
+    "$engine": "Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PushHandle PopPointer"
+  },
+  "Script_TargetSetEvent_NewTarget": {
+    "Script_TargetSetEvent_NewTarget": "fn_1_2D5EB8",
+    "$argument": "TargetSetEvent_NewTargetArgs",
+    "$engine": "Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PushHandle PopPointer"
+  },
+  "Script_TargetSetEvent_OldTarget": {
+    "Script_TargetSetEvent_OldTarget": "fn_1_2D5FC0",
+    "$argument": "TargetSetEvent_OldTargetArgs",
+    "$engine": "Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PushHandle PopPointer"
+  },
+  "Script_AIBehaviorExitEvent_BehaviorName": {
+    "Script_AIBehaviorExitEvent_BehaviorName": "fn_1_2D60C8",
+    "$argument": "AIBehaviorExitEvent_BehaviorNameArgs",
+    "$engine": "Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PushString PopPointer"
+  },
+  "Script_AnimEvent_Type": {
+    "Script_AnimEvent_Type": "fn_1_2EA3E0",
+    "$argument": "AnimEvent_TypeArgs",
+    "$engine": "Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PushInt PopPointer"
+  },
+  "Script_AnimGBSequenceEndedName": {
+    "Script_AnimGBSequenceEndedName": "fn_1_2F856C",
+    "$argument": "AnimGBSequenceEnded_SequenceNameArgs",
+    "$engine": "Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PushString PopPointer"
+  },
+  "Script_DamageEvent_Instigator": {
+    "Script_DamageEvent_Instigator": "fn_1_322D8C",
+    "$argument": "DamageEvent_InstigatorArgs",
+    "$engine": "Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PushHandle PopPointer"
+  },
+  "Script_DamageEvent_Source": {
+    "Script_DamageEvent_Source": "fn_1_322EA0",
+    "$argument": "DamageEvent_SourceArgs",
+    "$engine": "Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PushHandle PopPointer"
+  },
+  "Script_DamageEvent_SourceStimulusAlias": {
+    "Script_DamageEvent_SourceStimulusAlias": "fn_1_32328C",
+    "$argument": "DamageEvent_SourceStimulusAliasArgs",
+    "$engine": "Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PushString PopPointer"
+  },
+  "Script_DeathEvent_DeathType": {
+    "Script_DeathEvent_DeathType": "fn_1_323398",
+    "$argument": "DeathEvent_DeathTypeArgs",
+    "$engine": "Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PushInt PopPointer"
+  },
+  "Script_JigsawStateChangedEvent_Position": {
+    "Script_JigsawStateChangedEvent_Position": "fn_1_375F64",
+    "$argument": "JigsawStateChangedEvent_PositionArgs",
+    "$engine": "Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopPointer PushVector"
+  },
+  "Script_JigsawStateChangedEvent_AmmoType": {
+    "Script_JigsawStateChangedEvent_AmmoType": "fn_1_37606C",
+    "expectedArgs": "lbl_1_data_240B8",
+    "$engine": "Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PushInt PopPointer"
   }
 }

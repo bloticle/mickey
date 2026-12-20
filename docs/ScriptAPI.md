@@ -32,43 +32,43 @@ Run `python -m tools.script_arguments` after rebuilding the engine index to refr
 | `AddThinnerAmmo` | 2 | `Script_AddThinnerAmmo` | `2E4D08` |  |
 | `AdjustJigsawAmmoSpawnPosition` | 2 |  | `2621F8` |  |
 | `AdvanceBossStage` | 1 |  | `26D398` |  |
-| `AI_ClearTarget` | 1 |  | `2D469C` |  |
-| `AI_GetBehaviorAttribute_Float` | 3 |  | `2D8C00` |  |
-| `AI_GetBehaviorAttribute_Int` | 3 |  | `2D9038` |  |
-| `AI_GetBehaviorAttribute_String` | 3 |  | `2D8E1C` |  |
+| `AI_ClearTarget` | 1 |  | `2D469C` | [BrainScripts.cpp](../Code/Game/AI/BrainScripts.cpp) |
+| `AI_GetBehaviorAttribute_Float` | 3 |  | `2D8C00` | [BrainScripts.cpp](../Code/Game/AI/BrainScripts.cpp) |
+| `AI_GetBehaviorAttribute_Int` | 3 |  | `2D9038` | [BrainScripts.cpp](../Code/Game/AI/BrainScripts.cpp) |
+| `AI_GetBehaviorAttribute_String` | 3 |  | `2D8E1C` | [BrainScripts.cpp](../Code/Game/AI/BrainScripts.cpp) |
 | `AI_SetDisabled` | 2 |  | `184730` |  |
 | `AI_SetLookAtRadius` | 2 | `BasicAIControllerComponent::AI_SetLookAtRadius` | `300E2C` |  |
-| `AI_SetPermanentTarget` | 2 |  | `2D47F0` |  |
-| `AI_SetSeeThroughDynamic` | 2 |  | `2D49A0` |  |
-| `AIBB_GetAttraction` | 1 |  | `2D70E8` |  |
-| `AIBB_GetCanReachMostValuedTarget` | 1 |  | `2D7D00` |  |
-| `AIBB_GetCanSeePlayer` | 1 |  | `2D76F8` |  |
-| `AIBB_GetHasChaseStarted` | 1 |  | `2D8600` |  |
-| `AIBB_GetHasScaredPlayer` | 1 |  | `2D8900` |  |
-| `AIBB_GetKamikazeChaseStarted` | 1 |  | `2D8300` |  |
-| `AIBB_GetLastAttackedTime` | 1 |  | `2D8000` |  |
-| `AIBB_GetMostValuedTarget` | 1 |  | `2D79F8` |  |
-| `AIBB_GetRecentlyAttacked` | 1 |  | `2D67D8` |  |
-| `AIBB_GetReevaluateRequired` | 1 |  | `2D64D8` |  |
-| `AIBB_GetRepellent` | 1 |  | `2D6DE0` |  |
-| `AIBB_GetStun` | 1 |  | `2D73F0` |  |
-| `AIBB_GetTarget` | 1 |  | `2D61D0` |  |
-| `AIBB_GetTargetHint` | 1 |  | `2D6AD8` |  |
-| `AIBB_SetAttraction` | 2 |  | `2D7274` |  |
-| `AIBB_SetCanReachMostValuedTarget` | 2 |  | `2D7E88` |  |
-| `AIBB_SetCanSeePlayer` | 2 |  | `2D7880` |  |
-| `AIBB_SetHasChaseStarted` | 2 |  | `2D8788` |  |
-| `AIBB_SetHasScaredPlayer` | 2 |  | `2D8A88` |  |
-| `AIBB_SetKamikazeChaseStarted` | 2 |  | `2D8488` |  |
-| `AIBB_SetLastAttackedTime` | 2 |  | `2D8188` |  |
-| `AIBB_SetMostValuedTarget` | 2 |  | `2D7B84` |  |
-| `AIBB_SetRecentlyAttacked` | 2 |  | `2D6960` |  |
-| `AIBB_SetReevaluateRequired` | 2 |  | `2D6660` |  |
-| `AIBB_SetRepellent` | 2 |  | `2D6F6C` |  |
-| `AIBB_SetStun` | 2 |  | `2D757C` |  |
-| `AIBB_SetTarget` | 2 |  | `2D635C` |  |
-| `AIBB_SetTargetHint` | 2 |  | `2D6C64` |  |
-| `AIBehaviorExitEvent_BehaviorName` | 1 |  | `2D60C8` |  |
+| `AI_SetPermanentTarget` | 2 |  | `2D47F0` | [BrainScripts.cpp](../Code/Game/AI/BrainScripts.cpp) |
+| `AI_SetSeeThroughDynamic` | 2 |  | `2D49A0` | [BrainScripts.cpp](../Code/Game/AI/BrainScripts.cpp) |
+| `AIBB_GetAttraction` | 1 |  | `2D70E8` | [BrainScripts.cpp](../Code/Game/AI/BrainScripts.cpp) |
+| `AIBB_GetCanReachMostValuedTarget` | 1 |  | `2D7D00` | [BrainScripts.cpp](../Code/Game/AI/BrainScripts.cpp) |
+| `AIBB_GetCanSeePlayer` | 1 |  | `2D76F8` | [BrainScripts.cpp](../Code/Game/AI/BrainScripts.cpp) |
+| `AIBB_GetHasChaseStarted` | 1 |  | `2D8600` | [BrainScripts.cpp](../Code/Game/AI/BrainScripts.cpp) |
+| `AIBB_GetHasScaredPlayer` | 1 |  | `2D8900` | [BrainScripts.cpp](../Code/Game/AI/BrainScripts.cpp) |
+| `AIBB_GetKamikazeChaseStarted` | 1 |  | `2D8300` | [BrainScripts.cpp](../Code/Game/AI/BrainScripts.cpp) |
+| `AIBB_GetLastAttackedTime` | 1 |  | `2D8000` | [BrainScripts.cpp](../Code/Game/AI/BrainScripts.cpp) |
+| `AIBB_GetMostValuedTarget` | 1 |  | `2D79F8` | [BrainScripts.cpp](../Code/Game/AI/BrainScripts.cpp) |
+| `AIBB_GetRecentlyAttacked` | 1 |  | `2D67D8` | [BrainScripts.cpp](../Code/Game/AI/BrainScripts.cpp) |
+| `AIBB_GetReevaluateRequired` | 1 |  | `2D64D8` | [BrainScripts.cpp](../Code/Game/AI/BrainScripts.cpp) |
+| `AIBB_GetRepellent` | 1 |  | `2D6DE0` | [BrainScripts.cpp](../Code/Game/AI/BrainScripts.cpp) |
+| `AIBB_GetStun` | 1 |  | `2D73F0` | [BrainScripts.cpp](../Code/Game/AI/BrainScripts.cpp) |
+| `AIBB_GetTarget` | 1 |  | `2D61D0` | [BrainScripts.cpp](../Code/Game/AI/BrainScripts.cpp) |
+| `AIBB_GetTargetHint` | 1 |  | `2D6AD8` | [BrainScripts.cpp](../Code/Game/AI/BrainScripts.cpp) |
+| `AIBB_SetAttraction` | 2 |  | `2D7274` | [BrainScripts.cpp](../Code/Game/AI/BrainScripts.cpp) |
+| `AIBB_SetCanReachMostValuedTarget` | 2 |  | `2D7E88` | [BrainScripts.cpp](../Code/Game/AI/BrainScripts.cpp) |
+| `AIBB_SetCanSeePlayer` | 2 |  | `2D7880` | [BrainScripts.cpp](../Code/Game/AI/BrainScripts.cpp) |
+| `AIBB_SetHasChaseStarted` | 2 |  | `2D8788` | [BrainScripts.cpp](../Code/Game/AI/BrainScripts.cpp) |
+| `AIBB_SetHasScaredPlayer` | 2 |  | `2D8A88` | [BrainScripts.cpp](../Code/Game/AI/BrainScripts.cpp) |
+| `AIBB_SetKamikazeChaseStarted` | 2 |  | `2D8488` | [BrainScripts.cpp](../Code/Game/AI/BrainScripts.cpp) |
+| `AIBB_SetLastAttackedTime` | 2 |  | `2D8188` | [BrainScripts.cpp](../Code/Game/AI/BrainScripts.cpp) |
+| `AIBB_SetMostValuedTarget` | 2 |  | `2D7B84` | [BrainScripts.cpp](../Code/Game/AI/BrainScripts.cpp) |
+| `AIBB_SetRecentlyAttacked` | 2 |  | `2D6960` | [BrainScripts.cpp](../Code/Game/AI/BrainScripts.cpp) |
+| `AIBB_SetReevaluateRequired` | 2 |  | `2D6660` | [BrainScripts.cpp](../Code/Game/AI/BrainScripts.cpp) |
+| `AIBB_SetRepellent` | 2 |  | `2D6F6C` | [BrainScripts.cpp](../Code/Game/AI/BrainScripts.cpp) |
+| `AIBB_SetStun` | 2 |  | `2D757C` | [BrainScripts.cpp](../Code/Game/AI/BrainScripts.cpp) |
+| `AIBB_SetTarget` | 2 |  | `2D635C` | [BrainScripts.cpp](../Code/Game/AI/BrainScripts.cpp) |
+| `AIBB_SetTargetHint` | 2 |  | `2D6C64` | [BrainScripts.cpp](../Code/Game/AI/BrainScripts.cpp) |
+| `AIBehaviorExitEvent_BehaviorName` | 1 |  | `2D60C8` | [GameplayEvents.cpp](../Code/Engine/Scripting/GameplayEvents.cpp) |
 | `AIBGetTetherLoc` | 1 | `AISystemBrain_GetTetherLoc` | `184498` |  |
 | `AIBSetTetherLoc` | 2 | `AISystemBrain_SetTetherLoc` | `1845E4` |  |
 | `AIController_SetDisabled` | 2 |  | `300CBC` |  |
@@ -80,11 +80,11 @@ Run `python -m tools.script_arguments` after rebuilding the engine index to refr
 | `AllowJumpBoost` | 2 | `Script_AllowJumpBoost` | `30B110` |  |
 | `AllowMoveBackwards` | 2 | `Script_AllowMoveBackwards` | `30B258` |  |
 | `AnimEvent` | 2 | `Script_AnimEvent` | `2E99C4` |  |
-| `AnimEvent_Type` | 1 |  | `2EA3E0` |  |
+| `AnimEvent_Type` | 1 |  | `2EA3E0` | [GameplayEvents.cpp](../Code/Engine/Scripting/GameplayEvents.cpp) |
 | `AnimGBGetIdle` | 1 | `Script_GetIdle` | `2F8298` |  |
 | `AnimGBReset` | 1 | `Script_AnimGBReset` | `2F80B4` |  |
 | `AnimGBSequence` | 2+ | `Script_AnimGBSequence` | `2F7DD8` |  |
-| `AnimGBSequenceEndedName` | 1 | `AnimGBSequenceEnded_SequenceName` | `2F856C` |  |
+| `AnimGBSequenceEndedName` | 1 | `AnimGBSequenceEnded_SequenceName` | `2F856C` | [GameplayEvents.cpp](../Code/Engine/Scripting/GameplayEvents.cpp) |
 | `AnimGBSequenceGetSequenceDuration` | 2 | `Script_AnimGBSequenceGetSequenceDuration` | `2F8674` |  |
 | `AnimGBSetIdle` | 2 | `Script_SetIdle` | `2F8408` |  |
 | `AnimGetEventString` | 1 | `Script_AnimGetEventString` | `2E9FD0` |  |
@@ -104,15 +104,15 @@ Run `python -m tools.script_arguments` after rebuilding the engine index to refr
 | `AudioStopPlayingAll` | 1 |  | `3200BC` |  |
 | `AudioStopPlayingOn` | 1 |  | `31FF90` |  |
 | `Bark` | - |  | `1E70F0` |  |
-| `Bark_CharacterFound` | 2 |  | `2D5838` |  |
-| `Bark_CharacterHit` | 2 |  | `2D5964` |  |
-| `BaseEvent_Type` | 1 |  | `26AF90` |  |
+| `Bark_CharacterFound` | 2 |  | `2D5838` | [BrainScripts.cpp](../Code/Game/AI/BrainScripts.cpp) |
+| `Bark_CharacterHit` | 2 |  | `2D5964` | [BrainScripts.cpp](../Code/Game/AI/BrainScripts.cpp) |
+| `BaseEvent_Type` | 1 |  | `26AF90` | [EventScripts.cpp](../Code/Engine/Scripting/EventScripts.cpp) |
 | `BeginFogChanges` | 0 | `Script_BeginFogChanges` | `3AF5B4` |  |
 | `BoolThenTest` | 1 | `Script_BoolThenTest` | `35A2A4` | [LogicScripts.cpp](../Code/Engine/Scripting/LogicScripts.cpp) |
-| `BrainEvent_Entity` | 1 |  | `2D5DB0` |  |
-| `BrainEvent_Instigator` | 1 |  | `2D5A90` |  |
-| `BrainEvent_Message` | 1 |  | `2D5BA0` |  |
-| `BrainEvent_Vector` | 1 |  | `2D5CA8` |  |
+| `BrainEvent_Entity` | 1 |  | `2D5DB0` | [GameplayEvents.cpp](../Code/Engine/Scripting/GameplayEvents.cpp) |
+| `BrainEvent_Instigator` | 1 |  | `2D5A90` | [GameplayEvents.cpp](../Code/Engine/Scripting/GameplayEvents.cpp) |
+| `BrainEvent_Message` | 1 |  | `2D5BA0` | [GameplayEvents.cpp](../Code/Engine/Scripting/GameplayEvents.cpp) |
+| `BrainEvent_Vector` | 1 |  | `2D5CA8` | [GameplayEvents.cpp](../Code/Engine/Scripting/GameplayEvents.cpp) |
 | `BranchListenerThenTest` | 1 | `Script_BranchListenerThenTest` | `35AEAC` | [LogicScripts.cpp](../Code/Engine/Scripting/LogicScripts.cpp) |
 | `BuildConfig` | 0 |  | `26CB50` |  |
 | `CameraReset` | 0 | `MickeyCameraController_CameraReset` | `0107E4` | [CameraController.cpp](../Code/Game/SceneApp/CameraController.cpp) |
@@ -150,15 +150,15 @@ Run `python -m tools.script_arguments` after rebuilding the engine index to refr
 | `Damage` | 2 | `Script_Damage` | `32227C` |  |
 | `DamageEvent_EffectiveAmount` | 2 |  | `322FB4` |  |
 | `DamageEvent_HasStimulusType` | 2 |  | `323128` |  |
-| `DamageEvent_Instigator` | 1 |  | `322D8C` |  |
-| `DamageEvent_Source` | 1 |  | `322EA0` |  |
-| `DamageEvent_SourceStimulusAlias` | 1 |  | `32328C` |  |
+| `DamageEvent_Instigator` | 1 |  | `322D8C` | [GameplayEvents.cpp](../Code/Engine/Scripting/GameplayEvents.cpp) |
+| `DamageEvent_Source` | 1 |  | `322EA0` | [GameplayEvents.cpp](../Code/Engine/Scripting/GameplayEvents.cpp) |
+| `DamageEvent_SourceStimulusAlias` | 1 |  | `32328C` | [GameplayEvents.cpp](../Code/Engine/Scripting/GameplayEvents.cpp) |
 | `DeactivateAnvilSketch` | - |  | `03BC9C` |  |
 | `DeactivateForces` | 1 | `ScriptDeactivateForces` | `3714D8` |  |
 | `DeactivateScene` | 1 | `SceneApp::IScriptDeactivateScene` | `03022C` | [SceneScripts.cpp](../Code/Game/SceneApp/SceneScripts.cpp) |
 | `DeactivateTVSketch` | - |  | `03BBD4` |  |
 | `DeactivateWatchSketch` | - |  | `03B238` |  |
-| `DeathEvent_DeathType` | 1 |  | `323398` |  |
+| `DeathEvent_DeathType` | 1 |  | `323398` | [GameplayEvents.cpp](../Code/Engine/Scripting/GameplayEvents.cpp) |
 | `DestroyEntity` | 1 | `Call_DestroyEntity` | `2698B8` |  |
 | `DialogBox` | - |  | `26DEF4` |  |
 | `DialogBoxAdvanced` | - |  | `26E67C` |  |
@@ -190,8 +190,8 @@ Run `python -m tools.script_arguments` after rebuilding the engine index to refr
 | `EndTrackingCurrentLevelForScoringSD` | 2 | `MickeyScoreManager_EndTrackingCurrentLevelForScoringSD` | `01D300` | [PlayerScore.cpp](../Code/Game/SceneApp/PlayerScore.cpp) |
 | `EndTrackingLevelScore` | 1 |  | `01CC68` | [PlayerScore.cpp](../Code/Game/SceneApp/PlayerScore.cpp) |
 | `EnterCutscene` | 1+ | `AI_EnterCutscene` | `184B9C` |  |
-| `Event_Activator` | 1 | `Call_GetEventActivator` | `2692B4` |  |
-| `Event_Instigator` | 1 | `Call_GetEventInstigator` | `2691A4` |  |
+| `Event_Activator` | 1 | `Call_GetEventActivator` | `2692B4` | [EventScripts.cpp](../Code/Engine/Scripting/EventScripts.cpp) |
+| `Event_Instigator` | 1 | `Call_GetEventInstigator` | `2691A4` | [EventScripts.cpp](../Code/Engine/Scripting/EventScripts.cpp) |
 | `Exists` | 1 | `Call_Exists` | `26A18C` |  |
 | `ExitCutscene` | 1 | `AI_ExitCutscene` | `184DDC` |  |
 | `FaceEntity` | 2 | `AI_FaceEntity` | `184F90` |  |
@@ -303,14 +303,14 @@ Run `python -m tools.script_arguments` after rebuilding the engine index to refr
 | `IsAutoQuestGiverDisabled` | 1 | `Script_IsAutoQuestGiverDisabled` | `3150A0` |  |
 | `IsCharacter` | 1 | `CallF_IsCharacter` | `269AF4` |  |
 | `IsHidden` | 1 |  | `263F3C` |  |
-| `IsInCutscene` | 1 | `Script_IsInCutscene` | `2D56D4` |  |
+| `IsInCutscene` | 1 | `Script_IsInCutscene` | `2D56D4` | [BrainScripts.cpp](../Code/Game/AI/BrainScripts.cpp) |
 | `IsLoadingSaveGame` | 0 | `SceneApp::IScriptIsLoadingSaveGame` | `02FE80` | [SceneScripts.cpp](../Code/Game/SceneApp/SceneScripts.cpp) |
 | `IsOpponent` | 2 | `TeamComponent_IsOpponent` | `3C92B4` |  |
 | `IsPlayer` | 1 | `Script_IsPlayerCharacter` | `269C10` |  |
 | `IsValidHandle` | 1 | `Script_IsValidHandle` | `269EC4` |  |
 | `Jigsaw_GetPercentagePainted` | 1 |  | `375DA8` |  |
-| `JigsawStateChangedEvent_AmmoType` | 1 |  | `37606C` |  |
-| `JigsawStateChangedEvent_Position` | 1 |  | `375F64` |  |
+| `JigsawStateChangedEvent_AmmoType` | 1 |  | `37606C` | [JigsawEvents.cpp](../Code/Engine/Scripting/JigsawEvents.cpp) |
+| `JigsawStateChangedEvent_Position` | 1 |  | `375F64` | [JigsawEvents.cpp](../Code/Engine/Scripting/JigsawEvents.cpp) |
 | `Kill` | 1 | `Script_Kill` | `299180` |  |
 | `KillAIAndRescuePlayer` | 1 | `Script_KillAIAndRescuePlayer` | `30AFC8` |  |
 | `LandEvent_HighVelocity` | 1 |  | `30AC04` |  |
@@ -321,8 +321,8 @@ Run `python -m tools.script_arguments` after rebuilding the engine index to refr
 | `LoadSavedCameraOverride` | 0 | `MickeyCameraController_LoadCameraOverride` | `0113F4` | [CameraController.cpp](../Code/Game/SceneApp/CameraController.cpp) |
 | `LongBark` | - |  | `1E7310` |  |
 | `MakeNoticeableNoise` | - |  | `320650` |  |
-| `MotionStateEvent_Instigator` | 1 |  | `1F4C1C` |  |
-| `MotionStateEvent_State` | 1 |  | `1F4D2C` |  |
+| `MotionStateEvent_Instigator` | 1 |  | `1F4C1C` | [EventScripts.cpp](../Code/Engine/Scripting/EventScripts.cpp) |
+| `MotionStateEvent_State` | 1 |  | `1F4D2C` | [EventScripts.cpp](../Code/Engine/Scripting/EventScripts.cpp) |
 | `MoveScriptedReticleLocation` | - |  | `007A18` | [Hud.cpp](../Code/Game/SceneApp/Hud.cpp) |
 | `MoveToEntity` | 2+ | `Call_TeleportToEntity` | `26B098` |  |
 | `MultiPosSoundStart` | 1 |  | `2FED4C` |  |
@@ -547,14 +547,14 @@ Run `python -m tools.script_arguments` after rebuilding the engine index to refr
 | `StimulusEntityWithAlias` | 6 |  | `289ACC` |  |
 | `StimulusEntityWithAliasCalculateDirectionInRadius` | 6 |  | `289CE0` |  |
 | `StimulusEntityWithAliasInEntityDirectionInRadius` | 7 |  | `289FF0` |  |
-| `StimulusEvent_Center` | 1 |  | `289400` |  |
-| `StimulusEvent_DirectHit` | 1 |  | `2890A8` |  |
-| `StimulusEvent_Direction` | 1 |  | `288FA8` |  |
+| `StimulusEvent_Center` | 1 |  | `289400` | [EventScripts.cpp](../Code/Engine/Scripting/EventScripts.cpp) |
+| `StimulusEvent_DirectHit` | 1 |  | `2890A8` | [EventScripts.cpp](../Code/Engine/Scripting/EventScripts.cpp) |
+| `StimulusEvent_Direction` | 1 |  | `288FA8` | [EventScripts.cpp](../Code/Engine/Scripting/EventScripts.cpp) |
 | `StimulusEvent_EffectiveAmount` | 2 |  | `288E40` |  |
 | `StimulusEvent_HasStimulusType` | 2 |  | `2891A8` |  |
-| `StimulusEvent_Instigator` | 1 |  | `288C30` |  |
-| `StimulusEvent_Source` | 1 |  | `288D38` |  |
-| `StimulusEvent_SourceStimulusAlias` | 1 |  | `289300` |  |
+| `StimulusEvent_Instigator` | 1 |  | `288C30` | [EventScripts.cpp](../Code/Engine/Scripting/EventScripts.cpp) |
+| `StimulusEvent_Source` | 1 |  | `288D38` | [EventScripts.cpp](../Code/Engine/Scripting/EventScripts.cpp) |
+| `StimulusEvent_SourceStimulusAlias` | 1 |  | `289300` | [EventScripts.cpp](../Code/Engine/Scripting/EventScripts.cpp) |
 | `StimulusSphere` | 5 |  | `289500` |  |
 | `StimulusSphereWithAlias` | 6 |  | `2896DC` |  |
 | `StopCamControl` | 1 | `StopCameraControl` | `2651C8` |  |
@@ -567,8 +567,8 @@ Run `python -m tools.script_arguments` after rebuilding the engine index to refr
 | `StreamInteriorZone` | 1 | `SceneApp::IScriptStreamInterior` | `02F6CC` | [SceneScripts.cpp](../Code/Game/SceneApp/SceneScripts.cpp) |
 | `StreamPart` | 1 | `SceneApp::IScriptStreamZones` | `02F5A0` | [SceneScripts.cpp](../Code/Game/SceneApp/SceneScripts.cpp) |
 | `SubtractLife` | 1 | `Script_SubtractLife` | `322BE4` |  |
-| `TargetSetEvent_NewTarget` | 1 |  | `2D5EB8` |  |
-| `TargetSetEvent_OldTarget` | 1 |  | `2D5FC0` |  |
+| `TargetSetEvent_NewTarget` | 1 |  | `2D5EB8` | [GameplayEvents.cpp](../Code/Engine/Scripting/GameplayEvents.cpp) |
+| `TargetSetEvent_OldTarget` | 1 |  | `2D5FC0` | [GameplayEvents.cpp](../Code/Engine/Scripting/GameplayEvents.cpp) |
 | `TeleportToEntity` | 2+ | `Call_TeleportToEntity` | `26B098` |  |
 | `TestCaseValue` | 2 | `Script_TestCaseValue` | `35BCCC` | [LogicScripts.cpp](../Code/Engine/Scripting/LogicScripts.cpp) |
 | `ThinnerExplode` | 4+ |  | `276D4C` |  |

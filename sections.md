@@ -2,14 +2,14 @@
 
 Counts cover linked source ranges in the mixed build. Eight bytes of DOL zero-initialized arena state are excluded from file totals. The REL exception index remains unrecovered. Offsets and addresses are hexadecimal. BSS occupies no file bytes.
 
-**1,230,188 of 14,124,120 file bytes** are attributed to linked source (8.7098%). Both binaries still depend on retail objects.
+**1,251,728 of 14,124,120 file bytes** are attributed to linked source (8.8623%). Both binaries still depend on retail objects.
 
 | Target | Recovered | Remaining |
 |---|---:|---:|
 | sys/main.dol | 3,848 | 7,314,648 |
-| files/MickeyF213923.213924.rel | 1,226,340 | 5,579,284 |
+| files/MickeyF213923.213924.rel | 1,247,880 | 5,557,744 |
 
-Named source files account for 596,772 REL code bytes. Another 290,384 bytes come from shared implementations whose class identities are unresolved.
+Named source files account for 618,312 REL code bytes. Another 290,384 bytes come from shared implementations whose class identities are unresolved.
 
 ## Unidentified REL classes
 
@@ -34,6 +34,7 @@ Named source files account for 596,772 REL code bytes. Another 290,384 bytes com
 | [ArrayProperty.cpp](Code/Engine/Components/ArrayProperty.cpp) | 21,064 |
 | [CameraController.cpp](Code/Game/SceneApp/CameraController.cpp) | 18,240 |
 | [ComponentProperties.cpp](Code/Engine/Components/ComponentProperties.cpp) | 16,968 |
+| [BrainScripts.cpp](Code/Game/AI/BrainScripts.cpp) | 14,524 |
 | [LogicScripts.cpp](Code/Engine/Scripting/LogicScripts.cpp) | 13,684 |
 | [FloatFactories.cpp](Code/Engine/Components/FloatFactories.cpp) | 12,204 |
 | [PropertyBindings.cpp](Code/Engine/Components/PropertyBindings.cpp) | 10,920 |
@@ -52,10 +53,12 @@ Named source files account for 596,772 REL code bytes. Another 290,384 bytes com
 | [InterfaceForwarding.cpp](Code/Engine/Components/InterfaceForwarding.cpp) | 3,848 |
 | [ComponentMetadata.cpp](Code/Engine/Components/ComponentMetadata.cpp) | 3,660 |
 | [JPSComponentTemplate.cpp](Code/Engine/Components/JPSComponentTemplate.cpp) | 3,524 |
+| [GameplayEvents.cpp](Code/Engine/Scripting/GameplayEvents.cpp) | 3,468 |
 | [Hud.cpp](Code/Game/SceneApp/Hud.cpp) | 3,460 |
 | [LogicComponents.cpp](Code/Engine/Components/LogicComponents.cpp) | 3,416 |
 | [DescriptorMethods.cpp](Code/Engine/Components/DescriptorMethods.cpp) | 3,308 |
 | [ComponentInitialization.cpp](Code/Engine/Components/ComponentInitialization.cpp) | 2,972 |
+| [EventScripts.cpp](Code/Engine/Scripting/EventScripts.cpp) | 2,896 |
 | [BeetleworxCrawlerSpin.cpp](Code/Game/AI/BeetleworxCrawlerSpin.cpp) | 2,796 |
 | [CountdownTimer.cpp](Code/Game/SceneApp/CountdownTimer.cpp) | 2,772 |
 | [Objectives.cpp](Code/Game/SceneApp/Objectives.cpp) | 2,472 |
@@ -76,6 +79,7 @@ Named source files account for 596,772 REL code bytes. Another 290,384 bytes com
 | [HealthComponent.cpp](Code/Engine/Components/HealthComponent.cpp) | 824 |
 | [Archive.cpp](Code/Engine/Archive.cpp) | 784 |
 | [ComponentHeader.cpp](Code/Engine/Components/ComponentHeader.cpp) | 644 |
+| [JigsawEvents.cpp](Code/Engine/Scripting/JigsawEvents.cpp) | 528 |
 | [PlayerPickupComponent.cpp](Code/Engine/Components/PlayerPickupComponent.cpp) | 520 |
 | [AnimationComponentGB.cpp](Code/Engine/Components/AnimationComponentGB.cpp) | 476 |
 | [DamageReaction.cpp](Code/Game/AI/DamageReaction.cpp) | 328 |
@@ -83,6 +87,7 @@ Named source files account for 596,772 REL code bytes. Another 290,384 bytes com
 | [ProjectileEvent.cpp](Code/Engine/Components/ProjectileEvent.cpp) | 272 |
 | [ComponentLookup.cpp](Code/Engine/Components/ComponentLookup.cpp) | 180 |
 | [PropertyDescriptor.cpp](Code/Engine/Components/PropertyDescriptor.cpp) | 132 |
+| [Brain.cpp](Code/Game/AI/Brain.cpp) | 124 |
 | [CameraOverrideComponent.cpp](Code/Engine/Components/CameraOverrideComponent.cpp) | 72 |
 | [JPSLightComponent.cpp](Code/Engine/Components/JPSLightComponent.cpp) | 32 |
 
@@ -113,7 +118,7 @@ Named source files account for 596,772 REL code bytes. Another 290,384 bytes com
 | Region | File offset | Address | Bytes | Recovered |
 |---|---:|---:|---:|---:|
 | header + table | 00000000 |  | 324 | 0 |
-| section 1 (code) | 00000144 |  | 4899484 | 888784 |
+| section 1 (code) | 00000144 |  | 4899484 | 910324 |
 | section 2 | 004AC3E0 |  | 170712 | 150000 |
 | section 3 | 004D5EB8 |  | 276 | 4 |
 | section 4 | 004D5FCC |  | 12 | 8 |

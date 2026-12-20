@@ -30,6 +30,16 @@ The [dispatch table evidence](ComponentLookup.md) connects name getters to type 
 
 The [script registry](../Code/Engine/Scripting/ScriptRegistry.cpp) lists script names beside their callbacks. Follow a name such as `"ShowHud"` into [Hud.cpp](../Code/Game/SceneApp/Hud.cpp) to see its argument checks and UI calls. The [pooling step](Research.md#shared-wii-strings) preserves the original string addresses.
 
+## AI targets and blackboard
+
+The [brain scripts](../Code/Game/AI/BrainScripts.cpp) expose 14 pairs of blackboard getters and setters. A missing actor or brain makes every getter push integer zero, including the ones that normally return a handle, a boolean or a float. Setters leave the state alone in that case.
+
+The [brain layout](../Code/Game/AI/Brain.h) distinguishes the current target at 0x54, the most valued target at 0x70 and the permanent target at 0xA8. The [permanent target routines](../Code/Game/AI/Brain.cpp) update the stored handle and pass the resolved entity to the target update routine. A direct blackboard write only copies the handle. The sight mask is 0x600001 when seeing through dynamic objects is enabled and 0x600003 when disabled.
+
+The three adjacent fields starting at 0x78 use floating-point loads and stores. This includes `HasChaseStarted`, despite its name. The following `HasScaredPlayer` field at 0x84 uses a byte.
+
+[Event layouts](../Code/Engine/Scripting/EventArgs.h) cover the fields read by the [motion and stimulus](../Code/Engine/Scripting/EventScripts.cpp), [AI, animation and damage](../Code/Engine/Scripting/GameplayEvents.cpp) and [jigsaw](../Code/Engine/Scripting/JigsawEvents.cpp) callbacks. Damage events follow a stimulus pointer at 0x18 to read the instigator, source and alias. Type and field names describe these accesses and may change as more code is recovered.
+
 ## Animation and Lua constants
 
 [AnimationNames.cpp](../Code/Engine/Animation/AnimationNames.cpp) gives the animation IDs in retail order. Attributes, variables and events each start at zero. The tables contain 3 attributes, 73 variables and 543 events. For example, `VAR_In_Conversation` is variable 72 and `EVENT_PaintThinner` is event 542.

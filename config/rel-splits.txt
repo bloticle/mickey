@@ -11912,3 +11912,195 @@ Code/Engine/Animation/BuildVariables.cpp:
 
 Code/Engine/Animation/BuildEvents.cpp:
     .text start:0x002EBF00 end:0x002EE150
+
+Code/Game/AI/Script_AI_ClearTarget.cpp:
+    .text start:0x002D469C end:0x002D47F0
+
+Code/Game/AI/Script_AI_SetPermanentTarget.cpp:
+    .text start:0x002D47F0 end:0x002D49A0
+
+Code/Game/AI/Script_AI_SetSeeThroughDynamic.cpp:
+    .text start:0x002D49A0 end:0x002D4B18
+
+Code/Game/AI/Script_IsInCutscene.cpp:
+    .text start:0x002D56D4 end:0x002D5838
+
+Code/Game/AI/Script_Bark_CharacterFound.cpp:
+    .text start:0x002D5838 end:0x002D5964
+
+Code/Game/AI/Script_Bark_CharacterHit.cpp:
+    .text start:0x002D5964 end:0x002D5A90
+
+Code/Game/AI/Script_AIBB_GetTarget.cpp:
+    .text start:0x002D61D0 end:0x002D635C
+
+Code/Game/AI/Script_AIBB_SetTarget.cpp:
+    .text start:0x002D635C end:0x002D64D8
+
+Code/Game/AI/Script_AIBB_GetReevaluateRequired.cpp:
+    .text start:0x002D64D8 end:0x002D6660
+
+Code/Game/AI/Script_AIBB_SetReevaluateRequired.cpp:
+    .text start:0x002D6660 end:0x002D67D8
+
+Code/Game/AI/Script_AIBB_GetRecentlyAttacked.cpp:
+    .text start:0x002D67D8 end:0x002D6960
+
+Code/Game/AI/Script_AIBB_SetRecentlyAttacked.cpp:
+    .text start:0x002D6960 end:0x002D6AD8
+
+Code/Game/AI/Script_AIBB_GetTargetHint.cpp:
+    .text start:0x002D6AD8 end:0x002D6C64
+
+Code/Game/AI/Script_AIBB_SetTargetHint.cpp:
+    .text start:0x002D6C64 end:0x002D6DE0
+
+Code/Game/AI/Script_AIBB_GetRepellent.cpp:
+    .text start:0x002D6DE0 end:0x002D6F6C
+
+Code/Game/AI/Script_AIBB_SetRepellent.cpp:
+    .text start:0x002D6F6C end:0x002D70E8
+
+Code/Game/AI/Script_AIBB_GetAttraction.cpp:
+    .text start:0x002D70E8 end:0x002D7274
+
+Code/Game/AI/Script_AIBB_SetAttraction.cpp:
+    .text start:0x002D7274 end:0x002D73F0
+
+Code/Game/AI/Script_AIBB_GetStun.cpp:
+    .text start:0x002D73F0 end:0x002D757C
+
+Code/Game/AI/Script_AIBB_SetStun.cpp:
+    .text start:0x002D757C end:0x002D76F8
+
+Code/Game/AI/Script_AIBB_GetCanSeePlayer.cpp:
+    .text start:0x002D76F8 end:0x002D7880
+
+Code/Game/AI/Script_AIBB_SetCanSeePlayer.cpp:
+    .text start:0x002D7880 end:0x002D79F8
+
+Code/Game/AI/Script_AIBB_GetMostValuedTarget.cpp:
+    .text start:0x002D79F8 end:0x002D7B84
+
+Code/Game/AI/Script_AIBB_SetMostValuedTarget.cpp:
+    .text start:0x002D7B84 end:0x002D7D00
+
+Code/Game/AI/Script_AIBB_GetCanReachMostValuedTarget.cpp:
+    .text start:0x002D7D00 end:0x002D7E88
+
+Code/Game/AI/Script_AIBB_SetCanReachMostValuedTarget.cpp:
+    .text start:0x002D7E88 end:0x002D8000
+
+Code/Game/AI/Script_AIBB_GetLastAttackedTime.cpp:
+    .text start:0x002D8000 end:0x002D8188
+
+Code/Game/AI/Script_AIBB_SetLastAttackedTime.cpp:
+    .text start:0x002D8188 end:0x002D8300
+
+Code/Game/AI/Script_AIBB_GetKamikazeChaseStarted.cpp:
+    .text start:0x002D8300 end:0x002D8488
+
+Code/Game/AI/Script_AIBB_SetKamikazeChaseStarted.cpp:
+    .text start:0x002D8488 end:0x002D8600
+
+Code/Game/AI/Script_AIBB_GetHasChaseStarted.cpp:
+    .text start:0x002D8600 end:0x002D8788
+
+Code/Game/AI/Script_AIBB_SetHasChaseStarted.cpp:
+    .text start:0x002D8788 end:0x002D8900
+
+Code/Game/AI/Script_AIBB_GetHasScaredPlayer.cpp:
+    .text start:0x002D8900 end:0x002D8A88
+
+Code/Game/AI/Script_AIBB_SetHasScaredPlayer.cpp:
+    .text start:0x002D8A88 end:0x002D8C00
+
+Code/Game/AI/Script_AI_GetBehaviorAttribute_Float.cpp:
+    .text start:0x002D8C00 end:0x002D8E1C
+
+Code/Game/AI/Script_AI_GetBehaviorAttribute_String.cpp:
+    .text start:0x002D8E1C end:0x002D9038
+
+Code/Game/AI/Script_AI_GetBehaviorAttribute_Int.cpp:
+    .text start:0x002D9038 end:0x002D9254
+
+Code/Game/AI/Brain.cpp:
+    .text start:0x002DF0E4 end:0x002DF160
+
+Code/Engine/Scripting/Script_MotionStateEvent_Instigator.cpp:
+    .text start:0x001F4C1C end:0x001F4D2C
+
+Code/Engine/Scripting/Script_MotionStateEvent_State.cpp:
+    .text start:0x001F4D2C end:0x001F4E34
+
+Code/Engine/Scripting/Script_Event_Instigator.cpp:
+    .text start:0x002691A4 end:0x002692B4
+
+Code/Engine/Scripting/Script_Event_Activator.cpp:
+    .text start:0x002692B4 end:0x002693C4
+
+Code/Engine/Scripting/Script_BaseEvent_Type.cpp:
+    .text start:0x0026AF90 end:0x0026B098
+
+Code/Engine/Scripting/Script_StimulusEvent_Instigator.cpp:
+    .text start:0x00288C30 end:0x00288D38
+
+Code/Engine/Scripting/Script_StimulusEvent_Source.cpp:
+    .text start:0x00288D38 end:0x00288E40
+
+Code/Engine/Scripting/Script_StimulusEvent_Direction.cpp:
+    .text start:0x00288FA8 end:0x002890A8
+
+Code/Engine/Scripting/Script_StimulusEvent_DirectHit.cpp:
+    .text start:0x002890A8 end:0x002891A8
+
+Code/Engine/Scripting/Script_StimulusEvent_SourceStimulusAlias.cpp:
+    .text start:0x00289300 end:0x00289400
+
+Code/Engine/Scripting/Script_StimulusEvent_Center.cpp:
+    .text start:0x00289400 end:0x00289500
+
+Code/Engine/Scripting/Script_BrainEvent_Instigator.cpp:
+    .text start:0x002D5A90 end:0x002D5BA0
+
+Code/Engine/Scripting/Script_BrainEvent_Message.cpp:
+    .text start:0x002D5BA0 end:0x002D5CA8
+
+Code/Engine/Scripting/Script_BrainEvent_Vector.cpp:
+    .text start:0x002D5CA8 end:0x002D5DB0
+
+Code/Engine/Scripting/Script_BrainEvent_Entity.cpp:
+    .text start:0x002D5DB0 end:0x002D5EB8
+
+Code/Engine/Scripting/Script_TargetSetEvent_NewTarget.cpp:
+    .text start:0x002D5EB8 end:0x002D5FC0
+
+Code/Engine/Scripting/Script_TargetSetEvent_OldTarget.cpp:
+    .text start:0x002D5FC0 end:0x002D60C8
+
+Code/Engine/Scripting/Script_AIBehaviorExitEvent_BehaviorName.cpp:
+    .text start:0x002D60C8 end:0x002D61D0
+
+Code/Engine/Scripting/Script_AnimEvent_Type.cpp:
+    .text start:0x002EA3E0 end:0x002EA4E8
+
+Code/Engine/Scripting/Script_AnimGBSequenceEndedName.cpp:
+    .text start:0x002F856C end:0x002F8674
+
+Code/Engine/Scripting/Script_DamageEvent_Instigator.cpp:
+    .text start:0x00322D8C end:0x00322EA0
+
+Code/Engine/Scripting/Script_DamageEvent_Source.cpp:
+    .text start:0x00322EA0 end:0x00322FB4
+
+Code/Engine/Scripting/Script_DamageEvent_SourceStimulusAlias.cpp:
+    .text start:0x0032328C end:0x00323398
+
+Code/Engine/Scripting/Script_DeathEvent_DeathType.cpp:
+    .text start:0x00323398 end:0x003234A0
+
+Code/Engine/Scripting/Script_JigsawStateChangedEvent_Position.cpp:
+    .text start:0x00375F64 end:0x0037606C
+
+Code/Engine/Scripting/Script_JigsawStateChangedEvent_AmmoType.cpp:
+    .text start:0x0037606C end:0x00376174

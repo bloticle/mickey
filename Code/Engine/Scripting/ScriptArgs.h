@@ -68,7 +68,8 @@ inline void CheckCount(ScriptArgs& args, int count, const char* name, const int&
                        const char* format = "Wrong number of arguments passed to %s - got %d, expected %d") {
     if (Count(&args) != count) {
         Message message;
-        InitMessage(&message, message.text, sizeof(message.text), format);
+        const char* diagnosticFormat = format;
+        InitMessage(&message, message.text, sizeof(message.text), diagnosticFormat);
         Message& named = AddName(message, name);
         Message& actual = AddNumber(named, Count(&args));
         Message& complete = AddNumber(actual, expected);
