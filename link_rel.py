@@ -7,6 +7,7 @@ def module(split):
     float_factories=json.loads(Path('config/float_factories.json').read_text())
     array_calls=json.loads(Path('config/array_insert.json').read_text())
     type_names=json.loads(Path('config/type_names.json').read_text())
+    identities=json.loads(Path('config/component_identity.json').read_text())
     cleanup=json.loads(Path('config/property_cleanup.json').read_text())
     lists=json.loads(Path('config/property_lists.json').read_text())
     gameplay=json.loads(Path('config/gameplay_bindings.json').read_text())
@@ -44,6 +45,26 @@ def module(split):
             if key.startswith('Members_'):
                 source='src/unidentified/destructors/MemberCleanup.cpp'
                 aliases.append('-D'+key)
+            elif key in identities:
+                source=source_for(source)
+                method,*params=identities[key]
+                symbol='fn_1_'+key.removeprefix('Identity_')
+                aliases=['-sdata','0','-sdata2','0']
+                if method=='LOOKUP':
+                    type_id,offset=params
+                    aliases+=['-DCOMPONENT_LOOKUP','-DLookupComponent='+symbol,
+                              '-DtypeId='+type_id,f'-DINTERFACE_OFFSET={offset}',
+                              '-DGetLookup=fn_1_E24','-DFindTypeIndex=fn_1_D78']
+                elif method=='COPY_NAME':
+                    aliases+=['-DCOMPONENT_NAME','-DCopyName='+symbol,
+                              '-DregisteredName='+params[0],'-DRetain=fn_1_1128']
+                elif method=='APPEND_LEVEL':
+                    offset,value=params
+                    aliases+=['-DCOMPONENT_LEVEL','-DGetPath='+symbol,
+                              f'-DINTERFACE_OFFSET={offset}',f'-DLEVEL_VALUE={value}',
+                              '-DRootPath=fn_804280F8']
+                else:
+                    raise ValueError(f'Unknown identity method {method}')
             elif key in cleanup:
                 source=source_for(source)
                 registry,offset,count,first,second=cleanup[key]

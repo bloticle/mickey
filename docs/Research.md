@@ -50,3 +50,9 @@ At REL .text+0x89950, the resize and allocation calls target 0x11FB50 and 0x11FB
 [PropertyNames.cpp](../Code/Engine/Components/PropertyNames.cpp) contains both enumeration and shutdown. The shutdown routines clear four interned strings at offsets 4 through 16 in each descriptor, dispatch the virtual destructor in mode 1, then clear two registration names. Each [binding](../config/property_cleanup.json) records the BSS base, descriptor pointer array offset, descriptor count and the two name offsets in release order.
 
 For example, the loop at .text+0x6E788 starts at .bss+0x10 plus 0x4C8 and visits 70 pointers. The enumerator at .text+0x6E888 independently uses .bss+0x4D8 and the same count. The [float defaults](FloatProperties.md) are grouped by the component identifier loaded in the registration function. Those associations are inferred from the Wii code and may be refined as more types are recovered.
+
+## Component identifier construction
+
+The [component identity source](../Code/Engine/Components/ComponentIdentity.cpp) spans the DOL and REL. In the executable, 0x80428048 resets a four-byte path and sets its unsigned level to the maximum value. The constructor at 0x8042808C increments that level, copies all four bytes and writes the new byte only when the resulting index fits. The first increment wraps to zero. The two tail calls at 0x804280F4 and 0x804280F8 reach the reset function.
+
+In the REL, 85 methods obtain this initial path using an interface at offset 8 or 20 and append a constant byte. Declaring a nontrivial copy constructor selects the Wii compiler's hidden return pointer for the eight-byte value. The copy constructor body remains unknown and these methods do not call it. The [method bindings](../config/component_identity.json) record the observed offsets and values. The name ComponentPath is descriptive.

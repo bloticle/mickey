@@ -1,0 +1,87 @@
+from collections import defaultdict
+from bisect import bisect_right
+import json
+from pathlib import Path
+from struct import unpack_from
+from tools.float_properties import descriptor_data
+from tools.rel_diff import reference
+
+
+def trace():
+    module, text, refs, symbols = reference()
+    pool, _ = descriptor_data()
+    starts = sorted(addr for mod, slot, addr in symbols.values() if (mod, slot) == (module, 1))
+    getters = defaultdict(list)
+    bindings = json.loads(Path('config/component_identity.json').read_text())
+    for key, (method, storage, *_) in bindings.items():
+        if method == 'COPY_NAME':
+            getters[symbols[storage][2]].append(key.removeprefix('Identity_'))
+
+    def word(at):
+        return unpack_from('>I', text, at)[0]
+
+    def signed(at):
+        return unpack_from('>h', text, at + 2)[0]
+
+    matches = defaultdict(set)
+    for pc, ref in refs.items():
+        if ref != (0, 4, 10, 0x8046F6C0, 0):
+            continue
+        # Compare the old name with the literal, then store the interned pointer.
+        if word(pc - 12) != 0x7C001840 or word(pc - 8) != 0x41820018:
+            continue
+        store = word(pc + 4)
+        if store >> 21 != 0x483 or word(pc - 16) >> 21 != 0x1C3:
+            continue
+        register = (store >> 16) & 31
+        first = starts[bisect_right(starts, pc) - 1]
+        base = None
+        for at in range(pc - 4, first - 1, -4):
+            if refs.get(at, ())[:3] == (module, 8, 4) and word(at) >> 21 == (14 << 5 | register):
+                base = refs[at][3]
+                break
+        if base is None:
+            continue
+        storage = base + signed(pc + 4)
+        if storage not in getters:
+            continue
+
+        # A negative low half may be paired with an adjusted high displacement.
+        reg = (word(pc - 16) >> 16) & 31
+        offset = signed(pc - 16)
+        for at in range(pc - 20, max(first - 1, pc - 52), -4):
+            op = word(at)
+            if (op >> 21) & 31 != reg:
+                continue
+            if op >> 26 == 15 and (op >> 16) & 31 == reg:
+                offset += signed(at) << 16
+                continue
+            if op >> 26 == 14 and refs.get(at, ())[:3] == (module, 2, 4):
+                offset += refs[at][3]
+                if 0 <= offset < len(pool):
+                    raw = pool[offset:offset + 128].split(b'\0', 1)[0]
+                    if raw and raw.isascii() and raw.decode().isprintable():
+                        matches[storage].add((raw.decode(), first, offset))
+            break
+
+    for storage, entries in matches.items():
+        if len(entries) == 1:
+            name, first, offset = next(iter(entries))
+            yield name, first, offset, storage, getters[storage]
+
+
+def report():
+    lines = [
+        '# Component name getters', '',
+        'The Wii registration code interns a literal and stores the result in BSS. Each linked [getter](../Code/Engine/Components/ComponentIdentity.cpp) retains and copies a name from the same slot. This table lists unique literal matches. A slot can have multiple getters.', '',
+        'Offsets are hexadecimal and relative to the indicated REL section. Regenerate with `python -m tools.component_names`.', '',
+        '| Name | Registration .text | Literal .rodata | Storage .bss | Getters .text |',
+        '| --- | ---: | ---: | ---: | --- |',
+    ]
+    for name, first, offset, storage, getters in sorted(trace()):
+        lines.append(f'| `{name}` | {first:X} | {offset:X} | {storage:X} | {", ".join(getters)} |')
+    Path('docs/ComponentNames.md').write_text('\n'.join(lines) + '\n', encoding='utf-8')
+
+
+if __name__ == '__main__':
+    report()

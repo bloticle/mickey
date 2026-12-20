@@ -1,0 +1,94 @@
+# Component name getters
+
+The Wii registration code interns a literal and stores the result in BSS. Each linked [getter](../Code/Engine/Components/ComponentIdentity.cpp) retains and copies a name from the same slot. This table lists unique literal matches. A slot can have multiple getters.
+
+Offsets are hexadecimal and relative to the indicated REL section. Regenerate with `python -m tools.component_names`.
+
+| Name | Registration .text | Literal .rodata | Storage .bss | Getters .text |
+| --- | ---: | ---: | ---: | --- |
+| `AIHintComponent` | 2E0880 | 1B5A0 | 26D88 | 2E0EEC |
+| `AIPathDatabaseComponent` | 2E250C | 1B6BE | 26E58 | 2E2E6C |
+| `AmmoRechargeComponent` | 2E2F64 | 1B79B | 26EDC | 2E3ED4 |
+| `AnimationComponentGB` | 2F3DCC | 1F2C1 | 278AC | 2F4F1C |
+| `AnimationSyncComponent` | 2F8BA4 | 1F4C5 | 27958 | 2F9074 |
+| `ArsenalComponent` | 2F94A0 | 1F4EA | 27994 | 2FABD0 |
+| `AudioControllerComponent` | 2FD470 | 1F72E | 27A80 | 2FE238 |
+| `BasicAIControllerComponent` | 2FF06C | 1F89C | 27B00 | 2FFDE8 |
+| `BasicMotionControllerComponent` | 301878 | 1FA97 | 27C2C | 3048C8 |
+| `BasicPlayerControllerComponent` | 30CC30 | 201CE | 27D78 | 30D5E4 |
+| `BeamComponent` | 30E424 | 202BC | 27E40 | 30F114 |
+| `BoneScalerComponent` | 691F4 | 5FC2 | 484 | 69A94 |
+| `CameraControlPointComponent` | 30FF20 | 203BA | 27EC0 | 310424 |
+| `CameraOverrideComponent` | 6AC94 | 604D | 4C4 | 6E934 |
+| `ChildComponent` | 311088 | 2046B | 27F04 | 311878 |
+| `ConversationComponent` | 313308 | 2054A | 27F74 | 314B7C |
+| `Cursor3DComponent` | 71470 | 66BE | 74C | 720C4 |
+| `DeathRewardComponent` | 748C8 | 68F6 | 80C | 76180 |
+| `DecalComponent` | 315EEC | 2083E | 27FEC | 316470 |
+| `DynamicallyLitComponent` | 316D3C | 2089F | 2803C | 317400 |
+| `ExplodeComponent` | 319C80 | 20AC7 | 2813C | 31A49C |
+| `FXComponent` | 31AEFC | 20BB7 | 28194 | 31B490 |
+| `GameEventsComponent` | 31D2AC | 20CC5 | 28204 | 31DF9C |
+| `InputOutputComponent` | 324F04 | 211CA | 28358 | 325E68 |
+| `JPS Light` | 34980C | 21CCA | 2C520 | 34AE28 |
+| `JPSCameraComponent` | 346420 | 21A36 | 2C318 | 347DBC |
+| `JPSLightBakingComponent` | 3485C0 | 21B96 | 2C3CC | 3496B4 |
+| `JPSLightComponent` | 34980C | 21CB8 | 2C510 | 34ADA4 |
+| `JPSLightReceiverComponent` | 34C2F4 | 21E5B | 2C5E8 | 34C97C |
+| `JPSPrefabComponent` | 34CA04 | 21E8F | 2C654 | 34D574 |
+| `JPSSceneGraphComponent` | 34EA9C | 21FD0 | 2C740 | 35004C |
+| `JPSTransformationComponent` | 351F34 | 221D9 | 2C830 | 3530C8 |
+| `LifetimeComponent` | 3585A0 | 224D6 | 2C8F4 | 358DE0 |
+| `LogicBranchComponent` | 3595B8 | 22582 | 2C948 | 359A50 |
+| `LogicBranchListenerComponent` | 35A708 | 22674 | 2C984 | 35AC0C |
+| `LogicCaseComponent` | 35B280 | 226E4 | 2C9BC | 35B864 |
+| `LogicCompareComponent` | 35C3E0 | 22789 | 2C9F8 | 35CAA4 |
+| `LogicCounterComponent` | 35D540 | 2286F | 2CA40 | 35DAC8 |
+| `LogicRelayComponent` | 35F314 | 229FF | 2CA84 | 35F658 |
+| `LogicTimerComponent` | 360134 | 22AAC | 2CACC | 360A88 |
+| `MickeyPlayerControllerComponent` | 86D74 | 76EB | A2C | 8842C |
+| `MickeyPlayerMotionControllerComponent` | 92F1C | 80AA | B60 | 9625C |
+| `MoodComponent` | 9CD6C | 865B | CBC | 9E524 |
+| `OutlinableHealthComponent` | A0100 | 88C6 | DAC | A06FC |
+| `PaintThinnerCounterComponent` | 362088 | 22CA2 | 2CB3C | 363410 |
+| `ParentComponent` | 365BE0 | 22FB6 | 2CCA4 | 366930 |
+| `ParticleSystemControllerComponent` | 367D4C | 2311B | 2CD0C | 368EBC |
+| `PathVolumeComponent` | 36B394 | 23364 | 2CDB0 | 36B914 |
+| `PatrolNodeComponent` | 36BCC0 | 233B9 | 2CE44 | 36CBBC |
+| `PhysicsConstraintBallAndSocketComponent` | 36D99C | 234CC | 2CE90 | 36DD44 |
+| `PhysicsConstraintComponent` | 36DEF0 | 2354B | 2CEDC | 36E764 |
+| `PhysicsConstraintHingedComponent` | 36F220 | 235FF | 2CF34 | 36F760 |
+| `PhysicsForceComponent` | 36FB0C | 23687 | 2CF8C | 370598 |
+| `PhysicsJigsawComponent` | 371EC0 | 237F8 | 2D008 | 372A14 |
+| `PhysicsPhantomComponent` | 376D5C | 239FB | 2D078 | 377704 |
+| `PhysicsRigidBodyCharacterComponent` | 3786F8 | 23ADC | 2D0EC | 37944C |
+| `PhysicsRigidBodyComponent` | 37B7E4 | 23D27 | 2D1A4 | 37D42C |
+| `PhysicsRigidBodyDynamicComponent` | 37FB30 | 23ECC | 2D28C | 3812E8 |
+| `PhysicsRigidBodyPhantomShapeComponent` | 383538 | 24190 | 2D32C | 383BAC |
+| `PhysicsRigidBodyStaticComponent` | 384E28 | 24235 | 2D384 | 3854B4 |
+| `PhysicsStimulusComponent` | 386DA4 | 24384 | 2D3DC | 387580 |
+| `PlayerPickupComponent` | 3885E8 | 24497 | 2D44C | 3891A8 |
+| `PressurePlateComponent` | 38AA78 | 245CC | 2D4E4 | 38B500 |
+| `R3MTEffectsComponent` | 3AAC30 | 24AD4 | 31370 | 3ABFAC |
+| `RadialEffectComponent` | 3ADA50 | 24DE7 | 31400 | 3AE23C |
+| `RenderProxyComponent` | 3AF0B0 | 24E88 | 31440 | 3AF524 |
+| `RotatorComponent` | 3B1AC0 | 2511A | 315DC | 3B2894 |
+| `ScriptComponent` | 3B3A2C | 25223 | 31644 | 3B3E84 |
+| `SeedPointComponent` | 3B415C | 2526A | 31694 | 3B461C |
+| `ShadowComponent` | 3B48D8 | 2529F | 316E4 | 3B5AAC |
+| `ShooterComponent` | 3B5E4C | 2539B | 3175C | 3B6CF0 |
+| `SkyboxComponent` | 3B9E24 | 255E5 | 317D4 | 3BA1E0 |
+| `SplineFollowerComponent` | 3BA6E0 | 25631 | 31834 | 3BB5AC |
+| `SplineKnotComponent` | 3BEA54 | 2580C | 318EC | 3BFD6C |
+| `SplineTrackerComponent` | 3C1C70 | 259BF | 31954 | 3C2510 |
+| `StatusComponent` | 3C4FFC | 25ADB | 319C4 | 3C52DC |
+| `StimulusSpawnerComponent` | A080C | 890C | DEC | A0C1C |
+| `TemplateSpawnerComponent` | 3C9FDC | 25EB9 | 31C3C | 3CAFBC |
+| `TriggerDamageComponent` | 3CCA7C | 26077 | 31CF0 | 3CD3DC |
+| `TriggerPlaneComponent` | 3CE194 | 26150 | 31D54 | 3CE8B4 |
+| `TriggerPlaneProxyComponent` | 3CF0A4 | 261BF | 31D90 | 3CF310 |
+| `TriggerVolumeComponent` | 3CF490 | 26206 | 31DFC | 3D046C |
+| `TriggerVolumeProxyComponent` | 3D1DB4 | 262EA | 31E6C | 3D2030 |
+| `TurretComponent` | 3D20B8 | 26329 | 31EF0 | 3D2D84 |
+| `UsableComponent` | 3D3CA4 | 26435 | 31F74 | 3D47A0 |
+| `WeaponComponent` | 3D8B74 | 26832 | 321EC | 3D9E84 |

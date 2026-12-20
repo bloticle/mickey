@@ -2,20 +2,21 @@
 
 Counts cover linked source ranges in the mixed build. Eight bytes of DOL zero-initialized arena state are excluded from file totals. The REL exception index remains unrecovered. Offsets and addresses are hexadecimal. BSS occupies no file bytes.
 
-**409,272 of 14,124,120 file bytes** are attributed to linked source (2.8977%). Both binaries still depend on retail objects.
+**436,380 of 14,124,120 file bytes** are attributed to linked source (3.0896%). Both binaries still depend on retail objects.
 
 | Target | Recovered | Remaining |
 |---|---:|---:|
-| sys/main.dol | 2,100 | 7,316,396 |
-| files/MickeyF213923.213924.rel | 407,172 | 6,398,452 |
+| sys/main.dol | 2,280 | 7,316,216 |
+| files/MickeyF213923.213924.rel | 434,100 | 6,371,524 |
 
-Named source files account for 169,852 REL code bytes. Repeated destructor implementations account for another 168,632 bytes. [Registered factories](src/unidentified/RegisteredFactories.cpp) account for 66,880 bytes. Their class identities remain provisional.
+Named source files account for 196,780 REL code bytes. Repeated destructor implementations account for another 168,632 bytes. [Registered factories](src/unidentified/RegisteredFactories.cpp) account for 66,880 bytes. Their class identities remain provisional.
 
 ## Named REL source ranges
 
 | Source | Code bytes |
 |---|---:|
 | [Array.cpp](Code/Engine/Containers/Array.cpp) | 80,072 |
+| [ComponentIdentity.cpp](Code/Engine/Components/ComponentIdentity.cpp) | 26,928 |
 | [PropertyNames.cpp](Code/Engine/Components/PropertyNames.cpp) | 25,624 |
 | [RegisteredTypeName.cpp](Code/Engine/RegisteredTypeName.cpp) | 22,792 |
 | [FloatFactories.cpp](Code/Engine/Components/FloatFactories.cpp) | 12,204 |
@@ -41,7 +42,7 @@ Named source files account for 169,852 REL code bytes. Repeated destructor imple
 | Region | File offset | Address | Bytes | Recovered |
 |---|---:|---:|---:|---:|
 | header + table | 00000000 |  | 324 | 0 |
-| section 1 (code) | 00000144 |  | 4899484 | 407160 |
+| section 1 (code) | 00000144 |  | 4899484 | 434088 |
 | section 2 | 004AC3E0 |  | 170712 | 0 |
 | section 3 | 004D5EB8 |  | 276 | 4 |
 | section 4 | 004D5FCC |  | 12 | 8 |
@@ -56,7 +57,7 @@ Named source files account for 169,852 REL code bytes. Repeated destructor imple
 |---|---:|---:|---:|---:|
 | header | 00000000 |  | 256 | 0 |
 | slot 0 | 00000100 | 80004000 | 10048 | 228 |
-| slot 1 | 00002840 | 80006AE0 | 6568640 | 1848 |
+| slot 1 | 00002840 | 80006AE0 | 6568640 | 2028 |
 | slot 7 | 00646300 | 80006740 | 384 | 0 |
 | slot 8 | 00646480 | 800068C0 | 544 | 0 |
 | slot 9 | 006466A0 | 8064A5A0 | 3424 | 4 |

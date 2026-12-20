@@ -68,3 +68,6 @@ sdkArena.c:
     .text start:0x80599D60 end:0x80599E18
     .sdata start:0x806FCD30 end:0x806FCD38
     .sbss start:0x806FD418 end:0x806FD420
+
+Code/Engine/Components/ComponentIdentity.cpp:
+    .text start:0x80428048 end:0x804280FC

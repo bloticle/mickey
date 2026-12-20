@@ -15,6 +15,8 @@ def source_for(name):
     key = Path(name).stem
     if key.startswith(('ArrayInsert_', 'ArrayAllocators_')):
         return 'Code/Engine/Containers/Array.cpp'
+    if key.startswith('Identity_'):
+        return 'Code/Engine/Components/ComponentIdentity.cpp'
     if key.startswith('FloatFactory_'):
         return 'Code/Engine/Components/FloatFactories.cpp'
     if key.startswith('TypeName_'):
