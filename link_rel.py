@@ -188,7 +188,7 @@ def module(split):
                          '-DReleaseStreamEntity=fn_1_A9E94']
             elif source.endswith('/BrushStop.cpp'):
                 aliases=['-sdata','0','-sdata2','0','-opt','noprop','-Dconstants=lbl_1_rodata_0',
-                         '-Dmanager=lbl_1_bss_78','-Dstrings=lbl_1_rodata_780','-Dsettings=lbl_1_bss_FFA8',
+                         '-Dmanager=lbl_1_bss_78','-Dsettings=lbl_1_bss_FFA8',
                          '-DClearControl=fn_1_DDFF0','-DGetEffect=Brush_ResolveStream','-DStopEffect=fn_1_36A440',
                          '-DTrigger=fn_1_2F32BC','-DSetAnimationFlag=fn_1_2F35D4','-DGetSetting=fn_1_149F94',
                          '-DSetMotionFlag=fn_1_30BDF8','-DClearMotionParameter=fn_1_306AD0','-DFinishMotion=fn_1_30C724']

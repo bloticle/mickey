@@ -111,7 +111,6 @@
     "FindProjectile": "fn_1_A9E0C",
     "ReleaseStreamEntity": "fn_1_A9E94",
     "componentIndex": "lbl_1_bss_2D5C0",
-    "namePool": "lbl_1_rodata_780",
     "ReleaseProjectile": "fn_1_38EA78",
     "GetPlayerController": "fn_1_57F8",
     "FindBrush": "fn_1_8B120",
@@ -262,8 +261,7 @@
     "GetHint": "fn_1_81C10",
     "PlayGuardianAudio": "fn_1_31C4B8",
     "SetHidden": "fn_1_297700",
-    "GuardianManager_SetGuardiansVisible": "fn_1_86A9C",
-    "guardianStrings": "lbl_1_rodata_780"
+    "GuardianManager_SetGuardiansVisible": "fn_1_86A9C"
   },
   "GuardianManagerPending": {
     "$engine": "world Resolve",
@@ -458,8 +456,7 @@
     "DestroyUpdate": "fn_1_20D900",
     "RoundDamage": "fn_80023DF0",
     "threshold": "lbl_1_rodata_1A648",
-    "enabledDamageTypes": "lbl_1_bss_282B4",
-    "healthStrings": "lbl_1_rodata_1A814"
+    "enabledDamageTypes": "lbl_1_bss_282B4"
   },
   "CrawlerEvents": {
     "$engine": "Intern ReleaseName",
@@ -467,7 +464,6 @@
     "BaseCheck": "fn_1_19ED90",
     "BaseCanRun": "fn_1_19F034",
     "ToggleSpin": "fn_1_4B0D8",
-    "behaviorStrings": "lbl_1_rodata_780",
     "FindRequirement": "fn_1_4A760",
     "AddRequirement": "fn_1_4A5DC",
     "CanSpin": "fn_1_4A490",
@@ -993,7 +989,6 @@
     "$engine": "Intern ReleaseName CompareNames PopBool PopFloat PopInt PopName PushHandle lua_isnumber lua_isstring lua_pushlightuserdata lua_pushnil lua_settop lua_toboolean lua_tolstring lua_tonumber lua_topointer lua_type RetainName",
     "LookupSymbol": "fn_1_2781E8",
     "numericZero": "lbl_1_rodata_10C28",
-    "scriptStrings": "lbl_1_rodata_115AC",
     "AssignText": "fn_804B4828",
     "WriteHandle": "fn_1_2783F4",
     "Drop": "fn_1_278414",
@@ -1025,8 +1020,7 @@
   "LuaTypes": {
     "$engine": "lua_iscfunction lua_isnumber lua_isstring lua_pushvalue lua_type index2adr luaV_tonumber lua_typename lua_isuserdata",
     "absent": "lbl_1_rodata_28418",
-    "typeNames": "lbl_1_rodata_28F60",
-    "typeStrings": "lbl_1_rodata_26D80"
+    "typeNames": "lbl_1_rodata_28F60"
   },
   "LuaNumbers": {
     "$engine": "lua_toboolean lua_tonumber index2adr luaV_tonumber lua_tointeger",
