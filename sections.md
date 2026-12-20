@@ -2,14 +2,14 @@
 
 Counts cover linked source ranges in the mixed build. Eight bytes of DOL zero-initialized arena state are excluded from file totals. The REL exception index remains unrecovered. Offsets and addresses are hexadecimal. BSS occupies no file bytes.
 
-**1,395,012 of 14,124,120 file bytes** are attributed to linked source (9.8768%). Both binaries still depend on retail objects.
+**1,422,092 of 14,124,120 file bytes** are attributed to linked source (10.0685%). Both binaries still depend on retail objects.
 
 | Target | Recovered | Remaining |
 |---|---:|---:|
 | sys/main.dol | 3,848 | 7,314,648 |
-| files/MickeyF213923.213924.rel | 1,391,164 | 5,414,460 |
+| files/MickeyF213923.213924.rel | 1,418,244 | 5,387,380 |
 
-Named source files account for 760,588 REL code bytes. Another 290,384 bytes come from shared implementations whose class identities are unresolved.
+Named source files account for 786,524 REL code bytes. Another 290,384 bytes come from shared implementations whose class identities are unresolved.
 
 ## Unidentified REL classes
 
@@ -51,16 +51,20 @@ Named source files account for 760,588 REL code bytes. Another 290,384 bytes com
 | [ComponentConstruction.cpp](Code/Engine/Components/ComponentConstruction.cpp) | 6,872 |
 | [WeaponComponent.cpp](Code/Engine/Components/WeaponComponent.cpp) | 6,140 |
 | [MickeyPlayerControllerComponent.cpp](Code/Engine/Components/MickeyPlayerControllerComponent.cpp) | 6,112 |
+| [liolib.cpp](Code/Engine/Scripting/Lua/liolib.cpp) | 5,892 |
 | [lbaselib.cpp](Code/Engine/Scripting/Lua/lbaselib.cpp) | 5,668 |
 | [PropertyConstruction.cpp](Code/Engine/Components/PropertyConstruction.cpp) | 5,476 |
 | [ComponentFactories.cpp](Code/Engine/Components/ComponentFactories.cpp) | 5,396 |
 | [RobotArmGeneralBehavior.cpp](Code/Game/AI/RobotArmGeneralBehavior.cpp) | 5,044 |
 | [lauxlib.cpp](Code/Engine/Scripting/Lua/lauxlib.cpp) | 4,964 |
 | [PlayerScore.cpp](Code/Game/SceneApp/PlayerScore.cpp) | 4,916 |
+| [loadlib.c](Code/Engine/Scripting/Lua/loadlib.c) | 4,600 |
+| [ldebug_rest.cpp](Code/Engine/Scripting/Lua/ldebug_rest.cpp) | 4,568 |
 | [DescriptorAccessors.cpp](Code/Engine/Components/DescriptorAccessors.cpp) | 4,304 |
 | [ldblib.cpp](Code/Engine/Scripting/Lua/ldblib.cpp) | 4,276 |
 | [MotionScripts.cpp](Code/Engine/Components/MotionScripts.cpp) | 4,216 |
 | [AnimationScripts.cpp](Code/Engine/Animation/AnimationScripts.cpp) | 4,176 |
+| [lundump.cpp](Code/Engine/Scripting/Lua/lundump.cpp) | 4,092 |
 | [MickeyPlayerMotionControllerComponent.cpp](Code/Engine/Components/MickeyPlayerMotionControllerComponent.cpp) | 4,012 |
 | [Brush.cpp](Code/Game/SceneApp/Brush.cpp) | 3,984 |
 | [InterfaceForwarding.cpp](Code/Engine/Components/InterfaceForwarding.cpp) | 3,896 |
@@ -70,7 +74,9 @@ Named source files account for 760,588 REL code bytes. Another 290,384 bytes com
 | [JPSComponentTemplate.cpp](Code/Engine/Components/JPSComponentTemplate.cpp) | 3,524 |
 | [InventoryScripts.cpp](Code/Engine/Scripting/InventoryScripts.cpp) | 3,496 |
 | [Hud.cpp](Code/Game/SceneApp/Hud.cpp) | 3,460 |
+| [lgc_rest.cpp](Code/Engine/Scripting/Lua/lgc_rest.cpp) | 3,448 |
 | [LogicComponents.cpp](Code/Engine/Components/LogicComponents.cpp) | 3,416 |
+| [lstr_pat.cpp](Code/Engine/Scripting/Lua/lstr_pat.cpp) | 3,336 |
 | [DescriptorMethods.cpp](Code/Engine/Components/DescriptorMethods.cpp) | 3,308 |
 | [ShooterComponent.cpp](Code/Engine/Components/ShooterComponent.cpp) | 3,276 |
 | [InventoryComponent.cpp](Code/Engine/Components/InventoryComponent.cpp) | 3,120 |
@@ -139,6 +145,8 @@ Named source files account for 760,588 REL code bytes. Another 290,384 bytes com
 | [PlayerStrings.cpp](Code/Game/SceneApp/PlayerStrings.cpp) | 13,024 |
 | [ComponentStrings.cpp](Code/Game/SceneApp/ComponentStrings.cpp) | 8,456 |
 | [EffectStrings.cpp](Code/Game/SceneApp/EffectStrings.cpp) | 4,464 |
+| [loadlib.c](Code/Engine/Scripting/Lua/loadlib.c) | 856 |
+| [lundump.cpp](Code/Engine/Scripting/Lua/lundump.cpp) | 136 |
 | [LuaApiStrings.cpp](Code/Engine/Scripting/Lua/LuaApiStrings.cpp) | 40 |
 | [GameClock.cpp](Code/Engine/GameClock.cpp) | 24 |
 | [LogicComponents.cpp](Code/Engine/Components/LogicComponents.cpp) | 8 |
@@ -154,17 +162,18 @@ Named source files account for 760,588 REL code bytes. Another 290,384 bytes com
 | [ScriptArguments.cpp](Code/Engine/Scripting/ScriptArguments.cpp) | 2,000 |
 | [DeathRewardPalettes.cpp](Code/Engine/Components/DeathRewardPalettes.cpp) | 544 |
 | [HealthScripts.cpp](Code/Engine/Scripting/HealthScripts.cpp) | 280 |
+| [ldebug_rest.cpp](Code/Engine/Scripting/Lua/ldebug_rest.cpp) | 152 |
 
 ## files/MickeyF213923.213924.rel
 
 | Region | File offset | Address | Bytes | Recovered |
 |---|---:|---:|---:|---:|
 | header + table | 00000000 |  | 324 | 0 |
-| section 1 (code) | 00000144 |  | 4899484 | 1052440 |
-| section 2 | 004AC3E0 |  | 170712 | 150040 |
+| section 1 (code) | 00000144 |  | 4899484 | 1078376 |
+| section 2 | 004AC3E0 |  | 170712 | 151032 |
 | section 3 | 004D5EB8 |  | 276 | 4 |
 | section 4 | 004D5FCC |  | 12 | 8 |
-| section 7 | 004D5FD8 |  | 309600 | 188672 |
+| section 7 | 004D5FD8 |  | 309600 | 188824 |
 | section 8 |  |  | 461836 | 0 |
 | imports | 00521938 |  | 16 | 0 |
 | relocations | 00521948 |  | 1425200 | 0 |

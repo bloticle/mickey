@@ -5505,6 +5505,10 @@ Code/Engine/Scripting/Lua/Lzio.cpp:
 Code/Engine/Scripting/Lua/Lmem.cpp:
     .text start:0x00406E0C end:0x00406F78
 
+Code/Engine/Scripting/Lua/Loadlib.cpp:
+    .text start:0x00406F78 end:0x00408170
+    .rodata start:0x000280C0 end:0x00028418
+
 Code/Engine/Scripting/Lua/LtabCore.cpp:
     .text start:0x004120F0 end:0x00412570
 
@@ -5541,6 +5545,18 @@ Code/Engine/Scripting/Lua/LstrDump.cpp:
 Code/Engine/Scripting/Lua/LstrPatStart.cpp:
     .text start:0x0040D604 end:0x0040D794
 
+Code/Engine/Scripting/Lua/LstrPatA.cpp:
+    .text start:0x0040DA98 end:0x0040DF6C
+
+Code/Engine/Scripting/Lua/LstrPatB.cpp:
+    .text start:0x0040E29C end:0x0040E824
+
+Code/Engine/Scripting/Lua/LstrAddS.cpp:
+    .text start:0x0040E824 end:0x0040E980
+
+Code/Engine/Scripting/Lua/LstrAddValue.cpp:
+    .text start:0x0040E980 end:0x0040EAD0
+
 Code/Engine/Scripting/Lua/LtableFindIndex.cpp:
     .text start:0x00410B38 end:0x00410C44
 
@@ -5565,6 +5581,10 @@ Code/Engine/Scripting/Lua/LtabSort.cpp:
 Code/Engine/Scripting/Lua/LtmGet.cpp:
     .text start:0x00412A74 end:0x00412B44
 
+Code/Engine/Scripting/Lua/Lundump.cpp:
+    .text start:0x00412B44 end:0x00413B40
+    .rodata start:0x00029088 end:0x00029110
+
 Code/Engine/Scripting/Lua/LvmStart.cpp:
     .text start:0x00413B40 end:0x00413D48
 
@@ -5585,6 +5605,10 @@ Code/Engine/Scripting/Lua/LdbTail.cpp:
 
 Code/Engine/Scripting/Lua/LdebugStart.cpp:
     .text start:0x003FDCC4 end:0x003FDF3C
+
+Code/Engine/Scripting/Lua/LdebugRest.cpp:
+    .text start:0x003FDFD0 end:0x003FF1A8
+    .data start:0x00040248 end:0x000402E0
 
 Code/Engine/Scripting/Lua/LdoLimits.cpp:
     .text start:0x003FF314 end:0x003FF468
@@ -5607,6 +5631,51 @@ Code/Engine/Scripting/Lua/LdoParser.cpp:
 Code/Engine/Scripting/Lua/LdoProtParser.cpp:
     .text start:0x004008A4 end:0x00400920
 
+Code/Engine/Scripting/Lua/reallymarkobject.cpp:
+    .text start:0x00401750 end:0x00401898
+
+Code/Engine/Scripting/Lua/marktmu.cpp:
+    .text start:0x00401898 end:0x00401904
+
+Code/Engine/Scripting/Lua/luaC_separateudata.cpp:
+    .text start:0x00401904 end:0x00401A18
+
+Code/Engine/Scripting/Lua/traverseproto.cpp:
+    .text start:0x00401C44 end:0x00401DA8
+
+Code/Engine/Scripting/Lua/traverseclosure.cpp:
+    .text start:0x00401DA8 end:0x00401EA8
+
+Code/Engine/Scripting/Lua/checkstacksizes.cpp:
+    .text start:0x00401EA8 end:0x00401F68
+
+Code/Engine/Scripting/Lua/traversestack.cpp:
+    .text start:0x00401F68 end:0x004020B8
+
+Code/Engine/Scripting/Lua/propagatemark.cpp:
+    .text start:0x004020B8 end:0x00402244
+
+Code/Engine/Scripting/Lua/propagateall.cpp:
+    .text start:0x00402244 end:0x00402298
+
+Code/Engine/Scripting/Lua/iscleared.cpp:
+    .text start:0x00402298 end:0x0040230C
+
+Code/Engine/Scripting/Lua/cleartable.cpp:
+    .text start:0x0040230C end:0x004023FC
+
+Code/Engine/Scripting/Lua/freeobj.cpp:
+    .text start:0x004023FC end:0x00402484
+
+Code/Engine/Scripting/Lua/sweeplist.cpp:
+    .text start:0x00402484 end:0x0040254C
+
+Code/Engine/Scripting/Lua/checkSizes.cpp:
+    .text start:0x0040254C end:0x004025CC
+
+Code/Engine/Scripting/Lua/GCTM.cpp:
+    .text start:0x004025CC end:0x004026F4
+
 Code/Engine/Scripting/Lua/LgcMisc.cpp:
     .text start:0x004026F4 end:0x00402834
 
@@ -5618,6 +5687,9 @@ Code/Engine/Scripting/Lua/LgcStep.cpp:
 
 Code/Engine/Scripting/Lua/LgcCore.cpp:
     .text start:0x00402C2C end:0x00402EB8
+
+Code/Engine/Scripting/Lua/Liolib.cpp:
+    .text start:0x00402F34 end:0x00404638
 
 Code/Engine/NameDestroy.cpp:
     .text start:0x00000714 end:0x00000828

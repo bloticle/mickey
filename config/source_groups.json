@@ -1379,5 +1379,40 @@
   ],
   "Code/Engine/Scripting/Lua/ltm.cpp": [
     "LtmGet"
+  ],
+  "Code/Engine/Scripting/Lua/lgc_rest.cpp": [
+    "reallymarkobject",
+    "marktmu",
+    "luaC_separateudata",
+    "traverseproto",
+    "traverseclosure",
+    "checkstacksizes",
+    "traversestack",
+    "propagatemark",
+    "propagateall",
+    "iscleared",
+    "cleartable",
+    "freeobj",
+    "sweeplist",
+    "checkSizes",
+    "GCTM"
+  ],
+  "Code/Engine/Scripting/Lua/lstr_pat.cpp": [
+    "LstrPatA",
+    "LstrPatB",
+    "LstrAddS",
+    "LstrAddValue"
+  ],
+  "Code/Engine/Scripting/Lua/lundump.cpp": [
+    "Lundump"
+  ],
+  "Code/Engine/Scripting/Lua/loadlib.c": [
+    "Loadlib"
+  ],
+  "Code/Engine/Scripting/Lua/ldebug_rest.cpp": [
+    "LdebugRest"
+  ],
+  "Code/Engine/Scripting/Lua/liolib.cpp": [
+    "Liolib"
   ]
 }
