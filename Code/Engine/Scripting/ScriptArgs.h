@@ -14,6 +14,7 @@ struct Message {
 int Count(ScriptArgs*);
 void InitMessage(Message*, char*, unsigned, const char*);
 void AppendString(Message*, const char*);
+void AppendUnsigned(Message*, unsigned);
 void AppendInt(Message*, int);
 const char* GetMessage(Message*);
 void ScriptError(ScriptArgs*, const char*);
@@ -41,6 +42,26 @@ inline Message& AddNumber(Message& message, const int& value) {
         return message;
     AppendInt(&message, value);
     return message;
+}
+
+inline Message& AddUnsigned(Message& message, unsigned value) {
+    if (message.full) return message;
+    AppendUnsigned(&message, value);
+    return message;
+}
+
+inline void CheckMinimum(ScriptArgs& args, unsigned minimum, const char* name,
+                         const int& expected, const char* format) {
+    unsigned supplied = Count(&args);
+    if (supplied < minimum) {
+        Message message;
+        InitMessage(&message, message.text, sizeof(message.text), format);
+        Message& named = AddName(message, name);
+        Message& actual = AddUnsigned(named, supplied);
+        Message& complete = AddNumber(actual, expected);
+        ScriptError(&args, GetMessage(&complete));
+        ReleaseMessage(&message, 0);
+    }
 }
 
 inline void CheckCount(ScriptArgs& args, int count, const char* name, const int& expected,

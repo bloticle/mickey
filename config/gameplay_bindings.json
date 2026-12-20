@@ -4784,5 +4784,35 @@
     "$engine": "Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopBool",
     "DrawSilhouettes": "fn_1_15E81C",
     "$argument": "SceneApp_IScriptSetDrawSilhouettesArgs"
+  },
+  "Script_SaveGameToMemory": {
+    "Script_SaveGameToMemory": "fn_1_2F8E0",
+    "$argument": "SceneApp_IScriptSaveCheckpointMinimumArgs",
+    "$engine": "Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs world Resolve Intern ReleaseName PopInt PopBool PopName RetainName",
+    "FindNamedHandle": "fn_1_1F2720",
+    "directory": "lbl_1_bss_1CFC8",
+    "app": "lbl_806FF568",
+    "hud": "lbl_1_bss_1CFCC",
+    "SaveCheckpoint": "fn_1_2B9F8",
+    "NotifyHud": "fn_1_1F8568",
+    "AppendUnsigned": "fn_1_147508"
+  },
+  "Script_SetNIFLoaded": {
+    "Script_SetNIFLoaded": "fn_1_39C18",
+    "$argument": "SetNIFLoadedArgs",
+    "$engine": "Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs world Resolve Intern ReleaseName PopHandle PopBool",
+    "FormatText": "fn_1_650"
+  },
+  "Script_LoadNIFImpl": {
+    "Script_LoadNIFImpl": "fn_1_39DCC",
+    "$argument": "LoadNIFImplArgs",
+    "$engine": "Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs world Resolve Intern ReleaseName PopHandle",
+    "FormatText": "fn_1_650"
+  },
+  "Script_UnloadNIFImpl": {
+    "Script_UnloadNIFImpl": "fn_1_39F74",
+    "$argument": "UnloadNIFImplArgs",
+    "$engine": "Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs world Resolve Intern ReleaseName PopHandle",
+    "FormatText": "fn_1_650"
   }
 }

@@ -330,6 +330,10 @@ The [Lua script reference](ScriptAPI.md) lists 602 names from direct registratio
 
 [Scene registration](../Code/Game/SceneApp/SceneScripts.cpp) passes quoted Lua names to the registry. The [pooling step](../tools/string_pools.py) resolves each literal within its configured pool and writes offsets only to generated files under `build/pooled`. This preserves the shared address and relocation target for each name. Interned names are runtime objects and comparisons use their identity.
 
+All 24 callbacks registered directly by the scene application have source. The NIF callbacks resolve an entity handle and write its `Loaded` property through the [entity interface](../Code/Engine/Entities/EntityProperties.h). The Lua setter supplies a boolean. The load and unload wrappers supply true and false respectively. Each formats a diagnostic with the entity name.
+
+`SaveGameToMemory` accepts a checkpoint name and pops up to four optional values in reverse order. With entity lookup enabled, a missing target ends the callback before the save call. The fifth argument is read but never passed to the save routine. The [shared argument checks](../Code/Engine/Scripting/ScriptArgs.h) preserve the separate minimum and exact count diagnostics.
+
 The index identifies 520 exact and 30 minimum argument checks against writable counts. [ScriptArguments.cpp](../Code/Engine/Scripting/ScriptArguments.cpp) defines 500 counts in 43 aligned ranges. The remaining 50 need adjacent data recovered before their ranges can be linked independently. Field and registration group names are provisional.
 
 [Player score](../Code/Game/SceneApp/PlayerScore.cpp) covers combat intensity bias, playthrough selection, playstyle queries and level tracking. Hero points enter the score adjustment unchanged. Scrapper points negate the amount. Both paths test the same playstyle enable byte at offset 0x58 before changing the score at offset 0xB0. The start and end tracking events use IDs 0x800A and 0x800B.

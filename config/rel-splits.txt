@@ -11840,3 +11840,15 @@ Code/Game/SceneApp/Script_PrintLuaStack.cpp:
 
 Code/Game/SceneApp/Script_SetDrawSilhouettes.cpp:
     .text start:0x0003A11C end:0x0003A22C
+
+Code/Game/SceneApp/Script_SaveGameToMemory.cpp:
+    .text start:0x0002F8E0 end:0x0002FBD0
+
+Code/Game/SceneApp/Script_SetNIFLoaded.cpp:
+    .text start:0x00039C18 end:0x00039DCC
+
+Code/Game/SceneApp/Script_LoadNIFImpl.cpp:
+    .text start:0x00039DCC end:0x00039F74
+
+Code/Game/SceneApp/Script_UnloadNIFImpl.cpp:
+    .text start:0x00039F74 end:0x0003A11C

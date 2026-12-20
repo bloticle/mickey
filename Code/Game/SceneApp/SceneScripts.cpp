@@ -1,3 +1,4 @@
+#include "Entities/EntityProperties.h"
 #include "Scripting/ScriptArgs.h"
 #include "Entities/GeneralEntityView.h"
 #include "Entities/Transform.h"
@@ -175,6 +176,81 @@ int Script_RestartCurrentLevel(ScriptState* state) {
 }
 #endif
 
+#ifdef RANGE_Script_SaveGameToMemory
+struct Hud;
+extern Hud* hud;
+void NotifyHud(Hud*);
+bool SaveCheckpoint(SceneApp*, const Name&, EntityView*, bool);
+inline void ResetName(Name& name, const char* text) {
+    if (name.text != text) {
+        Name previous = name;
+        name.text = Intern(text);
+        ReleaseName(&previous);
+    }
+}
+
+int Script_SaveGameToMemory(ScriptState* state) {
+    ScriptArgs args = {state};
+    CheckMinimum(args, 1, "SceneApp::IScriptSaveCheckpoint", expectedArgs,
+                 "Too few arguments passed to %s - got %d, needed %d");
+
+    Name checkpoint = {Intern("")};
+    bool useEntity = true;
+    Name target = {Intern(0)};
+    bool option = true;
+    int slot = 0;
+    int count = Count(&args);
+    if (count > 4) {
+        slot = 0;
+        PopInt(&args, slot);
+    }
+    if (count > 3) {
+        option = true;
+        PopBool(&args, option);
+    }
+    if (count > 2) {
+        ResetName(target, 0);
+        PopName(&args, target);
+    }
+    if (count > 1) {
+        useEntity = true;
+        PopBool(&args, useEntity);
+    }
+    if (count > 0) {
+        ResetName(checkpoint, "");
+        PopName(&args, checkpoint);
+    }
+
+    bool failed;
+    EntityView* entity = 0;
+    if (useEntity) {
+        Handle handle;
+        if (FixedString_Length(&target)) {
+            Handle named = FindNamedHandle(directory, target);
+            handle = named;
+        }
+        World* registry = world;
+        entity = handle.id == 0 ? 0 : Resolve(registry, handle);
+        if (!entity) {
+            ReleaseName(&target);
+            ReleaseName(&checkpoint);
+            ReleaseArgs(&args, -1);
+            return 0;
+        }
+    }
+    SceneApp* scene = app;
+    RetainName(&checkpoint);
+    Name copy = checkpoint;
+    failed = SaveCheckpoint(scene, copy, entity, option) == 0;
+    ReleaseName(&copy);
+    if (!failed) NotifyHud(hud);
+    ReleaseName(&target);
+    ReleaseName(&checkpoint);
+    ReleaseArgs(&args, -1);
+    return 0;
+}
+#endif
+
 #ifdef RANGE_Script_StoreEndgameData
 int Script_StoreEndgameData(ScriptState* state) {
     ScriptArgs args = {state};
@@ -295,6 +371,68 @@ int Script_PrintLuaStack(ScriptState* state) {
     PopName(&args, name);
     // The retail callback consumes the name without logging it.
     ReleaseName(&name);
+    ReleaseArgs(&args, -1);
+    return 0;
+}
+#endif
+
+int FormatText(char*, unsigned, const char*, ...);
+
+inline PropertyEntity* LookupEntity(const Handle& handle) {
+    World* registry = world;
+    return handle.id == 0 ? 0 : static_cast<PropertyEntity*>(Resolve(registry, handle));
+}
+
+// Keep a Lua bool by reference until the property write. Literal flags pass by value.
+extern "C++" {
+template<class Flag>
+inline void SetLoaded(PropertyEntity* entity, Flag loaded, const char* format) {
+    if (entity) {
+        char message[256];
+        Name property;
+        ReturnedName name = entity->GetName();
+        FormatText(message, sizeof(message), format, name.text);
+        ReleaseName(&name);
+        property.text = Intern("Loaded");
+        entity->SetBool(property, loaded, 0);
+        ReleaseName(&property);
+    }
+}
+}
+
+#ifdef RANGE_Script_SetNIFLoaded
+int Script_SetNIFLoaded(ScriptState* state) {
+    ScriptArgs args = {state};
+    CheckCount(args, 2, "SetNIFLoaded", expectedArgs);
+    Handle handle;
+    bool loaded;
+    PopBool(&args, loaded);
+    PopHandle(&args, handle);
+    SetLoaded<bool&>(LookupEntity(handle), loaded, "SetNIFLoaded Entity %s\n");
+    ReleaseArgs(&args, -1);
+    return 0;
+}
+#endif
+
+#ifdef RANGE_Script_LoadNIFImpl
+int Script_LoadNIFImpl(ScriptState* state) {
+    ScriptArgs args = {state};
+    CheckCount(args, 1, "LoadNIFImpl", expectedArgs);
+    Handle handle;
+    PopHandle(&args, handle);
+    SetLoaded(LookupEntity(handle), true, "LoadNIF Entity %s\n");
+    ReleaseArgs(&args, -1);
+    return 0;
+}
+#endif
+
+#ifdef RANGE_Script_UnloadNIFImpl
+int Script_UnloadNIFImpl(ScriptState* state) {
+    ScriptArgs args = {state};
+    CheckCount(args, 1, "UnloadNIFImpl", expectedArgs);
+    Handle handle;
+    PopHandle(&args, handle);
+    SetLoaded(LookupEntity(handle), false, "UnLoadNif Entity %s\n");
     ReleaseArgs(&args, -1);
     return 0;
 }

@@ -28,7 +28,6 @@ Setting* GetSetting(void*, const char*, const char*, float, float);
 void ShowDisplay(CountdownTimer*);
 void SuspendDisplay(CountdownTimer*);
 void ResumeDisplay(CountdownTimer*, unsigned);
-void AppendUnsigned(Message*, unsigned);
 void PushFloat(ScriptArgs*, float);
 void PushString(ScriptArgs*, const char*);
 void StartTimer(CountdownTimer*, float, float, float, bool);
@@ -115,26 +114,11 @@ void StopTimer(CountdownTimer* self) {
 }
 #endif
 
-inline Message& AddUnsigned(Message& message, unsigned value) {
-    if (message.full) return message;
-    AppendUnsigned(&message, value);
-    return message;
-}
-
 #ifdef RANGE_Script_TimerStart
 int Script_TimerStart(ScriptState* state) {
     ScriptArgs args = {state};
-    unsigned supplied = Count(&args);
-    if (supplied < 1) {
-        Message message;
-        InitMessage(&message, message.text, sizeof(message.text),
-                    "Too few arguments passed to %s - got %d, needed %d");
-        Message& named = AddName(message, "ScriptTimerStart");
-        Message& actual = AddUnsigned(named, supplied);
-        Message& complete = AddNumber(actual, expectedArgs);
-        ScriptError(&args, GetMessage(&complete));
-        ReleaseMessage(&message, 0);
-    }
+    CheckMinimum(args, 1, "ScriptTimerStart", expectedArgs,
+                 "Too few arguments passed to %s - got %d, needed %d");
     float time = zero, mid = negativeOne, late = negativeOne;
     bool option = true;
     int count = Count(&args);

@@ -317,7 +317,7 @@ Run `python -m tools.script_arguments` after rebuilding the engine index to refr
 | `LaunchEntity` | 4+ |  | `2629DC` |  |
 | `LoadGameFromMemory` | - |  | `02FCC8` | [SceneScripts.cpp](../Code/Game/SceneApp/SceneScripts.cpp) |
 | `LoadMainMenu` | 2 | `GameState::LoadMainMenu` | `1F89F4` |  |
-| `LoadNIFImpl` | 1 |  | `039DCC` |  |
+| `LoadNIFImpl` | 1 |  | `039DCC` | [SceneScripts.cpp](../Code/Game/SceneApp/SceneScripts.cpp) |
 | `LoadSavedCameraOverride` | 0 | `MickeyCameraController_LoadCameraOverride` | `0113F4` | [CameraController.cpp](../Code/Game/SceneApp/CameraController.cpp) |
 | `LongBark` | - |  | `1E7310` |  |
 | `MakeNoticeableNoise` | - |  | `320650` |  |
@@ -389,7 +389,7 @@ Run `python -m tools.script_arguments` after rebuilding the engine index to refr
 | `Reverse` | 1 |  | `26358C` |  |
 | `Rumble` | 2+ | `ScriptRumble` | `218B18` |  |
 | `SaveCurrentCameraOverride` | 0 | `MickeyCameraController_SaveCameraOverride` | `0111F4` | [CameraController.cpp](../Code/Game/SceneApp/CameraController.cpp) |
-| `SaveGameToMemory` | 1+ | `SceneApp::IScriptSaveCheckpoint` | `02F8E0` |  |
+| `SaveGameToMemory` | 1+ | `SceneApp::IScriptSaveCheckpoint` | `02F8E0` | [SceneScripts.cpp](../Code/Game/SceneApp/SceneScripts.cpp) |
 | `SaveQuestGlobal` | 1 | `ScriptSaveQuestGlobal` | `209D38` |  |
 | `Script_UnlockAllExtras` | 1 |  | `11333C` | [Collectibles.cpp](../Code/Game/SceneApp/Collectibles.cpp) |
 | `SendReachedPositionEvent` | 1 | `Script_SendReachedPositionEvent` | `2D555C` |  |
@@ -450,7 +450,7 @@ Run `python -m tools.script_arguments` after rebuilding the engine index to refr
 | `SetLookAtTarget` | 2 | `AI_SetLookAtTarget` | `18518C` |  |
 | `SetMap` | 3 | `GameState::SetMapInfo` | `1F94D4` |  |
 | `SetNextPatrolNode` | 2 |  | `301200` |  |
-| `SetNIFLoaded` | 2 |  | `039C18` |  |
+| `SetNIFLoaded` | 2 |  | `039C18` | [SceneScripts.cpp](../Code/Game/SceneApp/SceneScripts.cpp) |
 | `SetNPCMood` | 2 | `Script_SetNPCMood` | `2EA0E8` |  |
 | `SetNPCState` | 2 | `Script_SetNPCState` | `2EA264` |  |
 | `SetOverrideTurnRate` | 2 | `Script_SetOverrideTurnRate` | `30B780` |  |
@@ -597,7 +597,7 @@ Run `python -m tools.script_arguments` after rebuilding the engine index to refr
 | `TransitionToLevel` | 1 | `SceneApp::IScriptTransitionToLevel` | `02F460` | [SceneScripts.cpp](../Code/Game/SceneApp/SceneScripts.cpp) |
 | `Trigger` | 2 |  | `2641BC` |  |
 | `Unhide` | 1 |  | `263E38` |  |
-| `UnloadNIFImpl` | 1 |  | `039F74` |  |
+| `UnloadNIFImpl` | 1 |  | `039F74` | [SceneScripts.cpp](../Code/Game/SceneApp/SceneScripts.cpp) |
 | `Unmute` | 0 | `UnmuteSound` | `03A338` | [SceneScripts.cpp](../Code/Game/SceneApp/SceneScripts.cpp) |
 | `UnpauseAllAI` | - |  | `184A30` |  |
 | `UnpauseWatchSketch` | - |  | `03B9D8` |  |

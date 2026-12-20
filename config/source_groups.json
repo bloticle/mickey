@@ -836,6 +836,10 @@
     "Script_Mute",
     "Script_Unmute",
     "Script_PrintLuaStack",
-    "Script_SetDrawSilhouettes"
+    "Script_SetDrawSilhouettes",
+    "Script_SaveGameToMemory",
+    "Script_SetNIFLoaded",
+    "Script_LoadNIFImpl",
+    "Script_UnloadNIFImpl"
   ]
 }
