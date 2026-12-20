@@ -368,7 +368,7 @@ The compiler pools globals in REL BSS from 0x26C60 through 0x2789C exclusive. Th
 
 ## Animation update and pose generation
 
-The [animation tick](../Code/Engine/Animation/AnimationPose.cpp) passes the interface and time to the scene graph update first. When the graph and activity checks pass, it sets variable 16, named VAR_RandomNumber in the [variable list](../Code/Engine/Animation/AnimationNames.cpp), to the random integer divided by 32,767. A positive time step or either of two clock flags lets the graph advance. The pause script writes the first flag at offset 0x66. The purpose of the second flag at offset 0x64 remains uncertain.
+The [animation tick](../Code/Engine/Animation/AnimationPose.cpp) passes the interface and time to the scene graph update first. When the graph and activity checks pass, it sets variable 16, named VAR_RandomNumber in the [variable list](../Code/Engine/Animation/AnimationNames.cpp), to the random integer divided by 32,767. A positive time step or either of two clock flags lets the graph advance. The pause script writes the first flag at offset 0x66. The second flag at offset 0x64 selects single-frame stepping.
 
 The visibility test at 0x2E9804 can request one pending pose when a newly visible component has no generated pose. The pose callback at 0x2E9010 accepts a pending request even when the visible flag is clear. It decrements the count, clears the track weights and validity bits, runs the graph generator and copies the first track's vector. The transform update at 0x2E912C remains unrecovered.
 
@@ -377,6 +377,8 @@ The [property name implementation](../Code/Engine/Components/PropertyNames.cpp) 
 ## World and sketch scripts
 
 [WorldScripts.cpp](../Code/Engine/Scripting/WorldScripts.cpp) handles the current trigger context, entity queries, ticket counts, clock control and user events. GetGameTime returns the scaled frame delta. GetElapsedTime returns the accumulated scaled time converted to a float. The [shared clock](../Code/Engine/GameClock.h) also supplies the unscaled fields used by entities that opt out of time dilation.
+
+[UpdateClock](../Code/Engine/GameClock.cpp) samples the Wii time base every frame. Pausing or waiting for a single step clears both gameplay deltas while real time continues to accumulate. A requested step defaults to 30 Hz when no frame rate is configured. The clock caps the sample interval before applying the time scale, then converts whole ticks back to seconds. Timers can measure scaled, unscaled or real time.
 
 The [watch sketch](../Code/Engine/Scripting/SketchScripts.cpp) resolves the current script owner and applies the watch flag recursively to child entities. A positive scale other than 1 changes the time scale and sends event 120. The pause and resume paths skip the player. Resume checks each affected component before clearing its pause flag. Watch deactivation at 0x3B238 remains unrecovered.
 

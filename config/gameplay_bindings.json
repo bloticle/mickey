@@ -5575,12 +5575,8 @@
     "zero": "lbl_1_rodata_1A648",
     "gameClock": "lbl_1_bss_FFB8",
     "IsPaused": "fn_1_14B93C",
-    "Flag64": "fn_1_14B944",
-    "Advance": "fn_1_2F14F4"
-  },
-  "AnimationClock": {
-    "IsPaused": "fn_1_14B93C",
-    "Flag64": "fn_1_14B944"
+    "Advance": "fn_1_2F14F4",
+    "IsStepping": "fn_1_14B944"
   },
   "Script_GetSelf": {
     "Script_GetSelf": "fn_1_268B80",
@@ -5797,9 +5793,6 @@
     "SetEnding": "fn_1_1F78B8",
     "WasEnd": "fn_1_1F78C0"
   },
-  "GamePause": {
-    "SetPaused": "fn_1_14B934"
-  },
   "TicketCount": {
     "ReadTickets": "fn_1_345198",
     "ResetTickets": "fn_1_3451EC",
@@ -5937,5 +5930,53 @@
     "Script_UnpauseWatchSketch": "fn_1_3B9D8",
     "zero": "lbl_1_rodata_8",
     "$engine": "Resolve world"
+  },
+  "ClockReset": {
+    "ResetClock": "fn_1_14B238",
+    "InitClock": "fn_1_14B2D8",
+    "Frequency": "fn_1_14B950",
+    "CurrentTime": "fn_1_14B94C",
+    "zero": "lbl_1_rodata_EF6C",
+    "one": "lbl_1_rodata_EF78",
+    "zeroSeconds": "lbl_1_rodata_F030"
+  },
+  "ClockUpdate": {
+    "UpdateClock": "fn_1_14B2FC",
+    "CurrentTime": "fn_1_14B94C",
+    "Seconds": "fn_1_14B4FC",
+    "zero": "lbl_1_rodata_EF6C",
+    "one": "lbl_1_rodata_EF78"
+  },
+  "ClockConversions": {
+    "Seconds": "fn_1_14B4FC",
+    "PreciseSeconds": "fn_1_14B6E8",
+    "ToTicks": "fn_1_14B8CC"
+  },
+  "ClockControls": {
+    "ToggleStepping": "fn_1_14B910",
+    "StepFrame": "fn_1_14B924",
+    "SetPaused": "fn_1_14B934",
+    "IsPaused": "fn_1_14B93C",
+    "IsStepping": "fn_1_14B944",
+    "CurrentTime": "fn_1_14B94C",
+    "Frequency": "fn_1_14B950"
+  },
+  "ClockTimers": {
+    "Seconds": "fn_1_14B4FC",
+    "PreciseSeconds": "fn_1_14B6E8",
+    "ToTicks": "fn_1_14B8CC",
+    "gameClock": "lbl_1_bss_FFB8",
+    "timerTable": "lbl_1_data_E870",
+    "zero": "lbl_1_rodata_EF6C",
+    "CurrentTime": "fn_1_14B94C",
+    "InitTimer": "fn_1_14B960",
+    "Difference": "fn_1_14B97C",
+    "SetScaledTimer": "fn_1_14B9A0",
+    "ScaledAge": "fn_1_14BA30",
+    "SetGameTimer": "fn_1_14BA58",
+    "GameAge": "fn_1_14BAE8",
+    "SetRealTimer": "fn_1_14BB10",
+    "RealAge": "fn_1_14BBB0",
+    "PreciseAge": "fn_1_14BC04"
   }
 }

@@ -23,7 +23,6 @@ void NextMember(GroupIterator*);
 void PushFloat(ScriptArgs*, float);
 void PushVector(ScriptArgs*, const ScriptVector&);
 void PushString(ScriptArgs*, const char*);
-void SetPaused(GameClock*, bool);
 bool WasQuit(Session*);
 bool WasEnd(Session*);
 void SetEnding(Session*, bool);
@@ -43,10 +42,6 @@ void ResetTickets(PropertyInterface*);
 bool WasQuit(Session* game) { return game->quit; }
 void SetEnding(Session* game, bool ending) { game->ending = ending; }
 bool WasEnd(Session* game) { return game->ending; }
-#endif
-
-#ifdef RANGE_GamePause
-void SetPaused(GameClock* clock, bool value) { clock->paused = value; }
 #endif
 
 #ifdef RANGE_TicketCount

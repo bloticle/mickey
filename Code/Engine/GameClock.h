@@ -1,18 +1,24 @@
 #pragma once
 
-// The scripting and entity APIs share the same Wii clock. Scripts always
-// read the scaled fields, while entities choose their time domain.
+typedef long long Ticks;
+
 struct GameClock {
-    char unknown00[0x10];
-    double elapsed, scaledElapsed;
-    char unknown20[0x20];
-    float delta, scaledDelta;
-    char unknown48[0x10];
-    float timeScale;
-    char unknown5C[8];
-    bool flag64;
-    char unknown65;
-    bool paused;
+    Ticks start;
+    unsigned frequency;
+    int divisionThreshold;
+    double elapsed, scaledElapsed, realElapsed;
+    Ticks gameTicks, scaledTicks, lastSample;
+    float delta, scaledDelta, realDelta;
+    unsigned unknown4C;
+    Ticks frame;
+    float timeScale, inverseDelta;
+    unsigned frameRate;
+    bool stepping, advanceFrame, paused;
 };
 
-extern "C" GameClock* gameClock;
+extern "C" {
+extern GameClock* gameClock;
+void SetPaused(GameClock*, bool);
+bool IsPaused(GameClock*);
+bool IsStepping(GameClock*);
+}

@@ -8,11 +8,11 @@ from struct import pack_into, unpack_from, iter_unpack
 
 # Unit, section-relative address in the REL, size of the compiler literal.
 EXPORTS = {'SetNewInterval': (0x21360, 8), 'AnimationTick': (0x1A678, 8)}
+LOCAL_POOLS = {'ClockConversions': (0xF068, 16)}
 
 
-def literal_symbol(obj):
-    """Find the local object by section and extent, independent of @ numbering."""
-    address, size = EXPORTS[Path(obj).stem]
+def literal_table(obj, size):
+    """Read local objects and their offsets within the compiler's constant pool."""
     buf = Path(obj).read_bytes()
     if buf[:6] != b'\x7fELF\x01\x02' or unpack_from('>HH', buf, 16) != (1, 20):
         raise ValueError(f'Expected a Wii PPC relocatable object in {obj}')
@@ -33,10 +33,21 @@ def literal_symbol(obj):
         raise ValueError(f'Unexpected literal pool in {obj}')
     symbols = contents(symtab)
     labels = contents(strtab)
-    local, = [labels[name:].split(b'\0', 1)[0].decode()
-              for name, value, length, info, _, section in iter_unpack('>IIIBBH', symbols)
-              if section == rodata and info == 1 and value == 0 and length == size]
-    return local, address, size, rodata, table, stride, symtab, strtab, symbols, labels
+    literals = {}
+    for name, value, length, info, _, section in iter_unpack('>IIIBBH', symbols):
+        if section == rodata and info == 1:
+            label = labels[name:].split(b'\0', 1)[0].decode()
+            if label in literals or not length or value + length > size:
+                raise ValueError(f'Invalid literal {label} in {obj}')
+            literals[label] = (value, length)
+    return literals, rodata, table, stride, symtab, strtab, symbols, labels
+
+
+def literal_symbol(obj):
+    address, size = EXPORTS[Path(obj).stem]
+    literals, *details = literal_table(obj, size)
+    local, = [name for name, span in literals.items() if span == (0, size)]
+    return local, address, size, *details
 
 
 def link_object(obj):

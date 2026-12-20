@@ -12692,9 +12692,6 @@ Code/Engine/Animation/AnimationTick.cpp:
     .text start:0x002E8EE8 end:0x002E9010
     .rodata start:0x0001A678 end:0x0001A680
 
-Code/Engine/Animation/AnimationClock.cpp:
-    .text start:0x0014B93C end:0x0014B94C
-
 Code/Engine/Scripting/Script_GetSelf.cpp:
     .text start:0x00268B80 end:0x00268C88
 
@@ -12797,9 +12794,6 @@ Code/Engine/Scripting/Script_GetEntityGroupSize.cpp:
 Code/Engine/Scripting/GameSession.cpp:
     .text start:0x001F78B0 end:0x001F78C8
 
-Code/Engine/Scripting/GamePause.cpp:
-    .text start:0x0014B934 end:0x0014B93C
-
 Code/Engine/Scripting/TicketCount.cpp:
     .text start:0x00345198 end:0x00345208
 
@@ -12874,3 +12868,19 @@ Code/Engine/Components/Forward_AnimationComponent_GetPropertyNames.cpp:
 
 Code/Engine/Components/Forward_AnimationComponent_GetClassName.cpp:
     .text start:0x00340E24 end:0x00340E34
+
+Code/Engine/ClockReset.cpp:
+    .text start:0x0014B238 end:0x0014B2FC
+
+Code/Engine/ClockUpdate.cpp:
+    .text start:0x0014B2FC end:0x0014B4FC
+
+Code/Engine/ClockConversions.cpp:
+    .text start:0x0014B4FC end:0x0014B910
+    .rodata start:0x0000F068 end:0x0000F078
+
+Code/Engine/ClockControls.cpp:
+    .text start:0x0014B910 end:0x0014B960
+
+Code/Engine/ClockTimers.cpp:
+    .text start:0x0014B960 end:0x0014BC58

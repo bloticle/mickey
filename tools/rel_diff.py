@@ -39,14 +39,18 @@ def compare(obj, start, end):
         raise ValueError('Expected aligned REL text offsets with an exclusive end')
     expected = retail[start:end]
     actual = bytearray(section(obj, b'.text'))
-    from tools.literal_exports import EXPORTS, literal_symbol
-    if Path(obj).stem in EXPORTS:
-        local, address, size, *_ = literal_symbol(obj)
+    from tools.literal_exports import EXPORTS, LOCAL_POOLS, literal_table
+    pools = EXPORTS | LOCAL_POOLS
+    if Path(obj).stem in pools:
+        address, size = pools[Path(obj).stem]
         from tools.rel_batch import ranges
         owned, = [spans for name, spans in ranges('.rodata') if Path(name).stem == Path(obj).stem]
         if owned != [(address, address + size)]:
             raise ValueError(f'Incorrect literal split for {obj}')
-        symbols = {**symbols, local: (module, 2, address)}
+        literals, *_ = literal_table(obj, size)
+        symbols = symbols.copy()
+        for name, (offset, _) in literals.items():
+            symbols[name] = (module, 2, address + offset)
     if Path(obj).stem == 'AnimationStartup':
         # CodeWarrior addresses the whole block through a local pool symbol.
         # Verify the split and every public BSS address before resolving it.

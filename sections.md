@@ -2,14 +2,14 @@
 
 Counts cover linked source ranges in the mixed build. Eight bytes of DOL zero-initialized arena state are excluded from file totals. The REL exception index remains unrecovered. Offsets and addresses are hexadecimal. BSS occupies no file bytes.
 
-**1,306,740 of 14,124,120 file bytes** are attributed to linked source (9.2518%). Both binaries still depend on retail objects.
+**1,309,324 of 14,124,120 file bytes** are attributed to linked source (9.2701%). Both binaries still depend on retail objects.
 
 | Target | Recovered | Remaining |
 |---|---:|---:|
 | sys/main.dol | 3,848 | 7,314,648 |
-| files/MickeyF213923.213924.rel | 1,302,892 | 5,502,732 |
+| files/MickeyF213923.213924.rel | 1,305,476 | 5,500,148 |
 
-Named source files account for 672,592 REL code bytes. Another 290,384 bytes come from shared implementations whose class identities are unresolved.
+Named source files account for 675,160 REL code bytes. Another 290,384 bytes come from shared implementations whose class identities are unresolved.
 
 ## Unidentified REL classes
 
@@ -39,8 +39,8 @@ Named source files account for 672,592 REL code bytes. Another 290,384 bytes com
 | [FloatFactories.cpp](Code/Engine/Components/FloatFactories.cpp) | 12,204 |
 | [PropertyBindings.cpp](Code/Engine/Components/PropertyBindings.cpp) | 10,920 |
 | [AnimationComponent.cpp](Code/Engine/Animation/AnimationComponent.cpp) | 10,312 |
-| [WorldScripts.cpp](Code/Engine/Scripting/WorldScripts.cpp) | 10,196 |
 | [AnimationNames.cpp](Code/Engine/Animation/AnimationNames.cpp) | 10,192 |
+| [WorldScripts.cpp](Code/Engine/Scripting/WorldScripts.cpp) | 10,188 |
 | [SceneScripts.cpp](Code/Game/SceneApp/SceneScripts.cpp) | 9,976 |
 | [JPSGeneralEntity.cpp](Code/Engine/Entities/JPSGeneralEntity.cpp) | 7,496 |
 | [ScalarProperty.cpp](Code/Engine/Components/ScalarProperty.cpp) | 7,404 |
@@ -66,11 +66,12 @@ Named source files account for 672,592 REL code bytes. Another 290,384 bytes com
 | [EventScripts.cpp](Code/Engine/Scripting/EventScripts.cpp) | 2,896 |
 | [BeetleworxCrawlerSpin.cpp](Code/Game/AI/BeetleworxCrawlerSpin.cpp) | 2,796 |
 | [CountdownTimer.cpp](Code/Game/SceneApp/CountdownTimer.cpp) | 2,772 |
+| [GameClock.cpp](Code/Engine/GameClock.cpp) | 2,592 |
 | [Objectives.cpp](Code/Game/SceneApp/Objectives.cpp) | 2,472 |
 | [ReferenceCount.cpp](Code/Engine/ReferenceCount.cpp) | 2,400 |
 | [EnvironmentScripts.cpp](Code/Engine/Scripting/EnvironmentScripts.cpp) | 2,236 |
 | [SketchScripts.cpp](Code/Engine/Scripting/SketchScripts.cpp) | 2,136 |
-| [AnimationPose.cpp](Code/Engine/Animation/AnimationPose.cpp) | 2,120 |
+| [AnimationPose.cpp](Code/Engine/Animation/AnimationPose.cpp) | 2,104 |
 | [ScriptArgs.cpp](Code/Engine/Scripting/ScriptArgs.cpp) | 2,048 |
 | [PropertyValue.cpp](Code/Engine/Components/PropertyValue.cpp) | 1,968 |
 | [PaintThinnerCounterComponent.cpp](Code/Engine/Components/PaintThinnerCounterComponent.cpp) | 1,764 |
@@ -111,6 +112,7 @@ Named source files account for 672,592 REL code bytes. Another 290,384 bytes com
 | [ComponentStrings.cpp](Code/Game/SceneApp/ComponentStrings.cpp) | 8,456 |
 | [EffectStrings.cpp](Code/Game/SceneApp/EffectStrings.cpp) | 4,464 |
 | [LuaApiStrings.cpp](Code/Engine/Scripting/Lua/LuaApiStrings.cpp) | 40 |
+| [GameClock.cpp](Code/Engine/GameClock.cpp) | 16 |
 | [LogicComponents.cpp](Code/Engine/Components/LogicComponents.cpp) | 8 |
 | [AnimationPose.cpp](Code/Engine/Animation/AnimationPose.cpp) | 8 |
 
@@ -128,8 +130,8 @@ Named source files account for 672,592 REL code bytes. Another 290,384 bytes com
 | Region | File offset | Address | Bytes | Recovered |
 |---|---:|---:|---:|---:|
 | header + table | 00000000 |  | 324 | 0 |
-| section 1 (code) | 00000144 |  | 4899484 | 964480 |
-| section 2 | 004AC3E0 |  | 170712 | 150008 |
+| section 1 (code) | 00000144 |  | 4899484 | 967048 |
+| section 2 | 004AC3E0 |  | 170712 | 150024 |
 | section 3 | 004D5EB8 |  | 276 | 4 |
 | section 4 | 004D5FCC |  | 12 | 8 |
 | section 7 | 004D5FD8 |  | 309600 | 188392 |

@@ -100,6 +100,10 @@ The first entry in the game string pool at .rodata+0x1A814 is the script argumen
 
 Call sites use ordinary C++ literals. [HealthComponent](../Code/Engine/Components/HealthComponent.cpp), for example, interns `"UPDATE"`, `"Player01"` and `"Health"`. Retail loads a shared base address and adds a different displacement for each. Letting each compilation unit emit its own literals changes both the instructions and the REL relocations.
 
+Use quoted literals for shared read-only text in gameplay code. Run `python -m tools.string_pools` to check the strings against retail. The generated files under `build/pooled` contain the calculated offsets.
+
+Writable names can require separate storage. [DeathRewardPalettes.cpp](../Code/Engine/Components/DeathRewardPalettes.cpp) defines two copies of each palette name. [PropertyDefaults.cpp](../Code/Engine/Components/PropertyDefaults.cpp) uses one during creation and the other when querying a default. Combining them would change the addresses used by those functions.
+
 The [pool configuration](../config/string_pools.json) selects a C++ file for each pool. The names describe the contents and the paths are provisional. Each file defines one character array in retail order. Adjacent literals are separated by an explicit null character. The compiler terminates the final string and fills the remaining array space with zeros.
 
 | Source | REL pool base | Distinct strings | Linked bytes |

@@ -87,13 +87,6 @@ extern "C" {
 extern const float zero;
 Activity* FindActivity(EntityView*);
 bool IsActive(Activity*);
-bool Flag64(GameClock*);
-bool IsPaused(GameClock*);
-#ifdef RANGE_AnimationClock
-bool IsPaused(GameClock* self) { return self->paused; }
-bool Flag64(GameClock* self) { return self->flag64; }
-#endif
-
 #ifdef RANGE_AnimationTick
 extern const float randomMax;
 void BaseTick(AnimationComponent*, InterfaceStorage*, float);
@@ -110,7 +103,7 @@ void Tick(AnimationComponent* self, InterfaceStorage* storage, float time) {
     enum { randomNumber = 16 };
     SetFloat(self, randomNumber, (float)RandomInt() / randomMax);
     float delta = DeltaTime(self->owner);
-    if (delta > zero || IsPaused(gameClock) || Flag64(gameClock))
+    if (delta > zero || IsPaused(gameClock) || IsStepping(gameClock))
         Advance(self, self->owner, delta);
 }
 #endif

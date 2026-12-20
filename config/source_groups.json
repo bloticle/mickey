@@ -1044,8 +1044,7 @@
     "PropagatePose",
     "GenerateAnimationPose",
     "AnimationVisibility",
-    "AnimationTick",
-    "AnimationClock"
+    "AnimationTick"
   ],
   "Code/Engine/Scripting/WorldScripts.cpp": [
     "Script_GetSelf",
@@ -1082,7 +1081,6 @@
     "Script_AdvanceBossStage",
     "Script_GetEntityGroupSize",
     "GameSession",
-    "GamePause",
     "TicketCount",
     "DialogOptions",
     "DialogChoices"
@@ -1108,5 +1106,12 @@
     "Script_ActivateWatchSketch",
     "Script_PauseWatchSketch",
     "Script_UnpauseWatchSketch"
+  ],
+  "Code/Engine/GameClock.cpp": [
+    "ClockReset",
+    "ClockUpdate",
+    "ClockConversions",
+    "ClockControls",
+    "ClockTimers"
   ]
 }
