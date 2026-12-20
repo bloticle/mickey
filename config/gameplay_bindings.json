@@ -1092,5 +1092,30 @@
     "FreezeCamera": "fn_1_11604",
     "FreezeCameraArgs": "lbl_1_data_11C",
     "Camera_SwitchPass": "fn_1_BD78"
+  },
+  "CameraShake": {
+    "SetPeakTime": "fn_1_1E5D28",
+    "SetExponent": "fn_1_1E5D30",
+    "SetCycles": "fn_1_1E5D38",
+    "SetAmplitudeY": "fn_1_1E5D40",
+    "SetAmplitudeX": "fn_1_1E5D48",
+    "Camera_GetPass": "fn_1_1DA374",
+    "Camera_SetPass": "fn_1_1DA37C",
+    "CameraPass_Release": "fn_1_1DAFE8",
+    "CameraPass_Begin": "fn_1_1DB0D4",
+    "Available": "fn_1_127554",
+    "Acquire": "fn_1_1275D0",
+    "Attach": "fn_1_1E41F0",
+    "AcquireShake": "fn_1_C9CC",
+    "Shake": "fn_1_C8AC",
+    "DefaultShake": "fn_1_CA80",
+    "shakeDefaults": "lbl_1_rodata_0"
+  },
+  "CameraShakeSettings": {
+    "SetPeakTime": "fn_1_1E5D28",
+    "SetExponent": "fn_1_1E5D30",
+    "SetCycles": "fn_1_1E5D38",
+    "SetAmplitudeY": "fn_1_1E5D40",
+    "SetAmplitudeX": "fn_1_1E5D48"
   }
 }

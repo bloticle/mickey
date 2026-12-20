@@ -98,6 +98,7 @@ struct CameraPass : PassHeader {
 
 struct World { char reserved[0x68]; Handle player; };
 struct PassPool;
+struct ShakePool { unsigned char firstByte; };
 struct Controller {
     char unknown00[0x7C];
     CameraPass* defaultPass;
@@ -111,7 +112,9 @@ struct Controller {
     unsigned char allowed;
     char unknown109;
     bool letterbox;
-    char unknown10B[0x116];
+    char unknown10B[0x31];
+    ShakePool shakePool; // Only the starting address is known.
+    char unknown13D[0xE4];
     bool disabled;
     Handle target;
     Handle savedTarget;
@@ -120,7 +123,76 @@ struct Controller {
 #define CAMERA_SCRIPTS
 #endif
 
-#ifndef CAMERA_SCRIPTS
+#if defined(RANGE_CameraShake) || defined(RANGE_CameraShakeSettings)
+struct ShakeSettings {
+    unsigned unknown;
+    float peakTime, exponent, cycles, amplitudeY, amplitudeX;
+    float reserved;
+    float relativeRate;
+};
+struct ShakePass : CameraPass {
+    char padding[0x80];
+    ShakeSettings settings;
+};
+
+extern "C" {
+void SetPeakTime(ShakeSettings*, float);
+void SetExponent(ShakeSettings*, float);
+void SetCycles(ShakeSettings*, float);
+void SetAmplitudeY(ShakeSettings*, float);
+void SetAmplitudeX(ShakeSettings*, float);
+#ifdef RANGE_CameraShake
+CameraPass* Camera_GetPass(Controller*);
+void Camera_SetPass(Controller*, CameraPass*);
+void CameraPass_Release(CameraPass*&);
+void CameraPass_Begin(CameraPass*);
+int Available(ShakePool*);
+ShakePass* Acquire(ShakePool*);
+void Attach(ShakePass*, CameraPass*, float, int);
+ShakePass* AcquireShake(Controller*, ShakePool*);
+
+#pragma dont_inline on
+void Shake(Controller* camera, float duration, float rate, float peakTime, float exponent, float amplitudeY, float amplitudeX) {
+    ShakePass* pass = AcquireShake(camera, &camera->shakePool);
+    SetPeakTime(&pass->settings, peakTime);
+    SetExponent(&pass->settings, exponent);
+    SetCycles(&pass->settings, duration * rate);
+    SetAmplitudeY(&pass->settings, amplitudeY);
+    SetAmplitudeX(&pass->settings, amplitudeX);
+    Attach(pass, Camera_GetPass(camera), duration, 0);
+    CameraPass_Begin(pass);
+    Camera_SetPass(camera, pass);
+}
+
+ShakePass* AcquireShake(Controller* camera, ShakePool* pool) {
+    if (!Available(pool)) {
+        for (int attempts = 0; attempts < 256; ++attempts) {
+            if (!Camera_GetPass(camera)->CanRelease()) break;
+            CameraPass* pass = Camera_GetPass(camera);
+            CameraPass_Release(pass);
+            Camera_SetPass(camera, pass);
+            if (Available(pool) > 0) break;
+        }
+    }
+    return Acquire(pool);
+}
+
+extern const float shakeDefaults[];
+void DefaultShake(Controller* camera, float duration) {
+    // The default preset uses five cycles per second and a peak at 5% of the pass.
+    Shake(camera, duration, shakeDefaults[0x2A4 / 4], shakeDefaults[0x2CC / 4],
+          shakeDefaults[0x2D0 / 4], shakeDefaults[0xF4 / 4], shakeDefaults[0x2CC / 4]);
+}
+#else
+void SetPeakTime(ShakeSettings* self, float value) { self->peakTime = value; }
+void SetExponent(ShakeSettings* self, float value) { self->exponent = value; }
+void SetCycles(ShakeSettings* self, float value) { self->cycles = value; }
+void SetAmplitudeY(ShakeSettings* self, float value) { self->amplitudeY = value; }
+void SetAmplitudeX(ShakeSettings* self, float value) { self->amplitudeX = value; }
+
+#endif
+}
+#elif !defined(CAMERA_SCRIPTS)
 extern "C" {
 extern LetterboxService* letterboxService;
 extern World* world;
@@ -661,19 +733,19 @@ extern int ShakeCameraArgs;
 int ShakeCamera(ScriptState* state) {
     ScriptArgs args = {state};
     CheckCount(args, 6, scriptNames + 0xB6E, ShakeCameraArgs);
-    float x;
-    float y;
-    float z;
-    float a;
-    float b;
-    float c;
-    PopFloat(&args, c);
-    PopFloat(&args, b);
-    PopFloat(&args, a);
-    PopFloat(&args, z);
-    PopFloat(&args, y);
-    PopFloat(&args, x);
-    Shake(camera, x, y, z, a, b, c);
+    float duration;
+    float rate;
+    float peakTime;
+    float exponent;
+    float amplitudeY;
+    float amplitudeX;
+    PopFloat(&args, amplitudeX);
+    PopFloat(&args, amplitudeY);
+    PopFloat(&args, exponent);
+    PopFloat(&args, peakTime);
+    PopFloat(&args, rate);
+    PopFloat(&args, duration);
+    Shake(camera, duration, rate, peakTime, exponent, amplitudeY, amplitudeX);
     ReleaseArgs(&args, -1);
     return 0;
 }

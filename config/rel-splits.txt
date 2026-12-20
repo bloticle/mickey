@@ -441,6 +441,12 @@ Code/Engine/Components/CameraOverrideComponent.cpp:
 Code/Engine/Components/MickeyPlayerMotionHeights.cpp:
     .text start:0x00097678 end:0x000978F8
 
+Code/Game/SceneApp/CameraShake.cpp:
+    .text start:0x0000C8AC end:0x0000CAA0
+
+Code/Game/SceneApp/CameraShakeSettings.cpp:
+    .text start:0x001E5D28 end:0x001E5D50
+
 Code/Game/SceneApp/CameraFraming.cpp:
     .text start:0x0000D7C8 end:0x0000F6C0
 
