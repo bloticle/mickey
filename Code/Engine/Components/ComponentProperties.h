@@ -116,6 +116,13 @@ struct ComponentProperties : TypedComponent {
     }
 };
 
+inline int DefaultReadOnly(ComponentProperties* self, const Name* name, unsigned char* out) {
+    if (!self->FindDescriptor(name))
+        return 0;
+    *out = 0;
+    return 1;
+}
+
 struct PropertyCollection : Unresolved<8, 0xC> {
     virtual int IsArray() = 0;
     virtual unsigned Size() = 0;

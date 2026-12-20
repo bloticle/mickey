@@ -1,6 +1,6 @@
 #include "Components/ComponentProperties.h"
 
-#if defined(DRAFT_EntityReader) || defined(ENTITY_WRITER)
+#if defined(RANGE_ReadEntityProperty) || defined(ENTITY_WRITER)
 #include "Entities/EntityLookup.h"
 #include "Entities/GeneralEntityView.h"
 #endif
@@ -35,10 +35,7 @@ int IsExternalAssetPath(ComponentProperties* self, const Name* name, unsigned, u
 }
 
 int IsPropertyReadOnly(ComponentProperties* self, const Name* name, unsigned char* out) {
-    if (!self->FindDescriptor(name))
-        return 0;
-    *out = 0;
-    return 1;
+    return DefaultReadOnly(self, name, out);
 }
 
 int GetCategory(ComponentProperties* self, const Name* name, Name* out) {
@@ -203,22 +200,21 @@ __declspec(noinline) unsigned char ReadArray(ComponentProperties*, PropertyValue
 __declspec(noinline) unsigned char ReadScalar(ComponentProperties*, PropertyValue*, ValueType*);
 
 #ifndef SCALAR_ONLY
-#ifdef DRAFT_EntityReader
+#ifdef RANGE_ReadEntityProperty
 void WriteEntity(ComponentProperties*, const Name*, ValueType*, unsigned);
 int ReadProperty(ComponentProperties* self, const Name* name, EntityView** out, unsigned index) {
     ValueType entity;
     if ((unsigned char)ReadByName(self, name, &entity, index)) {
         *out = static_cast<EntityView*>(entity);
         if (*out && !HandleFor(*out).id) {
-            entity = 0;
-            *out = 0;
+            *out = entity = 0;
             WriteEntity(self, name, &entity, index);
         }
         return 1;
     }
     return 0;
 }
-#elif !defined(RANGE_ReadEntityProperty)
+#else
 int ReadProperty(ComponentProperties* self, const Name* name, ValueType* out, unsigned index) {
     return ReadByName(self, name, out, index);
 }

@@ -76,6 +76,8 @@ def module(split):
                 source=source_for(source)
                 aliases=['-sdata','0','-sdata2','0','-use_lmw_stmw','on',
                          *imports('FindValue','RetainName','ReleaseName')]
+                if key=='ReadEntityProperty':
+                    aliases+=imports('world','MakeHandle')
                 aliases+=[f'-D{k}={v}' for k,v in property_readers[key].items()]
             elif key in metadata:
                 source=source_for(source)
@@ -192,7 +194,7 @@ def module(split):
                 aliases+=['-DRANGE_'+key,'-i',str(Path(source).parent)]
             if key in ('EntityTransform','EntityRotation'):
                 aliases+=['-inline','on']
-            if key in ('PlayerAbilityLookup','PlayerEnableGroups','PropertyValue','PropertyReferences','PropertyInfo','PropertyCounts','ApplyDefaults'):
+            if source.endswith('/PropertyAccess.cpp') or key in ('PlayerAbilityLookup','PlayerEnableGroups','PropertyValue','PropertyReferences','PropertyInfo','PropertyCounts','ApplyDefaults'):
                 aliases+=['-use_lmw_stmw','on']
             if key=='EntityCollision':
                 aliases+=['-i','Code/Engine/Entities']

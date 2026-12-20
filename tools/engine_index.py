@@ -42,14 +42,17 @@ CREATE TABLE reader(offset INTEGER PRIMARY KEY, method TEXT, address INTEGER UNI
 CREATE TABLE writer(offset INTEGER PRIMARY KEY, method TEXT, address INTEGER UNIQUE,
                     by_name INTEGER, array_write INTEGER, scalar_write INTEGER);
 CREATE TABLE property_method(offset INTEGER PRIMARY KEY, method TEXT UNIQUE, address INTEGER UNIQUE);
+CREATE TABLE property_override(offset INTEGER, address INTEGER, method TEXT,
+                               PRIMARY KEY(offset,address));
 CREATE VIEW component_methods AS
-    SELECT d.component, d.base, d.offset, coalesce(m.method,r.method,w.method,p.method) AS method, s.label, d.target, s.source,
+    SELECT d.component, d.base, d.offset, coalesce(m.method,r.method,w.method,p.method,o.method) AS method, s.label, d.target, s.source,
            m.storage, m.property_count, m.base_method
     FROM dispatch d JOIN symbol s ON d.target=s.address AND s.kind='function'
                     LEFT JOIN metadata m ON m.address=d.target
                     LEFT JOIN reader r ON r.offset=d.offset AND r.address=d.target
                     LEFT JOIN writer w ON w.offset=d.offset AND w.address=d.target
-                    LEFT JOIN property_method p ON p.offset=d.offset AND p.address=d.target;
+                    LEFT JOIN property_method p ON p.offset=d.offset AND p.address=d.target
+                    LEFT JOIN property_override o ON o.offset=d.offset AND o.address=d.target;
 CREATE TABLE prototype_file(filename TEXT, file_offset INTEGER);
 CREATE TABLE wiiu_method(owner TEXT, method TEXT, signature TEXT, PRIMARY KEY(owner, signature));
 CREATE VIEW conflicts AS
@@ -253,6 +256,34 @@ def index_property_methods(db):
         db.execute('INSERT INTO property_method VALUES (?,?,?)', (slot, method, entry))
 
 
+def index_property_overrides(db):
+    from tools.gameplay_bindings import gameplay_bindings
+    bindings = gameplay_bindings()
+    symbols = reference()[3]
+    # These are distinct implementations of the shared interface slots.
+    overrides = {
+        'IsPropertyReadOnly': [('CameraReadOnly', 'CameraReadOnly'), ('LightReadOnly', 'LightReadOnly'),
+                               ('PrefabReadOnly', 'PrefabReadOnly'), ('SceneReadOnly', 'SceneReadOnly'),
+                               ('EffectsReadOnly', 'EffectsReadOnly')],
+        'IsPropertySerializable': [('CameraReadOnly', 'CameraSerializable'),
+                                   ('SceneSerializable', 'SceneSerializable'),
+                                   ('AnimationComponentGB', 'IsPropertySerializable')],
+        'GetElementCount': [('AnimationComponentGB', 'GetElementCount')],
+        'ReadName': [('AnimationComponentGB', 'ReadSequenceName')],
+        'ReadUnsigned': [('AnimationComponentGB', 'ReadSequenceID')],
+    }
+    rows = db.execute("""SELECT offset,method,address FROM property_method
+                         UNION ALL SELECT offset,method,address FROM reader""")
+    for slot, method, base in rows:
+        targets = db.execute('SELECT DISTINCT target FROM dispatch WHERE offset=?', (slot,))
+        actual = {row[0] for row in targets} - {base}
+        expected = {symbols[bindings[unit][name]][2] for unit, name in overrides.get(method, [])}
+        if actual != expected:
+            raise ValueError(f'Review {method} overrides at slot {slot:X}')
+        db.executemany('INSERT INTO property_override VALUES (?,?,?)',
+                       ((slot, address, method) for address in sorted(actual)))
+
+
 def index_writers(db):
     from tools.source_groups import property_writers, property_readers
     symbols = reference()[3]
@@ -318,6 +349,7 @@ def build(with_references):
     index_readers(db)
     index_writers(db)
     index_property_methods(db)
+    index_property_overrides(db)
     if with_references:
         sources, instances = reference_names()
         index_references(db)
@@ -333,7 +365,7 @@ def build(with_references):
     if invalid:
         raise ValueError(f'Unrecognized dispatch targets {invalid}')
     db.commit()
-    for table in ('symbol', 'call', 'relocation', 'component', 'dispatch', 'metadata', 'reader', 'writer', 'property_method', 'prototype_file', 'wiiu_method', 'conflicts'):
+    for table in ('symbol', 'call', 'relocation', 'component', 'dispatch', 'metadata', 'reader', 'writer', 'property_method', 'property_override', 'prototype_file', 'wiiu_method', 'conflicts'):
         print(table, db.execute(f'SELECT count(*) FROM {table}').fetchone()[0])
     with sqlite3.connect(DATABASE) as output:
         db.backup(output)

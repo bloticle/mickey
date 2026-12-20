@@ -140,5 +140,13 @@
   ],
   "Code/Engine/Components/ComponentProperties.cpp": [
     "PropertyInfo"
+  ],
+  "Code/Engine/Components/PropertyAccess.cpp": [
+    "SceneReadOnly",
+    "SceneSerializable",
+    "PrefabReadOnly",
+    "LightReadOnly",
+    "CameraReadOnly",
+    "EffectsReadOnly"
   ]
 }

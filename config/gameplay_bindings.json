@@ -1187,5 +1187,34 @@
     "ApplyAccessor": "fn_1_1446B8",
     "CanResetProperty": "fn_1_144784",
     "entityType": "lbl_807188AC"
+  },
+  "SceneReadOnly": {
+    "SceneReadOnly": "fn_1_351918",
+    "sceneReadOnly": "lbl_1_bss_2C790"
+  },
+  "SceneSerializable": {
+    "SceneSerializable": "fn_1_3516F8",
+    "sceneProperties": "lbl_1_bss_2C6A8",
+    "BaseSerializable": "fn_1_144910"
+  },
+  "PrefabReadOnly": {
+    "PrefabReadOnly": "fn_1_34D31C"
+  },
+  "LightReadOnly": {
+    "LightReadOnly": "fn_1_34B8B4",
+    "sceneProperties": "lbl_1_bss_2C6A8",
+    "SceneReadOnly": "fn_1_351918"
+  },
+  "CameraReadOnly": {
+    "CameraReadOnly": "fn_1_348288",
+    "cameraTransient": "lbl_1_bss_2C2F8",
+    "cameraNames": "lbl_1_bss_2C0F0",
+    "CameraSerializable": "fn_1_3483E0",
+    "SceneSerializable": "fn_1_3516F8"
+  },
+  "EffectsReadOnly": {
+    "EffectsReadOnly": "fn_1_3AC500",
+    "EffectIndex": "fn_1_3AAB7C",
+    "EffectReadOnly": "fn_1_3AC5D0"
   }
 }

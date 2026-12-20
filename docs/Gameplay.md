@@ -32,6 +32,8 @@ The [dispatch table evidence](ComponentLookup.md) connects name getters to type 
 
 The [float property index](FloatProperties.md) traces 107 factory registrations. For example, the default for `DynamicRewardLifetime` is 20 and the default for `DynamicRewardPendingTime` is 1.3. The property name, descriptor table, constructor and default all come from the same retail module. These numbers describe initial state before any overrides.
 
+To follow a property through the engine, start at [ComponentProperties](../Code/Engine/Components/ComponentProperties.cpp). A read checks the instance and then its [component template](../Code/Engine/Components/JPSComponentTemplate.cpp). A write can [create an instance value](../Code/Engine/Components/PropertyValue.cpp) from the inherited data before changing a single array element. [AnimationComponentGB](../Code/Engine/Components/AnimationComponentGB.cpp) handles sequence names and IDs directly from the animation manager. See the [dispatch queries](Engine.md#property-interface-coverage) to find the implementation used by a particular component.
+
 ## Source map
 
 Each source file groups the recovered behavior for a class or closely related set of routines. The retail link still interleaves these methods with unrecovered code. The build selects ranges from the same source through [source groups](../config/source_groups.json). The ranges describe the current reconstruction and may cross original object boundaries.
@@ -46,6 +48,8 @@ Each source file groups the recovered behavior for a class or closely related se
 | Pickups | [Properties, targeting and delayed activation](../Code/Engine/Components/PlayerPickupComponent.cpp) | Matching attraction and movement updates |
 | Paint and thinner | [Coverage, counter events and transitions](../Code/Engine/Components/PaintThinnerCounterComponent.cpp) | Complete forced status changes |
 | Health | [Player state and eligibility checks](../Code/Engine/Components/HealthComponent.cpp) | Damage application and state names |
+| Component properties | [Typed reads and writes](../Code/Engine/Components/ComponentProperties.cpp), [property access rules](../Code/Engine/Components/PropertyAccess.cpp) | Typed value implementations behind the virtual calls |
+| Animation | [Sequence properties](../Code/Engine/Components/AnimationComponentGB.cpp) | Playback, event dispatch and sequence transitions |
 | Entities | [Property dispatch and time](../Code/Engine/Entities/JPSGeneralEntity.cpp), [transforms](../Code/Engine/Entities/EntityTransform.cpp), [collision](../Code/Engine/Entities/EntityCollision.cpp) | Remaining physics and scene interfaces |
 
 See [drafts](../drafts/README.md) for routines that compile but still differ from retail.

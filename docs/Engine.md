@@ -24,7 +24,7 @@ python -m tools.engine_index --query "SELECT method,signature FROM wiiu_method W
 | relocation | REL .text and .data relocations, including the byte offset of the relocated field. DOL targets use virtual addresses. |
 | component, dispatch | [Component evidence](ComponentLookup.md) and function pointers from the associated tables through offset 0x30C. These are observed byte offsets from the primary table address. Secondary headers occupy space within this range. |
 | metadata, component_methods | The three metadata methods for each dispatch table, with source paths. Storage offsets are relative to .bss. A count with a base method is the increment added to the base count. |
-| property_method, reader, writer | Base methods for property queries, typed reads and typed writes. The component_methods view only attaches these names when the target also matches the indexed slot. |
+| property_method, reader, writer, property_override | Base methods for property queries, typed reads and typed writes. The component_methods view only attaches these names when the target also matches the indexed slot. |
 | prototype_file, wiiu_method | Local prototype filename occurrences and a subset of directly encoded Wii U member symbols. The filenames seen so far are basenames. Directory placement, inheritance, slot order and identical implementations require independent EM1 evidence. |
 
 ## Health and property lookup
@@ -43,6 +43,17 @@ In the USA REL the constructor at 0x322140 writes the table at .data+0x1DD90 to 
 
 The index checks the table base reference, header gaps, function relocations and shared Boolean reader for every paired component. [Dispatch.h](../Code/Engine/Components/Dispatch.h) preserves unresolved slot positions for CodeWarrior. Those placeholders have no recovered signatures and the intermediate C++ bases only describe layout.
 
+## Property interface coverage
+
+Across the 88 indexed component tables, 17 query methods, 15 typed readers and 15 typed writers account for 4,136 dispatch entries and 58 distinct function targets. This count includes reuse across tables. It excludes the separate raw data slots at 0x2AC and 0x2EC. Source ownership can be checked with the query below. Use the linked binary comparison to verify the resulting bytes.
+
+```sql
+SELECT count(*) AS slots, count(source) AS owned, count(method) AS named,
+       count(DISTINCT target) AS unique_targets
+FROM component_methods
+WHERE offset BETWEEN 0x22C AND 0x2A8 OR offset BETWEEN 0x2B0 AND 0x2E8
+```
+
 ## Property descriptions and collections
 
 The [property interface](../Code/Engine/Components/ComponentProperties.h) has 17 observed slots from 0x22C to 0x26C. The Gamebryo NiEntityPropertyInterface declarations suggest the operation names. The offsets and behaviors below come from the Wii dispatch tables and code. These names remain provisional where only a constant return or an unused parameter is visible.
@@ -52,7 +63,11 @@ The [property interface](../Code/Engine/Components/ComponentProperties.h) has 17
 - [GetElementCount](../Code/Engine/Components/PropertyValue.cpp) reports one for a scalar. For an array it checks the instance, then the inherited template, then returns zero elements. A missing descriptor fails the query.
 - SetElementCount reports success for an existing scalar but writes zero to its result byte. For an array it obtains a writable instance, resizes it and writes one. It uses the same instance creation code as a typed write.
 
-The index records 1,496 property query slots across 88 tables. There are 17 deviations from the shared methods. AnimationComponentGB accounts for two of them. The remaining entries use five read-only implementations and two serialization implementations, some shared across components.
+The index records 1,496 property query slots across 88 tables. There are 17 deviations from the shared methods. AnimationComponentGB accounts for two of them. The remaining entries use [five read-only implementations and two serialization implementations](../Code/Engine/Components/PropertyAccess.cpp), some shared across components.
+
+The camera checks eight writable names first. It accepts a ninth as read-only and treats other recognized properties as read-only. The light component marks three scene descriptors read-only before falling back to the scene graph rules. The effects component uses its own access table for indices below 21. Names for individual camera fields still need identification.
+
+The index verifies all 11 distinct overrides across the property queries and typed readers. For example, the camera and animation serialization overrides both delegate to the scene graph function at 0x3516F8, which delegates to the common function at 0x144910. BaseSerializable in the animation bindings means the former. In the scene graph bindings it means the latter.
 
 ```sql
 SELECT p.method, d.component, printf('0x%X', d.target) AS implementation, s.source
@@ -63,13 +78,13 @@ WHERE p.address <> d.target ORDER BY p.offset, d.target
 
 ## Typed property readers
 
-The [reader implementation](../Code/Engine/Components/ComponentProperties.cpp) covers fourteen complete slots from 0x270 through 0x2A4 and the inner operations of the entity reader at 0x2A8. Each specialization uses the [bindings](../config/property_readers.json) for its inherited default, array storage and scalar access. Arrays use a 16-bit element index after a full-width bounds check. The inherited handlers cover all 15 reader types in a single range starting at REL .text+0x1EA8D8. The matrix handler at .text+0x1EB008 treats the nine stored floats as three columns. It scales the first by -1.0 (REL .rodata+0x10BD0) and copies the other two unchanged. The empty default constructor mirrors the Gamebryo NiMatrix3 pattern. Retail copies that temporary before overwriting every element. The object handler writes zero on a successful lookup even if the lookup returns a value.
+The [reader implementation](../Code/Engine/Components/ComponentProperties.cpp) covers all 15 typed slots from 0x270 through 0x2A8. Each specialization uses the [bindings](../config/property_readers.json) for its inherited default, array storage and scalar access. Arrays use a 16-bit element index after a full-width bounds check. The inherited handlers cover all 15 reader types in a single range starting at REL .text+0x1EA8D8. The matrix handler at .text+0x1EB008 treats the nine stored floats as three columns. It scales the first by -1.0 (REL .rodata+0x10BD0) and copies the other two unchanged. The empty default constructor mirrors the Gamebryo NiMatrix3 pattern. Retail copies that temporary before overwriting every element. The object handler writes zero on a successful lookup even if the lookup returns a value.
 
 Both name paths use [CopyInternedName](../Code/Engine/Name.h). The name variant retains the incoming pointer before releasing the previous name. Its scalar helper follows the separate name retain routine in the REL.
 
 The index joins each method by both offset and target. In the 88 indexed tables, 1,318 of the 1,320 entries in this interval use the shared readers. The unsigned and name slots of [AnimationComponentGB](../Code/Engine/Components/AnimationComponentGB.cpp) use component-specific code at 0x2F4E4C and 0x2F4DA0. The two arrays expose sequence IDs and names. They share an element count and both skip serialization. The four overrides at slots 0x258, 0x264, 0x27C and 0x288 delegate other properties to their base implementations. The aggregate type labels remain provisional. The instructions establish their element widths and copy behavior.
 
-All 88 tables point to the entity wrapper at .text+0x144B94. Its name lookup, descriptor lookup, array read and scalar read occupy .text+0x144C70 through .text+0x144EEC exclusive. The array accessor is at .text+0x14CE68. The wrapper itself is a draft. The index records its address for dispatch queries and leaves its source field empty until it matches.
+All 88 tables point to the entity wrapper at .text+0x144B94. Its name lookup, descriptor lookup, array read and scalar read occupy .text+0x144C70 through .text+0x144EEC exclusive. The array accessor is at .text+0x14CE68. The wrapper converts the result to the entity interface at offset 8. If the world no longer has a handle for that interface, it clears the output and writes a null entity back to the component. A failed lookup returns zero without changing the output.
 
 Find overrides with this query.
 

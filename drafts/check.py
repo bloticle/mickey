@@ -1,11 +1,10 @@
 from pathlib import Path
-import sys, struct, json
+import sys, struct
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from rebuild import compile_unit
 from check_rel import section
 
 for path, method, size in [
-    ('Code/Engine/Components/ComponentProperties.cpp', 'EntityReader', 856),
     ('Code/Game/AI/BeetleworxCrawlerSpin.cpp', 'CrawlerControl', 0x3C + 0x18C + 0x1A4 + 0x54),
     ('Code/Engine/Components/HealthComponent.cpp', 'HealthDamage', 0x324F04 - 0x324C28),
     ('Code/Game/SceneApp/Brush.cpp', 'BrushStreamUpdate', 1012),
@@ -16,13 +15,7 @@ for path, method, size in [
     ('Code/Engine/Components/MickeyPlayerMotionControllerComponent.cpp', 'MantleQuery', 536),
 ]:
     extra = ['-i', 'Code/Engine', '-i', 'Code/Engine/Components', '-DDRAFT_' + method]
-    if method == 'EntityReader':
-        from tools.source_groups import property_readers
-        engine = json.loads(Path('config/engine_bindings.json').read_text())
-        extra += ['-use_lmw_stmw', 'on']
-        extra += [f'-D{k}={engine[k]}' for k in ('FindValue', 'world', 'MakeHandle', 'RetainName', 'ReleaseName')]
-        extra += [f'-D{k}={v}' for k, v in property_readers['ReadEntityProperty'].items()]
-    elif method == 'CrawlerControl':
+    if method == 'CrawlerControl':
         extra += ['-i', 'Code/Engine/Entities']
     elif method == 'BrushStreamUpdate':
         extra += ['-fp_contract', 'on']
@@ -37,7 +30,3 @@ for path, method, size in [
         if names[offset:].startswith(b'ForceStatusChange__'):
             code_size=length
     print(method,code_size,'method bytes compiled,',size,'retail. Unmatched.')
-    if method == 'EntityReader':
-        from tools.rel_diff import compare
-        _, words, errors = compare(output, 0x144B94, 0x144B94 + size)
-        print('  Differing words', len(words), 'relocation diagnostics', len(errors))

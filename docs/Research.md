@@ -8,7 +8,7 @@
 
 Use the Wii/1.3 directory from the [compiler package](https://files.decomp.dev/compilers_20251118.zip) under local/Wii/1.3. The archive SHA-256 is 69b0d4980a2eccea4ae6e70b486714b5190cb6c75e3bc7b8fb5878a8854d0d1c. Keep the tools local. Both the compiler and linker report 4.3 build 172, built April 23, 2010. Check the installed pair with `local/Wii/1.3/mwcceppc.exe -version` and `local/Wii/1.3/mwldeppc.exe -version`.
 
-Compiler comparisons need a function that distinguishes the candidate versions. For example, the entity property wrapper draft at REL .text+0x144B94 produced the same 216-byte length and 21 differing words against the 220-byte retail range with Wii 1.0, 1.1, 1.3, 1.5, 1.6 and 1.7. This comparison used the wrapper alone with the standard reader flags and optimization level 4. It does not identify a preferred compiler.
+Compiler comparisons need a function that distinguishes the candidate versions. For example, an earlier entity property wrapper draft at REL .text+0x144B94 produced the same 216-byte length and 21 differing words against the 220-byte retail range with Wii 1.0, 1.1, 1.3, 1.5, 1.6 and 1.7. This comparison used the wrapper alone with the standard reader flags and optimization level 4. It does not identify a preferred compiler. Using a chained null assignment for the stored entity and the returned interface produced the full 220 bytes on Wii 1.3.
 
 Run `python rebuild.py --fresh` after extraction. It splits both targets, compiles recovered units, links the DOL and module, and checks the two output hashes. Use `python rebuild.py` for source-only edits. Run `python audit.py` to update section counts after a verified build and test rejection of altered copies.
 
@@ -80,3 +80,5 @@ The beginning iterator at .text+0x140888 returns the end iterator immediately fo
 ## Parameter qualification and scheduling
 
 Two independent REL comparisons changed when the source-level pointer qualifications changed. At .text+0x1EA0FC a pointer to a const property template lets CodeWarrior load the element count among the register saves. At .text+0x2F4DA0 and .text+0x2F4E4C a pointer to a mutable name places its load after the descriptor loads. Neither reader modifies its name argument. These signatures reproduce the Wii instruction order and relocation sites. The original declarations remain unconfirmed.
+
+The scene graph serialization fallback at REL .text+0x3516F8 ends in a tail branch to .text+0x144910. CodeWarrior emits a final return instruction after that branch. The split tool gave the return its own label at .text+0x351728. No direct branch or indexed relocation targets this word. The source range extends through the return, ending at .text+0x35172C exclusive.
