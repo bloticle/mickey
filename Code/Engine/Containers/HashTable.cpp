@@ -1,14 +1,15 @@
 // Chained hash tables with 16-bit bucket counts. The recovered specializations
-// use different payload layouts. Only methods that access keys and values
-// directly assume a four-byte key followed by a four-byte value.
+// vary in payload size and ownership of keys and values. The link follows
+// the entire payload, including any storage beyond the first two words.
 typedef unsigned short Index;
 typedef unsigned Word;
 struct Node {
-#ifdef NODE_LINK_OFFSET
-    char payload[NODE_LINK_OFFSET];
-#else
     Word key;
+#if !defined(NODE_LINK_OFFSET) || NODE_LINK_OFFSET >= 8
     Word value;
+#endif
+#if defined(NODE_LINK_OFFSET) && NODE_LINK_OFFSET > 8
+    char extra[NODE_LINK_OFFSET - 8];
 #endif
     Node* next;
 };
@@ -54,6 +55,15 @@ struct Buckets {
         }
         count = size;
         Compact();
+    }
+
+    void Release() {
+        if (data) {
+            count = 0;
+            FreeBuckets(Allocator(), data);
+            data = 0;
+        }
+        capacity = 0;
     }
 
     void Compact() {
@@ -171,6 +181,23 @@ void Read(Position* out, Table* self, const Word& key) {
 }
 #endif
 
+// Replacing an entry recycles its node. Clearing the table also frees
+// the backing storage, either per node or once for the entire pool.
+#if defined(HASH_REPLACE) || defined(HASH_CLEAR) || defined(HASH_ERASE)
+inline void DestroyPayload(Node* node) {
+#if defined(DestroyValue) || defined(DestroyKey)
+    if (node) {
+#ifdef DestroyValue
+        DestroyValue(&node->value, -1);
+#endif
+#ifdef DestroyKey
+        DestroyKey(&node->key, -1);
+#endif
+    }
+#endif
+}
+#endif
+
 #ifdef HASH_REPLACE
 unsigned Replace(Table* self, Node* incoming) {
     unsigned bucket = self->hash(incoming->key) % self->buckets.count;
@@ -186,8 +213,7 @@ unsigned Replace(Table* self, Node* incoming) {
             incoming->next = node->next;
             node->next = self->available;
             self->available = node;
-            if (node)
-                DestroyKey(&node->key, -1);
+            DestroyPayload(node);
             --self->size;
             return bucket;
         }
@@ -206,12 +232,7 @@ void Clear(Table* self) {
         Node* node = self->buckets.data[Index(i)];
         while (node) {
             Node* next = node->next;
-            if (node) {
-#ifdef HASH_CLEAR
-                DestroyValue(&node->value, -1);
-#endif
-                DestroyKey(&node->key, -1);
-            }
+            DestroyPayload(node);
             if (!self->pool)
                 Free(node);
             node = next;
@@ -229,6 +250,23 @@ void Clear(Table* self) {
         self->pool = 0;
     }
     self->size = 0;
+}
+#endif
+
+#ifdef HASH_DESTROY
+void Clear(Table*);
+void ReleaseTable(Table*);
+
+Table* DestroyTable(Table* self, int mode) {
+    if (self) {
+        self->methods = dispatch;
+        Clear(self);
+        if (&self->buckets)
+            self->buckets.Release();
+        if (mode > 0)
+            ReleaseTable(self);
+    }
+    return self;
 }
 #endif
 

@@ -6,13 +6,16 @@
 #define HASH_READ
 #define HASH_REPLACE
 #define HASH_CLEAR
+#define HASH_DESTROY
+#define DestroyKey TestDestroyKey
+#define DestroyValue TestDestroyValue
 #define HASH_BEGIN
 #define HASH_SIZE
 #define HASH_ADVANCE
 #define HASH_REBUILD
 #include "../Code/Engine/Containers/HashTable.cpp"
 
-static int keys, values, released;
+static int keys, values, released, deleted;
 static unsigned hashKey(const Word& key) { return key; }
 static int equalKey(const Word& a, const Word& b) { return a == b; }
 
@@ -26,6 +29,7 @@ Node** Allocate(const Allocator&, unsigned bytes, const Tag&) {
     return static_cast<Node**>(std::malloc(bytes));
 }
 void FreeBuckets(const Allocator&, Node** data) { std::free(data); }
+void ReleaseTable(Table* table) { ++deleted; std::free(table); }
 void Free(void* data) { ++released; std::free(data); }
 // Host substitute for the independently linked temporary array insertion.
 void Insert(NodeList* nodes, unsigned index, Node* const& node) {
@@ -86,8 +90,17 @@ int main() {
     Clear(&table);
     Begin(&it, &table);
     assert(!it.current && it.bucket == table.buckets.count);
-    assert(keys == 3 && values == 2 && released == 1);
+    assert(keys == 3 && values == 3 && released == 1);
     assert(!table.size && !table.pool && !table.available);
     assert(!table.buckets.data[0] && !table.buckets.data[1]);
-    std::free(table.buckets.data);
+    assert(DestroyTable(&table, 0) == &table);
+    assert(!table.buckets.data && !table.buckets.count && !table.buckets.capacity);
+    assert(!deleted && DestroyTable(0, 1) == 0);
+    Table* heap = static_cast<Table*>(std::malloc(sizeof(Table)));
+    Init(heap, 1, 0, hashKey, equalKey);
+    Node* entry = static_cast<Node*>(std::calloc(1, sizeof(Node)));
+    entry->key = 3;
+    Replace(heap, entry);
+    DestroyTable(heap, 1);
+    assert(deleted == 1 && released == 2 && keys == 4 && values == 4);
 }

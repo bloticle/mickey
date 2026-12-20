@@ -2,14 +2,14 @@
 
 Counts cover linked source ranges in the mixed build. Eight bytes of DOL zero-initialized arena state are excluded from file totals. The REL exception index remains unrecovered. Offsets and addresses are hexadecimal. BSS occupies no file bytes.
 
-**877,912 of 14,124,120 file bytes** are attributed to linked source (6.2157%). Both binaries still depend on retail objects.
+**904,944 of 14,124,120 file bytes** are attributed to linked source (6.4071%). Both binaries still depend on retail objects.
 
 | Target | Recovered | Remaining |
 |---|---:|---:|
 | sys/main.dol | 2,908 | 7,315,588 |
-| files/MickeyF213923.213924.rel | 875,004 | 5,930,620 |
+| files/MickeyF213923.213924.rel | 902,036 | 5,903,588 |
 
-Named source files account for 428,788 REL code bytes. Another 294,584 bytes come from shared implementations whose class identities are unresolved.
+Named source files account for 455,820 REL code bytes. Another 294,584 bytes come from shared implementations whose class identities are unresolved.
 
 ## Unidentified REL classes
 
@@ -25,7 +25,7 @@ Named source files account for 428,788 REL code bytes. Another 294,584 bytes com
 
 | Source | Code bytes |
 |---|---:|
-| [HashTable.cpp](Code/Engine/Containers/HashTable.cpp) | 113,708 |
+| [HashTable.cpp](Code/Engine/Containers/HashTable.cpp) | 140,740 |
 | [Array.cpp](Code/Engine/Containers/Array.cpp) | 80,072 |
 | [ScriptRegistry.cpp](Code/Engine/Scripting/ScriptRegistry.cpp) | 40,500 |
 | [ComponentIdentity.cpp](Code/Engine/Components/ComponentIdentity.cpp) | 29,552 |
@@ -83,7 +83,7 @@ Named source files account for 428,788 REL code bytes. Another 294,584 bytes com
 | Region | File offset | Address | Bytes | Recovered |
 |---|---:|---:|---:|---:|
 | header + table | 00000000 |  | 324 | 0 |
-| section 1 (code) | 00000144 |  | 4899484 | 725000 |
+| section 1 (code) | 00000144 |  | 4899484 | 752032 |
 | section 2 | 004AC3E0 |  | 170712 | 149992 |
 | section 3 | 004D5EB8 |  | 276 | 4 |
 | section 4 | 004D5FCC |  | 12 | 8 |
