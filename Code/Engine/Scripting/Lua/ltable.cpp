@@ -148,4 +148,48 @@ TValue* luaH_setstr(void* L, Table* t, TString* key) {
     }
 }
 #endif
+
+#define MAX_INT (0x7fffffff - 2)
+const TValue* luaH_getnum(Table*, int);
+int unbound_search(Table*, unsigned int);
+
+#ifdef RANGE_LtableGetN
+#pragma dont_inline on
+int unbound_search(Table* t, unsigned int j) {
+    unsigned int i = j;
+    j++;
+    while (!ttisnil(luaH_getnum(t, j))) {
+        i = j;
+        j *= 2;
+        if (j > (unsigned int)MAX_INT) {
+            i = 1;
+            while (!ttisnil(luaH_getnum(t, i))) i++;
+            return i - 1;
+        }
+    }
+    while (j - i > 1) {
+        unsigned int m = (i + j) / 2;
+        if (ttisnil(luaH_getnum(t, m))) j = m;
+        else i = m;
+    }
+    return i;
+}
+
+int luaH_getn(Table* t) {
+    unsigned int j = t->sizearray;
+    if (j > 0 && ttisnil(&t->array[j - 1])) {
+        unsigned int i = 0;
+        while (j - i > 1) {
+            unsigned int m = (i + j) / 2;
+            if (ttisnil(&t->array[m - 1])) j = m;
+            else i = m;
+        }
+        return i;
+    } else if (t->node == dummynode) {
+        return j;
+    } else {
+        return unbound_search(t, j);
+    }
+}
+#endif
 }

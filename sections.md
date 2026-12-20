@@ -2,14 +2,14 @@
 
 Counts cover linked source ranges in the mixed build. Eight bytes of DOL zero-initialized arena state are excluded from file totals. The REL exception index remains unrecovered. Offsets and addresses are hexadecimal. BSS occupies no file bytes.
 
-**1,392,008 of 14,124,120 file bytes** are attributed to linked source (9.8555%). Both binaries still depend on retail objects.
+**1,393,016 of 14,124,120 file bytes** are attributed to linked source (9.8627%). Both binaries still depend on retail objects.
 
 | Target | Recovered | Remaining |
 |---|---:|---:|
 | sys/main.dol | 3,848 | 7,314,648 |
-| files/MickeyF213923.213924.rel | 1,388,160 | 5,417,464 |
+| files/MickeyF213923.213924.rel | 1,389,168 | 5,416,456 |
 
-Named source files account for 757,584 REL code bytes. Another 290,384 bytes come from shared implementations whose class identities are unresolved.
+Named source files account for 758,592 REL code bytes. Another 290,384 bytes come from shared implementations whose class identities are unresolved.
 
 ## Unidentified REL classes
 
@@ -87,6 +87,7 @@ Named source files account for 757,584 REL code bytes. Another 290,384 bytes com
 | [ltablib.cpp](Code/Engine/Scripting/Lua/ltablib.cpp) | 2,240 |
 | [EnvironmentScripts.cpp](Code/Engine/Scripting/EnvironmentScripts.cpp) | 2,236 |
 | [AnimationPose.cpp](Code/Engine/Animation/AnimationPose.cpp) | 2,104 |
+| [ldo.cpp](Code/Engine/Scripting/Lua/ldo.cpp) | 2,044 |
 | [PropertyValue.cpp](Code/Engine/Components/PropertyValue.cpp) | 1,968 |
 | [lmathlib.cpp](Code/Engine/Scripting/Lua/lmathlib.cpp) | 1,944 |
 | [lstrlib.cpp](Code/Engine/Scripting/Lua/lstrlib.cpp) | 1,800 |
@@ -97,8 +98,8 @@ Named source files account for 757,584 REL code bytes. Another 290,384 bytes com
 | [PropertyStorage.cpp](Code/Engine/Components/PropertyStorage.cpp) | 1,692 |
 | [BehaviorLookup.cpp](Code/Game/AI/BehaviorLookup.cpp) | 1,628 |
 | [Name.cpp](Code/Engine/Name.cpp) | 1,440 |
-| [ldo.cpp](Code/Engine/Scripting/Lua/ldo.cpp) | 1,432 |
 | [ComponentUpdate.cpp](Code/Engine/Components/ComponentUpdate.cpp) | 1,220 |
+| [ltable.cpp](Code/Engine/Scripting/Lua/ltable.cpp) | 1,196 |
 | [EntityCollision.cpp](Code/Engine/Entities/EntityCollision.cpp) | 1,164 |
 | [JPSEntityTemplate.cpp](Code/Engine/Components/JPSEntityTemplate.cpp) | 1,140 |
 | [PropertyAccess.cpp](Code/Engine/Components/PropertyAccess.cpp) | 1,096 |
@@ -106,7 +107,6 @@ Named source files account for 757,584 REL code bytes. Another 290,384 bytes com
 | [EntityTransform.cpp](Code/Engine/Entities/EntityTransform.cpp) | 900 |
 | [lstring.cpp](Code/Engine/Scripting/Lua/lstring.cpp) | 852 |
 | [HealthComponent.cpp](Code/Engine/Components/HealthComponent.cpp) | 824 |
-| [ltable.cpp](Code/Engine/Scripting/Lua/ltable.cpp) | 800 |
 | [Archive.cpp](Code/Engine/Archive.cpp) | 784 |
 | [lgc.cpp](Code/Engine/Scripting/Lua/lgc.cpp) | 652 |
 | [ComponentHeader.cpp](Code/Engine/Components/ComponentHeader.cpp) | 644 |
@@ -160,7 +160,7 @@ Named source files account for 757,584 REL code bytes. Another 290,384 bytes com
 | Region | File offset | Address | Bytes | Recovered |
 |---|---:|---:|---:|---:|
 | header + table | 00000000 |  | 324 | 0 |
-| section 1 (code) | 00000144 |  | 4899484 | 1049436 |
+| section 1 (code) | 00000144 |  | 4899484 | 1050444 |
 | section 2 | 004AC3E0 |  | 170712 | 150040 |
 | section 3 | 004D5EB8 |  | 276 | 4 |
 | section 4 | 004D5FCC |  | 12 | 8 |

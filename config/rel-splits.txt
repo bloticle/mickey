@@ -5550,6 +5550,9 @@ Code/Engine/Scripting/Lua/LtableSet.cpp:
 Code/Engine/Scripting/Lua/LtableSetStr.cpp:
     .text start:0x00411C9C end:0x00411D18
 
+Code/Engine/Scripting/Lua/LtableGetN.cpp:
+    .text start:0x00411D18 end:0x00411EA4
+
 Code/Engine/Scripting/Lua/LtabSort.cpp:
     .text start:0x00412570 end:0x004129B0
 
@@ -5588,6 +5591,15 @@ Code/Engine/Scripting/Lua/LdoGrow.cpp:
 
 Code/Engine/Scripting/Lua/LdoResume.cpp:
     .text start:0x0040054C end:0x004006BC
+
+Code/Engine/Scripting/Lua/LdoPcall.cpp:
+    .text start:0x004006BC end:0x0040076C
+
+Code/Engine/Scripting/Lua/LdoParser.cpp:
+    .text start:0x0040076C end:0x004008A4
+
+Code/Engine/Scripting/Lua/LdoProtParser.cpp:
+    .text start:0x004008A4 end:0x00400920
 
 Code/Engine/Scripting/Lua/LgcCore.cpp:
     .text start:0x00402C2C end:0x00402EB8

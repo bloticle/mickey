@@ -212,4 +212,112 @@ int lua_yield(lua_State* L, int nresults) {
     return -1;
 }
 #endif
+
+#define LUA_TFUNCTION 6
+#define restorestack(L, n) ((TValue*)((char*)(L)->stack + (n)))
+#define savestack(L, p) ((char*)(p) - (char*)(L)->stack)
+#define restoreci(L, n) ((CallInfo*)((char*)(L)->base_ci + (n)))
+#define saveci(L, p) ((char*)(p) - (char*)(L)->base_ci)
+#define setclvalue(L, obj, x) { TValue* i_o = (obj); i_o->value.gc = (GCObject*)(x); i_o->tt = LUA_TFUNCTION; }
+#define incr_top(L) { if ((char*)(L)->stack_last - (char*)(L)->top <= (int)sizeof(TValue)) luaD_growstack(L, 1); (L)->top++; }
+
+struct Proto {
+    char pad00[0x48];
+    lu_byte nups;
+};
+struct Closure {
+    CommonHeader;
+    lu_byte isC;
+    lu_byte nupvalues;
+    char pad08[0x10 - 0x08];
+    Proto* p;
+    void* upvals[1];
+};
+struct SParser {
+    void* z;
+    struct {
+        char* buffer;
+        size_t n;
+        size_t buffsize;
+    } buff;
+    const char* name;
+};
+
+void luaD_growstack(lua_State*, int);
+int luaZ_lookahead(void*);
+void luaC_step(lua_State*);
+Proto* luaU_undump(lua_State*, void*, void*, const char*);
+Proto* luaY_parser(lua_State*, void*, void*, const char*);
+Closure* luaF_newLclosure(lua_State*, int, void*);
+void* luaF_newupval(lua_State*);
+void luaM_free_buff(lua_State*, void*, size_t);
+int luaD_pcall(lua_State*, void (*)(lua_State*, void*), void*, ptrdiff_t, ptrdiff_t);
+void f_parser(lua_State*, void*);
+
+#ifdef RANGE_LdoPcall
+#pragma dont_inline on
+int luaD_pcall(lua_State* L, void (*func)(lua_State*, void*), void* u,
+               ptrdiff_t old_top, ptrdiff_t ef) {
+    int status;
+    unsigned short oldnCcalls = L->nCcalls;
+    ptrdiff_t old_ci = saveci(L, L->ci);
+    lu_byte old_allowhooks = L->allowhook;
+    ptrdiff_t old_errfunc = L->errfunc;
+    L->errfunc = ef;
+    status = luaD_rawrunprotected(L, func, u);
+    if (status != 0) {
+        StkId oldtop = restorestack(L, old_top);
+        luaF_close(L, oldtop);
+        luaD_seterrorobj(L, status, oldtop);
+        L->nCcalls = oldnCcalls;
+        L->ci = restoreci(L, old_ci);
+        L->base = L->ci->base;
+        L->savedpc = L->ci->savedpc;
+        L->allowhook = old_allowhooks;
+        restore_stack_limit(L);
+    }
+    L->errfunc = old_errfunc;
+    return status;
+}
+#endif
+
+#ifdef RANGE_LdoParser
+#pragma dont_inline on
+void f_parser(lua_State* L, void* ud) {
+    int i;
+    Proto* tf;
+    Closure* cl;
+    SParser* p = (SParser*)ud;
+    int c = luaZ_lookahead(p->z);
+    if ((*(unsigned int*)((char*)G(L) + 0x44)) >= (*(unsigned int*)((char*)G(L) + 0x40)))
+        luaC_step(L);
+    void (*compilehook)(void*, const char*) = *(void (**)(void*, const char*))((char*)G(L) + 0x114);
+    if (compilehook)
+        compilehook(L, p->name);
+    Proto* (*parser)(lua_State*, void*, void*, const char*) =
+        (c == ldoStrings[0xAA]) ? luaU_undump : luaY_parser;
+    tf = parser(L, p->z, &p->buff, p->name);
+    cl = luaF_newLclosure(L, tf->nups, L->l_gt.value.gc);
+    cl->p = tf;
+    for (i = 0; i < tf->nups; i++)
+        cl->upvals[i] = luaF_newupval(L);
+    setclvalue(L, L->top, cl);
+    incr_top(L);
+}
+#endif
+
+#ifdef RANGE_LdoProtParser
+#pragma dont_inline on
+int luaD_protectedparser(lua_State* L, void* z, const char* name) {
+    SParser p;
+    int status;
+    p.z = z;
+    p.name = name;
+    p.buff.buffer = 0;
+    p.buff.buffsize = 0;
+    status = luaD_pcall(L, f_parser, &p, savestack(L, L->top), L->errfunc);
+    luaM_free_buff(L, &p.buff, 0);
+    return status;
+}
+#endif
 }

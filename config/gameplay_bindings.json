@@ -7840,5 +7840,35 @@
     "luaG_runerror": "fn_1_3FF1A8",
     "lua_resume": "fn_1_40054C",
     "lua_yield": "fn_1_400648"
+  },
+  "LtableGetN": {
+    "luaO_nilobject_or_dummy": "lbl_1_rodata_28DB0",
+    "luaH_getnum": "fn_1_411960",
+    "unbound_search": "fn_1_411D18",
+    "luaH_getn": "fn_1_411E08"
+  },
+  "LdoPcall": {
+    "luaD_rawrunprotected": "fn_1_3FF468",
+    "luaF_close": "fn_1_401454",
+    "luaD_seterrorobj": "fn_1_3FF258",
+    "restore_stack_limit": "fn_1_3FF314",
+    "luaD_pcall": "fn_1_4006BC"
+  },
+  "LdoParser": {
+    "ldoStrings": "lbl_1_rodata_27890",
+    "luaD_growstack": "fn_1_3FF730",
+    "luaZ_lookahead": "fn_1_416164",
+    "luaC_step": "fn_1_402C2C",
+    "luaU_undump": "fn_1_4139F0",
+    "luaY_parser": "fn_1_40A214",
+    "luaF_newLclosure": "fn_1_4011E8",
+    "luaF_newupval": "fn_1_401290",
+    "f_parser": "fn_1_40076C"
+  },
+  "LdoProtParser": {
+    "luaD_pcall": "fn_1_4006BC",
+    "f_parser": "fn_1_40076C",
+    "luaM_free_buff": "fn_1_4162E4",
+    "luaD_protectedparser": "fn_1_4008A4"
   }
 }
