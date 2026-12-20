@@ -8,7 +8,10 @@ struct EntityView;
 
 // Offsets from the primary dispatch pointer. These ranges describe the
 // observed Wii slots, not an inferred hierarchy of original base classes.
-struct ComponentBase : Unresolved<0x08, 0x100> {};
+struct ReferenceCounted : Unresolved<0x08, 0x0C> {
+    virtual void DeleteThis() = 0;
+};
+struct ComponentBase : Unresolved<0x10, 0x100, ReferenceCounted> {};
 struct NamedComponent : Unresolved<0x100, 0x1EC, ComponentBase> {
     virtual void CopyName(Name*) = 0;
 };
@@ -28,7 +31,27 @@ typedef unsigned char PropertyByte;
 typedef unsigned short PropertyUShort;
 // The aggregate labels are provisional. The Wii readers establish the
 // number of elements and the dispatch order, independently of EM2.
-struct PropertyInterface : Unresolved<0x1F0, 0x270, NamedComponent> {
+struct PropertyInfo : Unresolved<0x1F0, 0x22C, NamedComponent> {
+    virtual int GetDisplayName(const Name*, Name*) = 0;
+    virtual int SetDisplayName(const Name*, const Name*) = 0;
+    virtual int GetPrimitiveType(const Name*, Name*) = 0;
+    virtual int SetPrimitiveType(const Name*, const Name*) = 0;
+    virtual int GetSemanticType(const Name*, Name*) = 0;
+    virtual int SetSemanticType(const Name*, const Name*) = 0;
+    virtual int GetDescription(const Name*, Name*) = 0;
+    virtual int SetDescription(const Name*, const Name*) = 0;
+    virtual int GetCategory(const Name*, Name*) = 0;
+    virtual int IsPropertyReadOnly(const Name*, PropertyByte*) = 0;
+    virtual int IsPropertyUnique(const Name*, PropertyByte*) = 0;
+    virtual int IsPropertySerializable(const Name*, PropertyByte*) = 0;
+    virtual int IsPropertyInheritable(const Name*, PropertyByte*) = 0;
+    virtual int IsExternalAssetPath(const Name*, unsigned, PropertyByte*) = 0;
+    virtual int GetElementCount(const Name*, unsigned*) = 0;
+    virtual int SetElementCount(const Name*, unsigned, PropertyByte*) = 0;
+    virtual int IsCollection(const Name*, PropertyByte*) = 0;
+};
+
+struct PropertyInterface : PropertyInfo {
     virtual int ReadFloat(const Name*, float*, unsigned) = 0;
     virtual int ReadBool(const Name*, PropertyByte*, unsigned) = 0;
     virtual int ReadInt(const Name*, int*, unsigned) = 0;
@@ -72,10 +95,14 @@ struct ComponentProperties : TypedComponent {
     virtual unsigned GetPropertyDescCount() const = 0;
     virtual PropertyDescriptor* GetPropertyDescription(unsigned) const = 0;
 
-    char unknown04[0x10];
+    unsigned references;
+    char unknown08[12];
     PropertyValue** values;
     unsigned short count;
-    char unknown1A[0xE];
+    unsigned short capacity;
+    JPSGeneralEntity* owner;
+    char unknown20[4];
+    Name category;
     JPSComponentTemplate* defaults;
 
     PropertyDescriptor* FindDescriptor(const Name* name) {

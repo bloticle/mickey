@@ -2,19 +2,138 @@
 
 #if defined(DRAFT_EntityReader) || defined(ENTITY_WRITER)
 #include "Entities/EntityLookup.h"
-// Only the eight-byte displacement to the entity interface is established.
-struct EntityBase {
-    virtual void Destroy() = 0;
-    unsigned references;
-};
-struct JPSGeneralEntity : EntityBase, EntityView {};
+#include "Entities/GeneralEntityView.h"
 #endif
 
 // Each retail specialization has its own default reader and array accessor.
 // The name scalar is separated from the array reader by RetainName in the REL.
+#ifndef RANGE_PropertyInfo
 typedef PROPERTY_TYPE ValueType;
+#endif
 
-#ifdef WRITE_PROPERTY
+#ifdef RANGE_PropertyInfo
+extern "C" {
+int ReadRawData(ComponentProperties*, const Name*, void**, unsigned*, unsigned) {
+    return 0;
+}
+
+int IsCollection(ComponentProperties* self, const Name* name, unsigned char* out) {
+    PropertyDescriptor* descriptor = self->FindDescriptor(name);
+    if (descriptor) {
+        *out = descriptor->IsArray();
+        return 1;
+    }
+    return 0;
+}
+
+int IsExternalAssetPath(ComponentProperties* self, const Name* name, unsigned, unsigned char* out) {
+    PropertyDescriptor* descriptor = self->FindDescriptor(name);
+    if (!descriptor)
+        return 0;
+    *out = descriptor->externalAsset;
+    return 1;
+}
+
+int IsPropertyReadOnly(ComponentProperties* self, const Name* name, unsigned char* out) {
+    if (!self->FindDescriptor(name))
+        return 0;
+    *out = 0;
+    return 1;
+}
+
+int GetCategory(ComponentProperties* self, const Name* name, Name* out) {
+    PropertyDescriptor* descriptor = self->FindDescriptor(name);
+    if (!descriptor)
+        return 0;
+    CopyInternedName(out, self->category);
+    return 1;
+}
+
+int SetDescription(ComponentProperties*, const Name*, const Name*) {
+    return 0;
+}
+
+int GetDescription(ComponentProperties* self, const Name* name, Name* out) {
+    PropertyDescriptor* descriptor = self->FindDescriptor(name);
+    if (!descriptor)
+        return 0;
+    CopyInternedName(out, descriptor->fields[3]);
+    return 1;
+}
+
+int SetSemanticType(ComponentProperties*, const Name*, const Name*) {
+    return 0;
+}
+
+int GetSemanticType(ComponentProperties* self, const Name* name, Name* out) {
+    PropertyDescriptor* descriptor = self->FindDescriptor(name);
+    if (!descriptor)
+        return 0;
+    CopyInternedName(out, descriptor->fields[2]);
+    return 1;
+}
+
+int SetPrimitiveType(ComponentProperties*, const Name*, const Name*) {
+    return 0;
+}
+
+int GetPrimitiveType(ComponentProperties* self, const Name* name, Name* out) {
+    PropertyDescriptor* descriptor = self->FindDescriptor(name);
+    if (!descriptor)
+        return 0;
+    CopyInternedName(out, *descriptor->PrimitiveType());
+    return 1;
+}
+
+int SetDisplayName(ComponentProperties*, const Name*, const Name*) {
+    return 0;
+}
+
+int GetDisplayName(ComponentProperties* self, const Name* name, Name* out) {
+    PropertyDescriptor* descriptor = self->FindDescriptor(name);
+    if (!descriptor)
+        return 0;
+    CopyInternedName(out, descriptor->fields[1]);
+    return 1;
+}
+
+int RemoveProperty(ComponentProperties*, const Name*) { return 0; }
+int IsAddPropertySupported(ComponentProperties*) { return 1; }
+void BuildVisibleSet(ComponentProperties*) {}
+void Update(ComponentProperties*) {}
+int SetName(ComponentProperties*, const Name*) { return 0; }
+
+void GetName(Name* out, ComponentProperties* self) {
+    RetainName(&self->category);
+    *out = self->category;
+}
+
+int SetTemplateID(ComponentProperties*, const unsigned*) { return 1; }
+void* memset(void*, int, unsigned long);
+unsigned GetTemplateID(ComponentProperties*) {
+    unsigned id;
+    memset(&id, 0, sizeof(id));
+    return id;
+}
+
+int OSDisableInterrupts();
+int OSRestoreInterrupts(int);
+void RemoveReference(ComponentProperties* self) {
+    bool enabled = OSDisableInterrupts() != 0;
+    unsigned remaining = --self->references;
+    OSRestoreInterrupts(enabled);
+    if (remaining == 0)
+        self->DeleteThis();
+}
+
+void AddReference(ComponentProperties* self) {
+    bool enabled = OSDisableInterrupts() != 0;
+    ++self->references;
+    OSRestoreInterrupts(enabled);
+}
+}
+
+#elif defined(WRITE_PROPERTY)
 extern "C" {
 __declspec(noinline) int WriteByName(ComponentProperties*, const Name*, const ValueType*, unsigned);
 __declspec(noinline) void WriteArray(ComponentProperties*, PropertyValue*, const ValueType*, unsigned);

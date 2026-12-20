@@ -2694,6 +2694,15 @@ Code/Engine/Components/WriteEntityProperty.cpp:
 Code/Engine/Components/InheritValue.cpp:
     .text start:0x00144344 end:0x001443D8
 
+Code/Engine/Components/PropertyInfo.cpp:
+    .text start:0x00132120 end:0x00132888
+
+Code/Engine/Components/ApplyDefaults.cpp:
+    .text start:0x00144614 end:0x00144854
+
+Code/Engine/Components/PropertyCounts.cpp:
+    .text start:0x00144880 end:0x00144B94
+
 Code/Engine/Components/PropertyValue.cpp:
     .text start:0x00145AFC end:0x00145CC4
 

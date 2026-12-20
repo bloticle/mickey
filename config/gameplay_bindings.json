@@ -1075,8 +1075,7 @@
     "$engine": "FindValue GetWritableValue InheritValue InsertValue"
   },
   "JPSComponentTemplate": {
-    "$engine": "DefaultBool RetainName ReleaseName emptyName UpdateEntityPointer FindEntity FindProperty",
-    "GetLength": "fn_1_1EA934",
+    "$engine": "DefaultBool RetainName ReleaseName emptyName UpdateEntityPointer FindEntity FindProperty GetLength",
     "GetItem": "fn_1_1EA998",
     "initialized": "lbl_1_bss_1CF70",
     "emptyValue": "lbl_1_bss_1CF74",
@@ -1143,5 +1142,50 @@
     "ReadSequenceName": "fn_1_2F4DA0",
     "ReadSequenceID": "fn_1_2F4E4C",
     "IsPropertySerializable": "fn_1_2F4ED8"
+  },
+  "PropertyInfo": {
+    "$engine": "RetainName ReleaseName",
+    "ReadRawData": "fn_1_132120",
+    "IsCollection": "fn_1_132128",
+    "IsExternalAssetPath": "fn_1_1321D8",
+    "IsPropertyReadOnly": "fn_1_13227C",
+    "GetCategory": "fn_1_132320",
+    "SetDescription": "fn_1_1323E8",
+    "GetDescription": "fn_1_1323F0",
+    "SetSemanticType": "fn_1_1324B8",
+    "GetSemanticType": "fn_1_1324C0",
+    "SetPrimitiveType": "fn_1_132588",
+    "GetPrimitiveType": "fn_1_132590",
+    "SetDisplayName": "fn_1_132668",
+    "GetDisplayName": "fn_1_132670",
+    "RemoveProperty": "fn_1_132738",
+    "IsAddPropertySupported": "fn_1_132740",
+    "BuildVisibleSet": "fn_1_132748",
+    "Update": "fn_1_13274C",
+    "SetName": "fn_1_132750",
+    "GetName": "fn_1_132758",
+    "SetTemplateID": "fn_1_13279C",
+    "GetTemplateID": "fn_1_1327A4",
+    "RemoveReference": "fn_1_1327D4",
+    "AddReference": "fn_1_132840"
+  },
+  "PropertyCounts": {
+    "$engine": "FindValue InheritValue InsertValue GetLength ApplyDefaults",
+    "IsPropertyUnique": "fn_1_144908",
+    "IsPropertySerializable": "fn_1_144910",
+    "IsPropertyInheritable": "fn_1_144918",
+    "GetElementCount": "fn_1_144920",
+    "SetElementCount": "fn_1_144A48",
+    "ResizeStorage": "fn_1_14BF50",
+    "FreeStorage": "fn_1_11FB48",
+    "InitializeProperties": "fn_1_144880"
+  },
+  "ApplyDefaults": {
+    "$engine": "ApplyDefaults InsertValue TransferEntry FindProperty",
+    "TransferEntity": "fn_1_1E9FB0",
+    "InheritEntity": "fn_1_144614",
+    "ApplyAccessor": "fn_1_1446B8",
+    "CanResetProperty": "fn_1_144784",
+    "entityType": "lbl_807188AC"
   }
 }

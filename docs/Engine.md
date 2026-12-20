@@ -24,6 +24,7 @@ python -m tools.engine_index --query "SELECT method,signature FROM wiiu_method W
 | relocation | REL .text and .data relocations, including the byte offset of the relocated field. DOL targets use virtual addresses. |
 | component, dispatch | [Component evidence](ComponentLookup.md) and function pointers from the associated tables through offset 0x30C. These are observed byte offsets from the primary table address. Secondary headers occupy space within this range. |
 | metadata, component_methods | The three metadata methods for each dispatch table, with source paths. Storage offsets are relative to .bss. A count with a base method is the increment added to the base count. |
+| property_method, reader, writer | Base methods for property queries, typed reads and typed writes. The component_methods view only attaches these names when the target also matches the indexed slot. |
 | prototype_file, wiiu_method | Local prototype filename occurrences and a subset of directly encoded Wii U member symbols. The filenames seen so far are basenames. Directory placement, inheritance, slot order and identical implementations require independent EM1 evidence. |
 
 ## Health and property lookup
@@ -41,6 +42,24 @@ In the USA REL the constructor at 0x322140 writes the table at .data+0x1DD90 to 
 [Health](../Code/Engine/Components/HealthComponent.cpp) reads the name from descriptor 4. [ComponentProperties](../Code/Engine/Components/ComponentProperties.cpp) compares interned name pointers, checks for an instance value and then consults [inherited defaults](../Code/Engine/Components/JPSComponentTemplate.cpp). A missing scalar may fall back to the descriptor default at index zero. An empty array has no such element.
 
 The index checks the table base reference, header gaps, function relocations and shared Boolean reader for every paired component. [Dispatch.h](../Code/Engine/Components/Dispatch.h) preserves unresolved slot positions for CodeWarrior. Those placeholders have no recovered signatures and the intermediate C++ bases only describe layout.
+
+## Property descriptions and collections
+
+The [property interface](../Code/Engine/Components/ComponentProperties.h) has 17 observed slots from 0x22C to 0x26C. The Gamebryo NiEntityPropertyInterface declarations suggest the operation names. The offsets and behaviors below come from the Wii dispatch tables and code. These names remain provisional where only a constant return or an unused parameter is visible.
+
+- The display name, semantic type and description come from the descriptor. The primitive type comes from its virtual method at 0x1C. The category comes from the component's name at 0x24 after a successful descriptor lookup. The external asset query reads one byte at 0x14 of the descriptor.
+- The base uniqueness, serialization and inheritance methods return success without writing the output byte. Callers cannot infer a true output flag from the return code.
+- [GetElementCount](../Code/Engine/Components/PropertyValue.cpp) reports one for a scalar. For an array it checks the instance, then the inherited template, then returns zero elements. A missing descriptor fails the query.
+- SetElementCount reports success for an existing scalar but writes zero to its result byte. For an array it obtains a writable instance, resizes it and writes one. It uses the same instance creation code as a typed write.
+
+The index records 1,496 property query slots across 88 tables. There are 17 deviations from the shared methods. AnimationComponentGB accounts for two of them. The remaining entries use five read-only implementations and two serialization implementations, some shared across components.
+
+```sql
+SELECT p.method, d.component, printf('0x%X', d.target) AS implementation, s.source
+FROM dispatch d JOIN property_method p USING (offset)
+JOIN symbol s ON s.address=d.target AND s.kind='function'
+WHERE p.address <> d.target ORDER BY p.offset, d.target
+```
 
 ## Typed property readers
 
@@ -76,6 +95,12 @@ SELECT method, printf('0x%X', offset) AS slot, printf('0x%X', target) AS entry,
 FROM component_methods WHERE method LIKE 'Write%'
 GROUP BY method, offset, target ORDER BY offset
 ```
+
+## Component initialization and lifetime
+
+[ApplyDefaults](../Code/Engine/Components/PropertyValue.cpp) walks each descriptor. For an accessor it looks up the inherited entry and assigns into the value supplied by the descriptor. Entity pointers take a separate assignment path that receives the owner interface at offset 8. Entity properties without accessors get their own inserted instance when a template entry exists. InitializeProperties then trims excess array capacity, freeing storage for an empty array.
+
+The [component reference operations](../Code/Engine/Components/ComponentProperties.cpp) disable interrupts around the reference count change. When a release reaches zero, the code restores the interrupt state before dispatching deletion through slot 0x0C.
 
 ## Entity templates and inherited properties
 

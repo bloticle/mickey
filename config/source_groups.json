@@ -134,6 +134,11 @@
     "PropertyLifetime"
   ],
   "Code/Engine/Components/PropertyValue.cpp": [
-    "InheritValue"
+    "InheritValue",
+    "PropertyCounts",
+    "ApplyDefaults"
+  ],
+  "Code/Engine/Components/ComponentProperties.cpp": [
+    "PropertyInfo"
   ]
 }
