@@ -16,6 +16,12 @@ Run `python rebuild.py --fresh` after extraction. It splits both targets, compil
 
 The runtime supplies exception registration and shutdown, memory filling and memset. Other recovered ranges include arena accessors, matrix operations and record accessors. The linker warns about legacy startup sources. Retail uses __ArenaLo equal to _db_stack_addr. The default linker script rounds this up by eight bytes. The verified link uses the retail relationship.
 
+[PropertyInterface.cpp](../Code/Engine/Components/PropertyInterface.cpp) implements the secondary interface initialized by the REL component base. The constructor at 0x804288B8 installs the DOL table at 0x806CF4F0, clears the ID, assigns the next ID and initializes the name. The destructor at 0x80425A20 releases the name and conditionally frees the object. The ID allocator writes the next value to the caller before updating the counter at 0x806CFCC0.
+
+The Wii table contains 51 function addresses. Gamebryo's NiEntityPropertyInterface suggests the method names, with one extra slot before the property addition methods on Wii. The typed methods at offsets 0x9C through 0x118 line up with the corresponding REL forwarding functions. The default methods return zero without changing the caller's output. Signatures for unresolved hooks and the final zero word's purpose remain provisional.
+
+Run `python -m tools.dol_interface` after building to resolve the CodeWarrior object relocations in memory and compare every byte of the four code ranges and the writable table against the verified DOL. The check uses [linker bindings](../config/interface_bindings.json) at compile time and independently reads target addresses from the DOL symbol map at comparison time. It never changes the objects used by the linker.
+
 ### REL
 
 The module includes recovered global destructor handling, exception registration, dispatch loops and record accessors. Section slots 5 and 6 are absent from the serialized payload but affect later indices. The linker script separates extab and extabindex. The Wii linker supplies an exception index terminator. The two retail references to section 6 offset 0x1C2C imply another 0x1C20 bytes preceding that terminator. config/rel_layout.c reserves this space as an explicit temporary assumption. No exception records from that reservation count as recovered. Replace the reservation with real compiler exception metadata as units are reconstructed.

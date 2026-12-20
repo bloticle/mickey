@@ -1,11 +1,11 @@
 #pragma once
+#include "Components/PropertyInterface.h"
 #include "Components/ComponentProperties.h"
 
 struct ComponentHeader {
     const char* dispatch;
     unsigned references;
-    const char* secondary;
-    char unknown0C[8];
+    InterfaceStorage secondary;
     PropertyValue** values;
     unsigned short count, capacity;
     JPSGeneralEntity* owner;

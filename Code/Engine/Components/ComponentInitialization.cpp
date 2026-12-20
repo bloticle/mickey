@@ -23,7 +23,7 @@ extern const char componentDispatch[];
 extern const float zero, one, negativeOne;
 inline void Install(ComponentHeader* self) {
     self->dispatch = componentDispatch;
-    self->secondary = componentDispatch + 0x10;
+    self->secondary.dispatch = componentDispatch + 0x10;
 }
 
 inline void InstallListener(ListenerHeader* self) {

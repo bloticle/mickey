@@ -86,6 +86,7 @@ CREATE VIEW missing AS
 
 
 def ownership():
+    from rebuild import interface_units, interface_source
     spans = defaultdict(list)
     for area in ('.text', '.rodata', '.data'):
         for name, intervals in ranges(area):
@@ -94,6 +95,8 @@ def ownership():
     for line in Path('config/splits.txt').read_text().splitlines():
         if line.endswith(':'):
             name = line[:-1]
+            if Path(name).stem in interface_units:
+                name = interface_source
             if name.startswith('math_'):
                 name = 'math_group.cpp'
             path = name if name.startswith('Code/') else 'src/' + name
