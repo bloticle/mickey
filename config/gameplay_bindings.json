@@ -772,7 +772,7 @@
     "CallMovie": "fn_1_20B7F4",
     "CallBool": "fn_1_20B6F0",
     "CallInt": "fn_1_20B4C8",
-    "Compare": "fn_80019224",
+    "Compare": "strcmp",
     "SetScriptedReticleLocation": "fn_1_7AF8",
     "MoveScriptedReticleLocation": "fn_1_7A18",
     "SetReticleScriptDriven": "fn_1_7BD8",
@@ -7074,7 +7074,7 @@
   "LauxCore": {
     "lauxStrings": "lbl_1_rodata_26DB0",
     "zeroVal": "lbl_1_rodata_26DA8",
-    "strcmp": "fn_80019224",
+    "strcmp": "strcmp",
     "lua_getstack": "fn_1_3FDD0C",
     "lua_getinfo": "fn_1_3FE2D8",
     "lua_type": "fn_1_3F5FB8",
@@ -7315,11 +7315,11 @@
     "tanh": "fn_80023BC0",
     "atan2": "fn_800249D8",
     "ceil": "fn_80023DF0",
-    "floor": "fn_80024354",
+    "floor": "floor",
     "fmod": "fn_800249E4",
     "modf": "fn_80024698",
     "sqrt": "fn_800071F0",
-    "pow": "fn_800249F0",
+    "pow": "pow",
     "log": "fn_800249E8",
     "log10": "fn_800249EC",
     "exp": "fn_800249E0",
@@ -7556,7 +7556,7 @@
     "luaL_loadbuffer": "fn_1_3F8FDC",
     "fputs": "fn_800109E8",
     "fgets": "fn_80010660",
-    "strcmp": "fn_80019224",
+    "strcmp": "strcmp",
     "strlen": "strlen",
     "getthread": "fn_1_3FCD44",
     "db_debug": "fn_1_3FD834",
@@ -8380,7 +8380,7 @@
     "luaD_call": "fn_1_400324"
   },
   "LstrPatA": {
-    "_current_locale": "lbl_8069F790",
+    "_current_locale": "_current_locale",
     "lstrStrings": "lbl_1_rodata_28B10",
     "posrelat": "fn_1_40CF10",
     "check_capture": "fn_1_40D604",
@@ -8433,7 +8433,7 @@
     "strpbrk": "fn_80019998"
   },
   "LstrPatB": {
-    "_current_locale": "lbl_8069F790",
+    "_current_locale": "_current_locale",
     "lstrStrings": "lbl_1_rodata_28B10",
     "posrelat": "fn_1_40CF10",
     "check_capture": "fn_1_40D604",
@@ -8486,7 +8486,7 @@
     "strpbrk": "fn_80019998"
   },
   "LstrAddS": {
-    "_current_locale": "lbl_8069F790",
+    "_current_locale": "_current_locale",
     "lstrStrings": "lbl_1_rodata_28B10",
     "posrelat": "fn_1_40CF10",
     "check_capture": "fn_1_40D604",
@@ -8539,7 +8539,7 @@
     "strpbrk": "fn_80019998"
   },
   "LstrAddValue": {
-    "_current_locale": "lbl_8069F790",
+    "_current_locale": "_current_locale",
     "lstrStrings": "lbl_1_rodata_28B10",
     "posrelat": "fn_1_40CF10",
     "check_capture": "fn_1_40D604",
@@ -8694,7 +8694,7 @@
     "symbexec": "fn_1_3FE594"
   },
   "Liolib": {
-    "errno": "lbl_806FD1F0",
+    "errno": "errno",
     "__files": "lbl_8069F2E8",
     "liolibStrings": "lbl_1_rodata_27AB8",
     "fnames": "lbl_1_rodata_279B0",
@@ -8767,7 +8767,7 @@
     "clearerr": "fn_800152F0",
     "fprintf": "fn_800173B8",
     "fscanf": "fn_80018DF8",
-    "strerror": "fn_80019D18",
+    "strerror": "strerror",
     "fwide": "fn_8001FF24",
     "io_type": "fn_1_403088",
     "io_close": "fn_1_4033AC",

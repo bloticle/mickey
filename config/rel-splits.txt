@@ -5585,8 +5585,6 @@ Code/Engine/Scripting/Lua/Lundump.cpp:
     .text start:0x00412B44 end:0x00413B40
     .rodata start:0x00029088 end:0x00029110
 
-Code/Engine/Scripting/Lua/LvmStart.cpp:
-    .text start:0x00413B40 end:0x00413D48
 
 Code/Engine/Scripting/Lua/LdbCore.cpp:
     .text start:0x003FCB10 end:0x003FCE20
@@ -5999,8 +5997,6 @@ swarm/r46.cpp:
 swarm/r48.cpp:
     .text start:0x004013D8 end:0x004013F4
 
-swarm/r49.cpp:
-    .text start:0x00408A40 end:0x00408A48
 
 swarm/r50.cpp:
     .text start:0x00417734 end:0x00417740
@@ -13585,3 +13581,43 @@ Code/Engine/Components/ShooterPrepare.cpp:
 
 Code/Engine/Components/ShooterPrepareSingle.cpp:
     .text start:0x003B9090 end:0x003B9184
+
+Code/Engine/Scripting/Lua/Lcode.cpp:
+    .text start:0x003FABCC end:0x003FCB10
+    .rodata start:0x00027438 end:0x000274C0
+    .data start:0x00040148 end:0x00040248
+
+Code/Engine/Scripting/Lua/Linit.cpp:
+    .text start:0x00402EB8 end:0x00402F34
+    .rodata start:0x00027940 end:0x000279B0
+
+Code/Engine/Scripting/Lua/Llex.cpp:
+    .text start:0x00404638 end:0x00406380
+    .rodata start:0x00027C68 end:0x00027EB8
+
+Code/Engine/Scripting/Lua/LobjectPart1.cpp:
+    .text start:0x00408170 end:0x00408200
+    .rodata start:0x00028428 end:0x00028528
+
+Code/Engine/Scripting/Lua/LobjectPart2.cpp:
+    .text start:0x00408448 end:0x004088BC
+    .rodata start:0x00028530 end:0x00028560
+
+Code/Engine/Scripting/Lua/Loslib.cpp:
+    .text start:0x004088BC end:0x004091A0
+    .rodata start:0x00028590 end:0x00028710
+
+Code/Engine/Scripting/Lua/Lparser.cpp:
+    .text start:0x004091A0 end:0x0040C448
+    .rodata start:0x00028710 end:0x00028A28
+    .data start:0x000402E0 end:0x00040334
+
+Code/Engine/Scripting/Lua/LstrRest.cpp:
+    .text start:0x0040EAD0 end:0x00410964
+    .rodata start:0x00028AD0 end:0x00028AF8
+    .data start:0x000403A0 end:0x00040754
+
+Code/Engine/Scripting/Lua/LvmFull.cpp:
+    .text start:0x00413B40 end:0x004160F4
+    .rodata start:0x00029110 end:0x000291E0
+    .data start:0x00040758 end:0x00040804

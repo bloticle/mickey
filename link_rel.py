@@ -227,6 +227,15 @@ def module(split):
                 aliases+=['-inline','noauto','-str','pool,readonly']
             if source.endswith('/ldebug_rest.cpp') or source.endswith('/liolib.cpp'):
                 aliases+=['-enum','int']
+            if source.endswith(('/lparser.c', '/lvm_full.cpp', '/lcode.c', '/lstr_rest.cpp', '/llex.c')):
+                lua_mega = json.loads(Path('config/lua_mega_bindings.json').read_text())
+                aliases += ['-use_lmw_stmw', 'on', '-inline', 'noauto', '-str', 'pool,readonly', '-enum', 'int', '-sdata', '0', '-sdata2', '0']
+                aliases += [f'-D{k}={v}' for k, v in lua_mega.items()]
+            elif source.endswith(('/loslib.c', '/lobject_part1.c', '/lobject_part2.c', '/linit.c')):
+                aliases += ['-use_lmw_stmw', 'on', '-inline', 'noauto', '-str', 'pool,readonly', '-enum', 'int', '-sdata', '0', '-sdata2', '0',
+                            '-Dluaopen_os=fn_1_409168', '-DluaO_int2fb=fn_1_408170', '-DluaO_fb2int=fn_1_4081B0',
+                            '-DluaO_log2=fn_1_4081D4', '-DluaO_pushvfstring=fn_1_408448', '-DluaO_pushfstring=fn_1_4086F4',
+                            '-DluaO_chunkid=fn_1_408780', '-DluaL_openlibs=fn_1_402EB8']
             if (key in ('Script_GetName', 'Script_IsValidHandle', 'Script_Exists', 'Script_IsAlive', 'Script_IsPlayer')
                     or key=='StartTimer' or Path(source).stem in ('BrainScripts', 'GameplayEvents', 'HealthScripts')
                     or (key.startswith('Script_') and Path(source).stem in ('BrainMovement', 'MotionScripts', 'AnimationScripts', 'ArsenalComponent'))):

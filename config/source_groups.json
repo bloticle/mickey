@@ -1364,9 +1364,6 @@
     "LdoParser",
     "LdoProtParser"
   ],
-  "Code/Engine/Scripting/Lua/lvm.cpp": [
-    "LvmStart"
-  ],
   "Code/Engine/Scripting/Lua/lobject.cpp": [
     "LobjectEq",
     "LobjectPushstr"
@@ -1414,5 +1411,32 @@
   ],
   "Code/Engine/Scripting/Lua/liolib.cpp": [
     "Liolib"
+  ],
+  "Code/Engine/Scripting/Lua/lparser.c": [
+    "Lparser"
+  ],
+  "Code/Engine/Scripting/Lua/lvm_full.cpp": [
+    "LvmFull"
+  ],
+  "Code/Engine/Scripting/Lua/lcode.c": [
+    "Lcode"
+  ],
+  "Code/Engine/Scripting/Lua/lstr_rest.cpp": [
+    "LstrRest"
+  ],
+  "Code/Engine/Scripting/Lua/llex.c": [
+    "Llex"
+  ],
+  "Code/Engine/Scripting/Lua/loslib.c": [
+    "Loslib"
+  ],
+  "Code/Engine/Scripting/Lua/lobject_part1.c": [
+    "LobjectPart1"
+  ],
+  "Code/Engine/Scripting/Lua/lobject_part2.c": [
+    "LobjectPart2"
+  ],
+  "Code/Engine/Scripting/Lua/linit.c": [
+    "Linit"
   ]
 }
