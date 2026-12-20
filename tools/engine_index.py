@@ -45,6 +45,8 @@ CREATE TABLE property_method(offset INTEGER PRIMARY KEY, method TEXT UNIQUE, add
 CREATE TABLE value_descriptor(getter INTEGER PRIMARY KEY, storage INTEGER UNIQUE,
                               value_table INTEGER UNIQUE, factory INTEGER, descriptor_table INTEGER,
                               component TEXT, property_name TEXT, registration INTEGER, literal INTEGER, specialization TEXT);
+CREATE TABLE property_constructor(value_table INTEGER PRIMARY KEY, constructor INTEGER UNIQUE,
+                                  initializer INTEGER, explicit_default REAL);
 CREATE TABLE property_storage(storage_table INTEGER PRIMARY KEY, specialization TEXT,
                               constructor INTEGER UNIQUE, destructor INTEGER, base_constructor INTEGER);
 CREATE TABLE value_method(value_table INTEGER, offset INTEGER, method TEXT,
@@ -410,6 +412,54 @@ def index_property_storage(db):
             db.execute('UPDATE property_storage SET base_constructor=? WHERE storage_table=?', (row[0], table))
 
 
+def index_property_constructors(db):
+    """Check concrete constructors against independent factory and descriptor paths."""
+    module, code, refs, symbols = reference()
+    pool, _ = descriptor_data()
+    properties = json.loads(Path('config/property_tables.json').read_text())['properties']
+    for name, label in db.execute("SELECT name,label FROM binding WHERE name GLOB 'Construct_*'"):
+        key = name[len('Construct_'):]
+        if key not in properties:
+            continue
+        table, descriptor, *_, read = properties[key]
+        address = symbols[label][2]
+        rows = db.execute("""SELECT s.size, c.target, v.specialization, v.factory, f.size
+                             FROM symbol s JOIN call c ON c.caller=s.address
+                             JOIN property_storage p ON p.constructor=c.target
+                             JOIN value_descriptor v ON v.specialization=p.specialization
+                             JOIN symbol f ON f.address=v.factory AND f.kind='function'
+                             WHERE s.kind='function' AND s.address=? AND v.value_table=?
+                             AND v.descriptor_table=? AND p.base_constructor IS NOT NULL
+                             AND s.source='Code/Engine/Components/PropertyConstruction.cpp'""",
+                          (address, table, descriptor)).fetchall()
+        if len(rows) != 1:
+            raise ValueError(f'Unexpected storage constructor for {key}')
+        size, initializer, family, factory, factory_size = rows[0]
+        def targets(start, length, section):
+            return [refs[pc][3] for pc in range(start, start + length, 4)
+                    if pc in refs and refs[pc][:3] == (module, section, 6)]
+        if targets(address, size, 7) != [table] or targets(factory, factory_size, 7) != [table]:
+            raise ValueError(f'Constructor and factory table mismatch for {key}')
+        default = None
+        if family == 'FloatScalar' and size == 72:
+            first, = targets(address, size, 2)
+            second, = targets(factory, factory_size, 2)
+            third, = targets(read, 16, 2)
+            if not pool[first:first+4] == pool[second:second+4] == pool[third:third+4]:
+                raise ValueError(f'Inconsistent float default for {key}')
+            default = unpack_from('>f', pool, first)[0]
+        elif family == 'BoolScalar' and size == 68:
+            # Constructor and default reader both load the byte as an immediate.
+            immediate = unpack_from('>I', code, address + 28)[0]
+            if immediate not in (0x38000000, 0x38000001) or unpack_from('>I', code, read)[0] != immediate:
+                raise ValueError(f'Inconsistent boolean default for {key}')
+            default = immediate & 1
+        elif size != 60:
+            raise ValueError(f'Unknown property constructor shape for {key}')
+        db.execute('INSERT INTO property_constructor VALUES (?,?,?,?)',
+                   (table, address, initializer, default))
+
+
 def index_property_methods(db):
     from tools.gameplay_bindings import gameplay_bindings
     header = Path('Code/Engine/Components/ComponentProperties.h').read_text()
@@ -525,6 +575,7 @@ def build(with_references):
     index_property_methods(db)
     index_value_descriptors(db)
     index_property_storage(db)
+    index_property_constructors(db)
     index_property_overrides(db)
     if with_references:
         sources, instances = reference_names()
@@ -541,7 +592,7 @@ def build(with_references):
     if invalid:
         raise ValueError(f'Unrecognized dispatch targets {invalid}')
     db.commit()
-    for table in ('symbol', 'call', 'relocation', 'component', 'dispatch', 'metadata', 'reader', 'writer', 'property_method', 'value_descriptor', 'property_storage', 'value_method', 'descriptor_method', 'property_override', 'prototype_file', 'wiiu_method', 'conflicts'):
+    for table in ('symbol', 'call', 'relocation', 'component', 'dispatch', 'metadata', 'reader', 'writer', 'property_method', 'value_descriptor', 'property_storage', 'property_constructor', 'value_method', 'descriptor_method', 'property_override', 'prototype_file', 'wiiu_method', 'conflicts'):
         print(table, db.execute(f'SELECT count(*) FROM {table}').fetchone()[0])
     with sqlite3.connect(DATABASE) as output:
         db.backup(output)

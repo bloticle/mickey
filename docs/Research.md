@@ -109,9 +109,11 @@ Run `python -m tools.string_pools` to compare the source strings to retail. Afte
 
 ## Object construction and cleanup
 
-The [lifecycle bindings](../config/object_lifecycle.json) describe 771 separate entry points. The address in each key is a REL text offset. These boundaries identify functions. Original file boundaries and class names remain unknown.
+The [lifecycle bindings](../config/object_lifecycle.json) describe 701 separate entry points. The address in each key is a REL text offset. These boundaries identify functions. Original file boundaries and class names remain unknown.
 
-[ObjectConstruction.cpp](../src/unidentified/ObjectConstruction.cpp) covers 70 allocation callbacks and 96 constructors. The callbacks pass a zero-initialized tag to NiNewObject and skip construction when allocation fails. The constructors call a base initializer before installing a dispatch table. Constructor and table references are bound independently for each entry point.
+[PropertyConstruction.cpp](../Code/Engine/Components/PropertyConstruction.cpp) groups ten intermediate scalar constructors and 78 concrete property constructors into 26 contiguous ranges. The [engine index](Engine.md) follows the direct call to each intermediate constructor and checks that both the concrete constructor and the descriptor factory install the registered value table. The concrete constructor can set an explicit default after loading the table. The other path initializes the same value when a descriptor creates a standalone instance.
+
+[ObjectConstruction.cpp](../src/unidentified/ObjectConstruction.cpp) covers 70 allocation callbacks and 26 constructors. The callbacks pass a zero-initialized tag to NiNewObject and skip construction when allocation fails. The constructors call a base initializer before installing a dispatch table. Constructor and table references are bound independently for each entry point.
 
 [ObjectCleanup.cpp](../src/unidentified/destructors/ObjectCleanup.cpp) covers 605 deleting destructors. The release paths are a callback through REL data offset 0x45F60 for 307 functions, a direct call to DOL address 0x8000B8A4 for 159, and sized NiDeleteObject calls for 139. Only a positive deletion mode releases storage. The extra null check in some base calls is consistent with an inlined destructor. A subset clears the word at offset 0x100. Its role is unresolved.
 

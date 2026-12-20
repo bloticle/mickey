@@ -25,6 +25,7 @@ python -m tools.engine_index --query "SELECT method,signature FROM wiiu_method W
 | component, dispatch | [Component evidence](ComponentLookup.md) and function pointers from the associated tables through offset 0x30C. These are observed byte offsets from the primary table address. Secondary headers occupy space within this range. |
 | metadata, component_methods | The three metadata methods for each dispatch table, with source paths. Storage offsets are relative to .bss. A count with a base method is the increment added to the base count. |
 | property_method, reader, writer, property_override | Base methods for property queries, typed reads and typed writes. The component_methods view only attaches these names when the target also matches the indexed slot. |
+| property_constructor | Concrete value constructors, their intermediate initializers and any explicit default assignment. |
 | property_storage | Constructors, destructors and observed base constructor calls for unregistered value tables. |
 | value_descriptor, value_method, descriptor_method | Property registrations and dispatch targets for each value and descriptor. Method offsets are relative to their respective tables. |
 | prototype_file, wiiu_method | Local prototype filename occurrences and a subset of directly encoded Wii U member symbols. The filenames seen so far are basenames. Directory placement, inheritance, slot order and identical implementations require independent EM1 evidence. |
@@ -164,6 +165,18 @@ SELECT specialization, printf('%X', constructor) AS constructor_text,
        printf('%X', base_constructor) AS base_text
 FROM property_storage WHERE base_constructor IS NOT NULL
 ORDER BY constructor
+```
+
+[PropertyConstruction.cpp](../Code/Engine/Components/PropertyConstruction.cpp) also covers 78 concrete constructors. Thirteen load a float from a different address than their descriptor factory. The index compares the four bytes at both locations and at the default reader's constant. Five constructors set a boolean explicitly. The index compares their immediate values with the descriptor readers. A null `explicit_default` means the constructor leaves the initializer's value in place.
+
+For example, BasicMotionControllerComponent sets GroundControlAccel to 5, GroundControlAccelStop to 15, Character Gravity Up to -30 and Max Move Speed to 6. These are construction defaults. Individual instances can override them.
+
+```sql
+SELECT v.component, v.property_name, c.explicit_default,
+       printf('%X', c.constructor) AS constructor_text
+FROM property_constructor c JOIN value_descriptor v USING (value_table)
+WHERE c.explicit_default IS NOT NULL
+ORDER BY v.component, v.property_name
 ```
 
 [PropertyDefaults.cpp](../Code/Engine/Components/PropertyDefaults.cpp) pairs factory initialization with the default reported to callers. [DescriptorMethods.cpp](../Code/Engine/Components/DescriptorMethods.cpp) handles property access and copying, including the owner adjustment used for secondary interfaces. [DeathRewardPalettes.cpp](../Code/Engine/Components/DeathRewardPalettes.cpp) preserves separate writable names for the factory and default accessor. The two copies of each name have distinct addresses. The neighboring component name shares the aligned section.

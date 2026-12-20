@@ -1,12 +1,5 @@
-#include "Components/ComponentProperties.h"
+#include "Components/PropertyStorage.h"
 #include "NiSystem/NiMemObject.h"
-
-// Construction installs the common value table before a property-specific
-// factory replaces it. The intermediate table has no registered descriptor.
-template<class T> struct ValueStorage {
-    const void* dispatch;
-    T data;
-};
 
 extern "C" {
 #ifdef InitFloat
@@ -46,7 +39,7 @@ ValueStorage<Name>* InitName(ValueStorage<Name>* self) {
 
 #ifdef InitEntity
 extern const char entityTable[];
-ValueStorage<EntityView*>* InitEntity(ValueStorage<EntityView*>* self) {
+ValueStorage<JPSGeneralEntity*>* InitEntity(ValueStorage<JPSGeneralEntity*>* self) {
     self->dispatch = entityTable;
     self->data = 0;
     return self;

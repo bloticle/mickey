@@ -446,5 +446,33 @@
     "StorageDestroyUnsignedCollection",
     "StorageDestroyEntityCollection",
     "StorageDestroyPoint3Collection"
+  ],
+  "Code/Engine/Components/PropertyConstruction.cpp": [
+    "ConstructGuardianManagerComponent_NumIdleGuardians",
+    "ConstructDerivedFloatScalar",
+    "ConstructDynamicallyLitComponent_Dynamic_Light_Layers",
+    "ConstructEntityTrackerComponent_BufferSize",
+    "ConstructJPSTransformationComponent_Bone_Scale_Multiplier",
+    "ConstructJPSSceneGraphComponent_Use_Delta_Time",
+    "ConstructAudioControllerComponent_Effect_Enabled",
+    "ConstructTeamComponent_CurrentTeam",
+    "ConstructLODComponent_LowLODUpdateFrequency",
+    "ConstructTargetableComponent_Bone_Target_Name",
+    "ConstructPlayerPickupComponent_ShouldBob",
+    "ConstructHealthComponent_InfiniteHealth",
+    "ConstructRotatorComponent_Acceleration",
+    "ConstructSplineKnotComponent_BranchPathTime",
+    "ConstructSplineFollowerComponent_EaseInOut",
+    "ConstructAIBrainComponent_Alternate_Target",
+    "ConstructTriggerPlaneComponent_TrackedEntity",
+    "ConstructTriggerVolumeComponent_Number_Times",
+    "ConstructBasicMotionControllerComponent_ApplyExternalVelocity",
+    "ConstructAnimationComponentGB_Start_Active",
+    "ConstructUnknown_Unnamed_2B7D14",
+    "ConstructParentComponent_Bone_Attach_Offset_Deprecated",
+    "ConstructPhysicsRigidBodyCharacterComponent_Entity_Height",
+    "ConstructPhysicsRigidBodyDynamicComponent_Invulnerable_To_Crushing_Collision",
+    "ConstructDerivedEntityScalar",
+    "ConstructPhysicsRigidBodyComponent_Use_Parent_Scene"
   ]
 }

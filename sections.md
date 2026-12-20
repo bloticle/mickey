@@ -2,14 +2,14 @@
 
 Counts cover linked source ranges in the mixed build. Eight bytes of DOL zero-initialized arena state are excluded from file totals. The REL exception index remains unrecovered. Offsets and addresses are hexadecimal. BSS occupies no file bytes.
 
-**1,055,868 of 14,124,120 file bytes** are attributed to linked source (7.4756%). Both binaries still depend on retail objects.
+**1,057,144 of 14,124,120 file bytes** are attributed to linked source (7.4847%). Both binaries still depend on retail objects.
 
 | Target | Recovered | Remaining |
 |---|---:|---:|
 | sys/main.dol | 2,908 | 7,315,588 |
-| files/MickeyF213923.213924.rel | 1,052,960 | 5,752,664 |
+| files/MickeyF213923.213924.rel | 1,054,236 | 5,751,388 |
 
-Named source files account for 494,600 REL code bytes. Another 294,584 bytes come from shared implementations whose class identities are unresolved.
+Named source files account for 500,076 REL code bytes. Another 290,384 bytes come from shared implementations whose class identities are unresolved.
 
 ## Unidentified REL classes
 
@@ -19,7 +19,7 @@ Named source files account for 494,600 REL code bytes. Another 294,584 bytes com
 | [RegisteredFactories.cpp](src/unidentified/RegisteredFactories.cpp) | 66,880 |
 | [ObjectCleanup.cpp](src/unidentified/destructors/ObjectCleanup.cpp) | 49,112 |
 | [MemberCleanup.cpp](src/unidentified/destructors/MemberCleanup.cpp) | 20,944 |
-| [ObjectConstruction.cpp](src/unidentified/ObjectConstruction.cpp) | 9,960 |
+| [ObjectConstruction.cpp](src/unidentified/ObjectConstruction.cpp) | 5,760 |
 
 ## Named REL source ranges
 
@@ -40,6 +40,7 @@ Named source files account for 494,600 REL code bytes. Another 294,584 bytes com
 | [ScalarProperty.cpp](Code/Engine/Components/ScalarProperty.cpp) | 7,404 |
 | [PropertyDefaults.cpp](Code/Engine/Components/PropertyDefaults.cpp) | 7,088 |
 | [MickeyPlayerControllerComponent.cpp](Code/Engine/Components/MickeyPlayerControllerComponent.cpp) | 6,112 |
+| [PropertyConstruction.cpp](Code/Engine/Components/PropertyConstruction.cpp) | 5,476 |
 | [MickeyPlayerMotionControllerComponent.cpp](Code/Engine/Components/MickeyPlayerMotionControllerComponent.cpp) | 4,012 |
 | [Brush.cpp](Code/Game/SceneApp/Brush.cpp) | 3,984 |
 | [ComponentMetadata.cpp](Code/Engine/Components/ComponentMetadata.cpp) | 3,660 |
@@ -95,7 +96,7 @@ Named source files account for 494,600 REL code bytes. Another 294,584 bytes com
 | Region | File offset | Address | Bytes | Recovered |
 |---|---:|---:|---:|---:|
 | header + table | 00000000 |  | 324 | 0 |
-| section 1 (code) | 00000144 |  | 4899484 | 790812 |
+| section 1 (code) | 00000144 |  | 4899484 | 792088 |
 | section 2 | 004AC3E0 |  | 170712 | 149992 |
 | section 3 | 004D5EB8 |  | 276 | 4 |
 | section 4 | 004D5FCC |  | 12 | 8 |

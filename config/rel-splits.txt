@@ -6575,9 +6575,6 @@ unidentified/DestroyObject_7DFF8.cpp:
 unidentified/Construct_80D28.cpp:
     .text start:0x00080D28 end:0x00080D64
 
-unidentified/Construct_80E88.cpp:
-    .text start:0x00080E88 end:0x00080EC4
-
 unidentified/DestroyObject_8CB34.cpp:
     .text start:0x0008CB34 end:0x0008CB74
 
@@ -6784,15 +6781,6 @@ unidentified/Construct_123714.cpp:
 
 unidentified/Construct_123750.cpp:
     .text start:0x00123750 end:0x0012378C
-
-unidentified/Construct_125364.cpp:
-    .text start:0x00125364 end:0x001253A0
-
-unidentified/Construct_1253A0.cpp:
-    .text start:0x001253A0 end:0x001253DC
-
-unidentified/Construct_1253DC.cpp:
-    .text start:0x001253DC end:0x00125418
 
 unidentified/DestroyObject_126CF8.cpp:
     .text start:0x00126CF8 end:0x00126D54
@@ -7205,62 +7193,14 @@ unidentified/CreateInstance_2012F4.cpp:
 unidentified/CreateInstance_201350.cpp:
     .text start:0x00201350 end:0x0020138C
 
-unidentified/Construct_201EB4.cpp:
-    .text start:0x00201EB4 end:0x00201EF0
-
-unidentified/Construct_201EF0.cpp:
-    .text start:0x00201EF0 end:0x00201F2C
-
 unidentified/DestroyObject_2020F0.cpp:
     .text start:0x002020F0 end:0x00202134
-
-unidentified/Construct_202148.cpp:
-    .text start:0x00202148 end:0x00202184
-
-unidentified/Construct_202988.cpp:
-    .text start:0x00202988 end:0x002029C4
-
-unidentified/Construct_2029C4.cpp:
-    .text start:0x002029C4 end:0x00202A00
-
-unidentified/Construct_202A00.cpp:
-    .text start:0x00202A00 end:0x00202A3C
-
-unidentified/Construct_202A3C.cpp:
-    .text start:0x00202A3C end:0x00202A78
-
-unidentified/Construct_202A78.cpp:
-    .text start:0x00202A78 end:0x00202AB4
-
-unidentified/Construct_202AFC.cpp:
-    .text start:0x00202AFC end:0x00202B38
-
-unidentified/Construct_202B38.cpp:
-    .text start:0x00202B38 end:0x00202B74
-
-unidentified/Construct_202BBC.cpp:
-    .text start:0x00202BBC end:0x00202BF8
-
-unidentified/Construct_202BF8.cpp:
-    .text start:0x00202BF8 end:0x00202C34
 
 unidentified/DestroyObject_202D14.cpp:
     .text start:0x00202D14 end:0x00202D58
 
-unidentified/Construct_203524.cpp:
-    .text start:0x00203524 end:0x00203560
-
-unidentified/Construct_203560.cpp:
-    .text start:0x00203560 end:0x0020359C
-
-unidentified/Construct_20359C.cpp:
-    .text start:0x0020359C end:0x002035D8
-
 unidentified/DestroyObject_2036DC.cpp:
     .text start:0x002036DC end:0x00203720
-
-unidentified/Construct_203720.cpp:
-    .text start:0x00203720 end:0x0020375C
 
 unidentified/DestroyObject_2038E4.cpp:
     .text start:0x002038E4 end:0x0020393C
@@ -7268,137 +7208,17 @@ unidentified/DestroyObject_2038E4.cpp:
 unidentified/DestroyObject_203E2C.cpp:
     .text start:0x00203E2C end:0x00203E70
 
-unidentified/Construct_203E70.cpp:
-    .text start:0x00203E70 end:0x00203EAC
-
-unidentified/Construct_20428C.cpp:
-    .text start:0x0020428C end:0x002042C8
-
-unidentified/Construct_204410.cpp:
-    .text start:0x00204410 end:0x0020444C
-
-unidentified/Construct_2047FC.cpp:
-    .text start:0x002047FC end:0x00204838
-
-unidentified/Construct_204838.cpp:
-    .text start:0x00204838 end:0x00204874
-
-unidentified/Construct_204874.cpp:
-    .text start:0x00204874 end:0x002048B0
-
-unidentified/Construct_204C88.cpp:
-    .text start:0x00204C88 end:0x00204CC4
-
-unidentified/Construct_204CC4.cpp:
-    .text start:0x00204CC4 end:0x00204D00
-
 unidentified/Construct_204DCC.cpp:
     .text start:0x00204DCC end:0x00204E08
-
-unidentified/Construct_204F64.cpp:
-    .text start:0x00204F64 end:0x00204FA0
-
-unidentified/Construct_204FA0.cpp:
-    .text start:0x00204FA0 end:0x00204FDC
-
-unidentified/Construct_205330.cpp:
-    .text start:0x00205330 end:0x0020536C
-
-unidentified/Construct_20536C.cpp:
-    .text start:0x0020536C end:0x002053A8
-
-unidentified/Construct_2053A8.cpp:
-    .text start:0x002053A8 end:0x002053E4
-
-unidentified/Construct_2053E4.cpp:
-    .text start:0x002053E4 end:0x00205420
-
-unidentified/Construct_205420.cpp:
-    .text start:0x00205420 end:0x0020545C
-
-unidentified/Construct_20545C.cpp:
-    .text start:0x0020545C end:0x00205498
-
-unidentified/Construct_205784.cpp:
-    .text start:0x00205784 end:0x002057C0
-
-unidentified/Construct_2057C0.cpp:
-    .text start:0x002057C0 end:0x002057FC
-
-unidentified/Construct_2057FC.cpp:
-    .text start:0x002057FC end:0x00205838
-
-unidentified/Construct_205838.cpp:
-    .text start:0x00205838 end:0x00205874
-
-unidentified/Construct_205874.cpp:
-    .text start:0x00205874 end:0x002058B0
-
-unidentified/Construct_2058B0.cpp:
-    .text start:0x002058B0 end:0x002058EC
 
 unidentified/DestroyObject_206284.cpp:
     .text start:0x00206284 end:0x002062C8
 
-unidentified/Construct_206424.cpp:
-    .text start:0x00206424 end:0x00206460
-
-unidentified/Construct_206900.cpp:
-    .text start:0x00206900 end:0x0020693C
-
-unidentified/Construct_20693C.cpp:
-    .text start:0x0020693C end:0x00206978
-
-unidentified/Construct_206A74.cpp:
-    .text start:0x00206A74 end:0x00206AB0
-
-unidentified/Construct_206AB0.cpp:
-    .text start:0x00206AB0 end:0x00206AEC
-
-unidentified/Construct_206FD0.cpp:
-    .text start:0x00206FD0 end:0x0020700C
-
-unidentified/Construct_2070E4.cpp:
-    .text start:0x002070E4 end:0x00207120
-
-unidentified/Construct_207168.cpp:
-    .text start:0x00207168 end:0x002071A4
-
 unidentified/DestroyObject_2077B8.cpp:
     .text start:0x002077B8 end:0x002077F8
 
-unidentified/Construct_2077F8.cpp:
-    .text start:0x002077F8 end:0x00207834
-
-unidentified/Construct_207834.cpp:
-    .text start:0x00207834 end:0x00207870
-
-unidentified/Construct_207CB4.cpp:
-    .text start:0x00207CB4 end:0x00207CF0
-
-unidentified/Construct_207CF0.cpp:
-    .text start:0x00207CF0 end:0x00207D2C
-
-unidentified/Construct_207FEC.cpp:
-    .text start:0x00207FEC end:0x00208028
-
-unidentified/Construct_208028.cpp:
-    .text start:0x00208028 end:0x00208064
-
-unidentified/Construct_208064.cpp:
-    .text start:0x00208064 end:0x002080A0
-
-unidentified/Construct_2080A0.cpp:
-    .text start:0x002080A0 end:0x002080DC
-
 unidentified/DestroyObject_2088B0.cpp:
     .text start:0x002088B0 end:0x002088F4
-
-unidentified/Construct_2088F4.cpp:
-    .text start:0x002088F4 end:0x00208930
-
-unidentified/Construct_208B40.cpp:
-    .text start:0x00208B40 end:0x00208B7C
 
 unidentified/DestroyObject_208F14.cpp:
     .text start:0x00208F14 end:0x00208F6C
@@ -7654,27 +7474,6 @@ unidentified/Construct_2B14F0.cpp:
 
 unidentified/Construct_2B152C.cpp:
     .text start:0x002B152C end:0x002B1568
-
-unidentified/Construct_2B3F30.cpp:
-    .text start:0x002B3F30 end:0x002B3F6C
-
-unidentified/Construct_2B3F6C.cpp:
-    .text start:0x002B3F6C end:0x002B3FA8
-
-unidentified/Construct_2B3FA8.cpp:
-    .text start:0x002B3FA8 end:0x002B3FE4
-
-unidentified/Construct_2B3FE4.cpp:
-    .text start:0x002B3FE4 end:0x002B4020
-
-unidentified/Construct_2B4020.cpp:
-    .text start:0x002B4020 end:0x002B405C
-
-unidentified/Construct_2B405C.cpp:
-    .text start:0x002B405C end:0x002B4098
-
-unidentified/Construct_2B4098.cpp:
-    .text start:0x002B4098 end:0x002B40D4
 
 unidentified/DestroyObject_2B4FA4.cpp:
     .text start:0x002B4FA4 end:0x002B5004
@@ -7954,15 +7753,6 @@ unidentified/DestroyObject_36F644.cpp:
 
 unidentified/DestroyObject_371BBC.cpp:
     .text start:0x00371BBC end:0x00371C00
-
-unidentified/Construct_371C64.cpp:
-    .text start:0x00371C64 end:0x00371CA0
-
-unidentified/Construct_371CA0.cpp:
-    .text start:0x00371CA0 end:0x00371CDC
-
-unidentified/Construct_371CDC.cpp:
-    .text start:0x00371CDC end:0x00371D18
 
 unidentified/DestroyObject_371E64.cpp:
     .text start:0x00371E64 end:0x00371EC0
@@ -10441,3 +10231,81 @@ Code/Engine/Components/PropertyTables_33808.cpp:
 
 Code/Engine/Components/PropertyTables_40038.cpp:
     .data start:0x00040038 end:0x00040088
+
+Code/Engine/Components/ConstructGuardianManagerComponent_NumIdleGuardians.cpp:
+    .text start:0x00080E88 end:0x00080EC4
+
+Code/Engine/Components/ConstructDerivedFloatScalar.cpp:
+    .text start:0x00125364 end:0x00125418
+
+Code/Engine/Components/ConstructDynamicallyLitComponent_Dynamic_Light_Layers.cpp:
+    .text start:0x00201EB4 end:0x00201F2C
+
+Code/Engine/Components/ConstructEntityTrackerComponent_BufferSize.cpp:
+    .text start:0x00202148 end:0x00202184
+
+Code/Engine/Components/ConstructJPSTransformationComponent_Bone_Scale_Multiplier.cpp:
+    .text start:0x00202988 end:0x00202C34
+
+Code/Engine/Components/ConstructJPSSceneGraphComponent_Use_Delta_Time.cpp:
+    .text start:0x002034E0 end:0x002035D8
+
+Code/Engine/Components/ConstructAudioControllerComponent_Effect_Enabled.cpp:
+    .text start:0x00203720 end:0x0020375C
+
+Code/Engine/Components/ConstructTeamComponent_CurrentTeam.cpp:
+    .text start:0x00203E70 end:0x00203EAC
+
+Code/Engine/Components/ConstructLODComponent_LowLODUpdateFrequency.cpp:
+    .text start:0x00204244 end:0x002042C8
+
+Code/Engine/Components/ConstructTargetableComponent_Bone_Target_Name.cpp:
+    .text start:0x00204410 end:0x00204494
+
+Code/Engine/Components/ConstructPlayerPickupComponent_ShouldBob.cpp:
+    .text start:0x002047B8 end:0x002048B0
+
+Code/Engine/Components/ConstructHealthComponent_InfiniteHealth.cpp:
+    .text start:0x00204C88 end:0x00204D00
+
+Code/Engine/Components/ConstructRotatorComponent_Acceleration.cpp:
+    .text start:0x00204F64 end:0x00204FDC
+
+Code/Engine/Components/ConstructSplineKnotComponent_BranchPathTime.cpp:
+    .text start:0x00205330 end:0x00205498
+
+Code/Engine/Components/ConstructSplineFollowerComponent_EaseInOut.cpp:
+    .text start:0x00205784 end:0x002058EC
+
+Code/Engine/Components/ConstructAIBrainComponent_Alternate_Target.cpp:
+    .text start:0x00206424 end:0x00206460
+
+Code/Engine/Components/ConstructTriggerPlaneComponent_TrackedEntity.cpp:
+    .text start:0x00206900 end:0x00206978
+
+Code/Engine/Components/ConstructTriggerVolumeComponent_Number_Times.cpp:
+    .text start:0x00206A74 end:0x00206AEC
+
+Code/Engine/Components/ConstructBasicMotionControllerComponent_ApplyExternalVelocity.cpp:
+    .text start:0x00206F44 end:0x002072C4
+
+Code/Engine/Components/ConstructAnimationComponentGB_Start_Active.cpp:
+    .text start:0x002077F8 end:0x00207870
+
+Code/Engine/Components/ConstructUnknown_Unnamed_2B7D14.cpp:
+    .text start:0x00207CB4 end:0x00207D2C
+
+Code/Engine/Components/ConstructParentComponent_Bone_Attach_Offset_Deprecated.cpp:
+    .text start:0x00207FEC end:0x002080DC
+
+Code/Engine/Components/ConstructPhysicsRigidBodyCharacterComponent_Entity_Height.cpp:
+    .text start:0x002088F4 end:0x00208930
+
+Code/Engine/Components/ConstructPhysicsRigidBodyDynamicComponent_Invulnerable_To_Crushing_Collision.cpp:
+    .text start:0x00208AB8 end:0x00208B7C
+
+Code/Engine/Components/ConstructDerivedEntityScalar.cpp:
+    .text start:0x002B3F30 end:0x002B40D4
+
+Code/Engine/Components/ConstructPhysicsRigidBodyComponent_Use_Parent_Scene.cpp:
+    .text start:0x00371C64 end:0x00371D18
