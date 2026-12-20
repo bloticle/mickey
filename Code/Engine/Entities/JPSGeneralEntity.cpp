@@ -1,3 +1,4 @@
+#include "GameClock.h"
 #ifdef RANGE_JPSGeneralEntity
 #pragma use_lmw_stmw on
 // SEME4Q module 1, .text [0x1EE208, 0x1EFD1C). See docs/JPSGeneralEntity.md.
@@ -622,19 +623,10 @@ struct EntityTimeView {
     unsigned char useDilatedTime, paused;
 };
 
-struct EntityClockView {
-    char reserved[16];
-    double elapsed, scaledElapsed;
-    char unknown[32];
-    float delta, scaledDelta;
-    char unknown2[16];
-    float timeScale;
-};
 extern "C" {
 // These constants belong to separate shared locations in the retail pool.
 extern const float kEntityTimeZero;
 extern const float kEntityTimeOne;
-extern EntityClockView* g_entityClock;
 void NiEntityInterface_SetSourceFilename(void*, const NiFixedString&);
 void JPSGeneralEntity_SetSourceFilename(EntityTimeView* entity, const NiFixedString& file) {
     NiEntityInterface_SetSourceFilename(reinterpret_cast<char*>(entity) + 8, file);
@@ -646,17 +638,17 @@ void JPSGeneralEntity_SetSourceFilename(EntityTimeView* entity, const NiFixedStr
 float JPSGeneralEntity_GetDeltaTime(EntityTimeView* entity) {
     float dt = kEntityTimeZero;
     if (!entity->paused)
-        dt = entity->useDilatedTime ? g_entityClock->scaledDelta : g_entityClock->delta;
+        dt = entity->useDilatedTime ? gameClock->scaledDelta : gameClock->delta;
     return dt;
 }
 
 float JPSGeneralEntity_GetTime(EntityTimeView* entity) {
-    return entity->useDilatedTime ? (float)g_entityClock->scaledElapsed : (float)g_entityClock->elapsed;
+    return entity->useDilatedTime ? (float)gameClock->scaledElapsed : (float)gameClock->elapsed;
 }
 
 float JPSGeneralEntity_GetRelativeTimeDilationFactor(EntityTimeView* entity) {
     float factor = kEntityTimeOne;
-    float scale = g_entityClock->timeScale;
+    float scale = gameClock->timeScale;
     if (!entity->useDilatedTime && kEntityTimeZero != scale)
         factor /= scale;
     return factor;

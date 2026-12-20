@@ -10,6 +10,7 @@ Offsets are hexadecimal and relative to the indicated REL section. Regenerate wi
 | `AIHintComponent` | 2E0880 | 1B5A0 | 26D88 | 2E0EEC |
 | `AIPathDatabaseComponent` | 2E250C | 1B6BE | 26E58 | 2E2E6C |
 | `AmmoRechargeComponent` | 2E2F64 | 1B79B | 26EDC | 2E3ED4 |
+| `AnimationComponent` | 2E4FC0 | 1E925 | 26FBC | 2E87D4 |
 | `AnimationComponentGB` | 2F3DCC | 1F2C1 | 278AC | 2F4F1C |
 | `AnimationSyncComponent` | 2F8BA4 | 1F4C5 | 27958 | 2F9074 |
 | `ArsenalComponent` | 2F94A0 | 1F4EA | 27994 | 2FABD0 |

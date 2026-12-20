@@ -11,6 +11,7 @@ Regenerate with `python -m tools.component_lookup` after setting EM2_GCM and EM2
 | AIHintComponent | 1DBDC | 2E0EEC | 333F28 | 26E20 | 4405C | yes | yes |
 | AIPathDatabaseComponent | 1D77C | 2E2E6C | 3341C4 | 26E78 | 186284 | yes |  |
 | AmmoRechargeComponent | 1D214 | 2E3ED4 | 3347C4 | 26F00 | 1F5DC | yes |  |
+| AnimationComponent | 1F4D4 | 2E87D4 | 333194 | 26FE0 | CF0 | yes | yes |
 | AnimationComponentGB | 12004 | 2F4F1C | 2B86A4 | 27928 | 5F5C4 | yes | yes |
 | AnimationSyncComponent | 1B624 | 2F9074 | 335D48 | 27978 |  | yes |  |
 | ArsenalComponent | 1F144 | 2FABD0 | 333250 | 279B0 | 4101C | yes | yes |

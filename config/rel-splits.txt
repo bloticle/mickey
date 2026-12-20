@@ -12694,3 +12694,183 @@ Code/Engine/Animation/AnimationTick.cpp:
 
 Code/Engine/Animation/AnimationClock.cpp:
     .text start:0x0014B93C end:0x0014B94C
+
+Code/Engine/Scripting/Script_GetSelf.cpp:
+    .text start:0x00268B80 end:0x00268C88
+
+Code/Engine/Scripting/Script_GetActivator.cpp:
+    .text start:0x00268C88 end:0x00268D90
+
+Code/Engine/Scripting/Script_GetPrevious.cpp:
+    .text start:0x00268D90 end:0x00268E98
+
+Code/Engine/Scripting/Script_GetPlayer.cpp:
+    .text start:0x002699EC end:0x00269AF4
+
+Code/Engine/Scripting/Script_GetGameTime.cpp:
+    .text start:0x00268E98 end:0x00268F98
+
+Code/Engine/Scripting/Script_GetElapsedTime.cpp:
+    .text start:0x00268F98 end:0x0026909C
+
+Code/Engine/Scripting/Script_PauseGame.cpp:
+    .text start:0x0026909C end:0x002691A4
+
+Code/Engine/Scripting/Script_GetEntity.cpp:
+    .text start:0x002693C4 end:0x002694F0
+
+Code/Engine/Scripting/Script_DestroyEntity.cpp:
+    .text start:0x002698B8 end:0x002699EC
+
+Code/Engine/Scripting/Script_IsCharacter.cpp:
+    .text start:0x00269AF4 end:0x00269C10
+
+Code/Engine/Scripting/Script_GetName.cpp:
+    .text start:0x002694F0 end:0x0026965C
+
+Code/Engine/Scripting/Script_IsValidHandle.cpp:
+    .text start:0x00269EC4 end:0x00269FFC
+
+Code/Engine/Scripting/Script_Exists.cpp:
+    .text start:0x0026A18C end:0x0026A2C4
+
+Code/Engine/Scripting/Script_IsPlayer.cpp:
+    .text start:0x00269C10 end:0x00269D7C
+
+Code/Engine/Scripting/Script_IsAlive.cpp:
+    .text start:0x00269D7C end:0x00269EC4
+
+Code/Engine/Scripting/Script_GetTicketCount.cpp:
+    .text start:0x0026B61C end:0x0026B75C
+
+Code/Engine/Scripting/Script_ResetTicketCount.cpp:
+    .text start:0x0026B75C end:0x0026B888
+
+Code/Engine/Scripting/Script_GetVelocity.cpp:
+    .text start:0x0026B888 end:0x0026B9F0
+
+Code/Engine/Scripting/Script_GetFacing.cpp:
+    .text start:0x0026B9F0 end:0x0026BB5C
+
+Code/Engine/Scripting/Script_GetUp.cpp:
+    .text start:0x0026BB5C end:0x0026BCC8
+
+Code/Engine/Scripting/Script_GetLeft.cpp:
+    .text start:0x0026BCC8 end:0x0026BE34
+
+Code/Engine/Scripting/Script_GetVisualScale.cpp:
+    .text start:0x0026BFFC end:0x0026C120
+
+Code/Engine/Scripting/Script_SetVisualScale.cpp:
+    .text start:0x0026C120 end:0x0026C238
+
+Code/Engine/Scripting/Script_GetWasQuitGame.cpp:
+    .text start:0x0026C840 end:0x0026C944
+
+Code/Engine/Scripting/Script_GetWasEndGame.cpp:
+    .text start:0x0026CA4C end:0x0026CB50
+
+Code/Engine/Scripting/Script_SetEndingGame.cpp:
+    .text start:0x0026C944 end:0x0026CA4C
+
+Code/Engine/Scripting/Script_BuildConfig.cpp:
+    .text start:0x0026CB50 end:0x0026CC50
+
+Code/Engine/Scripting/Script_FireUser1.cpp:
+    .text start:0x0026CC50 end:0x0026CD8C
+
+Code/Engine/Scripting/Script_FireUser2.cpp:
+    .text start:0x0026CD8C end:0x0026CEC8
+
+Code/Engine/Scripting/Script_FireUser3.cpp:
+    .text start:0x0026CEC8 end:0x0026D004
+
+Code/Engine/Scripting/Script_FireUser4.cpp:
+    .text start:0x0026D004 end:0x0026D140
+
+Code/Engine/Scripting/Script_AdvanceBossStage.cpp:
+    .text start:0x0026D398 end:0x0026D4D4
+
+Code/Engine/Scripting/Script_GetEntityGroupSize.cpp:
+    .text start:0x0026D614 end:0x0026D760
+
+Code/Engine/Scripting/GameSession.cpp:
+    .text start:0x001F78B0 end:0x001F78C8
+
+Code/Engine/Scripting/GamePause.cpp:
+    .text start:0x0014B934 end:0x0014B93C
+
+Code/Engine/Scripting/TicketCount.cpp:
+    .text start:0x00345198 end:0x00345208
+
+Code/Engine/Scripting/DialogOptions.cpp:
+    .text start:0x0026DEF4 end:0x0026DF04
+
+Code/Engine/Scripting/DialogChoices.cpp:
+    .text start:0x0026E67C end:0x0026E69C
+
+Code/Engine/Scripting/Script_BeginFogChanges.cpp:
+    .text start:0x003AF5B4 end:0x003AF6A0
+
+Code/Engine/Scripting/Script_SetFogEnable.cpp:
+    .text start:0x003AF6A0 end:0x003AF798
+
+Code/Engine/Scripting/Script_SetFogColor.cpp:
+    .text start:0x003AF798 end:0x003AF8A0
+
+Code/Engine/Scripting/Script_SetFogStart.cpp:
+    .text start:0x003AF8A0 end:0x003AF998
+
+Code/Engine/Scripting/Script_SetFogEnd.cpp:
+    .text start:0x003AF998 end:0x003AFA90
+
+Code/Engine/Scripting/Script_SetFogType.cpp:
+    .text start:0x003AFA90 end:0x003AFB88
+
+Code/Engine/Scripting/Script_EndFogChanges.cpp:
+    .text start:0x003AFB88 end:0x003AFC80
+
+Code/Engine/Scripting/Script_ActivateFog.cpp:
+    .text start:0x003AFC80 end:0x003AFD78
+
+Code/Engine/Scripting/Script_ActivateBloom.cpp:
+    .text start:0x003AFD78 end:0x003AFE70
+
+Code/Engine/Scripting/SketchEvents.cpp:
+    .text start:0x0003BB70 end:0x0003BD00
+
+Code/Engine/Scripting/Script_RaiseCrushedByAnvilEvent.cpp:
+    .text start:0x0003BD00 end:0x0003BE4C
+
+Code/Engine/Scripting/WatchState.cpp:
+    .text start:0x0001EE54 end:0x0001EE5C
+
+Code/Engine/Scripting/WatchManager.cpp:
+    .text start:0x00006DFC end:0x00006E04
+
+Code/Engine/Scripting/WatchCamera.cpp:
+    .text start:0x0030E418 end:0x0030E420
+
+Code/Engine/Scripting/WatchChildren.cpp:
+    .text start:0x0003B024 end:0x0003B0CC
+
+Code/Engine/Scripting/Script_ActivateWatchSketch.cpp:
+    .text start:0x0003B0CC end:0x0003B238
+
+Code/Engine/Scripting/Script_PauseWatchSketch.cpp:
+    .text start:0x0003B7E4 end:0x0003B9A8
+
+Code/Engine/Scripting/Script_UnpauseWatchSketch.cpp:
+    .text start:0x0003B9D8 end:0x0003BB64
+
+Code/Engine/Components/Dispatch_AnimationComponent.cpp:
+    .data start:0x0001F2E8 end:0x0001F638
+
+Code/Engine/Components/TypeID_AnimationComponent.cpp:
+    .text start:0x00333194 end:0x003331A0
+
+Code/Engine/Components/Forward_AnimationComponent_GetPropertyNames.cpp:
+    .text start:0x00340DFC end:0x00340E1C
+
+Code/Engine/Components/Forward_AnimationComponent_GetClassName.cpp:
+    .text start:0x00340E24 end:0x00340E34

@@ -76,6 +76,40 @@ def trace():
                         matches[storage].add((raw.decode(), first, offset))
             break
 
+    # Some registration functions use AssignName instead of inlining Intern.
+    # Trace the paired global bases in units owning a pooled BSS block.
+    from tools.rel_batch import ranges
+    units = dict(ranges())
+    assign = symbols[json.loads(Path('config/engine_bindings.json').read_text())['AssignName']][2]
+    for unit, spans in ranges('.bss'):
+        if unit not in units:
+            continue
+        for first, end in units[unit]:
+            bases = {}
+            for pc in range(first, end, 4):
+                op = word(pc)
+                ref = refs.get(pc)
+                if ref and ref[:3] in ((module, 8, 4), (module, 2, 4)) and op >> 26 == 14:
+                    reg = (op >> 21) & 31
+                    if reg >= 14 and (op >> 16) & 31 == reg:
+                        bases[reg] = (ref[1], ref[3])
+                if op != (0x48000001 | ((assign - pc) & 0x3fffffc)):
+                    continue
+                dst, src = word(pc - 8), word(pc - 4)
+                if dst >> 21 != (14 << 5 | 3) or src >> 21 != (14 << 5 | 4):
+                    continue
+                area, block = bases.get((dst >> 16) & 31, (None, None))
+                section, strings = bases.get((src >> 16) & 31, (None, None))
+                if (area, section) != (8, 2):
+                    continue
+                storage = block + signed(pc - 8)
+                offset = strings + signed(pc - 4)
+                if storage not in getters or not any(lo <= storage < hi for lo, hi in spans):
+                    continue
+                raw = pool[offset:offset + 128].split(b'\0', 1)[0]
+                if raw and raw.isascii() and raw.decode().isprintable():
+                    matches[storage].add((raw.decode(), first, offset))
+
     for storage, entries in matches.items():
         if len(entries) == 1:
             name, first, offset = next(iter(entries))

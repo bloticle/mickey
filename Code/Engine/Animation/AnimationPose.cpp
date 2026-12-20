@@ -1,3 +1,4 @@
+#include "GameClock.h"
 #include "Animation/AnimationTable.h"
 #include "Components/ComponentProperties.h"
 #include "Entities/GeneralEntityView.h"
@@ -82,23 +83,15 @@ struct AnimationComponent : Unresolved<0x310, 0x340, ComponentProperties> {
     char unknown140[16];
     bool alwaysGenerate;
 };
-struct ClockState {
-    char unknown[0x64];
-    bool flag64;
-    char unknown65;
-    bool flag66;
-};
-
 extern "C" {
 extern const float zero;
-extern ClockState* clockState;
 Activity* FindActivity(EntityView*);
 bool IsActive(Activity*);
-bool Flag64(ClockState*);
-bool Flag66(ClockState*);
+bool Flag64(GameClock*);
+bool IsPaused(GameClock*);
 #ifdef RANGE_AnimationClock
-bool Flag66(ClockState* self) { return self->flag66; }
-bool Flag64(ClockState* self) { return self->flag64; }
+bool IsPaused(GameClock* self) { return self->paused; }
+bool Flag64(GameClock* self) { return self->flag64; }
 #endif
 
 #ifdef RANGE_AnimationTick
@@ -117,7 +110,7 @@ void Tick(AnimationComponent* self, InterfaceStorage* storage, float time) {
     enum { randomNumber = 16 };
     SetFloat(self, randomNumber, (float)RandomInt() / randomMax);
     float delta = DeltaTime(self->owner);
-    if (delta > zero || Flag66(clockState) || Flag64(clockState))
+    if (delta > zero || IsPaused(gameClock) || Flag64(gameClock))
         Advance(self, self->owner, delta);
 }
 #endif

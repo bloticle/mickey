@@ -3250,6 +3250,54 @@
         "fn_1_3ABFF0"
       ],
       "padding": true
+    },
+    "AnimationComponent": {
+      "table": "lbl_1_data_1F2E8",
+      "overrides": {
+        "Destroy": "fn_1_2E7ED0",
+        "ViaGetClassName": "fn_1_340E24",
+        "ViaIsAnimated": "fn_1_340E1C",
+        "ViaInitialize": "fn_1_340E14",
+        "ViaUpdate": "fn_1_340E0C",
+        "ViaBuildVisibleSet": "fn_1_340E04",
+        "ViaGetPropertyNames": "fn_1_340DFC",
+        "ViaIsPropertySerializable": "fn_1_34136C",
+        "ViaDestroy": "fn_1_340E2C",
+        "Hook170": "fn_1_340E4C",
+        "ViaComponentPath": "fn_1_340E44",
+        "Hook188": "fn_1_340E3C",
+        "Hook198": "fn_1_340E34",
+        "Hook1A0": "fn_1_333188",
+        "Hook1BC": "fn_1_2E85D0",
+        "Hook1D0": "fn_1_2E8950",
+        "Hook1D4": "fn_1_2E810C",
+        "GetClassName": "fn_1_2E87D4",
+        "Initialize": "fn_1_2E8A24",
+        "Update": "fn_1_2E8EE8",
+        "BuildVisibleSet": "fn_1_2E9804",
+        "GetPropertyNames": "fn_1_2E8724",
+        "IsPropertySerializable": "fn_1_3516F8",
+        "GetFastLookupID": "fn_1_333194",
+        "GetPropertyDescCount": "fn_1_2E7B58",
+        "GetPropertyDescription": "fn_1_2E7B60",
+        "CreateWithContext": "fn_1_2E7B84"
+      },
+      "interfaces": [
+        [
+          "fn_1_340E5C",
+          "fn_1_340E54",
+          "fn_1_1F4C00",
+          "fn_1_2E9950",
+          "fn_1_3331A4",
+          "fn_1_2E8818",
+          "fn_1_3331A0",
+          "fn_1_3510D0",
+          "fn_1_3507E8",
+          "fn_1_337B50",
+          "fn_1_2E86DC",
+          "fn_1_2E871C"
+        ]
+      ]
     }
   },
   "neighbors": {

@@ -51,7 +51,7 @@ The index checks the table base reference, header gaps, function relocations and
 
 ## Property interface coverage
 
-Across the 88 indexed component tables, 17 query methods, 15 typed readers and 15 typed writers account for 4,136 dispatch entries and 58 distinct function targets. This count includes reuse across tables. It excludes the separate raw data slots at 0x2AC and 0x2EC. Source ownership can be checked with the query below. Use the linked binary comparison to verify the resulting bytes.
+Across the 89 indexed component tables, 17 query methods, 15 typed readers and 15 typed writers account for 4,183 dispatch entries and 58 distinct function targets. This count includes reuse across tables. It excludes the separate raw data slots at 0x2AC and 0x2EC. Source ownership can be checked with the query below. Use the linked binary comparison to verify the resulting bytes.
 
 ```sql
 SELECT count(*) AS slots, count(source) AS owned, count(method) AS named,
@@ -69,7 +69,7 @@ The [property interface](../Code/Engine/Components/ComponentProperties.h) has 17
 - [GetElementCount](../Code/Engine/Components/PropertyValue.cpp) reports one for a scalar. For an array it checks the instance, then the inherited template, then returns zero elements. A missing descriptor fails the query.
 - SetElementCount reports success for an existing scalar but writes zero to its result byte. For an array it obtains a writable instance, resizes it and writes one. It uses the same instance creation code as a typed write.
 
-The index records 1,496 property query slots across 88 tables. There are 17 deviations from the shared methods. AnimationComponentGB accounts for two of them. The remaining entries use [five read-only implementations and two serialization implementations](../Code/Engine/Components/PropertyAccess.cpp), some shared across components.
+The index records 1,513 property query slots across 89 tables. There are 18 deviations from the shared methods. AnimationComponentGB accounts for two of them. The remaining entries use [five read-only implementations and two serialization implementations](../Code/Engine/Components/PropertyAccess.cpp), some shared across components.
 
 The camera checks eight writable names first. It accepts a ninth as read-only and treats other recognized properties as read-only. The light component marks three scene descriptors read-only before falling back to the scene graph rules. The effects component uses its own access table for indices below 21. Names for individual camera fields still need identification.
 
@@ -88,9 +88,9 @@ The [reader implementation](../Code/Engine/Components/ComponentProperties.cpp) c
 
 Both name paths use [CopyInternedName](../Code/Engine/Name.h). The name variant retains the incoming pointer before releasing the previous name. Its scalar helper follows the separate name retain routine in the REL.
 
-The index joins each method by both offset and target. In the 88 indexed tables, 1,318 of the 1,320 entries in this interval use the shared readers. The unsigned and name slots of [AnimationComponentGB](../Code/Engine/Components/AnimationComponentGB.cpp) use component-specific code at 0x2F4E4C and 0x2F4DA0. The two arrays expose sequence IDs and names. They share an element count and both skip serialization. The four overrides at slots 0x258, 0x264, 0x27C and 0x288 delegate other properties to their base implementations. The aggregate type labels remain provisional. The instructions establish their element widths and copy behavior.
+The index joins each method by both offset and target. In the 89 indexed tables, 1,333 of the 1,335 entries in this interval use the shared readers. The unsigned and name slots of [AnimationComponentGB](../Code/Engine/Components/AnimationComponentGB.cpp) use component-specific code at 0x2F4E4C and 0x2F4DA0. The two arrays expose sequence IDs and names. They share an element count and both skip serialization. The four overrides at slots 0x258, 0x264, 0x27C and 0x288 delegate other properties to their base implementations. The aggregate type labels remain provisional. The instructions establish their element widths and copy behavior.
 
-All 88 tables point to the entity wrapper at .text+0x144B94. Its name lookup, descriptor lookup, array read and scalar read occupy .text+0x144C70 through .text+0x144EEC exclusive. The array accessor is at .text+0x14CE68. The wrapper converts the result to the entity interface at offset 8. If the world no longer has a handle for that interface, it clears the output and writes a null entity back to the component. A failed lookup returns zero without changing the output.
+All 89 tables point to the entity wrapper at .text+0x144B94. Its name lookup, descriptor lookup, array read and scalar read occupy .text+0x144C70 through .text+0x144EEC exclusive. The array accessor is at .text+0x14CE68. The wrapper converts the result to the entity interface at offset 8. If the world no longer has a handle for that interface, it clears the output and writes a null entity back to the component. A failed lookup returns zero without changing the output.
 
 Find overrides with this query.
 
@@ -102,7 +102,7 @@ WHERE d.target <> r.address
 
 ## Writing component properties
 
-[ComponentProperties](../Code/Engine/Components/ComponentProperties.cpp) implements the 15 writer slots at 0x2B0 through 0x2E8. All 88 indexed tables agree on these targets. The [Wii bindings](../config/property_writers.json) select each entry point, typed body and pair of virtual calls. Scalar numbers travel by value. Names and larger aggregates arrive by address. The entity writer converts the interface pointer back to the object at offset -8, preserving null.
+[ComponentProperties](../Code/Engine/Components/ComponentProperties.cpp) implements the 15 writer slots at 0x2B0 through 0x2E8. All 89 indexed tables agree on these targets. The [Wii bindings](../config/property_writers.json) select each entry point, typed body and pair of virtual calls. Scalar numbers travel by value. Names and larger aggregates arrive by address. The entity writer converts the interface pointer back to the object at offset -8, preserving null.
 
 [GetWritableValue](../Code/Engine/Components/PropertyValue.cpp) looks up the descriptor by interned name. It returns an existing instance value if present. Otherwise it tries to copy the inherited property into a newly created value. If there is no inherited property, the descriptor creates an empty instance value. Each new value is appended once. [TransferEntry](../Code/Engine/Components/JPSComponentTemplate.cpp) copies the first item into a scalar. For an array it sets the length first, then initializes the elements through slot 0x3C. Empty entries cause no initialization calls. A missing descriptor fails the write.
 
@@ -159,9 +159,9 @@ ORDER BY m.offset
 
 ### Component dispatch
 
-[ComponentDispatch.cpp](../Code/Engine/Components/ComponentDispatch.cpp) describes the base table and 88 concrete tables. Each record starts with the primary header, destructor and deletion callback. The secondary table begins at byte 0x10. The component's primary methods resume at 0x1A0. [Component bindings](../config/component_dispatch.json) record the shared defaults, overrides, additional slots and any extra interfaces. Two JPSSceneGraphComponent tables use address suffixes to distinguish them. Names beginning with Hook indicate unresolved roles.
+[ComponentDispatch.cpp](../Code/Engine/Components/ComponentDispatch.cpp) describes the base table and 89 concrete tables. Each record starts with the primary header, destructor and deletion callback. The secondary table begins at byte 0x10. The component's primary methods resume at 0x1A0. [Component bindings](../config/component_dispatch.json) record the shared defaults, overrides, additional slots and any extra interfaces. Two JPSSceneGraphComponent tables use address suffixes to distinguish them. Names beginning with Hook indicate unresolved roles.
 
-The [index](../tools/engine_index.py) checks 68 pairs of methods per table. Each secondary entry adjusts the component pointer by eight bytes and branches to the function in the corresponding primary slot. The class name and name getters receive their result storage in r3, so they adjust r4. Other tracked methods adjust r3. The 6,052 pairs reference 481 distinct [forwarding functions](../Code/Engine/Components/InterfaceForwarding.cpp). Offsets in the following query are relative to the start of the respective interface.
+The [index](../tools/engine_index.py) checks 68 pairs of methods per table. Each secondary entry adjusts the component pointer by eight bytes and branches to the function in the corresponding primary slot. The class name and name getters receive their result storage in r3, so they adjust r4. Other tracked methods adjust r3. The 6,120 pairs reference 487 distinct [forwarding functions](../Code/Engine/Components/InterfaceForwarding.cpp). Offsets in the following query are relative to the start of the respective interface.
 
 ```sql
 SELECT component, method, printf('%X', interface_slot) AS secondary_offset,
@@ -264,15 +264,15 @@ GROUP BY owner, method ORDER BY owner, method
 
 ## Component metadata
 
-The [shared implementation](../Code/Engine/Components/ComponentMetadata.cpp) handles three observed slots across 88 tables. The [bindings](../config/component_metadata.json) associate each implementation with the type byte, descriptor array or count from EM1. Build splits group adjacent count and lookup functions when possible. Two components can reuse the same functions. These splits do not establish original object boundaries.
+The [shared implementation](../Code/Engine/Components/ComponentMetadata.cpp) handles three observed slots across 89 tables. The [bindings](../config/component_metadata.json) associate each implementation with the type byte, descriptor array or count from EM1. Build splits group adjacent count and lookup functions when possible. Two components can reuse the same functions. These splits do not establish original object boundaries.
 
 | Offset | Provisional method | Distinct retail functions |
 | --- | --- | ---: |
-| 0x304 | GetFastLookupID | 87 |
-| 0x308 | GetPropertyDescCount | 83 |
-| 0x30C | GetPropertyDescription | 83 |
+| 0x304 | GetFastLookupID | 88 |
+| 0x308 | GetPropertyDescCount | 84 |
+| 0x30C | GetPropertyDescription | 84 |
 
-The Wii U method spellings agree with the behavior of these EM1 functions. The Wii U index contains a direct name match for 74 of the 87 component types on the first method and 70 on each of the other two. Names without an exact counterpart remain provisional. The index checks each method against the dispatch table of its named component and verifies the corresponding .bss references. A table can delegate some indices to another table. These are examples from retail.
+The Wii U method spellings agree with the behavior of these EM1 functions. The Wii U index contains a direct name match for 75 of the 88 component types on the first method and 71 on each of the other two. Names without an exact counterpart remain provisional. The index checks each method against the dispatch table of its named component and verifies the corresponding .bss references. A table can delegate some indices to another table. These are examples from retail.
 
 - OutlinableHealthComponent delegates the first 11 descriptions to HealthComponent and supplies its twelfth locally.
 - MickeyPlayerControllerComponent delegates index zero to the reader used by BasicPlayerControllerComponent. The next three descriptions come from its own table at .bss+0xA14.
@@ -368,8 +368,16 @@ The compiler pools globals in REL BSS from 0x26C60 through 0x2789C exclusive. Th
 
 ## Animation update and pose generation
 
-The [animation tick](../Code/Engine/Animation/AnimationPose.cpp) passes the interface and time to the scene graph update first. When the graph and activity checks pass, it sets variable 16, named VAR_RandomNumber in the [variable list](../Code/Engine/Animation/AnimationNames.cpp), to the random integer divided by 32,767. A positive time step or either of two clock flags lets the graph advance. The clock flags still have provisional names.
+The [animation tick](../Code/Engine/Animation/AnimationPose.cpp) passes the interface and time to the scene graph update first. When the graph and activity checks pass, it sets variable 16, named VAR_RandomNumber in the [variable list](../Code/Engine/Animation/AnimationNames.cpp), to the random integer divided by 32,767. A positive time step or either of two clock flags lets the graph advance. The pause script writes the first flag at offset 0x66. The purpose of the second flag at offset 0x64 remains uncertain.
 
 The visibility test at 0x2E9804 can request one pending pose when a newly visible component has no generated pose. The pose callback at 0x2E9010 accepts a pending request even when the visible flag is clear. It decrements the count, clears the track weights and validity bits, runs the graph generator and copies the first track's vector. The transform update at 0x2E912C remains unrecovered.
 
 The [property name implementation](../Code/Engine/Components/PropertyNames.cpp) handles fixed names, individual descriptor fields and loops over a descriptor table. For inherited lists it calls the parent enumerator first. AnimationComponent inherits 15 scene graph properties and adds 12 of its own. The [path bindings](../config/component_identity.json) also record the parent method when a component extends a path by one level.
+
+## World and sketch scripts
+
+[WorldScripts.cpp](../Code/Engine/Scripting/WorldScripts.cpp) handles the current trigger context, entity queries, ticket counts, clock control and user events. GetGameTime returns the scaled frame delta. GetElapsedTime returns the accumulated scaled time converted to a float. The [shared clock](../Code/Engine/GameClock.h) also supplies the unscaled fields used by entities that opt out of time dilation.
+
+The [watch sketch](../Code/Engine/Scripting/SketchScripts.cpp) resolves the current script owner and applies the watch flag recursively to child entities. A positive scale other than 1 changes the time scale and sends event 120. The pause and resume paths skip the player. Resume checks each affected component before clearing its pause flag. Watch deactivation at 0x3B238 remains unrecovered.
+
+[EnvironmentScripts.cpp](../Code/Engine/Scripting/EnvironmentScripts.cpp) preserves the Wii fog and bloom callbacks. They check the argument count, consume the supplied values and return zero Lua results.

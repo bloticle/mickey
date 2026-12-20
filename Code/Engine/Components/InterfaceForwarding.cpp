@@ -859,4 +859,16 @@ FORWARD(VendingComponent, Initialize)
 FORWARD(VendingComponent, GetClassName)
 FORWARD(VendingComponent, Destroy)
 #endif
+
+#ifdef Forward_AnimationComponent_GetPropertyNames
+FORWARD(AnimationComponent, GetPropertyNames)
+FORWARD(AnimationComponent, BuildVisibleSet)
+FORWARD(AnimationComponent, Update)
+FORWARD(AnimationComponent, Initialize)
+#endif
+
+#ifdef Forward_AnimationComponent_GetClassName
+FORWARD(AnimationComponent, GetClassName)
+FORWARD(AnimationComponent, Destroy)
+#endif
 }

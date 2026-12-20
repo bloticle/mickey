@@ -54,7 +54,7 @@ def module(split):
                 aliases=['-DReadFloatProperty=fn_1_331264','-DWriteFloatProperty=fn_1_123D80',
                          '-DReadBoolProperty=fn_1_33126C','-DWriteBoolProperty=fn_1_123FD8']
             if source.endswith('JPSGeneralEntityTime.cpp'):
-                aliases=['-sdata','0','-sdata2','0','-Dg_entityClock=lbl_1_bss_FFB8',
+                aliases=['-sdata','0','-sdata2','0','-DgameClock=lbl_1_bss_FFB8',
                          '-DNiEntityInterface_SetSourceFilename=fn_80428A58',
                          '-DkEntityTimeZero=lbl_1_rodata_10B90','-DkEntityTimeOne=lbl_1_rodata_10BCC']
             if u['name'].startswith('unidentified/destructors/'):
@@ -223,7 +223,8 @@ def module(split):
                 aliases+=['-inline','on']
             if source.endswith('/PropertyAccess.cpp') or key in ('DescriptorNames','Scripts_AnimEvent_Type','TestListener','PlayerAbilityLookup','PlayerEnableGroups','PropertyValue','PropertyReferences','PropertyInfo','PropertyCounts','ApplyDefaults'):
                 aliases+=['-use_lmw_stmw','on']
-            if (key=='StartTimer' or Path(source).stem in ('BrainScripts', 'GameplayEvents')
+            if (key in ('Script_GetName', 'Script_IsValidHandle', 'Script_Exists', 'Script_IsAlive', 'Script_IsPlayer')
+                    or key=='StartTimer' or Path(source).stem in ('BrainScripts', 'GameplayEvents')
                     or (key.startswith('Script_') and Path(source).stem in ('BrainMovement', 'MotionScripts', 'AnimationScripts'))):
                 aliases+=['-opt','noprop']
             if key=='AnimationStartup':
