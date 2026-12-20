@@ -1,14 +1,6 @@
-#include "Components/ComponentProperties.h"
-#include "Entities/GeneralEntityView.h"
+#include "Components/WeaponComponent.h"
+#include "Components/ShooterComponent.h"
 #include "Scripting/ScriptArgs.h"
-
-struct Weapon : ComponentProperties {
-    char unknown2C[5];
-    bool hit;
-    char unknown32[2];
-    Handle hitEntity;
-    float refireTimer;
-};
 
 struct WeaponProperties {
     PropertyDescriptor* damage;
@@ -50,12 +42,9 @@ struct Node;
 struct Skeleton;
 extern "C" {
 extern WeaponProperties properties;
-extern PropertyDescriptor* shooterProperties[];
 extern const float zero, randomMax;
 extern int expectedArgs;
 float JPSGeneralEntity_GetDeltaTime(JPSGeneralEntity*);
-Weapon* GetWeapon(EntityView*);
-ComponentProperties* GetShooter(EntityView*);
 Node* GetNode(EntityView*);
 JPSGeneralEntity** GetTarget(Node*);
 Skeleton* GetSkeleton(EntityView*);
@@ -72,11 +61,8 @@ float GetChargeDistance(Weapon*);
 float GetWindupIdleTime(Weapon*);
 void PushFloat(ScriptArgs*, float);
 void EnableDamageVolume(Weapon*, bool);
-void Shoot(ComponentProperties*);
-void SetAttackAnimation(Weapon*);
-ComponentProperties* GetShooterToUse(Weapon*);
+Shooter* GetShooterToUse(Weapon*);
 int GetType(Weapon*);
-int GetShotsLeft(Weapon*);
 int AddShotsToWeapon(Weapon*, int);
 void UpdateRefireTimer(Weapon*);
 bool FireWeapon(Weapon*);
@@ -86,6 +72,15 @@ bool StopFiringWeapon(Weapon*);
 void UpdateWeaponComponent(Weapon* self) {
     if (self->refireTimer > zero)
         self->refireTimer -= JPSGeneralEntity_GetDeltaTime(self->owner);
+}
+#endif
+
+#ifdef RANGE_WeaponTypeFromName
+extern Name weaponTypes[];
+int GetTypeFromString(const Name& name) {
+    for (int type = 0; type < 5; ++type)
+        if (weaponTypes[type].text == name.text) return type;
+    return 5;
 }
 #endif
 
@@ -295,8 +290,8 @@ float GetRefireTimeLeft(Weapon* self) {
     return self->refireTimer;
 }
 
-ComponentProperties* GetShooterToUse(Weapon* self) {
-    ComponentProperties* shooter = GetShooter(self->owner);
+Shooter* GetShooterToUse(Weapon* self) {
+    Shooter* shooter = GetShooter(self->owner);
     if (shooter) return shooter;
     Node* node = GetNode(self->owner);
     if (node) {
@@ -319,10 +314,10 @@ bool FireWeapon(Weapon* self) {
     switch (method) {
     case 0:
         if (GetType(self) == 1) {
-            ComponentProperties* shooter = GetShooterToUse(self);
+            Shooter* shooter = GetShooterToUse(self);
             if (shooter) {
-                Shoot(shooter);
-                shooter->WriteEntity(&shooterProperties[0]->fields[0], 0, 0);
+                LaunchProjectiles(shooter);
+                shooter->WriteEntity(&shooterProperties.target->fields[0], 0, 0);
             }
         }
         break;

@@ -6698,9 +6698,9 @@
     "properties": "lbl_1_bss_3217C",
     "GetType": "fn_1_3DA368",
     "GetShooterToUse": "fn_1_3DAE48",
-    "Shoot": "fn_1_3B9184",
     "shooterProperties": "lbl_1_bss_31720",
-    "EnableDamageVolume": "fn_1_3DA068"
+    "EnableDamageVolume": "fn_1_3DA068",
+    "LaunchProjectiles": "fn_1_3B9184"
   },
   "WeaponRefire": {
     "UpdateRefireTimer": "fn_1_3DAFE8",
@@ -6803,6 +6803,154 @@
     "GetPosition": "fn_1_18A2FC",
     "CanReach": "fn_1_18C1EC",
     "chargeTolerance": "lbl_1_rodata_24954",
+    "$engine": "world MakeHandle"
+  },
+  "WeaponTypeFromName": {
+    "GetTypeFromString": "fn_1_3DA2F4",
+    "weaponTypes": "lbl_1_bss_321CC"
+  },
+  "ArsenalCurrent": {
+    "GetActiveWeapon": "fn_1_2F975C",
+    "activeWeapon": "lbl_1_bss_27980",
+    "$engine": "world MakeHandle"
+  },
+  "ArsenalSelect": {
+    "GetChildren": "fn_1_3620",
+    "ChildAt": "fn_1_311F74",
+    "CountChildren": "fn_1_311FF8",
+    "GetWeapon": "fn_1_40F54",
+    "SelectWeapon": "fn_1_2FA6C8",
+    "zero": "lbl_1_rodata_1A648",
+    "$engine": "world MakeHandle"
+  },
+  "ArsenalChoose": {
+    "SelectWeapon": "fn_1_2FA6C8",
+    "ChooseBestWeapon": "fn_1_2FA8D4",
+    "targetScoreTable": "lbl_1_data_1F298"
+  },
+  "ArsenalActivate": {
+    "SetActiveWeapon": "fn_1_2FAA70",
+    "activeWeapon": "lbl_1_bss_27980",
+    "GetWeapon": "fn_1_40F54",
+    "SetAttackAnimation": "fn_1_3DA9F0",
+    "$engine": "world Resolve"
+  },
+  "ArsenalActivateNamed": {
+    "SetActiveWeaponByName": "fn_1_2FAB04",
+    "SetActiveWeapon": "fn_1_2FAA70",
+    "GetChildren": "fn_1_3620",
+    "FindChild": "fn_1_311E18",
+    "GetWeapon": "fn_1_40F54",
+    "$engine": "world MakeHandle"
+  },
+  "Script_GetActiveWeapon": {
+    "Script_GetActiveWeapon": "fn_1_2FAF6C",
+    "$argument": "Script_GetActiveWeaponArgs",
+    "GetArsenal": "fn_1_40FFC",
+    "GetActiveWeapon": "fn_1_2F975C",
+    "$engine": "world Resolve Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopHandle PushHandle"
+  },
+  "Script_GetEmptyWeapon": {
+    "Script_GetEmptyWeapon": "fn_1_2FB0C8",
+    "$argument": "Script_GetEmptyWeaponArgs",
+    "GetArsenal": "fn_1_40FFC",
+    "GetEmptyWeapon": "fn_1_2F97F0",
+    "$engine": "world Resolve Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopHandle PushHandle"
+  },
+  "Script_SetActiveWeapon": {
+    "Script_SetActiveWeapon": "fn_1_2FB224",
+    "$argument": "Script_SetActiveWeaponArgs",
+    "GetArsenal": "fn_1_40FFC",
+    "SetActiveWeapon": "fn_1_2FAA70",
+    "$engine": "world Resolve Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopHandle"
+  },
+  "Script_SetActiveWeaponByName": {
+    "Script_SetActiveWeaponByName": "fn_1_2FB370",
+    "$argument": "Script_SetActiveWeaponByNameArgs",
+    "GetArsenal": "fn_1_40FFC",
+    "SetActiveWeaponByName": "fn_1_2FAB04",
+    "$engine": "world Resolve Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopHandle emptyName PopName ReleaseName PushBool"
+  },
+  "Script_ChooseBestWeapon": {
+    "Script_ChooseBestWeapon": "fn_1_2FB500",
+    "$argument": "Script_ChooseBestWeaponArgs",
+    "GetArsenal": "fn_1_40FFC",
+    "ChooseBestWeapon": "fn_1_2FA8D4",
+    "GetTypeFromString": "fn_1_3DA2F4",
+    "$engine": "world Resolve Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopHandle emptyName PopName ReleaseName PushHandle"
+  },
+  "ShooterTarget": {
+    "ClearTargetPoint": "fn_1_3B8F50"
+  },
+  "ShooterLaunch": {
+    "LaunchProjectiles": "fn_1_3B9184",
+    "LaunchProjectile": "fn_1_3B7C04",
+    "$engine": "world Resolve"
+  },
+  "ShooterRemove": {
+    "RemoveProjectiles": "fn_1_3B9254",
+    "RemoveEntity": "fn_1_181E6C",
+    "$engine": "world Resolve",
+    "GetProjectiles": "fn_1_3B931C"
+  },
+  "Script_Shooter_DropBombs": {
+    "Script_Shooter_DropBombs": "fn_1_3B9324",
+    "DropBombs": "fn_1_3B8C50",
+    "GetShooter": "fn_1_406F8",
+    "expectedArgs": "lbl_1_data_33A0C",
+    "AppendUnsigned": "fn_1_147508",
+    "Velocity": "fn_1_297054",
+    "PopVector": "fn_1_278A00",
+    "$engine": "world Resolve Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopHandle"
+  },
+  "Script_Shooter_PrepareProjectiles": {
+    "Script_Shooter_PrepareProjectiles": "fn_1_3B94F4",
+    "PrepareProjectiles": "fn_1_3B8F5C",
+    "GetShooter": "fn_1_406F8",
+    "$argument": "Shooter_PrepareProjectilesArgs",
+    "$engine": "world Resolve Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopHandle"
+  },
+  "Script_Shooter_LaunchProjectiles": {
+    "Script_Shooter_LaunchProjectiles": "fn_1_3B965C",
+    "LaunchProjectiles": "fn_1_3B9184",
+    "GetShooter": "fn_1_406F8",
+    "$argument": "Shooter_LaunchProjectilesArgs",
+    "$engine": "world Resolve Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopHandle"
+  },
+  "Script_Shooter_RemoveProjectiles": {
+    "Script_Shooter_RemoveProjectiles": "fn_1_3B97C4",
+    "RemoveProjectiles": "fn_1_3B9254",
+    "GetShooter": "fn_1_406F8",
+    "$argument": "Shooter_RemoveProjectilesArgs",
+    "$engine": "world Resolve Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopHandle"
+  },
+  "Script_Shooter_SetTargetPoint": {
+    "Script_Shooter_SetTargetPoint": "fn_1_3B992C",
+    "SetTargetPoint": "fn_1_3B8EE0",
+    "GetShooter": "fn_1_406F8",
+    "$argument": "Shooter_SetTargetPointArgs",
+    "PopVector": "fn_1_278A00",
+    "$engine": "world Resolve Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopHandle"
+  },
+  "Script_Shooter_ClearTargetPoint": {
+    "Script_Shooter_ClearTargetPoint": "fn_1_3B9AB4",
+    "ClearTargetPoint": "fn_1_3B8F50",
+    "GetShooter": "fn_1_406F8",
+    "$argument": "Shooter_ClearTargetPointArgs",
+    "$engine": "world Resolve Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopHandle"
+  },
+  "ShooterPrepare": {
+    "PrepareProjectiles": "fn_1_3B8F5C",
+    "shooterProperties": "lbl_1_bss_31720",
+    "CreateAndPrepareProjectile": "fn_1_3B7818",
+    "InsertProjectile": "fn_1_4A290",
+    "$engine": "world MakeHandle"
+  },
+  "ShooterPrepareSingle": {
+    "PrepareSingleScriptedProjectile": "fn_1_3B9090",
+    "shooterProperties": "lbl_1_bss_31720",
+    "CreateAndPrepareProjectile": "fn_1_3B7818",
+    "InsertProjectile": "fn_1_4A290",
     "$engine": "world MakeHandle"
   }
 }

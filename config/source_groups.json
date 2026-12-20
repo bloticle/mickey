@@ -1252,6 +1252,32 @@
     "Script_GetMinAngle",
     "Script_GetMaxAngle",
     "WeaponVacuum",
-    "WeaponChargeTarget"
+    "WeaponChargeTarget",
+    "WeaponTypeFromName"
+  ],
+  "Code/Engine/Components/ArsenalComponent.cpp": [
+    "ArsenalCurrent",
+    "ArsenalSelect",
+    "ArsenalChoose",
+    "ArsenalActivate",
+    "ArsenalActivateNamed",
+    "Script_GetActiveWeapon",
+    "Script_GetEmptyWeapon",
+    "Script_SetActiveWeapon",
+    "Script_SetActiveWeaponByName",
+    "Script_ChooseBestWeapon"
+  ],
+  "Code/Engine/Components/ShooterComponent.cpp": [
+    "ShooterTarget",
+    "ShooterLaunch",
+    "ShooterRemove",
+    "Script_Shooter_DropBombs",
+    "Script_Shooter_PrepareProjectiles",
+    "Script_Shooter_LaunchProjectiles",
+    "Script_Shooter_RemoveProjectiles",
+    "Script_Shooter_SetTargetPoint",
+    "Script_Shooter_ClearTargetPoint",
+    "ShooterPrepare",
+    "ShooterPrepareSingle"
   ]
 }

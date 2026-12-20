@@ -1,0 +1,18 @@
+{
+  "ArsenalChildren": {
+    "start": "0x002F97F0",
+    "end": "0x002F9998",
+    "bindings": {
+      "GetChildren": "fn_1_3620",
+      "ChildAt": "fn_1_311F74",
+      "CountChildren": "fn_1_311FF8",
+      "GetWeapon": "fn_1_40F54",
+      "GetEmptyWeapon": "fn_1_2F97F0",
+      "GetAllWeapons": "fn_1_2F98E4",
+      "GetShotsLeft": "fn_1_3DA8F0",
+      "InsertWeapon": "fn_1_2F9998",
+      "$engine": "world MakeHandle"
+    },
+    "flags": []
+  }
+}

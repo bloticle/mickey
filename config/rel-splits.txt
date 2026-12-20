@@ -13258,3 +13258,69 @@ Code/Engine/Components/WeaponVacuum.cpp:
 
 Code/Engine/Components/WeaponChargeTarget.cpp:
     .text start:0x003DAB6C end:0x003DAC98
+
+Code/Engine/Components/WeaponTypeFromName.cpp:
+    .text start:0x003DA2F4 end:0x003DA368
+
+Code/Engine/Components/ArsenalCurrent.cpp:
+    .text start:0x002F975C end:0x002F97F0
+
+Code/Engine/Components/ArsenalSelect.cpp:
+    .text start:0x002FA6C8 end:0x002FA814
+
+Code/Engine/Components/ArsenalChoose.cpp:
+    .text start:0x002FA8D4 end:0x002FA910
+
+Code/Engine/Components/ArsenalActivate.cpp:
+    .text start:0x002FAA70 end:0x002FAB04
+
+Code/Engine/Components/ArsenalActivateNamed.cpp:
+    .text start:0x002FAB04 end:0x002FABCC
+
+Code/Engine/Components/Script_GetActiveWeapon.cpp:
+    .text start:0x002FAF6C end:0x002FB0C8
+
+Code/Engine/Components/Script_GetEmptyWeapon.cpp:
+    .text start:0x002FB0C8 end:0x002FB224
+
+Code/Engine/Components/Script_SetActiveWeapon.cpp:
+    .text start:0x002FB224 end:0x002FB370
+
+Code/Engine/Components/Script_SetActiveWeaponByName.cpp:
+    .text start:0x002FB370 end:0x002FB500
+
+Code/Engine/Components/Script_ChooseBestWeapon.cpp:
+    .text start:0x002FB500 end:0x002FB6A0
+
+Code/Engine/Components/ShooterTarget.cpp:
+    .text start:0x003B8F50 end:0x003B8F5C
+
+Code/Engine/Components/ShooterLaunch.cpp:
+    .text start:0x003B9184 end:0x003B9254
+
+Code/Engine/Components/ShooterRemove.cpp:
+    .text start:0x003B9254 end:0x003B9324
+
+Code/Engine/Components/Script_Shooter_DropBombs.cpp:
+    .text start:0x003B9324 end:0x003B94F4
+
+Code/Engine/Components/Script_Shooter_PrepareProjectiles.cpp:
+    .text start:0x003B94F4 end:0x003B965C
+
+Code/Engine/Components/Script_Shooter_LaunchProjectiles.cpp:
+    .text start:0x003B965C end:0x003B97C4
+
+Code/Engine/Components/Script_Shooter_RemoveProjectiles.cpp:
+    .text start:0x003B97C4 end:0x003B992C
+
+Code/Engine/Components/Script_Shooter_SetTargetPoint.cpp:
+    .text start:0x003B992C end:0x003B9AB4
+
+Code/Engine/Components/Script_Shooter_ClearTargetPoint.cpp:
+    .text start:0x003B9AB4 end:0x003B9C1C
+
+Code/Engine/Components/ShooterPrepare.cpp:
+    .text start:0x003B8F5C end:0x003B9090
+
+Code/Engine/Components/ShooterPrepareSingle.cpp:
+    .text start:0x003B9090 end:0x003B9184

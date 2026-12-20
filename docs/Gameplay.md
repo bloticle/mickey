@@ -96,6 +96,12 @@ The three adjacent fields starting at 0x78 use floating-point loads and stores. 
 
 The [brain](../Code/Game/AI/Brain.h) stores a behavior array at offset `0x94` and its count at `0x98`. The [lookup](../Code/Game/AI/BehaviorLookup.cpp) compares each behavior's factory with the factory at `0x5C9B8`. The same loop serves [eleven behaviors](BehaviorNames.md#brain-behavior-lookups), including the Shadow Blot's ground and inhale behaviors.
 
+## Choosing a weapon
+
+The [arsenal](../Code/Engine/Components/ArsenalComponent.cpp) looks for weapons on the owner's children. At `0x2FA6C8`, the selection loop calls a scoring function for each weapon. A score must be positive and strictly greater than the best score seen. A tie keeps the first candidate. If no candidate qualifies, the result is an empty handle.
+
+The Lua command `ChooseBestWeapon` supplies a target and a weapon type. The [type lookup](../Code/Engine/Components/WeaponComponent.cpp) compares five interned names and returns 5 for an unknown name. Selection and activation are separate calls. Setting the active weapon by name checks that the child exists and has a weapon component before changing the property and updating the attack animation.
+
 ## What happens when a weapon fires?
 
 The [weapon component](../Code/Engine/Components/WeaponComponent.cpp) contains the Lua commands, property accessors, firing logic and timer update. The early Wii prototype supplies the filename. The Wii U symbols suggest names for methods such as `GetShooterToUse` and `CanChargeTarget`. The branch conditions and field offsets come from EM1.
@@ -106,6 +112,17 @@ The [weapon component](../Code/Engine/Components/WeaponComponent.cpp) contains t
 4. `StopFiringWeapon` at `0x3DB0D4` disables the volume for method 1 and updates the refire timer for every method. The timer interpolates between the configured minimum and maximum using a random integer divided by 32767. Each update subtracts the owner's delta time while the timer is positive.
 
 The Lua wrappers for firing and stopping discard the engine's return value. The shot queries return `-1` if the owner or weapon is missing, so scripts see the same value as they would for unlimited ammunition. The range, angle and turnaround queries default to zero.
+
+### Scripted projectiles
+
+The [shooter](../Code/Engine/Components/ShooterComponent.cpp) tracks prepared projectile handles in a [list](../Code/Engine/Components/ShooterComponent.h) at offset `0x3C`. The weapon and entity scripts share this layout.
+
+* Preparation refuses to overwrite a nonempty list. Batch preparation keeps successful entries and continues after a creation failure. The return value records whether every creation succeeded.
+* Single preparation at `0x3B9090` rejects indices greater than the spawn count. An index equal to the count reaches the creation routine.
+* Launch returns false for an empty list. Otherwise it tries every entry, including those after a failed launch or missing entity, then clears the count. The Lua command discards the success flag.
+* Removal retains each resolved entity across the call that removes it from the world, releases the reference and clears the count.
+
+The child enumeration and target point setter remain drafts. The early EM2 Wii build supplies the filenames for both components.
 
 ## Movement commands
 

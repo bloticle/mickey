@@ -1,3 +1,4 @@
+#include "Components/ShooterComponent.h"
 #include "Components/Collider.h"
 #include "Scripting/ScriptArgs.h"
 #include "Entities/ActorView.h"
@@ -18,12 +19,6 @@ struct SplineFollower {
     int progress;
     char unknown70[11];
     bool finished;
-};
-struct ShooterProperties {
-    PropertyDescriptor* target;
-    PropertyDescriptor* speed;
-    PropertyDescriptor* unknown08[2];
-    PropertyDescriptor* deliveryMethod;
 };
 struct Trigger : Unresolved<0x310, 0x334, ComponentProperties> {
     virtual void Activate(EntityView*) = 0;
@@ -53,13 +48,11 @@ void SetVelocity(MotionController*, const PropertyTriple&, bool);
 Collider* GetPhysicsMotion(EntityView*);
 const bool* GetMotionLock(Collider*);
 extern const float radiansPerDegree, zero;
-extern ShooterProperties shooterProperties;
 extern PropertyDescriptor* rotatorProperties[];
 extern PropertyDescriptor* spawnerProperties[];
 extern PropertyDescriptor* cameraProperties[];
 Rotator* GetRotator(EntityView*);
 SplineFollower* GetFollower(EntityView*);
-ComponentProperties* GetShooter(EntityView*);
 ComponentProperties* GetSpawner(EntityView*);
 void* GetVulnerability(EntityView*);
 void SetVulnerability(void*, int, float);

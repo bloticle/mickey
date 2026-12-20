@@ -118,7 +118,7 @@ Offsets are hexadecimal and relative to the indicated REL section. Regenerate wi
 | `CameraReset` | [107E4](../Code/Game/SceneApp/CameraController.cpp) | 12430 | 1AA7 |
 | `CameraResetSD` | [10958](../Code/Game/SceneApp/CameraController.cpp) | 12480 | 1AB3 |
 | `CanEntitiesCollide` | 37EEEC | 37F3F4 | 23E36 |
-| `ChooseBestWeapon` | 2FB500 | 2FB840 | 1F5C6 |
+| `ChooseBestWeapon` | [2FB500](../Code/Engine/Components/ArsenalComponent.cpp) | 2FB840 | 1F5C6 |
 | `CleanLoadLevel` | [2F314](../Code/Game/SceneApp/SceneScripts.cpp) | 3A5F4 | 4339 |
 | `ClearAllCameraAttributes` | [105BC](../Code/Game/SceneApp/CameraController.cpp) | 12250 | 19FF |
 | `ClearAllCameraAttributesSD` | [10374](../Code/Game/SceneApp/CameraController.cpp) | 122F0 | 1A36 |
@@ -218,7 +218,7 @@ Offsets are hexadecimal and relative to the indicated REL section. Regenerate wi
 | `ForEachEntityInGroup` | 26D828 | 2700D4 | 18D2C |
 | `ForEachEntityInPrefab` | 26D95C | 270124 | 18D41 |
 | `FreezeCamera` | [11604](../Code/Game/SceneApp/CameraController.cpp) | 12840 | 1BC6 |
-| `GetActiveWeapon` | 2FAF6C | 2FB700 | 1F581 |
+| `GetActiveWeapon` | [2FAF6C](../Code/Engine/Components/ArsenalComponent.cpp) | 2FB700 | 1F581 |
 | `GetAutoTarget_Player` | [90E28](../Code/Engine/Components/MickeyPlayerControllerComponent.cpp) | 91F64 | 7F69 |
 | `GetCamera` | 269FFC | 26F314 | 18B38 |
 | `GetCameraPosition` | [114EC](../Code/Game/SceneApp/CameraController.cpp) | 127F0 | 1BB4 |
@@ -235,7 +235,7 @@ Offsets are hexadecimal and relative to the indicated REL section. Regenerate wi
 | `GetDistanceBetweenEntities` | [26763C](../Code/Engine/Scripting/EntityScripts.cpp) | 268618 | 18467 |
 | `GetElapsedTime` | [268F98](../Code/Engine/Scripting/WorldScripts.cpp) | 26EEB4 | 18A95 |
 | `GetElementCount` | [26710C](../Code/Engine/Scripting/PropertyScripts.cpp) | 268848 | 183AD |
-| `GetEmptyWeapon` | 2FB0C8 | 2FB750 | 1F591 |
+| `GetEmptyWeapon` | [2FB0C8](../Code/Engine/Components/ArsenalComponent.cpp) | 2FB750 | 1F591 |
 | `GetEntity` | [2693C4](../Code/Engine/Scripting/WorldScripts.cpp) | 26F184 | 18B08 |
 | `GetEntityGroupSize` | [26D614](../Code/Engine/Scripting/WorldScripts.cpp) | 270174 | 18922 |
 | `GetFacing` | [26B9F0](../Code/Engine/Scripting/WorldScripts.cpp) | 26F774 | 18C0E |
@@ -393,8 +393,8 @@ Offsets are hexadecimal and relative to the indicated REL section. Regenerate wi
 | `SaveQuestGlobal` | 209D38 | 20A028 | 150FA |
 | `Script_UnlockAllExtras` | [11333C](../Code/Game/SceneApp/Collectibles.cpp) | 113558 | EF3C |
 | `SendReachedPositionEvent` | [2D555C](../Code/Game/AI/BrainMovement.cpp) | 2D9534 | 1AD2E |
-| `SetActiveWeapon` | 2FB224 | 2FB7A0 | 1F5A0 |
-| `SetActiveWeaponByName` | 2FB370 | 2FB7F0 | 1F5B0 |
+| `SetActiveWeapon` | [2FB224](../Code/Engine/Components/ArsenalComponent.cpp) | 2FB7A0 | 1F5A0 |
+| `SetActiveWeaponByName` | [2FB370](../Code/Engine/Components/ArsenalComponent.cpp) | 2FB7F0 | 1F5B0 |
 | `SetAppCulled` | [267870](../Code/Engine/Scripting/EntityScripts.cpp) | 268B18 | 18403 |
 | `SetBlotTentacleThreeBlockerInfo` | 67240 | 674D0 | 5ECC |
 | `SetBlotTentacleThreeStayHiddenTime` | 67014 | 67480 | 5EA9 |
@@ -507,12 +507,12 @@ Offsets are hexadecimal and relative to the indicated REL section. Regenerate wi
 | `SetVulnerability` | [264088](../Code/Engine/Scripting/EntityScripts.cpp) | 2682A8 | 182A4 |
 | `SetWallPushingEnabled` | [9C754](../Code/Engine/Components/MickeyPlayerMotionControllerComponent.cpp) | 9C9F4 | 8640 |
 | `ShakeCamera` | [F508](../Code/Game/SceneApp/CameraController.cpp) | 12020 | 1979 |
-| `Shooter_ClearTargetPoint` | 3B9AB4 | 3B9E0C | 255BB |
-| `Shooter_DropBombs` | 3B9324 | 3B9C7C | 25543 |
-| `Shooter_LaunchProjectiles` | 3B965C | 3B9D1C | 25570 |
-| `Shooter_PrepareProjectiles` | 3B94F4 | 3B9CCC | 25555 |
-| `Shooter_RemoveProjectiles` | 3B97C4 | 3B9D6C | 2558A |
-| `Shooter_SetTargetPoint` | 3B992C | 3B9DBC | 255A4 |
+| `Shooter_ClearTargetPoint` | [3B9AB4](../Code/Engine/Components/ShooterComponent.cpp) | 3B9E0C | 255BB |
+| `Shooter_DropBombs` | [3B9324](../Code/Engine/Components/ShooterComponent.cpp) | 3B9C7C | 25543 |
+| `Shooter_LaunchProjectiles` | [3B965C](../Code/Engine/Components/ShooterComponent.cpp) | 3B9D1C | 25570 |
+| `Shooter_PrepareProjectiles` | [3B94F4](../Code/Engine/Components/ShooterComponent.cpp) | 3B9CCC | 25555 |
+| `Shooter_RemoveProjectiles` | [3B97C4](../Code/Engine/Components/ShooterComponent.cpp) | 3B9D6C | 2558A |
+| `Shooter_SetTargetPoint` | [3B992C](../Code/Engine/Components/ShooterComponent.cpp) | 3B9DBC | 255A4 |
 | `Show` | [263E38](../Code/Engine/Scripting/EntityScripts.cpp) | 267DA8 | 14B0F |
 | `ShowDropdownCounter` | EE4EC | EE7F4 | CB3F |
 | `ShowHud` | [74C8](../Code/Game/SceneApp/Hud.cpp) | 81E4 | CD8 |

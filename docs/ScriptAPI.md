@@ -118,7 +118,7 @@ Run `python -m tools.script_arguments` after rebuilding the engine index to refr
 | `CameraReset` | 0 | `MickeyCameraController_CameraReset` | `0107E4` | [CameraController.cpp](../Code/Game/SceneApp/CameraController.cpp) |
 | `CameraResetSD` | 1 | `MickeyCameraController_CameraResetSD` | `010958` | [CameraController.cpp](../Code/Game/SceneApp/CameraController.cpp) |
 | `CanEntitiesCollide` | 2 |  | `37EEEC` |  |
-| `ChooseBestWeapon` | 3 | `Script_ChooseBestWeapon` | `2FB500` |  |
+| `ChooseBestWeapon` | 3 | `Script_ChooseBestWeapon` | `2FB500` | [ArsenalComponent.cpp](../Code/Engine/Components/ArsenalComponent.cpp) |
 | `CleanLoadLevel` | 1 | `SceneApp::IScriptCleanLoadLevel` | `02F314` | [SceneScripts.cpp](../Code/Game/SceneApp/SceneScripts.cpp) |
 | `ClearAllCameraAttributes` | 0 | `MickeyCameraController_ClearAllCameraOverrides` | `0105BC` | [CameraController.cpp](../Code/Game/SceneApp/CameraController.cpp) |
 | `ClearAllCameraAttributesSD` | 1 | `MickeyCameraController_ClearAllCameraOverridesSD` | `010374` | [CameraController.cpp](../Code/Game/SceneApp/CameraController.cpp) |
@@ -218,7 +218,7 @@ Run `python -m tools.script_arguments` after rebuilding the engine index to refr
 | `ForEachEntityInGroup` | - |  | `26D828` |  |
 | `ForEachEntityInPrefab` | - |  | `26D95C` |  |
 | `FreezeCamera` | 0 | `MickeyCameraController_FreezeCamera` | `011604` | [CameraController.cpp](../Code/Game/SceneApp/CameraController.cpp) |
-| `GetActiveWeapon` | 1 | `Script_GetActiveWeapon` | `2FAF6C` |  |
+| `GetActiveWeapon` | 1 | `Script_GetActiveWeapon` | `2FAF6C` | [ArsenalComponent.cpp](../Code/Engine/Components/ArsenalComponent.cpp) |
 | `GetAutoTarget_Player` | 0 | `MickeyPlayerController_GetAutoTarget` | `090E28` | [MickeyPlayerControllerComponent.cpp](../Code/Engine/Components/MickeyPlayerControllerComponent.cpp) |
 | `GetCamera` | 1 | `Call_GetCamera` | `269FFC` |  |
 | `GetCameraPosition` | 0 | `MickeyCameraController_GetCameraPosition` | `0114EC` | [CameraController.cpp](../Code/Game/SceneApp/CameraController.cpp) |
@@ -235,7 +235,7 @@ Run `python -m tools.script_arguments` after rebuilding the engine index to refr
 | `GetDistanceBetweenEntities` | 2 | `Script_GetDistanceBetweenEntities` | `26763C` | [EntityScripts.cpp](../Code/Engine/Scripting/EntityScripts.cpp) |
 | `GetElapsedTime` | 0 | `CallF_GetElapsedTime` | `268F98` | [WorldScripts.cpp](../Code/Engine/Scripting/WorldScripts.cpp) |
 | `GetElementCount` | 2 |  | `26710C` | [PropertyScripts.cpp](../Code/Engine/Scripting/PropertyScripts.cpp) |
-| `GetEmptyWeapon` | 1 | `Script_GetEmptyWeapon` | `2FB0C8` |  |
+| `GetEmptyWeapon` | 1 | `Script_GetEmptyWeapon` | `2FB0C8` | [ArsenalComponent.cpp](../Code/Engine/Components/ArsenalComponent.cpp) |
 | `GetEntity` | 1 | `Call_GetEntity` | `2693C4` | [WorldScripts.cpp](../Code/Engine/Scripting/WorldScripts.cpp) |
 | `GetEntityGroupSize` | 1 |  | `26D614` | [WorldScripts.cpp](../Code/Engine/Scripting/WorldScripts.cpp) |
 | `GetFacing` | 1 | `Call_GetFacing` | `26B9F0` | [WorldScripts.cpp](../Code/Engine/Scripting/WorldScripts.cpp) |
@@ -393,8 +393,8 @@ Run `python -m tools.script_arguments` after rebuilding the engine index to refr
 | `SaveQuestGlobal` | 1 | `ScriptSaveQuestGlobal` | `209D38` |  |
 | `Script_UnlockAllExtras` | 1 |  | `11333C` | [Collectibles.cpp](../Code/Game/SceneApp/Collectibles.cpp) |
 | `SendReachedPositionEvent` | 1 | `Script_SendReachedPositionEvent` | `2D555C` | [BrainMovement.cpp](../Code/Game/AI/BrainMovement.cpp) |
-| `SetActiveWeapon` | 2 | `Script_SetActiveWeapon` | `2FB224` |  |
-| `SetActiveWeaponByName` | 2 | `Script_SetActiveWeaponByName` | `2FB370` |  |
+| `SetActiveWeapon` | 2 | `Script_SetActiveWeapon` | `2FB224` | [ArsenalComponent.cpp](../Code/Engine/Components/ArsenalComponent.cpp) |
+| `SetActiveWeaponByName` | 2 | `Script_SetActiveWeaponByName` | `2FB370` | [ArsenalComponent.cpp](../Code/Engine/Components/ArsenalComponent.cpp) |
 | `SetAppCulled` | 1 |  | `267870` | [EntityScripts.cpp](../Code/Engine/Scripting/EntityScripts.cpp) |
 | `SetBlotTentacleThreeBlockerInfo` | 2 |  | `067240` |  |
 | `SetBlotTentacleThreeStayHiddenTime` | 2 |  | `067014` |  |
@@ -507,12 +507,12 @@ Run `python -m tools.script_arguments` after rebuilding the engine index to refr
 | `SetVulnerability` | 3 |  | `264088` | [EntityScripts.cpp](../Code/Engine/Scripting/EntityScripts.cpp) |
 | `SetWallPushingEnabled` | 2 | `MMC_SetWallPushingEnabled` | `09C754` | [MickeyPlayerMotionControllerComponent.cpp](../Code/Engine/Components/MickeyPlayerMotionControllerComponent.cpp) |
 | `ShakeCamera` | 6 | `MickeyCameraController_Shake` | `00F508` | [CameraController.cpp](../Code/Game/SceneApp/CameraController.cpp) |
-| `Shooter_ClearTargetPoint` | 1 |  | `3B9AB4` |  |
-| `Shooter_DropBombs` | 1+ |  | `3B9324` |  |
-| `Shooter_LaunchProjectiles` | 1 |  | `3B965C` |  |
-| `Shooter_PrepareProjectiles` | 1 |  | `3B94F4` |  |
-| `Shooter_RemoveProjectiles` | 1 |  | `3B97C4` |  |
-| `Shooter_SetTargetPoint` | 2 |  | `3B992C` |  |
+| `Shooter_ClearTargetPoint` | 1 |  | `3B9AB4` | [ShooterComponent.cpp](../Code/Engine/Components/ShooterComponent.cpp) |
+| `Shooter_DropBombs` | 1+ |  | `3B9324` | [ShooterComponent.cpp](../Code/Engine/Components/ShooterComponent.cpp) |
+| `Shooter_LaunchProjectiles` | 1 |  | `3B965C` | [ShooterComponent.cpp](../Code/Engine/Components/ShooterComponent.cpp) |
+| `Shooter_PrepareProjectiles` | 1 |  | `3B94F4` | [ShooterComponent.cpp](../Code/Engine/Components/ShooterComponent.cpp) |
+| `Shooter_RemoveProjectiles` | 1 |  | `3B97C4` | [ShooterComponent.cpp](../Code/Engine/Components/ShooterComponent.cpp) |
+| `Shooter_SetTargetPoint` | 2 |  | `3B992C` | [ShooterComponent.cpp](../Code/Engine/Components/ShooterComponent.cpp) |
 | `Show` | 1 | `Unhide` | `263E38` | [EntityScripts.cpp](../Code/Engine/Scripting/EntityScripts.cpp) |
 | `ShowDropdownCounter` | 2 | `DropDownCounter_ShowDropdownCounter` | `0EE4EC` |  |
 | `ShowHud` | 0 |  | `0074C8` | [Hud.cpp](../Code/Game/SceneApp/Hud.cpp) |
