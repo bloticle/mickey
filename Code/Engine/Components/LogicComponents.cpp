@@ -222,35 +222,4 @@ void InitLogic(ComponentProperties* self) {
     InitComponent(self);
 }
 #endif
-
-#define LOGIC_COPY(Type, Size) \
-    void* Construct##Type(void*, const ComponentProperties*); \
-    void* CopyLogic##Type(ComponentProperties*, const ComponentProperties* source) { \
-        unsigned tag = 0; \
-        void* copy = NiNewObject(Size, &tag); \
-        if (copy) copy = Construct##Type(copy, source); \
-        return copy; \
-    }
-#ifdef RANGE_CopyLogicBranch
-LOGIC_COPY(Branch, 0x2C)
-#endif
-#ifdef RANGE_CopyLogicListener
-LOGIC_COPY(Listener, 0x30)
-#endif
-#ifdef RANGE_CopyLogicCase
-LOGIC_COPY(Case, 0x38)
-#endif
-#ifdef RANGE_CopyLogicCompare
-LOGIC_COPY(Compare, 0x2C)
-#endif
-#ifdef RANGE_CopyLogicCounter
-LOGIC_COPY(Counter, 0x2C)
-#endif
-#ifdef RANGE_CopyLogicRelay
-LOGIC_COPY(Relay, 0x2C)
-#endif
-#ifdef RANGE_CopyLogicTimer
-LOGIC_COPY(Timer, 0x34)
-#endif
-#undef LOGIC_COPY
 }

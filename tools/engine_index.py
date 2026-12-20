@@ -183,11 +183,11 @@ def dispatch_rows(components):
             continue
         seen.add(base)
         # Require a code reference to the base, both header gaps and all
-        # function relocations through the descriptor getter. Later entries
+        # function relocations through the context factory. Later entries
         # vary by component and are deliberately left out.
         if base not in bases:
             raise ValueError(f'{name} has no reference to .data+{base:X}')
-        for offset in range(0, 0x310, 4):
+        for offset in range(0, 0x314, 4):
             ref = data.get(base + offset)
             if offset in (0, 4, 0x10, 0x14):
                 if ref:
@@ -199,6 +199,35 @@ def dispatch_rows(components):
             if offset in expected and ref[3] != expected[offset]:
                 raise ValueError(f'Unexpected method for {name} at {offset:X}')
             yield name, base, offset, ref[3]
+
+
+def check_context_factories(db):
+    """Check the factory slot, constructor call and installed dispatch table."""
+    symbols = reference()[3]
+    units = json.loads(Path('config/gameplay_bindings.json').read_text())
+    for unit, bindings in units.items():
+        if not unit.startswith('ContextFactory_'):
+            continue
+        component = unit.removeprefix('ContextFactory_')
+        factory = symbols[bindings['Create' + component + 'WithContext']][2]
+        constructor_name = 'Construct' + component + 'WithContext'
+        constructor = symbols[bindings[constructor_name]][2]
+        row = db.execute('''SELECT d.base FROM dispatch d JOIN call c ON c.caller=d.target
+                            WHERE d.component=? AND d.offset=0x310 AND d.target=? AND c.target=?''',
+                         (component, factory, constructor)).fetchone()
+        if not row:
+            raise ValueError(f'Wrong factory or constructor for {component}')
+        context = units.get('ContextCtor_' + component)
+        default = units.get('DefaultCtor_' + component)
+        if not context and not default:
+            continue
+        if not context or not default or symbols[context[constructor_name]][2] != constructor:
+            raise ValueError(f'Unpaired constructors for {component}')
+        for role in ('componentDispatch', 'componentType'):
+            if context[role] != default[role]:
+                raise ValueError(f'Inconsistent {role} for {component}')
+        if symbols[context['componentDispatch']][2] != row[0]:
+            raise ValueError(f'Incorrect dispatch table for {component}')
 
 
 def index_interface_dispatch(db):
@@ -682,6 +711,7 @@ def build(with_references):
                         for site, (mod, slot, kind, value, field) in refs.items()))
     components = list(component_rows())
     db.executemany('INSERT INTO dispatch VALUES (?,?,?,?)', dispatch_rows(components))
+    check_context_factories(db)
     index_interface_dispatch(db)
     index_metadata(db)
     index_readers(db)

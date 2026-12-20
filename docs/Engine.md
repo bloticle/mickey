@@ -22,7 +22,7 @@ python -m tools.engine_index --query "SELECT method,signature FROM wiiu_method W
 | call, dependencies | Direct PowerPC branch-and-link instructions and unconditional branches to other known function starts. The latter include potential tail calls. Indirect calls and unresolved destinations are omitted. DOL addresses are virtual and REL code addresses are section offsets. |
 | missing | Calls from source-owned symbols to unowned functions, grouped by target. Caller counts include repeated template instantiations. |
 | relocation | REL .text and .data relocations, including the byte offset of the relocated field. DOL targets use virtual addresses. |
-| component, dispatch | [Component evidence](ComponentLookup.md) and function pointers from the associated tables through offset 0x30C. These are observed byte offsets from the primary table address. Secondary headers occupy space within this range. |
+| component, dispatch | [Component evidence](ComponentLookup.md) and function pointers from the associated tables through offset 0x310. These are observed byte offsets from the primary table address. Secondary headers occupy space within this range. |
 | metadata, component_methods | The three metadata methods for each dispatch table, with source paths. Storage offsets are relative to .bss. A count with a base method is the increment added to the base count. |
 | property_method, reader, writer, property_override | Base methods for property queries, typed reads and typed writes. The component_methods view only attaches these names when the target also matches the indexed slot. |
 | interface_forward | Paired secondary and primary method slots with the adjusting entry and the implementation it branches to. |
@@ -192,6 +192,10 @@ The callback addresses are REL .text offsets. Field names outside the registered
 
 The [shared base initializer](../Code/Engine/Components/ComponentHeader.cpp) temporarily installs the reference-counted object table, clears the object reference count and increments the global object count with interrupts disabled. It then initializes the secondary interface, installs the component dispatch pointers, clears the property array and owner, sets bits 3 through 7 of the flags byte to 0x20 and retains the category name. Both paths leave the low three flag bits intact. Neither reads the additional context argument.
 
+The [context factories](../Code/Engine/Components/ComponentFactories.cpp) at slot 0x310 allocate the full object and pass their second argument to a separate constructor. The index verifies 35 of these calls against the retail slot and constructor target. The purpose of that argument remains provisional.
+
+For 20 of those components, the [default and context constructors](../Code/Engine/Components/ComponentConstruction.cpp) install the same tables and initialize the same fields. Neither constructor reads the context in these pairs. The shared code initializes the property array, clears the owner and defaults, and retains the component type. The constructor bodies are compiled separately at both retail locations. LogicTimer starts with zero remaining time and its alternate flag set. Explode starts with zero delay and no pending explosion.
+
 The index checks the dispatch table against the component name slot and follows calls into property constructors. It records a field only when both creation paths agree on its offset and its value table. The offset points to the property wrapper, including its dispatch pointer.
 
 ```sql
@@ -307,7 +311,7 @@ The [logic components](../Code/Engine/Components/LogicComponents.cpp) send event
 | Relay | 78 |
 | Counter | 79 and 80 |
 | Case | 83 plus the selected case number. Random selection uses the remainder after division by the case count. |
-| Timer | 100 followed by 101 or 102. The alternate flag flips after dispatch. |
+| Timer | 100 followed by 101 or 102. The first firing selects 102. The alternate flag flips after dispatch. |
 
 The [timer properties](../Code/Engine/Components/LogicTimer.h) are ordered by the descriptor array at .bss+0x2CAA8. Initialization and expiration both select an interval. Random mode interpolates between the minimum and maximum with a divisor of 32767 and a fused multiply-add.
 

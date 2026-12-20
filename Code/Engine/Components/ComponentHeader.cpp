@@ -62,4 +62,23 @@ void InitAudioLink(PropertyArray<void*>* links, unsigned) {
     links->capacity = 0;
 }
 #endif
+
+#ifdef RANGE_ComponentValuesInit
+void InitValues(PropertyArray<PropertyValue*>* values, unsigned) {
+    values->data = 0;
+    values->count = 0;
+    values->capacity = 0;
+}
+#endif
+
+#ifdef RANGE_ComponentObjectInit
+extern const char objectDispatch[];
+extern unsigned liveObjects;
+ComponentHeader* InitObject(ComponentHeader* self) {
+    self->dispatch = objectDispatch;
+    self->references = 0;
+    IncrementReference(liveObjects);
+    return self;
+}
+#endif
 }

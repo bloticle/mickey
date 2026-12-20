@@ -2,14 +2,14 @@
 
 Counts cover linked source ranges in the mixed build. Eight bytes of DOL zero-initialized arena state are excluded from file totals. The REL exception index remains unrecovered. Offsets and addresses are hexadecimal. BSS occupies no file bytes.
 
-**1,146,484 of 14,124,120 file bytes** are attributed to linked source (8.1172%). Both binaries still depend on retail objects.
+**1,155,604 of 14,124,120 file bytes** are attributed to linked source (8.1818%). Both binaries still depend on retail objects.
 
 | Target | Recovered | Remaining |
 |---|---:|---:|
 | sys/main.dol | 3,848 | 7,314,648 |
-| files/MickeyF213923.213924.rel | 1,142,636 | 5,662,988 |
+| files/MickeyF213923.213924.rel | 1,151,756 | 5,653,868 |
 
-Named source files account for 515,068 REL code bytes. Another 290,384 bytes come from shared implementations whose class identities are unresolved.
+Named source files account for 524,188 REL code bytes. Another 290,384 bytes come from shared implementations whose class identities are unresolved.
 
 ## Unidentified REL classes
 
@@ -39,19 +39,20 @@ Named source files account for 515,068 REL code bytes. Another 290,384 bytes com
 | [JPSGeneralEntity.cpp](Code/Engine/Entities/JPSGeneralEntity.cpp) | 7,496 |
 | [ScalarProperty.cpp](Code/Engine/Components/ScalarProperty.cpp) | 7,404 |
 | [PropertyDefaults.cpp](Code/Engine/Components/PropertyDefaults.cpp) | 7,088 |
+| [ComponentConstruction.cpp](Code/Engine/Components/ComponentConstruction.cpp) | 6,872 |
 | [MickeyPlayerControllerComponent.cpp](Code/Engine/Components/MickeyPlayerControllerComponent.cpp) | 6,112 |
 | [PropertyConstruction.cpp](Code/Engine/Components/PropertyConstruction.cpp) | 5,476 |
+| [ComponentFactories.cpp](Code/Engine/Components/ComponentFactories.cpp) | 5,396 |
 | [MickeyPlayerMotionControllerComponent.cpp](Code/Engine/Components/MickeyPlayerMotionControllerComponent.cpp) | 4,012 |
 | [Brush.cpp](Code/Game/SceneApp/Brush.cpp) | 3,984 |
-| [LogicComponents.cpp](Code/Engine/Components/LogicComponents.cpp) | 3,948 |
 | [InterfaceForwarding.cpp](Code/Engine/Components/InterfaceForwarding.cpp) | 3,848 |
 | [ComponentMetadata.cpp](Code/Engine/Components/ComponentMetadata.cpp) | 3,660 |
 | [JPSComponentTemplate.cpp](Code/Engine/Components/JPSComponentTemplate.cpp) | 3,524 |
 | [Hud.cpp](Code/Game/SceneApp/Hud.cpp) | 3,460 |
+| [LogicComponents.cpp](Code/Engine/Components/LogicComponents.cpp) | 3,416 |
 | [DescriptorMethods.cpp](Code/Engine/Components/DescriptorMethods.cpp) | 3,308 |
 | [ComponentInitialization.cpp](Code/Engine/Components/ComponentInitialization.cpp) | 2,972 |
 | [BeetleworxCrawlerSpin.cpp](Code/Game/AI/BeetleworxCrawlerSpin.cpp) | 2,796 |
-| [ComponentFactories.cpp](Code/Engine/Components/ComponentFactories.cpp) | 2,736 |
 | [ReferenceCount.cpp](Code/Engine/ReferenceCount.cpp) | 2,400 |
 | [ScriptArgs.cpp](Code/Engine/Scripting/ScriptArgs.cpp) | 2,048 |
 | [PropertyValue.cpp](Code/Engine/Components/PropertyValue.cpp) | 1,968 |
@@ -67,7 +68,7 @@ Named source files account for 515,068 REL code bytes. Another 290,384 bytes com
 | [EntityTransform.cpp](Code/Engine/Entities/EntityTransform.cpp) | 900 |
 | [HealthComponent.cpp](Code/Engine/Components/HealthComponent.cpp) | 824 |
 | [Archive.cpp](Code/Engine/Archive.cpp) | 784 |
-| [ComponentHeader.cpp](Code/Engine/Components/ComponentHeader.cpp) | 524 |
+| [ComponentHeader.cpp](Code/Engine/Components/ComponentHeader.cpp) | 644 |
 | [PlayerPickupComponent.cpp](Code/Engine/Components/PlayerPickupComponent.cpp) | 520 |
 | [AnimationComponentGB.cpp](Code/Engine/Components/AnimationComponentGB.cpp) | 476 |
 | [DamageReaction.cpp](Code/Game/AI/DamageReaction.cpp) | 328 |
@@ -104,7 +105,7 @@ Named source files account for 515,068 REL code bytes. Another 290,384 bytes com
 | Region | File offset | Address | Bytes | Recovered |
 |---|---:|---:|---:|---:|
 | header + table | 00000000 |  | 324 | 0 |
-| section 1 (code) | 00000144 |  | 4899484 | 807080 |
+| section 1 (code) | 00000144 |  | 4899484 | 816200 |
 | section 2 | 004AC3E0 |  | 170712 | 150000 |
 | section 3 | 004D5EB8 |  | 276 | 4 |
 | section 4 | 004D5FCC |  | 12 | 8 |

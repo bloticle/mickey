@@ -92,3 +92,120 @@ COMPONENT_FACTORY(AIPathDatabaseComponent, 0x30, 0x8) // registration 0x1FFD3C
 #ifdef Factory_PhysicsJigsawComponent
 COMPONENT_FACTORY(PhysicsJigsawComponent, 0x90, 0x14) // registration 0x1FFAD4
 #endif
+
+// Slot 0x310 returns the full component and forwards a context to its constructor.
+#define CONTEXT_FACTORY(Type, Size)                                          \
+    extern "C" void* ConstructWithContext(void*, void*);                      \
+    extern "C" void* Create##Type##WithContext(void*, void* context) {         \
+        unsigned tag = 0;                                                    \
+        void* object = NiNewObject(Size, &tag);                              \
+        if (object) object = ConstructWithContext(object, context);            \
+        return object;                                                       \
+    }
+
+#ifdef RANGE_ContextFactory_AIHintComponent
+CONTEXT_FACTORY(AIHintComponent, 0x2C)
+#endif
+#ifdef RANGE_ContextFactory_AIPathDatabaseComponent
+CONTEXT_FACTORY(AIPathDatabaseComponent, 0x30)
+#endif
+#ifdef RANGE_ContextFactory_ArsenalComponent
+CONTEXT_FACTORY(ArsenalComponent, 0x30)
+#endif
+#ifdef RANGE_ContextFactory_BeamComponent
+CONTEXT_FACTORY(BeamComponent, 0x70)
+#endif
+#ifdef RANGE_ContextFactory_CameraOverrideComponent
+CONTEXT_FACTORY(CameraOverrideComponent, 0x30)
+#endif
+#ifdef RANGE_ContextFactory_ConversationComponent
+CONTEXT_FACTORY(ConversationComponent, 0x40)
+#endif
+#ifdef RANGE_ContextFactory_Cursor3DComponent
+CONTEXT_FACTORY(Cursor3DComponent, 0x140)
+#endif
+#ifdef RANGE_ContextFactory_DecalComponent
+CONTEXT_FACTORY(DecalComponent, 0x38)
+#endif
+#ifdef RANGE_ContextFactory_ExplodeComponent
+CONTEXT_FACTORY(ExplodeComponent, 0x3C)
+#endif
+#ifdef RANGE_ContextFactory_JPSCameraComponent
+CONTEXT_FACTORY(JPSCameraComponent, 0x70)
+#endif
+#ifdef RANGE_ContextFactory_JPSLightReceiverComponent
+CONTEXT_FACTORY(JPSLightReceiverComponent, 0x2C)
+#endif
+#ifdef RANGE_ContextFactory_LifetimeComponent
+CONTEXT_FACTORY(LifetimeComponent, 0x54)
+#endif
+#ifdef RANGE_ContextFactory_LogicBranchComponent
+CONTEXT_FACTORY(LogicBranchComponent, 0x2C)
+#endif
+#ifdef RANGE_ContextFactory_LogicBranchListenerComponent
+CONTEXT_FACTORY(LogicBranchListenerComponent, 0x30)
+#endif
+#ifdef RANGE_ContextFactory_LogicCaseComponent
+CONTEXT_FACTORY(LogicCaseComponent, 0x38)
+#endif
+#ifdef RANGE_ContextFactory_LogicCompareComponent
+CONTEXT_FACTORY(LogicCompareComponent, 0x2C)
+#endif
+#ifdef RANGE_ContextFactory_LogicCounterComponent
+CONTEXT_FACTORY(LogicCounterComponent, 0x2C)
+#endif
+#ifdef RANGE_ContextFactory_LogicRelayComponent
+CONTEXT_FACTORY(LogicRelayComponent, 0x2C)
+#endif
+#ifdef RANGE_ContextFactory_LogicTimerComponent
+CONTEXT_FACTORY(LogicTimerComponent, 0x34)
+#endif
+#ifdef RANGE_ContextFactory_MoodComponent
+CONTEXT_FACTORY(MoodComponent, 0x48)
+#endif
+#ifdef RANGE_ContextFactory_PaintThinnerCounterComponent
+CONTEXT_FACTORY(PaintThinnerCounterComponent, 0xAC)
+#endif
+#ifdef RANGE_ContextFactory_PathVolumeComponent
+CONTEXT_FACTORY(PathVolumeComponent, 0x30)
+#endif
+#ifdef RANGE_ContextFactory_PatrolNodeComponent
+CONTEXT_FACTORY(PatrolNodeComponent, 0x38)
+#endif
+#ifdef RANGE_ContextFactory_PhysicsStimulusComponent
+CONTEXT_FACTORY(PhysicsStimulusComponent, 0x58)
+#endif
+#ifdef RANGE_ContextFactory_PressurePlateComponent
+CONTEXT_FACTORY(PressurePlateComponent, 0x68)
+#endif
+#ifdef RANGE_ContextFactory_ProjectileComponent
+CONTEXT_FACTORY(ProjectileComponent, 0x150)
+#endif
+#ifdef RANGE_ContextFactory_R3MTEffectsComponent
+CONTEXT_FACTORY(R3MTEffectsComponent, 0x3C)
+#endif
+#ifdef RANGE_ContextFactory_RadialEffectComponent
+CONTEXT_FACTORY(RadialEffectComponent, 0x44)
+#endif
+#ifdef RANGE_ContextFactory_RenderProxyComponent
+CONTEXT_FACTORY(RenderProxyComponent, 0x30)
+#endif
+#ifdef RANGE_ContextFactory_SeedPointComponent
+CONTEXT_FACTORY(SeedPointComponent, 0x30)
+#endif
+#ifdef RANGE_ContextFactory_ShadowComponent
+CONTEXT_FACTORY(ShadowComponent, 0x5C)
+#endif
+#ifdef RANGE_ContextFactory_SkyboxComponent
+CONTEXT_FACTORY(SkyboxComponent, 0x6C)
+#endif
+#ifdef RANGE_ContextFactory_SplineTrackerComponent
+CONTEXT_FACTORY(SplineTrackerComponent, 0x3C)
+#endif
+#ifdef RANGE_ContextFactory_StatusComponent
+CONTEXT_FACTORY(StatusComponent, 0x34)
+#endif
+#ifdef RANGE_ContextFactory_TemplateSpawnerComponent
+CONTEXT_FACTORY(TemplateSpawnerComponent, 0x78)
+#endif
+#undef CONTEXT_FACTORY

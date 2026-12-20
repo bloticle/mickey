@@ -11099,38 +11099,17 @@ Code/Engine/Components/EmitTimer102.cpp:
 Code/Engine/Components/EmitTimer101.cpp:
     .text start:0x003609F0 end:0x00360A84
 
-Code/Engine/Components/CopyLogicBranch.cpp:
-    .text start:0x00359B7C end:0x00359BC8
-
 Code/Engine/Components/InitLogicBranch.cpp:
     .text start:0x00359BC8 end:0x00359BCC
-
-Code/Engine/Components/CopyLogicListener.cpp:
-    .text start:0x0035AD38 end:0x0035AD84
-
-Code/Engine/Components/CopyLogicCase.cpp:
-    .text start:0x0035B990 end:0x0035B9DC
-
-Code/Engine/Components/CopyLogicCompare.cpp:
-    .text start:0x0035CBF4 end:0x0035CC40
 
 Code/Engine/Components/InitLogicCompare.cpp:
     .text start:0x0035CC40 end:0x0035CC44
 
-Code/Engine/Components/CopyLogicCounter.cpp:
-    .text start:0x0035DC18 end:0x0035DC64
-
 Code/Engine/Components/InitLogicCounter.cpp:
     .text start:0x0035DC64 end:0x0035DC68
 
-Code/Engine/Components/CopyLogicRelay.cpp:
-    .text start:0x0035F784 end:0x0035F7D0
-
 Code/Engine/Components/InitLogicRelay.cpp:
     .text start:0x0035F7D0 end:0x0035F7D4
-
-Code/Engine/Components/CopyLogicTimer.cpp:
-    .text start:0x00360C88 end:0x00360CD4
 
 Code/Engine/Components/TestBranch.cpp:
     .text start:0x00359864 end:0x003598D8
@@ -11159,3 +11138,234 @@ Code/Engine/Components/FireTimer.cpp:
 
 Code/Engine/Components/InitLogicTimer.cpp:
     .text start:0x00360CD4 end:0x00360D08
+
+Code/Engine/Components/ContextFactory_AIHintComponent.cpp:
+    .text start:0x002E103C end:0x002E1088
+
+Code/Engine/Components/DefaultCtor_AIHintComponent.cpp:
+    .text start:0x002E0738 end:0x002E07DC
+
+Code/Engine/Components/ContextCtor_AIHintComponent.cpp:
+    .text start:0x002E07DC end:0x002E0880
+
+Code/Engine/Components/ContextFactory_AIPathDatabaseComponent.cpp:
+    .text start:0x002E2D14 end:0x002E2D60
+
+Code/Engine/Components/DefaultCtor_AIPathDatabaseComponent.cpp:
+    .text start:0x002E23BC end:0x002E2464
+
+Code/Engine/Components/ContextCtor_AIPathDatabaseComponent.cpp:
+    .text start:0x002E2464 end:0x002E250C
+
+Code/Engine/Components/ContextFactory_ArsenalComponent.cpp:
+    .text start:0x002FACFC end:0x002FAD48
+
+Code/Engine/Components/DefaultCtor_ArsenalComponent.cpp:
+    .text start:0x002F9348 end:0x002F93F4
+
+Code/Engine/Components/ContextCtor_ArsenalComponent.cpp:
+    .text start:0x002F93F4 end:0x002F94A0
+
+Code/Engine/Components/ContextFactory_BeamComponent.cpp:
+    .text start:0x0030F018 end:0x0030F064
+
+Code/Engine/Components/ContextFactory_CameraOverrideComponent.cpp:
+    .text start:0x0006E9DC end:0x0006EA28
+
+Code/Engine/Components/DefaultCtor_CameraOverrideComponent.cpp:
+    .text start:0x0006AA98 end:0x0006AB40
+
+Code/Engine/Components/ContextCtor_CameraOverrideComponent.cpp:
+    .text start:0x0006AB90 end:0x0006AC38
+
+Code/Engine/Components/ContextFactory_ConversationComponent.cpp:
+    .text start:0x003141EC end:0x00314238
+
+Code/Engine/Components/ContextFactory_Cursor3DComponent.cpp:
+    .text start:0x00072E14 end:0x00072E60
+
+Code/Engine/Components/ContextFactory_DecalComponent.cpp:
+    .text start:0x00316A98 end:0x00316AE4
+
+Code/Engine/Components/DefaultCtor_DecalComponent.cpp:
+    .text start:0x00315BA0 end:0x00315C50
+
+Code/Engine/Components/ContextCtor_DecalComponent.cpp:
+    .text start:0x00315CCC end:0x00315D7C
+
+Code/Engine/Components/ContextFactory_ExplodeComponent.cpp:
+    .text start:0x0031A888 end:0x0031A8D4
+
+Code/Engine/Components/DefaultCtor_ExplodeComponent.cpp:
+    .text start:0x00319A9C end:0x00319B58
+
+Code/Engine/Components/ContextCtor_ExplodeComponent.cpp:
+    .text start:0x00319B58 end:0x00319C14
+
+Code/Engine/Components/ContextFactory_JPSCameraComponent.cpp:
+    .text start:0x00348478 end:0x003484C4
+
+Code/Engine/Components/ContextFactory_JPSLightReceiverComponent.cpp:
+    .text start:0x0034C880 end:0x0034C8CC
+
+Code/Engine/Components/DefaultCtor_JPSLightReceiverComponent.cpp:
+    .text start:0x0034C1AC end:0x0034C250
+
+Code/Engine/Components/ContextCtor_JPSLightReceiverComponent.cpp:
+    .text start:0x0034C250 end:0x0034C2F4
+
+Code/Engine/Components/ContextFactory_LifetimeComponent.cpp:
+    .text start:0x00358C78 end:0x00358CC4
+
+Code/Engine/Components/ContextFactory_LogicBranchComponent.cpp:
+    .text start:0x00359B7C end:0x00359BC8
+
+Code/Engine/Components/DefaultCtor_LogicBranchComponent.cpp:
+    .text start:0x00359470 end:0x00359514
+
+Code/Engine/Components/ContextCtor_LogicBranchComponent.cpp:
+    .text start:0x00359514 end:0x003595B8
+
+Code/Engine/Components/ContextFactory_LogicBranchListenerComponent.cpp:
+    .text start:0x0035AD38 end:0x0035AD84
+
+Code/Engine/Components/DefaultCtor_LogicBranchListenerComponent.cpp:
+    .text start:0x0035A5B0 end:0x0035A65C
+
+Code/Engine/Components/ContextCtor_LogicBranchListenerComponent.cpp:
+    .text start:0x0035A65C end:0x0035A708
+
+Code/Engine/Components/ContextFactory_LogicCaseComponent.cpp:
+    .text start:0x0035B990 end:0x0035B9DC
+
+Code/Engine/Components/DefaultCtor_LogicCaseComponent.cpp:
+    .text start:0x0035B118 end:0x0035B1CC
+
+Code/Engine/Components/ContextCtor_LogicCaseComponent.cpp:
+    .text start:0x0035B1CC end:0x0035B280
+
+Code/Engine/Components/ContextFactory_LogicCompareComponent.cpp:
+    .text start:0x0035CBF4 end:0x0035CC40
+
+Code/Engine/Components/DefaultCtor_LogicCompareComponent.cpp:
+    .text start:0x0035C298 end:0x0035C33C
+
+Code/Engine/Components/ContextCtor_LogicCompareComponent.cpp:
+    .text start:0x0035C33C end:0x0035C3E0
+
+Code/Engine/Components/ContextFactory_LogicCounterComponent.cpp:
+    .text start:0x0035DC18 end:0x0035DC64
+
+Code/Engine/Components/DefaultCtor_LogicCounterComponent.cpp:
+    .text start:0x0035D3F8 end:0x0035D49C
+
+Code/Engine/Components/ContextCtor_LogicCounterComponent.cpp:
+    .text start:0x0035D49C end:0x0035D540
+
+Code/Engine/Components/ContextFactory_LogicRelayComponent.cpp:
+    .text start:0x0035F784 end:0x0035F7D0
+
+Code/Engine/Components/DefaultCtor_LogicRelayComponent.cpp:
+    .text start:0x0035F1CC end:0x0035F270
+
+Code/Engine/Components/ContextCtor_LogicRelayComponent.cpp:
+    .text start:0x0035F270 end:0x0035F314
+
+Code/Engine/Components/ContextFactory_LogicTimerComponent.cpp:
+    .text start:0x00360C88 end:0x00360CD4
+
+Code/Engine/Components/DefaultCtor_LogicTimerComponent.cpp:
+    .text start:0x0035FFC4 end:0x0036007C
+
+Code/Engine/Components/ContextCtor_LogicTimerComponent.cpp:
+    .text start:0x0036007C end:0x00360134
+
+Code/Engine/Components/ContextFactory_MoodComponent.cpp:
+    .text start:0x0009E3CC end:0x0009E418
+
+Code/Engine/Components/ContextFactory_PaintThinnerCounterComponent.cpp:
+    .text start:0x003636F8 end:0x00363744
+
+Code/Engine/Components/ContextFactory_PathVolumeComponent.cpp:
+    .text start:0x0036B7BC end:0x0036B808
+
+Code/Engine/Components/DefaultCtor_PathVolumeComponent.cpp:
+    .text start:0x0036B244 end:0x0036B2EC
+
+Code/Engine/Components/ContextCtor_PathVolumeComponent.cpp:
+    .text start:0x0036B2EC end:0x0036B394
+
+Code/Engine/Components/ContextFactory_PatrolNodeComponent.cpp:
+    .text start:0x0036C9F4 end:0x0036CA40
+
+Code/Engine/Components/ContextFactory_PhysicsStimulusComponent.cpp:
+    .text start:0x00387704 end:0x00387750
+
+Code/Engine/Components/ContextFactory_PressurePlateComponent.cpp:
+    .text start:0x0038B2D0 end:0x0038B31C
+
+Code/Engine/Components/ContextFactory_ProjectileComponent.cpp:
+    .text start:0x0038D1A8 end:0x0038D1F4
+
+Code/Engine/Components/ContextFactory_R3MTEffectsComponent.cpp:
+    .text start:0x003AC4B4 end:0x003AC500
+
+Code/Engine/Components/DefaultCtor_R3MTEffectsComponent.cpp:
+    .text start:0x003AA990 end:0x003AAA44
+
+Code/Engine/Components/ContextCtor_R3MTEffectsComponent.cpp:
+    .text start:0x003AAA44 end:0x003AAAF8
+
+Code/Engine/Components/ContextFactory_RadialEffectComponent.cpp:
+    .text start:0x003AE0F4 end:0x003AE140
+
+Code/Engine/Components/DefaultCtor_RadialEffectComponent.cpp:
+    .text start:0x003ADEAC end:0x003ADF70
+
+Code/Engine/Components/ContextCtor_RadialEffectComponent.cpp:
+    .text start:0x003ADF70 end:0x003AE034
+
+Code/Engine/Components/ContextFactory_RenderProxyComponent.cpp:
+    .text start:0x003AF334 end:0x003AF380
+
+Code/Engine/Components/DefaultCtor_RenderProxyComponent.cpp:
+    .text start:0x003AEF60 end:0x003AF008
+
+Code/Engine/Components/ContextCtor_RenderProxyComponent.cpp:
+    .text start:0x003AF008 end:0x003AF0B0
+
+Code/Engine/Components/ContextFactory_SeedPointComponent.cpp:
+    .text start:0x003B44C4 end:0x003B4510
+
+Code/Engine/Components/DefaultCtor_SeedPointComponent.cpp:
+    .text start:0x003B400C end:0x003B40B4
+
+Code/Engine/Components/ContextCtor_SeedPointComponent.cpp:
+    .text start:0x003B40B4 end:0x003B415C
+
+Code/Engine/Components/ContextFactory_ShadowComponent.cpp:
+    .text start:0x003B54FC end:0x003B5548
+
+Code/Engine/Components/ContextFactory_SkyboxComponent.cpp:
+    .text start:0x003BA194 end:0x003BA1E0
+
+Code/Engine/Components/ContextFactory_SplineTrackerComponent.cpp:
+    .text start:0x003C26A4 end:0x003C26F0
+
+Code/Engine/Components/ContextFactory_StatusComponent.cpp:
+    .text start:0x003C5388 end:0x003C53D4
+
+Code/Engine/Components/DefaultCtor_StatusComponent.cpp:
+    .text start:0x003C4E58 end:0x003C4EFC
+
+Code/Engine/Components/ContextCtor_StatusComponent.cpp:
+    .text start:0x003C4EFC end:0x003C4FA0
+
+Code/Engine/Components/ContextFactory_TemplateSpawnerComponent.cpp:
+    .text start:0x003CAD5C end:0x003CADA8
+
+Code/Engine/Components/ComponentValuesInit.cpp:
+    .text start:0x0006AB40 end:0x0006AB54
+
+Code/Engine/Components/ComponentObjectInit.cpp:
+    .text start:0x0001ECB4 end:0x0001ED18

@@ -2722,49 +2722,21 @@
     "InitializeHandle": "fn_1_12397C",
     "SendEvent": "fn_1_1F3FCC"
   },
-  "CopyLogicBranch": {
-    "CopyLogicBranch": "fn_1_359B7C",
-    "ConstructBranch": "fn_1_359514"
-  },
   "InitLogicBranch": {
     "InitLogic": "fn_1_359BC8",
     "InitComponent": "fn_1_1440B0"
-  },
-  "CopyLogicListener": {
-    "CopyLogicListener": "fn_1_35AD38",
-    "ConstructListener": "fn_1_35A65C"
-  },
-  "CopyLogicCase": {
-    "CopyLogicCase": "fn_1_35B990",
-    "ConstructCase": "fn_1_35B1CC"
-  },
-  "CopyLogicCompare": {
-    "CopyLogicCompare": "fn_1_35CBF4",
-    "ConstructCompare": "fn_1_35C33C"
   },
   "InitLogicCompare": {
     "InitLogic": "fn_1_35CC40",
     "InitComponent": "fn_1_1440B0"
   },
-  "CopyLogicCounter": {
-    "CopyLogicCounter": "fn_1_35DC18",
-    "ConstructCounter": "fn_1_35D49C"
-  },
   "InitLogicCounter": {
     "InitLogic": "fn_1_35DC64",
     "InitComponent": "fn_1_1440B0"
   },
-  "CopyLogicRelay": {
-    "CopyLogicRelay": "fn_1_35F784",
-    "ConstructRelay": "fn_1_35F270"
-  },
   "InitLogicRelay": {
     "InitLogic": "fn_1_35F7D0",
     "InitComponent": "fn_1_1440B0"
-  },
-  "CopyLogicTimer": {
-    "CopyLogicTimer": "fn_1_360C88",
-    "ConstructTimer": "fn_1_36007C"
   },
   "TestBranch": {
     "TestBranch": "fn_1_359864",
@@ -2827,5 +2799,557 @@
     "InitLogicTimer": "fn_1_360CD4",
     "InitComponent": "fn_1_1440B0",
     "SetNewInterval": "fn_1_36075C"
+  },
+  "ContextFactory_AIHintComponent": {
+    "CreateAIHintComponentWithContext": "fn_1_2E103C",
+    "ConstructAIHintComponentWithContext": "fn_1_2E07DC"
+  },
+  "DefaultCtor_AIHintComponent": {
+    "ConstructAIHintComponent": "fn_1_2E0738",
+    "InitObject": "fn_1_1ECB4",
+    "InitInterface": "fn_1_6AB54",
+    "InitValues": "fn_1_6AB40",
+    "InitCategory": "fn_1_1EA98",
+    "baseDispatch": "lbl_1_data_E520",
+    "componentType": "lbl_1_bss_26D98",
+    "componentDispatch": "lbl_1_data_1D9F0"
+  },
+  "ContextCtor_AIHintComponent": {
+    "ConstructAIHintComponentWithContext": "fn_1_2E07DC",
+    "InitObject": "fn_1_1ECB4",
+    "InitInterface": "fn_1_6AB54",
+    "InitValues": "fn_1_6AB40",
+    "InitCategory": "fn_1_1EA98",
+    "baseDispatch": "lbl_1_data_E520",
+    "componentType": "lbl_1_bss_26D98",
+    "componentDispatch": "lbl_1_data_1D9F0"
+  },
+  "ContextFactory_AIPathDatabaseComponent": {
+    "CreateAIPathDatabaseComponentWithContext": "fn_1_2E2D14",
+    "ConstructAIPathDatabaseComponentWithContext": "fn_1_2E2464"
+  },
+  "DefaultCtor_AIPathDatabaseComponent": {
+    "ConstructAIPathDatabaseComponent": "fn_1_2E23BC",
+    "InitObject": "fn_1_1ECB4",
+    "InitInterface": "fn_1_6AB54",
+    "InitValues": "fn_1_6AB40",
+    "InitCategory": "fn_1_1EA98",
+    "baseDispatch": "lbl_1_data_E520",
+    "componentType": "lbl_1_bss_26E68",
+    "componentDispatch": "lbl_1_data_1D590"
+  },
+  "ContextCtor_AIPathDatabaseComponent": {
+    "ConstructAIPathDatabaseComponentWithContext": "fn_1_2E2464",
+    "InitObject": "fn_1_1ECB4",
+    "InitInterface": "fn_1_6AB54",
+    "InitValues": "fn_1_6AB40",
+    "InitCategory": "fn_1_1EA98",
+    "baseDispatch": "lbl_1_data_E520",
+    "componentType": "lbl_1_bss_26E68",
+    "componentDispatch": "lbl_1_data_1D590"
+  },
+  "ContextFactory_ArsenalComponent": {
+    "CreateArsenalComponentWithContext": "fn_1_2FACFC",
+    "ConstructArsenalComponentWithContext": "fn_1_2F93F4"
+  },
+  "DefaultCtor_ArsenalComponent": {
+    "ConstructArsenalComponent": "fn_1_2F9348",
+    "InitObject": "fn_1_1ECB4",
+    "InitInterface": "fn_1_6AB54",
+    "InitValues": "fn_1_6AB40",
+    "InitCategory": "fn_1_1EA98",
+    "baseDispatch": "lbl_1_data_E520",
+    "componentType": "lbl_1_bss_279A4",
+    "componentDispatch": "lbl_1_data_1EF58"
+  },
+  "ContextCtor_ArsenalComponent": {
+    "ConstructArsenalComponentWithContext": "fn_1_2F93F4",
+    "InitObject": "fn_1_1ECB4",
+    "InitInterface": "fn_1_6AB54",
+    "InitValues": "fn_1_6AB40",
+    "InitCategory": "fn_1_1EA98",
+    "baseDispatch": "lbl_1_data_E520",
+    "componentType": "lbl_1_bss_279A4",
+    "componentDispatch": "lbl_1_data_1EF58"
+  },
+  "ContextFactory_BeamComponent": {
+    "CreateBeamComponentWithContext": "fn_1_30F018",
+    "ConstructBeamComponentWithContext": "fn_1_30EE78"
+  },
+  "ContextFactory_CameraOverrideComponent": {
+    "CreateCameraOverrideComponentWithContext": "fn_1_6E9DC",
+    "ConstructCameraOverrideComponentWithContext": "fn_1_6AB90"
+  },
+  "DefaultCtor_CameraOverrideComponent": {
+    "ConstructCameraOverrideComponent": "fn_1_6AA98",
+    "InitObject": "fn_1_1ECB4",
+    "InitInterface": "fn_1_6AB54",
+    "InitValues": "fn_1_6AB40",
+    "InitCategory": "fn_1_1EA98",
+    "baseDispatch": "lbl_1_data_E520",
+    "componentType": "lbl_1_bss_4D4",
+    "componentDispatch": "lbl_1_data_6920"
+  },
+  "ContextCtor_CameraOverrideComponent": {
+    "ConstructCameraOverrideComponentWithContext": "fn_1_6AB90",
+    "InitObject": "fn_1_1ECB4",
+    "InitInterface": "fn_1_6AB54",
+    "InitValues": "fn_1_6AB40",
+    "InitCategory": "fn_1_1EA98",
+    "baseDispatch": "lbl_1_data_E520",
+    "componentType": "lbl_1_bss_4D4",
+    "componentDispatch": "lbl_1_data_6920"
+  },
+  "ContextFactory_ConversationComponent": {
+    "CreateConversationComponentWithContext": "fn_1_3141EC",
+    "ConstructConversationComponentWithContext": "fn_1_313204"
+  },
+  "ContextFactory_Cursor3DComponent": {
+    "CreateCursor3DComponentWithContext": "fn_1_72E14",
+    "ConstructCursor3DComponentWithContext": "fn_1_70D64"
+  },
+  "ContextFactory_DecalComponent": {
+    "CreateDecalComponentWithContext": "fn_1_316A98",
+    "ConstructDecalComponentWithContext": "fn_1_315CCC"
+  },
+  "DefaultCtor_DecalComponent": {
+    "ConstructDecalComponent": "fn_1_315BA0",
+    "InitObject": "fn_1_1ECB4",
+    "InitInterface": "fn_1_6AB54",
+    "InitValues": "fn_1_6AB40",
+    "InitCategory": "fn_1_1EA98",
+    "baseDispatch": "lbl_1_data_E520",
+    "componentType": "lbl_1_bss_27FFC",
+    "componentDispatch": "lbl_1_data_1BE28"
+  },
+  "ContextCtor_DecalComponent": {
+    "ConstructDecalComponentWithContext": "fn_1_315CCC",
+    "InitObject": "fn_1_1ECB4",
+    "InitInterface": "fn_1_6AB54",
+    "InitValues": "fn_1_6AB40",
+    "InitCategory": "fn_1_1EA98",
+    "baseDispatch": "lbl_1_data_E520",
+    "componentType": "lbl_1_bss_27FFC",
+    "componentDispatch": "lbl_1_data_1BE28"
+  },
+  "ContextFactory_ExplodeComponent": {
+    "CreateExplodeComponentWithContext": "fn_1_31A888",
+    "ConstructExplodeComponentWithContext": "fn_1_319B58"
+  },
+  "DefaultCtor_ExplodeComponent": {
+    "ConstructExplodeComponent": "fn_1_319A9C",
+    "InitObject": "fn_1_1ECB4",
+    "InitInterface": "fn_1_6AB54",
+    "InitValues": "fn_1_6AB40",
+    "InitCategory": "fn_1_1EA98",
+    "baseDispatch": "lbl_1_data_E520",
+    "componentType": "lbl_1_bss_2814C",
+    "componentDispatch": "lbl_1_data_18BCC",
+    "zero": "lbl_1_rodata_1A648"
+  },
+  "ContextCtor_ExplodeComponent": {
+    "ConstructExplodeComponentWithContext": "fn_1_319B58",
+    "InitObject": "fn_1_1ECB4",
+    "InitInterface": "fn_1_6AB54",
+    "InitValues": "fn_1_6AB40",
+    "InitCategory": "fn_1_1EA98",
+    "baseDispatch": "lbl_1_data_E520",
+    "componentType": "lbl_1_bss_2814C",
+    "componentDispatch": "lbl_1_data_18BCC",
+    "zero": "lbl_1_rodata_1A648"
+  },
+  "ContextFactory_JPSCameraComponent": {
+    "CreateJPSCameraComponentWithContext": "fn_1_348478",
+    "ConstructJPSCameraComponentWithContext": "fn_1_347214"
+  },
+  "ContextFactory_JPSLightReceiverComponent": {
+    "CreateJPSLightReceiverComponentWithContext": "fn_1_34C880",
+    "ConstructJPSLightReceiverComponentWithContext": "fn_1_34C250"
+  },
+  "DefaultCtor_JPSLightReceiverComponent": {
+    "ConstructJPSLightReceiverComponent": "fn_1_34C1AC",
+    "InitObject": "fn_1_1ECB4",
+    "InitInterface": "fn_1_6AB54",
+    "InitValues": "fn_1_6AB40",
+    "InitCategory": "fn_1_1EA98",
+    "baseDispatch": "lbl_1_data_E520",
+    "componentType": "lbl_1_bss_2C5F8",
+    "componentDispatch": "lbl_1_data_2BC80"
+  },
+  "ContextCtor_JPSLightReceiverComponent": {
+    "ConstructJPSLightReceiverComponentWithContext": "fn_1_34C250",
+    "InitObject": "fn_1_1ECB4",
+    "InitInterface": "fn_1_6AB54",
+    "InitValues": "fn_1_6AB40",
+    "InitCategory": "fn_1_1EA98",
+    "baseDispatch": "lbl_1_data_E520",
+    "componentType": "lbl_1_bss_2C5F8",
+    "componentDispatch": "lbl_1_data_2BC80"
+  },
+  "ContextFactory_LifetimeComponent": {
+    "CreateLifetimeComponentWithContext": "fn_1_358C78",
+    "ConstructLifetimeComponentWithContext": "fn_1_358474"
+  },
+  "ContextFactory_LogicBranchComponent": {
+    "CreateLogicBranchComponentWithContext": "fn_1_359B7C",
+    "ConstructLogicBranchComponentWithContext": "fn_1_359514"
+  },
+  "DefaultCtor_LogicBranchComponent": {
+    "ConstructLogicBranchComponent": "fn_1_359470",
+    "InitObject": "fn_1_1ECB4",
+    "InitInterface": "fn_1_6AB54",
+    "InitValues": "fn_1_6AB40",
+    "InitCategory": "fn_1_1EA98",
+    "baseDispatch": "lbl_1_data_E520",
+    "componentType": "lbl_1_bss_2C958",
+    "componentDispatch": "lbl_1_data_29890"
+  },
+  "ContextCtor_LogicBranchComponent": {
+    "ConstructLogicBranchComponentWithContext": "fn_1_359514",
+    "InitObject": "fn_1_1ECB4",
+    "InitInterface": "fn_1_6AB54",
+    "InitValues": "fn_1_6AB40",
+    "InitCategory": "fn_1_1EA98",
+    "baseDispatch": "lbl_1_data_E520",
+    "componentType": "lbl_1_bss_2C958",
+    "componentDispatch": "lbl_1_data_29890"
+  },
+  "ContextFactory_LogicBranchListenerComponent": {
+    "CreateLogicBranchListenerComponentWithContext": "fn_1_35AD38",
+    "ConstructLogicBranchListenerComponentWithContext": "fn_1_35A65C"
+  },
+  "DefaultCtor_LogicBranchListenerComponent": {
+    "ConstructLogicBranchListenerComponent": "fn_1_35A5B0",
+    "InitObject": "fn_1_1ECB4",
+    "InitInterface": "fn_1_6AB54",
+    "InitValues": "fn_1_6AB40",
+    "InitCategory": "fn_1_1EA98",
+    "baseDispatch": "lbl_1_data_E520",
+    "componentType": "lbl_1_bss_2C994",
+    "componentDispatch": "lbl_1_data_29530"
+  },
+  "ContextCtor_LogicBranchListenerComponent": {
+    "ConstructLogicBranchListenerComponentWithContext": "fn_1_35A65C",
+    "InitObject": "fn_1_1ECB4",
+    "InitInterface": "fn_1_6AB54",
+    "InitValues": "fn_1_6AB40",
+    "InitCategory": "fn_1_1EA98",
+    "baseDispatch": "lbl_1_data_E520",
+    "componentType": "lbl_1_bss_2C994",
+    "componentDispatch": "lbl_1_data_29530"
+  },
+  "ContextFactory_LogicCaseComponent": {
+    "CreateLogicCaseComponentWithContext": "fn_1_35B990",
+    "ConstructLogicCaseComponentWithContext": "fn_1_35B1CC"
+  },
+  "DefaultCtor_LogicCaseComponent": {
+    "ConstructLogicCaseComponent": "fn_1_35B118",
+    "InitObject": "fn_1_1ECB4",
+    "InitInterface": "fn_1_6AB54",
+    "InitValues": "fn_1_6AB40",
+    "InitCategory": "fn_1_1EA98",
+    "baseDispatch": "lbl_1_data_E520",
+    "componentType": "lbl_1_bss_2C9CC",
+    "componentDispatch": "lbl_1_data_291E8"
+  },
+  "ContextCtor_LogicCaseComponent": {
+    "ConstructLogicCaseComponentWithContext": "fn_1_35B1CC",
+    "InitObject": "fn_1_1ECB4",
+    "InitInterface": "fn_1_6AB54",
+    "InitValues": "fn_1_6AB40",
+    "InitCategory": "fn_1_1EA98",
+    "baseDispatch": "lbl_1_data_E520",
+    "componentType": "lbl_1_bss_2C9CC",
+    "componentDispatch": "lbl_1_data_291E8"
+  },
+  "ContextFactory_LogicCompareComponent": {
+    "CreateLogicCompareComponentWithContext": "fn_1_35CBF4",
+    "ConstructLogicCompareComponentWithContext": "fn_1_35C33C"
+  },
+  "DefaultCtor_LogicCompareComponent": {
+    "ConstructLogicCompareComponent": "fn_1_35C298",
+    "InitObject": "fn_1_1ECB4",
+    "InitInterface": "fn_1_6AB54",
+    "InitValues": "fn_1_6AB40",
+    "InitCategory": "fn_1_1EA98",
+    "baseDispatch": "lbl_1_data_E520",
+    "componentType": "lbl_1_bss_2CA08",
+    "componentDispatch": "lbl_1_data_28E78"
+  },
+  "ContextCtor_LogicCompareComponent": {
+    "ConstructLogicCompareComponentWithContext": "fn_1_35C33C",
+    "InitObject": "fn_1_1ECB4",
+    "InitInterface": "fn_1_6AB54",
+    "InitValues": "fn_1_6AB40",
+    "InitCategory": "fn_1_1EA98",
+    "baseDispatch": "lbl_1_data_E520",
+    "componentType": "lbl_1_bss_2CA08",
+    "componentDispatch": "lbl_1_data_28E78"
+  },
+  "ContextFactory_LogicCounterComponent": {
+    "CreateLogicCounterComponentWithContext": "fn_1_35DC18",
+    "ConstructLogicCounterComponentWithContext": "fn_1_35D49C"
+  },
+  "DefaultCtor_LogicCounterComponent": {
+    "ConstructLogicCounterComponent": "fn_1_35D3F8",
+    "InitObject": "fn_1_1ECB4",
+    "InitInterface": "fn_1_6AB54",
+    "InitValues": "fn_1_6AB40",
+    "InitCategory": "fn_1_1EA98",
+    "baseDispatch": "lbl_1_data_E520",
+    "componentType": "lbl_1_bss_2CA50",
+    "componentDispatch": "lbl_1_data_28AE0"
+  },
+  "ContextCtor_LogicCounterComponent": {
+    "ConstructLogicCounterComponentWithContext": "fn_1_35D49C",
+    "InitObject": "fn_1_1ECB4",
+    "InitInterface": "fn_1_6AB54",
+    "InitValues": "fn_1_6AB40",
+    "InitCategory": "fn_1_1EA98",
+    "baseDispatch": "lbl_1_data_E520",
+    "componentType": "lbl_1_bss_2CA50",
+    "componentDispatch": "lbl_1_data_28AE0"
+  },
+  "ContextFactory_LogicRelayComponent": {
+    "CreateLogicRelayComponentWithContext": "fn_1_35F784",
+    "ConstructLogicRelayComponentWithContext": "fn_1_35F270"
+  },
+  "DefaultCtor_LogicRelayComponent": {
+    "ConstructLogicRelayComponent": "fn_1_35F1CC",
+    "InitObject": "fn_1_1ECB4",
+    "InitInterface": "fn_1_6AB54",
+    "InitValues": "fn_1_6AB40",
+    "InitCategory": "fn_1_1EA98",
+    "baseDispatch": "lbl_1_data_E520",
+    "componentType": "lbl_1_bss_2CA94",
+    "componentDispatch": "lbl_1_data_28798"
+  },
+  "ContextCtor_LogicRelayComponent": {
+    "ConstructLogicRelayComponentWithContext": "fn_1_35F270",
+    "InitObject": "fn_1_1ECB4",
+    "InitInterface": "fn_1_6AB54",
+    "InitValues": "fn_1_6AB40",
+    "InitCategory": "fn_1_1EA98",
+    "baseDispatch": "lbl_1_data_E520",
+    "componentType": "lbl_1_bss_2CA94",
+    "componentDispatch": "lbl_1_data_28798"
+  },
+  "ContextFactory_LogicTimerComponent": {
+    "CreateLogicTimerComponentWithContext": "fn_1_360C88",
+    "ConstructLogicTimerComponentWithContext": "fn_1_36007C"
+  },
+  "DefaultCtor_LogicTimerComponent": {
+    "ConstructLogicTimerComponent": "fn_1_35FFC4",
+    "InitObject": "fn_1_1ECB4",
+    "InitInterface": "fn_1_6AB54",
+    "InitValues": "fn_1_6AB40",
+    "InitCategory": "fn_1_1EA98",
+    "baseDispatch": "lbl_1_data_E520",
+    "componentType": "lbl_1_bss_2CADC",
+    "componentDispatch": "lbl_1_data_283B0",
+    "zero": "lbl_1_rodata_21348"
+  },
+  "ContextCtor_LogicTimerComponent": {
+    "ConstructLogicTimerComponentWithContext": "fn_1_36007C",
+    "InitObject": "fn_1_1ECB4",
+    "InitInterface": "fn_1_6AB54",
+    "InitValues": "fn_1_6AB40",
+    "InitCategory": "fn_1_1EA98",
+    "baseDispatch": "lbl_1_data_E520",
+    "componentType": "lbl_1_bss_2CADC",
+    "componentDispatch": "lbl_1_data_283B0",
+    "zero": "lbl_1_rodata_21348"
+  },
+  "ContextFactory_MoodComponent": {
+    "CreateMoodComponentWithContext": "fn_1_9E3CC",
+    "ConstructMoodComponentWithContext": "fn_1_9CB94"
+  },
+  "ContextFactory_PaintThinnerCounterComponent": {
+    "CreatePaintThinnerCounterComponentWithContext": "fn_1_3636F8",
+    "ConstructPaintThinnerCounterComponentWithContext": "fn_1_361E40"
+  },
+  "ContextFactory_PathVolumeComponent": {
+    "CreatePathVolumeComponentWithContext": "fn_1_36B7BC",
+    "ConstructPathVolumeComponentWithContext": "fn_1_36B2EC"
+  },
+  "DefaultCtor_PathVolumeComponent": {
+    "ConstructPathVolumeComponent": "fn_1_36B244",
+    "InitObject": "fn_1_1ECB4",
+    "InitInterface": "fn_1_6AB54",
+    "InitValues": "fn_1_6AB40",
+    "InitCategory": "fn_1_1EA98",
+    "baseDispatch": "lbl_1_data_E520",
+    "componentType": "lbl_1_bss_2CDC0",
+    "componentDispatch": "lbl_1_data_27148"
+  },
+  "ContextCtor_PathVolumeComponent": {
+    "ConstructPathVolumeComponentWithContext": "fn_1_36B2EC",
+    "InitObject": "fn_1_1ECB4",
+    "InitInterface": "fn_1_6AB54",
+    "InitValues": "fn_1_6AB40",
+    "InitCategory": "fn_1_1EA98",
+    "baseDispatch": "lbl_1_data_E520",
+    "componentType": "lbl_1_bss_2CDC0",
+    "componentDispatch": "lbl_1_data_27148"
+  },
+  "ContextFactory_PatrolNodeComponent": {
+    "CreatePatrolNodeComponentWithContext": "fn_1_36C9F4",
+    "ConstructPatrolNodeComponentWithContext": "fn_1_36BAB0"
+  },
+  "ContextFactory_PhysicsStimulusComponent": {
+    "CreatePhysicsStimulusComponentWithContext": "fn_1_387704",
+    "ConstructPhysicsStimulusComponentWithContext": "fn_1_386854"
+  },
+  "ContextFactory_PressurePlateComponent": {
+    "CreatePressurePlateComponentWithContext": "fn_1_38B2D0",
+    "ConstructPressurePlateComponentWithContext": "fn_1_38A8D4"
+  },
+  "ContextFactory_ProjectileComponent": {
+    "CreateProjectileComponentWithContext": "fn_1_38D1A8",
+    "ConstructProjectileComponentWithContext": "fn_1_38C408"
+  },
+  "ContextFactory_R3MTEffectsComponent": {
+    "CreateR3MTEffectsComponentWithContext": "fn_1_3AC4B4",
+    "ConstructR3MTEffectsComponentWithContext": "fn_1_3AAA44"
+  },
+  "DefaultCtor_R3MTEffectsComponent": {
+    "ConstructR3MTEffectsComponent": "fn_1_3AA990",
+    "InitObject": "fn_1_1ECB4",
+    "InitInterface": "fn_1_6AB54",
+    "InitValues": "fn_1_6AB40",
+    "InitCategory": "fn_1_1EA98",
+    "baseDispatch": "lbl_1_data_E520",
+    "componentType": "lbl_1_bss_31380",
+    "componentDispatch": "lbl_1_data_3B560"
+  },
+  "ContextCtor_R3MTEffectsComponent": {
+    "ConstructR3MTEffectsComponentWithContext": "fn_1_3AAA44",
+    "InitObject": "fn_1_1ECB4",
+    "InitInterface": "fn_1_6AB54",
+    "InitValues": "fn_1_6AB40",
+    "InitCategory": "fn_1_1EA98",
+    "baseDispatch": "lbl_1_data_E520",
+    "componentType": "lbl_1_bss_31380",
+    "componentDispatch": "lbl_1_data_3B560"
+  },
+  "ContextFactory_RadialEffectComponent": {
+    "CreateRadialEffectComponentWithContext": "fn_1_3AE0F4",
+    "ConstructRadialEffectComponentWithContext": "fn_1_3ADF70"
+  },
+  "DefaultCtor_RadialEffectComponent": {
+    "ConstructRadialEffectComponent": "fn_1_3ADEAC",
+    "InitObject": "fn_1_1ECB4",
+    "InitInterface": "fn_1_6AB54",
+    "InitValues": "fn_1_6AB40",
+    "InitCategory": "fn_1_1EA98",
+    "baseDispatch": "lbl_1_data_E520",
+    "componentType": "lbl_1_bss_31410",
+    "componentDispatch": "lbl_1_data_3B1C8"
+  },
+  "ContextCtor_RadialEffectComponent": {
+    "ConstructRadialEffectComponentWithContext": "fn_1_3ADF70",
+    "InitObject": "fn_1_1ECB4",
+    "InitInterface": "fn_1_6AB54",
+    "InitValues": "fn_1_6AB40",
+    "InitCategory": "fn_1_1EA98",
+    "baseDispatch": "lbl_1_data_E520",
+    "componentType": "lbl_1_bss_31410",
+    "componentDispatch": "lbl_1_data_3B1C8"
+  },
+  "ContextFactory_RenderProxyComponent": {
+    "CreateRenderProxyComponentWithContext": "fn_1_3AF334",
+    "ConstructRenderProxyComponentWithContext": "fn_1_3AF008"
+  },
+  "DefaultCtor_RenderProxyComponent": {
+    "ConstructRenderProxyComponent": "fn_1_3AEF60",
+    "InitObject": "fn_1_1ECB4",
+    "InitInterface": "fn_1_6AB54",
+    "InitValues": "fn_1_6AB40",
+    "InitCategory": "fn_1_1EA98",
+    "baseDispatch": "lbl_1_data_E520",
+    "componentType": "lbl_1_bss_31450",
+    "componentDispatch": "lbl_1_data_3AA28"
+  },
+  "ContextCtor_RenderProxyComponent": {
+    "ConstructRenderProxyComponentWithContext": "fn_1_3AF008",
+    "InitObject": "fn_1_1ECB4",
+    "InitInterface": "fn_1_6AB54",
+    "InitValues": "fn_1_6AB40",
+    "InitCategory": "fn_1_1EA98",
+    "baseDispatch": "lbl_1_data_E520",
+    "componentType": "lbl_1_bss_31450",
+    "componentDispatch": "lbl_1_data_3AA28"
+  },
+  "ContextFactory_SeedPointComponent": {
+    "CreateSeedPointComponentWithContext": "fn_1_3B44C4",
+    "ConstructSeedPointComponentWithContext": "fn_1_3B40B4"
+  },
+  "DefaultCtor_SeedPointComponent": {
+    "ConstructSeedPointComponent": "fn_1_3B400C",
+    "InitObject": "fn_1_1ECB4",
+    "InitInterface": "fn_1_6AB54",
+    "InitValues": "fn_1_6AB40",
+    "InitCategory": "fn_1_1EA98",
+    "baseDispatch": "lbl_1_data_E520",
+    "componentType": "lbl_1_bss_316A4",
+    "componentDispatch": "lbl_1_data_399D0"
+  },
+  "ContextCtor_SeedPointComponent": {
+    "ConstructSeedPointComponentWithContext": "fn_1_3B40B4",
+    "InitObject": "fn_1_1ECB4",
+    "InitInterface": "fn_1_6AB54",
+    "InitValues": "fn_1_6AB40",
+    "InitCategory": "fn_1_1EA98",
+    "baseDispatch": "lbl_1_data_E520",
+    "componentType": "lbl_1_bss_316A4",
+    "componentDispatch": "lbl_1_data_399D0"
+  },
+  "ContextFactory_ShadowComponent": {
+    "CreateShadowComponentWithContext": "fn_1_3B54FC",
+    "ConstructShadowComponentWithContext": "fn_1_3B47C8"
+  },
+  "ContextFactory_SkyboxComponent": {
+    "CreateSkyboxComponentWithContext": "fn_1_3BA194",
+    "ConstructSkyboxComponentWithContext": "fn_1_3BA08C"
+  },
+  "ContextFactory_SplineTrackerComponent": {
+    "CreateSplineTrackerComponentWithContext": "fn_1_3C26A4",
+    "ConstructSplineTrackerComponentWithContext": "fn_1_3C1ACC"
+  },
+  "ContextFactory_StatusComponent": {
+    "CreateStatusComponentWithContext": "fn_1_3C5388",
+    "ConstructStatusComponentWithContext": "fn_1_3C4EFC"
+  },
+  "DefaultCtor_StatusComponent": {
+    "ConstructStatusComponent": "fn_1_3C4E58",
+    "InitObject": "fn_1_1ECB4",
+    "InitInterface": "fn_1_6AB54",
+    "InitValues": "fn_1_6AB40",
+    "InitCategory": "fn_1_1EA98",
+    "baseDispatch": "lbl_1_data_E520",
+    "componentType": "lbl_1_bss_319D4",
+    "componentDispatch": "lbl_1_data_371C0"
+  },
+  "ContextCtor_StatusComponent": {
+    "ConstructStatusComponentWithContext": "fn_1_3C4EFC",
+    "InitObject": "fn_1_1ECB4",
+    "InitInterface": "fn_1_6AB54",
+    "InitValues": "fn_1_6AB40",
+    "InitCategory": "fn_1_1EA98",
+    "baseDispatch": "lbl_1_data_E520",
+    "componentType": "lbl_1_bss_319D4",
+    "componentDispatch": "lbl_1_data_371C0"
+  },
+  "ContextFactory_TemplateSpawnerComponent": {
+    "CreateTemplateSpawnerComponentWithContext": "fn_1_3CAD5C",
+    "ConstructTemplateSpawnerComponentWithContext": "fn_1_3C9EDC"
+  },
+  "ComponentValuesInit": {
+    "InitValues": "fn_1_6AB40"
+  },
+  "ComponentObjectInit": {
+    "InitObject": "fn_1_1ECB4",
+    "objectDispatch": "lbl_1_data_9768",
+    "liveObjects": "lbl_807671A8"
   }
 }
