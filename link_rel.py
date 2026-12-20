@@ -252,6 +252,10 @@ def module(split):
                             '-DluaH_get=fn_1_411A50', '-DluaH_set=fn_1_411B34', '-DluaH_setnum=fn_1_411C00',
                             '-DluaH_setstr=fn_1_411C9C', '-DluaH_getn=fn_1_411E08',
                             '-Dfindindex=fn_1_410B38']
+            elif source.endswith(('/lstrlib_match_class.c', '/lstrlib_match.c', '/lstrlib_case.c', '/lauxlib_loadfile.c', '/lbaselib_print_tonumber.c', '/lbaselib_open.c', '/lfunc_gaps.c', '/ldebug_gaps.c', '/lobject_str2d.c')):
+                lua_w4 = json.loads(Path('config/lua_wave4_bindings.json').read_text())
+                aliases += ['-use_lmw_stmw', 'on', '-inline', 'noauto', '-str', 'pool,readonly', '-enum', 'int', '-sdata', '0', '-sdata2', '0']
+                aliases += [f'-D{k}={v}' for k, v in lua_w4.items()]
             if (key in ('Script_GetName', 'Script_IsValidHandle', 'Script_Exists', 'Script_IsAlive', 'Script_IsPlayer')
                     or key=='StartTimer' or Path(source).stem in ('BrainScripts', 'GameplayEvents', 'HealthScripts')
                     or (key.startswith('Script_') and Path(source).stem in ('BrainMovement', 'MotionScripts', 'AnimationScripts', 'ArsenalComponent'))):

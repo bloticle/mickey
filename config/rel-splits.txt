@@ -13621,3 +13621,29 @@ Code/Engine/Scripting/Lua/LtablibIter.cpp:
 Code/Engine/Scripting/Lua/Ltable.cpp:
     .text start:0x00410964 end:0x00411EA4
     .rodata start:0x00028DB0 end:0x00028E30
+
+Code/Engine/Scripting/Lua/LstrlibMatchClass.cpp:
+    .text start:0x0040D794 end:0x0040DA98
+    .data start:0x00040338 end:0x000403A0
+
+Code/Engine/Scripting/Lua/LstrlibMatch.cpp:
+    .text start:0x0040DF6C end:0x0040E29C
+
+Code/Engine/Scripting/Lua/LstrlibCase.cpp:
+    .text start:0x0040D0A0 end:0x0040D260
+
+Code/Engine/Scripting/Lua/LauxlibLoadfile.cpp:
+    .text start:0x003F8B30 end:0x003F8FB4
+
+Code/Engine/Scripting/Lua/LbaselibOpen.cpp:
+    .text start:0x003FAA58 end:0x003FABCC
+
+Code/Engine/Scripting/Lua/LfuncGaps.cpp:
+    .text start:0x004013F4 end:0x004015C8
+
+Code/Engine/Scripting/Lua/LdebugGaps.cpp:
+    .text start:0x003FF1A8 end:0x003FF314
+
+Code/Engine/Scripting/Lua/LobjectStr2d.cpp:
+    .text start:0x004082A4 end:0x004083B8
+    .rodata start:0x00028528 end:0x00028530

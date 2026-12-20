@@ -1439,5 +1439,29 @@
   ],
   "Code/Engine/Scripting/Lua/ltable.c": [
     "Ltable"
+  ],
+  "Code/Engine/Scripting/Lua/lstrlib_match_class.c": [
+    "LstrlibMatchClass"
+  ],
+  "Code/Engine/Scripting/Lua/lstrlib_match.c": [
+    "LstrlibMatch"
+  ],
+  "Code/Engine/Scripting/Lua/lstrlib_case.c": [
+    "LstrlibCase"
+  ],
+  "Code/Engine/Scripting/Lua/lauxlib_loadfile.c": [
+    "LauxlibLoadfile"
+  ],
+  "Code/Engine/Scripting/Lua/lbaselib_open.c": [
+    "LbaselibOpen"
+  ],
+  "Code/Engine/Scripting/Lua/lfunc_gaps.c": [
+    "LfuncGaps"
+  ],
+  "Code/Engine/Scripting/Lua/ldebug_gaps.c": [
+    "LdebugGaps"
+  ],
+  "Code/Engine/Scripting/Lua/lobject_str2d.c": [
+    "LobjectStr2d"
   ]
 }

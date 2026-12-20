@@ -2,14 +2,14 @@
 
 Counts cover linked source ranges in the mixed build. Eight bytes of DOL zero-initialized arena state are excluded from file totals. The REL exception index remains unrecovered. Offsets and addresses are hexadecimal. BSS occupies no file bytes.
 
-**1,527,416 of 14,124,120 file bytes** are attributed to linked source (10.8142%). Both binaries still depend on retail objects.
+**1,532,200 of 14,124,120 file bytes** are attributed to linked source (10.8481%). Both binaries still depend on retail objects.
 
 | Target | Recovered | Remaining |
 |---|---:|---:|
 | sys/main.dol | 47,868 | 7,270,628 |
-| files/MickeyF213923.213924.rel | 1,479,548 | 5,326,076 |
+| files/MickeyF213923.213924.rel | 1,484,332 | 5,321,292 |
 
-Named source files account for 843,664 REL code bytes. Another 290,384 bytes come from shared implementations whose class identities are unresolved.
+Named source files account for 848,336 REL code bytes. Another 290,384 bytes come from shared implementations whose class identities are unresolved.
 
 ## Unidentified REL classes
 
@@ -115,6 +115,7 @@ Named source files account for 843,664 REL code bytes. Another 290,384 bytes com
 | [Name.cpp](Code/Engine/Name.cpp) | 1,440 |
 | [ComponentUpdate.cpp](Code/Engine/Components/ComponentUpdate.cpp) | 1,220 |
 | [EntityCollision.cpp](Code/Engine/Entities/EntityCollision.cpp) | 1,164 |
+| [lauxlib_loadfile.c](Code/Engine/Scripting/Lua/lauxlib_loadfile.c) | 1,156 |
 | [JPSEntityTemplate.cpp](Code/Engine/Components/JPSEntityTemplate.cpp) | 1,140 |
 | [lobject_part2.c](Code/Engine/Scripting/Lua/lobject_part2.c) | 1,140 |
 | [PropertyAccess.cpp](Code/Engine/Components/PropertyAccess.cpp) | 1,096 |
@@ -123,18 +124,25 @@ Named source files account for 843,664 REL code bytes. Another 290,384 bytes com
 | [EntityTransform.cpp](Code/Engine/Entities/EntityTransform.cpp) | 900 |
 | [lstring.cpp](Code/Engine/Scripting/Lua/lstring.cpp) | 852 |
 | [HealthComponent.cpp](Code/Engine/Components/HealthComponent.cpp) | 824 |
+| [lstrlib_match.c](Code/Engine/Scripting/Lua/lstrlib_match.c) | 816 |
 | [Archive.cpp](Code/Engine/Archive.cpp) | 784 |
+| [lstrlib_match_class.c](Code/Engine/Scripting/Lua/lstrlib_match_class.c) | 772 |
 | [ComponentHeader.cpp](Code/Engine/Components/ComponentHeader.cpp) | 644 |
 | [ldebug.cpp](Code/Engine/Scripting/Lua/ldebug.cpp) | 632 |
 | [ltablib_iter.c](Code/Engine/Scripting/Lua/ltablib_iter.c) | 588 |
 | [JigsawEvents.cpp](Code/Engine/Scripting/JigsawEvents.cpp) | 528 |
 | [PlayerPickupComponent.cpp](Code/Engine/Components/PlayerPickupComponent.cpp) | 520 |
 | [AnimationComponentGB.cpp](Code/Engine/Components/AnimationComponentGB.cpp) | 476 |
+| [lfunc_gaps.c](Code/Engine/Scripting/Lua/lfunc_gaps.c) | 468 |
+| [lstrlib_case.c](Code/Engine/Scripting/Lua/lstrlib_case.c) | 448 |
 | [lzio.cpp](Code/Engine/Scripting/Lua/lzio.cpp) | 420 |
+| [lbaselib_open.c](Code/Engine/Scripting/Lua/lbaselib_open.c) | 372 |
+| [ldebug_gaps.c](Code/Engine/Scripting/Lua/ldebug_gaps.c) | 364 |
 | [lmem.cpp](Code/Engine/Scripting/Lua/lmem.cpp) | 364 |
 | [DamageReaction.cpp](Code/Game/AI/DamageReaction.cpp) | 328 |
 | [lobject.cpp](Code/Engine/Scripting/Lua/lobject.cpp) | 308 |
 | [EntityLookup.cpp](Code/Engine/Entities/EntityLookup.cpp) | 292 |
+| [lobject_str2d.c](Code/Engine/Scripting/Lua/lobject_str2d.c) | 276 |
 | [ProjectileEvent.cpp](Code/Engine/Components/ProjectileEvent.cpp) | 272 |
 | [ltm.cpp](Code/Engine/Scripting/Lua/ltm.cpp) | 208 |
 | [ComponentLookup.cpp](Code/Engine/Components/ComponentLookup.cpp) | 180 |
@@ -174,6 +182,7 @@ Named source files account for 843,664 REL code bytes. Another 290,384 bytes com
 | [WeaponComponent.cpp](Code/Engine/Components/WeaponComponent.cpp) | 8 |
 | [ldo_rest.c](Code/Engine/Scripting/Lua/ldo_rest.c) | 8 |
 | [ltablib_iter.c](Code/Engine/Scripting/Lua/ltablib_iter.c) | 8 |
+| [lobject_str2d.c](Code/Engine/Scripting/Lua/lobject_str2d.c) | 8 |
 
 ## Named REL writable data
 
@@ -188,6 +197,7 @@ Named source files account for 843,664 REL code bytes. Another 290,384 bytes com
 | [lcode.c](Code/Engine/Scripting/Lua/lcode.c) | 256 |
 | [lvm_full.cpp](Code/Engine/Scripting/Lua/lvm_full.cpp) | 172 |
 | [ldebug_rest.cpp](Code/Engine/Scripting/Lua/ldebug_rest.cpp) | 152 |
+| [lstrlib_match_class.c](Code/Engine/Scripting/Lua/lstrlib_match_class.c) | 104 |
 | [lparser.c](Code/Engine/Scripting/Lua/lparser.c) | 84 |
 
 ## files/MickeyF213923.213924.rel
@@ -195,11 +205,11 @@ Named source files account for 843,664 REL code bytes. Another 290,384 bytes com
 | Region | File offset | Address | Bytes | Recovered |
 |---|---:|---:|---:|---:|
 | header + table | 00000000 |  | 324 | 0 |
-| section 1 (code) | 00000144 |  | 4899484 | 1135508 |
-| section 2 | 004AC3E0 |  | 170712 | 153744 |
+| section 1 (code) | 00000144 |  | 4899484 | 1140180 |
+| section 2 | 004AC3E0 |  | 170712 | 153752 |
 | section 3 | 004D5EB8 |  | 276 | 4 |
 | section 4 | 004D5FCC |  | 12 | 8 |
-| section 7 | 004D5FD8 |  | 309600 | 190284 |
+| section 7 | 004D5FD8 |  | 309600 | 190388 |
 | section 8 |  |  | 461836 | 0 |
 | imports | 00521938 |  | 16 | 0 |
 | relocations | 00521948 |  | 1425200 | 0 |
