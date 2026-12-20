@@ -27,6 +27,17 @@ def property_names():
         if (target, section, kind, field) == (module, 1, 1, 0) and key in factories:
             tables[slot - 12] = key
 
+    for name, key, table, pc, start in registrations(tables):
+        value = symbols[factories[key][2]][2]
+        default, = struct.unpack_from('>f', pool, value)
+        yield name, key, table, pc, start, default
+
+
+def registrations(tables):
+    """Resolve descriptor table addresses to their first interned property name."""
+    module, text, refs, _ = reference()
+    pool, _ = descriptor_data()
+
     def word(pc):
         return struct.unpack_from('>I', text, pc)[0]
 
@@ -47,23 +58,24 @@ def property_names():
             ref = refs.get(at)
             if ref == (0, 4, 10, 0x8046F6C0, 0):
                 if registers.get(3) == ('null', 0):
-                    key = tables[table]
-                    value = symbols[factories[key][2]][2]
-                    default, = struct.unpack_from('>f', pool, value)
-                    yield None, key, table, pc, None, default
+                    yield None, tables[table], table, pc, None
                 elif 3 in registers and registers[3][0] == 'address':
                     start = registers[3][1]
+                    if not 0 <= start < len(pool):
+                        break
                     raw = pool[start:start + 128].split(b'\0', 1)[0]
                     if raw and raw.isascii() and raw.decode().isprintable():
-                        key = tables[table]
-                        value = symbols[factories[key][2]][2]
-                        default, = struct.unpack_from('>f', pool, value)
-                        yield raw.decode(), key, table, pc, start, default
+                        yield raw.decode(), tables[table], table, pc, start
                 break
             if op == 0x38600000:
                 registers[3] = ('null', 0)
             elif op >> 26 == 15 and src == 0 and ref and ref[:3] == (module, 2, 6):
                 registers[dest] = ('high', ref[3])
+            elif op >> 26 == 15 and src in registers and not ref:
+                state, addr = registers[src]
+                if state != 'address':
+                    break
+                registers[dest] = ('address', addr + (struct.unpack_from('>h', text, at + 2)[0] << 16))
             elif op >> 26 == 14 and src in registers:
                 state, addr = registers[src]
                 if state == 'high' and ref == (module, 2, 4, addr, 2):
@@ -95,7 +107,7 @@ def component_literal(first, stop):
                 continue
             offset = ref[3] + struct.unpack_from('>h', text, pc + 2)[0]
             raw = pool[offset:offset + 128].split(b'\0', 1)[0]
-            if raw.endswith(b'Component') and raw.isalnum():
+            if raw.endswith((b'Component', b'ComponentGB')) and raw.isalnum():
                 candidates.add((raw.decode(), offset))
             break
     if len(candidates) != 1:

@@ -42,6 +42,10 @@ CREATE TABLE reader(offset INTEGER PRIMARY KEY, method TEXT, address INTEGER UNI
 CREATE TABLE writer(offset INTEGER PRIMARY KEY, method TEXT, address INTEGER UNIQUE,
                     by_name INTEGER, array_write INTEGER, scalar_write INTEGER);
 CREATE TABLE property_method(offset INTEGER PRIMARY KEY, method TEXT UNIQUE, address INTEGER UNIQUE);
+CREATE TABLE value_descriptor(getter INTEGER PRIMARY KEY, storage INTEGER UNIQUE,
+                              value_table INTEGER UNIQUE, factory INTEGER, descriptor_table INTEGER,
+                              component TEXT, property_name TEXT, registration INTEGER, literal INTEGER);
+CREATE INDEX properties_by_owner ON value_descriptor(component, property_name);
 CREATE TABLE property_override(offset INTEGER, address INTEGER, method TEXT,
                                PRIMARY KEY(offset,address));
 CREATE VIEW component_methods AS
@@ -147,7 +151,7 @@ def bindings():
         yield '$engine', name, label
     for unit, bindings in json.loads((config / 'gameplay_bindings.json').read_text()).items():
         for name, label in bindings.items():
-            if name != '$engine':
+            if name not in ('$engine', 'SCALAR_TYPE'):
                 yield unit, name, label
 
 
@@ -234,6 +238,23 @@ def index_readers(db):
         if entry not in {row[0] for row in targets}:
             raise ValueError(f'{method} is absent from dispatch offset {slot:X}')
         db.execute('INSERT INTO reader VALUES (?,?,?,?,?)', (slot, method, entry, inherited, accessor))
+
+
+def index_value_descriptors(db):
+    from tools.property_bindings import bindings
+    from tools.source_groups import property_bindings
+    symbols = reference()[3]
+    expected = {(symbols[method][2], symbols[storage][2])
+                for group in property_bindings.values() for _, method, storage in group}
+    db.executemany('INSERT INTO value_descriptor VALUES (?,?,?,?,?,?,?,?,?)', bindings())
+    observed = set(db.execute('SELECT getter,storage FROM value_descriptor'))
+    if observed != expected:
+        raise ValueError(f'Check descriptor getter bindings: {sorted(observed ^ expected)[:5]}')
+    missing = db.execute("""SELECT getter FROM value_descriptor v
+                            LEFT JOIN symbol s ON s.address=v.getter AND s.kind='function'
+                            WHERE s.source IS NULL OR s.size<>12""").fetchall()
+    if missing:
+        raise ValueError(f'Check descriptor split boundaries: {missing[:5]}')
 
 
 def index_property_methods(db):
@@ -349,6 +370,7 @@ def build(with_references):
     index_readers(db)
     index_writers(db)
     index_property_methods(db)
+    index_value_descriptors(db)
     index_property_overrides(db)
     if with_references:
         sources, instances = reference_names()
@@ -365,7 +387,7 @@ def build(with_references):
     if invalid:
         raise ValueError(f'Unrecognized dispatch targets {invalid}')
     db.commit()
-    for table in ('symbol', 'call', 'relocation', 'component', 'dispatch', 'metadata', 'reader', 'writer', 'property_method', 'property_override', 'prototype_file', 'wiiu_method', 'conflicts'):
+    for table in ('symbol', 'call', 'relocation', 'component', 'dispatch', 'metadata', 'reader', 'writer', 'property_method', 'value_descriptor', 'property_override', 'prototype_file', 'wiiu_method', 'conflicts'):
         print(table, db.execute(f'SELECT count(*) FROM {table}').fetchone()[0])
     with sqlite3.connect(DATABASE) as output:
         db.backup(output)

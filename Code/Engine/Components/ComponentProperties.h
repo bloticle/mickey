@@ -136,7 +136,8 @@ struct IndexedValue : Unresolved<0x24, 0x38, NamedValue> {
     virtual void InitElement(const void*, unsigned) = 0;
     virtual void SetElement(ComponentProperties*, const void*, unsigned) = 0;
 };
-struct PropertyValue : Unresolved<0x44, 0x48, IndexedValue> {
+struct PropertyValue : IndexedValue {
+    virtual PropertyDescriptor* Descriptor() = 0;
     virtual const void* Read(ComponentProperties*) = 0;
     virtual void SetValue(ComponentProperties*, const void*) = 0;
 };

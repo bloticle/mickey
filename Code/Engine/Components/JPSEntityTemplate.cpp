@@ -3,7 +3,17 @@
 
 #if defined(RANGE_PropertyReferences)
 
-extern "C" void UpdateEntityPointer(JPSPropertyTemplate* entry) {
+#include "Components/ComponentProperties.h"
+
+extern "C" {
+__declspec(noinline) JPSGeneralEntity* ResolveReference(EntityView*, const EntityReference* ref, PropertyValue*) {
+    JPSGeneralEntity* entity = FindEntity(registry, &ref->id);
+    if (!entity && !IsNullID(&ref->id))
+        entity = ref->instance;
+    return entity;
+}
+
+void UpdateEntityPointer(JPSPropertyTemplate* entry) {
     int count = entry->count;
     for (int i = 0; i < count; ++i) {
         EntityReference* ref = static_cast<EntityReference*>(entry->items[(unsigned short)i]);
@@ -16,6 +26,27 @@ extern "C" void UpdateEntityPointer(JPSPropertyTemplate* entry) {
             ref->instance = 0;
         }
     }
+}
+
+void TransferEntity(const JPSPropertyTemplate* entry, PropertyValue* sink, EntityView* owner) {
+    int count = entry->count;
+    if (count < 1) {
+        if (!sink->IsArray()) {
+            JPSGeneralEntity* empty = 0;
+            sink->InitValue(&empty);
+        }
+    } else if (!sink->IsArray()) {
+        JPSGeneralEntity* value = ResolveReference(owner, static_cast<EntityReference*>(entry->items[0]), sink);
+        sink->InitValue(&value);
+    } else {
+        sink->Resize(count);
+        for (int i = 0; i < entry->count; ++i) {
+            EntityReference* ref = static_cast<EntityReference*>(entry->items[(unsigned short)i]);
+            JPSGeneralEntity* value = ResolveReference(owner, ref, sink);
+            sink->InitElement(&value, i);
+        }
+    }
+}
 }
 
 #elif defined(RANGE_PropertyRegistry)

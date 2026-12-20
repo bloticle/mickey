@@ -4,6 +4,16 @@ from pathlib import Path
 
 property_readers = json.loads(Path('config/property_readers.json').read_text())
 property_writers = json.loads(Path('config/property_writers.json').read_text())
+property_bindings = json.loads(Path('config/property_bindings.json').read_text())
+
+
+def descriptor_flags(unit):
+    flags = ['-DRANGE_'+unit]
+    for field, method, storage in property_bindings[unit]:
+        flags.extend([f'-DGetDescriptor_{field}={method}', f'-DDescriptor_{field}={storage}'])
+    return flags
+
+
 groups = json.loads(Path('config/source_groups.json').read_text())
 owners = {}
 for source, ranges in groups.items():
@@ -25,6 +35,8 @@ def source_for(name):
         return 'Code/Engine/Scripting/ScriptRegistry.cpp'
     if key.startswith(('TypeID_', 'Descriptors_', 'DescCount_')):
         return 'Code/Engine/Components/ComponentMetadata.cpp'
+    if key in property_bindings:
+        return 'Code/Engine/Components/PropertyBindings.cpp'
     if key in property_readers or key in property_writers:
         return 'Code/Engine/Components/ComponentProperties.cpp'
     if key.startswith('Identity_'):

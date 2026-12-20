@@ -111,6 +111,20 @@ FROM component_methods WHERE method LIKE 'Write%'
 GROUP BY method, offset, target ORDER BY offset
 ```
 
+## Concrete value classes
+
+[PropertyBindings](../Code/Engine/Components/PropertyBindings.cpp) covers 910 descriptor getters. Each loads a distinct pointer from REL .bss. [ScalarProperty](../Code/Engine/Components/ScalarProperty.cpp) implements shared operations for the float, byte and integer families. The scalar clone uses the descriptor factory, then copies the stored value. Access to a live component goes through callback pointers at offsets 0x18 and 0x1C on the descriptor.
+
+The [registration trace](../tools/property_bindings.py) checks the value table's slot 0x44 and its forwarding method at 0x34. It follows references to the value table back to the factory, checks the descriptor table around slot 0x0C and looks for a name sent to the Wii string interner. 875 property names were resolved. 877 rows have a component name inferred from the registration function. Unknown or ambiguous identifiers retain an address suffix. These names and the contiguous link ranges do not establish original file boundaries.
+
+Run `python -m tools.property_bindings` to check the source and symbol aliases against the local retail evidence. Use `--write` to regenerate the two files after reviewing identification changes. The normal compilation uses the checked-in source and aliases. Rebuild the index to query the registration chain.
+
+```sql
+SELECT component, property_name, printf('%X', getter) AS getter_text,
+       printf('%X', storage) AS pointer_bss, printf('%X', factory) AS factory_text
+FROM value_descriptor WHERE component = 'HealthComponent' ORDER BY storage
+```
+
 ## Component initialization and lifetime
 
 [ApplyDefaults](../Code/Engine/Components/PropertyValue.cpp) walks each descriptor. For an accessor it looks up the inherited entry and assigns into the value supplied by the descriptor. Entity pointers take a separate assignment path that receives the owner interface at offset 8. Entity properties without accessors get their own inserted instance when a template entry exists. InitializeProperties then trims excess array capacity, freeing storage for an empty array.

@@ -1107,8 +1107,9 @@
     "registry": "lbl_1_bss_1CF90"
   },
   "PropertyReferences": {
-    "$engine": "FindEntityTemplate UpdateEntityPointer",
-    "registry": "lbl_1_bss_1CF90"
+    "$engine": "FindEntityTemplate UpdateEntityPointer FindEntity TransferEntity",
+    "registry": "lbl_1_bss_1CF90",
+    "ResolveReference": "fn_1_1E9EA8"
   },
   "PropertyRegistry": {
     "$engine": "FindEntityTemplate FindEntity"
@@ -1181,8 +1182,7 @@
     "InitializeProperties": "fn_1_144880"
   },
   "ApplyDefaults": {
-    "$engine": "ApplyDefaults InsertValue TransferEntry FindProperty",
-    "TransferEntity": "fn_1_1E9FB0",
+    "$engine": "ApplyDefaults InsertValue TransferEntry FindProperty TransferEntity",
     "InheritEntity": "fn_1_144614",
     "ApplyAccessor": "fn_1_1446B8",
     "CanResetProperty": "fn_1_144784",
@@ -1216,5 +1216,72 @@
     "EffectsReadOnly": "fn_1_3AC500",
     "EffectIndex": "fn_1_3AAB7C",
     "EffectReadOnly": "fn_1_3AC5D0"
+  },
+  "FloatScalar": {
+    "SCALAR_TYPE": "float",
+    "primitiveName": "lbl_807187CC",
+    "InitElement": "fn_1_123B3C",
+    "InitScalar": "fn_1_123B40",
+    "ExternalAsset": "fn_1_123B4C",
+    "Description": "fn_1_123B7C",
+    "SemanticType": "fn_1_123BAC",
+    "DisplayName": "fn_1_123BDC",
+    "PropertyName": "fn_1_123C0C",
+    "ResizeScalar": "fn_1_123C3C",
+    "ScalarSize": "fn_1_123C40",
+    "IsArrayValue": "fn_1_123C48",
+    "PrimitiveName": "fn_1_123C50",
+    "WriteScalar": "fn_1_123C5C",
+    "ReadScalar": "fn_1_123CC4",
+    "GetDescriptor": "fn_1_123D1C",
+    "CloneValue": "fn_1_123D2C",
+    "WriteElement": "fn_1_123D7C",
+    "StoreScalar": "fn_1_123D80",
+    "ScalarStorage": "fn_1_123D8C"
+  },
+  "BoolScalar": {
+    "SCALAR_TYPE": "PropertyByte",
+    "primitiveName": "lbl_807187DC",
+    "InitElement": "fn_1_123D94",
+    "InitScalar": "fn_1_123D98",
+    "ExternalAsset": "fn_1_123DA4",
+    "Description": "fn_1_123DD4",
+    "SemanticType": "fn_1_123E04",
+    "DisplayName": "fn_1_123E34",
+    "PropertyName": "fn_1_123E64",
+    "ResizeScalar": "fn_1_123E94",
+    "ScalarSize": "fn_1_123E98",
+    "IsArrayValue": "fn_1_123EA0",
+    "PrimitiveName": "fn_1_123EA8",
+    "WriteScalar": "fn_1_123EB4",
+    "ReadScalar": "fn_1_123F1C",
+    "GetDescriptor": "fn_1_123F74",
+    "CloneValue": "fn_1_123F84",
+    "WriteElement": "fn_1_123FD4",
+    "StoreScalar": "fn_1_123FD8",
+    "ScalarStorage": "fn_1_123FE4"
+  },
+  "IntScalar": {
+    "SCALAR_TYPE": "int",
+    "primitiveName": "lbl_807187EC",
+    "InitElement": "fn_1_123FEC",
+    "InitScalar": "fn_1_123FF0",
+    "ExternalAsset": "fn_1_123FFC",
+    "Description": "fn_1_12402C",
+    "SemanticType": "fn_1_12405C",
+    "DisplayName": "fn_1_12408C",
+    "PropertyName": "fn_1_1240BC",
+    "ResizeScalar": "fn_1_1240EC",
+    "ScalarSize": "fn_1_1240F0",
+    "IsArrayValue": "fn_1_1240F8",
+    "PrimitiveName": "fn_1_124100",
+    "WriteScalar": "fn_1_12410C",
+    "ReadScalar": "fn_1_124174",
+    "GetDescriptor": "fn_1_1241CC",
+    "CloneValue": "fn_1_1241DC",
+    "WriteElement": "fn_1_12422C",
+    "IntStorage": "fn_1_124230",
+    "StoreScalar": "fn_1_124238",
+    "ScalarStorage": "fn_1_124244"
   }
 }

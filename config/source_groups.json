@@ -148,5 +148,10 @@
     "LightReadOnly",
     "CameraReadOnly",
     "EffectsReadOnly"
+  ],
+  "Code/Engine/Components/ScalarProperty.cpp": [
+    "FloatScalar",
+    "BoolScalar",
+    "IntScalar"
   ]
 }

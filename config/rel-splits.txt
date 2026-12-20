@@ -2712,6 +2712,102 @@ Code/Engine/Components/CameraReadOnly.cpp:
 Code/Engine/Components/EffectsReadOnly.cpp:
     .text start:0x003AC500 end:0x003AC5D0
 
+Code/Engine/Components/PropertyBindings_129E00.cpp:
+    .text start:0x00129E00 end:0x00129E0C
+
+Code/Engine/Components/PropertyBindings_12A038.cpp:
+    .text start:0x0012A038 end:0x0012A050
+
+Code/Engine/Components/PropertyBindings_12AD2C.cpp:
+    .text start:0x0012AD2C end:0x0012ADC8
+
+Code/Engine/Components/PropertyBindings_13D9B4.cpp:
+    .text start:0x0013D9B4 end:0x0013E290
+
+Code/Engine/Components/PropertyBindings_2B7518.cpp:
+    .text start:0x002B7518 end:0x002B7524
+
+Code/Engine/Components/PropertyBindings_2B7C3C.cpp:
+    .text start:0x002B7C3C end:0x002B7D74
+
+Code/Engine/Components/PropertyBindings_2B8204.cpp:
+    .text start:0x002B8204 end:0x002B82A0
+
+Code/Engine/Components/PropertyBindings_2B8474.cpp:
+    .text start:0x002B8474 end:0x002B8480
+
+Code/Engine/Components/PropertyBindings_2B8650.cpp:
+    .text start:0x002B8650 end:0x002B8698
+
+Code/Engine/Components/PropertyBindings_2B8738.cpp:
+    .text start:0x002B8738 end:0x002B87F8
+
+Code/Engine/Components/PropertyBindings_334D4C.cpp:
+    .text start:0x00334D4C end:0x00334D58
+
+Code/Engine/Components/PropertyBindings_33ECB4.cpp:
+    .text start:0x0033ECB4 end:0x0033F5E4
+
+Code/Engine/Components/PropertyBindings_39DED4.cpp:
+    .text start:0x0039DED4 end:0x0039DEE0
+
+Code/Engine/Components/PropertyBindings_39DF40.cpp:
+    .text start:0x0039DF40 end:0x0039DF4C
+
+Code/Engine/Components/PropertyBindings_39E5EC.cpp:
+    .text start:0x0039E5EC end:0x0039E5F8
+
+Code/Engine/Components/PropertyBindings_39E658.cpp:
+    .text start:0x0039E658 end:0x0039E664
+
+Code/Engine/Components/PropertyBindings_39E6C4.cpp:
+    .text start:0x0039E6C4 end:0x0039E6D0
+
+Code/Engine/Components/PropertyBindings_39E920.cpp:
+    .text start:0x0039E920 end:0x0039E92C
+
+Code/Engine/Components/PropertyBindings_39EAC8.cpp:
+    .text start:0x0039EAC8 end:0x0039EAD4
+
+Code/Engine/Components/PropertyBindings_39FDC0.cpp:
+    .text start:0x0039FDC0 end:0x0039FDCC
+
+Code/Engine/Components/PropertyBindings_3A1038.cpp:
+    .text start:0x003A1038 end:0x003A1044
+
+Code/Engine/Components/PropertyBindings_3A10A4.cpp:
+    .text start:0x003A10A4 end:0x003A10B0
+
+Code/Engine/Components/PropertyBindings_3A1E80.cpp:
+    .text start:0x003A1E80 end:0x003A1E8C
+
+Code/Engine/Components/PropertyBindings_3A1EEC.cpp:
+    .text start:0x003A1EEC end:0x003A1EF8
+
+Code/Engine/Components/PropertyBindings_3A1F58.cpp:
+    .text start:0x003A1F58 end:0x003A1F64
+
+Code/Engine/Components/PropertyBindings_3A2074.cpp:
+    .text start:0x003A2074 end:0x003A2080
+
+Code/Engine/Components/PropertyBindings_3A6C64.cpp:
+    .text start:0x003A6C64 end:0x003A6FD0
+
+Code/Engine/Components/PropertyBindings_3A6FF0.cpp:
+    .text start:0x003A6FF0 end:0x003A7704
+
+Code/Engine/Components/PropertyBindings_3ECAEC.cpp:
+    .text start:0x003ECAEC end:0x003ED4A0
+
+Code/Engine/Components/FloatScalar.cpp:
+    .text start:0x00123B3C end:0x00123D94
+
+Code/Engine/Components/BoolScalar.cpp:
+    .text start:0x00123D94 end:0x00123FEC
+
+Code/Engine/Components/IntScalar.cpp:
+    .text start:0x00123FEC end:0x0012424C
+
 Code/Engine/Components/PropertyInfo.cpp:
     .text start:0x00132120 end:0x00132888
 
@@ -2734,7 +2830,7 @@ Code/Engine/Components/JPSComponentTemplate.cpp:
     .text start:0x001EA8D8 end:0x001EB490
 
 Code/Engine/Components/PropertyReferences.cpp:
-    .text start:0x001E9F18 end:0x001E9FB0
+    .text start:0x001E9EA8 end:0x001EA0FC
 
 Code/Engine/Components/JPSEntityTemplate.cpp:
     .text start:0x001EB490 end:0x001EB634
