@@ -2,19 +2,20 @@
 
 Counts cover linked source ranges in the mixed build. Eight bytes of DOL zero-initialized arena state are excluded from file totals. The REL exception index remains unrecovered. Offsets and addresses are hexadecimal. BSS occupies no file bytes.
 
-**283,156 of 14,124,120 file bytes** are attributed to linked source (2.0048%). Both binaries still depend on retail objects.
+**363,228 of 14,124,120 file bytes** are attributed to linked source (2.5717%). Both binaries still depend on retail objects.
 
 | Target | Recovered | Remaining |
 |---|---:|---:|
 | sys/main.dol | 2,100 | 7,316,396 |
-| files/MickeyF213923.213924.rel | 281,056 | 6,524,568 |
+| files/MickeyF213923.213924.rel | 361,128 | 6,444,496 |
 
-Named source files account for 64,680 REL code bytes. Repeated destructor implementations account for another 147,688 bytes. [Registered factories](src/unidentified/RegisteredFactories.cpp) account for 66,880 bytes. Their class identities remain provisional.
+Named source files account for 144,752 REL code bytes. Repeated destructor implementations account for another 147,688 bytes. [Registered factories](src/unidentified/RegisteredFactories.cpp) account for 66,880 bytes. Their class identities remain provisional.
 
 ## Named REL source ranges
 
 | Source | Code bytes |
 |---|---:|
+| [Array.cpp](Code/Engine/Containers/Array.cpp) | 80,072 |
 | [RegisteredTypeName.cpp](Code/Engine/RegisteredTypeName.cpp) | 22,792 |
 | [PropertyNames.cpp](Code/Engine/Components/PropertyNames.cpp) | 12,728 |
 | [JPSGeneralEntity.cpp](Code/Engine/Entities/JPSGeneralEntity.cpp) | 7,496 |
@@ -39,7 +40,7 @@ Named source files account for 64,680 REL code bytes. Repeated destructor implem
 | Region | File offset | Address | Bytes | Recovered |
 |---|---:|---:|---:|---:|
 | header + table | 00000000 |  | 324 | 0 |
-| section 1 (code) | 00000144 |  | 4899484 | 281044 |
+| section 1 (code) | 00000144 |  | 4899484 | 361116 |
 | section 2 | 004AC3E0 |  | 170712 | 0 |
 | section 3 | 004D5EB8 |  | 276 | 4 |
 | section 4 | 004D5FCC |  | 12 | 8 |

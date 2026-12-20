@@ -13,6 +13,8 @@ for source, ranges in groups.items():
 
 def source_for(name):
     key = Path(name).stem
+    if key.startswith(('ArrayInsert_', 'ArrayAllocators_')):
+        return 'Code/Engine/Containers/Array.cpp'
     if key.startswith('TypeName_'):
         return 'Code/Engine/RegisteredTypeName.cpp'
     if key in owners:

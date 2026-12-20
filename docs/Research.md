@@ -36,3 +36,11 @@ Gamebryo 2.6 and Havok 2012.2 are comparison sources. Neither version is establi
 ## Behavior name recovery
 
 The [behavior index](BehaviorNames.md) is derived from the original REL. Each entry in `config/type_names.json` records the .text start, .rodata pool base, signed string displacement and .bss storage offset, in decimal. The shared [name implementation](../Code/Engine/RegisteredTypeName.cpp) covers two 68-byte copy functions, an 84-byte initializer and a 76-byte shutdown function. These 296 bytes per type exclude the literal itself and the underlying virtual table. The build still carries those as retail data.
+
+## Array insertion and allocation
+
+[Array.cpp](../Code/Engine/Containers/Array.cpp) implements the insertion loop shared by 110 Wii REL routines. Each entry has a four-byte stride. The element count and capacity occupy adjacent 16-bit fields at offsets 4 and 6. The code grows storage before moving elements backwards to open a slot. Growth normally doubles capacity and saturates at 65,535 above the halfway point. The original loop assumes a valid insertion position and space for another element.
+
+At REL .text+0x89950, the resize and allocation calls target 0x11FB50 and 0x11FB8C. The same 572-byte routine appears elsewhere with different call targets. [The binding table](../config/array_insert.json) lists these two targets in that order for each instance. CodeWarrior requires `-use_lmw_stmw on` to reproduce the grouped register saves and restores. To compare this example after building, run `python -m tools.rel_diff build/ArrayInsert_89950.o 0x89950 0x89B8C`.
+
+[ArrayAllocators.h](../Code/Engine/Containers/ArrayAllocators.h) records the order of allocator methods within contiguous ranges. Their calls to the Wii executable distinguish byte allocation, resize and release. Only the recovered resize methods establish the four-byte element stride. The byte allocator and release routines can also serve other element types. Exact type names and original translation unit boundaries remain unknown.

@@ -4,6 +4,7 @@ from subprocess import run
 
 Path('build').mkdir(exist_ok=True)
 cases = {
+    'Array': [],
     'Brush': [],
     'PlayerPickupTarget': [],
     'PaintThinnerGameplay': [],

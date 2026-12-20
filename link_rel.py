@@ -1,9 +1,10 @@
-from tools.source_groups import owners
+from tools.source_groups import owners, source_for
 from rebuild import Path, json, sys, compile_unit, run, mw, manifest, sha
 def module(split):
     m=json.loads((split/'config.json').read_text())['modules'][0]
     objects=[]
     jobs=[]
+    array_calls=json.loads(Path('config/array_insert.json').read_text())
     type_names=json.loads(Path('config/type_names.json').read_text())
     lists=json.loads(Path('config/property_lists.json').read_text())
     gameplay=json.loads(Path('config/gameplay_bindings.json').read_text())
@@ -37,7 +38,19 @@ def module(split):
             if u['name'].startswith('unidentified/Registered_'):
                 source='src/unidentified/RegisteredFactories.cpp'
                 aliases=['-DAllocate=fn_804FFB1C','-D'+Path(u['name']).stem,'-sdata','0','-sdata2','0']
-            if Path(source).stem.startswith('TypeName_'):
+            key=Path(u['name']).stem
+            if key.startswith(('ArrayInsert_', 'ArrayAllocators_')):
+                source=source_for(source)
+                aliases=['-i',str(Path(source).parent),'-sdata','0','-sdata2','0','-use_lmw_stmw','on']
+                if key.startswith('ArrayInsert_'):
+                    resize,allocate=array_calls[key]
+                    address=key.removeprefix('ArrayInsert_')
+                    aliases+=['-DARRAY_INSERT',f'-DInsert=fn_1_{address}',
+                              '-DResize='+resize,'-DAllocate='+allocate]
+                else:
+                    aliases+=['-D'+key,'-DResizeBytes=fn_805003CC',
+                              '-DAllocateBytes=fn_80500264','-DReleaseBytes=fn_805005C4']
+            elif Path(source).stem.startswith('TypeName_'):
                 key=Path(source).stem.removeprefix('TypeName_')
                 a,base,offset,storage=type_names[key]
                 source='Code/Engine/RegisteredTypeName.cpp'
@@ -93,7 +106,6 @@ def module(split):
                         aliases.append('-DSTREAM_INDEX')
             if u['name'].startswith('swarm/'):
                 aliases=json.loads(Path('config/swarm_aliases.json').read_text()).get(Path(u['name']).stem,[])
-            key=Path(u['name']).stem
             if key in owners:
                 source=owners[key]
                 aliases+=['-DRANGE_'+key,'-i',str(Path(source).parent)]
