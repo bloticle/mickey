@@ -48,7 +48,7 @@ struct Brush;
 struct Inventory;
 
 extern "C" {
-// The ability commands use the shared "All" reason string at scriptNames + 0x209A.
+// The ability commands use the shared "All" reason string.
 Player* FindPlayer(EntityView*);
 Player* PlayerFromHandle(const Handle&);
 Brush* GetBrush(Player*);
@@ -73,7 +73,7 @@ Ability* FindBrushAbility(Player*, const Name&);
 void EnableBrushGroup(Player* player) {
     for (int i = 0; i < player->brushGroup.count; ++i) {
         ReturnedName name = player->brushGroup[i]->GetName();
-        EnableAbility(player, name.GetText(), scriptNames + 0x209A, player->brushGroup[i]->GetEnableValue(0));
+        EnableAbility(player, name.GetText(), "All", player->brushGroup[i]->GetEnableValue(0));
         ReleaseName(&name);
     }
 }
@@ -82,7 +82,7 @@ void EnableBlastGroup(Player* player) {
     for (int i = 0; i < player->blastGroup.count; ++i) {
         ReturnedName name = player->blastGroup[i]->GetName();
         // The Wii controller takes the value from the parallel Brush list.
-        EnableAbility(player, name.GetText(), scriptNames + 0x209A, player->brushGroup[i]->GetEnableValue(0));
+        EnableAbility(player, name.GetText(), "All", player->brushGroup[i]->GetEnableValue(0));
         ReleaseName(&name);
     }
 }
@@ -94,7 +94,7 @@ void GrantSketch(Inventory*, const Name&, float, int, const Name&);
 
 inline void EnableSketch(Player* player, int i) {
     ReturnedName name = player->sketches[i]->GetName();
-    EnableAbility(player, name.GetText(), scriptNames + 0x209A, player->sketches[i]->GetEnableValue(0));
+    EnableAbility(player, name.GetText(), "All", player->sketches[i]->GetEnableValue(0));
     ReleaseName(&name);
 }
 
@@ -124,14 +124,14 @@ void EnableAllSketches(Player* player) {
 void DisableBrushGroup(Player* player) {
     for (int i = 0; i < player->brushGroup.count; ++i) {
         Ability* ability = player->brushGroup[i];
-        ability->Disable(scriptNames + 0x209A, 0);
+        ability->Disable("All", 0);
     }
 }
 
 void DisableBlastGroup(Player* player) {
     for (int i = 0; i < player->blastGroup.count; ++i) {
         Ability* ability = player->blastGroup[i];
-        ability->Disable(scriptNames + 0x209A, 0);
+        ability->Disable("All", 0);
     }
 }
 #endif
@@ -173,19 +173,19 @@ Ability* FindAbility(Player*, const AbilityList& list, const Name& name) {
 #ifdef RANGE_PlayerAbilityFlags
 void DisablePaintThinner(Player* player, bool disabled) {
     // Retail also toggles Jump here. It shares the Brush list.
-    Name blast = {Intern(scriptNames + 0x4CAF)};
+    Name blast = {Intern("Blast")};
     Ability* ability = FindBlastAbility(player, blast);
     ReleaseName(&blast);
     if (ability)
         ability->SetDisabled(disabled);
 
-    Name brush = {Intern(scriptNames + 0x78E0)};
+    Name brush = {Intern("Brush")};
     ability = FindBrushAbility(player, brush);
     ReleaseName(&brush);
     if (ability)
         ability->SetDisabled(disabled);
 
-    Name jump = {Intern(scriptNames + 0x78E6)};
+    Name jump = {Intern("Jump")};
     ability = FindBrushAbility(player, jump);
     ReleaseName(&jump);
     if (ability)
@@ -211,7 +211,7 @@ void SetCombatIdle(Player* player, bool enabled) {
 extern int ActivatePaintBrushArgs;
 int ActivatePaintBrush(ScriptState* state) {
     ScriptArgs args = {state};
-    CheckCount(args, 1, scriptNames + 0x765F, ActivatePaintBrushArgs);
+    CheckCount(args, 1, "MickeyPlayerController_ActivatePaintBrush", ActivatePaintBrushArgs);
     Handle handle;
     PopHandle(&args, handle);
     World* registry = world;
@@ -233,7 +233,7 @@ int ActivatePaintBrush(ScriptState* state) {
 extern int GetAutoTarget_PlayerArgs;
 int GetAutoTarget_Player(ScriptState* state) {
     ScriptArgs args = {state};
-    CheckCount(args, 0, scriptNames + 0x7689, GetAutoTarget_PlayerArgs);
+    CheckCount(args, 0, "MickeyPlayerController_GetAutoTarget", GetAutoTarget_PlayerArgs);
     World* registry = world;
     Handle current = registry->player;
     EntityView* entity = current.id == 0 ? 0 : Resolve(registry, current);
@@ -257,7 +257,7 @@ int GetAutoTarget_Player(ScriptState* state) {
 extern int DisableAbility_PlayerArgs;
 int DisableAbility_Player(ScriptState* state) {
     ScriptArgs args = {state};
-    CheckCount(args, 2, scriptNames + 0x76AE, DisableAbility_PlayerArgs);
+    CheckCount(args, 2, "MickeyPlayerController_DisableAbility", DisableAbility_PlayerArgs);
     Handle handle;
     Name name = {emptyName};
     PopName(&args, name);
@@ -275,7 +275,7 @@ int DisableAbility_Player(ScriptState* state) {
         ReleaseArgs(&args, -1);
         return 0;
     }
-    DisableAbility(player, name.GetText(), scriptNames + 0x209A);
+    DisableAbility(player, name.GetText(), "All");
     ReleaseName(&name);
     ReleaseArgs(&args, -1);
     return 0;
@@ -284,7 +284,7 @@ int DisableAbility_Player(ScriptState* state) {
 extern int EnableAbility_PlayerArgs;
 int EnableAbility_Player(ScriptState* state) {
     ScriptArgs args = {state};
-    CheckCount(args, 3, scriptNames + 0x76D4, EnableAbility_PlayerArgs);
+    CheckCount(args, 3, "MickeyPlayerController_EnableAbility", EnableAbility_PlayerArgs);
     Handle handle;
     Name name = {emptyName};
     int value;
@@ -304,7 +304,7 @@ int EnableAbility_Player(ScriptState* state) {
         ReleaseArgs(&args, -1);
         return 0;
     }
-    EnableAbility(player, name.GetText(), scriptNames + 0x209A, value);
+    EnableAbility(player, name.GetText(), "All", value);
     ReleaseName(&name);
     ReleaseArgs(&args, -1);
     return 0;
@@ -313,7 +313,7 @@ int EnableAbility_Player(ScriptState* state) {
 extern int DisableAbilities_PlayerArgs;
 int DisableAbilities_Player(ScriptState* state) {
     ScriptArgs args = {state};
-    CheckCount(args, 1, scriptNames + 0x76F9, DisableAbilities_PlayerArgs);
+    CheckCount(args, 1, "DisableAllAbilities", DisableAbilities_PlayerArgs);
     EntityView* entity;
     PopEntityPointer(&args, entity);
     if (entity) {
@@ -329,7 +329,7 @@ int DisableAbilities_Player(ScriptState* state) {
 extern int EnableAbilities_PlayerArgs;
 int EnableAbilities_Player(ScriptState* state) {
     ScriptArgs args = {state};
-    CheckCount(args, 1, scriptNames + 0x770D, EnableAbilities_PlayerArgs);
+    CheckCount(args, 1, "EnableAllAbilities", EnableAbilities_PlayerArgs);
     EntityView* entity;
     PopEntityPointer(&args, entity);
     if (entity) {
@@ -345,7 +345,7 @@ int EnableAbilities_Player(ScriptState* state) {
 extern int PlayerHasPaintThinnerAbilitiesArgs;
 int PlayerHasPaintThinnerAbilities(ScriptState* state) {
     ScriptArgs args = {state};
-    CheckCount(args, 1, scriptNames + 0x7720, PlayerHasPaintThinnerAbilitiesArgs);
+    CheckCount(args, 1, "SetPlayerPaintAbilities", PlayerHasPaintThinnerAbilitiesArgs);
     Handle current(Handle::ForWrite);
     bool enabled;
     PopBool(&args, enabled);
@@ -359,7 +359,7 @@ int PlayerHasPaintThinnerAbilities(ScriptState* state) {
 extern int PlayerHasPaintThinnerAbilitiesSDArgs;
 int PlayerHasPaintThinnerAbilitiesSD(ScriptState* state) {
     ScriptArgs args = {state};
-    CheckCount(args, 2, scriptNames + 0x7738, PlayerHasPaintThinnerAbilitiesSDArgs);
+    CheckCount(args, 2, "SetPlayerPaintAbilitiesSD", PlayerHasPaintThinnerAbilitiesSDArgs);
     // The SD command consumes an entity but always updates the current player.
     EntityView* unused;
     Handle current(Handle::ForWrite);
@@ -376,7 +376,7 @@ int PlayerHasPaintThinnerAbilitiesSD(ScriptState* state) {
 extern int PlayerHasSketchAbilitiesArgs;
 int PlayerHasSketchAbilities(ScriptState* state) {
     ScriptArgs args = {state};
-    CheckCount(args, 1, scriptNames + 0x7752, PlayerHasSketchAbilitiesArgs);
+    CheckCount(args, 1, "SetPlayerSketchAbilities", PlayerHasSketchAbilitiesArgs);
     Handle current(Handle::ForWrite);
     bool enabled;
     PopBool(&args, enabled);
@@ -390,7 +390,7 @@ int PlayerHasSketchAbilities(ScriptState* state) {
 extern int PlayerHasSketchAbilitiesSDArgs;
 int PlayerHasSketchAbilitiesSD(ScriptState* state) {
     ScriptArgs args = {state};
-    CheckCount(args, 2, scriptNames + 0x776B, PlayerHasSketchAbilitiesSDArgs);
+    CheckCount(args, 2, "SetPlayerSketchAbilitiesSD", PlayerHasSketchAbilitiesSDArgs);
     // The SD command consumes an entity but always updates the current player.
     EntityView* unused;
     Handle current(Handle::ForWrite);
@@ -407,7 +407,7 @@ int PlayerHasSketchAbilitiesSD(ScriptState* state) {
 extern int GetSketchCountArgs;
 int GetSketchCount(ScriptState* state) {
     ScriptArgs args = {state};
-    CheckCount(args, 2, scriptNames + 0x7786, GetSketchCountArgs);
+    CheckCount(args, 2, "GetSketchCount", GetSketchCountArgs);
     Handle handle;
     Name name = {emptyName};
     PopName(&args, name);
@@ -443,7 +443,7 @@ int GetSketchCount(ScriptState* state) {
 extern int SetStayInCombatIdleArgs;
 int SetStayInCombatIdle(ScriptState* state) {
     ScriptArgs args = {state};
-    CheckCount(args, 2, scriptNames + 0x7795, SetStayInCombatIdleArgs);
+    CheckCount(args, 2, "MickeyPlayerController_SetStayInCombatIdle", SetStayInCombatIdleArgs);
     Handle handle;
     bool enabled;
     PopBool(&args, enabled);
@@ -467,7 +467,7 @@ int SetStayInCombatIdle(ScriptState* state) {
 extern int PlayerSetDripsVisibleArgs;
 int PlayerSetDripsVisible(ScriptState* state) {
     ScriptArgs args = {state};
-    CheckCount(args, 2, scriptNames + 0x77C0, PlayerSetDripsVisibleArgs);
+    CheckCount(args, 2, "PlayerSetDripsVisible", PlayerSetDripsVisibleArgs);
     EntityView* entity;
     bool visible;
     PopBool(&args, visible);

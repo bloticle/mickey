@@ -103,7 +103,6 @@ void GuardianManager_RemoveGuardians(GuardianManager* self, int count) {
 #endif
 
 #ifdef RANGE_GuardianManagerVisibility
-extern const char guardianStrings[];
 void PlayGuardianAudio(const char*, Entity*, int, int);
 void SetHidden(Entity*, int);
 
@@ -113,9 +112,9 @@ void GuardianManager_SetGuardiansVisible(GuardianManager* self, int visible) {
     Entity* owner = !player.id ? 0 : Resolve(manager,player);
     if (owner) {
         if (visible)
-            PlayGuardianAudio(guardianStrings + 0x6F32,owner,0,0);
+            PlayGuardianAudio("Unmute_Guardians",owner,0,0);
         else
-            PlayGuardianAudio(guardianStrings + 0x6F43,owner,0,0);
+            PlayGuardianAudio("Mute_Guardians",owner,0,0);
     }
     int hidden = !visible;
     for (int i=0; i<self->count; ++i) {

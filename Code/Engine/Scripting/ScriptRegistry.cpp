@@ -1,5 +1,5 @@
 // The Wii script names identify the callbacks. Each group keeps the
-// original registration order and string pool offsets.
+// original registration order.
 #include "ScriptRegistry.h"
 
 extern "C" {
@@ -9,8 +9,8 @@ int Script_SetCombatIntensityBias(ScriptState*);
 int Script_GetCombatIntensityBias(ScriptState*);
 
 void RegisterScripts() {
-    RegisterFunction(GetRegistry(), scriptNames + 0x266, Script_SetCombatIntensityBias);
-    RegisterFunction(GetRegistry(), scriptNames + 0x27D, Script_GetCombatIntensityBias);
+    RegisterFunction(GetRegistry(), "SetCombatIntensityBias", Script_SetCombatIntensityBias);
+    RegisterFunction(GetRegistry(), "GetCombatIntensityBias", Script_GetCombatIntensityBias);
 }
 #endif
 
@@ -30,19 +30,19 @@ int Script_ToggleDebugText(ScriptState*);
 int Script_ToggleHudVisibility(ScriptState*);
 
 void RegisterScripts() {
-    RegisterFunction(GetRegistry(), scriptNames + 0x550, Script_HideHud);
-    RegisterFunction(GetRegistry(), scriptNames + 0x558, Script_ShowHud);
-    RegisterFunction(GetRegistry(), scriptNames + 0x560, Script_StartFadeOut);
-    RegisterFunction(GetRegistry(), scriptNames + 0x65A, Script_StartFadeIn);
-    RegisterFunction(GetRegistry(), scriptNames + 0x666, Script_StartFadeInNoHUD);
-    RegisterFunction(GetRegistry(), scriptNames + 0x56D, Script_ShowReticleOnly);
-    RegisterFunction(GetRegistry(), scriptNames + 0x57D, Script_HideReticleOnly);
-    RegisterFunction(GetRegistry(), scriptNames + 0x677, Script_SetScriptedReticleLocation);
-    RegisterFunction(GetRegistry(), scriptNames + 0x692, Script_MoveScriptedReticleLocation);
-    RegisterFunction(GetRegistry(), scriptNames + 0x5EA, Script_SetReticleScriptDriven);
-    RegisterFunction(GetRegistry(), scriptNames + 0x61F, Script_SetScriptedReticleType);
-    RegisterFunction(GetRegistry(), scriptNames + 0x636, Script_ToggleDebugText);
-    RegisterFunction(GetRegistry(), scriptNames + 0x646, Script_ToggleHudVisibility);
+    RegisterFunction(GetRegistry(), "HideHud", Script_HideHud);
+    RegisterFunction(GetRegistry(), "ShowHud", Script_ShowHud);
+    RegisterFunction(GetRegistry(), "StartFadeOut", Script_StartFadeOut);
+    RegisterFunction(GetRegistry(), "StartFadeIn", Script_StartFadeIn);
+    RegisterFunction(GetRegistry(), "StartFadeInNoHUD", Script_StartFadeInNoHUD);
+    RegisterFunction(GetRegistry(), "ShowReticleOnly", Script_ShowReticleOnly);
+    RegisterFunction(GetRegistry(), "HideReticleOnly", Script_HideReticleOnly);
+    RegisterFunction(GetRegistry(), "SetScriptedReticleLocation", Script_SetScriptedReticleLocation);
+    RegisterFunction(GetRegistry(), "MoveScriptedReticleLocation", Script_MoveScriptedReticleLocation);
+    RegisterFunction(GetRegistry(), "SetReticleScriptDriven", Script_SetReticleScriptDriven);
+    RegisterFunction(GetRegistry(), "SetScriptedReticleType", Script_SetScriptedReticleType);
+    RegisterFunction(GetRegistry(), "ToggleDebugText", Script_ToggleDebugText);
+    RegisterFunction(GetRegistry(), "ToggleHudVisibility", Script_ToggleHudVisibility);
 }
 #endif
 
@@ -101,58 +101,58 @@ int Script_FreezeCamera(ScriptState*);
 int Script_SetGroundPlaneActive(ScriptState*);
 
 void RegisterScripts() {
-    RegisterFunction(GetRegistry(), scriptNames + 0x1030, Script_ToggleLetterbox);
-    RegisterFunction(GetRegistry(), scriptNames + 0x1040, Script_GetLetterbox);
-    RegisterFunction(GetRegistry(), scriptNames + 0x104D, Script_SetLetterbox);
-    RegisterFunction(GetRegistry(), scriptNames + 0x105A, Script_ZoomToLevel);
-    RegisterFunction(GetRegistry(), scriptNames + 0x1066, Script_SetCameraHint);
-    RegisterFunction(GetRegistry(), scriptNames + 0x1074, Script_SetCameraHintDist);
-    RegisterFunction(GetRegistry(), scriptNames + 0x1086, Script_SetCameraHintYaw);
-    RegisterFunction(GetRegistry(), scriptNames + 0x1097, Script_SetCameraHintPitch);
-    RegisterFunction(GetRegistry(), scriptNames + 0x10AA, Script_SetCameraHintOffset);
-    RegisterFunction(GetRegistry(), scriptNames + 0x10BE, Script_SetCameraHintSide);
-    RegisterFunction(GetRegistry(), scriptNames + 0x10D0, Script_ClearCameraHintAll);
-    RegisterFunction(GetRegistry(), scriptNames + 0x10E3, Script_ClearCameraHintDist);
-    RegisterFunction(GetRegistry(), scriptNames + 0x10F7, Script_ClearCameraHintYaw);
-    RegisterFunction(GetRegistry(), scriptNames + 0x110A, Script_ClearCameraHintPitch);
-    RegisterFunction(GetRegistry(), scriptNames + 0x111F, Script_ClearCameraHintOffset);
-    RegisterFunction(GetRegistry(), scriptNames + 0x1135, Script_ClearCameraHintSide);
-    RegisterFunction(GetRegistry(), scriptNames + 0x1149, Script_ToggleCameraOcclusion);
-    RegisterFunction(GetRegistry(), scriptNames + 0x115F, Script_SetSecondaryCameraTarget);
-    RegisterFunction(GetRegistry(), scriptNames + 0x1178, Script_SetSecondaryCameraTargetReverse);
-    RegisterFunction(GetRegistry(), scriptNames + 0x1198, Script_StartCameraPivotSnap);
-    RegisterFunction(GetRegistry(), scriptNames + 0x11AD, Script_ReleaseSecondaryCameraTarget);
-    RegisterFunction(GetRegistry(), scriptNames + 0x11CA, Script_StartCameraSplinePass);
-    RegisterFunction(GetRegistry(), scriptNames + 0x11E0, Script_GrabCamera);
-    RegisterFunction(GetRegistry(), scriptNames + 0x11EB, Script_GrabCameraNif);
-    RegisterFunction(GetRegistry(), scriptNames + 0x11F9, Script_ShakeCamera);
-    RegisterFunction(GetRegistry(), scriptNames + 0x1205, Script_ReleaseCamera);
-    RegisterFunction(GetRegistry(), scriptNames + 0x1213, Script_RestrictCutSceneInput);
-    RegisterFunction(GetRegistry(), scriptNames + 0x1229, Script_UnrestrictCutSceneInput);
-    RegisterFunction(GetRegistry(), scriptNames + 0x1241, Script_ClearCutSceneStack);
-    RegisterFunction(GetRegistry(), scriptNames + 0x1254, Script_SetCutSceneCameraRatio);
-    RegisterFunction(GetRegistry(), scriptNames + 0x126B, Script_SetCameraAttributes);
-    RegisterFunction(GetRegistry(), scriptNames + 0x127F, Script_ClearAllCameraAttributes);
-    RegisterFunction(GetRegistry(), scriptNames + 0x1298, Script_ClearAllCameraAttributesTimed);
-    RegisterFunction(GetRegistry(), scriptNames + 0x12B6, Script_ClearAllCameraAttributesSD);
-    RegisterFunction(GetRegistry(), scriptNames + 0x12D1, Script_ClearAllCameraAttributesTimedSD);
-    RegisterFunction(GetRegistry(), scriptNames + 0x12F1, Script_StartCameraSideScrollPass);
-    RegisterFunction(GetRegistry(), scriptNames + 0x130B, Script_StartCameraSideScrollPassSD);
-    RegisterFunction(GetRegistry(), scriptNames + 0x1327, Script_CameraReset);
-    RegisterFunction(GetRegistry(), scriptNames + 0x1333, Script_CameraResetSD);
-    RegisterFunction(GetRegistry(), scriptNames + 0x1341, Script_SetDefaultCameraValues);
-    RegisterFunction(GetRegistry(), scriptNames + 0x1358, Script_SetCombatCameraValues);
-    RegisterFunction(GetRegistry(), scriptNames + 0x136E, Script_SetTravelCameraValues);
-    RegisterFunction(GetRegistry(), scriptNames + 0x1384, Script_ResetDefaultCameraValues);
-    RegisterFunction(GetRegistry(), scriptNames + 0x139D, Script_ResetCombatCameraValues);
-    RegisterFunction(GetRegistry(), scriptNames + 0x13B5, Script_ResetTravelCameraValues);
-    RegisterFunction(GetRegistry(), scriptNames + 0x13CD, Script_SetFirstPersonCameraEnabled);
-    RegisterFunction(GetRegistry(), scriptNames + 0x13E9, Script_SaveCurrentCameraOverride);
-    RegisterFunction(GetRegistry(), scriptNames + 0x1403, Script_LoadSavedCameraOverride);
-    RegisterFunction(GetRegistry(), scriptNames + 0x141B, Script_GetCurrentCameraOverride);
-    RegisterFunction(GetRegistry(), scriptNames + 0x1434, Script_GetCameraPosition);
-    RegisterFunction(GetRegistry(), scriptNames + 0x1446, Script_FreezeCamera);
-    RegisterFunction(GetRegistry(), scriptNames + 0x1453, Script_SetGroundPlaneActive);
+    RegisterFunction(GetRegistry(), "ToggleLetterbox", Script_ToggleLetterbox);
+    RegisterFunction(GetRegistry(), "GetLetterbox", Script_GetLetterbox);
+    RegisterFunction(GetRegistry(), "SetLetterbox", Script_SetLetterbox);
+    RegisterFunction(GetRegistry(), "ZoomToLevel", Script_ZoomToLevel);
+    RegisterFunction(GetRegistry(), "SetCameraHint", Script_SetCameraHint);
+    RegisterFunction(GetRegistry(), "SetCameraHintDist", Script_SetCameraHintDist);
+    RegisterFunction(GetRegistry(), "SetCameraHintYaw", Script_SetCameraHintYaw);
+    RegisterFunction(GetRegistry(), "SetCameraHintPitch", Script_SetCameraHintPitch);
+    RegisterFunction(GetRegistry(), "SetCameraHintOffset", Script_SetCameraHintOffset);
+    RegisterFunction(GetRegistry(), "SetCameraHintSide", Script_SetCameraHintSide);
+    RegisterFunction(GetRegistry(), "ClearCameraHintAll", Script_ClearCameraHintAll);
+    RegisterFunction(GetRegistry(), "ClearCameraHintDist", Script_ClearCameraHintDist);
+    RegisterFunction(GetRegistry(), "ClearCameraHintYaw", Script_ClearCameraHintYaw);
+    RegisterFunction(GetRegistry(), "ClearCameraHintPitch", Script_ClearCameraHintPitch);
+    RegisterFunction(GetRegistry(), "ClearCameraHintOffset", Script_ClearCameraHintOffset);
+    RegisterFunction(GetRegistry(), "ClearCameraHintSide", Script_ClearCameraHintSide);
+    RegisterFunction(GetRegistry(), "ToggleCameraOcclusion", Script_ToggleCameraOcclusion);
+    RegisterFunction(GetRegistry(), "SetSecondaryCameraTarget", Script_SetSecondaryCameraTarget);
+    RegisterFunction(GetRegistry(), "SetSecondaryCameraTargetReverse", Script_SetSecondaryCameraTargetReverse);
+    RegisterFunction(GetRegistry(), "StartCameraPivotSnap", Script_StartCameraPivotSnap);
+    RegisterFunction(GetRegistry(), "ReleaseSecondaryCameraTarget", Script_ReleaseSecondaryCameraTarget);
+    RegisterFunction(GetRegistry(), "StartCameraSplinePass", Script_StartCameraSplinePass);
+    RegisterFunction(GetRegistry(), "GrabCamera", Script_GrabCamera);
+    RegisterFunction(GetRegistry(), "GrabCameraNif", Script_GrabCameraNif);
+    RegisterFunction(GetRegistry(), "ShakeCamera", Script_ShakeCamera);
+    RegisterFunction(GetRegistry(), "ReleaseCamera", Script_ReleaseCamera);
+    RegisterFunction(GetRegistry(), "RestrictCutSceneInput", Script_RestrictCutSceneInput);
+    RegisterFunction(GetRegistry(), "UnrestrictCutSceneInput", Script_UnrestrictCutSceneInput);
+    RegisterFunction(GetRegistry(), "ClearCutSceneStack", Script_ClearCutSceneStack);
+    RegisterFunction(GetRegistry(), "SetCutSceneCameraRatio", Script_SetCutSceneCameraRatio);
+    RegisterFunction(GetRegistry(), "SetCameraAttributes", Script_SetCameraAttributes);
+    RegisterFunction(GetRegistry(), "ClearAllCameraAttributes", Script_ClearAllCameraAttributes);
+    RegisterFunction(GetRegistry(), "ClearAllCameraAttributesTimed", Script_ClearAllCameraAttributesTimed);
+    RegisterFunction(GetRegistry(), "ClearAllCameraAttributesSD", Script_ClearAllCameraAttributesSD);
+    RegisterFunction(GetRegistry(), "ClearAllCameraAttributesTimedSD", Script_ClearAllCameraAttributesTimedSD);
+    RegisterFunction(GetRegistry(), "StartCameraSideScrollPass", Script_StartCameraSideScrollPass);
+    RegisterFunction(GetRegistry(), "StartCameraSideScrollPassSD", Script_StartCameraSideScrollPassSD);
+    RegisterFunction(GetRegistry(), "CameraReset", Script_CameraReset);
+    RegisterFunction(GetRegistry(), "CameraResetSD", Script_CameraResetSD);
+    RegisterFunction(GetRegistry(), "SetDefaultCameraValues", Script_SetDefaultCameraValues);
+    RegisterFunction(GetRegistry(), "SetCombatCameraValues", Script_SetCombatCameraValues);
+    RegisterFunction(GetRegistry(), "SetTravelCameraValues", Script_SetTravelCameraValues);
+    RegisterFunction(GetRegistry(), "ResetDefaultCameraValues", Script_ResetDefaultCameraValues);
+    RegisterFunction(GetRegistry(), "ResetCombatCameraValues", Script_ResetCombatCameraValues);
+    RegisterFunction(GetRegistry(), "ResetTravelCameraValues", Script_ResetTravelCameraValues);
+    RegisterFunction(GetRegistry(), "SetFirstPersonCameraEnabled", Script_SetFirstPersonCameraEnabled);
+    RegisterFunction(GetRegistry(), "SaveCurrentCameraOverride", Script_SaveCurrentCameraOverride);
+    RegisterFunction(GetRegistry(), "LoadSavedCameraOverride", Script_LoadSavedCameraOverride);
+    RegisterFunction(GetRegistry(), "GetCurrentCameraOverride", Script_GetCurrentCameraOverride);
+    RegisterFunction(GetRegistry(), "GetCameraPosition", Script_GetCameraPosition);
+    RegisterFunction(GetRegistry(), "FreezeCamera", Script_FreezeCamera);
+    RegisterFunction(GetRegistry(), "SetGroundPlaneActive", Script_SetGroundPlaneActive);
 }
 #endif
 
@@ -166,13 +166,13 @@ int Script_SetGuardianSystemVisible(ScriptState*);
 int Script_PotentiallyUnhideGuardian(ScriptState*);
 
 void RegisterScripts() {
-    RegisterFunction(GetRegistry(), scriptNames + 0x1588, Script_GetScrapperPercent);
-    RegisterFunction(GetRegistry(), scriptNames + 0x15F4, Script_GetPaladinPercent);
-    RegisterFunction(GetRegistry(), scriptNames + 0x159B, Script_GetHeroPercent);
-    RegisterFunction(GetRegistry(), scriptNames + 0x1606, Script_EnableGuardianSystem);
-    RegisterFunction(GetRegistry(), scriptNames + 0x161B, Script_DisableGuardianSystem);
-    RegisterFunction(GetRegistry(), scriptNames + 0x1631, Script_SetGuardianSystemVisible);
-    RegisterFunction(GetRegistry(), scriptNames + 0x15DA, Script_PotentiallyUnhideGuardian);
+    RegisterFunction(GetRegistry(), "GetScrapperPercent", Script_GetScrapperPercent);
+    RegisterFunction(GetRegistry(), "GetPaladinPercent", Script_GetPaladinPercent);
+    RegisterFunction(GetRegistry(), "GetHeroPercent", Script_GetHeroPercent);
+    RegisterFunction(GetRegistry(), "EnableGuardianSystem", Script_EnableGuardianSystem);
+    RegisterFunction(GetRegistry(), "DisableGuardianSystem", Script_DisableGuardianSystem);
+    RegisterFunction(GetRegistry(), "SetGuardianSystemVisible", Script_SetGuardianSystemVisible);
+    RegisterFunction(GetRegistry(), "PotentiallyUnhideGuardian", Script_PotentiallyUnhideGuardian);
 }
 #endif
 
@@ -191,18 +191,18 @@ int Script_StartTrackingCurrentLevelForScoringSD(ScriptState*);
 int Script_EndTrackingCurrentLevelForScoringSD(ScriptState*);
 
 void RegisterScripts() {
-    RegisterFunction(GetRegistry(), scriptNames + 0x1CFE, Script_SetPlaythrough);
-    RegisterFunction(GetRegistry(), scriptNames + 0x1D0D, Script_GetPlaythrough);
-    RegisterFunction(GetRegistry(), scriptNames + 0x1D1C, Script_AddScrapperPoints);
-    RegisterFunction(GetRegistry(), scriptNames + 0x1D2E, Script_AddPaladinPoints);
-    RegisterFunction(GetRegistry(), scriptNames + 0x1D3F, Script_AddHeroPoints);
-    RegisterFunction(GetRegistry(), scriptNames + 0x1BE2, Script_StartTrackingLevelScore);
-    RegisterFunction(GetRegistry(), scriptNames + 0x1BFA, Script_EndTrackingLevelScore);
-    RegisterFunction(GetRegistry(), scriptNames + 0x1C10, Script_DisplayLevelScore);
-    RegisterFunction(GetRegistry(), scriptNames + 0x1D4D, Script_StartTrackingCurrentLevelForScoring);
-    RegisterFunction(GetRegistry(), scriptNames + 0x1D71, Script_EndTrackingCurrentLevelForScoring);
-    RegisterFunction(GetRegistry(), scriptNames + 0x1D93, Script_StartTrackingCurrentLevelForScoringSD);
-    RegisterFunction(GetRegistry(), scriptNames + 0x1DB9, Script_EndTrackingCurrentLevelForScoringSD);
+    RegisterFunction(GetRegistry(), "SetPlaythrough", Script_SetPlaythrough);
+    RegisterFunction(GetRegistry(), "GetPlaythrough", Script_GetPlaythrough);
+    RegisterFunction(GetRegistry(), "AddScrapperPoints", Script_AddScrapperPoints);
+    RegisterFunction(GetRegistry(), "AddPaladinPoints", Script_AddPaladinPoints);
+    RegisterFunction(GetRegistry(), "AddHeroPoints", Script_AddHeroPoints);
+    RegisterFunction(GetRegistry(), "StartTrackingLevelScore", Script_StartTrackingLevelScore);
+    RegisterFunction(GetRegistry(), "EndTrackingLevelScore", Script_EndTrackingLevelScore);
+    RegisterFunction(GetRegistry(), "DisplayLevelScore", Script_DisplayLevelScore);
+    RegisterFunction(GetRegistry(), "StartTrackingCurrentLevelForScoring", Script_StartTrackingCurrentLevelForScoring);
+    RegisterFunction(GetRegistry(), "EndTrackingCurrentLevelForScoring", Script_EndTrackingCurrentLevelForScoring);
+    RegisterFunction(GetRegistry(), "StartTrackingCurrentLevelForScoringSD", Script_StartTrackingCurrentLevelForScoringSD);
+    RegisterFunction(GetRegistry(), "EndTrackingCurrentLevelForScoringSD", Script_EndTrackingCurrentLevelForScoringSD);
 }
 #endif
 
@@ -218,15 +218,15 @@ int Script_DeactivateAnvilSketch(ScriptState*);
 int Script_RaiseCrushedByAnvilEvent(ScriptState*);
 
 void RegisterScripts() {
-    RegisterFunction(GetRegistry(), scriptNames + 0x3CEC, Script_ActivateWatchSketch);
-    RegisterFunction(GetRegistry(), scriptNames + 0x3D00, Script_DeactivateWatchSketch);
-    RegisterFunction(GetRegistry(), scriptNames + 0x3D16, Script_PauseWatchSketch);
-    RegisterFunction(GetRegistry(), scriptNames + 0x3D27, Script_UnpauseWatchSketch);
-    RegisterFunction(GetRegistry(), scriptNames + 0x3D3A, Script_ActivateTVSketch);
-    RegisterFunction(GetRegistry(), scriptNames + 0x3D4B, Script_DeactivateTVSketch);
-    RegisterFunction(GetRegistry(), scriptNames + 0x3D5E, Script_ActivateAnvilSketch);
-    RegisterFunction(GetRegistry(), scriptNames + 0x3D72, Script_DeactivateAnvilSketch);
-    RegisterFunction(GetRegistry(), scriptNames + 0x3CD3, Script_RaiseCrushedByAnvilEvent);
+    RegisterFunction(GetRegistry(), "ActivateWatchSketch", Script_ActivateWatchSketch);
+    RegisterFunction(GetRegistry(), "DeactivateWatchSketch", Script_DeactivateWatchSketch);
+    RegisterFunction(GetRegistry(), "PauseWatchSketch", Script_PauseWatchSketch);
+    RegisterFunction(GetRegistry(), "UnpauseWatchSketch", Script_UnpauseWatchSketch);
+    RegisterFunction(GetRegistry(), "ActivateTVSketch", Script_ActivateTVSketch);
+    RegisterFunction(GetRegistry(), "DeactivateTVSketch", Script_DeactivateTVSketch);
+    RegisterFunction(GetRegistry(), "ActivateAnvilSketch", Script_ActivateAnvilSketch);
+    RegisterFunction(GetRegistry(), "DeactivateAnvilSketch", Script_DeactivateAnvilSketch);
+    RegisterFunction(GetRegistry(), "RaiseCrushedByAnvilEvent", Script_RaiseCrushedByAnvilEvent);
 }
 #endif
 
@@ -243,16 +243,16 @@ int Script_SetRobotArmSpotlightStatus(ScriptState*);
 int Script_SetRobotArmSpotlightDisabled(ScriptState*);
 
 void RegisterScripts() {
-    RegisterFunction(GetRegistry(), scriptNames + 0x5288, Script_SetRobotArmAttackTypeEnabled);
-    RegisterFunction(GetRegistry(), scriptNames + 0x5305, Script_RequestRobotArmSmash);
-    RegisterFunction(GetRegistry(), scriptNames + 0x531A, Script_RequestRobotArmElectrocute);
-    RegisterFunction(GetRegistry(), scriptNames + 0x52A5, Script_SetRobotArmAttackTypeAngleInfo);
-    RegisterFunction(GetRegistry(), scriptNames + 0x52C4, Script_SetRobotArmAttackTypeDelayInfo);
-    RegisterFunction(GetRegistry(), scriptNames + 0x52E3, Script_SetRobotArmAttackTypeCooldownInfo);
-    RegisterFunction(GetRegistry(), scriptNames + 0x5335, Script_RequestRobotArmChangeIdle);
-    RegisterFunction(GetRegistry(), scriptNames + 0x534F, Script_SetRobotArmSpotlightEntity);
-    RegisterFunction(GetRegistry(), scriptNames + 0x536A, Script_SetRobotArmSpotlightStatus);
-    RegisterFunction(GetRegistry(), scriptNames + 0x5385, Script_SetRobotArmSpotlightDisabled);
+    RegisterFunction(GetRegistry(), "SetRobotArmAttackTypeEnabled", Script_SetRobotArmAttackTypeEnabled);
+    RegisterFunction(GetRegistry(), "RequestRobotArmSmash", Script_RequestRobotArmSmash);
+    RegisterFunction(GetRegistry(), "RequestRobotArmElectrocute", Script_RequestRobotArmElectrocute);
+    RegisterFunction(GetRegistry(), "SetRobotArmAttackTypeAngleInfo", Script_SetRobotArmAttackTypeAngleInfo);
+    RegisterFunction(GetRegistry(), "SetRobotArmAttackTypeDelayInfo", Script_SetRobotArmAttackTypeDelayInfo);
+    RegisterFunction(GetRegistry(), "SetRobotArmAttackTypeCooldownInfo", Script_SetRobotArmAttackTypeCooldownInfo);
+    RegisterFunction(GetRegistry(), "RequestRobotArmChangeIdle", Script_RequestRobotArmChangeIdle);
+    RegisterFunction(GetRegistry(), "SetRobotArmSpotlightEntity", Script_SetRobotArmSpotlightEntity);
+    RegisterFunction(GetRegistry(), "SetRobotArmSpotlightStatus", Script_SetRobotArmSpotlightStatus);
+    RegisterFunction(GetRegistry(), "SetRobotArmSpotlightDisabled", Script_SetRobotArmSpotlightDisabled);
 }
 #endif
 
@@ -261,8 +261,8 @@ int Script_SetBlotTentacleThreeStayHiddenTime(ScriptState*);
 int Script_SetBlotTentacleThreeBlockerInfo(ScriptState*);
 
 void RegisterScripts() {
-    RegisterFunction(GetRegistry(), scriptNames + 0x5729, Script_SetBlotTentacleThreeStayHiddenTime);
-    RegisterFunction(GetRegistry(), scriptNames + 0x574C, Script_SetBlotTentacleThreeBlockerInfo);
+    RegisterFunction(GetRegistry(), "SetBlotTentacleThreeStayHiddenTime", Script_SetBlotTentacleThreeStayHiddenTime);
+    RegisterFunction(GetRegistry(), "SetBlotTentacleThreeBlockerInfo", Script_SetBlotTentacleThreeBlockerInfo);
 }
 #endif
 
@@ -271,8 +271,8 @@ int Script_SetBoneScale(ScriptState*);
 int Script_SetBoneScaleAll(ScriptState*);
 
 void RegisterScripts() {
-    RegisterFunction(GetRegistry(), scriptNames + 0x5896, Script_SetBoneScale);
-    RegisterFunction(GetRegistry(), scriptNames + 0x58A3, Script_SetBoneScaleAll);
+    RegisterFunction(GetRegistry(), "SetBoneScale", Script_SetBoneScale);
+    RegisterFunction(GetRegistry(), "SetBoneScaleAll", Script_SetBoneScaleAll);
 }
 #endif
 
@@ -292,19 +292,19 @@ int Script_GetSketchCount(ScriptState*);
 int Script_PlayerSetDripsVisible(ScriptState*);
 
 void RegisterScripts() {
-    RegisterFunction(GetRegistry(), scriptNames + 0x77D6, Script_ActivatePaintBrush);
-    RegisterFunction(GetRegistry(), scriptNames + 0x77E9, Script_GetAutoTarget_Player);
-    RegisterFunction(GetRegistry(), scriptNames + 0x77FE, Script_DisableAbility_Player);
-    RegisterFunction(GetRegistry(), scriptNames + 0x7814, Script_EnableAbility_Player);
-    RegisterFunction(GetRegistry(), scriptNames + 0x7829, Script_DisableAbilities_Player);
-    RegisterFunction(GetRegistry(), scriptNames + 0x7841, Script_EnableAbilities_Player);
-    RegisterFunction(GetRegistry(), scriptNames + 0x7858, Script_PlayerHasPaintThinnerAbilities);
-    RegisterFunction(GetRegistry(), scriptNames + 0x7877, Script_PlayerHasPaintThinnerAbilitiesSD);
-    RegisterFunction(GetRegistry(), scriptNames + 0x7898, Script_PlayerHasSketchAbilities);
-    RegisterFunction(GetRegistry(), scriptNames + 0x78B1, Script_PlayerHasSketchAbilitiesSD);
-    RegisterFunction(GetRegistry(), scriptNames + 0x78CC, Script_SetStayInCombatIdle);
-    RegisterFunction(GetRegistry(), scriptNames + 0x7786, Script_GetSketchCount);
-    RegisterFunction(GetRegistry(), scriptNames + 0x77C0, Script_PlayerSetDripsVisible);
+    RegisterFunction(GetRegistry(), "ActivatePaintBrush", Script_ActivatePaintBrush);
+    RegisterFunction(GetRegistry(), "GetAutoTarget_Player", Script_GetAutoTarget_Player);
+    RegisterFunction(GetRegistry(), "DisableAbility_Player", Script_DisableAbility_Player);
+    RegisterFunction(GetRegistry(), "EnableAbility_Player", Script_EnableAbility_Player);
+    RegisterFunction(GetRegistry(), "DisableAbilities_Player", Script_DisableAbilities_Player);
+    RegisterFunction(GetRegistry(), "EnableAbilities_Player", Script_EnableAbilities_Player);
+    RegisterFunction(GetRegistry(), "PlayerHasPaintThinnerAbilities", Script_PlayerHasPaintThinnerAbilities);
+    RegisterFunction(GetRegistry(), "PlayerHasPaintThinnerAbilitiesSD", Script_PlayerHasPaintThinnerAbilitiesSD);
+    RegisterFunction(GetRegistry(), "PlayerHasSketchAbilities", Script_PlayerHasSketchAbilities);
+    RegisterFunction(GetRegistry(), "PlayerHasSketchAbilitiesSD", Script_PlayerHasSketchAbilitiesSD);
+    RegisterFunction(GetRegistry(), "SetStayInCombatIdle", Script_SetStayInCombatIdle);
+    RegisterFunction(GetRegistry(), "GetSketchCount", Script_GetSketchCount);
+    RegisterFunction(GetRegistry(), "PlayerSetDripsVisible", Script_PlayerSetDripsVisible);
 }
 #endif
 
@@ -314,9 +314,9 @@ int Script_ShowDropdownCounter(ScriptState*);
 int Script_HideDropdownCounter(ScriptState*);
 
 void RegisterScripts() {
-    RegisterFunction(GetRegistry(), scriptNames + 0xC3AA, Script_QueueDropdownCounter);
-    RegisterFunction(GetRegistry(), scriptNames + 0xC3BF, Script_ShowDropdownCounter);
-    RegisterFunction(GetRegistry(), scriptNames + 0xC3D3, Script_HideDropdownCounter);
+    RegisterFunction(GetRegistry(), "QueueDropdownCounter", Script_QueueDropdownCounter);
+    RegisterFunction(GetRegistry(), "ShowDropdownCounter", Script_ShowDropdownCounter);
+    RegisterFunction(GetRegistry(), "HideDropdownCounter", Script_HideDropdownCounter);
 }
 #endif
 
@@ -327,10 +327,10 @@ int Script_IncrementCollectibleCount(ScriptState*);
 int Script_GivePlayerAllCollectibles(ScriptState*);
 
 void RegisterScripts() {
-    RegisterFunction(GetRegistry(), scriptNames + 0xE675, Script_GiveCollectible);
-    RegisterFunction(GetRegistry(), scriptNames + 0xE6C9, Script_HasCollectible);
-    RegisterFunction(GetRegistry(), scriptNames + 0xE6D8, Script_IncrementCollectibleCount);
-    RegisterFunction(GetRegistry(), scriptNames + 0xE6AF, Script_GivePlayerAllCollectibles);
+    RegisterFunction(GetRegistry(), "GiveCollectible", Script_GiveCollectible);
+    RegisterFunction(GetRegistry(), "HasCollectible", Script_HasCollectible);
+    RegisterFunction(GetRegistry(), "IncrementCollectibleCount", Script_IncrementCollectibleCount);
+    RegisterFunction(GetRegistry(), "GivePlayerAllCollectibles", Script_GivePlayerAllCollectibles);
 }
 #endif
 
@@ -340,9 +340,9 @@ int Script_PlayerHasUnlockedExtra(ScriptState*);
 int Script_Script_UnlockAllExtras(ScriptState*);
 
 void RegisterScripts() {
-    RegisterFunction(GetRegistry(), scriptNames + 0xE794, Script_SetUnlockedExtra);
-    RegisterFunction(GetRegistry(), scriptNames + 0xE7A5, Script_PlayerHasUnlockedExtra);
-    RegisterFunction(GetRegistry(), scriptNames + 0xE7BC, Script_Script_UnlockAllExtras);
+    RegisterFunction(GetRegistry(), "SetUnlockedExtra", Script_SetUnlockedExtra);
+    RegisterFunction(GetRegistry(), "PlayerHasUnlockedExtra", Script_PlayerHasUnlockedExtra);
+    RegisterFunction(GetRegistry(), "Script_UnlockAllExtras", Script_Script_UnlockAllExtras);
 }
 #endif
 
@@ -360,15 +360,15 @@ void RegisterAIScripts();
 void RegisterRelatedScripts();
 
 void RegisterScripts() {
-    RegisterFunction(GetRegistry(), scriptNames + 0x3F3, Script_FaceEntity);
-    RegisterFunction(GetRegistry(), scriptNames + 0x3FE, Script_EnterCutscene);
-    RegisterFunction(GetRegistry(), scriptNames + 0x40C, Script_ExitCutscene);
-    RegisterFunction(GetRegistry(), scriptNames + 0x419, Script_PauseAllAI);
-    RegisterFunction(GetRegistry(), scriptNames + 0x424, Script_UnpauseAllAI);
-    RegisterFunction(GetRegistry(), scriptNames + 0x431, Script_SetLookAtTarget);
-    RegisterFunction(GetRegistry(), scriptNames + 0x154, Script_AI_SetDisabled);
-    RegisterFunction(GetRegistry(), scriptNames + 0x441, Script_AIBSetTetherLoc);
-    RegisterFunction(GetRegistry(), scriptNames + 0x451, Script_AIBGetTetherLoc);
+    RegisterFunction(GetRegistry(), "FaceEntity", Script_FaceEntity);
+    RegisterFunction(GetRegistry(), "EnterCutscene", Script_EnterCutscene);
+    RegisterFunction(GetRegistry(), "ExitCutscene", Script_ExitCutscene);
+    RegisterFunction(GetRegistry(), "PauseAllAI", Script_PauseAllAI);
+    RegisterFunction(GetRegistry(), "UnpauseAllAI", Script_UnpauseAllAI);
+    RegisterFunction(GetRegistry(), "SetLookAtTarget", Script_SetLookAtTarget);
+    RegisterFunction(GetRegistry(), "AI_SetDisabled", Script_AI_SetDisabled);
+    RegisterFunction(GetRegistry(), "AIBSetTetherLoc", Script_AIBSetTetherLoc);
+    RegisterFunction(GetRegistry(), "AIBGetTetherLoc", Script_AIBGetTetherLoc);
     RegisterAIScripts();
     RegisterRelatedScripts();
 }
@@ -379,8 +379,8 @@ int Script_Bark(ScriptState*);
 int Script_LongBark(ScriptState*);
 
 void RegisterScripts() {
-    RegisterFunction(GetRegistry(), scriptNames + 0x2F8B, Script_Bark);
-    RegisterFunction(GetRegistry(), scriptNames + 0x2F90, Script_LongBark);
+    RegisterFunction(GetRegistry(), "Bark", Script_Bark);
+    RegisterFunction(GetRegistry(), "LongBark", Script_LongBark);
 }
 #endif
 
@@ -399,18 +399,18 @@ int Script_SetMap(ScriptState*);
 int Script_SetTicketsVisible(ScriptState*);
 
 void RegisterScripts() {
-    RegisterFunction(GetRegistry(), scriptNames + 0x35CA, Script_GetDialogResponse);
-    RegisterFunction(GetRegistry(), scriptNames + 0x35DC, Script_StartSequence);
-    RegisterFunction(GetRegistry(), scriptNames + 0x35EA, Script_LoadMainMenu);
-    RegisterFunction(GetRegistry(), scriptNames + 0x35F7, Script_PlayMovieInternal);
-    RegisterFunction(GetRegistry(), scriptNames + 0x3609, Script_UseTurret);
-    RegisterFunction(GetRegistry(), scriptNames + 0x3613, Script_UnuseTurret);
-    RegisterFunction(GetRegistry(), scriptNames + 0x3523, Script_InLevelSummaryScreen);
-    RegisterFunction(GetRegistry(), scriptNames + 0x361F, Script_ShowWatchParticle);
-    RegisterFunction(GetRegistry(), scriptNames + 0x3631, Script_PauseMenuObjectives);
-    RegisterFunction(GetRegistry(), scriptNames + 0x3645, Script_SetHudFor2D);
-    RegisterFunction(GetRegistry(), scriptNames + 0x3651, Script_SetMap);
-    RegisterFunction(GetRegistry(), scriptNames + 0x35B8, Script_SetTicketsVisible);
+    RegisterFunction(GetRegistry(), "GetDialogResponse", Script_GetDialogResponse);
+    RegisterFunction(GetRegistry(), "StartSequence", Script_StartSequence);
+    RegisterFunction(GetRegistry(), "LoadMainMenu", Script_LoadMainMenu);
+    RegisterFunction(GetRegistry(), "PlayMovieInternal", Script_PlayMovieInternal);
+    RegisterFunction(GetRegistry(), "UseTurret", Script_UseTurret);
+    RegisterFunction(GetRegistry(), "UnuseTurret", Script_UnuseTurret);
+    RegisterFunction(GetRegistry(), "InLevelSummaryScreen", Script_InLevelSummaryScreen);
+    RegisterFunction(GetRegistry(), "ShowWatchParticle", Script_ShowWatchParticle);
+    RegisterFunction(GetRegistry(), "PauseMenuObjectives", Script_PauseMenuObjectives);
+    RegisterFunction(GetRegistry(), "SetHudFor2D", Script_SetHudFor2D);
+    RegisterFunction(GetRegistry(), "SetMap", Script_SetMap);
+    RegisterFunction(GetRegistry(), "SetTicketsVisible", Script_SetTicketsVisible);
 }
 #endif
 
@@ -421,10 +421,10 @@ int Script_GetGlobal(ScriptState*);
 int Script_SaveQuestGlobal(ScriptState*);
 
 void RegisterScripts() {
-    RegisterFunction(GetRegistry(), scriptNames + 0x3B2F, Script_InitGlobal);
-    RegisterFunction(GetRegistry(), scriptNames + 0x3B3A, Script_SetGlobal);
-    RegisterFunction(GetRegistry(), scriptNames + 0x3B44, Script_GetGlobal);
-    RegisterFunction(GetRegistry(), scriptNames + 0x3B4E, Script_SaveQuestGlobal);
+    RegisterFunction(GetRegistry(), "InitGlobal", Script_InitGlobal);
+    RegisterFunction(GetRegistry(), "SetGlobal", Script_SetGlobal);
+    RegisterFunction(GetRegistry(), "GetGlobal", Script_GetGlobal);
+    RegisterFunction(GetRegistry(), "SaveQuestGlobal", Script_SaveQuestGlobal);
 }
 #endif
 
@@ -439,14 +439,14 @@ int Script_TimerUnpause(ScriptState*);
 int Script_TimerStop(ScriptState*);
 
 void RegisterScripts() {
-    RegisterFunction(GetRegistry(), scriptNames + 0x4004, Script_TimerAddTime);
-    RegisterFunction(GetRegistry(), scriptNames + 0x4011, Script_TimerSetTime);
-    RegisterFunction(GetRegistry(), scriptNames + 0x401E, Script_TimerGetTime);
-    RegisterFunction(GetRegistry(), scriptNames + 0x402B, Script_TimerGetState);
-    RegisterFunction(GetRegistry(), scriptNames + 0x4039, Script_TimerStart);
-    RegisterFunction(GetRegistry(), scriptNames + 0x4044, Script_TimerPause);
-    RegisterFunction(GetRegistry(), scriptNames + 0x404F, Script_TimerUnpause);
-    RegisterFunction(GetRegistry(), scriptNames + 0x405C, Script_TimerStop);
+    RegisterFunction(GetRegistry(), "TimerAddTime", Script_TimerAddTime);
+    RegisterFunction(GetRegistry(), "TimerSetTime", Script_TimerSetTime);
+    RegisterFunction(GetRegistry(), "TimerGetTime", Script_TimerGetTime);
+    RegisterFunction(GetRegistry(), "TimerGetState", Script_TimerGetState);
+    RegisterFunction(GetRegistry(), "TimerStart", Script_TimerStart);
+    RegisterFunction(GetRegistry(), "TimerPause", Script_TimerPause);
+    RegisterFunction(GetRegistry(), "TimerUnpause", Script_TimerUnpause);
+    RegisterFunction(GetRegistry(), "TimerStop", Script_TimerStop);
 }
 #endif
 
@@ -458,11 +458,11 @@ int Script_ObjectiveClear(ScriptState*);
 int Script_ObjectiveClearAll(ScriptState*);
 
 void RegisterScripts() {
-    RegisterFunction(GetRegistry(), scriptNames + 0x61D4, Script_ObjectiveNew);
-    RegisterFunction(GetRegistry(), scriptNames + 0x61E1, Script_ObjectiveIncrement);
-    RegisterFunction(GetRegistry(), scriptNames + 0x61F4, Script_ObjectiveComplete);
-    RegisterFunction(GetRegistry(), scriptNames + 0x6206, Script_ObjectiveClear);
-    RegisterFunction(GetRegistry(), scriptNames + 0x6215, Script_ObjectiveClearAll);
+    RegisterFunction(GetRegistry(), "ObjectiveNew", Script_ObjectiveNew);
+    RegisterFunction(GetRegistry(), "ObjectiveIncrement", Script_ObjectiveIncrement);
+    RegisterFunction(GetRegistry(), "ObjectiveComplete", Script_ObjectiveComplete);
+    RegisterFunction(GetRegistry(), "ObjectiveClear", Script_ObjectiveClear);
+    RegisterFunction(GetRegistry(), "ObjectiveClearAll", Script_ObjectiveClearAll);
 }
 #endif
 
@@ -523,60 +523,60 @@ int Script_SetAppCulled(ScriptState*);
 int Script_ClearAppCulled(ScriptState*);
 
 void RegisterScripts() {
-    RegisterFunction(GetRegistry(), scriptNames + 0x6CBE, Script_Enable);
-    RegisterFunction(GetRegistry(), scriptNames + 0x6CC5, Script_Disable);
-    RegisterFunction(GetRegistry(), scriptNames + 0x6CCD, Script_EnableMotion);
-    RegisterFunction(GetRegistry(), scriptNames + 0x6CDA, Script_DisableMotion);
-    RegisterFunction(GetRegistry(), scriptNames + 0x6E73, Script_EnableMotion_Player);
-    RegisterFunction(GetRegistry(), scriptNames + 0x6E87, Script_DisableMotion_Player);
-    RegisterFunction(GetRegistry(), scriptNames + 0x3568, Script_Hide);
-    RegisterFunction(GetRegistry(), scriptNames + 0x6CE8, Script_Unhide);
-    RegisterFunction(GetRegistry(), scriptNames + 0x6CEF, Script_IsHidden);
-    RegisterFunction(GetRegistry(), scriptNames + 0x3563, Script_Show);
-    RegisterFunction(GetRegistry(), scriptNames + 0x6D09, Script_Trigger);
-    RegisterFunction(GetRegistry(), scriptNames + 0x6CAA, Script_Reverse);
-    RegisterFunction(GetRegistry(), scriptNames + 0x6CB2, Script_SetReversed);
-    RegisterFunction(GetRegistry(), scriptNames + 0x6D11, Script_SetSpeed);
-    RegisterFunction(GetRegistry(), scriptNames + 0x6D1A, Script_SetSplineFollowerInitialSpeed);
-    RegisterFunction(GetRegistry(), scriptNames + 0x6D38, Script_SetRotatorMaxSpeed);
-    RegisterFunction(GetRegistry(), scriptNames + 0x6D4B, Script_SetShooterSpeed);
-    RegisterFunction(GetRegistry(), scriptNames + 0x6D5B, Script_SetTarget);
-    RegisterFunction(GetRegistry(), scriptNames + 0x6D73, Script_SetDeliveryMethod);
-    RegisterFunction(GetRegistry(), scriptNames + 0x6D65, Script_SetSpawnDelay);
-    RegisterFunction(GetRegistry(), scriptNames + 0x6E9C, Script_StartCamControl);
-    RegisterFunction(GetRegistry(), scriptNames + 0x6EAC, Script_StopCamControl);
-    RegisterFunction(GetRegistry(), scriptNames + 0x6D85, Script_StartRotateToPosition);
-    RegisterFunction(GetRegistry(), scriptNames + 0x6D9B, Script_StopRotateToPosition);
-    RegisterFunction(GetRegistry(), scriptNames + 0x6DB0, Script_InstantRotateToPosition);
-    RegisterFunction(GetRegistry(), scriptNames + 0x6CF8, Script_SetVulnerability);
-    RegisterFunction(GetRegistry(), scriptNames + 0x6DED, Script_SetPercentGameSpeed);
-    RegisterFunction(GetRegistry(), scriptNames + 0x6C4F, Script_SetConstraintEntities);
-    RegisterFunction(GetRegistry(), scriptNames + 0x6C26, Script_ZeroCharacterVelocity);
-    RegisterFunction(GetRegistry(), scriptNames + 0x6C3C, Script_SetPhysicsVelocity);
-    RegisterFunction(GetRegistry(), scriptNames + 0x6C93, Script_ApplyForce);
-    RegisterFunction(GetRegistry(), scriptNames + 0x6C9E, Script_ApplyTorque);
-    RegisterFunction(GetRegistry(), scriptNames + 0x6C72, Script_ApplyImpulse);
-    RegisterFunction(GetRegistry(), scriptNames + 0x6C65, Script_LaunchEntity);
-    RegisterFunction(GetRegistry(), scriptNames + 0x6C7F, Script_ApplyAngularImpulse);
-    RegisterFunction(GetRegistry(), scriptNames + 0x6E21, Script_GetConstraintEntity);
-    RegisterFunction(GetRegistry(), scriptNames + 0x6EBB, Script_GetDistanceBetweenEntities);
-    RegisterFunction(GetRegistry(), scriptNames + 0x6ED6, Script_GetPropertyFloat);
-    RegisterFunction(GetRegistry(), scriptNames + 0x6EE7, Script_GetPropertyBool);
-    RegisterFunction(GetRegistry(), scriptNames + 0x6EF7, Script_GetPropertyInt);
-    RegisterFunction(GetRegistry(), scriptNames + 0x6F06, Script_GetPropertyString);
-    RegisterFunction(GetRegistry(), scriptNames + 0x6F18, Script_GetPropertyVector);
-    RegisterFunction(GetRegistry(), scriptNames + 0x6F2A, Script_GetPropertyEntity);
-    RegisterFunction(GetRegistry(), scriptNames + 0x6E01, Script_GetElementCount);
-    RegisterFunction(GetRegistry(), scriptNames + 0x6F3C, Script_SetPropertyFloat);
-    RegisterFunction(GetRegistry(), scriptNames + 0x6F4D, Script_SetPropertyBool);
-    RegisterFunction(GetRegistry(), scriptNames + 0x6F5D, Script_SetPropertyInt);
-    RegisterFunction(GetRegistry(), scriptNames + 0x6F6C, Script_SetPropertyString);
-    RegisterFunction(GetRegistry(), scriptNames + 0x6F7E, Script_SetPropertyVector);
-    RegisterFunction(GetRegistry(), scriptNames + 0x6F90, Script_SetPropertyEntity);
-    RegisterFunction(GetRegistry(), scriptNames + 0x6E11, Script_SetElementCount);
-    RegisterFunction(GetRegistry(), scriptNames + 0x6C08, Script_AdjustJigsawAmmoSpawnPosition);
-    RegisterFunction(GetRegistry(), scriptNames + 0x6E57, Script_SetAppCulled);
-    RegisterFunction(GetRegistry(), scriptNames + 0x6E64, Script_ClearAppCulled);
+    RegisterFunction(GetRegistry(), "Enable", Script_Enable);
+    RegisterFunction(GetRegistry(), "Disable", Script_Disable);
+    RegisterFunction(GetRegistry(), "EnableMotion", Script_EnableMotion);
+    RegisterFunction(GetRegistry(), "DisableMotion", Script_DisableMotion);
+    RegisterFunction(GetRegistry(), "EnableMotion_Player", Script_EnableMotion_Player);
+    RegisterFunction(GetRegistry(), "DisableMotion_Player", Script_DisableMotion_Player);
+    RegisterFunction(GetRegistry(), "Hide", Script_Hide);
+    RegisterFunction(GetRegistry(), "Unhide", Script_Unhide);
+    RegisterFunction(GetRegistry(), "IsHidden", Script_IsHidden);
+    RegisterFunction(GetRegistry(), "Show", Script_Show);
+    RegisterFunction(GetRegistry(), "Trigger", Script_Trigger);
+    RegisterFunction(GetRegistry(), "Reverse", Script_Reverse);
+    RegisterFunction(GetRegistry(), "SetReversed", Script_SetReversed);
+    RegisterFunction(GetRegistry(), "SetSpeed", Script_SetSpeed);
+    RegisterFunction(GetRegistry(), "SetSplineFollowerInitialSpeed", Script_SetSplineFollowerInitialSpeed);
+    RegisterFunction(GetRegistry(), "SetRotatorMaxSpeed", Script_SetRotatorMaxSpeed);
+    RegisterFunction(GetRegistry(), "SetShooterSpeed", Script_SetShooterSpeed);
+    RegisterFunction(GetRegistry(), "SetTarget", Script_SetTarget);
+    RegisterFunction(GetRegistry(), "SetDeliveryMethod", Script_SetDeliveryMethod);
+    RegisterFunction(GetRegistry(), "SetSpawnDelay", Script_SetSpawnDelay);
+    RegisterFunction(GetRegistry(), "StartCamControl", Script_StartCamControl);
+    RegisterFunction(GetRegistry(), "StopCamControl", Script_StopCamControl);
+    RegisterFunction(GetRegistry(), "StartRotateToPosition", Script_StartRotateToPosition);
+    RegisterFunction(GetRegistry(), "StopRotateToPosition", Script_StopRotateToPosition);
+    RegisterFunction(GetRegistry(), "InstantRotateToPosition", Script_InstantRotateToPosition);
+    RegisterFunction(GetRegistry(), "SetVulnerability", Script_SetVulnerability);
+    RegisterFunction(GetRegistry(), "SetPercentGameSpeed", Script_SetPercentGameSpeed);
+    RegisterFunction(GetRegistry(), "SetConstraintEntities", Script_SetConstraintEntities);
+    RegisterFunction(GetRegistry(), "ZeroCharacterVelocity", Script_ZeroCharacterVelocity);
+    RegisterFunction(GetRegistry(), "SetPhysicsVelocity", Script_SetPhysicsVelocity);
+    RegisterFunction(GetRegistry(), "ApplyForce", Script_ApplyForce);
+    RegisterFunction(GetRegistry(), "ApplyTorque", Script_ApplyTorque);
+    RegisterFunction(GetRegistry(), "ApplyImpulse", Script_ApplyImpulse);
+    RegisterFunction(GetRegistry(), "LaunchEntity", Script_LaunchEntity);
+    RegisterFunction(GetRegistry(), "ApplyAngularImpulse", Script_ApplyAngularImpulse);
+    RegisterFunction(GetRegistry(), "GetConstraintEntity", Script_GetConstraintEntity);
+    RegisterFunction(GetRegistry(), "GetDistanceBetweenEntities", Script_GetDistanceBetweenEntities);
+    RegisterFunction(GetRegistry(), "GetPropertyFloat", Script_GetPropertyFloat);
+    RegisterFunction(GetRegistry(), "GetPropertyBool", Script_GetPropertyBool);
+    RegisterFunction(GetRegistry(), "GetPropertyInt", Script_GetPropertyInt);
+    RegisterFunction(GetRegistry(), "GetPropertyString", Script_GetPropertyString);
+    RegisterFunction(GetRegistry(), "GetPropertyVector", Script_GetPropertyVector);
+    RegisterFunction(GetRegistry(), "GetPropertyEntity", Script_GetPropertyEntity);
+    RegisterFunction(GetRegistry(), "GetElementCount", Script_GetElementCount);
+    RegisterFunction(GetRegistry(), "SetPropertyFloat", Script_SetPropertyFloat);
+    RegisterFunction(GetRegistry(), "SetPropertyBool", Script_SetPropertyBool);
+    RegisterFunction(GetRegistry(), "SetPropertyInt", Script_SetPropertyInt);
+    RegisterFunction(GetRegistry(), "SetPropertyString", Script_SetPropertyString);
+    RegisterFunction(GetRegistry(), "SetPropertyVector", Script_SetPropertyVector);
+    RegisterFunction(GetRegistry(), "SetPropertyEntity", Script_SetPropertyEntity);
+    RegisterFunction(GetRegistry(), "SetElementCount", Script_SetElementCount);
+    RegisterFunction(GetRegistry(), "AdjustJigsawAmmoSpawnPosition", Script_AdjustJigsawAmmoSpawnPosition);
+    RegisterFunction(GetRegistry(), "SetAppCulled", Script_SetAppCulled);
+    RegisterFunction(GetRegistry(), "ClearAppCulled", Script_ClearAppCulled);
 }
 #endif
 
@@ -650,73 +650,73 @@ int Script_ForEachEntityInPrefab(ScriptState*);
 int Script_GetEntityGroupSize(ScriptState*);
 
 void RegisterScripts() {
-    RegisterFunction(GetRegistry(), scriptNames + 0x749D, Script__self);
-    RegisterFunction(GetRegistry(), scriptNames + 0x74A3, Script__activator);
-    RegisterFunction(GetRegistry(), scriptNames + 0x74AE, Script__prev_trigger);
-    RegisterFunction(GetRegistry(), scriptNames + 0x74BC, Script_Event_Instigator);
-    RegisterFunction(GetRegistry(), scriptNames + 0x74CD, Script_Event_Activator);
-    RegisterFunction(GetRegistry(), scriptNames + 0x74DD, Script_GetGameTime);
-    RegisterFunction(GetRegistry(), scriptNames + 0x74E9, Script_GetElapsedTime);
-    RegisterFunction(GetRegistry(), scriptNames + 0x74F8, Script_PauseGame);
-    RegisterFunction(GetRegistry(), scriptNames + 0x7502, Script_GetTicketCount);
-    RegisterFunction(GetRegistry(), scriptNames + 0x7511, Script_ResetTicketCount);
-    RegisterFunction(GetRegistry(), scriptNames + 0x7522, Script_IsPlayer);
-    RegisterFunction(GetRegistry(), scriptNames + 0x752B, Script_IsAlive);
-    RegisterFunction(GetRegistry(), scriptNames + 0x7533, Script_IsValidHandle);
-    RegisterFunction(GetRegistry(), scriptNames + 0x7541, Script_CreateEntity);
-    RegisterFunction(GetRegistry(), scriptNames + 0x754E, Script_DestroyEntity);
-    RegisterFunction(GetRegistry(), scriptNames + 0x755C, Script_GetEntity);
-    RegisterFunction(GetRegistry(), scriptNames + 0x7566, Script_GetName);
-    RegisterFunction(GetRegistry(), scriptNames + 0x756E, Script__player);
-    RegisterFunction(GetRegistry(), scriptNames + 0x7576, Script_GetPlayer);
-    RegisterFunction(GetRegistry(), scriptNames + 0x7580, Script_IsCharacter);
-    RegisterFunction(GetRegistry(), scriptNames + 0x758C, Script_GetCamera);
-    RegisterFunction(GetRegistry(), scriptNames + 0x7596, Script_Exists);
-    RegisterFunction(GetRegistry(), scriptNames + 0x759D, Script_GetPropertyScalar);
-    RegisterFunction(GetRegistry(), scriptNames + 0x75AF, Script_GetConfigVariableString);
-    RegisterFunction(GetRegistry(), scriptNames + 0x75C7, Script_GetConfigVariableBool);
-    RegisterFunction(GetRegistry(), scriptNames + 0x75DD, Script_GetConfigVariableFloat);
-    RegisterFunction(GetRegistry(), scriptNames + 0x75F4, Script_SetConfigVariableString);
-    RegisterFunction(GetRegistry(), scriptNames + 0x760C, Script_GetObjectType);
-    RegisterFunction(GetRegistry(), scriptNames + 0x719A, Script_BaseEvent_Type);
-    RegisterFunction(GetRegistry(), scriptNames + 0x761A, Script_SetTransformation);
-    RegisterFunction(GetRegistry(), scriptNames + 0x762C, Script_MoveToEntity);
-    RegisterFunction(GetRegistry(), scriptNames + 0x7639, Script_TeleportToEntity);
-    RegisterFunction(GetRegistry(), scriptNames + 0x764A, Script_GetPosition);
-    RegisterFunction(GetRegistry(), scriptNames + 0x7656, Script_GetVelocity);
-    RegisterFunction(GetRegistry(), scriptNames + 0x7662, Script_GetFacing);
-    RegisterFunction(GetRegistry(), scriptNames + 0x766C, Script_GetUp);
-    RegisterFunction(GetRegistry(), scriptNames + 0x7672, Script_GetLeft);
-    RegisterFunction(GetRegistry(), scriptNames + 0x767A, Script_SetFacing);
-    RegisterFunction(GetRegistry(), scriptNames + 0x7684, Script_GetVisualScale);
-    RegisterFunction(GetRegistry(), scriptNames + 0x7693, Script_SetVisualScale);
-    RegisterFunction(GetRegistry(), scriptNames + 0x76A2, Script_GetHeading);
-    RegisterFunction(GetRegistry(), scriptNames + 0x76AD, Script_SetHeading);
-    RegisterFunction(GetRegistry(), scriptNames + 0x76B8, Script_GetHeadingToTarget);
-    RegisterFunction(GetRegistry(), scriptNames + 0x76CB, Script_GetHeadingToPosition);
-    RegisterFunction(GetRegistry(), scriptNames + 0x76E0, Script_NotifyKamikazeJump);
-    RegisterFunction(GetRegistry(), scriptNames + 0x734D, Script_AdvanceBossStage);
-    RegisterFunction(GetRegistry(), scriptNames + 0x72D2, Script_GetWasQuitGame);
-    RegisterFunction(GetRegistry(), scriptNames + 0x72EF, Script_GetWasEndGame);
-    RegisterFunction(GetRegistry(), scriptNames + 0x72E1, Script_SetEndingGame);
-    RegisterFunction(GetRegistry(), scriptNames + 0x730F, Script_FireUser1);
-    RegisterFunction(GetRegistry(), scriptNames + 0x7319, Script_FireUser2);
-    RegisterFunction(GetRegistry(), scriptNames + 0x7323, Script_FireUser3);
-    RegisterFunction(GetRegistry(), scriptNames + 0x732D, Script_FireUser4);
-    RegisterFunction(GetRegistry(), scriptNames + 0x72FD, Script_BuildConfig);
-    RegisterFunction(GetRegistry(), scriptNames + 0x76F3, Script_Print);
-    RegisterFunction(GetRegistry(), scriptNames + 0x76F9, Script_Openfile);
-    RegisterFunction(GetRegistry(), scriptNames + 0x7702, Script_Display);
-    RegisterFunction(GetRegistry(), scriptNames + 0x770A, Script_DialogBox);
-    RegisterFunction(GetRegistry(), scriptNames + 0x7714, Script_DialogBoxNoPause);
-    RegisterFunction(GetRegistry(), scriptNames + 0x7725, Script_YesNoDialogBox);
-    RegisterFunction(GetRegistry(), scriptNames + 0x7734, Script_YesNoDialogBoxNoPause);
-    RegisterFunction(GetRegistry(), scriptNames + 0x774A, Script_DialogBoxAdvanced);
-    RegisterFunction(GetRegistry(), scriptNames + 0x775C, Script_DialogBoxAdvancedNoPause);
-    RegisterFunction(GetRegistry(), scriptNames + 0x7775, Script_FireThread);
-    RegisterFunction(GetRegistry(), scriptNames + 0x7780, Script_ForEachEntityInGroup);
-    RegisterFunction(GetRegistry(), scriptNames + 0x7795, Script_ForEachEntityInPrefab);
-    RegisterFunction(GetRegistry(), scriptNames + 0x7376, Script_GetEntityGroupSize);
+    RegisterFunction(GetRegistry(), "_self", Script__self);
+    RegisterFunction(GetRegistry(), "_activator", Script__activator);
+    RegisterFunction(GetRegistry(), "_prev_trigger", Script__prev_trigger);
+    RegisterFunction(GetRegistry(), "Event_Instigator", Script_Event_Instigator);
+    RegisterFunction(GetRegistry(), "Event_Activator", Script_Event_Activator);
+    RegisterFunction(GetRegistry(), "GetGameTime", Script_GetGameTime);
+    RegisterFunction(GetRegistry(), "GetElapsedTime", Script_GetElapsedTime);
+    RegisterFunction(GetRegistry(), "PauseGame", Script_PauseGame);
+    RegisterFunction(GetRegistry(), "GetTicketCount", Script_GetTicketCount);
+    RegisterFunction(GetRegistry(), "ResetTicketCount", Script_ResetTicketCount);
+    RegisterFunction(GetRegistry(), "IsPlayer", Script_IsPlayer);
+    RegisterFunction(GetRegistry(), "IsAlive", Script_IsAlive);
+    RegisterFunction(GetRegistry(), "IsValidHandle", Script_IsValidHandle);
+    RegisterFunction(GetRegistry(), "CreateEntity", Script_CreateEntity);
+    RegisterFunction(GetRegistry(), "DestroyEntity", Script_DestroyEntity);
+    RegisterFunction(GetRegistry(), "GetEntity", Script_GetEntity);
+    RegisterFunction(GetRegistry(), "GetName", Script_GetName);
+    RegisterFunction(GetRegistry(), "_player", Script__player);
+    RegisterFunction(GetRegistry(), "GetPlayer", Script_GetPlayer);
+    RegisterFunction(GetRegistry(), "IsCharacter", Script_IsCharacter);
+    RegisterFunction(GetRegistry(), "GetCamera", Script_GetCamera);
+    RegisterFunction(GetRegistry(), "Exists", Script_Exists);
+    RegisterFunction(GetRegistry(), "GetPropertyScalar", Script_GetPropertyScalar);
+    RegisterFunction(GetRegistry(), "GetConfigVariableString", Script_GetConfigVariableString);
+    RegisterFunction(GetRegistry(), "GetConfigVariableBool", Script_GetConfigVariableBool);
+    RegisterFunction(GetRegistry(), "GetConfigVariableFloat", Script_GetConfigVariableFloat);
+    RegisterFunction(GetRegistry(), "SetConfigVariableString", Script_SetConfigVariableString);
+    RegisterFunction(GetRegistry(), "GetObjectType", Script_GetObjectType);
+    RegisterFunction(GetRegistry(), "BaseEvent_Type", Script_BaseEvent_Type);
+    RegisterFunction(GetRegistry(), "SetTransformation", Script_SetTransformation);
+    RegisterFunction(GetRegistry(), "MoveToEntity", Script_MoveToEntity);
+    RegisterFunction(GetRegistry(), "TeleportToEntity", Script_TeleportToEntity);
+    RegisterFunction(GetRegistry(), "GetPosition", Script_GetPosition);
+    RegisterFunction(GetRegistry(), "GetVelocity", Script_GetVelocity);
+    RegisterFunction(GetRegistry(), "GetFacing", Script_GetFacing);
+    RegisterFunction(GetRegistry(), "GetUp", Script_GetUp);
+    RegisterFunction(GetRegistry(), "GetLeft", Script_GetLeft);
+    RegisterFunction(GetRegistry(), "SetFacing", Script_SetFacing);
+    RegisterFunction(GetRegistry(), "GetVisualScale", Script_GetVisualScale);
+    RegisterFunction(GetRegistry(), "SetVisualScale", Script_SetVisualScale);
+    RegisterFunction(GetRegistry(), "GetHeading", Script_GetHeading);
+    RegisterFunction(GetRegistry(), "SetHeading", Script_SetHeading);
+    RegisterFunction(GetRegistry(), "GetHeadingToTarget", Script_GetHeadingToTarget);
+    RegisterFunction(GetRegistry(), "GetHeadingToPosition", Script_GetHeadingToPosition);
+    RegisterFunction(GetRegistry(), "NotifyKamikazeJump", Script_NotifyKamikazeJump);
+    RegisterFunction(GetRegistry(), "AdvanceBossStage", Script_AdvanceBossStage);
+    RegisterFunction(GetRegistry(), "GetWasQuitGame", Script_GetWasQuitGame);
+    RegisterFunction(GetRegistry(), "GetWasEndGame", Script_GetWasEndGame);
+    RegisterFunction(GetRegistry(), "SetEndingGame", Script_SetEndingGame);
+    RegisterFunction(GetRegistry(), "FireUser1", Script_FireUser1);
+    RegisterFunction(GetRegistry(), "FireUser2", Script_FireUser2);
+    RegisterFunction(GetRegistry(), "FireUser3", Script_FireUser3);
+    RegisterFunction(GetRegistry(), "FireUser4", Script_FireUser4);
+    RegisterFunction(GetRegistry(), "BuildConfig", Script_BuildConfig);
+    RegisterFunction(GetRegistry(), "Print", Script_Print);
+    RegisterFunction(GetRegistry(), "Openfile", Script_Openfile);
+    RegisterFunction(GetRegistry(), "Display", Script_Display);
+    RegisterFunction(GetRegistry(), "DialogBox", Script_DialogBox);
+    RegisterFunction(GetRegistry(), "DialogBoxNoPause", Script_DialogBoxNoPause);
+    RegisterFunction(GetRegistry(), "YesNoDialogBox", Script_YesNoDialogBox);
+    RegisterFunction(GetRegistry(), "YesNoDialogBoxNoPause", Script_YesNoDialogBoxNoPause);
+    RegisterFunction(GetRegistry(), "DialogBoxAdvanced", Script_DialogBoxAdvanced);
+    RegisterFunction(GetRegistry(), "DialogBoxAdvancedNoPause", Script_DialogBoxAdvancedNoPause);
+    RegisterFunction(GetRegistry(), "FireThread", Script_FireThread);
+    RegisterFunction(GetRegistry(), "ForEachEntityInGroup", Script_ForEachEntityInGroup);
+    RegisterFunction(GetRegistry(), "ForEachEntityInPrefab", Script_ForEachEntityInPrefab);
+    RegisterFunction(GetRegistry(), "GetEntityGroupSize", Script_GetEntityGroupSize);
 }
 #endif
 
@@ -731,14 +731,14 @@ int Script_CSGOnPhantom(ScriptState*);
 int Script_CSGOperation(ScriptState*);
 
 void RegisterScripts() {
-    RegisterFunction(GetRegistry(), scriptNames + 0x81A3, Script_ForcePainted);
-    RegisterFunction(GetRegistry(), scriptNames + 0x81B0, Script_ForceSketched);
-    RegisterFunction(GetRegistry(), scriptNames + 0x81BE, Script_ForcePaintedPop);
-    RegisterFunction(GetRegistry(), scriptNames + 0x81CE, Script_ForceSketchedPop);
-    RegisterFunction(GetRegistry(), scriptNames + 0x81DF, Script_PaintExplode);
-    RegisterFunction(GetRegistry(), scriptNames + 0x8215, Script_ThinnerExplode);
-    RegisterFunction(GetRegistry(), scriptNames + 0x8224, Script_CSGOnPhantom);
-    RegisterFunction(GetRegistry(), scriptNames + 0x8231, Script_CSGOperation);
+    RegisterFunction(GetRegistry(), "ForcePainted", Script_ForcePainted);
+    RegisterFunction(GetRegistry(), "ForceSketched", Script_ForceSketched);
+    RegisterFunction(GetRegistry(), "ForcePaintedPop", Script_ForcePaintedPop);
+    RegisterFunction(GetRegistry(), "ForceSketchedPop", Script_ForceSketchedPop);
+    RegisterFunction(GetRegistry(), "PaintExplode", Script_PaintExplode);
+    RegisterFunction(GetRegistry(), "ThinnerExplode", Script_ThinnerExplode);
+    RegisterFunction(GetRegistry(), "CSGOnPhantom", Script_CSGOnPhantom);
+    RegisterFunction(GetRegistry(), "CSGOperation", Script_CSGOperation);
 }
 #endif
 
@@ -750,11 +750,11 @@ int Script_StopConversation(ScriptState*);
 int Script_SetCharacterInConversation(ScriptState*);
 
 void RegisterScripts() {
-    RegisterFunction(GetRegistry(), scriptNames + 0x855E, Script_FireSequencesOnRole);
-    RegisterFunction(GetRegistry(), scriptNames + 0x8572, Script_FireSequence);
-    RegisterFunction(GetRegistry(), scriptNames + 0x857F, Script_ForceSequence);
-    RegisterFunction(GetRegistry(), scriptNames + 0x858D, Script_StopConversation);
-    RegisterFunction(GetRegistry(), scriptNames + 0x859E, Script_SetCharacterInConversation);
+    RegisterFunction(GetRegistry(), "FireSequencesOnRole", Script_FireSequencesOnRole);
+    RegisterFunction(GetRegistry(), "FireSequence", Script_FireSequence);
+    RegisterFunction(GetRegistry(), "ForceSequence", Script_ForceSequence);
+    RegisterFunction(GetRegistry(), "StopConversation", Script_StopConversation);
+    RegisterFunction(GetRegistry(), "SetCharacterInConversation", Script_SetCharacterInConversation);
 }
 #endif
 
@@ -763,8 +763,8 @@ int Script_AddPaintAmmo(ScriptState*);
 int Script_AddThinnerAmmo(ScriptState*);
 
 void RegisterScripts() {
-    RegisterFunction(GetRegistry(), scriptNames + 0x110E, Script_AddPaintAmmo);
-    RegisterFunction(GetRegistry(), scriptNames + 0x111B, Script_AddThinnerAmmo);
+    RegisterFunction(GetRegistry(), "AddPaintAmmo", Script_AddPaintAmmo);
+    RegisterFunction(GetRegistry(), "AddThinnerAmmo", Script_AddThinnerAmmo);
 }
 #endif
 
@@ -777,12 +777,12 @@ int Script_AnimGBSequenceEndedName(ScriptState*);
 int Script_AnimGBSequenceGetSequenceDuration(ScriptState*);
 
 void RegisterScripts() {
-    RegisterFunction(GetRegistry(), scriptNames + 0x4C2F, Script_AnimGBSequence);
-    RegisterFunction(GetRegistry(), scriptNames + 0x4C3E, Script_AnimGBReset);
-    RegisterFunction(GetRegistry(), scriptNames + 0x4C4A, Script_AnimGBSetIdle);
-    RegisterFunction(GetRegistry(), scriptNames + 0x4C58, Script_AnimGBGetIdle);
-    RegisterFunction(GetRegistry(), scriptNames + 0x4C66, Script_AnimGBSequenceEndedName);
-    RegisterFunction(GetRegistry(), scriptNames + 0x4C7E, Script_AnimGBSequenceGetSequenceDuration);
+    RegisterFunction(GetRegistry(), "AnimGBSequence", Script_AnimGBSequence);
+    RegisterFunction(GetRegistry(), "AnimGBReset", Script_AnimGBReset);
+    RegisterFunction(GetRegistry(), "AnimGBSetIdle", Script_AnimGBSetIdle);
+    RegisterFunction(GetRegistry(), "AnimGBGetIdle", Script_AnimGBGetIdle);
+    RegisterFunction(GetRegistry(), "AnimGBSequenceEndedName", Script_AnimGBSequenceEndedName);
+    RegisterFunction(GetRegistry(), "AnimGBSequenceGetSequenceDuration", Script_AnimGBSequenceGetSequenceDuration);
 }
 #endif
 
@@ -794,11 +794,11 @@ int Script_SetActiveWeaponByName(ScriptState*);
 int Script_ChooseBestWeapon(ScriptState*);
 
 void RegisterScripts() {
-    RegisterFunction(GetRegistry(), scriptNames + 0x4D6D, Script_GetActiveWeapon);
-    RegisterFunction(GetRegistry(), scriptNames + 0x4D7D, Script_GetEmptyWeapon);
-    RegisterFunction(GetRegistry(), scriptNames + 0x4D8C, Script_SetActiveWeapon);
-    RegisterFunction(GetRegistry(), scriptNames + 0x4D9C, Script_SetActiveWeaponByName);
-    RegisterFunction(GetRegistry(), scriptNames + 0x4DB2, Script_ChooseBestWeapon);
+    RegisterFunction(GetRegistry(), "GetActiveWeapon", Script_GetActiveWeapon);
+    RegisterFunction(GetRegistry(), "GetEmptyWeapon", Script_GetEmptyWeapon);
+    RegisterFunction(GetRegistry(), "SetActiveWeapon", Script_SetActiveWeapon);
+    RegisterFunction(GetRegistry(), "SetActiveWeaponByName", Script_SetActiveWeaponByName);
+    RegisterFunction(GetRegistry(), "ChooseBestWeapon", Script_ChooseBestWeapon);
 }
 #endif
 
@@ -807,8 +807,8 @@ int Script_MultiPosSoundStart(ScriptState*);
 int Script_MultiPosSoundStop(ScriptState*);
 
 void RegisterScripts() {
-    RegisterFunction(GetRegistry(), scriptNames + 0x504F, Script_MultiPosSoundStart);
-    RegisterFunction(GetRegistry(), scriptNames + 0x5062, Script_MultiPosSoundStop);
+    RegisterFunction(GetRegistry(), "MultiPosSoundStart", Script_MultiPosSoundStart);
+    RegisterFunction(GetRegistry(), "MultiPosSoundStop", Script_MultiPosSoundStop);
 }
 #endif
 
@@ -820,11 +820,11 @@ int Script_SetNextPatrolNode(ScriptState*);
 int Script_ResumePatrol(ScriptState*);
 
 void RegisterScripts() {
-    RegisterFunction(GetRegistry(), scriptNames + 0x51DD, Script_AIController_SetDisabled);
-    RegisterFunction(GetRegistry(), scriptNames + 0x5258, Script_AI_SetLookAtRadius);
-    RegisterFunction(GetRegistry(), scriptNames + 0x5225, Script_ClearNextPatrolNode);
-    RegisterFunction(GetRegistry(), scriptNames + 0x5239, Script_SetNextPatrolNode);
-    RegisterFunction(GetRegistry(), scriptNames + 0x524B, Script_ResumePatrol);
+    RegisterFunction(GetRegistry(), "AIController_SetDisabled", Script_AIController_SetDisabled);
+    RegisterFunction(GetRegistry(), "AI_SetLookAtRadius", Script_AI_SetLookAtRadius);
+    RegisterFunction(GetRegistry(), "ClearNextPatrolNode", Script_ClearNextPatrolNode);
+    RegisterFunction(GetRegistry(), "SetNextPatrolNode", Script_SetNextPatrolNode);
+    RegisterFunction(GetRegistry(), "ResumePatrol", Script_ResumePatrol);
 }
 #endif
 
@@ -843,18 +843,18 @@ int Script_SetOverrideTurnRate(ScriptState*);
 int Script_ResetOverrideTurnRate(ScriptState*);
 
 void RegisterScripts() {
-    RegisterFunction(GetRegistry(), scriptNames + 0x58B2, Script_SetExternalVelocity);
-    RegisterFunction(GetRegistry(), scriptNames + 0x579A, Script_LandEvent_HighVelocity);
-    RegisterFunction(GetRegistry(), scriptNames + 0x58C6, Script_FallFromAir);
-    RegisterFunction(GetRegistry(), scriptNames + 0x58D2, Script_DriveMotionWithPhysics);
-    RegisterFunction(GetRegistry(), scriptNames + 0x58E9, Script_KillAIAndRescuePlayer);
-    RegisterFunction(GetRegistry(), scriptNames + 0x58FF, Script_AllowJumpBoost);
-    RegisterFunction(GetRegistry(), scriptNames + 0x590E, Script_AllowMoveBackwards);
-    RegisterFunction(GetRegistry(), scriptNames + 0x5921, Script_EndHindrance);
-    RegisterFunction(GetRegistry(), scriptNames + 0x592E, Script_EnableMovementInput);
-    RegisterFunction(GetRegistry(), scriptNames + 0x5942, Script_DisableMovementInput);
-    RegisterFunction(GetRegistry(), scriptNames + 0x5957, Script_SetOverrideTurnRate);
-    RegisterFunction(GetRegistry(), scriptNames + 0x596B, Script_ResetOverrideTurnRate);
+    RegisterFunction(GetRegistry(), "SetExternalVelocity", Script_SetExternalVelocity);
+    RegisterFunction(GetRegistry(), "LandEvent_HighVelocity", Script_LandEvent_HighVelocity);
+    RegisterFunction(GetRegistry(), "FallFromAir", Script_FallFromAir);
+    RegisterFunction(GetRegistry(), "DriveMotionWithPhysics", Script_DriveMotionWithPhysics);
+    RegisterFunction(GetRegistry(), "KillAIAndRescuePlayer", Script_KillAIAndRescuePlayer);
+    RegisterFunction(GetRegistry(), "AllowJumpBoost", Script_AllowJumpBoost);
+    RegisterFunction(GetRegistry(), "AllowMoveBackwards", Script_AllowMoveBackwards);
+    RegisterFunction(GetRegistry(), "EndHindrance", Script_EndHindrance);
+    RegisterFunction(GetRegistry(), "EnableMovementInput", Script_EnableMovementInput);
+    RegisterFunction(GetRegistry(), "DisableMovementInput", Script_DisableMovementInput);
+    RegisterFunction(GetRegistry(), "SetOverrideTurnRate", Script_SetOverrideTurnRate);
+    RegisterFunction(GetRegistry(), "ResetOverrideTurnRate", Script_ResetOverrideTurnRate);
 }
 #endif
 
@@ -863,8 +863,8 @@ int Script_GetChildEntityByName(ScriptState*);
 int Script_GetChildEntityByIndex(ScriptState*);
 
 void RegisterScripts() {
-    RegisterFunction(GetRegistry(), scriptNames + 0x5CDD, Script_GetChildEntityByName);
-    RegisterFunction(GetRegistry(), scriptNames + 0x5CF2, Script_GetChildEntityByIndex);
+    RegisterFunction(GetRegistry(), "GetChildEntityByName", Script_GetChildEntityByName);
+    RegisterFunction(GetRegistry(), "GetChildEntityByIndex", Script_GetChildEntityByIndex);
 }
 #endif
 
@@ -873,8 +873,8 @@ int Script_DisableComponent(ScriptState*);
 int Script_EnableComponent(ScriptState*);
 
 void RegisterScripts() {
-    RegisterFunction(GetRegistry(), scriptNames + 0x5D18, Script_DisableComponent);
-    RegisterFunction(GetRegistry(), scriptNames + 0x5D08, Script_EnableComponent);
+    RegisterFunction(GetRegistry(), "DisableComponent", Script_DisableComponent);
+    RegisterFunction(GetRegistry(), "EnableComponent", Script_EnableComponent);
 }
 #endif
 
@@ -884,9 +884,9 @@ int Script_StopEmitterByName(ScriptState*);
 int Script_StartEmitterByNameFireForget(ScriptState*);
 
 void RegisterScripts() {
-    RegisterFunction(GetRegistry(), scriptNames + 0x6432, Script_StartEmitterByName);
-    RegisterFunction(GetRegistry(), scriptNames + 0x6445, Script_StopEmitterByName);
-    RegisterFunction(GetRegistry(), scriptNames + 0x6457, Script_StartEmitterByNameFireForget);
+    RegisterFunction(GetRegistry(), "StartEmitterByName", Script_StartEmitterByName);
+    RegisterFunction(GetRegistry(), "StopEmitterByName", Script_StopEmitterByName);
+    RegisterFunction(GetRegistry(), "StartEmitterByNameFireForget", Script_StartEmitterByNameFireForget);
 }
 #endif
 
@@ -902,15 +902,15 @@ int Script_AudioSetState(ScriptState*);
 int Script_MakeNoticeableNoise(ScriptState*);
 
 void RegisterScripts() {
-    RegisterFunction(GetRegistry(), scriptNames + 0x65CD, Script_AudioPostEventOn);
-    RegisterFunction(GetRegistry(), scriptNames + 0x65DE, Script_AudioPostEventOnWiiRemote);
-    RegisterFunction(GetRegistry(), scriptNames + 0x65F8, Script_AudioStopPlaying);
-    RegisterFunction(GetRegistry(), scriptNames + 0x6609, Script_AudioStopPlayingOn);
-    RegisterFunction(GetRegistry(), scriptNames + 0x661C, Script_AudioStopPlayingAll);
-    RegisterFunction(GetRegistry(), scriptNames + 0x6630, Script_AudioSetParameter);
-    RegisterFunction(GetRegistry(), scriptNames + 0x6642, Script_AudioSetSwitch);
-    RegisterFunction(GetRegistry(), scriptNames + 0x6651, Script_AudioSetState);
-    RegisterFunction(GetRegistry(), scriptNames + 0x665F, Script_MakeNoticeableNoise);
+    RegisterFunction(GetRegistry(), "AudioPostEventOn", Script_AudioPostEventOn);
+    RegisterFunction(GetRegistry(), "AudioPostEventOnWiiRemote", Script_AudioPostEventOnWiiRemote);
+    RegisterFunction(GetRegistry(), "AudioStopPlaying", Script_AudioStopPlaying);
+    RegisterFunction(GetRegistry(), "AudioStopPlayingOn", Script_AudioStopPlayingOn);
+    RegisterFunction(GetRegistry(), "AudioStopPlayingAll", Script_AudioStopPlayingAll);
+    RegisterFunction(GetRegistry(), "AudioSetParameter", Script_AudioSetParameter);
+    RegisterFunction(GetRegistry(), "AudioSetSwitch", Script_AudioSetSwitch);
+    RegisterFunction(GetRegistry(), "AudioSetState", Script_AudioSetState);
+    RegisterFunction(GetRegistry(), "MakeNoticeableNoise", Script_MakeNoticeableNoise);
 }
 #endif
 
@@ -930,19 +930,19 @@ int Script_DamageEvent_SourceStimulusAlias(ScriptState*);
 int Script_DeathEvent_DeathType(ScriptState*);
 
 void RegisterScripts() {
-    RegisterFunction(GetRegistry(), scriptNames + 0x68B5, Script_Damage);
-    RegisterFunction(GetRegistry(), scriptNames + 0x68BC, Script_SetHealth);
-    RegisterFunction(GetRegistry(), scriptNames + 0x68C6, Script_GetHealth);
-    RegisterFunction(GetRegistry(), scriptNames + 0x68D0, Script_GetLives);
-    RegisterFunction(GetRegistry(), scriptNames + 0x68D9, Script_SetLives);
-    RegisterFunction(GetRegistry(), scriptNames + 0x68E2, Script_AddLife);
-    RegisterFunction(GetRegistry(), scriptNames + 0x68EA, Script_SubtractLife);
-    RegisterFunction(GetRegistry(), scriptNames + 0x681E, Script_DamageEvent_Instigator);
-    RegisterFunction(GetRegistry(), scriptNames + 0x6835, Script_DamageEvent_Source);
-    RegisterFunction(GetRegistry(), scriptNames + 0x6848, Script_DamageEvent_EffectiveAmount);
-    RegisterFunction(GetRegistry(), scriptNames + 0x6864, Script_DamageEvent_HasStimulusType);
-    RegisterFunction(GetRegistry(), scriptNames + 0x6880, Script_DamageEvent_SourceStimulusAlias);
-    RegisterFunction(GetRegistry(), scriptNames + 0x68A0, Script_DeathEvent_DeathType);
+    RegisterFunction(GetRegistry(), "Damage", Script_Damage);
+    RegisterFunction(GetRegistry(), "SetHealth", Script_SetHealth);
+    RegisterFunction(GetRegistry(), "GetHealth", Script_GetHealth);
+    RegisterFunction(GetRegistry(), "GetLives", Script_GetLives);
+    RegisterFunction(GetRegistry(), "SetLives", Script_SetLives);
+    RegisterFunction(GetRegistry(), "AddLife", Script_AddLife);
+    RegisterFunction(GetRegistry(), "SubtractLife", Script_SubtractLife);
+    RegisterFunction(GetRegistry(), "DamageEvent_Instigator", Script_DamageEvent_Instigator);
+    RegisterFunction(GetRegistry(), "DamageEvent_Source", Script_DamageEvent_Source);
+    RegisterFunction(GetRegistry(), "DamageEvent_EffectiveAmount", Script_DamageEvent_EffectiveAmount);
+    RegisterFunction(GetRegistry(), "DamageEvent_HasStimulusType", Script_DamageEvent_HasStimulusType);
+    RegisterFunction(GetRegistry(), "DamageEvent_SourceStimulusAlias", Script_DamageEvent_SourceStimulusAlias);
+    RegisterFunction(GetRegistry(), "DeathEvent_DeathType", Script_DeathEvent_DeathType);
 }
 #endif
 
@@ -956,13 +956,13 @@ int Script_SetThinnerMax(ScriptState*);
 int Script_GetMaxTickets(ScriptState*);
 
 void RegisterScripts() {
-    RegisterFunction(GetRegistry(), scriptNames + 0x311, Script_AddItem);
-    RegisterFunction(GetRegistry(), scriptNames + 0x319, Script_RemoveItem);
-    RegisterFunction(GetRegistry(), scriptNames + 0x324, Script_SetItemCount);
-    RegisterFunction(GetRegistry(), scriptNames + 0x331, Script_HasItem);
-    RegisterFunction(GetRegistry(), scriptNames + 0x339, Script_SetPaintMax);
-    RegisterFunction(GetRegistry(), scriptNames + 0x345, Script_SetThinnerMax);
-    RegisterFunction(GetRegistry(), scriptNames + 0x353, Script_GetMaxTickets);
+    RegisterFunction(GetRegistry(), "AddItem", Script_AddItem);
+    RegisterFunction(GetRegistry(), "RemoveItem", Script_RemoveItem);
+    RegisterFunction(GetRegistry(), "SetItemCount", Script_SetItemCount);
+    RegisterFunction(GetRegistry(), "HasItem", Script_HasItem);
+    RegisterFunction(GetRegistry(), "SetPaintMax", Script_SetPaintMax);
+    RegisterFunction(GetRegistry(), "SetThinnerMax", Script_SetThinnerMax);
+    RegisterFunction(GetRegistry(), "GetMaxTickets", Script_GetMaxTickets);
 }
 #endif
 
@@ -971,8 +971,8 @@ int Script_GetRelativePrefabEntity(ScriptState*);
 int Script_GetPrefabData(ScriptState*);
 
 void RegisterScripts() {
-    RegisterFunction(GetRegistry(), scriptNames + 0x933, Script_GetRelativePrefabEntity);
-    RegisterFunction(GetRegistry(), scriptNames + 0x94B, Script_GetPrefabData);
+    RegisterFunction(GetRegistry(), "GetRelativePrefabEntity", Script_GetRelativePrefabEntity);
+    RegisterFunction(GetRegistry(), "GetPrefabData", Script_GetPrefabData);
 }
 #endif
 
@@ -982,9 +982,9 @@ int Script_SetParent(ScriptState*);
 int Script_ClearParent(ScriptState*);
 
 void RegisterScripts() {
-    RegisterFunction(GetRegistry(), scriptNames + 0xE20, Script_SetParentEntity);
-    RegisterFunction(GetRegistry(), scriptNames + 0xE30, Script_SetParent);
-    RegisterFunction(GetRegistry(), scriptNames + 0xE3A, Script_ClearParent);
+    RegisterFunction(GetRegistry(), "SetParentEntity", Script_SetParentEntity);
+    RegisterFunction(GetRegistry(), "SetParent", Script_SetParent);
+    RegisterFunction(GetRegistry(), "ClearParent", Script_ClearParent);
 }
 #endif
 
@@ -996,11 +996,11 @@ int Script_ToggleBoolThenTest(ScriptState*);
 int Script_BoolThenTest(ScriptState*);
 
 void RegisterScripts() {
-    RegisterFunction(GetRegistry(), scriptNames + 0xFEB, Script_SetBoolValue);
-    RegisterFunction(GetRegistry(), scriptNames + 0xFF8, Script_SetBoolValueThenTest);
-    RegisterFunction(GetRegistry(), scriptNames + 0x100D, Script_ToggleBool);
-    RegisterFunction(GetRegistry(), scriptNames + 0x1018, Script_ToggleBoolThenTest);
-    RegisterFunction(GetRegistry(), scriptNames + 0x102B, Script_BoolThenTest);
+    RegisterFunction(GetRegistry(), "SetBoolValue", Script_SetBoolValue);
+    RegisterFunction(GetRegistry(), "SetBoolValueThenTest", Script_SetBoolValueThenTest);
+    RegisterFunction(GetRegistry(), "ToggleBool", Script_ToggleBool);
+    RegisterFunction(GetRegistry(), "ToggleBoolThenTest", Script_ToggleBoolThenTest);
+    RegisterFunction(GetRegistry(), "BoolThenTest", Script_BoolThenTest);
 }
 #endif
 
@@ -1010,9 +1010,9 @@ int Script_PickCaseRandom(ScriptState*);
 int Script_PickCaseRandomShuffle(ScriptState*);
 
 void RegisterScripts() {
-    RegisterFunction(GetRegistry(), scriptNames + 0x1121, Script_TestCaseValue);
-    RegisterFunction(GetRegistry(), scriptNames + 0x112F, Script_PickCaseRandom);
-    RegisterFunction(GetRegistry(), scriptNames + 0x113E, Script_PickCaseRandomShuffle);
+    RegisterFunction(GetRegistry(), "TestCaseValue", Script_TestCaseValue);
+    RegisterFunction(GetRegistry(), "PickCaseRandom", Script_PickCaseRandom);
+    RegisterFunction(GetRegistry(), "PickCaseRandomShuffle", Script_PickCaseRandomShuffle);
 }
 #endif
 
@@ -1023,10 +1023,10 @@ int Script_SetInitialValue(ScriptState*);
 int Script_Compare(ScriptState*);
 
 void RegisterScripts() {
-    RegisterFunction(GetRegistry(), scriptNames + 0x11F7, Script_SetCompareValue);
-    RegisterFunction(GetRegistry(), scriptNames + 0x1207, Script_SetCompareValueThenCompare);
-    RegisterFunction(GetRegistry(), scriptNames + 0x1222, Script_SetInitialValue);
-    RegisterFunction(GetRegistry(), scriptNames + 0x1232, Script_Compare);
+    RegisterFunction(GetRegistry(), "SetCompareValue", Script_SetCompareValue);
+    RegisterFunction(GetRegistry(), "SetCompareValueThenCompare", Script_SetCompareValueThenCompare);
+    RegisterFunction(GetRegistry(), "SetInitialValue", Script_SetInitialValue);
+    RegisterFunction(GetRegistry(), "Compare", Script_Compare);
 }
 #endif
 
@@ -1041,14 +1041,14 @@ int Script_CounterSetMinValue(ScriptState*);
 int Script_CounterSetMaxValue(ScriptState*);
 
 void RegisterScripts() {
-    RegisterFunction(GetRegistry(), scriptNames + 0x1347, Script_CounterAdd);
-    RegisterFunction(GetRegistry(), scriptNames + 0x1352, Script_CounterSubtract);
-    RegisterFunction(GetRegistry(), scriptNames + 0x1362, Script_CounterMultiply);
-    RegisterFunction(GetRegistry(), scriptNames + 0x1372, Script_CounterDivide);
-    RegisterFunction(GetRegistry(), scriptNames + 0x1380, Script_CounterSetValue);
-    RegisterFunction(GetRegistry(), scriptNames + 0x1390, Script_CounterSetValueNoFire);
-    RegisterFunction(GetRegistry(), scriptNames + 0x13A6, Script_CounterSetMinValue);
-    RegisterFunction(GetRegistry(), scriptNames + 0x13B9, Script_CounterSetMaxValue);
+    RegisterFunction(GetRegistry(), "CounterAdd", Script_CounterAdd);
+    RegisterFunction(GetRegistry(), "CounterSubtract", Script_CounterSubtract);
+    RegisterFunction(GetRegistry(), "CounterMultiply", Script_CounterMultiply);
+    RegisterFunction(GetRegistry(), "CounterDivide", Script_CounterDivide);
+    RegisterFunction(GetRegistry(), "CounterSetValue", Script_CounterSetValue);
+    RegisterFunction(GetRegistry(), "CounterSetValueNoFire", Script_CounterSetValueNoFire);
+    RegisterFunction(GetRegistry(), "CounterSetMinValue", Script_CounterSetMinValue);
+    RegisterFunction(GetRegistry(), "CounterSetMaxValue", Script_CounterSetMaxValue);
 }
 #endif
 
@@ -1059,10 +1059,10 @@ int Script_RelayToggle(ScriptState*);
 int Script_RelayTrigger(ScriptState*);
 
 void RegisterScripts() {
-    RegisterFunction(GetRegistry(), scriptNames + 0x1447, Script_RelayEnable);
-    RegisterFunction(GetRegistry(), scriptNames + 0x1453, Script_RelayDisable);
-    RegisterFunction(GetRegistry(), scriptNames + 0x1460, Script_RelayToggle);
-    RegisterFunction(GetRegistry(), scriptNames + 0x146C, Script_RelayTrigger);
+    RegisterFunction(GetRegistry(), "RelayEnable", Script_RelayEnable);
+    RegisterFunction(GetRegistry(), "RelayDisable", Script_RelayDisable);
+    RegisterFunction(GetRegistry(), "RelayToggle", Script_RelayToggle);
+    RegisterFunction(GetRegistry(), "RelayTrigger", Script_RelayTrigger);
 }
 #endif
 
@@ -1077,14 +1077,14 @@ int Script_TimerSetMinRandomInterval(ScriptState*);
 int Script_TimerSetMaxRandomInterval(ScriptState*);
 
 void RegisterScripts() {
-    RegisterFunction(GetRegistry(), scriptNames + 0x15D6, Script_TimerEnable);
-    RegisterFunction(GetRegistry(), scriptNames + 0x15E2, Script_TimerDisable);
-    RegisterFunction(GetRegistry(), scriptNames + 0x15EF, Script_TimerToggle);
-    RegisterFunction(GetRegistry(), scriptNames + 0x15FB, Script_TimerForceFire);
-    RegisterFunction(GetRegistry(), scriptNames + 0x160A, Script_TimerSetInterval);
-    RegisterFunction(GetRegistry(), scriptNames + 0x161B, Script_TimerReset);
-    RegisterFunction(GetRegistry(), scriptNames + 0x1626, Script_TimerSetMinRandomInterval);
-    RegisterFunction(GetRegistry(), scriptNames + 0x1640, Script_TimerSetMaxRandomInterval);
+    RegisterFunction(GetRegistry(), "TimerEnable", Script_TimerEnable);
+    RegisterFunction(GetRegistry(), "TimerDisable", Script_TimerDisable);
+    RegisterFunction(GetRegistry(), "TimerToggle", Script_TimerToggle);
+    RegisterFunction(GetRegistry(), "TimerForceFire", Script_TimerForceFire);
+    RegisterFunction(GetRegistry(), "TimerSetInterval", Script_TimerSetInterval);
+    RegisterFunction(GetRegistry(), "TimerReset", Script_TimerReset);
+    RegisterFunction(GetRegistry(), "TimerSetMinRandomInterval", Script_TimerSetMinRandomInterval);
+    RegisterFunction(GetRegistry(), "TimerSetMaxRandomInterval", Script_TimerSetMaxRandomInterval);
 }
 #endif
 
@@ -1094,9 +1094,9 @@ int Script_StopEmitters(ScriptState*);
 int Script_SetEmitterSpawnRate(ScriptState*);
 
 void RegisterScripts() {
-    RegisterFunction(GetRegistry(), scriptNames + 0x1D01, Script_StartEmitters);
-    RegisterFunction(GetRegistry(), scriptNames + 0x1D0F, Script_StopEmitters);
-    RegisterFunction(GetRegistry(), scriptNames + 0x1D1C, Script_SetEmitterSpawnRate);
+    RegisterFunction(GetRegistry(), "StartEmitters", Script_StartEmitters);
+    RegisterFunction(GetRegistry(), "StopEmitters", Script_StopEmitters);
+    RegisterFunction(GetRegistry(), "SetEmitterSpawnRate", Script_SetEmitterSpawnRate);
 }
 #endif
 
@@ -1107,10 +1107,10 @@ int Script_AddAffectedEntity(ScriptState*);
 int Script_RemoveAffectedEntity(ScriptState*);
 
 void RegisterScripts() {
-    RegisterFunction(GetRegistry(), scriptNames + 0x216E, Script_ActivateForces);
-    RegisterFunction(GetRegistry(), scriptNames + 0x217D, Script_DeactivateForces);
-    RegisterFunction(GetRegistry(), scriptNames + 0x218E, Script_AddAffectedEntity);
-    RegisterFunction(GetRegistry(), scriptNames + 0x21A0, Script_RemoveAffectedEntity);
+    RegisterFunction(GetRegistry(), "ActivateForces", Script_ActivateForces);
+    RegisterFunction(GetRegistry(), "DeactivateForces", Script_DeactivateForces);
+    RegisterFunction(GetRegistry(), "AddAffectedEntity", Script_AddAffectedEntity);
+    RegisterFunction(GetRegistry(), "RemoveAffectedEntity", Script_RemoveAffectedEntity);
 }
 #endif
 
@@ -1120,9 +1120,9 @@ int Script_JigsawStateChangedEvent_Position(ScriptState*);
 int Script_JigsawStateChangedEvent_AmmoType(ScriptState*);
 
 void RegisterScripts() {
-    RegisterFunction(GetRegistry(), scriptNames + 0x2363, Script_Jigsaw_GetPercentagePainted);
-    RegisterFunction(GetRegistry(), scriptNames + 0x237F, Script_JigsawStateChangedEvent_Position);
-    RegisterFunction(GetRegistry(), scriptNames + 0x23A0, Script_JigsawStateChangedEvent_AmmoType);
+    RegisterFunction(GetRegistry(), "Jigsaw_GetPercentagePainted", Script_Jigsaw_GetPercentagePainted);
+    RegisterFunction(GetRegistry(), "JigsawStateChangedEvent_Position", Script_JigsawStateChangedEvent_Position);
+    RegisterFunction(GetRegistry(), "JigsawStateChangedEvent_AmmoType", Script_JigsawStateChangedEvent_AmmoType);
 }
 #endif
 
@@ -1131,8 +1131,8 @@ int Script_SetCharacterWantsCollisionEventsSet(ScriptState*);
 int Script_SetEntitiesToNotCollide(ScriptState*);
 
 void RegisterScripts() {
-    RegisterFunction(GetRegistry(), scriptNames + 0x26AE, Script_SetCharacterWantsCollisionEventsSet);
-    RegisterFunction(GetRegistry(), scriptNames + 0x26D2, Script_SetEntitiesToNotCollide);
+    RegisterFunction(GetRegistry(), "SetCharacterWantsCollisionEventsSet", Script_SetCharacterWantsCollisionEventsSet);
+    RegisterFunction(GetRegistry(), "SetEntitiesToNotCollide", Script_SetEntitiesToNotCollide);
 }
 #endif
 
@@ -1142,9 +1142,9 @@ int Script_RemovePhysicsFromWorld(ScriptState*);
 int Script_AddPhysicsToWorld(ScriptState*);
 
 void RegisterScripts() {
-    RegisterFunction(GetRegistry(), scriptNames + 0x280E, Script_CanEntitiesCollide);
-    RegisterFunction(GetRegistry(), scriptNames + 0x285E, Script_RemovePhysicsFromWorld);
-    RegisterFunction(GetRegistry(), scriptNames + 0x2875, Script_AddPhysicsToWorld);
+    RegisterFunction(GetRegistry(), "CanEntitiesCollide", Script_CanEntitiesCollide);
+    RegisterFunction(GetRegistry(), "RemovePhysicsFromWorld", Script_RemovePhysicsFromWorld);
+    RegisterFunction(GetRegistry(), "AddPhysicsToWorld", Script_AddPhysicsToWorld);
 }
 #endif
 
@@ -1153,8 +1153,8 @@ int Script_ProjectileComponent_CalculateLobVelocity(ScriptState*);
 int Script_ProjectileComponent_CalculateLobVelocityTimed(ScriptState*);
 
 void RegisterScripts() {
-    RegisterFunction(GetRegistry(), scriptNames + 0x3256, Script_ProjectileComponent_CalculateLobVelocity);
-    RegisterFunction(GetRegistry(), scriptNames + 0x32B2, Script_ProjectileComponent_CalculateLobVelocityTimed);
+    RegisterFunction(GetRegistry(), "ProjectileComponent_CalculateLobVelocity", Script_ProjectileComponent_CalculateLobVelocity);
+    RegisterFunction(GetRegistry(), "ProjectileComponent_CalculateLobVelocityTimed", Script_ProjectileComponent_CalculateLobVelocityTimed);
 }
 #endif
 
@@ -1169,14 +1169,14 @@ int Script_SetR3MTLockAnimation(ScriptState*);
 int Script_SetR3MTUnlockAnimation(ScriptState*);
 
 void RegisterScripts() {
-    RegisterFunction(GetRegistry(), scriptNames + 0x2DD, Script_SetR3MTColorReg);
-    RegisterFunction(GetRegistry(), scriptNames + 0x2ED, Script_SetR3MTConstReg);
-    RegisterFunction(GetRegistry(), scriptNames + 0x2FD, Script_SetR3MTColorRegOnSubGraph);
-    RegisterFunction(GetRegistry(), scriptNames + 0x317, Script_SetR3MTConstRegOnSubGraph);
-    RegisterFunction(GetRegistry(), scriptNames + 0x34C, Script_SetR3MTConstRegAlpha);
-    RegisterFunction(GetRegistry(), scriptNames + 0x331, Script_SetR3MTOverrideTransparent);
-    RegisterFunction(GetRegistry(), scriptNames + 0x376, Script_SetR3MTLockAnimation);
-    RegisterFunction(GetRegistry(), scriptNames + 0x38B, Script_SetR3MTUnlockAnimation);
+    RegisterFunction(GetRegistry(), "SetR3MTColorReg", Script_SetR3MTColorReg);
+    RegisterFunction(GetRegistry(), "SetR3MTConstReg", Script_SetR3MTConstReg);
+    RegisterFunction(GetRegistry(), "SetR3MTColorRegOnSubGraph", Script_SetR3MTColorRegOnSubGraph);
+    RegisterFunction(GetRegistry(), "SetR3MTConstRegOnSubGraph", Script_SetR3MTConstRegOnSubGraph);
+    RegisterFunction(GetRegistry(), "SetR3MTConstRegAlpha", Script_SetR3MTConstRegAlpha);
+    RegisterFunction(GetRegistry(), "SetR3MTOverrideTransparent", Script_SetR3MTOverrideTransparent);
+    RegisterFunction(GetRegistry(), "SetR3MTLockAnimation", Script_SetR3MTLockAnimation);
+    RegisterFunction(GetRegistry(), "SetR3MTUnlockAnimation", Script_SetR3MTUnlockAnimation);
 }
 #endif
 
@@ -1192,15 +1192,15 @@ int Script_ActivateFog(ScriptState*);
 int Script_ActivateBloom(ScriptState*);
 
 void RegisterScripts() {
-    RegisterFunction(GetRegistry(), scriptNames + 0x5CD, Script_BeginFogChanges);
-    RegisterFunction(GetRegistry(), scriptNames + 0x5DD, Script_SetFogEnable);
-    RegisterFunction(GetRegistry(), scriptNames + 0x5EA, Script_SetFogColor);
-    RegisterFunction(GetRegistry(), scriptNames + 0x5F6, Script_SetFogStart);
-    RegisterFunction(GetRegistry(), scriptNames + 0x602, Script_SetFogEnd);
-    RegisterFunction(GetRegistry(), scriptNames + 0x60C, Script_SetFogType);
-    RegisterFunction(GetRegistry(), scriptNames + 0x617, Script_EndFogChanges);
-    RegisterFunction(GetRegistry(), scriptNames + 0x625, Script_ActivateFog);
-    RegisterFunction(GetRegistry(), scriptNames + 0x631, Script_ActivateBloom);
+    RegisterFunction(GetRegistry(), "BeginFogChanges", Script_BeginFogChanges);
+    RegisterFunction(GetRegistry(), "SetFogEnable", Script_SetFogEnable);
+    RegisterFunction(GetRegistry(), "SetFogColor", Script_SetFogColor);
+    RegisterFunction(GetRegistry(), "SetFogStart", Script_SetFogStart);
+    RegisterFunction(GetRegistry(), "SetFogEnd", Script_SetFogEnd);
+    RegisterFunction(GetRegistry(), "SetFogType", Script_SetFogType);
+    RegisterFunction(GetRegistry(), "EndFogChanges", Script_EndFogChanges);
+    RegisterFunction(GetRegistry(), "ActivateFog", Script_ActivateFog);
+    RegisterFunction(GetRegistry(), "ActivateBloom", Script_ActivateBloom);
 }
 #endif
 
@@ -1209,8 +1209,8 @@ int Script_SetShadowScale(ScriptState*);
 int Script_RestoreShadowScale(ScriptState*);
 
 void RegisterScripts() {
-    RegisterFunction(GetRegistry(), scriptNames + 0x939, Script_SetShadowScale);
-    RegisterFunction(GetRegistry(), scriptNames + 0x948, Script_RestoreShadowScale);
+    RegisterFunction(GetRegistry(), "SetShadowScale", Script_SetShadowScale);
+    RegisterFunction(GetRegistry(), "RestoreShadowScale", Script_RestoreShadowScale);
 }
 #endif
 
@@ -1223,12 +1223,12 @@ int Script_Shooter_SetTargetPoint(ScriptState*);
 int Script_Shooter_ClearTargetPoint(ScriptState*);
 
 void RegisterScripts() {
-    RegisterFunction(GetRegistry(), scriptNames + 0xB0B, Script_Shooter_DropBombs);
-    RegisterFunction(GetRegistry(), scriptNames + 0xB1D, Script_Shooter_PrepareProjectiles);
-    RegisterFunction(GetRegistry(), scriptNames + 0xB38, Script_Shooter_LaunchProjectiles);
-    RegisterFunction(GetRegistry(), scriptNames + 0xB52, Script_Shooter_RemoveProjectiles);
-    RegisterFunction(GetRegistry(), scriptNames + 0xB6C, Script_Shooter_SetTargetPoint);
-    RegisterFunction(GetRegistry(), scriptNames + 0xB83, Script_Shooter_ClearTargetPoint);
+    RegisterFunction(GetRegistry(), "Shooter_DropBombs", Script_Shooter_DropBombs);
+    RegisterFunction(GetRegistry(), "Shooter_PrepareProjectiles", Script_Shooter_PrepareProjectiles);
+    RegisterFunction(GetRegistry(), "Shooter_LaunchProjectiles", Script_Shooter_LaunchProjectiles);
+    RegisterFunction(GetRegistry(), "Shooter_RemoveProjectiles", Script_Shooter_RemoveProjectiles);
+    RegisterFunction(GetRegistry(), "Shooter_SetTargetPoint", Script_Shooter_SetTargetPoint);
+    RegisterFunction(GetRegistry(), "Shooter_ClearTargetPoint", Script_Shooter_ClearTargetPoint);
 }
 #endif
 
@@ -1242,13 +1242,13 @@ int Script_SplineFollower_StopAtPosition(ScriptState*);
 int Script_SplineFollower_ClearStopPosition(ScriptState*);
 
 void RegisterScripts() {
-    RegisterFunction(GetRegistry(), scriptNames + 0xD58, Script_SplineFollower_HasSplinePath);
-    RegisterFunction(GetRegistry(), scriptNames + 0xD3D, Script_SplineFollower_SetDisabled);
-    RegisterFunction(GetRegistry(), scriptNames + 0xCFD, Script_SplineFollower_TeleportToKnot);
-    RegisterFunction(GetRegistry(), scriptNames + 0xD1B, Script_SplineFollower_TeleportToPosition);
-    RegisterFunction(GetRegistry(), scriptNames + 0xD75, Script_SplineFollower_ClearDeadEndFlag);
-    RegisterFunction(GetRegistry(), scriptNames + 0xD95, Script_SplineFollower_StopAtPosition);
-    RegisterFunction(GetRegistry(), scriptNames + 0xDB3, Script_SplineFollower_ClearStopPosition);
+    RegisterFunction(GetRegistry(), "SplineFollower_HasSplinePath", Script_SplineFollower_HasSplinePath);
+    RegisterFunction(GetRegistry(), "SplineFollower_SetDisabled", Script_SplineFollower_SetDisabled);
+    RegisterFunction(GetRegistry(), "SplineFollower_TeleportToKnot", Script_SplineFollower_TeleportToKnot);
+    RegisterFunction(GetRegistry(), "SplineFollower_TeleportToPosition", Script_SplineFollower_TeleportToPosition);
+    RegisterFunction(GetRegistry(), "SplineFollower_ClearDeadEndFlag", Script_SplineFollower_ClearDeadEndFlag);
+    RegisterFunction(GetRegistry(), "SplineFollower_StopAtPosition", Script_SplineFollower_StopAtPosition);
+    RegisterFunction(GetRegistry(), "SplineFollower_ClearStopPosition", Script_SplineFollower_ClearStopPosition);
 }
 #endif
 
@@ -1257,8 +1257,8 @@ int Script_SplineKnotComponent_GetNextSplineKnot(ScriptState*);
 int Script_SplineKnotComponent_SetBranchProbability(ScriptState*);
 
 void RegisterScripts() {
-    RegisterFunction(GetRegistry(), scriptNames + 0xF1F, Script_SplineKnotComponent_GetNextSplineKnot);
-    RegisterFunction(GetRegistry(), scriptNames + 0xF45, Script_SplineKnotComponent_SetBranchProbability);
+    RegisterFunction(GetRegistry(), "SplineKnotComponent_GetNextSplineKnot", Script_SplineKnotComponent_GetNextSplineKnot);
+    RegisterFunction(GetRegistry(), "SplineKnotComponent_SetBranchProbability", Script_SplineKnotComponent_SetBranchProbability);
 }
 #endif
 
@@ -1268,9 +1268,9 @@ int Script_SetCurrentTeam(ScriptState*);
 int Script_GetCurrentTeam(ScriptState*);
 
 void RegisterScripts() {
-    RegisterFunction(GetRegistry(), scriptNames + 0x13A7, Script_IsOpponent);
-    RegisterFunction(GetRegistry(), scriptNames + 0x13B2, Script_SetCurrentTeam);
-    RegisterFunction(GetRegistry(), scriptNames + 0x13C1, Script_GetCurrentTeam);
+    RegisterFunction(GetRegistry(), "IsOpponent", Script_IsOpponent);
+    RegisterFunction(GetRegistry(), "SetCurrentTeam", Script_SetCurrentTeam);
+    RegisterFunction(GetRegistry(), "GetCurrentTeam", Script_GetCurrentTeam);
 }
 #endif
 
@@ -1279,8 +1279,8 @@ int Script_ForceSpawn(ScriptState*);
 int Script_ForceSpawnThenParent(ScriptState*);
 
 void RegisterScripts() {
-    RegisterFunction(GetRegistry(), scriptNames + 0x1410, Script_ForceSpawn);
-    RegisterFunction(GetRegistry(), scriptNames + 0x141B, Script_ForceSpawnThenParent);
+    RegisterFunction(GetRegistry(), "ForceSpawn", Script_ForceSpawn);
+    RegisterFunction(GetRegistry(), "ForceSpawnThenParent", Script_ForceSpawnThenParent);
 }
 #endif
 
@@ -1296,15 +1296,15 @@ int Script_GetMinAngle(ScriptState*);
 int Script_GetMaxAngle(ScriptState*);
 
 void RegisterScripts() {
-    RegisterFunction(GetRegistry(), scriptNames + 0x208B, Script_FireWeapon);
-    RegisterFunction(GetRegistry(), scriptNames + 0x2096, Script_StopFiringWeapon);
-    RegisterFunction(GetRegistry(), scriptNames + 0x20A7, Script_GetTurnAroundTime);
-    RegisterFunction(GetRegistry(), scriptNames + 0x20B9, Script_GetShotsLeft);
-    RegisterFunction(GetRegistry(), scriptNames + 0x20C6, Script_AddShotsToWeapon);
-    RegisterFunction(GetRegistry(), scriptNames + 0x20D7, Script_GetMinRange);
-    RegisterFunction(GetRegistry(), scriptNames + 0x20E3, Script_GetMaxRange);
-    RegisterFunction(GetRegistry(), scriptNames + 0x20EF, Script_GetMinAngle);
-    RegisterFunction(GetRegistry(), scriptNames + 0x20FB, Script_GetMaxAngle);
+    RegisterFunction(GetRegistry(), "FireWeapon", Script_FireWeapon);
+    RegisterFunction(GetRegistry(), "StopFiringWeapon", Script_StopFiringWeapon);
+    RegisterFunction(GetRegistry(), "GetTurnAroundTime", Script_GetTurnAroundTime);
+    RegisterFunction(GetRegistry(), "GetShotsLeft", Script_GetShotsLeft);
+    RegisterFunction(GetRegistry(), "AddShotsToWeapon", Script_AddShotsToWeapon);
+    RegisterFunction(GetRegistry(), "GetMinRange", Script_GetMinRange);
+    RegisterFunction(GetRegistry(), "GetMaxRange", Script_GetMaxRange);
+    RegisterFunction(GetRegistry(), "GetMinAngle", Script_GetMinAngle);
+    RegisterFunction(GetRegistry(), "GetMaxAngle", Script_GetMaxAngle);
 }
 #endif
 }

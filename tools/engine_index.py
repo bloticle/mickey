@@ -77,9 +77,10 @@ CREATE VIEW missing AS
 
 def ownership():
     spans = defaultdict(list)
-    for name, intervals in ranges():
-        for start, end in intervals:
-            spans['REL', '.text'].append((start, end, owner_path(name).as_posix()))
+    for area in ('.text', '.rodata'):
+        for name, intervals in ranges(area):
+            for start, end in intervals:
+                spans['REL', area].append((start, end, owner_path(name).as_posix()))
     for line in Path('config/splits.txt').read_text().splitlines():
         if line.endswith(':'):
             name = line[:-1]

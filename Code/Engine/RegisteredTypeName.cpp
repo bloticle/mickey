@@ -5,7 +5,6 @@
 // specialization. See config/type_names.json for the actual names.
 extern "C" {
 extern Name registeredName;
-extern const char names[];
 
 void CopyTypeName(Name* out) {
     RetainName(&registeredName);
@@ -26,6 +25,6 @@ inline void AssignRegisteredName(const char* text) {
     }
 }
 
-void InitializeName() { AssignRegisteredName(names + NAME_OFFSET); }
+void InitializeName() { AssignRegisteredName(REGISTERED_TYPE_NAME); }
 void ClearName() { AssignRegisteredName(0); }
 }

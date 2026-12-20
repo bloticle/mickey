@@ -126,7 +126,6 @@ struct PlayerUpdate { UpdateField fields[4]; };
 
 extern "C" {
 extern unsigned char enabledDamageTypes[];
-extern const char healthStrings[];
 int CheckHealth(Health*, int);
 Controller* GetController(EntityView*);
 int GetMotionState(Controller*);
@@ -181,13 +180,13 @@ void NotifyPlayerHealth(HealthOwner* self, int value) {
 
     PlayerUpdate message;
     InitUpdate(&message);
-    Name operation = {Intern(healthStrings + 0x6673)}; // UPDATE
+    Name operation = {Intern("UPDATE")};
     SetOperation(&message, operation);
     ReleaseName(&operation);
-    Name recipient = {Intern(healthStrings + 0x667A)}; // Player01
+    Name recipient = {Intern("Player01")};
     SetPlayer(&message, recipient);
     ReleaseName(&recipient);
-    Name attribute = {Intern(healthStrings + 0x66D1)}; // Health
+    Name attribute = {Intern("Health")};
     SetAttribute(&message, attribute);
     ReleaseName(&attribute);
     SetValue(&message, value);

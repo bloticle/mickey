@@ -17,6 +17,8 @@ def module(split):
     engine=json.loads(Path('config/engine_bindings.json').read_text())
 
     gameplay=gameplay_bindings(engine)
+    from tools.string_pools import prepare, registered_type_source, ROOT
+    pooled = prepare()
 
     def imports(*names):
         return [f'-D{name}={engine[name]}' for name in names]
@@ -52,7 +54,9 @@ def module(split):
                 source='src/unidentified/RegisteredFactories.cpp'
                 aliases=['-D'+Path(u['name']).stem,'-sdata','0','-sdata2','0']
             key=Path(u['name']).stem
-            if key.startswith('Members_'):
+            if key=='GameStrings':
+                aliases=['-sdata','0','-sdata2','0','-DgameStrings=lbl_1_rodata_1A814','-DsceneConstants=lbl_1_rodata_1A7D0']
+            elif key.startswith('Members_'):
                 source='src/unidentified/destructors/MemberCleanup.cpp'
                 aliases.append('-D'+key)
             elif key in hash_tables:
@@ -143,11 +147,10 @@ def module(split):
             elif Path(source).stem.startswith('TypeName_'):
                 key=Path(source).stem.removeprefix('TypeName_')
                 a,base,offset,storage=type_names[key]
-                source='Code/Engine/RegisteredTypeName.cpp'
+                source=registered_type_source(key,base,offset)
                 aliases=['-sdata','0','-sdata2','0',f'-DCopyTypeName=fn_1_{a:X}',
                          f'-DCopyInstanceName=fn_1_{a+68:X}',f'-DInitializeName=fn_1_{a+136:X}',
                          f'-DClearName=fn_1_{a+220:X}',f'-DregisteredName=lbl_1_bss_{storage:X}',
-                         f'-Dnames=lbl_1_rodata_{base:X}',f'-DNAME_OFFSET={offset}',
                          *imports('Intern','RetainName','ReleaseName')]
             elif Path(source).stem in lists:
                 method, table, count = lists[Path(source).stem]
@@ -201,7 +204,10 @@ def module(split):
                 aliases+=['-use_lmw_stmw','on']
             if key=='EntityCollision':
                 aliases+=['-i','Code/Engine/Entities']
-            jobs.append((source,out,'-i','Code/Engine',*aliases))
+            if source in pooled:
+                aliases+=['-i',str(Path(source).parent)]
+                source=pooled[source]
+            jobs.append((source,out,'-i',str(ROOT/'Code/Engine'),'-i','Code/Engine',*aliases))
             objects.append(out)
         elif u['name']=='auto_00_00000000_text':
             run(mw/'mwcceppc.exe','-proc','gekko','-O4,p','-func_align','4','-fp','hard','-sdata','0','-sdata2','0','-c','src/global_destructor_chain.c','-o','build/global_destructor_chain.o')

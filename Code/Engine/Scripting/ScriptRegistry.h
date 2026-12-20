@@ -3,7 +3,6 @@
 struct ScriptState;
 typedef int (*ScriptFunction)(ScriptState*);
 extern "C" {
-extern const char scriptNames[];
 struct Registry { ScriptState* state; };
 extern Registry* scripts;
 Registry* AllocateRegistry(unsigned);

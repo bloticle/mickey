@@ -3,7 +3,6 @@
 
 extern "C" {
 extern const double numericZero;
-extern const char scriptStrings[];
 struct EntityDirectory;
 extern EntityDirectory* directory;
 void LookupSymbol(ScriptArgs*, const char*);
@@ -81,9 +80,9 @@ bool ReadBool(ScriptArgs* args) {
         value = numericZero != lua_tonumber(args->state, -1);
     } else if (lua_isstring(args->state, -1)) {
         const char* text = lua_tolstring(args->state, -1, 0);
-        if (!CompareNames(text, scriptStrings + 0x8D4))
+        if (!CompareNames(text, "true"))
             value = true;
-        else if (!CompareNames(text, scriptStrings + 0x21F))
+        else if (!CompareNames(text, "false"))
             value = false;
         else
             value = lua_toboolean(args->state, -1) != 0;

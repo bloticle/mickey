@@ -40,7 +40,6 @@ LuaValue* index2adr(ScriptState*, int);
 LuaValue* luaV_tonumber(const LuaValue*, LuaValue*);
 extern const LuaValue absent;
 extern const char* typeNames[];
-extern const char typeStrings[];
 extern const double zeroNumber;
 
 #ifdef RANGE_LuaStack
@@ -84,7 +83,7 @@ __declspec(noinline) int lua_type(ScriptState* state, int index) {
 }
 
 const char* lua_typename(ScriptState*, int type) {
-    return type == NoValue ? typeStrings + 0x17 : typeNames[type];
+    return type == NoValue ? "no value" : typeNames[type];
 }
 
 int lua_iscfunction(ScriptState* state, int index) {

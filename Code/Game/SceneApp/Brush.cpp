@@ -301,7 +301,6 @@ extern "C" {
 extern const Constants constants;
 extern Manager* manager;
 extern void* settings;
-extern const char strings[];
 void ClearControl(void*, unsigned);
 void* GetEffect(unsigned*);
 void StopEffect(void*,int,int);
@@ -332,7 +331,7 @@ void Brush_Stop(BrushStopView* brush) {
             SetAnimationFlag(anim,0x3A,false);
         }
         // The retail pool stores "CharacterMaintainVelocity" and "false".
-        Setting* maintain = GetSetting(settings, strings + 0x8521, strings + 0x53, values.minimum, values.maximum);
+        Setting* maintain = GetSetting(settings, "CharacterMaintainVelocity", "false", values.minimum, values.maximum);
         SetMotionFlag(brush->motion, maintain->value != 0);
         brush->motion->flag211 = true;
         ClearMotionParameter(brush->motion,1);
@@ -551,7 +550,6 @@ struct Vector4 { float x,y,z,w; };
 
 extern "C" {
 extern unsigned char componentIndex;
-extern const char namePool[];
 void ReleaseProjectile(Component*);
 void* GetPlayerController(EntityView*);
 Brush* FindBrush(void*, Name*);
@@ -580,7 +578,7 @@ void ReleaseStreamEntity(Entity* entity) {
         EntityView* effect;
         Brush* brush = 0;
         if (controller) {
-            Name name = {Intern(namePool + 0x78e0)};
+            Name name = {Intern("Brush")};
             brush = FindBrush(controller, &name);
             ReleaseName(&name);
         }
@@ -772,7 +770,6 @@ struct Brush {
 extern "C" {
 extern Manager* streamHandleManager;
 extern const float constants[];
-extern const char namePool[];
 void UpdateStreamState(void*, unsigned, int);
 int Brush_GetBrushStreamIndex(Brush*);
 Interface* ResolveStreamHandle(Manager*, Handle*);
@@ -811,7 +808,7 @@ void Brush_UpdateStream(Brush* brush, float dt) {
         ReleaseName(&partName);
         void* source = AsBrushPart(part);
         if (source) {
-            Name name = { Intern(index == 0 ? namePool + 0x761d : namePool + 0x7629) };
+            Name name = { Intern(index == 0 ? "PaintStream" : "ThinnerStream") };
             current = LookupNamedEntity(source, &name);
             ReleaseName(&name);
             Handle found;

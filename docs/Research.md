@@ -82,3 +82,15 @@ The beginning iterator at .text+0x140888 returns the end iterator immediately fo
 Two independent REL comparisons changed when the source-level pointer qualifications changed. At .text+0x1EA0FC a pointer to a const property template lets CodeWarrior load the element count among the register saves. At .text+0x2F4DA0 and .text+0x2F4E4C a pointer to a mutable name places its load after the descriptor loads. Neither reader modifies its name argument. These signatures reproduce the Wii instruction order and relocation sites. The original declarations remain unconfirmed.
 
 The scene graph serialization fallback at REL .text+0x3516F8 ends in a tail branch to .text+0x144910. CodeWarrior emits a final return instruction after that branch. The split tool gave the return its own label at .text+0x351728. No direct branch or indexed relocation targets this word. The source range extends through the return, ending at .text+0x35172C exclusive.
+
+## Shared Wii strings
+
+Call sites use ordinary C++ literals. [HealthComponent](../Code/Engine/Components/HealthComponent.cpp), for example, interns `"UPDATE"`, `"Player01"` and `"Health"`. Retail loads a shared base address and adds a different displacement for each. Letting each compilation unit emit its own literals changes both the instructions and the REL relocations.
+
+[GameStrings.cpp](../Code/Game/SceneApp/GameStrings.cpp) defines the 27,444-byte read-only pool from REL .rodata+0x1A814 through 0x21348 exclusive. It has 1,344 null-terminated entries including the empty string. The final terminator of the C++ array supplies one additional zero. The syntax here is one ASCII literal per line ending in `\0`. The string order determines the offsets.
+
+The linked section begins at 0x1A7D0 so the linker can align it to eight bytes without inserting padding before the pool. The preceding 68 bytes are included as typed constants. Their grouping and field meanings are provisional. The combined section accounts for 27,512 bytes.
+
+[The pooling step](../tools/string_pools.py) reads these literals and the [linker mapping](../config/string_pools.json) for other pools. It writes compilation copies under `build/pooled` before CodeWarrior runs. Includes, comments and language linkage declarations are left alone. Each script registration group selects its own pool. This step reads no original game files. For the shared [type initializer](../Code/Engine/RegisteredTypeName.cpp), the build defines `REGISTERED_TYPE_NAME` in one wrapper per [type name](../config/type_names.json). The keys are the 77 literal names.
+
+Run `python -m tools.string_pools` to check the mapped strings against the local retail REL. The build also checks the full binary. Use `python -m tools.rel_batch Code/Game/SceneApp/GameStrings.cpp` after building to compare the compiled read-only section separately. Other pools still use original data and earn no recovery credit from the literal substitutions.

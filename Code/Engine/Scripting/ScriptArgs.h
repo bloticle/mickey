@@ -46,7 +46,7 @@ inline Message& AddNumber(Message& message, const int& value) {
 inline void CheckCount(ScriptArgs& args, int count, const char* name, const int& expected) {
     if (Count(&args) != count) {
         Message message;
-        InitMessage(&message, message.text, sizeof(message.text), scriptNames + 0x1F9);
+        InitMessage(&message, message.text, sizeof(message.text), "Wrong number of arguments passed to %s - got %d, expected %d");
         Message& named = AddName(message, name);
         Message& actual = AddNumber(named, Count(&args));
         Message& complete = AddNumber(actual, expected);

@@ -73,7 +73,6 @@ int CheckSpin(Spin*, Context*);
 int BaseCheck(Spin*);
 int BaseCanRun(Spin*, Context*, void*);
 void ToggleSpin(Spin*, int);
-extern const char behaviorStrings[];
 int FindRequirement(Requirements*, const Name&);
 void AddRequirement(Requirements*, const Name&);
 
@@ -100,7 +99,7 @@ int HandleCompletion(Spin* self, Context* context) {
 }
 
 void GatherRequirements(Spin*, Requirements* list) {
-    Name reach = {Intern(behaviorStrings + 0x4B6D)}; // ReachMostValuedTarget
+    Name reach = {Intern("ReachMostValuedTarget")};
     if (FindRequirement(list, reach) == -1)
         AddRequirement(list, reach);
     ReleaseName(&reach);

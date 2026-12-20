@@ -31,7 +31,7 @@ void SetReticleOnly(Screen* self, bool active) {
 extern int HideHudArgs;
 int HideHud(ScriptState* state) {
     ScriptArgs args = {state};
-    CheckCount(args, 0, scriptNames + 0x550, HideHudArgs);
+    CheckCount(args, 0, "HideHud", HideHudArgs);
     SetHudFlag(hud, false);
     SetVisibility(hud, false, true);
     ReleaseArgs(&args, -1);
@@ -41,7 +41,7 @@ int HideHud(ScriptState* state) {
 extern int ShowHudArgs;
 int ShowHud(ScriptState* state) {
     ScriptArgs args = {state};
-    CheckCount(args, 0, scriptNames + 0x558, ShowHudArgs);
+    CheckCount(args, 0, "ShowHud", ShowHudArgs);
     SetHudFlag(hud, true);
     SetVisibility(hud, true, true);
     ReleaseArgs(&args, -1);
@@ -51,7 +51,7 @@ int ShowHud(ScriptState* state) {
 extern int StartFadeOutArgs;
 int StartFadeOut(ScriptState* state) {
     ScriptArgs args = {state};
-    CheckCount(args, 1, scriptNames + 0x560, StartFadeOutArgs);
+    CheckCount(args, 1, "StartFadeOut", StartFadeOutArgs);
     float duration;
     PopFloat(&args, duration);
     FadeOut(screen, duration, false);
@@ -88,7 +88,7 @@ int StartFadeInNoHUD(ScriptState* state) {
 extern int ShowReticleOnlyArgs;
 int ShowReticleOnly(ScriptState* state) {
     ScriptArgs args = {state};
-    CheckCount(args, 0, scriptNames + 0x56D, ShowReticleOnlyArgs);
+    CheckCount(args, 0, "ShowReticleOnly", ShowReticleOnlyArgs);
     SetReticleFlag(hud, true);
     SetReticleVisible(hud, true);
     SetReticleOnly(screen, true);
@@ -99,7 +99,7 @@ int ShowReticleOnly(ScriptState* state) {
 extern int HideReticleOnlyArgs;
 int HideReticleOnly(ScriptState* state) {
     ScriptArgs args = {state};
-    CheckCount(args, 0, scriptNames + 0x57D, HideReticleOnlyArgs);
+    CheckCount(args, 0, "HideReticleOnly", HideReticleOnlyArgs);
     SetReticleFlag(hud, false);
     SetReticleVisible(hud, false);
     SetReticleOnly(screen, false);
@@ -133,9 +133,9 @@ int MoveScriptedReticleLocation(ScriptState* state) {
     data.type = 7;
     data.x = x;
     data.y = y;
-    SetVariable(ui, scriptNames + 0x58D, data, 3);
+    SetVariable(ui, "_global.P1_CURSOR_DATA", data, 3);
     // Cursor.UpdateScriptedReticleDestination
-    CallMovie(ui, scriptNames + 0x5A4, scriptNames + 0x5AB, scriptNames + 0x52A);
+    CallMovie(ui, "Cursor", "UpdateScriptedReticleDestination", "");
     ReleaseArgs(&args, -1);
     return 0;
 }
@@ -158,9 +158,9 @@ int SetScriptedReticleLocation(ScriptState* state) {
     data.type = 7;
     data.x = x;
     data.y = y;
-    SetVariable(ui, scriptNames + 0x58D, data, 3);
+    SetVariable(ui, "_global.P1_CURSOR_DATA", data, 3);
     // Cursor.UpdateScriptedReticleLocation
-    CallMovie(ui, scriptNames + 0x5A4, scriptNames + 0x5CC, scriptNames + 0x52A);
+    CallMovie(ui, "Cursor", "UpdateScriptedReticleLocation", "");
     ReleaseArgs(&args, -1);
     return 0;
 }
@@ -173,7 +173,7 @@ int SetReticleScriptDriven(ScriptState* state) {
         driven = false;
         PopBool(&args, driven);
     }
-    CallBool(ui, scriptNames + 0x5EA, scriptNames + 0x52A, driven);
+    CallBool(ui, "SetReticleScriptDriven", "", driven);
     ReleaseArgs(&args, -1);
     return 0;
 }
@@ -199,31 +199,31 @@ int SetScriptedReticleType(ScriptState* state) {
     const char* label = mode.text;
     // The two mode strings are Hose and Shotgun.
     int style = 0;
-    if (Matches(label, scriptNames + 0x601))
+    if (Matches(label, "Hose"))
         style = 3;
-    else if (Matches(label, scriptNames + 0x606))
+    else if (Matches(label, "Shotgun"))
         style = 2;
 
     // Each group has neutral, Hostile and Friendly cursor IDs.
     int cursor;
     if (style == 3) {
         label = target.text;
-        if (Matches(label, scriptNames + 0x60E))
+        if (Matches(label, "Hostile"))
             cursor = 5;
-        else if (Matches(label, scriptNames + 0x616))
+        else if (Matches(label, "Friendly"))
             cursor = 6;
         else
             cursor = 4;
     } else {
         label = target.text;
-        if (Matches(label, scriptNames + 0x60E))
+        if (Matches(label, "Hostile"))
             cursor = 2;
-        else if (Matches(label, scriptNames + 0x616))
+        else if (Matches(label, "Friendly"))
             cursor = 3;
         else
             cursor = 1;
     }
-    CallInt(ui, scriptNames + 0x61F, scriptNames + 0x52A, cursor);
+    CallInt(ui, "SetScriptedReticleType", "", cursor);
     ReleaseName(&target);
     ReleaseName(&mode);
     ReleaseArgs(&args, -1);
@@ -235,7 +235,7 @@ int SetScriptedReticleType(ScriptState* state) {
 extern int ToggleDebugTextArgs;
 int ToggleDebugText(ScriptState* state) {
     ScriptArgs args = {state};
-    CheckCount(args, 0, scriptNames + 0x636, ToggleDebugTextArgs);
+    CheckCount(args, 0, "ToggleDebugText", ToggleDebugTextArgs);
     ToggleDebug(screen);
     ReleaseArgs(&args, -1);
     return 0;
@@ -244,7 +244,7 @@ int ToggleDebugText(ScriptState* state) {
 extern int ToggleHudVisibilityArgs;
 int ToggleHudVisibility(ScriptState* state) {
     ScriptArgs args = {state};
-    CheckCount(args, 0, scriptNames + 0x646, ToggleHudVisibilityArgs);
+    CheckCount(args, 0, "ToggleHudVisibility", ToggleHudVisibilityArgs);
     bool visible = IsVisible(hud);
     SetVisibility(hud, !visible, true);
     ReleaseArgs(&args, -1);

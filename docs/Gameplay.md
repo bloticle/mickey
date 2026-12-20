@@ -28,6 +28,8 @@ The [shared component lookup](../Code/Engine/Components/ComponentLookup.h) start
 
 The [dispatch table evidence](ComponentLookup.md) connects name getters to type IDs and lookup routines. For example, Health uses the name at .rodata+0x20EC4 and reads its type ID at .bss+0x282E0. Camera targets, brush projectiles and crawler effects all use the shared lookup.
 
+The [script registry](../Code/Engine/Scripting/ScriptRegistry.cpp) lists script names beside their callbacks. Follow a name such as `"ShowHud"` into [Hud.cpp](../Code/Game/SceneApp/Hud.cpp) to see its argument checks and UI calls. The [pooling step](Research.md#shared-wii-strings) preserves the original string addresses.
+
 ## Property defaults
 
 The [float property index](FloatProperties.md) traces 107 factory registrations. For example, the default for `DynamicRewardLifetime` is 20 and the default for `DynamicRewardPendingTime` is 1.3. The property name, descriptor table, constructor and default all come from the same retail module. These numbers describe initial state before any overrides.

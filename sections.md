@@ -2,12 +2,12 @@
 
 Counts cover linked source ranges in the mixed build. Eight bytes of DOL zero-initialized arena state are excluded from file totals. The REL exception index remains unrecovered. Offsets and addresses are hexadecimal. BSS occupies no file bytes.
 
-**668,848 of 14,124,120 file bytes** are attributed to linked source (4.7355%). Both binaries still depend on retail objects.
+**696,360 of 14,124,120 file bytes** are attributed to linked source (4.9303%). Both binaries still depend on retail objects.
 
 | Target | Recovered | Remaining |
 |---|---:|---:|
 | sys/main.dol | 2,908 | 7,315,588 |
-| files/MickeyF213923.213924.rel | 665,940 | 6,139,684 |
+| files/MickeyF213923.213924.rel | 693,452 | 6,112,172 |
 
 Named source files account for 428,788 REL code bytes. Repeated destructor implementations account for another 168,632 bytes. [Registered factories](src/unidentified/RegisteredFactories.cpp) account for 66,880 bytes. Their class identities remain provisional.
 
@@ -56,13 +56,19 @@ Named source files account for 428,788 REL code bytes. Repeated destructor imple
 | [PropertyDescriptor.cpp](Code/Engine/Components/PropertyDescriptor.cpp) | 132 |
 | [CameraOverrideComponent.cpp](Code/Engine/Components/CameraOverrideComponent.cpp) | 72 |
 
+## Named REL read-only data
+
+| Source | Data bytes |
+|---|---:|
+| [GameStrings.cpp](Code/Game/SceneApp/GameStrings.cpp) | 27,512 |
+
 ## files/MickeyF213923.213924.rel
 
 | Region | File offset | Address | Bytes | Recovered |
 |---|---:|---:|---:|---:|
 | header + table | 00000000 |  | 324 | 0 |
 | section 1 (code) | 00000144 |  | 4899484 | 665928 |
-| section 2 | 004AC3E0 |  | 170712 | 0 |
+| section 2 | 004AC3E0 |  | 170712 | 27512 |
 | section 3 | 004D5EB8 |  | 276 | 4 |
 | section 4 | 004D5FCC |  | 12 | 8 |
 | section 7 | 004D5FD8 |  | 309600 | 0 |

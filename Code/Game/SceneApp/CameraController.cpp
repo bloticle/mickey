@@ -398,7 +398,7 @@ inline float Radians(const ViewConstants& angles, float degrees) {
 extern int ToggleLetterboxArgs;
 int ToggleLetterbox(ScriptState* state) {
     ScriptArgs args = {state};
-    CheckCount(args, 0, scriptNames + 0x826, ToggleLetterboxArgs);
+    CheckCount(args, 0, "MickeyCameraController_ToggleLetterbox", ToggleLetterboxArgs);
     Camera_ToggleLetterbox(camera);
     ReleaseArgs(&args, -1);
     return 0;
@@ -407,7 +407,7 @@ int ToggleLetterbox(ScriptState* state) {
 extern int GetLetterboxArgs;
 int GetLetterbox(ScriptState* state) {
     ScriptArgs args = {state};
-    CheckCount(args, 0, scriptNames + 0x84D, GetLetterboxArgs);
+    CheckCount(args, 0, "MickeyCameraController_GetLetterbox", GetLetterboxArgs);
     PushBool(&args, Camera_GetLetterbox(camera));
     ReleaseArgs(&args, -1);
     return 1;
@@ -416,7 +416,7 @@ int GetLetterbox(ScriptState* state) {
 extern int SetLetterboxArgs;
 int SetLetterbox(ScriptState* state) {
     ScriptArgs args = {state};
-    CheckCount(args, 1, scriptNames + 0x871, SetLetterboxArgs);
+    CheckCount(args, 1, "MickeyCameraController_SetLetterbox", SetLetterboxArgs);
     bool enabled;
     PopBool(&args, enabled);
     Camera_SetLetterbox(camera, enabled);
@@ -427,7 +427,7 @@ int SetLetterbox(ScriptState* state) {
 extern int ZoomToLevelArgs;
 int ZoomToLevel(ScriptState* state) {
     ScriptArgs args = {state};
-    CheckCount(args, 1, scriptNames + 0x895, ZoomToLevelArgs);
+    CheckCount(args, 1, "MickeyCameraController_ZoomTo", ZoomToLevelArgs);
     int level;
     PopInt(&args, level);
     Zoom(camera->defaultPass, level, zoomDuration);
@@ -439,7 +439,7 @@ extern int SetCameraHintArgs;
 int SetCameraHint(ScriptState* state) {
     const ViewConstants& constants = angles;
     ScriptArgs args = {state};
-    CheckCount(args, 4, scriptNames + 0x8B3, SetCameraHintArgs);
+    CheckCount(args, 4, "MickeyCameraController_SetHint", SetCameraHintArgs);
     Handle owner;
     float distance;
     float yaw;
@@ -456,7 +456,7 @@ int SetCameraHint(ScriptState* state) {
 extern int SetCameraHintDistArgs;
 int SetCameraHintDist(ScriptState* state) {
     ScriptArgs args = {state};
-    CheckCount(args, 2, scriptNames + 0x8D2, SetCameraHintDistArgs);
+    CheckCount(args, 2, "MickeyCameraController_SetHintDist", SetCameraHintDistArgs);
     Handle owner;
     float distance;
     PopFloat(&args, distance);
@@ -470,7 +470,7 @@ extern int SetCameraHintYawArgs;
 int SetCameraHintYaw(ScriptState* state) {
     const ViewConstants& constants = angles;
     ScriptArgs args = {state};
-    CheckCount(args, 2, scriptNames + 0x8F5, SetCameraHintYawArgs);
+    CheckCount(args, 2, "MickeyCameraController_SetHintYaw", SetCameraHintYawArgs);
     Handle owner;
     float yaw;
     PopFloat(&args, yaw);
@@ -484,7 +484,7 @@ extern int SetCameraHintPitchArgs;
 int SetCameraHintPitch(ScriptState* state) {
     const ViewConstants& constants = angles;
     ScriptArgs args = {state};
-    CheckCount(args, 2, scriptNames + 0x917, SetCameraHintPitchArgs);
+    CheckCount(args, 2, "MickeyCameraController_SetHintPitch", SetCameraHintPitchArgs);
     Handle owner;
     float pitch;
     PopFloat(&args, pitch);
@@ -498,7 +498,7 @@ extern int SetCameraHintOffsetArgs;
 int SetCameraHintOffset(ScriptState* state) {
     const ViewConstants& constants = angles;
     ScriptArgs args = {state};
-    CheckCount(args, 2, scriptNames + 0x93B, SetCameraHintOffsetArgs);
+    CheckCount(args, 2, "MickeyCameraController_SetHintOffset", SetCameraHintOffsetArgs);
     Handle owner;
     float offset;
     PopFloat(&args, offset);
@@ -512,7 +512,7 @@ extern int SetCameraHintSideArgs;
 int SetCameraHintSide(ScriptState* state) {
     const ViewConstants& constants = angles;
     ScriptArgs args = {state};
-    CheckCount(args, 2, scriptNames + 0x960, SetCameraHintSideArgs);
+    CheckCount(args, 2, "MickeyCameraController_SetHintSide", SetCameraHintSideArgs);
     Handle owner;
     float side;
     PopFloat(&args, side);
@@ -525,7 +525,7 @@ int SetCameraHintSide(ScriptState* state) {
 extern int ClearCameraHintAllArgs;
 int ClearCameraHintAll(ScriptState* state) {
     ScriptArgs args = {state};
-    CheckCount(args, 1, scriptNames + 0x983, ClearCameraHintAllArgs);
+    CheckCount(args, 1, "MickeyCameraController_ClearHintAll", ClearCameraHintAllArgs);
     Handle owner;
     PopHandle(&args, owner);
     camera->defaultPass->SetHint(clearValue, clearValue, clearValue, clearValue, clearValue);
@@ -536,7 +536,7 @@ int ClearCameraHintAll(ScriptState* state) {
 extern int ClearCameraHintDistArgs;
 int ClearCameraHintDist(ScriptState* state) {
     ScriptArgs args = {state};
-    CheckCount(args, 1, scriptNames + 0x9A7, ClearCameraHintDistArgs);
+    CheckCount(args, 1, "MickeyCameraController_ClearHintDist", ClearCameraHintDistArgs);
     Handle owner;
     PopHandle(&args, owner);
     camera->defaultPass->SetHint(clearValue, keep, keep, keep, keep);
@@ -547,7 +547,7 @@ int ClearCameraHintDist(ScriptState* state) {
 extern int ClearCameraHintYawArgs;
 int ClearCameraHintYaw(ScriptState* state) {
     ScriptArgs args = {state};
-    CheckCount(args, 1, scriptNames + 0x9CC, ClearCameraHintYawArgs);
+    CheckCount(args, 1, "MickeyCameraController_ClearHintYaw", ClearCameraHintYawArgs);
     Handle owner;
     PopHandle(&args, owner);
     camera->defaultPass->SetHint(keep, clearValue, keep, keep, keep);
@@ -558,7 +558,7 @@ int ClearCameraHintYaw(ScriptState* state) {
 extern int ClearCameraHintPitchArgs;
 int ClearCameraHintPitch(ScriptState* state) {
     ScriptArgs args = {state};
-    CheckCount(args, 1, scriptNames + 0x9F0, ClearCameraHintPitchArgs);
+    CheckCount(args, 1, "MickeyCameraController_ClearHintPitch", ClearCameraHintPitchArgs);
     Handle owner;
     PopHandle(&args, owner);
     camera->defaultPass->SetHint(keep, keep, clearValue, keep, keep);
@@ -569,7 +569,7 @@ int ClearCameraHintPitch(ScriptState* state) {
 extern int ClearCameraHintOffsetArgs;
 int ClearCameraHintOffset(ScriptState* state) {
     ScriptArgs args = {state};
-    CheckCount(args, 1, scriptNames + 0xA16, ClearCameraHintOffsetArgs);
+    CheckCount(args, 1, "MickeyCameraController_ClearHintOffset", ClearCameraHintOffsetArgs);
     Handle owner;
     PopHandle(&args, owner);
     camera->defaultPass->SetHint(keep, keep, keep, clearValue, keep);
@@ -580,7 +580,7 @@ int ClearCameraHintOffset(ScriptState* state) {
 extern int ClearCameraHintSideArgs;
 int ClearCameraHintSide(ScriptState* state) {
     ScriptArgs args = {state};
-    CheckCount(args, 1, scriptNames + 0xA3D, ClearCameraHintSideArgs);
+    CheckCount(args, 1, "MickeyCameraController_ClearHintSide", ClearCameraHintSideArgs);
     Handle owner;
     PopHandle(&args, owner);
     camera->defaultPass->SetHint(keep, keep, keep, keep, clearValue);
@@ -591,7 +591,7 @@ int ClearCameraHintSide(ScriptState* state) {
 extern int ToggleCameraOcclusionArgs;
 int ToggleCameraOcclusion(ScriptState* state) {
     ScriptArgs args = {state};
-    CheckCount(args, 2, scriptNames + 0xA62, ToggleCameraOcclusionArgs);
+    CheckCount(args, 2, "MickeyCameraController_SetOcclusionActive", ToggleCameraOcclusionArgs);
     Handle owner;
     bool enabled;
     PopBool(&args, enabled);
@@ -607,7 +607,7 @@ int ToggleCameraOcclusion(ScriptState* state) {
 extern int SetSecondaryCameraTargetArgs;
 int SetSecondaryCameraTarget(ScriptState* state) {
     ScriptArgs args = {state};
-    CheckCount(args, 1, scriptNames + 0xA8C, SetSecondaryCameraTargetArgs);
+    CheckCount(args, 1, "MickeyCameraController_SetSecondaryCameraTarget", SetSecondaryCameraTargetArgs);
     Handle target;
     PopHandle(&args, target);
     CameraPass* pass = camera->defaultPass;
@@ -624,7 +624,7 @@ int SetSecondaryCameraTarget(ScriptState* state) {
 extern int SetSecondaryCameraTargetReverseArgs;
 int SetSecondaryCameraTargetReverse(ScriptState* state) {
     ScriptArgs args = {state};
-    CheckCount(args, 1, scriptNames + 0xABC, SetSecondaryCameraTargetReverseArgs);
+    CheckCount(args, 1, "MickeyCameraController_SetSecondaryCameraTargetReverse", SetSecondaryCameraTargetReverseArgs);
     Handle target;
     PopHandle(&args, target);
     CameraPass* pass = camera->defaultPass;
@@ -641,7 +641,7 @@ int SetSecondaryCameraTargetReverse(ScriptState* state) {
 extern int StartCameraPivotSnapArgs;
 int StartCameraPivotSnap(ScriptState* state) {
     ScriptArgs args = {state};
-    CheckCount(args, 5, scriptNames + 0xAF3, StartCameraPivotSnapArgs);
+    CheckCount(args, 5, "MickeyCameraController_StartPivotSnap", StartCameraPivotSnapArgs);
     Handle target;
     float amount;
     float limit;
@@ -669,7 +669,7 @@ int StartCameraPivotSnap(ScriptState* state) {
 extern int ReleaseSecondaryCameraTargetArgs;
 int ReleaseSecondaryCameraTarget(ScriptState* state) {
     ScriptArgs args = {state};
-    CheckCount(args, 1, scriptNames + 0xB19, ReleaseSecondaryCameraTargetArgs);
+    CheckCount(args, 1, "MickeyCameraController_ReleaseSecondaryCameraTarget", ReleaseSecondaryCameraTargetArgs);
     Handle owner;
     PopHandle(&args, owner);
     CameraPass* pass = camera->defaultPass;
@@ -681,7 +681,7 @@ int ReleaseSecondaryCameraTarget(ScriptState* state) {
 extern int StartCameraSplinePassArgs;
 int StartCameraSplinePass(ScriptState* state) {
     ScriptArgs args = {state};
-    CheckCount(args, 7, scriptNames + 0xB4D, StartCameraSplinePassArgs);
+    CheckCount(args, 7, "MickeyCameraController_SetSpline", StartCameraSplinePassArgs);
     Handle spline;
     float start;
     float end;
@@ -707,7 +707,7 @@ int StartCameraSplinePass(ScriptState* state) {
 extern int ShakeCameraArgs;
 int ShakeCamera(ScriptState* state) {
     ScriptArgs args = {state};
-    CheckCount(args, 6, scriptNames + 0xB6E, ShakeCameraArgs);
+    CheckCount(args, 6, "MickeyCameraController_Shake", ShakeCameraArgs);
     float duration;
     float rate;
     float peakTime;
@@ -738,7 +738,7 @@ int Grab(Handle owner, Handle target, int mode, float duration, bool nif) {
 extern int GrabCameraArgs;
 int GrabCamera(ScriptState* state) {
     ScriptArgs args = {state};
-    CheckCount(args, 4, scriptNames + 0xB8B, GrabCameraArgs);
+    CheckCount(args, 4, "MickeyCameraController_Cut", GrabCameraArgs);
     Handle owner;
     Handle target;
     int mode;
@@ -755,7 +755,7 @@ int GrabCamera(ScriptState* state) {
 extern int GrabCameraNifArgs;
 int GrabCameraNif(ScriptState* state) {
     ScriptArgs args = {state};
-    CheckCount(args, 4, scriptNames + 0xBA6, GrabCameraNifArgs);
+    CheckCount(args, 4, "MickeyCameraController_CutNif", GrabCameraNifArgs);
     Handle owner;
     Handle target;
     int mode;
@@ -772,7 +772,7 @@ int GrabCameraNif(ScriptState* state) {
 extern int ReleaseCameraArgs;
 int ReleaseCamera(ScriptState* state) {
     ScriptArgs args = {state};
-    CheckCount(args, 2, scriptNames + 0xBC4, ReleaseCameraArgs);
+    CheckCount(args, 2, "MickeyCameraController_EndCut", ReleaseCameraArgs);
     int mode;
     float duration;
     PopFloat(&args, duration);
@@ -785,7 +785,7 @@ int ReleaseCamera(ScriptState* state) {
 extern int RestrictCutSceneInputArgs;
 int RestrictCutSceneInput(ScriptState* state) {
     ScriptArgs args = {state};
-    CheckCount(args, 0, scriptNames + 0xBE2, RestrictCutSceneInputArgs);
+    CheckCount(args, 0, "MickeyCameraController_PushCutContext", RestrictCutSceneInputArgs);
     Restrict(camera);
     ReleaseArgs(&args, -1);
     return 0;
@@ -794,7 +794,7 @@ int RestrictCutSceneInput(ScriptState* state) {
 extern int UnrestrictCutSceneInputArgs;
 int UnrestrictCutSceneInput(ScriptState* state) {
     ScriptArgs args = {state};
-    CheckCount(args, 0, scriptNames + 0xC08, UnrestrictCutSceneInputArgs);
+    CheckCount(args, 0, "MickeyCameraController_PopCutContext", UnrestrictCutSceneInputArgs);
     Unrestrict(camera);
     ReleaseArgs(&args, -1);
     return 0;
@@ -803,7 +803,7 @@ int UnrestrictCutSceneInput(ScriptState* state) {
 extern int ClearCutSceneStackArgs;
 int ClearCutSceneStack(ScriptState* state) {
     ScriptArgs args = {state};
-    CheckCount(args, 0, scriptNames + 0xC2D, ClearCutSceneStackArgs);
+    CheckCount(args, 0, "MickeyCameraController_ClearCutContextStack", ClearCutSceneStackArgs);
     ClearStack(camera);
     ReleaseArgs(&args, -1);
     return 0;
@@ -812,7 +812,7 @@ int ClearCutSceneStack(ScriptState* state) {
 extern int SetCutSceneCameraRatioArgs;
 int SetCutSceneCameraRatio(ScriptState* state) {
     ScriptArgs args = {state};
-    CheckCount(args, 2, scriptNames + 0xC59, SetCutSceneCameraRatioArgs);
+    CheckCount(args, 2, "MickeyCameraController_SetCutSceneCameraRatio", SetCutSceneCameraRatioArgs);
     float ratio;
     bool instant;
     PopBool(&args, instant);
@@ -826,7 +826,7 @@ extern int StartCameraSideScrollPassSDArgs;
 int StartCameraSideScrollPassSD(ScriptState* state) {
     const ViewConstants& constants = angles;
     ScriptArgs args = {state};
-    CheckCount(args, 8, scriptNames + 0xC87, StartCameraSideScrollPassSDArgs);
+    CheckCount(args, 8, "MickeyCameraController_StartSideScrollSD", StartCameraSideScrollPassSDArgs);
     Handle owner;
     float a;
     float b;
@@ -854,7 +854,7 @@ extern int StartCameraSideScrollPassArgs;
 int StartCameraSideScrollPass(ScriptState* state) {
     const ViewConstants& constants = angles;
     ScriptArgs args = {state};
-    CheckCount(args, 7, scriptNames + 0xCB0, StartCameraSideScrollPassArgs);
+    CheckCount(args, 7, "MickeyCameraController_StartSideScroll", StartCameraSideScrollPassArgs);
     float a;
     float b;
     float yaw;
@@ -879,7 +879,7 @@ int StartCameraSideScrollPass(ScriptState* state) {
 extern int SetCameraAttributesArgs;
 int SetCameraAttributes(ScriptState* state) {
     ScriptArgs args = {state};
-    CheckCount(args, 1, scriptNames + 0xCD7, SetCameraAttributesArgs);
+    CheckCount(args, 1, "MickeyCameraController_ActivateCameraOverride", SetCameraAttributesArgs);
     Handle target;
     PopHandle(&args, target);
     if (TargetComponent* component = Camera_LookupHandle(target)) {
@@ -897,7 +897,7 @@ int SetCameraAttributes(ScriptState* state) {
 extern int ClearAllCameraAttributesSDArgs;
 int ClearAllCameraAttributesSD(ScriptState* state) {
     ScriptArgs args = {state};
-    CheckCount(args, 1, scriptNames + 0xD05, ClearAllCameraAttributesSDArgs);
+    CheckCount(args, 1, "MickeyCameraController_ClearAllCameraOverridesSD", ClearAllCameraAttributesSDArgs);
     Handle owner;
     PopHandle(&args, owner);
     ClearAttributes(zero);
@@ -909,7 +909,7 @@ int ClearAllCameraAttributesSD(ScriptState* state) {
 extern int ClearAllCameraAttributesTimedSDArgs;
 int ClearAllCameraAttributesTimedSD(ScriptState* state) {
     ScriptArgs args = {state};
-    CheckCount(args, 2, scriptNames + 0xD36, ClearAllCameraAttributesTimedSDArgs);
+    CheckCount(args, 2, "MickeyCameraController_ClearAllCameraOverridesTimedSD", ClearAllCameraAttributesTimedSDArgs);
     Handle owner;
     float duration;
     PopFloat(&args, duration);
@@ -923,7 +923,7 @@ int ClearAllCameraAttributesTimedSD(ScriptState* state) {
 extern int ClearAllCameraAttributesArgs;
 int ClearAllCameraAttributes(ScriptState* state) {
     ScriptArgs args = {state};
-    CheckCount(args, 0, scriptNames + 0xD6C, ClearAllCameraAttributesArgs);
+    CheckCount(args, 0, "MickeyCameraController_ClearAllCameraOverrides", ClearAllCameraAttributesArgs);
     ClearAttributes(zero);
     Camera_SetTarget(camera, Handle());
     ReleaseArgs(&args, -1);
@@ -933,7 +933,7 @@ int ClearAllCameraAttributes(ScriptState* state) {
 extern int ClearAllCameraAttributesTimedArgs;
 int ClearAllCameraAttributesTimed(ScriptState* state) {
     ScriptArgs args = {state};
-    CheckCount(args, 1, scriptNames + 0xD9B, ClearAllCameraAttributesTimedArgs);
+    CheckCount(args, 1, "MickeyCameraController_ClearAllCameraOverridesTimed", ClearAllCameraAttributesTimedArgs);
     float duration;
     PopFloat(&args, duration);
     ClearAttributes(duration);
@@ -945,7 +945,7 @@ int ClearAllCameraAttributesTimed(ScriptState* state) {
 extern int CameraResetArgs;
 int CameraReset(ScriptState* state) {
     ScriptArgs args = {state};
-    CheckCount(args, 0, scriptNames + 0xDCF, CameraResetArgs);
+    CheckCount(args, 0, "MickeyCameraController_CameraReset", CameraResetArgs);
     ClearAttributes(zero);
     ResetPass(camera->defaultPass);
     if (CameraSubject* subject = LookupSubject(PassSubject(camera->defaultPass)))
@@ -965,7 +965,7 @@ CameraSubject* LookupSubject(const Handle& handle) {
 extern int CameraResetSDArgs;
 int CameraResetSD(ScriptState* state) {
     ScriptArgs args = {state};
-    CheckCount(args, 1, scriptNames + 0xDF2, CameraResetSDArgs);
+    CheckCount(args, 1, "MickeyCameraController_CameraResetSD", CameraResetSDArgs);
     Handle owner;
     PopHandle(&args, owner);
     ClearAttributes(zero);
@@ -977,7 +977,7 @@ int CameraResetSD(ScriptState* state) {
 extern int SetDefaultCameraValuesArgs;
 int SetDefaultCameraValues(ScriptState* state) {
     ScriptArgs args = {state};
-    CheckCount(args, 3, scriptNames + 0xE17, SetDefaultCameraValuesArgs);
+    CheckCount(args, 3, "MickeyCameraController_SetDefaultCamera", SetDefaultCameraValuesArgs);
     float a;
     float b;
     float c;
@@ -992,7 +992,7 @@ int SetDefaultCameraValues(ScriptState* state) {
 extern int ResetDefaultCameraValuesArgs;
 int ResetDefaultCameraValues(ScriptState* state) {
     ScriptArgs args = {state};
-    CheckCount(args, 0, scriptNames + 0xE3F, ResetDefaultCameraValuesArgs);
+    CheckCount(args, 0, "MickeyCameraController_ResetDefaultCamera", ResetDefaultCameraValuesArgs);
     ResetDefault(camera->defaultPass);
     ReleaseArgs(&args, -1);
     return 0;
@@ -1001,7 +1001,7 @@ int ResetDefaultCameraValues(ScriptState* state) {
 extern int SetCombatCameraValuesArgs;
 int SetCombatCameraValues(ScriptState* state) {
     ScriptArgs args = {state};
-    CheckCount(args, 3, scriptNames + 0xE69, SetCombatCameraValuesArgs);
+    CheckCount(args, 3, "MickeyCameraController_SetCombatCamera", SetCombatCameraValuesArgs);
     float a;
     float b;
     float c;
@@ -1016,7 +1016,7 @@ int SetCombatCameraValues(ScriptState* state) {
 extern int ResetCombatCameraValuesArgs;
 int ResetCombatCameraValues(ScriptState* state) {
     ScriptArgs args = {state};
-    CheckCount(args, 0, scriptNames + 0xE90, ResetCombatCameraValuesArgs);
+    CheckCount(args, 0, "MickeyCameraController_ResetCombatCamera", ResetCombatCameraValuesArgs);
     ResetCombat(camera->defaultPass);
     ReleaseArgs(&args, -1);
     return 0;
@@ -1025,7 +1025,7 @@ int ResetCombatCameraValues(ScriptState* state) {
 extern int SetTravelCameraValuesArgs;
 int SetTravelCameraValues(ScriptState* state) {
     ScriptArgs args = {state};
-    CheckCount(args, 3, scriptNames + 0xEB9, SetTravelCameraValuesArgs);
+    CheckCount(args, 3, "MickeyCameraController_SetTravelCamera", SetTravelCameraValuesArgs);
     float a;
     float b;
     float c;
@@ -1040,7 +1040,7 @@ int SetTravelCameraValues(ScriptState* state) {
 extern int ResetTravelCameraValuesArgs;
 int ResetTravelCameraValues(ScriptState* state) {
     ScriptArgs args = {state};
-    CheckCount(args, 0, scriptNames + 0xEE0, ResetTravelCameraValuesArgs);
+    CheckCount(args, 0, "MickeyCameraController_ResetTravelCamera", ResetTravelCameraValuesArgs);
     ResetTravel(camera->defaultPass);
     ReleaseArgs(&args, -1);
     return 0;
@@ -1049,7 +1049,7 @@ int ResetTravelCameraValues(ScriptState* state) {
 extern int SetFirstPersonCameraEnabledArgs;
 int SetFirstPersonCameraEnabled(ScriptState* state) {
     ScriptArgs args = {state};
-    CheckCount(args, 1, scriptNames + 0xF09, SetFirstPersonCameraEnabledArgs);
+    CheckCount(args, 1, "MickeyCameraController_SetFirstPersonEnabled", SetFirstPersonCameraEnabledArgs);
     bool enabled;
     PopBool(&args, enabled);
     Camera_SetEnabled(camera, enabled);
@@ -1060,7 +1060,7 @@ int SetFirstPersonCameraEnabled(ScriptState* state) {
 extern int SaveCurrentCameraOverrideArgs;
 int SaveCurrentCameraOverride(ScriptState* state) {
     ScriptArgs args = {state};
-    CheckCount(args, 0, scriptNames + 0xF36, SaveCurrentCameraOverrideArgs);
+    CheckCount(args, 0, "MickeyCameraController_SaveCameraOverride", SaveCurrentCameraOverrideArgs);
     Camera_SaveTarget(camera);
     ReleaseArgs(&args, -1);
     return 0;
@@ -1069,7 +1069,7 @@ int SaveCurrentCameraOverride(ScriptState* state) {
 extern int GetCurrentCameraOverrideArgs;
 int GetCurrentCameraOverride(ScriptState* state) {
     ScriptArgs args = {state};
-    CheckCount(args, 0, scriptNames + 0xF60, GetCurrentCameraOverrideArgs);
+    CheckCount(args, 0, "MickeyCameraController_GetLastCameraOverride", GetCurrentCameraOverrideArgs);
     PushHandle(&args, Camera_GetTarget(camera));
     ReleaseArgs(&args, -1);
     return 1;
@@ -1078,7 +1078,7 @@ int GetCurrentCameraOverride(ScriptState* state) {
 extern int LoadSavedCameraOverrideArgs;
 int LoadSavedCameraOverride(ScriptState* state) {
     ScriptArgs args = {state};
-    CheckCount(args, 0, scriptNames + 0xF8D, LoadSavedCameraOverrideArgs);
+    CheckCount(args, 0, "MickeyCameraController_LoadCameraOverride", LoadSavedCameraOverrideArgs);
     Camera_RestoreTarget(camera);
     ReleaseArgs(&args, -1);
     return 0;
@@ -1087,7 +1087,7 @@ int LoadSavedCameraOverride(ScriptState* state) {
 extern int GetCameraPositionArgs;
 int GetCameraPosition(ScriptState* state) {
     ScriptArgs args = {state};
-    CheckCount(args, 0, scriptNames + 0xFB7, GetCameraPositionArgs);
+    CheckCount(args, 0, "MickeyCameraController_GetCameraPosition", GetCameraPositionArgs);
     CameraPosition position;
     ReadPosition(world, position);
     PushVector(&args, position);
@@ -1098,7 +1098,7 @@ int GetCameraPosition(ScriptState* state) {
 extern int FreezeCameraArgs;
 int FreezeCamera(ScriptState* state) {
     ScriptArgs args = {state};
-    CheckCount(args, 0, scriptNames + 0xFE0, FreezeCameraArgs);
+    CheckCount(args, 0, "MickeyCameraController_FreezeCamera", FreezeCameraArgs);
     Camera_SwitchPass(camera);
     ReleaseArgs(&args, -1);
     return 0;

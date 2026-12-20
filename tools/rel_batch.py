@@ -7,7 +7,7 @@ from tools.rel_diff import compare
 from tools.source_groups import source_for
 
 
-def ranges():
+def ranges(section='.text'):
     splits = Path('config/rel-splits.txt').read_text()
     for block in re.split(r'(?m)(?=^\S)', splits):
         if not block.strip() or block.lstrip().startswith('#'):
@@ -15,8 +15,9 @@ def ranges():
         name = block.split(':', 1)[0]
         if name == 'Sections':
             continue
-        intervals = re.findall(r'\.text\s+start:0x(\w+)\s+end:0x(\w+)', block)
-        yield name, [(int(a, 16), int(b, 16)) for a, b in intervals]
+        intervals = re.findall(re.escape(section) + r'\s+start:0x(\w+)\s+end:0x(\w+)', block)
+        if intervals:
+            yield name, [(int(a, 16), int(b, 16)) for a, b in intervals]
 
 
 def owner_path(name):
@@ -51,10 +52,31 @@ def check(sources):
         else:
             matched += 1
             total += size
+    data_size = 0
+    for name, intervals in ranges('.rodata'):
+        path = owner_path(name).resolve()
+        if path not in requested:
+            continue
+        seen.add(path)
+        from check_rel import section
+        from tools.float_properties import descriptor_data
+        obj = Path('build') / (Path(name).stem + '.o')
+        if not path.is_file() or len(intervals) != 1 or not obj.is_file():
+            print(f'{name} needs source, a built object and a single .rodata interval')
+            failed += 1
+            continue
+        start, end = intervals[0]
+        actual = section(obj, b'.rodata')
+        if actual != descriptor_data()[0][start:end]:
+            print(f'{name} .rodata differs from retail at range {start:X}..{end:X}')
+            failed += 1
+        else:
+            matched += 1
+            data_size += len(actual)
     for path in sorted(requested - seen):
         print(f'No REL split found for {path.name}')
         failed += 1
-    print(f'{matched} matching objects, {total:,} text bytes, {failed} failures')
+    print(f'{matched} matching objects, {total:,} text bytes, {data_size:,} read-only data bytes, {failed} failures')
     return matched > 0 and failed == 0
 
 
@@ -65,5 +87,5 @@ if __name__ == '__main__':
     args = parser.parse_args()
     if args.all == bool(args.sources):
         parser.error('choose --all or specify source files')
-    sources = {owner_path(name) for name, _ in ranges()} if args.all else args.sources
+    sources = {owner_path(name) for area in ('.text', '.rodata') for name, _ in ranges(area)} if args.all else args.sources
     raise SystemExit(int(not check(sources)))

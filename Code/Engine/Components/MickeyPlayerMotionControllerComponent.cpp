@@ -45,7 +45,7 @@ inline EntityView* PopEntity(ScriptArgs& args, Handle& handle) {
 
 int ScriptReturnToLastSolidGround(ScriptState* state) {
     ScriptArgs args = {state};
-    CheckCount(args, 1, scriptNames + 0x7E03, returnCount);
+    CheckCount(args, 1, "ScriptReturnToLastSolidGround", returnCount);
     Handle handle;
     if (MotionProperties* motion = FindMotion(PopEntity(args, handle)))
         ReturnToLastSolidGround(motion);
@@ -55,7 +55,7 @@ int ScriptReturnToLastSolidGround(ScriptState* state) {
 
 int Script_SetStompHeightJumpMultiplier(ScriptState* state) {
     ScriptArgs args = {state};
-    CheckCount(args, 2, scriptNames + 0x7E21, stompCount);
+    CheckCount(args, 2, "Script_SetStompHeightJumpMultiplier", stompCount);
     Handle handle;
     float multiplier;
     PopFloat(&args, multiplier);
@@ -67,7 +67,7 @@ int Script_SetStompHeightJumpMultiplier(ScriptState* state) {
 
 int MMC_SetLedgeGrabEnabled(ScriptState* state) {
     ScriptArgs args = {state};
-    CheckCount(args, 2, scriptNames + 0x7E45, ledgeCount);
+    CheckCount(args, 2, "MMC_SetLedgeGrabEnabled", ledgeCount);
     Handle handle;
     bool enabled;
     PopBool(&args, enabled);
@@ -85,7 +85,7 @@ int MMC_SetLedgeGrabEnabled(ScriptState* state) {
 
 int MMC_SetWallPushingEnabled(ScriptState* state) {
     ScriptArgs args = {state};
-    CheckCount(args, 2, scriptNames + 0x7E5D, wallCount);
+    CheckCount(args, 2, "MMC_SetWallPushingEnabled", wallCount);
     Handle handle;
     bool enabled;
     PopBool(&args, enabled);
@@ -100,10 +100,10 @@ int MMC_SetWallPushingEnabled(ScriptState* state) {
 
 #ifdef RANGE_MotionRegistration
 void RegisterMotionScripts() {
-    RegisterFunction(GetRegistry(), scriptNames + 0x7E77, ScriptReturnToLastSolidGround);
-    RegisterFunction(GetRegistry(), scriptNames + 0x7E8F, Script_SetStompHeightJumpMultiplier);
-    RegisterFunction(GetRegistry(), scriptNames + 0x7EAC, MMC_SetLedgeGrabEnabled);
-    RegisterFunction(GetRegistry(), scriptNames + 0x7EC0, MMC_SetWallPushingEnabled);
+    RegisterFunction(GetRegistry(), "ReturnToLastSolidGround", ScriptReturnToLastSolidGround);
+    RegisterFunction(GetRegistry(), "SetStompHeightJumpMultiplier", Script_SetStompHeightJumpMultiplier);
+    RegisterFunction(GetRegistry(), "SetLedgeGrabEnabled", MMC_SetLedgeGrabEnabled);
+    RegisterFunction(GetRegistry(), "SetWallPushingEnabled", MMC_SetWallPushingEnabled);
 }
 #endif
 }
