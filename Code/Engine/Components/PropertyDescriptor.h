@@ -6,7 +6,7 @@ struct PropertyValue;
 
 struct PropertyDescriptor {
     virtual void Destroy(int mode) = 0;
-    virtual void Unknown0C() = 0;
+    virtual PropertyValue* CreateValue() = 0;
     virtual int HasAccessor() = 0;
     virtual void Unknown14() = 0;
     virtual PropertyValue* Access(ComponentProperties*) = 0;

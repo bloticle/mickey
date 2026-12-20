@@ -60,6 +60,23 @@ FROM dispatch d JOIN reader r ON d.offset = r.offset
 WHERE d.target <> r.address
 ```
 
+## Writing component properties
+
+[ComponentProperties](../Code/Engine/Components/ComponentProperties.cpp) implements the 15 writer slots at 0x2B0 through 0x2E8. All 88 indexed tables agree on these targets. The [Wii bindings](../config/property_writers.json) select each entry point, typed body and pair of virtual calls. Scalar numbers travel by value. Names and larger aggregates arrive by address. The entity writer converts the interface pointer back to the object at offset -8, preserving null.
+
+[GetWritableValue](../Code/Engine/Components/PropertyValue.cpp) looks up the descriptor by interned name. It returns an existing instance value if present. Otherwise it tries to copy the inherited property into a newly created value. If there is no inherited property, the descriptor creates an empty instance value. Each new value is appended once. A missing descriptor fails the write.
+
+Arrays grow to index + 1 when necessary. Scalar writes accept only index zero. The index check happens after the writable value lookup, so even a failed scalar write can create an instance value.
+
+The engine index checks the direct calls or tail branches from each writer to its typed body and the three direct calls from the body. The final array and scalar writes use virtual dispatch at 0x40 and 0x4C respectively.
+
+```sql
+SELECT method, printf('0x%X', offset) AS slot, printf('0x%X', target) AS entry,
+       count(*) AS tables_using_entry
+FROM component_methods WHERE method LIKE 'Write%'
+GROUP BY method, offset, target ORDER BY offset
+```
+
 ## Entity templates and inherited properties
 
 [JPSEntityTemplate](../Code/Engine/Components/JPSEntityTemplate.cpp) owns an array of component templates. On the last release it releases its parent, destroys the component templates in reverse order and frees their storage. The Wii deletion calls use sizes 0x28 for the entity template and 0x1C for the [component template](../Code/Engine/Components/JPSComponentTemplate.h).

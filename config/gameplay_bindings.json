@@ -1072,11 +1072,10 @@
     "$engine": "GetLookup FindTypeIndex"
   },
   "PropertyValue": {
-    "$engine": "FindValue"
+    "$engine": "FindValue GetWritableValue InheritValue InsertValue"
   },
   "JPSComponentTemplate": {
-    "$engine": "DefaultBool RetainName ReleaseName emptyName UpdateEntityPointer FindEntity",
-    "FindProperty": "fn_1_1EA8D8",
+    "$engine": "DefaultBool RetainName ReleaseName emptyName UpdateEntityPointer FindEntity FindProperty",
     "GetLength": "fn_1_1EA934",
     "GetItem": "fn_1_1EA998",
     "initialized": "lbl_1_bss_1CF70",
@@ -1128,5 +1127,9 @@
     "InitDefaults": "fn_1_1EA1D4",
     "DestroyEntry": "fn_1_1E8E44",
     "FreeEntries": "fn_1_2A1A48"
+  },
+  "InheritValue": {
+    "$engine": "InheritValue InsertValue FindProperty",
+    "TransferEntry": "fn_1_1EA0FC"
   }
 }

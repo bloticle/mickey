@@ -39,12 +39,15 @@ CREATE TABLE metadata(method TEXT, address INTEGER PRIMARY KEY, unit TEXT,
                       storage INTEGER, property_count INTEGER, base_method INTEGER);
 CREATE TABLE reader(offset INTEGER PRIMARY KEY, method TEXT, address INTEGER UNIQUE,
                     inherited INTEGER, array_accessor INTEGER);
+CREATE TABLE writer(offset INTEGER PRIMARY KEY, method TEXT, address INTEGER UNIQUE,
+                    by_name INTEGER, array_write INTEGER, scalar_write INTEGER);
 CREATE VIEW component_methods AS
-    SELECT d.component, d.base, d.offset, coalesce(m.method,r.method) AS method, s.label, d.target, s.source,
+    SELECT d.component, d.base, d.offset, coalesce(m.method,r.method,w.method) AS method, s.label, d.target, s.source,
            m.storage, m.property_count, m.base_method
     FROM dispatch d JOIN symbol s ON d.target=s.address AND s.kind='function'
                     LEFT JOIN metadata m ON m.address=d.target
-                    LEFT JOIN reader r ON r.offset=d.offset AND r.address=d.target;
+                    LEFT JOIN reader r ON r.offset=d.offset AND r.address=d.target
+                    LEFT JOIN writer w ON w.offset=d.offset AND w.address=d.target;
 CREATE TABLE prototype_file(filename TEXT, file_offset INTEGER);
 CREATE TABLE wiiu_method(owner TEXT, method TEXT, signature TEXT, PRIMARY KEY(owner, signature));
 CREATE VIEW conflicts AS
@@ -228,6 +231,32 @@ def index_readers(db):
         db.execute('INSERT INTO reader VALUES (?,?,?,?,?)', (slot, method, entry, inherited, accessor))
 
 
+def index_writers(db):
+    from tools.source_groups import property_writers, property_readers
+    symbols = reference()[3]
+    header = Path('Code/Engine/Components/ComponentProperties.h').read_text()
+    methods = re.findall(r'virtual int (Write\w+)\(const Name\*', header)
+    if len(methods) != 15 or len(methods) != len(property_writers):
+        raise ValueError('Review the property writer range in ComponentProperties.h')
+    lookup = db.execute("SELECT label FROM binding WHERE unit='$engine' AND name='GetWritableValue'").fetchone()[0]
+    for i, method in enumerate(methods):
+        slot = 0x2B0 + 4 * i
+        fields = property_writers[method + 'Property']
+        reader = property_readers['Read' + method[5:] + 'Property']
+        if fields['PROPERTY_TYPE'] != reader['PROPERTY_TYPE']:
+            raise ValueError(f'{method} has inconsistent storage types')
+        entry, body, array, scalar = (symbols[fields[key]][2] for key in
+                                      ('WriteProperty', 'WriteByName', 'WriteArray', 'WriteScalar'))
+        targets = db.execute('SELECT DISTINCT target FROM dispatch WHERE offset=?', (slot,))
+        if {row[0] for row in targets} != {entry}:
+            raise ValueError(f'Review overrides of {method} at offset {slot:X}')
+        for caller, expected in ((entry, [body]), (body, [symbols[lookup][2], array, scalar])):
+            calls = db.execute('SELECT target FROM call WHERE caller=? ORDER BY site', (caller,))
+            if [row[0] for row in calls] != expected:
+                raise ValueError(f'{method} call sequence differs at {caller:X}')
+        db.execute('INSERT INTO writer VALUES (?,?,?,?,?,?)', (slot, method, entry, body, array, scalar))
+
+
 def index_references(db):
     # Record basename occurrences and directly encoded class members. Do not
     # assign sequel addresses or use substring matches to rename EM1 symbols.
@@ -265,6 +294,7 @@ def build(with_references):
     db.executemany('INSERT INTO dispatch VALUES (?,?,?,?)', dispatch_rows(components))
     index_metadata(db)
     index_readers(db)
+    index_writers(db)
     if with_references:
         sources, instances = reference_names()
         index_references(db)
@@ -280,7 +310,7 @@ def build(with_references):
     if invalid:
         raise ValueError(f'Unrecognized dispatch targets {invalid}')
     db.commit()
-    for table in ('symbol', 'call', 'relocation', 'component', 'dispatch', 'metadata', 'reader', 'prototype_file', 'wiiu_method', 'conflicts'):
+    for table in ('symbol', 'call', 'relocation', 'component', 'dispatch', 'metadata', 'reader', 'writer', 'prototype_file', 'wiiu_method', 'conflicts'):
         print(table, db.execute(f'SELECT count(*) FROM {table}').fetchone()[0])
     with sqlite3.connect(DATABASE) as output:
         db.backup(output)

@@ -1,6 +1,6 @@
 #include "Components/ComponentProperties.h"
 
-#ifdef DRAFT_EntityReader
+#if defined(DRAFT_EntityReader) || defined(ENTITY_WRITER)
 #include "Entities/EntityLookup.h"
 // Only the eight-byte displacement to the entity interface is established.
 struct EntityBase {
@@ -14,7 +14,53 @@ struct JPSGeneralEntity : EntityBase, EntityView {};
 // The name scalar is separated from the array reader by RetainName in the REL.
 typedef PROPERTY_TYPE ValueType;
 
-#ifdef ARRAY_ACCESSOR
+#ifdef WRITE_PROPERTY
+extern "C" {
+__declspec(noinline) int WriteByName(ComponentProperties*, const Name*, const ValueType*, unsigned);
+__declspec(noinline) void WriteArray(ComponentProperties*, PropertyValue*, const ValueType*, unsigned);
+__declspec(noinline) void WriteScalar(ComponentProperties*, PropertyValue*, const ValueType*);
+
+#ifdef ENTITY_WRITER
+int WriteProperty(ComponentProperties* self, const Name* name, EntityView* view, unsigned index) {
+    ValueType entity = static_cast<JPSGeneralEntity*>(view);
+    return WriteByName(self, name, &entity, index);
+}
+#elif defined(REFERENCE_WRITER)
+int WriteProperty(ComponentProperties* self, const Name* name, const ValueType* input, unsigned index) {
+    return WriteByName(self, name, input, index);
+}
+#else
+int WriteProperty(ComponentProperties* self, const Name* name, ValueType input, unsigned index) {
+    return WriteByName(self, name, &input, index);
+}
+#endif
+
+int WriteByName(ComponentProperties* self, const Name* name, const ValueType* input, unsigned index) {
+    PropertyValue* value = GetWritableValue(self, name);
+    if (!value)
+        return 0;
+    if (value->IsArray()) {
+        if (index >= value->Size())
+            value->Resize(index + 1);
+        WriteArray(self, value, input, index);
+        return 1;
+    }
+    if (!index) {
+        WriteScalar(self, value, input);
+        return 1;
+    }
+    return 0;
+}
+
+void WriteArray(ComponentProperties* self, PropertyValue* value, const ValueType* input, unsigned index) {
+    value->SetElement(self, input, index);
+}
+
+void WriteScalar(ComponentProperties* self, PropertyValue* value, const ValueType* input) {
+    value->SetValue(self, input);
+}
+}
+#elif defined(ARRAY_ACCESSOR)
 extern "C" PropertyArray<ValueType>* GetItems(PropertyValue* value) {
     return &static_cast<ArrayValue<ValueType>*>(value)->items;
 }

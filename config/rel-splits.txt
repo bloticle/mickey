@@ -2646,8 +2646,56 @@ Code/Engine/Components/FloatFactory_3E712C.cpp:
 Code/Engine/Components/FloatFactory_3E8594.cpp:
     .text start:0x003E8594 end:0x003E8608
 
+Code/Engine/Components/WriteFloatProperty.cpp:
+    .text start:0x00017A3C end:0x00017B8C
+
+Code/Engine/Components/WriteBoolProperty.cpp:
+    .text start:0x00012FCC end:0x00013118
+
+Code/Engine/Components/WriteIntProperty.cpp:
+    .text start:0x00014130 end:0x0001427C
+
+Code/Engine/Components/WriteUnsignedProperty.cpp:
+    .text start:0x0012FF3C end:0x00130088
+
+Code/Engine/Components/WriteShortProperty.cpp:
+    .text start:0x00130088 end:0x001301D4
+
+Code/Engine/Components/WriteUShortProperty.cpp:
+    .text start:0x001301D4 end:0x00130320
+
+Code/Engine/Components/WriteNameProperty.cpp:
+    .text start:0x00130320 end:0x00130448
+
+Code/Engine/Components/WritePoint2Property.cpp:
+    .text start:0x00130448 end:0x00130570
+
+Code/Engine/Components/WritePoint3Property.cpp:
+    .text start:0x00130570 end:0x00130698
+
+Code/Engine/Components/WriteRotationProperty.cpp:
+    .text start:0x00130698 end:0x001307C0
+
+Code/Engine/Components/WriteMatrixProperty.cpp:
+    .text start:0x001307C0 end:0x001308E8
+
+Code/Engine/Components/WriteColorProperty.cpp:
+    .text start:0x001308E8 end:0x00130A10
+
+Code/Engine/Components/WriteColorAProperty.cpp:
+    .text start:0x00130A10 end:0x00130B38
+
+Code/Engine/Components/WriteObjectProperty.cpp:
+    .text start:0x00130B38 end:0x00130C84
+
+Code/Engine/Components/WriteEntityProperty.cpp:
+    .text start:0x0005F030 end:0x0005F188
+
+Code/Engine/Components/InheritValue.cpp:
+    .text start:0x00144344 end:0x001443D8
+
 Code/Engine/Components/PropertyValue.cpp:
-    .text start:0x00145C0C end:0x00145CC4
+    .text start:0x00145AFC end:0x00145CC4
 
 Code/Engine/Components/PropertyLifetime.cpp:
     .text start:0x001EA1D4 end:0x001EA308

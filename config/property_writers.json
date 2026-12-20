@@ -1,0 +1,115 @@
+{
+  "WriteFloatProperty": {
+    "WriteProperty": "fn_1_17A3C",
+    "WriteByName": "fn_1_17A68",
+    "WriteArray": "fn_1_17B54",
+    "WriteScalar": "fn_1_17B70",
+    "PROPERTY_TYPE": "float"
+  },
+  "WriteBoolProperty": {
+    "WriteProperty": "fn_1_12FCC",
+    "WriteByName": "fn_1_12FF4",
+    "WriteArray": "fn_1_130E0",
+    "WriteScalar": "fn_1_130FC",
+    "PROPERTY_TYPE": "PropertyByte"
+  },
+  "WriteIntProperty": {
+    "WriteProperty": "fn_1_14130",
+    "WriteByName": "fn_1_14158",
+    "WriteArray": "fn_1_14244",
+    "WriteScalar": "fn_1_14260",
+    "PROPERTY_TYPE": "int"
+  },
+  "WriteUnsignedProperty": {
+    "WriteProperty": "fn_1_12FF3C",
+    "WriteByName": "fn_1_12FF64",
+    "WriteArray": "fn_1_130050",
+    "WriteScalar": "fn_1_13006C",
+    "PROPERTY_TYPE": "unsigned"
+  },
+  "WriteShortProperty": {
+    "WriteProperty": "fn_1_130088",
+    "WriteByName": "fn_1_1300B0",
+    "WriteArray": "fn_1_13019C",
+    "WriteScalar": "fn_1_1301B8",
+    "PROPERTY_TYPE": "short"
+  },
+  "WriteUShortProperty": {
+    "WriteProperty": "fn_1_1301D4",
+    "WriteByName": "fn_1_1301FC",
+    "WriteArray": "fn_1_1302E8",
+    "WriteScalar": "fn_1_130304",
+    "PROPERTY_TYPE": "PropertyUShort"
+  },
+  "WriteNameProperty": {
+    "WriteProperty": "fn_1_130320",
+    "WriteByName": "fn_1_130324",
+    "WriteArray": "fn_1_130410",
+    "WriteScalar": "fn_1_13042C",
+    "PROPERTY_TYPE": "Name",
+    "REFERENCE_WRITER": 1
+  },
+  "WritePoint2Property": {
+    "WriteProperty": "fn_1_130448",
+    "WriteByName": "fn_1_13044C",
+    "WriteArray": "fn_1_130538",
+    "WriteScalar": "fn_1_130554",
+    "PROPERTY_TYPE": "PropertyPair",
+    "REFERENCE_WRITER": 1
+  },
+  "WritePoint3Property": {
+    "WriteProperty": "fn_1_130570",
+    "WriteByName": "fn_1_130574",
+    "WriteArray": "fn_1_130660",
+    "WriteScalar": "fn_1_13067C",
+    "PROPERTY_TYPE": "PropertyTriple",
+    "REFERENCE_WRITER": 1
+  },
+  "WriteRotationProperty": {
+    "WriteProperty": "fn_1_130698",
+    "WriteByName": "fn_1_13069C",
+    "WriteArray": "fn_1_130788",
+    "WriteScalar": "fn_1_1307A4",
+    "PROPERTY_TYPE": "PropertyQuad",
+    "REFERENCE_WRITER": 1
+  },
+  "WriteMatrixProperty": {
+    "WriteProperty": "fn_1_1307C0",
+    "WriteByName": "fn_1_1307C4",
+    "WriteArray": "fn_1_1308B0",
+    "WriteScalar": "fn_1_1308CC",
+    "PROPERTY_TYPE": "PropertyMatrix",
+    "REFERENCE_WRITER": 1
+  },
+  "WriteColorProperty": {
+    "WriteProperty": "fn_1_1308E8",
+    "WriteByName": "fn_1_1308EC",
+    "WriteArray": "fn_1_1309D8",
+    "WriteScalar": "fn_1_1309F4",
+    "PROPERTY_TYPE": "PropertyTriple",
+    "REFERENCE_WRITER": 1
+  },
+  "WriteColorAProperty": {
+    "WriteProperty": "fn_1_130A10",
+    "WriteByName": "fn_1_130A14",
+    "WriteArray": "fn_1_130B00",
+    "WriteScalar": "fn_1_130B1C",
+    "PROPERTY_TYPE": "PropertyQuad",
+    "REFERENCE_WRITER": 1
+  },
+  "WriteObjectProperty": {
+    "WriteProperty": "fn_1_130B38",
+    "WriteByName": "fn_1_130B60",
+    "WriteArray": "fn_1_130C4C",
+    "WriteScalar": "fn_1_130C68",
+    "PROPERTY_TYPE": "unsigned"
+  },
+  "WriteEntityProperty": {
+    "WriteProperty": "fn_1_5F030",
+    "WriteByName": "fn_1_5F064",
+    "WriteArray": "fn_1_5F150",
+    "WriteScalar": "fn_1_5F16C",
+    "PROPERTY_TYPE": "JPSGeneralEntity*",
+    "ENTITY_WRITER": 1
+  }
+}

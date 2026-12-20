@@ -46,7 +46,25 @@ struct PropertyInterface : Unresolved<0x1F0, 0x270, NamedComponent> {
     virtual int ReadEntity(const Name*, EntityView**, unsigned) = 0;
 };
 
-struct TypedComponent : Unresolved<0x2AC, 0x304, PropertyInterface> {
+struct PropertyWriter : Unresolved<0x2AC, 0x2B0, PropertyInterface> {
+    virtual int WriteFloat(const Name*, float, unsigned) = 0;
+    virtual int WriteBool(const Name*, PropertyByte, unsigned) = 0;
+    virtual int WriteInt(const Name*, int, unsigned) = 0;
+    virtual int WriteUnsigned(const Name*, unsigned, unsigned) = 0;
+    virtual int WriteShort(const Name*, short, unsigned) = 0;
+    virtual int WriteUShort(const Name*, PropertyUShort, unsigned) = 0;
+    virtual int WriteName(const Name*, const Name*, unsigned) = 0;
+    virtual int WritePoint2(const Name*, const PropertyPair*, unsigned) = 0;
+    virtual int WritePoint3(const Name*, const PropertyTriple*, unsigned) = 0;
+    virtual int WriteRotation(const Name*, const PropertyQuad*, unsigned) = 0;
+    virtual int WriteMatrix(const Name*, const PropertyMatrix*, unsigned) = 0;
+    virtual int WriteColor(const Name*, const PropertyTriple*, unsigned) = 0;
+    virtual int WriteColorA(const Name*, const PropertyQuad*, unsigned) = 0;
+    virtual int WriteObject(const Name*, unsigned, unsigned) = 0;
+    virtual int WriteEntity(const Name*, EntityView*, unsigned) = 0;
+};
+
+struct TypedComponent : Unresolved<0x2EC, 0x304, PropertyWriter> {
     virtual unsigned char GetFastLookupID() const = 0;
 };
 
@@ -74,12 +92,17 @@ struct ComponentProperties : TypedComponent {
 struct PropertyCollection : Unresolved<8, 0xC> {
     virtual int IsArray() = 0;
     virtual unsigned Size() = 0;
+    virtual void Resize(unsigned) = 0;
 };
-struct NamedValue : Unresolved<0x14, 0x20, PropertyCollection> {
+struct NamedValue : Unresolved<0x18, 0x20, PropertyCollection> {
     virtual const Name* GetName() = 0;
 };
-struct PropertyValue : Unresolved<0x24, 0x48, NamedValue> {
+struct IndexedValue : Unresolved<0x24, 0x40, NamedValue> {
+    virtual void SetElement(ComponentProperties*, const void*, unsigned) = 0;
+};
+struct PropertyValue : Unresolved<0x44, 0x48, IndexedValue> {
     virtual const void* Read(ComponentProperties*) = 0;
+    virtual void SetValue(ComponentProperties*, const void*) = 0;
 };
 template<class T> struct PropertyArray { T* data; };
 template<class T> struct ArrayValue : PropertyValue {
@@ -87,6 +110,7 @@ template<class T> struct ArrayValue : PropertyValue {
 };
 
 extern "C" {
+PropertyValue* GetWritableValue(ComponentProperties*, const Name*);
 PropertyValue* FindValue(ComponentProperties*, PropertyDescriptor*, int);
 int DefaultBool(JPSComponentTemplate*, const Name*, unsigned char*, int);
 }
