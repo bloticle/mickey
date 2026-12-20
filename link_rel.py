@@ -170,6 +170,8 @@ def module(split):
                 aliases+=['-DRANGE_'+key,'-i',str(Path(source).parent)]
             if key in ('EntityTransform','EntityRotation'):
                 aliases+=['-inline','on']
+            if key=='PlayerAbilityLookup':
+                aliases+=['-use_lmw_stmw','on']
             if key=='EntityCollision':
                 aliases+=['-i','Code/Engine/Entities']
             jobs.append((source,out,*aliases))

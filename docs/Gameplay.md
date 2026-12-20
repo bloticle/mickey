@@ -86,6 +86,18 @@ The [command index](ScriptCommands.md) lists 480 names from the recovered regist
 - `GetSketchCount` uses the supplied entity. The entity, player controller and inventory must all exist before the inventory lookup runs. Any failed check returns a count of zero.
 - `SetStayInCombatIdle` writes a byte at controller offset 0xD0. The setter sits immediately before the script handlers at 0x90CB0.
 
+## Which abilities change together?
+
+The controller keeps three lists at offsets 0x1C8, 0x1D0 and 0x1D8. The names below describe how the retail commands use them. Each list contains pointers, with a 16-bit count at offset 4.
+
+| Command | What the controller changes |
+| --- | --- |
+| `PlayerHasPaintThinnerAbilities` | Looks up `Blast` in the first list, then `Brush` and `Jump` in the second. Each successful lookup receives the same disabled flag. A missing entry skips only that call. |
+| `PlayerHasSketchAbilities` | Applies the disabled flag to every entry in the third list. |
+| `DisableAbilities_Player` | Walks the second list, then the first, calling each ability with the reason `All` and a zero argument. It skips the sketch list. |
+
+The lookup at .text+0x8B138 first compares name pointers. If the pointers differ and both are non-null, it compares string contents. It releases the temporary name before returning the matching ability.
+
 ## How do scripts control Mickey’s movement?
 
 [The motion controller](../Code/Engine/Components/MickeyPlayerMotionControllerComponent.cpp) registers four functions at .text+0x9C8A4. The handlers check the argument count, pop the last argument first and resolve an entity handle before looking up its motion controller.

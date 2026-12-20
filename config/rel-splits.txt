@@ -5175,8 +5175,17 @@ Code/Engine/Components/MotionSettings.cpp:
 Code/Engine/Components/MotionRegistration.cpp:
     .text start:0x0009C8A4 end:0x0009CA0C
 
-Code/Engine/Components/MickeyPlayerControllerComponent.cpp:
+Code/Engine/Components/PlayerAbilityGroups.cpp:
+    .text start:0x00089F60 end:0x0008A058
+
+Code/Engine/Components/PlayerAbilityLookup.cpp:
+    .text start:0x0008B114 end:0x0008B1F8
+
+Code/Engine/Components/PlayerCommands.cpp:
     .text start:0x00090CB0 end:0x00091EB4
+
+Code/Engine/Components/PlayerAbilityFlags.cpp:
+    .text start:0x00092870 end:0x00092A04
 
 Code/Engine/Components/MotionScripts.cpp:
     .text start:0x0009C364 end:0x0009C8A4

@@ -5,15 +5,48 @@ struct World {
     char unknown[0x68];
     Handle player;
 };
+struct Name { const char* text; };
+// A nontrivial name returned by value uses a caller-owned result slot.
+struct ReturnedName : Name { ReturnedName(const ReturnedName&); };
+// Unknown virtual slots retain their Wii byte offsets.
+struct Ability {
+    virtual void Slot8() = 0;
+    virtual void SlotC() = 0;
+    virtual void Slot10() = 0;
+    virtual void Slot14() = 0;
+    virtual void Slot18() = 0;
+    virtual void Slot1C() = 0;
+    virtual ReturnedName GetName() = 0;
+    virtual void Slot24() = 0;
+    virtual void Slot28() = 0;
+    virtual void Slot2C() = 0;
+    virtual void Slot30() = 0;
+    virtual void Slot34() = 0;
+    virtual void Slot38() = 0;
+    virtual void Slot3C() = 0;
+    virtual void Slot40() = 0;
+    virtual void Disable(const char*, int) = 0;
+    virtual void Slot48() = 0;
+    virtual void SetDisabled(bool) = 0;
+};
+struct AbilityList {
+    Ability** items;
+    unsigned short count;
+    unsigned short capacity;
+    Ability* operator[](unsigned short index) const { return items[index]; }
+};
 struct Player {
     char unknown[0xD0];
     bool stayInCombatIdle;
     char padding[0x17];
     EntityView* autoTarget;
+    char gap[0xDC];
+    AbilityList blastGroup;
+    AbilityList brushGroup;
+    AbilityList sketches;
 };
 struct Brush;
 struct Inventory;
-struct Name { const char* text; };
 
 extern "C" {
 extern const char* emptyName;
@@ -31,16 +64,103 @@ Brush* GetBrush(Player*);
 void SetBrushActive(Brush*, bool);
 void DisableAbility(Player*, const char*, const char*);
 void EnableAbility(Player*, const char*, const char*, int);
-void DisableGroupA(Player*);
-void DisableGroupB(Player*);
-void EnableGroupA(Player*);
-void EnableGroupB(Player*);
+void DisableBrushGroup(Player*);
+void DisableBlastGroup(Player*);
+void EnableBrushGroup(Player*);
+void EnableBlastGroup(Player*);
 void DisablePaintThinner(Player*, bool);
 void DisableSketches(Player*, bool);
 Inventory* FindInventory(EntityView*);
 int CountSketches(Inventory*, const Name&);
 void SetDripsVisible(Player*, bool, int);
 
+Ability* FindAbility(Player*, const AbilityList&, const Name&);
+Ability* FindBlastAbility(Player*, const Name&);
+Ability* FindBrushAbility(Player*, const Name&);
+const char* Intern(const char*);
+int CompareNames(const char*, const char*);
+
+#ifdef RANGE_PlayerAbilityGroups
+void DisableBrushGroup(Player* player) {
+    for (int i = 0; i < player->brushGroup.count; ++i) {
+        Ability* ability = player->brushGroup[i];
+        ability->Disable(scriptNames + 0x209A, 0);
+    }
+}
+
+void DisableBlastGroup(Player* player) {
+    for (int i = 0; i < player->blastGroup.count; ++i) {
+        Ability* ability = player->blastGroup[i];
+        ability->Disable(scriptNames + 0x209A, 0);
+    }
+}
+#endif
+
+#ifdef RANGE_PlayerAbilityLookup
+Ability* FindBlastAbility(Player* player, const Name& name) {
+    return FindAbility(player, player->blastGroup, name);
+}
+
+Ability* FindBrushAbility(Player* player, const Name& name) {
+    return FindAbility(player, player->brushGroup, name);
+}
+
+Ability* FindSketch(Player* player, const Name& name) {
+    return FindAbility(player, player->sketches, name);
+}
+
+inline bool SameName(const Name& lhs, const Name& rhs) {
+    if (lhs.text == rhs.text)
+        return true;
+    if (!rhs.text || !lhs.text)
+        return false;
+    return CompareNames(lhs.text, rhs.text) == 0;
+}
+
+Ability* FindAbility(Player*, const AbilityList& list, const Name& name) {
+    for (int i = 0; i < list.count; ++i) {
+        ReturnedName candidate = list[i]->GetName();
+        bool matches = SameName(candidate, name);
+        ReleaseName(&candidate);
+
+        if (matches)
+            return list[i];
+    }
+    return 0;
+}
+#endif
+
+#ifdef RANGE_PlayerAbilityFlags
+void DisablePaintThinner(Player* player, bool disabled) {
+    // Retail also toggles Jump here. It shares the Brush list.
+    Name blast = {Intern(scriptNames + 0x4CAF)};
+    Ability* ability = FindBlastAbility(player, blast);
+    ReleaseName(&blast);
+    if (ability)
+        ability->SetDisabled(disabled);
+
+    Name brush = {Intern(scriptNames + 0x78E0)};
+    ability = FindBrushAbility(player, brush);
+    ReleaseName(&brush);
+    if (ability)
+        ability->SetDisabled(disabled);
+
+    Name jump = {Intern(scriptNames + 0x78E6)};
+    ability = FindBrushAbility(player, jump);
+    ReleaseName(&jump);
+    if (ability)
+        ability->SetDisabled(disabled);
+}
+
+void DisableSketches(Player* player, bool disabled) {
+    for (int i = 0; i < player->sketches.count; ++i) {
+        Ability* ability = player->sketches[i];
+        ability->SetDisabled(disabled);
+    }
+}
+#endif
+
+#ifdef RANGE_PlayerCommands
 #pragma dont_inline on
 void SetCombatIdle(Player* player, bool enabled) {
     player->stayInCombatIdle = enabled;
@@ -164,8 +284,8 @@ int DisableAbilities_Player(ScriptState* state) {
     PopEntityPointer(&args, entity);
     if (entity) {
         if (Player* player = FindPlayer(entity)) {
-            DisableGroupA(player);
-            DisableGroupB(player);
+            DisableBrushGroup(player);
+            DisableBlastGroup(player);
         }
     }
     ReleaseArgs(&args, -1);
@@ -180,8 +300,8 @@ int EnableAbilities_Player(ScriptState* state) {
     PopEntityPointer(&args, entity);
     if (entity) {
         if (Player* player = FindPlayer(entity)) {
-            EnableGroupA(player);
-            EnableGroupB(player);
+            EnableBrushGroup(player);
+            EnableBlastGroup(player);
         }
     }
     ReleaseArgs(&args, -1);
@@ -326,4 +446,5 @@ int PlayerSetDripsVisible(ScriptState* state) {
     ReleaseArgs(&args, -1);
     return 0;
 }
+#endif
 }

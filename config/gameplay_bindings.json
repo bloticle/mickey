@@ -726,7 +726,29 @@
     "ReturnToLastSolidGround": "fn_1_9C11C",
     "SetStompHeightJumpMultiplier": "fn_1_9790C"
   },
-  "MickeyPlayerControllerComponent": {
+  "PlayerAbilityFlags": {
+    "scriptNames": "lbl_1_rodata_780",
+    "DisablePaintThinner": "fn_1_92870",
+    "DisableSketches": "fn_1_92990",
+    "ReleaseName": "fn_1_ABC",
+    "FindBlastAbility": "fn_1_8B114",
+    "FindBrushAbility": "fn_1_8B120",
+    "Intern": "fn_8046F6C0"
+  },
+  "PlayerAbilityGroups": {
+    "scriptNames": "lbl_1_rodata_780",
+    "DisableBrushGroup": "fn_1_89F60",
+    "DisableBlastGroup": "fn_1_89FDC"
+  },
+  "PlayerAbilityLookup": {
+    "ReleaseName": "fn_1_ABC",
+    "FindBlastAbility": "fn_1_8B114",
+    "FindBrushAbility": "fn_1_8B120",
+    "FindSketch": "fn_1_8B12C",
+    "FindAbility": "fn_1_8B138",
+    "CompareNames": "fn_8050388C"
+  },
+  "PlayerCommands": {
     "scriptNames": "lbl_1_rodata_780",
     "world": "lbl_1_bss_111C0",
     "Count": "fn_1_278298",
@@ -744,10 +766,10 @@
     "PopEntityPointer": "fn_1_278B30",
     "FindPlayer": "fn_1_57F8",
     "PlayerFromHandle": "fn_1_57B0",
-    "DisableGroupA": "fn_1_89F60",
-    "DisableGroupB": "fn_1_89FDC",
-    "EnableGroupA": "fn_1_89CF4",
-    "EnableGroupB": "fn_1_89D98",
+    "DisableBrushGroup": "fn_1_89F60",
+    "DisableBlastGroup": "fn_1_89FDC",
+    "EnableBrushGroup": "fn_1_89CF4",
+    "EnableBlastGroup": "fn_1_89D98",
     "DisablePaintThinner": "fn_1_92870",
     "DisableSketches": "fn_1_92990",
     "SetDripsVisible": "fn_1_8AE44",
