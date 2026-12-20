@@ -1,10 +1,12 @@
+#include "Entities/EntityLookup.h"
+#include "Name.h"
+
 // Retail name getter at .text+0x48490, dispatch table at .data+0x51DC.
 // State and callback names describe observed behavior.
 struct Event { unsigned short id; };
 struct EntityBase { char unknown[8]; };
 struct EntityView { char tag; };
 struct Entity : EntityBase, EntityView {};
-struct Handle { unsigned id; };
 struct ActorEntries { char opaque; };
 struct Actor {
     char unknown[0x28];
@@ -31,7 +33,6 @@ struct ChildList {
 struct Context { Actor* actor; Event* event; };
 struct SpinSettings { char unknown[0x1C]; float motionScale; };
 struct Motion;
-struct Name { const char* text; };
 struct Requirements;
 
 struct BeetleworxCrawlerSpin {
@@ -72,8 +73,6 @@ int BaseCheck(Spin*);
 int BaseCanRun(Spin*, Context*, void*);
 void ToggleSpin(Spin*, int);
 extern const char behaviorStrings[];
-const char* Intern(const char*);
-void Release(Name*);
 int FindRequirement(Requirements*, const Name&);
 void AddRequirement(Requirements*, const Name&);
 
@@ -103,7 +102,7 @@ void GatherRequirements(Spin*, Requirements* list) {
     Name reach = {Intern(behaviorStrings + 0x4B6D)}; // ReachMostValuedTarget
     if (FindRequirement(list, reach) == -1)
         AddRequirement(list, reach);
-    Release(&reach);
+    ReleaseName(&reach);
 }
 #endif
 
@@ -143,7 +142,6 @@ void ExitSpin(Spin* self, Context* context) {
 }
 
 // Context and effect member names remain provisional.
-struct World;
 struct Collider;
 #if defined(DRAFT_CrawlerControl) || defined(RANGE_CrawlerToggle) || defined(RANGE_CrawlerContacts) || defined(RANGE_CrawlerChildren)
 #include "EntityCollision.h"
@@ -159,9 +157,7 @@ struct EntityComponents {
 };
 
 extern "C" {
-extern World* world;
 extern unsigned char effectType;
-EntityView* Resolve(World*, const Handle&);
 Collider* GetCollider(EntityView*);
 const unsigned char& IsActive(Collider*);
 unsigned long long BeginChildren(ChildList*);
@@ -178,8 +174,6 @@ const Handle& Current(ChildIterator*);
 void Advance(ChildIterator*);
 int Different(ChildIterator*, ChildIterator*);
 void SetDeferred(Spin*, int);
-const char* Intern(const char*);
-void Release(Name*);
 void StartEffect(EntityView*, Name*, int);
 void StopEffect(EntityView*, Name*, int);
 void* GetLookup(void*);
@@ -479,11 +473,11 @@ void UpdateEffect(Spin* self, int enabled) {
     if (enabled) {
         Name name = {Intern(self->effects->effect)};
         StartEffect(Lookup(self->effectOwner), &name, 0);
-        Release(&name);
+        ReleaseName(&name);
     } else {
         Name name = {Intern(self->effects->effect)};
         StopEffect(Lookup(self->effectOwner), &name, 1);
-        Release(&name);
+        ReleaseName(&name);
     }
 }
 

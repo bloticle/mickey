@@ -24,7 +24,7 @@ void SetStompHeightJumpMultiplier(MotionProperties* self, float multiplier) {
 #endif
 
 #if defined(RANGE_MotionScripts) || defined(RANGE_MotionRegistration)
-#include "../Scripting/ScriptArgs.h"
+#include "Scripting/ScriptArgs.h"
 extern "C" {
 int ScriptReturnToLastSolidGround(ScriptState*);
 int Script_SetStompHeightJumpMultiplier(ScriptState*);
@@ -46,7 +46,7 @@ inline EntityView* PopEntity(ScriptArgs& args, Handle& handle) {
 int ScriptReturnToLastSolidGround(ScriptState* state) {
     ScriptArgs args = {state};
     CheckCount(args, 1, scriptNames + 0x7E03, returnCount);
-    Handle handle = {0};
+    Handle handle;
     if (MotionProperties* motion = FindMotion(PopEntity(args, handle)))
         ReturnToLastSolidGround(motion);
     ReleaseArgs(&args, -1);
@@ -56,7 +56,7 @@ int ScriptReturnToLastSolidGround(ScriptState* state) {
 int Script_SetStompHeightJumpMultiplier(ScriptState* state) {
     ScriptArgs args = {state};
     CheckCount(args, 2, scriptNames + 0x7E21, stompCount);
-    Handle handle = {0};
+    Handle handle;
     float multiplier;
     PopFloat(&args, multiplier);
     if (MotionProperties* motion = FindMotion(PopEntity(args, handle)))
@@ -68,7 +68,7 @@ int Script_SetStompHeightJumpMultiplier(ScriptState* state) {
 int MMC_SetLedgeGrabEnabled(ScriptState* state) {
     ScriptArgs args = {state};
     CheckCount(args, 2, scriptNames + 0x7E45, ledgeCount);
-    Handle handle = {0};
+    Handle handle;
     bool enabled;
     PopBool(&args, enabled);
     if (EntityView* entity = PopEntity(args, handle)) {
@@ -86,7 +86,7 @@ int MMC_SetLedgeGrabEnabled(ScriptState* state) {
 int MMC_SetWallPushingEnabled(ScriptState* state) {
     ScriptArgs args = {state};
     CheckCount(args, 2, scriptNames + 0x7E5D, wallCount);
-    Handle handle = {0};
+    Handle handle;
     bool enabled;
     PopBool(&args, enabled);
     if (EntityView* entity = PopEntity(args, handle)) {
@@ -255,11 +255,8 @@ extern "C" bool Motion_CanLedgeGrabFromState(const void*, int state) {
     return false;
 }
 
-struct World;
 extern "C" {
-extern World* world;
 extern const unsigned ledgeFilter;
-EntityView* Resolve(World*,const Handle&);
 void RestoreCollision(EntityView*);
 void FilterCollision(EntityView*,EntityView*,unsigned);
 

@@ -1,4 +1,4 @@
-#include "../../Engine/Scripting/ScriptArgs.h"
+#include "Scripting/ScriptArgs.h"
 
 struct Hud;
 struct Screen {
@@ -107,13 +107,8 @@ int HideReticleOnly(ScriptState* state) {
     return 0;
 }
 struct UI;
-struct Name { const char* text; };
 struct CursorData { int type, x, y; };
 extern UI* ui;
-extern const char* emptyName;
-void PopInt(ScriptArgs*, int&);
-void PopName(ScriptArgs*, Name&);
-void ReleaseName(Name*);
 int Compare(const char*, const char*);
 void SetVariable(UI*, const char*, const CursorData&, int);
 void CallMovie(UI*, const char*, const char*, const char*);

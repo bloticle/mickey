@@ -3,6 +3,7 @@ import json
 from pathlib import Path
 from struct import unpack_from
 
+from tools.gameplay_bindings import gameplay_bindings
 from tools.float_properties import descriptor_data
 from tools.rel_batch import owner_path, ranges
 from tools.rel_diff import reference
@@ -12,7 +13,7 @@ def callbacks():
     module, text, refs, symbols = reference()
     pool, _ = descriptor_data()
     groups = json.loads(Path('config/script_registry.json').read_text())
-    motion = json.loads(Path('config/gameplay_bindings.json').read_text())['MotionRegistration']
+    motion = gameplay_bindings()['MotionRegistration']
     groups['MotionRegistration'] = motion
     register = symbols[motion['RegisterFunction']][2]
     remaining = set(groups)

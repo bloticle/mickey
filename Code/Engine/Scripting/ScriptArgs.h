@@ -1,8 +1,8 @@
 #pragma once
-#include "../Scripting/ScriptRegistry.h"
+#include "Scripting/ScriptRegistry.h"
+#include "Entities/EntityLookup.h"
+#include "Name.h"
 
-struct Handle;
-struct EntityView;
 extern "C" {
 struct ScriptArgs { ScriptState* state; };
 struct Message {
@@ -11,8 +11,6 @@ struct Message {
     char padding;
     char text[1024];
 };
-struct World;
-extern World* world;
 int Count(ScriptArgs*);
 void InitMessage(Message*, char*, unsigned, const char*);
 void AppendString(Message*, const char*);
@@ -24,7 +22,13 @@ void PopHandle(ScriptArgs*, Handle&);
 void PopBool(ScriptArgs*, bool&);
 void PopFloat(ScriptArgs*, float&);
 void ReleaseArgs(ScriptArgs*, int);
-EntityView* Resolve(World*, const Handle&);
+void PopInt(ScriptArgs*, int&);
+void PopEntityPointer(ScriptArgs*, EntityView*&);
+void PopName(ScriptArgs*, Name&);
+void PushBool(ScriptArgs*, bool);
+void PushInt(ScriptArgs*, int);
+void PushHandle(ScriptArgs*, const Handle&);
+
 inline Message& AddName(Message& message, const char* name) {
     if (message.full)
         return message;

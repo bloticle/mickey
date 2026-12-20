@@ -5214,6 +5214,18 @@ Code/Engine/Components/PlayerAbilityFlags.cpp:
 Code/Engine/Components/MotionScripts.cpp:
     .text start:0x0009C364 end:0x0009C8A4
 
+Code/Engine/Scripting/ScriptStack.cpp:
+    .text start:0x00278298 end:0x002782C8
+
+Code/Engine/Scripting/ScriptValues.cpp:
+    .text start:0x00278354 end:0x00278374
+
+Code/Engine/Scripting/ScriptConversions.cpp:
+    .text start:0x002783F4 end:0x00278968
+
+Code/Engine/Scripting/ScriptEntities.cpp:
+    .text start:0x00278A04 end:0x00278C40
+
 Code/Engine/Scripting/Scripts_SetCombatIntensityBias.cpp:
     .text start:0x000027B4 end:0x0000287C
 

@@ -1,3 +1,5 @@
+#include "Entities/EntityHandle.h"
+
 // Controller logic and script commands. Letterbox names have script-wrapper
 // evidence. Remaining pass roles, parameter types and class names are provisional.
 // EM1 secondary interfaces are eight bytes after their reference-counted bases.
@@ -49,11 +51,6 @@ struct GeneralEntity : ReferenceBase, Entity {
     char unknown2C[24];
     unsigned char* fastLookup;
 };
-struct Handle {
-    unsigned id;
-    Handle() : id(0) {}
-    Handle(const Handle& h) : id(h.id) {}
-};
 struct PassHeader { unsigned unknown; };
 struct CameraPass : PassHeader {
     virtual void unknown_08() = 0;
@@ -96,7 +93,6 @@ struct CameraPass : PassHeader {
     virtual void PivotSnap(bool) = 0;
 };
 
-struct World { char reserved[0x68]; Handle player; };
 struct PassPool;
 struct ShakePool { unsigned char firstByte; };
 struct Controller {
@@ -195,7 +191,6 @@ void SetAmplitudeX(ShakeSettings* self, float value) { self->amplitudeX = value;
 #elif !defined(CAMERA_SCRIPTS)
 extern "C" {
 extern LetterboxService* letterboxService;
-extern World* world;
 extern unsigned char targetLookup;
 int CameraPass_IsActive(CameraPass*);
 void Camera_ResetPass(Controller*);
@@ -350,7 +345,7 @@ int Camera_IsRootPassActive(Controller* camera) {
 }
 
 #else
-#include "../../Engine/Scripting/ScriptArgs.h"
+#include "Scripting/ScriptArgs.h"
 
 // The angle commands cache the base of the shared constant pool.
 struct ViewConstants {
@@ -372,9 +367,6 @@ extern Controller* camera;
 // Hint fields use -FLT_MAX to keep a value and FLT_MAX to clear it.
 extern const float zoomDuration, zero, keep, clearValue, shortBlend;
 extern const ViewConstants angles;
-void PushBool(ScriptArgs*, bool);
-void PopInt(ScriptArgs*, int&);
-void PushHandle(ScriptArgs*, const Handle&);
 void PushVector(ScriptArgs*, const CameraPosition&);
 void Camera_ToggleLetterbox(Controller*);
 bool Camera_GetLetterbox(const Controller*);

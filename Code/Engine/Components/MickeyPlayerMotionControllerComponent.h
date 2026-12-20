@@ -1,4 +1,5 @@
 #pragma once
+#include "Entities/EntityLookup.h"
 
 struct Prefix { char unknown[8]; };
 struct EntityView { char unknown; };
@@ -418,7 +419,6 @@ struct Collider {
 };
 #endif
 struct Body { char unknown[0xE8]; unsigned char kind; };
-struct Handle { unsigned id; };
 struct Ledge {
     char unknown[8];
     Handle entity;

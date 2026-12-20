@@ -1,14 +1,5 @@
-#include "../Scripting/ScriptArgs.h"
+#include "Scripting/ScriptArgs.h"
 
-struct Handle { unsigned id; };
-struct World {
-    char unknown[0x68];
-    Handle player;
-};
-struct Name {
-    const char* text;
-    const char* GetText() const { return text; }
-};
 // A nontrivial name returned by value uses a caller-owned result slot.
 struct ReturnedName : Name { ReturnedName(const ReturnedName&); };
 // Unknown virtual slots retain their Wii byte offsets.
@@ -60,15 +51,7 @@ struct Brush;
 struct Inventory;
 
 extern "C" {
-extern const char* emptyName;
 // The ability commands use the shared "All" reason string at scriptNames + 0x209A.
-void PopEntityPointer(ScriptArgs*, EntityView*&);
-void PopName(ScriptArgs*, Name&);
-void PopInt(ScriptArgs*, int&);
-void ReleaseName(Name*);
-void PushInt(ScriptArgs*, int);
-void PushHandle(ScriptArgs*, const Handle&);
-void GetHandle(Handle*, World*, EntityView*);
 Player* FindPlayer(EntityView*);
 Player* PlayerFromHandle(const Handle&);
 Brush* GetBrush(Player*);
@@ -88,8 +71,6 @@ void SetDripsVisible(Player*, bool, int);
 Ability* FindAbility(Player*, const AbilityList&, const Name&);
 Ability* FindBlastAbility(Player*, const Name&);
 Ability* FindBrushAbility(Player*, const Name&);
-const char* Intern(const char*);
-int CompareNames(const char*, const char*);
 
 #ifdef RANGE_PlayerEnableGroups
 void EnableBrushGroup(Player* player) {
@@ -234,7 +215,7 @@ extern int ActivatePaintBrushArgs;
 int ActivatePaintBrush(ScriptState* state) {
     ScriptArgs args = {state};
     CheckCount(args, 1, scriptNames + 0x765F, ActivatePaintBrushArgs);
-    Handle handle = {0};
+    Handle handle;
     PopHandle(&args, handle);
     World* registry = world;
     EntityView* entity = handle.id == 0 ? 0 : Resolve(registry, handle);
@@ -270,7 +251,7 @@ int GetAutoTarget_Player(ScriptState* state) {
         ReleaseArgs(&args, -1);
         return 1;
     }
-    Handle target;
+    Handle target(Handle::ForWrite);
     EntityView* selected = player->autoTarget;
     World* lookup = world;
     if (!selected)
@@ -286,7 +267,7 @@ extern int DisableAbility_PlayerArgs;
 int DisableAbility_Player(ScriptState* state) {
     ScriptArgs args = {state};
     CheckCount(args, 2, scriptNames + 0x76AE, DisableAbility_PlayerArgs);
-    Handle handle = {0};
+    Handle handle;
     Name name = {emptyName};
     PopName(&args, name);
     PopHandle(&args, handle);
@@ -313,7 +294,7 @@ extern int EnableAbility_PlayerArgs;
 int EnableAbility_Player(ScriptState* state) {
     ScriptArgs args = {state};
     CheckCount(args, 3, scriptNames + 0x76D4, EnableAbility_PlayerArgs);
-    Handle handle = {0};
+    Handle handle;
     Name name = {emptyName};
     int value;
     PopInt(&args, value);
@@ -374,7 +355,7 @@ extern int PlayerHasPaintThinnerAbilitiesArgs;
 int PlayerHasPaintThinnerAbilities(ScriptState* state) {
     ScriptArgs args = {state};
     CheckCount(args, 1, scriptNames + 0x7720, PlayerHasPaintThinnerAbilitiesArgs);
-    Handle current;
+    Handle current(Handle::ForWrite);
     bool enabled;
     PopBool(&args, enabled);
     current = world->player;
@@ -390,7 +371,7 @@ int PlayerHasPaintThinnerAbilitiesSD(ScriptState* state) {
     CheckCount(args, 2, scriptNames + 0x7738, PlayerHasPaintThinnerAbilitiesSDArgs);
     // The SD command consumes an entity but always updates the current player.
     EntityView* unused;
-    Handle current;
+    Handle current(Handle::ForWrite);
     bool enabled;
     PopBool(&args, enabled);
     PopEntityPointer(&args, unused);
@@ -405,7 +386,7 @@ extern int PlayerHasSketchAbilitiesArgs;
 int PlayerHasSketchAbilities(ScriptState* state) {
     ScriptArgs args = {state};
     CheckCount(args, 1, scriptNames + 0x7752, PlayerHasSketchAbilitiesArgs);
-    Handle current;
+    Handle current(Handle::ForWrite);
     bool enabled;
     PopBool(&args, enabled);
     current = world->player;
@@ -421,7 +402,7 @@ int PlayerHasSketchAbilitiesSD(ScriptState* state) {
     CheckCount(args, 2, scriptNames + 0x776B, PlayerHasSketchAbilitiesSDArgs);
     // The SD command consumes an entity but always updates the current player.
     EntityView* unused;
-    Handle current;
+    Handle current(Handle::ForWrite);
     bool enabled;
     PopBool(&args, enabled);
     PopEntityPointer(&args, unused);
@@ -436,7 +417,7 @@ extern int GetSketchCountArgs;
 int GetSketchCount(ScriptState* state) {
     ScriptArgs args = {state};
     CheckCount(args, 2, scriptNames + 0x7786, GetSketchCountArgs);
-    Handle handle = {0};
+    Handle handle;
     Name name = {emptyName};
     PopName(&args, name);
     PopHandle(&args, handle);
@@ -472,7 +453,7 @@ extern int SetStayInCombatIdleArgs;
 int SetStayInCombatIdle(ScriptState* state) {
     ScriptArgs args = {state};
     CheckCount(args, 2, scriptNames + 0x7795, SetStayInCombatIdleArgs);
-    Handle handle = {0};
+    Handle handle;
     bool enabled;
     PopBool(&args, enabled);
     PopHandle(&args, handle);

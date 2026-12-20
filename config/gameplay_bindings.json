@@ -32,11 +32,11 @@
     "UpdateDefault": "fn_1_739B4"
   },
   "CameraController": {
+    "$engine": "world Resolve",
     "CameraPass_IsActive": "fn_1_1DB12C",
     "Camera_ResetPass": "fn_1_B67C",
     "Camera_GetPass": "fn_1_1DA374",
     "Target_SetActive": "fn_1_6EAB0",
-    "Resolve": "fn_1_1238F4",
     "LookupTypes": "fn_1_E24",
     "FindIndex": "fn_1_D78",
     "CameraPass_Configure": "fn_1_1DC760",
@@ -49,7 +49,6 @@
     "PassPool_Count": "fn_1_129184",
     "CameraPass_Release": "fn_1_1DAFE8",
     "PassPool_Acquire": "fn_1_129200",
-    "world": "lbl_1_bss_111C0",
     "letterboxService": "lbl_80767378",
     "targetLookup": "lbl_1_bss_5F8",
     "Camera_StartAlternatePass": "fn_1_B904",
@@ -87,30 +86,29 @@
     "jumpTolerance": "lbl_1_rodata_E8"
   },
   "GuardianManagerComponent": {
+    "$engine": "world Resolve",
     "GetPosition": "fn_1_296B00",
     "GetNearestEnemyAI": "fn_1_8576C",
     "Unleash": "fn_1_81FF0",
     "GetIndexOfFirstIdleGuardian": "fn_1_86CD8",
-    "Resolve": "fn_1_1238F4",
     "GetGuardianController": "fn_1_7D5C0",
     "IsIdle": "fn_1_7E758",
     "GuardianManager_UnleashGuardians": "fn_1_8225C",
-    "GuardianManager_UnleashOneGuardian": "fn_1_822FC",
-    "world": "lbl_1_bss_111C0"
+    "GuardianManager_UnleashOneGuardian": "fn_1_822FC"
   },
   "GuardianManagerIdle": {
+    "$engine": "world Resolve",
     "GetPosition": "fn_1_296B00",
     "GetNearestEnemyAI": "fn_1_8576C",
     "Unleash": "fn_1_81FF0",
     "GetIndexOfFirstIdleGuardian": "fn_1_86CD8",
-    "Resolve": "fn_1_1238F4",
     "GetGuardianController": "fn_1_7D5C0",
     "IsIdle": "fn_1_7E758",
     "GuardianManager_UnleashGuardians": "fn_1_8225C",
-    "GuardianManager_UnleashOneGuardian": "fn_1_822FC",
-    "world": "lbl_1_bss_111C0"
+    "GuardianManager_UnleashOneGuardian": "fn_1_822FC"
   },
   "BrushRelease": {
+    "$engine": "Intern ReleaseName",
     "AsProjectile": "fn_1_A9DEC",
     "FindProjectile": "fn_1_A9E0C",
     "ReleaseStreamEntity": "fn_1_A9E94",
@@ -122,9 +120,7 @@
     "ReleaseProjectile": "fn_1_38EA78",
     "ResolveStreamHandle": "fn_1_1238F4",
     "GetPlayerController": "fn_1_57F8",
-    "Intern": "fn_8046F6C0",
     "FindBrush": "fn_1_8B120",
-    "ReleaseName": "fn_1_ABC",
     "GetPosition": "fn_1_296B00",
     "SetPosition": "fn_1_296720",
     "CastStream": "fn_1_36C8",
@@ -249,9 +245,9 @@
     "ConstructPhysicsJigsawComponent": "fn_1_371A7C"
   },
   "BrushFacing": {
+    "$engine": "ReleaseName",
     "Brush_GetFacing": "fn_1_A7F70",
     "RetainName": "fn_1_1128",
-    "ReleaseName": "fn_1_ABC",
     "LookupPart": "fn_1_2987E8",
     "GetOwnerFacing": "fn_1_2970D0",
     "GetSkeleton": "fn_1_CD0",
@@ -260,8 +256,8 @@
     "GetRoot": "fn_1_296A48"
   },
   "BrushOrigin": {
+    "$engine": "ReleaseName",
     "RetainName": "fn_1_1128",
-    "ReleaseName": "fn_1_ABC",
     "LookupPart": "fn_1_2987E8",
     "GetSkeleton": "fn_1_CD0",
     "GetJointTransform": "fn_1_2F2FCC",
@@ -271,37 +267,33 @@
     "GetPosition": "fn_1_296B00"
   },
   "GuardianManagerHint": {
+    "$engine": "world Resolve",
     "GetHint": "fn_1_81C10",
     "Hint_GetType": "fn_1_8011C",
     "Hint_GetGuardian": "fn_1_80034",
-    "Resolve": "fn_1_1238F4",
-    "GuardianManager_IsValidHint": "fn_1_85DC0",
-    "world": "lbl_1_bss_111C0"
+    "GuardianManager_IsValidHint": "fn_1_85DC0"
   },
   "GuardianManagerRemove": {
+    "$engine": "world Resolve",
     "GetHint": "fn_1_81C10",
-    "Resolve": "fn_1_1238F4",
     "RemoveGuardian": "fn_1_864B4",
-    "GuardianManager_RemoveGuardians": "fn_1_86448",
-    "world": "lbl_1_bss_111C0"
+    "GuardianManager_RemoveGuardians": "fn_1_86448"
   },
   "GuardianManagerVisibility": {
+    "$engine": "world Resolve",
     "GetHint": "fn_1_81C10",
-    "Resolve": "fn_1_1238F4",
     "PlayGuardianAudio": "fn_1_31C4B8",
     "SetHidden": "fn_1_297700",
     "GuardianManager_SetGuardiansVisible": "fn_1_86A9C",
-    "world": "lbl_1_bss_111C0",
     "guardianStrings": "lbl_1_rodata_780"
   },
   "GuardianManagerPending": {
+    "$engine": "world Resolve",
     "GetHint": "fn_1_81C10",
-    "Resolve": "fn_1_1238F4",
     "Unleash": "fn_1_81FF0",
     "Hint_Assign": "fn_1_80040",
     "Dispatch": "fn_1_1F42F4",
     "GuardianManager_ActivatePendingHint": "fn_1_86BA4",
-    "world": "lbl_1_bss_111C0",
     "eventBase": "lbl_1_data_9510",
     "guardianEvent": "lbl_1_data_8F98",
     "eventManager": "lbl_1_bss_1CFC8"
@@ -319,12 +311,11 @@
     "motionProperties": "lbl_1_bss_A90"
   },
   "MotionLedge": {
+    "$engine": "world Resolve",
     "Motion_CanLedgeGrabFromState": "fn_1_99FA0",
     "Motion_SetCollisionWithLedgeGrabEntity": "fn_1_99FD8",
-    "Resolve": "fn_1_1238F4",
     "RestoreCollision": "fn_1_297F44",
     "FilterCollision": "fn_1_297D58",
-    "world": "lbl_1_bss_111C0",
     "ledgeFilter": "lbl_1_rodata_11338"
   },
   "MotionContacts": {
@@ -346,6 +337,7 @@
     "NotifyOwner": "fn_1_298E74"
   },
   "GuardianHintPriority": {
+    "$engine": "world",
     "BeginHints": "fn_1_7F9B4",
     "NextHint": "fn_1_125738",
     "Retain": "fn_1_1128",
@@ -354,7 +346,6 @@
     "Release": "fn_1_ABC",
     "MakeHandle": "fn_1_12397C",
     "GetHighestPriorityHint": "fn_1_85934",
-    "world": "lbl_1_bss_111C0",
     "minPriority": "lbl_1_rodata_438",
     "zero": "lbl_1_rodata_8",
     "hintProperties": "lbl_1_bss_934"
@@ -409,7 +400,7 @@
     "eventManager": "lbl_1_bss_1CFC8"
   },
   "PlayerHealthState": {
-    "Resolve": "fn_1_1238F4",
+    "$engine": "Resolve",
     "FindHealth": "fn_1_1329C",
     "ReadState": "fn_1_324A00",
     "WriteState": "fn_1_324A08",
@@ -442,8 +433,8 @@
     "GetRotation": "fn_1_2970D0"
   },
   "HealthState": {
+    "$engine": "Resolve",
     "GetPlayerHealthState": "fn_1_324A10",
-    "Resolve": "fn_1_1238F4",
     "FindHealth": "fn_1_1329C",
     "ReadState": "fn_1_324A00",
     "WriteState": "fn_1_324A08",
@@ -478,13 +469,13 @@
     "GetConstFilter": "fn_1_242E84"
   },
   "HealthNotification": {
+    "$engine": "Resolve Intern",
     "AccumulateDamage": "fn_1_324C28",
     "NotifyPlayerHealth": "fn_1_324DF4",
     "ReadHealthRecord": "fn_1_324EF8",
     "CheckHealth": "fn_1_324B78",
     "GetController": "fn_1_B858",
     "GetMotionState": "fn_1_306758",
-    "Resolve": "fn_1_1238F4",
     "Release": "fn_1_ABC",
     "InitUpdate": "fn_1_20D8A8",
     "SetOperation": "fn_1_20D964",
@@ -494,20 +485,18 @@
     "SendUpdate": "fn_1_20DDE0",
     "DestroyUpdate": "fn_1_20D900",
     "RoundDamage": "fn_80023DF0",
-    "Intern": "fn_8046F6C0",
     "threshold": "lbl_1_rodata_1A648",
     "enabledDamageTypes": "lbl_1_bss_282B4",
     "registryInstance": "lbl_1_bss_111C0",
     "healthStrings": "lbl_1_rodata_1A814"
   },
   "CrawlerEvents": {
+    "$engine": "Intern ReleaseName",
     "CheckSpin": "fn_1_4B504",
     "BaseCheck": "fn_1_19ED90",
     "BaseCanRun": "fn_1_19F034",
     "ToggleSpin": "fn_1_4B0D8",
     "behaviorStrings": "lbl_1_rodata_780",
-    "Intern": "fn_8046F6C0",
-    "Release": "fn_1_ABC",
     "FindRequirement": "fn_1_4A760",
     "AddRequirement": "fn_1_4A5DC",
     "CanSpin": "fn_1_4A490",
@@ -573,27 +562,22 @@
     "zeroTime": "lbl_1_rodata_8"
   },
   "CrawlerTarget": {
+    "$engine": "world Resolve",
     "CheckSpin": "fn_1_4B504",
     "FirstChildActive": "fn_1_4B594",
     "ChildCollider": "fn_1_4B230",
-    "IsActive": "fn_1_37B7BC",
-    "world": "lbl_1_bss_111C0",
-    "Resolve": "fn_1_1238F4"
+    "IsActive": "fn_1_37B7BC"
   },
   "CrawlerHandle": {
+    "$engine": "world Resolve",
     "ChildCollider": "fn_1_4B230",
-    "GetCollider": "fn_1_3B70C",
-    "world": "lbl_1_bss_111C0",
-    "Resolve": "fn_1_1238F4"
+    "GetCollider": "fn_1_3B70C"
   },
   "CrawlerEffects": {
+    "$engine": "world Resolve Intern ReleaseName",
     "UpdateEffect": "fn_1_4B5F4",
     "StartEffect": "fn_1_31B6D4",
-    "StopEffect": "fn_1_31BB54",
-    "Intern": "fn_8046F6C0",
-    "Release": "fn_1_ABC",
-    "world": "lbl_1_bss_111C0",
-    "Resolve": "fn_1_1238F4"
+    "StopEffect": "fn_1_31BB54"
   },
   "CrawlerLookup": {
     "FindEffectController": "fn_1_4B770",
@@ -602,6 +586,7 @@
     "FindTypeIndex": "fn_1_D78"
   },
   "CrawlerDeferred": {
+    "$engine": "world Resolve",
     "SetDeferred": "fn_1_4B83C",
     "deferredEffects": "lbl_1_bss_208",
     "BeginEffects": "fn_1_11FF70",
@@ -610,9 +595,7 @@
     "AdvanceEffect": "fn_1_120108",
     "HasMoreEffects": "fn_1_1200EC",
     "StartEffect": "fn_1_31B6D4",
-    "StopEffect": "fn_1_31BB54",
-    "world": "lbl_1_bss_111C0",
-    "Resolve": "fn_1_1238F4"
+    "StopEffect": "fn_1_31BB54"
   },
   "CrawlerToggle": {
     "ToggleSpin": "fn_1_4B0D8",
@@ -627,6 +610,7 @@
     "ChildCollider": "fn_1_4B230"
   },
   "CrawlerContacts": {
+    "$engine": "world Resolve",
     "UpdateDeferredContacts": "fn_1_4B95C",
     "GetHandlePosition": "fn_1_296850",
     "GetBasisAxis": "fn_1_296FCC",
@@ -635,9 +619,7 @@
     "Current": "fn_1_120118",
     "Advance": "fn_1_12013C",
     "Different": "fn_1_120120",
-    "ChildCollider": "fn_1_4B230",
-    "world": "lbl_1_bss_111C0",
-    "Resolve": "fn_1_1238F4"
+    "ChildCollider": "fn_1_4B230"
   },
   "CrawlerMode": {
     "IsSpinPhase": "fn_1_4B5D0"
@@ -648,15 +630,14 @@
     "UpdateController": "fn_1_4B6B8"
   },
   "CrawlerEntries": {
+    "$engine": "world Resolve",
     "ContainsEntity": "fn_1_4B41C",
     "InitCursor": "fn_1_1B9884",
     "BeginEntries": "fn_1_1BA0D0",
     "CurrentEntry": "fn_1_12014C",
     "NextEntry": "fn_1_1B9A80",
     "EndEntries": "fn_1_120024",
-    "HasEntry": "fn_1_120154",
-    "world": "lbl_1_bss_111C0",
-    "Resolve": "fn_1_1238F4"
+    "HasEntry": "fn_1_120154"
   },
   "CrawlerAttachment": {
     "UpdateSpinAttachment": "fn_1_4BC10",
@@ -676,10 +657,9 @@
     "FindEffectController": "fn_1_4B770"
   },
   "CrawlerOwner": {
+    "$engine": "world Resolve",
     "ControllerFromHandle": "fn_1_4B708",
-    "ControllerFromView": "fn_1_4B750",
-    "world": "lbl_1_bss_111C0",
-    "Resolve": "fn_1_1238F4"
+    "ControllerFromView": "fn_1_4B750"
   },
   "MotionSettings": {
     "SetStompVector": "fn_1_978F8",
@@ -688,7 +668,7 @@
     "WriteStompMultiplier": "fn_1_224684"
   },
   "MotionRegistration": {
-    "scriptNames": "lbl_1_rodata_780",
+    "$engine": "scriptNames",
     "ScriptReturnToLastSolidGround": "fn_1_9C364",
     "Script_SetStompHeightJumpMultiplier": "fn_1_9C49C",
     "MMC_SetLedgeGrabEnabled": "fn_1_9C5E4",
@@ -700,70 +680,40 @@
     "RegisterMotionScripts": "fn_1_9C8A4"
   },
   "MotionScripts": {
-    "scriptNames": "lbl_1_rodata_780",
+    "$engine": "world Resolve scriptNames Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopHandle PopBool PopFloat",
     "ScriptReturnToLastSolidGround": "fn_1_9C364",
     "Script_SetStompHeightJumpMultiplier": "fn_1_9C49C",
     "MMC_SetLedgeGrabEnabled": "fn_1_9C5E4",
     "MMC_SetWallPushingEnabled": "fn_1_9C754",
-    "world": "lbl_1_bss_111C0",
     "returnCount": "lbl_1_data_4D8",
     "stompCount": "lbl_1_data_4DC",
     "ledgeCount": "lbl_1_data_4E0",
     "wallCount": "lbl_1_data_4E4",
-    "Count": "fn_1_278298",
-    "InitMessage": "fn_1_146020",
-    "AppendString": "fn_1_146B50",
-    "AppendInt": "fn_1_1471D4",
-    "GetMessage": "fn_1_146AAC",
-    "ScriptError": "fn_1_2782A0",
-    "ReleaseMessage": "fn_1_146064",
-    "PopHandle": "fn_1_278AA8",
-    "PopBool": "fn_1_27853C",
-    "PopFloat": "fn_1_278750",
-    "ReleaseArgs": "fn_1_277AEC",
-    "Resolve": "fn_1_1238F4",
     "FindMotion": "fn_1_8BDFC",
     "ReturnToLastSolidGround": "fn_1_9C11C",
     "SetStompHeightJumpMultiplier": "fn_1_9790C"
   },
   "PlayerAbilityFlags": {
-    "scriptNames": "lbl_1_rodata_780",
+    "$engine": "Intern ReleaseName scriptNames",
     "DisablePaintThinner": "fn_1_92870",
     "DisableSketches": "fn_1_92990",
-    "ReleaseName": "fn_1_ABC",
     "FindBlastAbility": "fn_1_8B114",
-    "FindBrushAbility": "fn_1_8B120",
-    "Intern": "fn_8046F6C0"
+    "FindBrushAbility": "fn_1_8B120"
   },
   "PlayerAbilityGroups": {
-    "scriptNames": "lbl_1_rodata_780",
+    "$engine": "scriptNames",
     "DisableBrushGroup": "fn_1_89F60",
     "DisableBlastGroup": "fn_1_89FDC"
   },
   "PlayerAbilityLookup": {
-    "ReleaseName": "fn_1_ABC",
+    "$engine": "ReleaseName CompareNames",
     "FindBlastAbility": "fn_1_8B114",
     "FindBrushAbility": "fn_1_8B120",
     "FindSketch": "fn_1_8B12C",
-    "FindAbility": "fn_1_8B138",
-    "CompareNames": "fn_8050388C"
+    "FindAbility": "fn_1_8B138"
   },
   "PlayerCommands": {
-    "scriptNames": "lbl_1_rodata_780",
-    "world": "lbl_1_bss_111C0",
-    "Count": "fn_1_278298",
-    "InitMessage": "fn_1_146020",
-    "AppendString": "fn_1_146B50",
-    "AppendInt": "fn_1_1471D4",
-    "GetMessage": "fn_1_146AAC",
-    "ScriptError": "fn_1_2782A0",
-    "ReleaseMessage": "fn_1_146064",
-    "PopHandle": "fn_1_278AA8",
-    "PopBool": "fn_1_27853C",
-    "ReleaseArgs": "fn_1_277AEC",
-    "Resolve": "fn_1_1238F4",
-    "emptyName": "lbl_80696390",
-    "PopEntityPointer": "fn_1_278B30",
+    "$engine": "world Resolve GetHandle ReleaseName emptyName scriptNames Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopHandle PopBool PopInt PopEntityPointer PopName PushInt PushHandle",
     "FindPlayer": "fn_1_57F8",
     "PlayerFromHandle": "fn_1_57B0",
     "DisableBrushGroup": "fn_1_89F60",
@@ -776,16 +726,10 @@
     "GetBrush": "fn_1_1F18C",
     "SetBrushActive": "fn_1_20064",
     "SetCombatIdle": "fn_1_90CB0",
-    "PopName": "fn_1_278824",
-    "PopInt": "fn_1_2786C8",
-    "ReleaseName": "fn_1_ABC",
     "DisableAbility": "fn_1_8F05C",
     "EnableAbility": "fn_1_8ECE0",
     "FindInventory": "fn_1_13D64",
     "CountSketches": "fn_1_344AE8",
-    "PushInt": "fn_1_27830C",
-    "PushHandle": "fn_1_278410",
-    "GetHandle": "fn_1_12397C",
     "ActivatePaintBrush": "fn_1_90CB8",
     "ActivatePaintBrushArgs": "lbl_1_data_490",
     "GetAutoTarget_Player": "fn_1_90E28",
@@ -814,33 +758,21 @@
     "PlayerSetDripsVisibleArgs": "lbl_1_data_4C0"
   },
   "PlayerEnableGroups": {
-    "scriptNames": "lbl_1_rodata_780",
+    "$engine": "ReleaseName scriptNames",
     "EnableBrushGroup": "fn_1_89CF4",
     "EnableBlastGroup": "fn_1_89D98",
-    "ReleaseName": "fn_1_ABC",
     "EnableAbility": "fn_1_8ECE0"
   },
   "PlayerEnableSketches": {
-    "scriptNames": "lbl_1_rodata_780",
-    "ReleaseName": "fn_1_ABC",
+    "$engine": "Intern ReleaseName scriptNames",
     "EnableAbility": "fn_1_8ECE0",
     "FindInventory": "fn_1_13D64",
-    "Intern": "fn_8046F6C0",
     "defaultSketchAmount": "lbl_1_rodata_100",
     "GrantSketch": "fn_1_343884",
     "EnableAllSketches": "fn_1_89E3C"
   },
   "Hud": {
-    "scriptNames": "lbl_1_rodata_780",
-    "Count": "fn_1_278298",
-    "InitMessage": "fn_1_146020",
-    "AppendString": "fn_1_146B50",
-    "AppendInt": "fn_1_1471D4",
-    "GetMessage": "fn_1_146AAC",
-    "ScriptError": "fn_1_2782A0",
-    "ReleaseMessage": "fn_1_146064",
-    "PopFloat": "fn_1_278750",
-    "ReleaseArgs": "fn_1_277AEC",
+    "$engine": "ReleaseName emptyName scriptNames Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopBool PopFloat PopInt PopName",
     "hud": "lbl_1_bss_1CFCC",
     "screen": "lbl_1_bss_68",
     "defaultDuration": "lbl_1_rodata_D0",
@@ -870,15 +802,10 @@
     "ToggleHudVisibility": "fn_1_8024",
     "ToggleHudVisibilityArgs": "lbl_1_data_50",
     "ui": "lbl_1_bss_1CFDC",
-    "PopInt": "fn_1_2786C8",
-    "PopBool": "fn_1_27853C",
     "SetVariable": "fn_1_20B064",
     "CallMovie": "fn_1_20B7F4",
     "CallBool": "fn_1_20B6F0",
     "CallInt": "fn_1_20B4C8",
-    "PopName": "fn_1_278824",
-    "ReleaseName": "fn_1_ABC",
-    "emptyName": "lbl_80696390",
     "Compare": "fn_80019224",
     "SetScriptedReticleLocation": "fn_1_7AF8",
     "MoveScriptedReticleLocation": "fn_1_7A18",
@@ -886,26 +813,13 @@
     "SetScriptedReticleType": "fn_1_7C60"
   },
   "CameraFraming": {
-    "scriptNames": "lbl_1_rodata_780",
-    "Count": "fn_1_278298",
-    "InitMessage": "fn_1_146020",
-    "AppendString": "fn_1_146B50",
-    "AppendInt": "fn_1_1471D4",
-    "GetMessage": "fn_1_146AAC",
-    "ScriptError": "fn_1_2782A0",
-    "ReleaseMessage": "fn_1_146064",
-    "PopHandle": "fn_1_278AA8",
-    "PopBool": "fn_1_27853C",
-    "PopFloat": "fn_1_278750",
-    "ReleaseArgs": "fn_1_277AEC",
+    "$engine": "scriptNames Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopHandle PopBool PopFloat PopInt PushBool",
     "camera": "lbl_1_bss_78",
     "zoomDuration": "lbl_1_rodata_B0",
     "zero": "lbl_1_rodata_8",
     "keep": "lbl_1_rodata_10",
     "clearValue": "lbl_1_rodata_14",
     "angles": "lbl_1_rodata_0",
-    "PushBool": "fn_1_2782C4",
-    "PopInt": "fn_1_2786C8",
     "Camera_ToggleLetterbox": "fn_1_BAD0",
     "Camera_GetLetterbox": "fn_1_BB28",
     "Camera_SetLetterbox": "fn_1_BB30",
@@ -965,25 +879,11 @@
     "ShakeCameraArgs": "lbl_1_data_AC"
   },
   "CameraCutScenes": {
-    "scriptNames": "lbl_1_rodata_780",
-    "world": "lbl_1_bss_111C0",
-    "Count": "fn_1_278298",
-    "InitMessage": "fn_1_146020",
-    "AppendString": "fn_1_146B50",
-    "AppendInt": "fn_1_1471D4",
-    "GetMessage": "fn_1_146AAC",
-    "ScriptError": "fn_1_2782A0",
-    "ReleaseMessage": "fn_1_146064",
-    "PopHandle": "fn_1_278AA8",
-    "PopBool": "fn_1_27853C",
-    "PopFloat": "fn_1_278750",
-    "ReleaseArgs": "fn_1_277AEC",
-    "Resolve": "fn_1_1238F4",
+    "$engine": "world Resolve scriptNames Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopHandle PopBool PopFloat PopInt",
     "camera": "lbl_1_bss_78",
     "zero": "lbl_1_rodata_8",
     "shortBlend": "lbl_1_rodata_E0",
     "angles": "lbl_1_rodata_0",
-    "PopInt": "fn_1_2786C8",
     "Camera_SetTarget": "fn_1_BD60",
     "Camera_LookupHandle": "fn_1_BC70",
     "Target_SetActive": "fn_1_6EAB0",
@@ -1031,24 +931,10 @@
     "CameraResetArgs": "lbl_1_data_E8"
   },
   "CameraModes": {
-    "scriptNames": "lbl_1_rodata_780",
-    "world": "lbl_1_bss_111C0",
-    "Count": "fn_1_278298",
-    "InitMessage": "fn_1_146020",
-    "AppendString": "fn_1_146B50",
-    "AppendInt": "fn_1_1471D4",
-    "GetMessage": "fn_1_146AAC",
-    "ScriptError": "fn_1_2782A0",
-    "ReleaseMessage": "fn_1_146064",
-    "PopHandle": "fn_1_278AA8",
-    "PopBool": "fn_1_27853C",
-    "PopFloat": "fn_1_278750",
-    "ReleaseArgs": "fn_1_277AEC",
-    "Resolve": "fn_1_1238F4",
+    "$engine": "world Resolve scriptNames Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopHandle PopBool PopFloat PushHandle",
     "camera": "lbl_1_bss_78",
     "zero": "lbl_1_rodata_8",
     "angles": "lbl_1_rodata_0",
-    "PushHandle": "fn_1_278410",
     "PushVector": "fn_1_2783F0",
     "Camera_SetEnabled": "fn_1_BB78",
     "Camera_SaveTarget": "fn_1_BC14",
@@ -1117,5 +1003,51 @@
     "SetCycles": "fn_1_1E5D38",
     "SetAmplitudeY": "fn_1_1E5D40",
     "SetAmplitudeX": "fn_1_1E5D48"
+  },
+  "ScriptStack": {
+    "$engine": "Count ScriptError PushBool lua_gettop lua_pushboolean lua_pushnil lua_pushvalue",
+    "luaL_error": "fn_1_3F7AE4",
+    "PushValue": "fn_1_2782AC",
+    "PushNil": "fn_1_2782B4",
+    "WriteBool": "fn_1_2782BC"
+  },
+  "ScriptValues": {
+    "$engine": "lua_pushlightuserdata lua_pushnumber lua_pushstring",
+    "WriteFloat": "fn_1_278354",
+    "PushFloat": "fn_1_27835C",
+    "WriteString": "fn_1_278360",
+    "PushString": "fn_1_278368",
+    "PushPointer": "fn_1_27836C"
+  },
+  "ScriptConversions": {
+    "$engine": "Intern ReleaseName CompareNames PopBool PopFloat PopInt PopName PushHandle lua_isnumber lua_isstring lua_pushlightuserdata lua_pushnil lua_settop lua_toboolean lua_tolstring lua_tonumber lua_topointer lua_type",
+    "LookupSymbol": "fn_1_2781E8",
+    "RetainName": "fn_1_1128",
+    "numericZero": "lbl_1_rodata_10C28",
+    "scriptStrings": "lbl_1_rodata_115AC",
+    "AssignText": "fn_804B4828",
+    "WriteHandle": "fn_1_2783F4",
+    "Drop": "fn_1_278414",
+    "ReadBool": "fn_1_278420",
+    "ReadInt": "fn_1_27856C",
+    "ReadFloat": "fn_1_2786F8",
+    "ReadName": "fn_1_278780",
+    "PopText": "fn_1_27888C",
+    "ReadPointer": "fn_1_2788E8",
+    "PopPointer": "fn_1_278938"
+  },
+  "ScriptEntities": {
+    "$engine": "world Resolve ReleaseName PopHandle PopEntityPointer lua_gc lua_iscfunction lua_isnumber lua_isstring lua_settop lua_topointer lua_type",
+    "FindNamedHandle": "fn_1_1F2720",
+    "directory": "lbl_1_bss_1CFC8",
+    "ReadName": "fn_1_278780",
+    "ReadHandle": "fn_1_278A04",
+    "ReadEntity": "fn_1_278AE4",
+    "IsNativeFunction": "fn_1_278B60",
+    "IsFunction": "fn_1_278B90",
+    "IsLightUserdata": "fn_1_278BC0",
+    "IsNumber": "fn_1_278BF0",
+    "StepCollector": "fn_1_278C20",
+    "Collect": "fn_1_278C30"
   }
 }
