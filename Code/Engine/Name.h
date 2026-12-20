@@ -16,3 +16,13 @@ void ReleaseName(Name*);
 Name* AssignName(Name*, const char*);
 int CompareNames(const char*, const char*);
 }
+
+inline void CopyInternedName(Name* out, const Name& value) {
+    const char* text = value.text;
+    if (out->text != text) {
+        Name copy = {text};
+        RetainName(&copy);
+        ReleaseName(out);
+        *out = copy;
+    }
+}

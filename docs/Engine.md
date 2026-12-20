@@ -44,7 +44,9 @@ The index checks the table base reference, header gaps, function relocations and
 
 ## Typed property readers
 
-The [reader implementation](../Code/Engine/Components/ComponentProperties.cpp) covers fourteen slots from 0x270 through 0x2A4. Each specialization uses the [bindings](../config/property_readers.json) for its inherited default, array storage and scalar access. Arrays use a 16-bit element index after a full-width bounds check. The name variant retains the incoming pointer before releasing the previous name. Its scalar helper follows the separate name retain routine in the REL.
+The [reader implementation](../Code/Engine/Components/ComponentProperties.cpp) covers fourteen slots from 0x270 through 0x2A4. Each specialization uses the [bindings](../config/property_readers.json) for its inherited default, array storage and scalar access. Arrays use a 16-bit element index after a full-width bounds check. The inherited handlers cover 13 of these 14 types. The matrix handler at REL .text+0x1EB008 remains open. The object handler writes zero on a successful lookup even if the lookup returns a value.
+
+Both name paths use [CopyInternedName](../Code/Engine/Name.h). The name variant retains the incoming pointer before releasing the previous name. Its scalar helper follows the separate name retain routine in the REL.
 
 The index joins each method by both offset and target. In the 88 indexed tables, 1,230 of the 1,232 entries in this interval use the shared readers. The unsigned and name slots of AnimationComponentGB use component-specific code at 0x2F4E4C and 0x2F4DA0. The aggregate type labels remain provisional. The instructions establish their element widths and copy behavior.
 

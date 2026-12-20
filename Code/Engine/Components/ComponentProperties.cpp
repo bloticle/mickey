@@ -15,13 +15,7 @@ template<class T> inline void CopyValue(T* out, const T& value) {
 }
 
 inline void CopyValue(Name* out, const Name& value) {
-    const char* text = value.text;
-    if (out->text != text) {
-        Name copy = {text};
-        RetainName(&copy);
-        ReleaseName(out);
-        *out = copy;
-    }
+    CopyInternedName(out, value);
 }
 
 extern "C" {

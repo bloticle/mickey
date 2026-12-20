@@ -5,6 +5,7 @@ from rebuild import compile_unit
 from check_rel import section
 
 for path, method, size in [
+    ('Code/Engine/Components/AnimationComponentGB.cpp', 'AnimationProperties', 476),
     ('Code/Game/AI/BeetleworxCrawlerSpin.cpp', 'CrawlerControl', 0x3C + 0x18C + 0x1A4 + 0x54),
     ('Code/Engine/Components/HealthComponent.cpp', 'HealthDamage', 0x324F04 - 0x324C28),
     ('Code/Game/SceneApp/Brush.cpp', 'BrushStreamUpdate', 1012),
@@ -14,8 +15,23 @@ for path, method, size in [
     ('Code/Engine/Components/GuardianManagerComponent.cpp', 'GuardianTarget', 456),
     ('Code/Engine/Components/MickeyPlayerMotionControllerComponent.cpp', 'MantleQuery', 536),
 ]:
-    extra = ['-i', 'Code/Engine/Components', '-DDRAFT_' + method]
-    if method == 'CrawlerControl':
+    extra = ['-i', 'Code/Engine', '-i', 'Code/Engine/Components', '-DDRAFT_' + method]
+    if method == 'AnimationProperties':
+        extra += [
+            '-DanimationProperties=lbl_1_bss_278C0',
+            '-DBaseElementCount=fn_1_144920',
+            '-DBaseReadName=fn_1_ED8',
+            '-DBaseReadUnsigned=fn_1_130C90',
+            '-DBaseSerializable=fn_1_3516F8',
+            '-DSequenceID=fn_803B71F0',
+            '-DGetElementCount=fn_1_2F4D40',
+            '-DReadSequenceName=fn_1_2F4DA0',
+            '-DReadSequenceID=fn_1_2F4E4C',
+            '-DIsPropertySerializable=fn_1_2F4ED8',
+            '-DRetainName=fn_1_1128',
+            '-DReleaseName=fn_1_ABC',
+        ]
+    elif method == 'CrawlerControl':
         extra += ['-i', 'Code/Engine/Entities']
     elif method == 'BrushStreamUpdate':
         extra += ['-fp_contract', 'on']
@@ -30,3 +46,7 @@ for path, method, size in [
         if names[offset:].startswith(b'ForceStatusChange__'):
             code_size=length
     print(method,code_size,'method bytes compiled,',size,'retail. Unmatched.')
+    if method == 'AnimationProperties':
+        from tools.rel_diff import compare
+        _, words, errors = compare(output, 0x2F4D40, 0x2F4F1C)
+        print('  Differing words', len(words), 'relocation diagnostics', len(errors))

@@ -1075,7 +1075,7 @@
     "$engine": "FindValue"
   },
   "PropertyDefaults": {
-    "$engine": "DefaultBool",
+    "$engine": "DefaultBool RetainName ReleaseName emptyName",
     "FindEntry": "fn_1_1EA8D8",
     "GetLength": "fn_1_1EA934",
     "GetItem": "fn_1_1EA998",
@@ -1086,6 +1086,22 @@
     "DefaultInt": "fn_1_1EAB5C",
     "DefaultUnsigned": "fn_1_1EABD4",
     "DefaultShort": "fn_1_1EAC4C",
-    "DefaultUShort": "fn_1_1EACC4"
+    "DefaultUShort": "fn_1_1EACC4",
+    "MakeRotation": "fn_804899E0",
+    "DefaultName": "fn_1_1EAD3C",
+    "zeroPoint2": "lbl_80767128",
+    "DefaultPoint2": "fn_1_1EAE08",
+    "zeroPoint3": "lbl_80767140",
+    "DefaultPoint3": "fn_1_1EAE9C",
+    "zeroRotation": "lbl_80767190",
+    "DefaultRotation": "fn_1_1EAF44"
+  },
+  "ColorDefaults": {
+    "GetItem": "fn_1_1EA998",
+    "zeroColor": "lbl_80719390",
+    "DefaultColor": "fn_1_1EB1AC",
+    "zeroColorA": "lbl_807193A8",
+    "DefaultColorA": "fn_1_1EB254",
+    "DefaultObject": "fn_1_1EB310"
   }
 }

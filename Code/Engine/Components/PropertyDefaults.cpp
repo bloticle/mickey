@@ -1,4 +1,4 @@
-#include "Name.h"
+#include "Components/ComponentProperties.h"
 
 struct Entry {
     Name name;
@@ -15,6 +15,25 @@ struct PropertyDefaults {
     PropertyDefaults* parent;
 };
 
+inline void SetPair(PropertyPair* out, float x, float y) {
+    out->x = x;
+    out->y = y;
+}
+
+inline void SetTriple(PropertyTriple* out, float x, float y, float z) {
+    out->x = x;
+    out->y = y;
+    out->z = z;
+}
+
+inline void SetQuad(PropertyQuad* out, float x, float y, float z, float w) {
+    out->x = x;
+    out->y = y;
+    out->z = z;
+    out->w = w;
+}
+
+#ifndef RANGE_ColorDefaults
 extern "C" {
 extern signed char initialized;
 extern const void* emptyValue;
@@ -108,4 +127,113 @@ int DefaultShort(PropertyDefaults* self, const Name* name, short* out, int index
 int DefaultUShort(PropertyDefaults* self, const Name* name, unsigned short* out, int index) {
     return ReadValue<unsigned short, 6>(self, name, out, index);
 }
+
+int DefaultName(PropertyDefaults* self, const Name* name, Name* out, int index) {
+    const void* value = 0;
+    if (!GetItem(self, name, &value, index, 7))
+        return 0;
+    if (!value) {
+        Name empty = {emptyName};
+        CopyInternedName(out, empty);
+        ReleaseName(&empty);
+        return 1;
+    }
+    CopyInternedName(out, *static_cast<const Name*>(value));
+    return 1;
 }
+
+void MakeRotation(PropertyQuad*, float, float, float, float);
+
+extern PropertyPair zeroPoint2;
+int DefaultPoint2(PropertyDefaults* self, const Name* name, PropertyPair* out, int index) {
+    const void* value = 0;
+    if (!GetItem(self, name, &value, index, 8))
+        return 0;
+    if (!value) {
+        *out = zeroPoint2;
+        return 1;
+    }
+    const PropertyPair* data = static_cast<const PropertyPair*>(value);
+    PropertyPair result;
+    SetPair(&result, data->x, data->y);
+    *out = result;
+    return 1;
+}
+
+extern PropertyTriple zeroPoint3;
+int DefaultPoint3(PropertyDefaults* self, const Name* name, PropertyTriple* out, int index) {
+    const void* value = 0;
+    if (!GetItem(self, name, &value, index, 9))
+        return 0;
+    if (!value) {
+        *out = zeroPoint3;
+        return 1;
+    }
+    const PropertyTriple* data = static_cast<const PropertyTriple*>(value);
+    PropertyTriple result;
+    SetTriple(&result, data->x, data->y, data->z);
+    *out = result;
+    return 1;
+}
+
+extern PropertyQuad zeroRotation;
+int DefaultRotation(PropertyDefaults* self, const Name* name, PropertyQuad* out, int index) {
+    const void* value = 0;
+    if (!GetItem(self, name, &value, index, 10))
+        return 0;
+    if (!value) {
+        *out = zeroRotation;
+        return 1;
+    }
+    const PropertyQuad* data = static_cast<const PropertyQuad*>(value);
+    PropertyQuad result;
+    MakeRotation(&result, data->x, data->y, data->z, data->w);
+    *out = result;
+    return 1;
+}
+}
+#else
+extern "C" {
+int GetItem(PropertyDefaults*, const Name*, const void**, int, int);
+
+extern PropertyTriple zeroColor;
+int DefaultColor(PropertyDefaults* self, const Name* name, PropertyTriple* out, int index) {
+    const void* value = 0;
+    if (!GetItem(self, name, &value, index, 12))
+        return 0;
+    if (!value) {
+        *out = zeroColor;
+        return 1;
+    }
+    const PropertyTriple* data = static_cast<const PropertyTriple*>(value);
+    PropertyTriple result;
+    SetTriple(&result, data->x, data->y, data->z);
+    *out = result;
+    return 1;
+}
+
+extern PropertyQuad zeroColorA;
+int DefaultColorA(PropertyDefaults* self, const Name* name, PropertyQuad* out, int index) {
+    const void* value = 0;
+    if (!GetItem(self, name, &value, index, 13))
+        return 0;
+    if (!value) {
+        *out = zeroColorA;
+        return 1;
+    }
+    const PropertyQuad* data = static_cast<const PropertyQuad*>(value);
+    PropertyQuad result;
+    SetQuad(&result, data->x, data->y, data->z, data->w);
+    *out = result;
+    return 1;
+}
+
+int DefaultObject(PropertyDefaults* self, const Name* name, unsigned* out, int index) {
+    const void* value = 0;
+    if (!GetItem(self, name, &value, index, 14))
+        return 0;
+    *out = 0;
+    return 1;
+}
+}
+#endif

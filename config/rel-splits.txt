@@ -2650,7 +2650,10 @@ Code/Engine/Components/PropertyValue.cpp:
     .text start:0x00145C0C end:0x00145CC4
 
 Code/Engine/Components/PropertyDefaults.cpp:
-    .text start:0x001EA8D8 end:0x001EAD3C
+    .text start:0x001EA8D8 end:0x001EB008
+
+Code/Engine/Components/ColorDefaults.cpp:
+    .text start:0x001EB1AC end:0x001EB36C
 
 Code/Engine/Components/PropertyDescriptor.cpp:
     .text start:0x0014361C end:0x001436A0

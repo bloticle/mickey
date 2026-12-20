@@ -2,6 +2,7 @@
 
 The DRAFT_ sections at the end of the owning class files are excluded from the verified build and recovery totals. The names describe inferred behavior. The compiler still emits different instructions.
 
+- [Animation sequence properties](../Code/Engine/Components/AnimationComponentGB.cpp) expose two arrays sharing a count. One returns interned names and the other resolves IDs from those names. Both skip serialization. The two indexed readers load the requested name earlier than retail, shifting the descriptor relocations.
 - [Brush stream selection and firing](../Code/Game/SceneApp/Brush.cpp) follows the stream handles, adjusts aim, switches the active stream and checks the projectile interval. The current vector reduction takes three extra instructions. See [the retail trace](../docs/Brush.md).
 - [Pickup update](../Code/Engine/Components/PlayerPickupComponent.cpp) covers delayed activation, movement, detaching the pickup from a parent and the idle bobbing animation. It compiles to the retail size of 1,416 bytes. All 33 direct call targets occur in order, but just 232 of 354 instruction words match at their original positions after local branch resolution.
 - [Pickup attraction](../Code/Engine/Components/PlayerPickupComponent.cpp) checks eligibility and distance before querying a pickup. The paired-single operations and temporary handle still differ.
@@ -14,4 +15,4 @@ The DRAFT_ sections at the end of the owning class files are excluded from the v
 
 - [Crawler control](../Code/Game/AI/BeetleworxCrawlerSpin.cpp) covers the first child check, impact distribution, phase changes and child membership. Actor entry search, child mode changes, deferred contacts and the phase group check are linked matching ranges.
 
-Run `python drafts/check.py` for a length comparison. Full linked verification is required to promote any of these to a match.
+Run `python drafts/check.py` for a length comparison and a retail instruction and relocation comparison for the animation readers. Full linked verification is required to promote any of these to a match.
