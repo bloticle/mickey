@@ -166,7 +166,13 @@ def bindings():
     config = Path('config')
     for name, label in json.loads((config / 'engine_bindings.json').read_text()).items():
         yield '$engine', name, label
-    for unit, bindings in json.loads((config / 'gameplay_bindings.json').read_text()).items():
+    from tools.gameplay_bindings import script_arguments
+    units = json.loads((config / 'gameplay_bindings.json').read_text())
+    counts = script_arguments(units)
+    for unit, bindings in units.items():
+        if '$argument' in bindings:
+            argument = bindings.pop('$argument')
+            yield unit, argument, counts[argument]
         for name, label in bindings.items():
             if name not in ('$engine', 'SCALAR_TYPE'):
                 yield unit, name, label
@@ -709,6 +715,8 @@ def build(with_references):
         db.executemany('INSERT INTO relocation VALUES (?,?,?,?,?,?)',
                        ((section, site + field, mod, slot, kind, value)
                         for site, (mod, slot, kind, value, field) in refs.items()))
+    from tools.script_arguments import index_scripts
+    index_scripts(db)
     components = list(component_rows())
     db.executemany('INSERT INTO dispatch VALUES (?,?,?,?)', dispatch_rows(components))
     check_context_factories(db)
@@ -737,7 +745,7 @@ def build(with_references):
     if invalid:
         raise ValueError(f'Unrecognized dispatch targets {invalid}')
     db.commit()
-    for table in ('symbol', 'call', 'relocation', 'component', 'dispatch', 'interface_forward', 'metadata', 'reader', 'writer', 'property_method', 'value_descriptor', 'property_storage', 'property_constructor', 'component_field', 'value_method', 'descriptor_method', 'property_override', 'prototype_file', 'wiiu_method', 'conflicts'):
+    for table in ('symbol', 'call', 'relocation', 'script_registration', 'script_check', 'component', 'dispatch', 'interface_forward', 'metadata', 'reader', 'writer', 'property_method', 'value_descriptor', 'property_storage', 'property_constructor', 'component_field', 'value_method', 'descriptor_method', 'property_override', 'prototype_file', 'wiiu_method', 'conflicts'):
         print(table, db.execute(f'SELECT count(*) FROM {table}').fetchone()[0])
     with sqlite3.connect(DATABASE) as output:
         db.backup(output)

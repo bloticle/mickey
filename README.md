@@ -24,8 +24,8 @@ The goal is to recover readable C and C++ for Disney Epic Mickey, from the game 
 | Target | Source bytes | File bytes | Recovered |
 | --- | ---: | ---: | ---: |
 | `main.dol` | 3,848 | 7,318,496 | 0.0526% |
-| `MickeyF213923.213924.rel` | 1,177,332 | 6,805,624 | 17.2994% |
-| **Total** | **1,181,180** | **14,124,120** | **8.3629%** |
+| `MickeyF213923.213924.rel` | 1,187,272 | 6,805,624 | 17.4455% |
+| **Total** | **1,191,120** | **14,124,120** | **8.4332%** |
 
 <!-- progress:end -->
 
@@ -41,7 +41,7 @@ See the [section breakdown](sections.md) for individual files and the [target ma
 | [Code/Engine](Code/Engine) | Components, entities and serialization |
 | [src](src) | Runtime, platform code and functions awaiting identification |
 | [config](config) | Symbols, object boundaries, compiler bindings and link layout |
-| [docs](docs) | [Gameplay guide](docs/Gameplay.md), [engine index](docs/Engine.md), [component index](docs/component-index.md) and [build research](docs/Research.md) |
+| [docs](docs) | [Gameplay guide](docs/Gameplay.md), [Lua script reference](docs/ScriptAPI.md), [engine index](docs/Engine.md), [component index](docs/component-index.md) and [build research](docs/Research.md) |
 | [drafts](drafts) | Work in progress, excluded from the build and progress totals |
 
 ## Setup

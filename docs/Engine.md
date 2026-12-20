@@ -18,6 +18,7 @@ python -m tools.engine_index --query "SELECT method,signature FROM wiiu_method W
 | Table or view | Evidence and limits |
 | --- | --- |
 | symbol | Configured DOL and REL labels with section, size and source owner where a split covers the symbol. Ownership alone does not prove a byte match. |
+| script_registration, script_check | Lua names, callback offsets, argument checks and diagnostic names. Join on callback. |
 | binding, conflicts | Engine and gameplay JSON aliases. Different names for a single linker symbol merit review. A shared literal pool can legitimately have several views. |
 | call, dependencies | Direct PowerPC branch-and-link instructions and unconditional branches to other known function starts. The latter include potential tail calls. Indirect calls and unresolved destinations are omitted. DOL addresses are virtual and REL code addresses are section offsets. |
 | missing | Calls from source-owned symbols to unowned functions, grouped by target. Caller counts include repeated template instantiations. |
@@ -324,6 +325,12 @@ The [timer properties](../Code/Engine/Components/LogicTimer.h) are ordered by th
 CodeWarrior generates an eight-byte signed conversion constant for the integer-to-float cast. Other units reference the same constant at .rodata+0x21360. The [link helper](../tools/literal_exports.py) exports the compiler's local object by name in a separate link input. The original object supplies the text, relocations and constant for independent comparison. The link helper reads no retail data.
 
 ## Scene scripts and managers
+
+The [Lua script reference](ScriptAPI.md) lists 602 names from direct registration calls to 595 distinct callbacks. Seven names share implementations with other bindings. Error messages sometimes use a different name. For example, the callback registered as `SaveGameToMemory` reports `SceneApp::IScriptSaveCheckpoint`.
+
+[Scene registration](../Code/Game/SceneApp/SceneScripts.cpp) passes quoted Lua names to the registry. The [pooling step](../tools/string_pools.py) resolves each literal within its configured pool and writes offsets only to generated files under `build/pooled`. This preserves the shared address and relocation target for each name. Interned names are runtime objects and comparisons use their identity.
+
+The index identifies 520 exact and 30 minimum argument checks against writable counts. [ScriptArguments.cpp](../Code/Engine/Scripting/ScriptArguments.cpp) defines 500 counts in 43 aligned ranges. The remaining 50 need adjacent data recovered before their ranges can be linked independently. Field and registration group names are provisional.
 
 [Player score](../Code/Game/SceneApp/PlayerScore.cpp) covers combat intensity bias, playthrough selection, playstyle queries and level tracking. Hero points enter the score adjustment unchanged. Scrapper points negate the amount. Both paths test the same playstyle enable byte at offset 0x58 before changing the score at offset 0xB0. The start and end tracking events use IDs 0x800A and 0x800B.
 

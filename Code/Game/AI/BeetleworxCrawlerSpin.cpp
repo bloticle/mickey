@@ -107,12 +107,14 @@ void GatherRequirements(Spin*, Requirements* list) {
 #endif
 
 #ifdef RANGE_CrawlerPhases
-extern const char enterAction[], exitAction[];
+// PlayAction compares the first word with the current action at offset 0x60.
+struct SpinAction { int id; };
+extern const SpinAction enterAction, exitAction;
 extern const float scaleFactor;
 void PrepareOwner(EntityView*);
 void BaseEnter(Spin*, Context*);
 void BaseExit(Spin*, Context*);
-void PlayAction(Spin*, const char*, Context*);
+void PlayAction(Spin*, const SpinAction*, Context*);
 Motion* GetMotion(EntityView*);
 void SetMotionScale(Motion*, float);
 void FinishMotion(Motion*);
@@ -122,7 +124,7 @@ void SetDeferred(Spin*, int);
 void EnterSpin(Spin* self, Context* context) {
     PrepareOwner(context->actor->owner);
     BaseEnter(self, context);
-    PlayAction(self, enterAction, context);
+    PlayAction(self, &enterAction, context);
     self->started = true;
     if (Motion* motion = GetMotion(context->actor->owner)) {
         float scale = self->settings->motionScale;
@@ -135,7 +137,7 @@ void ExitSpin(Spin* self, Context* context) {
         FinishMotion(motion);
     SetEffect(self, 0);
     BaseExit(self, context);
-    PlayAction(self, exitAction, context);
+    PlayAction(self, &exitAction, context);
     SetDeferred(self, 0);
 }
 #endif

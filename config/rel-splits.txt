@@ -11648,3 +11648,195 @@ Code/Game/SceneApp/Script_ObjectiveClear.cpp:
 
 Code/Game/SceneApp/Script_ObjectiveClearAll.cpp:
     .text start:0x002387B0 end:0x002388BC
+
+Code/Engine/Scripting/Arguments_CombatIntensity_SetBias.cpp:
+    .data start:0x00000010 end:0x00000018
+
+Code/Engine/Scripting/Arguments_HideHud.cpp:
+    .data start:0x00000020 end:0x00000028
+
+Code/Engine/Scripting/Arguments_ToggleHudVisibility.cpp:
+    .data start:0x00000050 end:0x00000128
+
+Code/Engine/Scripting/Arguments_PotentiallyUnhideGuardian.cpp:
+    .data start:0x00000138 end:0x00000168
+
+Code/Engine/Scripting/Arguments_SceneApp_IScriptSetPlayerSpawnTransform.cpp:
+    .data start:0x00000180 end:0x000001A8
+
+Code/Engine/Scripting/Arguments_SceneApp_IScriptIsLoadingSaveGame.cpp:
+    .data start:0x000001B0 end:0x000001C0
+
+Code/Engine/Scripting/Arguments_PrintLuaStack.cpp:
+    .data start:0x000002A8 end:0x000002C8
+
+Code/Engine/Scripting/Arguments_SetRobotArmAttackTypeAngleInfo.cpp:
+    .data start:0x00000420 end:0x00000440
+
+Code/Engine/Scripting/Arguments_Script_SetBoneScale.cpp:
+    .data start:0x00000478 end:0x00000488
+
+Code/Engine/Scripting/Arguments_MickeyPlayerController_ActivatePaintBrush.cpp:
+    .data start:0x00000490 end:0x000004C0
+
+Code/Engine/Scripting/Arguments_ScriptReturnToLastSolidGround.cpp:
+    .data start:0x000004D8 end:0x000004E8
+
+Code/Engine/Scripting/Arguments_DropDownCounter_QueueDropdownCounter.cpp:
+    .data start:0x00000518 end:0x00000520
+
+Code/Engine/Scripting/Arguments_PlayerHasCollectible.cpp:
+    .data start:0x00000860 end:0x00000878
+
+Code/Engine/Scripting/Arguments_AISystemBrain_SetTetherLoc.cpp:
+    .data start:0x0000FBB0 end:0x0000FBB8
+
+Code/Engine/Scripting/Arguments_AI_EnterCutscene.cpp:
+    .data start:0x0000FBC8 end:0x0000FBD8
+
+Code/Engine/Scripting/Arguments_Call_StartSequence.cpp:
+    .data start:0x0000FE00 end:0x0000FE38
+
+Code/Engine/Scripting/Arguments_ScriptTimerAddTime.cpp:
+    .data start:0x0000FE78 end:0x0000FE98
+
+Code/Engine/Scripting/Arguments_ScriptAddNewObjective.cpp:
+    .data start:0x0000FFA0 end:0x0000FFB0
+
+Code/Engine/Scripting/Arguments_Script_ResetSaveGameSlot.cpp:
+    .data start:0x00010090 end:0x00010130
+
+Code/Engine/Scripting/Arguments_CallF_GetActivator.cpp:
+    .data start:0x00010138 end:0x00010208
+
+Code/Engine/Scripting/Arguments_ForcePainted.cpp:
+    .data start:0x00010210 end:0x00010230
+
+Code/Engine/Scripting/Arguments_Script_StartSequence.cpp:
+    .data start:0x00010278 end:0x00010288
+
+Code/Engine/Scripting/Arguments_StimulusEvent_Instigator.cpp:
+    .data start:0x000102B8 end:0x000102F0
+
+Code/Engine/Scripting/Arguments_AI_ClearTarget.cpp:
+    .data start:0x000188C8 end:0x00018990
+
+Code/Engine/Scripting/Arguments_Script_AIHintIsType.cpp:
+    .data start:0x00018998 end:0x000189B0
+
+Code/Engine/Scripting/Arguments_Script_AnimEvent.cpp:
+    .data start:0x000189C0 end:0x000189E0
+
+Code/Engine/Scripting/Arguments_Script_AnimGBSequence.cpp:
+    .data start:0x000189E8 end:0x00018A18
+
+Code/Engine/Scripting/Arguments_MultiPosSoundStop.cpp:
+    .data start:0x00018A28 end:0x00018A40
+
+Code/Engine/Scripting/Arguments_LandEvent_HighVelocity.cpp:
+    .data start:0x00018A70 end:0x00018AB8
+
+Code/Engine/Scripting/Arguments_Script_StartEmitterByNameFireForget.cpp:
+    .data start:0x00018AC8 end:0x00018AD0
+
+Code/Engine/Scripting/Arguments_AudioPostEventOn.cpp:
+    .data start:0x00018B60 end:0x00018B80
+
+Code/Engine/Scripting/Arguments_Script_SetHealth.cpp:
+    .data start:0x00018B90 end:0x00018BC0
+
+Code/Engine/Scripting/Arguments_Script_AddItem.cpp:
+    .data start:0x00023F90 end:0x00023FB0
+
+Code/Engine/Scripting/Arguments_Call_SetParentEntity.cpp:
+    .data start:0x00023FE0 end:0x00023FE8
+
+Code/Engine/Scripting/Arguments_Script_SetBoolValue.cpp:
+    .data start:0x00023FF0 end:0x00024070
+
+Code/Engine/Scripting/Arguments_ScriptPaintThinnerCounterReset.cpp:
+    .data start:0x00024078 end:0x00024088
+
+Code/Engine/Scripting/Arguments_Script_StopEmitters.cpp:
+    .data start:0x00024098 end:0x000240B8
+
+Code/Engine/Scripting/Arguments_CharacterRigidBody_SetWantsCollisionEventsSet.cpp:
+    .data start:0x000240C0 end:0x000240C8
+
+Code/Engine/Scripting/Arguments_RigidBody_RemovePhysicsFromWorld.cpp:
+    .data start:0x000240D0 end:0x000240D8
+
+Code/Engine/Scripting/Arguments_SetR3MTColorReg.cpp:
+    .data start:0x00033960 end:0x000339A0
+
+Code/Engine/Scripting/Arguments_Shooter_PrepareProjectiles.cpp:
+    .data start:0x00033A10 end:0x00033A48
+
+Code/Engine/Scripting/Arguments_TeamComponent_IsOpponent.cpp:
+    .data start:0x00033A50 end:0x00033A60
+
+Code/Engine/Scripting/Arguments_Script_StopFiringWeapon.cpp:
+    .data start:0x00033A78 end:0x00033A98
+
+Code/Game/SceneApp/RegisterSceneScripts.cpp:
+    .text start:0x0003A448 end:0x0003AD20
+
+Code/Game/SceneApp/Script_SetPlayerSpawnTransform.cpp:
+    .text start:0x0002EF88 end:0x0002F0EC
+
+Code/Game/SceneApp/Script_SetPlayerSpawnTransformEntity.cpp:
+    .text start:0x0002F0EC end:0x0002F21C
+
+Code/Game/SceneApp/Script_StoreEndgameData.cpp:
+    .text start:0x0002FBD0 end:0x0002FCC8
+
+Code/Game/SceneApp/Script_UpdatePins.cpp:
+    .text start:0x0002F21C end:0x0002F314
+
+Code/Game/SceneApp/Script_CleanLoadLevel.cpp:
+    .text start:0x0002F314 end:0x0002F460
+
+Code/Game/SceneApp/Script_TransitionToLevel.cpp:
+    .text start:0x0002F460 end:0x0002F5A0
+
+Code/Game/SceneApp/Script_RestartCurrentLevel.cpp:
+    .text start:0x0002F7E8 end:0x0002F8E0
+
+Code/Game/SceneApp/Script_LoadGameFromMemory.cpp:
+    .text start:0x0002FCC8 end:0x0002FD7C
+
+Code/Game/SceneApp/Script_WaitForLevelToLoad.cpp:
+    .text start:0x0002FF84 end:0x000300BC
+
+Code/Game/SceneApp/Script_CreateMetric.cpp:
+    .text start:0x000300BC end:0x0003022C
+
+Code/Game/SceneApp/Script_StreamPart.cpp:
+    .text start:0x0002F5A0 end:0x0002F6CC
+
+Code/Game/SceneApp/Script_StreamInteriorZone.cpp:
+    .text start:0x0002F6CC end:0x0002F7E8
+
+Code/Game/SceneApp/Script_ActivateScene.cpp:
+    .text start:0x0003034C end:0x0003046C
+
+Code/Game/SceneApp/Script_DeactivateScene.cpp:
+    .text start:0x0003022C end:0x0003034C
+
+Code/Game/SceneApp/Script_InHardLevelLoad.cpp:
+    .text start:0x0002FD7C end:0x0002FE80
+
+Code/Game/SceneApp/Script_IsLoadingSaveGame.cpp:
+    .text start:0x0002FE80 end:0x0002FF84
+
+Code/Game/SceneApp/Script_Mute.cpp:
+    .text start:0x0003A22C end:0x0003A338
+
+Code/Game/SceneApp/Script_Unmute.cpp:
+    .text start:0x0003A338 end:0x0003A448
+
+Code/Game/SceneApp/Script_PrintLuaStack.cpp:
+    .text start:0x00039B0C end:0x00039C18
+
+Code/Game/SceneApp/Script_SetDrawSilhouettes.cpp:
+    .text start:0x0003A11C end:0x0003A22C

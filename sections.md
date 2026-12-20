@@ -2,14 +2,14 @@
 
 Counts cover linked source ranges in the mixed build. Eight bytes of DOL zero-initialized arena state are excluded from file totals. The REL exception index remains unrecovered. Offsets and addresses are hexadecimal. BSS occupies no file bytes.
 
-**1,181,180 of 14,124,120 file bytes** are attributed to linked source (8.3629%). Both binaries still depend on retail objects.
+**1,191,120 of 14,124,120 file bytes** are attributed to linked source (8.4332%). Both binaries still depend on retail objects.
 
 | Target | Recovered | Remaining |
 |---|---:|---:|
 | sys/main.dol | 3,848 | 7,314,648 |
-| files/MickeyF213923.213924.rel | 1,177,332 | 5,628,292 |
+| files/MickeyF213923.213924.rel | 1,187,272 | 5,618,352 |
 
-Named source files account for 549,764 REL code bytes. Another 290,384 bytes come from shared implementations whose class identities are unresolved.
+Named source files account for 557,704 REL code bytes. Another 290,384 bytes come from shared implementations whose class identities are unresolved.
 
 ## Unidentified REL classes
 
@@ -37,6 +37,7 @@ Named source files account for 549,764 REL code bytes. Another 290,384 bytes com
 | [LogicScripts.cpp](Code/Engine/Scripting/LogicScripts.cpp) | 13,684 |
 | [FloatFactories.cpp](Code/Engine/Components/FloatFactories.cpp) | 12,204 |
 | [PropertyBindings.cpp](Code/Engine/Components/PropertyBindings.cpp) | 10,920 |
+| [SceneScripts.cpp](Code/Game/SceneApp/SceneScripts.cpp) | 7,940 |
 | [JPSGeneralEntity.cpp](Code/Engine/Entities/JPSGeneralEntity.cpp) | 7,496 |
 | [ScalarProperty.cpp](Code/Engine/Components/ScalarProperty.cpp) | 7,404 |
 | [PropertyDefaults.cpp](Code/Engine/Components/PropertyDefaults.cpp) | 7,088 |
@@ -103,6 +104,7 @@ Named source files account for 549,764 REL code bytes. Another 290,384 bytes com
 |---|---:|
 | [PropertyTables.cpp](Code/Engine/Components/PropertyTables.cpp) | 111,600 |
 | [ComponentDispatch.cpp](Code/Engine/Components/ComponentDispatch.cpp) | 73,400 |
+| [ScriptArguments.cpp](Code/Engine/Scripting/ScriptArguments.cpp) | 2,000 |
 | [DeathRewardPalettes.cpp](Code/Engine/Components/DeathRewardPalettes.cpp) | 544 |
 
 ## files/MickeyF213923.213924.rel
@@ -110,11 +112,11 @@ Named source files account for 549,764 REL code bytes. Another 290,384 bytes com
 | Region | File offset | Address | Bytes | Recovered |
 |---|---:|---:|---:|---:|
 | header + table | 00000000 |  | 324 | 0 |
-| section 1 (code) | 00000144 |  | 4899484 | 841776 |
+| section 1 (code) | 00000144 |  | 4899484 | 849716 |
 | section 2 | 004AC3E0 |  | 170712 | 150000 |
 | section 3 | 004D5EB8 |  | 276 | 4 |
 | section 4 | 004D5FCC |  | 12 | 8 |
-| section 7 | 004D5FD8 |  | 309600 | 185544 |
+| section 7 | 004D5FD8 |  | 309600 | 187544 |
 | section 8 |  |  | 461836 | 0 |
 | imports | 00521938 |  | 16 | 0 |
 | relocations | 00521948 |  | 1425200 | 0 |
