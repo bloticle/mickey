@@ -13621,3 +13621,11 @@ Code/Engine/Scripting/Lua/LvmFull.cpp:
     .text start:0x00413B40 end:0x004160F4
     .rodata start:0x00029110 end:0x000291E0
     .data start:0x00040758 end:0x00040804
+
+Code/Engine/Scripting/Lua/LdoRest.cpp:
+    .text start:0x003FF7C4 end:0x0040054C
+    .rodata start:0x00027888 end:0x00027890
+
+Code/Engine/Scripting/Lua/LtablibIter.cpp:
+    .text start:0x00411EA4 end:0x004120F0
+    .rodata start:0x00028E30 end:0x00028E38

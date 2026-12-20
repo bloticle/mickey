@@ -236,6 +236,12 @@ def module(split):
                             '-Dluaopen_os=fn_1_409168', '-DluaO_int2fb=fn_1_408170', '-DluaO_fb2int=fn_1_4081B0',
                             '-DluaO_log2=fn_1_4081D4', '-DluaO_pushvfstring=fn_1_408448', '-DluaO_pushfstring=fn_1_4086F4',
                             '-DluaO_chunkid=fn_1_408780', '-DluaL_openlibs=fn_1_402EB8']
+            elif source.endswith(('/ldo_rest.c', '/ltable_hash.c', '/ltable_rehash.c', '/ltable_newkey.c', '/ltablib_iter.c', '/lmath_gap.c')):
+                lua_w3 = json.loads(Path('config/lua_wave3_bindings.json').read_text())
+                aliases += ['-use_lmw_stmw', 'on', '-inline', 'noauto', '-str', 'pool,readonly', '-enum', 'int', '-sdata', '0', '-sdata2', '0']
+                if source.endswith('/lmath_gap.c'):
+                    aliases += ['-lang', 'c99']
+                aliases += [f'-D{k}={v}' for k, v in lua_w3.items()]
             if (key in ('Script_GetName', 'Script_IsValidHandle', 'Script_Exists', 'Script_IsAlive', 'Script_IsPlayer')
                     or key=='StartTimer' or Path(source).stem in ('BrainScripts', 'GameplayEvents', 'HealthScripts')
                     or (key.startswith('Script_') and Path(source).stem in ('BrainMovement', 'MotionScripts', 'AnimationScripts', 'ArsenalComponent'))):

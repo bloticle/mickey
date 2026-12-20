@@ -2,14 +2,14 @@
 
 Counts cover linked source ranges in the mixed build. Eight bytes of DOL zero-initialized arena state are excluded from file totals. The REL exception index remains unrecovered. Offsets and addresses are hexadecimal. BSS occupies no file bytes.
 
-**1,519,244 of 14,124,120 file bytes** are attributed to linked source (10.7564%). Both binaries still depend on retail objects.
+**1,523,312 of 14,124,120 file bytes** are attributed to linked source (10.7852%). Both binaries still depend on retail objects.
 
 | Target | Recovered | Remaining |
 |---|---:|---:|
 | sys/main.dol | 47,868 | 7,270,628 |
-| files/MickeyF213923.213924.rel | 1,471,376 | 5,334,248 |
+| files/MickeyF213923.213924.rel | 1,475,444 | 5,330,180 |
 
-Named source files account for 835,636 REL code bytes. Another 290,384 bytes come from shared implementations whose class identities are unresolved.
+Named source files account for 839,688 REL code bytes. Another 290,384 bytes come from shared implementations whose class identities are unresolved.
 
 ## Unidentified REL classes
 
@@ -78,6 +78,7 @@ Named source files account for 835,636 REL code bytes. Another 290,384 bytes com
 | [EventScripts.cpp](Code/Engine/Scripting/EventScripts.cpp) | 3,600 |
 | [JPSComponentTemplate.cpp](Code/Engine/Components/JPSComponentTemplate.cpp) | 3,524 |
 | [InventoryScripts.cpp](Code/Engine/Scripting/InventoryScripts.cpp) | 3,496 |
+| [ldo_rest.c](Code/Engine/Scripting/Lua/ldo_rest.c) | 3,464 |
 | [Hud.cpp](Code/Game/SceneApp/Hud.cpp) | 3,460 |
 | [lgc_rest.cpp](Code/Engine/Scripting/Lua/lgc_rest.cpp) | 3,448 |
 | [LogicComponents.cpp](Code/Engine/Components/LogicComponents.cpp) | 3,416 |
@@ -125,6 +126,7 @@ Named source files account for 835,636 REL code bytes. Another 290,384 bytes com
 | [Archive.cpp](Code/Engine/Archive.cpp) | 784 |
 | [ComponentHeader.cpp](Code/Engine/Components/ComponentHeader.cpp) | 644 |
 | [ldebug.cpp](Code/Engine/Scripting/Lua/ldebug.cpp) | 632 |
+| [ltablib_iter.c](Code/Engine/Scripting/Lua/ltablib_iter.c) | 588 |
 | [JigsawEvents.cpp](Code/Engine/Scripting/JigsawEvents.cpp) | 528 |
 | [PlayerPickupComponent.cpp](Code/Engine/Components/PlayerPickupComponent.cpp) | 520 |
 | [AnimationComponentGB.cpp](Code/Engine/Components/AnimationComponentGB.cpp) | 476 |
@@ -169,6 +171,8 @@ Named source files account for 835,636 REL code bytes. Another 290,384 bytes com
 | [LogicComponents.cpp](Code/Engine/Components/LogicComponents.cpp) | 8 |
 | [AnimationPose.cpp](Code/Engine/Animation/AnimationPose.cpp) | 8 |
 | [WeaponComponent.cpp](Code/Engine/Components/WeaponComponent.cpp) | 8 |
+| [ldo_rest.c](Code/Engine/Scripting/Lua/ldo_rest.c) | 8 |
+| [ltablib_iter.c](Code/Engine/Scripting/Lua/ltablib_iter.c) | 8 |
 
 ## Named REL writable data
 
@@ -190,8 +194,8 @@ Named source files account for 835,636 REL code bytes. Another 290,384 bytes com
 | Region | File offset | Address | Bytes | Recovered |
 |---|---:|---:|---:|---:|
 | header + table | 00000000 |  | 324 | 0 |
-| section 1 (code) | 00000144 |  | 4899484 | 1127480 |
-| section 2 | 004AC3E0 |  | 170712 | 153600 |
+| section 1 (code) | 00000144 |  | 4899484 | 1131532 |
+| section 2 | 004AC3E0 |  | 170712 | 153616 |
 | section 3 | 004D5EB8 |  | 276 | 4 |
 | section 4 | 004D5FCC |  | 12 | 8 |
 | section 7 | 004D5FD8 |  | 309600 | 190284 |
