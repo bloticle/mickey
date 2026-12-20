@@ -5493,17 +5493,11 @@ swarm/r13.cpp:
 swarm/r14.cpp:
     .text start:0x002F6680 end:0x002F6690
 
-swarm/r15.cpp:
-    .text start:0x002F8DF4 end:0x002F8E10
-
 swarm/r16.cpp:
     .text start:0x00306758 end:0x00306768
 
 swarm/r17.cpp:
     .text start:0x0030A61C end:0x0030A644
-
-swarm/r18.cpp:
-    .text start:0x00310294 end:0x003102B0
 
 swarm/r19.cpp:
     .text start:0x00319718 end:0x00319728
@@ -5527,15 +5521,6 @@ swarm/r26.cpp:
 swarm/r27.cpp:
     .text start:0x003582A8 end:0x003582D0
 
-swarm/r28.cpp:
-    .text start:0x00360C6C end:0x00360C88
-
-swarm/r29.cpp:
-    .text start:0x00368B58 end:0x00368B74
-
-swarm/r30.cpp:
-    .text start:0x00370240 end:0x0037025C
-
 swarm/r31.cpp:
     .text start:0x0037B210 end:0x0037B220
 
@@ -5557,9 +5542,6 @@ swarm/r39.cpp:
 
 swarm/r40.cpp:
     .text start:0x003C00AC end:0x003C00B4
-
-swarm/r41.cpp:
-    .text start:0x003CAD40 end:0x003CAD5C
 
 swarm/r42.cpp:
     .text start:0x003D0A08 end:0x003D0A34
@@ -5611,3 +5593,528 @@ Code/Engine/Components/Identity_68E98.cpp:
 
 Code/Engine/Components/Identity_77A70.cpp:
     .text start:0x00077A70 end:0x00077A90
+
+Code/Engine/Components/TypeID_GuardianManagerComponent.cpp:
+    .text start:0x00129F28 end:0x00129F34
+
+Code/Engine/Components/TypeID_MickeyPlayerControllerComponent.cpp:
+    .text start:0x0012A608 end:0x0012A614
+
+Code/Engine/Components/TypeID_Cursor3DComponent.cpp:
+    .text start:0x0012AB30 end:0x0012AB3C
+
+Code/Engine/Components/TypeID_CameraOverrideComponent.cpp:
+    .text start:0x0012C6C8 end:0x0012C6D4
+
+Code/Engine/Components/TypeID_MickeyPlayerMotionControllerComponent.cpp:
+    .text start:0x0012DB90 end:0x0012DB9C
+
+Code/Engine/Components/TypeID_OutlinableHealthComponent.cpp:
+    .text start:0x0012E6C4 end:0x0012E6D0
+
+Code/Engine/Components/TypeID_DeathRewardComponent.cpp:
+    .text start:0x0012F484 end:0x0012F490
+
+Code/Engine/Components/TypeID_StimulusSpawnerComponent.cpp:
+    .text start:0x0012F54C end:0x0012F558
+
+Code/Engine/Components/TypeID_GuardianControllerComponent.cpp:
+    .text start:0x0012F7C8 end:0x0012F7D4
+
+Code/Engine/Components/TypeID_MoodComponent.cpp:
+    .text start:0x0012FE00 end:0x0012FE0C
+
+Code/Engine/Components/TypeID_BoneScalerComponent.cpp:
+    .text start:0x0012FEDC end:0x0012FEE8
+
+Code/Engine/Components/TypeID_AnimationComponentGB.cpp:
+    .text start:0x002B86A4 end:0x002B86B0
+
+Code/Engine/Components/TypeID_ArsenalComponent.cpp:
+    .text start:0x00333250 end:0x0033325C
+
+Code/Engine/Components/TypeID_BasicAIControllerComponent.cpp:
+    .text start:0x00333880 end:0x0033388C
+
+Code/Engine/Components/TypeID_BasicPlayerControllerComponent.cpp:
+    .text start:0x003338F0 end:0x003338FC
+
+Code/Engine/Components/TypeID_HealthComponent.cpp:
+    .text start:0x00333E08 end:0x00333E14
+
+Code/Engine/Components/TypeID_AIHintComponent.cpp:
+    .text start:0x00333F28 end:0x00333F34
+
+Code/Engine/Components/TypeID_AIPathDatabaseComponent.cpp:
+    .text start:0x003341C4 end:0x003341D0
+
+Code/Engine/Components/TypeID_AmmoRechargeComponent.cpp:
+    .text start:0x003347C4 end:0x003347D0
+
+Code/Engine/Components/TypeID_GameEventsComponent.cpp:
+    .text start:0x00334C88 end:0x00334C94
+
+Code/Engine/Components/TypeID_ConversationComponent.cpp:
+    .text start:0x00335160 end:0x0033516C
+
+Code/Engine/Components/TypeID_FXComponent.cpp:
+    .text start:0x00335228 end:0x00335234
+
+Code/Engine/Components/TypeID_DecalComponent.cpp:
+    .text start:0x003353A0 end:0x003353AC
+
+Code/Engine/Components/TypeID_InputOutputComponent.cpp:
+    .text start:0x00335BE8 end:0x00335BF4
+
+Code/Engine/Components/TypeID_AnimationSyncComponent.cpp:
+    .text start:0x00335D48 end:0x00335D54
+
+Code/Engine/Components/TypeID_ChildComponent.cpp:
+    .text start:0x00335E68 end:0x00335E74
+
+Code/Engine/Components/TypeID_AudioControllerComponent.cpp:
+    .text start:0x003361A0 end:0x003361AC
+
+Code/Engine/Components/TypeID_BasicMotionControllerComponent.cpp:
+    .text start:0x003375B8 end:0x003375C4
+
+Code/Engine/Components/TypeID_BeamComponent.cpp:
+    .text start:0x00337B44 end:0x00337B50
+
+Code/Engine/Components/TypeID_CameraControlPointComponent.cpp:
+    .text start:0x00337C60 end:0x00337C6C
+
+Code/Engine/Components/TypeID_EntityTrackerComponent.cpp:
+    .text start:0x003380E0 end:0x003380EC
+
+Code/Engine/Components/TypeID_ExplodeComponent.cpp:
+    .text start:0x0033838C end:0x00338398
+
+Code/Engine/Components/TypeID_InventoryComponent.cpp:
+    .text start:0x0039A620 end:0x0039A62C
+
+Code/Engine/Components/TypeID_PhysicsPhantomComponent.cpp:
+    .text start:0x0039A8BC end:0x0039A8C8
+
+Code/Engine/Components/TypeID_PlayerPickupComponent.cpp:
+    .text start:0x0039AC24 end:0x0039AC30
+
+Code/Engine/Components/TypeID_JPSTransformationComponent.cpp:
+    .text start:0x0039B21C end:0x0039B228
+
+Code/Engine/Components/TypeID_LODComponent.cpp:
+    .text start:0x0039B310 end:0x0039B31C
+
+Code/Engine/Components/TypeID_JPSSceneGraphComponent.cpp:
+    .text start:0x0039B8E4 end:0x0039B8F0
+
+Code/Engine/Components/TypeID_JPSCameraComponent.cpp:
+    .text start:0x0039BBD0 end:0x0039BBDC
+
+Code/Engine/Components/TypeID_JPSLightComponent.cpp:
+    .text start:0x0039C5EC end:0x0039C5F8
+
+Code/Engine/Components/TypeID_JPSLightReceiverComponent.cpp:
+    .text start:0x0039C80C end:0x0039C818
+
+Code/Engine/Components/TypeID_JPSPrefabComponent.cpp:
+    .text start:0x0039CB94 end:0x0039CBA0
+
+Code/Engine/Components/TypeID_LifetimeComponent.cpp:
+    .text start:0x0039E008 end:0x0039E014
+
+Code/Engine/Components/TypeID_LogicBranchComponent.cpp:
+    .text start:0x0039E078 end:0x0039E084
+
+Code/Engine/Components/TypeID_LogicBranchListenerComponent.cpp:
+    .text start:0x0039E0E8 end:0x0039E0F4
+
+Code/Engine/Components/TypeID_LogicCaseComponent.cpp:
+    .text start:0x0039E158 end:0x0039E164
+
+Code/Engine/Components/TypeID_LogicCompareComponent.cpp:
+    .text start:0x0039E220 end:0x0039E22C
+
+Code/Engine/Components/TypeID_LogicCounterComponent.cpp:
+    .text start:0x0039E340 end:0x0039E34C
+
+Code/Engine/Components/TypeID_LogicRelayComponent.cpp:
+    .text start:0x0039E3B0 end:0x0039E3BC
+
+Code/Engine/Components/TypeID_LogicTimerComponent.cpp:
+    .text start:0x0039E580 end:0x0039E58C
+
+Code/Engine/Components/TypeID_PaintThinnerCounterComponent.cpp:
+    .text start:0x0039EAE0 end:0x0039EAEC
+
+Code/Engine/Components/TypeID_ParentComponent.cpp:
+    .text start:0x0039EC78 end:0x0039EC84
+
+Code/Engine/Components/TypeID_ParticleSystemControllerComponent.cpp:
+    .text start:0x0039EF78 end:0x0039EF84
+
+Code/Engine/Components/TypeID_PathVolumeComponent.cpp:
+    .text start:0x0039F098 end:0x0039F0A4
+
+Code/Engine/Components/TypeID_PatrolNodeComponent.cpp:
+    .text start:0x0039F5B0 end:0x0039F5BC
+
+Code/Engine/Components/TypeID_PhysicsConstraintComponent.cpp:
+    .text start:0x0039F7D8 end:0x0039F7E4
+
+Code/Engine/Components/TypeID_PhysicsConstraintBallAndSocketComponent.cpp:
+    .text start:0x0039F7F0 end:0x0039F7FC
+
+Code/Engine/Components/TypeID_PhysicsConstraintHingedComponent.cpp:
+    .text start:0x0039F8B8 end:0x0039F8C4
+
+Code/Engine/Components/TypeID_PhysicsForceComponent.cpp:
+    .text start:0x0039FB38 end:0x0039FB44
+
+Code/Engine/Components/TypeID_ProjectileComponent.cpp:
+    .text start:0x003A10BC end:0x003A10C8
+
+Code/Engine/Components/TypeID_PhysicsStimulusComponent.cpp:
+    .text start:0x003A1B38 end:0x003A1B44
+
+Code/Engine/Components/TypeID_PressurePlateComponent.cpp:
+    .text start:0x003A208C end:0x003A2098
+
+Code/Engine/Components/TypeID_R3MTEffectsComponent.cpp:
+    .text start:0x003E375C end:0x003E3768
+
+Code/Engine/Components/TypeID_RadialEffectComponent.cpp:
+    .text start:0x003E387C end:0x003E3888
+
+Code/Engine/Components/TypeID_RenderProxyComponent.cpp:
+    .text start:0x003E3B44 end:0x003E3B50
+
+Code/Engine/Components/TypeID_RenderSceneEffectsComponent.cpp:
+    .text start:0x003E3EAC end:0x003E3EB8
+
+Code/Engine/Components/TypeID_RotatorComponent.cpp:
+    .text start:0x003E42F4 end:0x003E4300
+
+Code/Engine/Components/TypeID_ScriptComponent.cpp:
+    .text start:0x003E4364 end:0x003E4370
+
+Code/Engine/Components/TypeID_SeedPointComponent.cpp:
+    .text start:0x003E442C end:0x003E4438
+
+Code/Engine/Components/TypeID_ShadowComponent.cpp:
+    .text start:0x003E4614 end:0x003E4620
+
+Code/Engine/Components/TypeID_ShooterComponent.cpp:
+    .text start:0x003E4B80 end:0x003E4B8C
+
+Code/Engine/Components/TypeID_TemplateSpawnerComponent.cpp:
+    .text start:0x003E5068 end:0x003E5074
+
+Code/Engine/Components/TypeID_SplineFollowerComponent.cpp:
+    .text start:0x003E54D0 end:0x003E54DC
+
+Code/Engine/Components/TypeID_SkyboxComponent.cpp:
+    .text start:0x003E54E8 end:0x003E54F4
+
+Code/Engine/Components/TypeID_SplineKnotComponent.cpp:
+    .text start:0x003E5AB0 end:0x003E5ABC
+
+Code/Engine/Components/TypeID_SplineTrackerComponent.cpp:
+    .text start:0x003E5D30 end:0x003E5D3C
+
+Code/Engine/Components/TypeID_StatusComponent.cpp:
+    .text start:0x003E5F64 end:0x003E5F70
+
+Code/Engine/Components/TypeID_StimulusReflectComponent.cpp:
+    .text start:0x003E6554 end:0x003E6560
+
+Code/Engine/Components/TypeID_TargetableComponent.cpp:
+    .text start:0x003E6768 end:0x003E6774
+
+Code/Engine/Components/TypeID_TriggerVolumeComponent.cpp:
+    .text start:0x003E69F8 end:0x003E6A04
+
+Code/Engine/Components/TypeID_TriggerDamageComponent.cpp:
+    .text start:0x003E6BC8 end:0x003E6BD4
+
+Code/Engine/Components/TypeID_WeaponComponent.cpp:
+    .text start:0x003E7204 end:0x003E7210
+
+Code/Engine/Components/TypeID_TriggerPlaneComponent.cpp:
+    .text start:0x003E735C end:0x003E7368
+
+Code/Engine/Components/TypeID_TriggerPlaneProxyComponent.cpp:
+    .text start:0x003E7374 end:0x003E7380
+
+Code/Engine/Components/TypeID_TriggerVolumeProxyComponent.cpp:
+    .text start:0x003E738C end:0x003E7398
+
+Code/Engine/Components/TypeID_TurretComponent.cpp:
+    .text start:0x003E78B8 end:0x003E78C4
+
+Code/Engine/Components/TypeID_VendingComponent.cpp:
+    .text start:0x003E79D8 end:0x003E79E4
+
+Code/Engine/Components/Descriptors_BoneScalerComponent.cpp:
+    .text start:0x00069B1C end:0x00069B38
+
+Code/Engine/Components/Descriptors_CameraOverrideComponent.cpp:
+    .text start:0x0006E9BC end:0x0006E9D8
+
+Code/Engine/Components/Descriptors_Cursor3DComponent.cpp:
+    .text start:0x0007214C end:0x00072168
+
+Code/Engine/Components/Descriptors_DeathRewardComponent.cpp:
+    .text start:0x00076208 end:0x00076224
+
+Code/Engine/Components/Descriptors_GuardianControllerComponent.cpp:
+    .text start:0x00078D94 end:0x00078DB0
+
+Code/Engine/Components/Descriptors_GuardianManagerComponent.cpp:
+    .text start:0x00080A80 end:0x00080A9C
+
+Code/Engine/Components/Descriptors_MickeyPlayerControllerComponent.cpp:
+    .text start:0x00087298 end:0x000872C4
+
+Code/Engine/Components/Descriptors_MickeyPlayerMotionControllerComponent.cpp:
+    .text start:0x00095680 end:0x000956CC
+
+Code/Engine/Components/Descriptors_MoodComponent.cpp:
+    .text start:0x0009E3B0 end:0x0009E3CC
+
+Code/Engine/Components/Descriptors_OutlinableHealthComponent.cpp:
+    .text start:0x000A0398 end:0x000A03C4
+
+Code/Engine/Components/Descriptors_StimulusSpawnerComponent.cpp:
+    .text start:0x000A0CA4 end:0x000A0CC0
+
+Code/Engine/Components/Descriptors_AIHintComponent.cpp:
+    .text start:0x002E1020 end:0x002E103C
+
+Code/Engine/Components/DescCount_AIPathDatabaseComponent.cpp:
+    .text start:0x002E2D0C end:0x002E2D14
+
+Code/Engine/Components/Descriptors_AIPathDatabaseComponent.cpp:
+    .text start:0x002E2F50 end:0x002E2F64
+
+Code/Engine/Components/Descriptors_AmmoRechargeComponent.cpp:
+    .text start:0x002E3BF0 end:0x002E3C0C
+
+Code/Engine/Components/Descriptors_AnimationComponentGB.cpp:
+    .text start:0x002F4A00 end:0x002F4A2C
+
+Code/Engine/Components/Descriptors_AnimationSyncComponent.cpp:
+    .text start:0x002F8DF4 end:0x002F8E10
+
+Code/Engine/Components/Descriptors_ArsenalComponent.cpp:
+    .text start:0x002FACE0 end:0x002FACFC
+
+Code/Engine/Components/Descriptors_AudioControllerComponent.cpp:
+    .text start:0x002FDFAC end:0x002FDFC8
+
+Code/Engine/Components/Descriptors_BasicAIControllerComponent.cpp:
+    .text start:0x002FFB00 end:0x002FFB1C
+
+Code/Engine/Components/Descriptors_BasicMotionControllerComponent.cpp:
+    .text start:0x00304084 end:0x003040A0
+
+Code/Engine/Components/Descriptors_BasicPlayerControllerComponent.cpp:
+    .text start:0x0030D2E4 end:0x0030D300
+
+Code/Engine/Components/Descriptors_BeamComponent.cpp:
+    .text start:0x0030EFEC end:0x0030F018
+
+Code/Engine/Components/Descriptors_CameraControlPointComponent.cpp:
+    .text start:0x00310294 end:0x003102B0
+
+Code/Engine/Components/Descriptors_ChildComponent.cpp:
+    .text start:0x00311488 end:0x003114A4
+
+Code/Engine/Components/Descriptors_ConversationComponent.cpp:
+    .text start:0x00313E34 end:0x00313E50
+
+Code/Engine/Components/Descriptors_DecalComponent.cpp:
+    .text start:0x003164F8 end:0x00316514
+
+Code/Engine/Components/Descriptors_EntityTrackerComponent.cpp:
+    .text start:0x00317F68 end:0x00317F84
+
+Code/Engine/Components/Descriptors_ExplodeComponent.cpp:
+    .text start:0x0031A524 end:0x0031A540
+
+Code/Engine/Components/Descriptors_FXComponent.cpp:
+    .text start:0x0031B240 end:0x0031B25C
+
+Code/Engine/Components/Descriptors_GameEventsComponent.cpp:
+    .text start:0x003209E4 end:0x00320A00
+
+Code/Engine/Components/Descriptors_HealthComponent.cpp:
+    .text start:0x00322124 end:0x00322140
+
+Code/Engine/Components/Descriptors_InputOutputComponent.cpp:
+    .text start:0x00325C28 end:0x00325C44
+
+Code/Engine/Components/Descriptors_InventoryComponent.cpp:
+    .text start:0x00342F8C end:0x00342FA8
+
+Code/Engine/Components/Descriptors_JPSCameraComponent.cpp:
+    .text start:0x0034844C end:0x00348478
+
+Code/Engine/Components/Descriptors_JPSLightComponent.cpp:
+    .text start:0x0034AA6C end:0x0034AAFC
+
+Code/Engine/Components/Descriptors_JPSLightReceiverComponent.cpp:
+    .text start:0x0034C864 end:0x0034C880
+
+Code/Engine/Components/DescCount_JPSPrefabComponent.cpp:
+    .text start:0x0034D314 end:0x0034D31C
+
+Code/Engine/Components/Descriptors_JPSPrefabComponent.cpp:
+    .text start:0x0034D3C0 end:0x0034D3D4
+
+Code/Engine/Components/Descriptors_JPSSceneGraphComponent.cpp:
+    .text start:0x0034FD6C end:0x0034FD88
+
+Code/Engine/Components/Descriptors_JPSTransformationComponent.cpp:
+    .text start:0x00352E10 end:0x00352E2C
+
+Code/Engine/Components/Descriptors_LODComponent.cpp:
+    .text start:0x00357AC0 end:0x00357ADC
+
+Code/Engine/Components/Descriptors_LifetimeComponent.cpp:
+    .text start:0x00358C5C end:0x00358C78
+
+Code/Engine/Components/Descriptors_LogicBranchComponent.cpp:
+    .text start:0x00359B60 end:0x00359B7C
+
+Code/Engine/Components/Descriptors_LogicBranchListenerComponent.cpp:
+    .text start:0x0035AD1C end:0x0035AD38
+
+Code/Engine/Components/Descriptors_LogicCaseComponent.cpp:
+    .text start:0x0035B974 end:0x0035B990
+
+Code/Engine/Components/Descriptors_LogicCompareComponent.cpp:
+    .text start:0x0035CBD8 end:0x0035CBF4
+
+Code/Engine/Components/Descriptors_LogicCounterComponent.cpp:
+    .text start:0x0035DBFC end:0x0035DC18
+
+Code/Engine/Components/Descriptors_LogicRelayComponent.cpp:
+    .text start:0x0035F768 end:0x0035F784
+
+Code/Engine/Components/Descriptors_LogicTimerComponent.cpp:
+    .text start:0x00360C6C end:0x00360C88
+
+Code/Engine/Components/Descriptors_PaintThinnerCounterComponent.cpp:
+    .text start:0x00363498 end:0x003634B4
+
+Code/Engine/Components/Descriptors_ParentComponent.cpp:
+    .text start:0x0036654C end:0x00366568
+
+Code/Engine/Components/Descriptors_ParticleSystemControllerComponent.cpp:
+    .text start:0x00368B58 end:0x00368B74
+
+Code/Engine/Components/DescCount_PathVolumeComponent.cpp:
+    .text start:0x0036B7B4 end:0x0036B7BC
+
+Code/Engine/Components/Descriptors_PathVolumeComponent.cpp:
+    .text start:0x0036B99C end:0x0036B9B0
+
+Code/Engine/Components/Descriptors_PatrolNodeComponent.cpp:
+    .text start:0x0036C9D8 end:0x0036C9F4
+
+Code/Engine/Components/Descriptors_PhysicsConstraintComponent.cpp:
+    .text start:0x0036E530 end:0x0036E54C
+
+Code/Engine/Components/Descriptors_PhysicsConstraintHingedComponent.cpp:
+    .text start:0x0036F594 end:0x0036F5C0
+
+Code/Engine/Components/Descriptors_PhysicsForceComponent.cpp:
+    .text start:0x00370240 end:0x0037025C
+
+Code/Engine/Components/Descriptors_PhysicsPhantomComponent.cpp:
+    .text start:0x00377348 end:0x00377364
+
+Code/Engine/Components/Descriptors_PhysicsStimulusComponent.cpp:
+    .text start:0x00387608 end:0x00387624
+
+Code/Engine/Components/Descriptors_PlayerPickupComponent.cpp:
+    .text start:0x00389F04 end:0x00389F20
+
+Code/Engine/Components/Descriptors_PressurePlateComponent.cpp:
+    .text start:0x0038B2B4 end:0x0038B2D0
+
+Code/Engine/Components/Descriptors_ProjectileComponent.cpp:
+    .text start:0x0038D18C end:0x0038D1A8
+
+Code/Engine/Components/Descriptors_R3MTEffectsComponent.cpp:
+    .text start:0x003AC034 end:0x003AC050
+
+Code/Engine/Components/Descriptors_RadialEffectComponent.cpp:
+    .text start:0x003AE0D8 end:0x003AE0F4
+
+Code/Engine/Components/Descriptors_RenderProxyComponent.cpp:
+    .text start:0x003AF318 end:0x003AF334
+
+Code/Engine/Components/Descriptors_RenderSceneEffectsComponent.cpp:
+    .text start:0x003B07B8 end:0x003B07D4
+
+Code/Engine/Components/Descriptors_RotatorComponent.cpp:
+    .text start:0x003B2614 end:0x003B2630
+
+Code/Engine/Components/Descriptors_ScriptComponent.cpp:
+    .text start:0x003B3CE4 end:0x003B3D00
+
+Code/Engine/Components/DescCount_SeedPointComponent.cpp:
+    .text start:0x003B44BC end:0x003B44C4
+
+Code/Engine/Components/Descriptors_SeedPointComponent.cpp:
+    .text start:0x003B46A4 end:0x003B46B8
+
+Code/Engine/Components/Descriptors_ShadowComponent.cpp:
+    .text start:0x003B4E98 end:0x003B4EB4
+
+Code/Engine/Components/Descriptors_ShooterComponent.cpp:
+    .text start:0x003B69A0 end:0x003B69BC
+
+Code/Engine/Components/Descriptors_SplineFollowerComponent.cpp:
+    .text start:0x003BB304 end:0x003BB320
+
+Code/Engine/Components/Descriptors_SplineKnotComponent.cpp:
+    .text start:0x003BF90C end:0x003BF928
+
+Code/Engine/Components/Descriptors_SplineTrackerComponent.cpp:
+    .text start:0x003C2598 end:0x003C25B4
+
+Code/Engine/Components/Descriptors_StatusComponent.cpp:
+    .text start:0x003C5364 end:0x003C5380
+
+Code/Engine/Components/DescCount_StimulusReflectComponent.cpp:
+    .text start:0x003C62A4 end:0x003C62AC
+
+Code/Engine/Components/Descriptors_StimulusReflectComponent.cpp:
+    .text start:0x003C62F4 end:0x003C6308
+
+Code/Engine/Components/Descriptors_TargetableComponent.cpp:
+    .text start:0x003C7918 end:0x003C7934
+
+Code/Engine/Components/Descriptors_TemplateSpawnerComponent.cpp:
+    .text start:0x003CAD40 end:0x003CAD5C
+
+Code/Engine/Components/Descriptors_TriggerDamageComponent.cpp:
+    .text start:0x003CD0A0 end:0x003CD0CC
+
+Code/Engine/Components/Descriptors_TriggerPlaneComponent.cpp:
+    .text start:0x003CE610 end:0x003CE63C
+
+Code/Engine/Components/Descriptors_TriggerVolumeComponent.cpp:
+    .text start:0x003CFD08 end:0x003CFD24
+
+Code/Engine/Components/Descriptors_TurretComponent.cpp:
+    .text start:0x003D2A74 end:0x003D2A90
+
+Code/Engine/Components/Descriptors_VendingComponent.cpp:
+    .text start:0x003D52F4 end:0x003D5310
+
+Code/Engine/Components/Descriptors_WeaponComponent.cpp:
+    .text start:0x003D9B90 end:0x003D9BAC

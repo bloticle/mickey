@@ -7,6 +7,7 @@ Generate the local database with `python -m tools.engine_index` after extracting
 These PowerShell commands query the last generated database.
 
 ```powershell
+python -m tools.engine_index --component HealthComponent
 python -m tools.engine_index --query "SELECT * FROM conflicts"
 python -m tools.engine_index --query "SELECT * FROM missing ORDER BY files DESC, callers DESC LIMIT 20"
 python -m tools.engine_index --query "SELECT * FROM dependencies WHERE source LIKE '%HealthComponent.cpp'"
@@ -22,6 +23,7 @@ python -m tools.engine_index --query "SELECT method,signature FROM wiiu_method W
 | missing | Calls from source-owned symbols to unowned functions, grouped by target. Caller counts include repeated template instantiations. |
 | relocation | REL .text and .data relocations, including the byte offset of the relocated field. DOL targets use virtual addresses. |
 | component, dispatch | [Component evidence](ComponentLookup.md) and function pointers from the associated tables through offset 0x30C. These are observed byte offsets from the primary table address. Secondary headers occupy space within this range. |
+| metadata, component_methods | The three metadata methods for each dispatch table, with source paths. Storage offsets are relative to .bss. A count with a base method is the increment added to the base count. |
 | prototype_file, wiiu_method | Local prototype filename occurrences and a subset of directly encoded Wii U member symbols. The filenames seen so far are basenames. Directory placement, inheritance, slot order and identical implementations require independent EM1 evidence. |
 
 ## Health and property lookup
@@ -39,6 +41,34 @@ In the USA REL the constructor at 0x322140 writes the table at .data+0x1DD90 to 
 [Health](../Code/Engine/Components/HealthComponent.cpp) reads the name from descriptor 4. [ComponentProperties](../Code/Engine/Components/ComponentProperties.cpp) compares interned name pointers, checks for an instance value and then consults [inherited defaults](../Code/Engine/Components/PropertyDefaults.cpp). A missing scalar may fall back to the descriptor default at index zero. An empty array has no such element.
 
 The index checks the table base reference, header gaps, function relocations and shared Boolean reader for every paired component. [Dispatch.h](../Code/Engine/Components/Dispatch.h) preserves unresolved slot positions for CodeWarrior. Those placeholders have no recovered signatures and the intermediate C++ bases only describe layout.
+
+## Component metadata
+
+The [shared implementation](../Code/Engine/Components/ComponentMetadata.cpp) handles three observed slots across 88 tables. The [bindings](../config/component_metadata.json) associate each implementation with the type byte, descriptor array or count from EM1. Build splits group adjacent count and lookup functions when possible. Two components can reuse the same functions. These splits do not establish original object boundaries.
+
+| Offset | Provisional method | Distinct retail functions |
+| --- | --- | ---: |
+| 0x304 | GetFastLookupID | 87 |
+| 0x308 | GetPropertyDescCount | 83 |
+| 0x30C | GetPropertyDescription | 83 |
+
+The Wii U method spellings agree with the behavior of these EM1 functions. The Wii U index contains a direct name match for 74 of the 87 component types on the first method and 70 on each of the other two. Names without an exact counterpart remain provisional. The index checks each method against the dispatch table of its named component and verifies the corresponding .bss references. A table can delegate some indices to another table. These are examples from retail.
+
+- OutlinableHealthComponent delegates the first 11 descriptions to HealthComponent and supplies its twelfth locally.
+- MickeyPlayerControllerComponent delegates index zero to the reader used by BasicPlayerControllerComponent. The next three descriptions come from its own table at .bss+0xA14.
+- MickeyPlayerMotionControllerComponent reports 96 descriptions. It handles the first 49 locally at .bss+0xA90 and subtracts 49 before delegating to the 47-entry BasicMotionControllerComponent reader.
+- JPSLightComponent calls the base count at runtime before selecting one of its own 13 additional entries.
+
+This query traces delegation through actual shared method addresses. Multiple components can use the same reader, so a match alone cannot establish inheritance.
+
+```sql
+SELECT DISTINCT child.component, reader.component, child.method
+FROM component_methods child
+JOIN component_methods reader ON child.base_method = reader.target
+ORDER BY child.component, reader.component
+```
+
+The compiler emits a final return instruction after the motion controller's tail branch. That instruction at .text+0x956C8 has its own split-tool label. No direct callers or REL .text or .data relocations target it. The matched C++ output covers it with the preceding function.
 
 ## Memory operators
 

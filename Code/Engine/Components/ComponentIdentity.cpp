@@ -60,7 +60,7 @@ void* FromInterface(EntityView* view) {
 #ifdef COMPONENT_LOOKUP
 extern unsigned char typeId;
 void* LookupComponent(EntityComponents* entity) {
-    return entity->Find<INTERFACE_OFFSET>(typeId);
+    return entity->GetComponentByType<INTERFACE_OFFSET>(typeId);
 }
 #endif
 

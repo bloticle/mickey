@@ -474,7 +474,7 @@ void UpdateEffect(Spin* self, int enabled) {
 
 #ifdef RANGE_CrawlerLookup
 EffectController* FindEffectController(EntityComponents* entity) {
-    return reinterpret_cast<EffectController*>(entity->Find<0x14>(effectType));
+    return reinterpret_cast<EffectController*>(entity->GetComponentByType<0x14>(effectType));
 }
 #endif
 

@@ -10,6 +10,7 @@ def module(split):
     array_calls=json.loads(Path('config/array_insert.json').read_text())
     type_names=json.loads(Path('config/type_names.json').read_text())
     registrations=json.loads(Path('config/script_registry.json').read_text())
+    metadata=json.loads(Path('config/component_metadata.json').read_text())
     identities=json.loads(Path('config/component_identity.json').read_text())
     cleanup=json.loads(Path('config/property_cleanup.json').read_text())
     lists=json.loads(Path('config/property_lists.json').read_text())
@@ -67,6 +68,10 @@ def module(split):
                          '-Dscripts=lbl_1_bss_22A80','-DAllocateRegistry=fn_8000B7FC',
                          '-DInitRegistry=fn_1_2779CC','-DRegisterFunction=fn_1_277D7C']
                 aliases+=[f'-D{k}={v}' for k,v in registrations[key].items()]
+            elif key in metadata:
+                source=source_for(source)
+                aliases=['-sdata','0','-sdata2','0']
+                aliases+=[f'-D{k}={v}' for k,v in metadata[key].items()]
             elif key in identities:
                 source=source_for(source)
                 method,*params=identities[key]

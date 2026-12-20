@@ -35,6 +35,13 @@ CREATE TABLE component(name TEXT, name_slot INTEGER, getter INTEGER, reader INTE
 CREATE TABLE dispatch(component TEXT, base INTEGER, offset INTEGER, target INTEGER,
                       PRIMARY KEY(base, offset));
 CREATE INDEX dispatch_target ON dispatch(target);
+CREATE TABLE metadata(method TEXT, address INTEGER PRIMARY KEY, unit TEXT,
+                      storage INTEGER, property_count INTEGER, base_method INTEGER);
+CREATE VIEW component_methods AS
+    SELECT d.component, d.base, d.offset, m.method, s.label, d.target, s.source,
+           m.storage, m.property_count, m.base_method
+    FROM dispatch d JOIN symbol s ON d.target=s.address AND s.kind='function'
+                    LEFT JOIN metadata m ON m.address=d.target;
 CREATE TABLE prototype_file(filename TEXT, file_offset INTEGER);
 CREATE TABLE wiiu_method(owner TEXT, method TEXT, signature TEXT, PRIMARY KEY(owner, signature));
 CREATE VIEW conflicts AS
@@ -162,6 +169,44 @@ def dispatch_rows(components):
             yield name, base, offset, ref[3]
 
 
+def index_metadata(db):
+    module, _, refs, symbols = reference()
+    slots = {'GetFastLookupID': 0x304, 'GetPropertyDescCount': 0x308, 'GetPropertyDescription': 0x30C}
+    data = json.loads(Path('config/component_metadata.json').read_text())
+    for unit, bindings in data.items():
+        owner = unit.split('_', 1)[1]
+        for method, offset in slots.items():
+            if method not in bindings:
+                continue
+            addr = symbols[bindings[method]][2]
+            row = db.execute("""SELECT s.size FROM dispatch d JOIN symbol s
+                                ON d.target=s.address AND s.kind='function'
+                                WHERE d.component=? AND d.offset=? AND d.target=?""",
+                             (owner, offset, addr)).fetchone()
+            if not row:
+                raise ValueError(f'{unit} has no dispatch evidence for {method}')
+            storage, count, base = None, None, None
+            if method == 'GetPropertyDescCount':
+                count = bindings['PROPERTY_COUNT']
+                if 'BasePropertyCount' in bindings:
+                    base = symbols[bindings['BasePropertyCount']][2]
+            else:
+                label = bindings['fastLookupID' if offset == 0x304 else 'descriptions']
+                storage = symbols[label][2]
+                if not any(refs.get(pc) == (module, 8, 4, storage, 2)
+                           for pc in range(addr, addr + row[0], 4)):
+                    raise ValueError(f'{unit} does not reference {label}')
+                if 'BaseProperty' in bindings:
+                    base = symbols[bindings['BaseProperty']][2]
+            db.execute('INSERT INTO metadata VALUES (?,?,?,?,?,?)',
+                       (method, addr, unit, storage, count, base))
+    for method, offset in slots.items():
+        missing = db.execute("""SELECT component FROM component_methods
+                                WHERE offset=? AND method IS NOT ?""", (offset, method)).fetchall()
+        if missing:
+            raise ValueError(f'Unmapped {method} for {missing}')
+
+
 def index_references(db):
     # Record basename occurrences and directly encoded class members. Do not
     # assign sequel addresses or use substring matches to rename EM1 symbols.
@@ -196,6 +241,7 @@ def build(with_references):
                         for site, (mod, slot, kind, value, field) in refs.items()))
     components = list(component_rows())
     db.executemany('INSERT INTO dispatch VALUES (?,?,?,?)', dispatch_rows(components))
+    index_metadata(db)
     if with_references:
         sources, instances = reference_names()
         index_references(db)
@@ -211,7 +257,7 @@ def build(with_references):
     if invalid:
         raise ValueError(f'Unrecognized dispatch targets {invalid}')
     db.commit()
-    for table in ('symbol', 'call', 'relocation', 'component', 'dispatch', 'prototype_file', 'wiiu_method', 'conflicts'):
+    for table in ('symbol', 'call', 'relocation', 'component', 'dispatch', 'metadata', 'prototype_file', 'wiiu_method', 'conflicts'):
         print(table, db.execute(f'SELECT count(*) FROM {table}').fetchone()[0])
     with sqlite3.connect(DATABASE) as output:
         db.backup(output)
@@ -221,11 +267,20 @@ def build(with_references):
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--references', action='store_true', help='include prototype and Wii U evidence')
-    parser.add_argument('--query', help='run read-only SQL against the existing index')
+    queries = parser.add_mutually_exclusive_group()
+    queries.add_argument('--component', help='show the recovered dispatch entries for one component')
+    queries.add_argument('--query', help='run read-only SQL against the existing index')
     args = parser.parse_args()
-    if args.query:
+    if args.component or args.query:
         with sqlite3.connect(DATABASE.resolve().as_uri() + '?mode=ro', uri=True) as db:
-            rows = db.execute(args.query)
+            if args.component:
+                rows = db.execute("""SELECT printf('%X',base) AS data, printf('%X',offset) AS slot,
+                                     printf('%X',target) AS code, coalesce(method, CASE offset WHEN 0x1EC THEN 'CopyName'
+                                       WHEN 0x274 THEN 'ReadBool' ELSE label END) AS method, source
+                                     FROM component_methods WHERE component=? AND source IS NOT NULL
+                                     ORDER BY base, offset""", (args.component,))
+            else:
+                rows = db.execute(args.query)
             print(*(col[0] for col in rows.description), sep='\t')
             for row in rows:
                 print(*row, sep='\t')

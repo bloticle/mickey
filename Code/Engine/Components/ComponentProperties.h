@@ -15,12 +15,12 @@ struct PropertyInterface : Unresolved<0x1F0, 0x274, NamedComponent> {
 };
 
 struct TypedComponent : Unresolved<0x278, 0x304, PropertyInterface> {
-    virtual unsigned char TypeIndex() = 0;
+    virtual unsigned char GetFastLookupID() const = 0;
 };
 
 struct ComponentProperties : TypedComponent {
-    virtual unsigned Count() = 0;
-    virtual PropertyDescriptor* Descriptor(unsigned) = 0;
+    virtual unsigned GetPropertyDescCount() const = 0;
+    virtual PropertyDescriptor* GetPropertyDescription(unsigned) const = 0;
 
     char unknown04[0x10];
     PropertyValue** values;
@@ -29,16 +29,15 @@ struct ComponentProperties : TypedComponent {
     PropertyDefaults* defaults;
 
     PropertyDescriptor* FindDescriptor(const Name* name) {
-        unsigned length = Count();
+        unsigned length = GetPropertyDescCount();
         for (unsigned i = 0; i < length; ++i) {
-            PropertyDescriptor* descriptor = Descriptor(i);
+            PropertyDescriptor* descriptor = GetPropertyDescription(i);
             if (descriptor->fields[0].text == name->text)
                 return descriptor;
         }
         return 0;
     }
 };
-
 
 struct PropertyCollection : Unresolved<8, 0xC> {
     virtual int IsArray() = 0;

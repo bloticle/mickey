@@ -30,7 +30,7 @@ struct ComponentOwner : Base, EntityView {
     }
 
     template <int Offset>
-    char* Find(unsigned char type) const {
+    char* GetComponentByType(unsigned char type) const {
         unsigned char index = Index(type);
         if (index == 0xFF)
             return 0;

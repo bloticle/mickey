@@ -567,7 +567,7 @@ __declspec(noinline) Component* AsProjectile(EntityView* entity) {
 }
 
 Component* FindProjectile(Entity* entity) {
-    return reinterpret_cast<Component*>(entity->Find<8>(componentIndex));
+    return reinterpret_cast<Component*>(entity->GetComponentByType<8>(componentIndex));
 }
 
 void ReleaseStreamEntity(Entity* entity) {

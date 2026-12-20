@@ -21,6 +21,8 @@ def source_for(name):
         return 'Code/Engine/Containers/Array.cpp'
     if key.startswith('Scripts_'):
         return 'Code/Engine/Scripting/ScriptRegistry.cpp'
+    if key.startswith(('TypeID_', 'Descriptors_', 'DescCount_')):
+        return 'Code/Engine/Components/ComponentMetadata.cpp'
     if key.startswith('Identity_'):
         return 'Code/Engine/Components/ComponentIdentity.cpp'
     if name.startswith('Code/Engine/Containers/Hash'):

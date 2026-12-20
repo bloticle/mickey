@@ -286,7 +286,7 @@ __declspec(noinline) TargetComponent* Camera_LookupEntity(Entity* entity) {
 }
 
 __declspec(noinline) TargetComponent* Camera_LookupComponent(EntityComponents* entity) {
-    return reinterpret_cast<TargetComponent*>(entity->Find<8>(targetLookup));
+    return reinterpret_cast<TargetComponent*>(entity->GetComponentByType<8>(targetLookup));
 }
 
 void Camera_SetTarget(Controller* camera, const Handle& handle) { camera->target.id = handle.id; }
