@@ -20,3 +20,4 @@ Run `python drafts/check.py` for a length comparison. Full linked verification i
 ## AI movement
 
 [BrainMovement.cpp](../Code/Game/AI/BrainMovement.cpp) includes four pending callbacks alongside the linked routines. Run `python drafts/check.py` to compile them against the [retail targets and bindings](Game/BrainMovement.json). The two destination commands and the explosion command still differ in register allocation. The facing command now matches the temporary handle setup and still differs in event initialization. None of these four callbacks contributes to the recovery total.
+- [Child bone invalidation](../Code/Engine/Animation/AnimationPose.cpp) at REL text offset 0x2E9764 synchronizes local transforms before changing child flags. The 156-byte loop differs in register allocation. It remains outside the matched pose code.

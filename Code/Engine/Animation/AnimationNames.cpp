@@ -1,18 +1,11 @@
 #include "Animation/AnimationEventList.h"
 #include "Animation/AnimationTable.h"
 
-struct MemoryRouter {
-    char unknown[16];
-    void* heap;
-};
-
 extern "C" {
-MemoryRouter* GetMemoryRouter();
-void ReserveArray(void*, AnimationTable*, int, int);
 void AddName(AnimationTable*, const char*, int);
 
 inline void Reserve(AnimationTable* table, int count) {
-    void* heap = GetMemoryRouter()->heap;
+    Heap* heap = GetMemoryRouter()->heap;
     if ((int)(table->capacity & 0x3FFFFFFF) < count)
         ReserveArray(heap, table, count, sizeof(*table->data));
 }

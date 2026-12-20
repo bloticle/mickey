@@ -1037,5 +1037,14 @@
     "AllocationTag",
     "ConstructName",
     "AnimationStartup"
+  ],
+  "Code/Engine/Animation/AnimationPose.cpp": [
+    "ReleasePoseArrays",
+    "PoseArrays",
+    "PropagatePose",
+    "GenerateAnimationPose",
+    "AnimationVisibility",
+    "AnimationTick",
+    "AnimationClock"
   ]
 }

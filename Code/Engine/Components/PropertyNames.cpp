@@ -46,19 +46,58 @@ struct PropertyNames {
 };
 
 extern "C" {
+#ifdef PROPERTY_COUNT
 extern PropertyDescriptor* descriptors[PROPERTY_COUNT];
+#endif
+#ifdef BaseNames
+void BaseNames(void*, PropertyNames*);
+#endif
 void ReserveNames(PropertyNames*, unsigned);
 void StoreName(void**, void*);
 
-void AppendPropertyNames(void*, PropertyNames* output) {
+inline void Append(PropertyNames* output, Name* name) {
+    if (output->size == output->capacity)
+        ReserveNames(output, output->capacity ? output->capacity * 2 : 1);
+    StoreName(&output->data[output->size++], name);
+}
+
+void AppendPropertyNames(void* self, PropertyNames* output) {
+#ifdef BaseNames
+    BaseNames(self, output);
+#endif
+#ifdef PROPERTY_COUNT
     Name* name;
     PropertyDescriptor** entry = descriptors;
     for (unsigned i = 0; i < PROPERTY_COUNT; ++i, ++entry) {
         name = &(*entry)->fields[0];
-        if (output->size == output->capacity)
-            ReserveNames(output, output->capacity ? output->capacity * 2 : 1);
-        StoreName(&output->data[output->size++], name);
+        Append(output, name);
     }
+#else
+#ifdef firstName
+    extern Name firstName;
+    Append(output, &firstName);
+#endif
+#ifdef secondName
+    extern Name secondName;
+    Append(output, &secondName);
+#endif
+#ifdef thirdName
+    extern Name thirdName;
+    Append(output, &thirdName);
+#endif
+#ifdef fourthName
+    extern Name fourthName;
+    Append(output, &fourthName);
+#endif
+#ifdef FIELD_INDEX
+    extern PropertyDescriptor* fieldTable[];
+    Append(output, &fieldTable[FIELD_INDEX]->fields[0]);
+#endif
+#ifdef OTHER_INDEX
+    extern PropertyDescriptor* otherFields[];
+    Append(output, &otherFields[OTHER_INDEX]->fields[0]);
+#endif
+#endif
 }
 }
 #endif

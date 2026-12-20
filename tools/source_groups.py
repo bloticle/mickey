@@ -89,7 +89,7 @@ def source_for(name):
         return 'Code/Engine/RegisteredTypeName.cpp'
     if key in owners:
         return owners[key]
-    if key.startswith(('PropertyList_', 'PropertyCleanup_')):
+    if key.startswith(('PropertyList_', 'CollectNames_', 'PropertyCleanup_')):
         return 'Code/Engine/Components/PropertyNames.cpp'
     if key.startswith('Factory_'):
         return 'Code/Engine/Components/ComponentFactories.cpp'

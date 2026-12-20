@@ -365,3 +365,11 @@ Startup registers twelve properties. The file path and animation list use extern
 Shutdown at 0x2E7994 releases the event names and diagnostic names, clears four names on each descriptor, destroys all twelve descriptors, and releases the component and category names.
 
 The compiler pools globals in REL BSS from 0x26C60 through 0x2789C exclusive. The [prefix declarations](../config/animation_bss.h) preserve the layout of earlier globals whose types remain unknown. The [object comparison](../tools/rel_diff.py) checks the pool extent and every mapped symbol offset before resolving the local pool reference. This storage contributes no bytes to file progress.
+
+## Animation update and pose generation
+
+The [animation tick](../Code/Engine/Animation/AnimationPose.cpp) passes the interface and time to the scene graph update first. When the graph and activity checks pass, it sets variable 16, named VAR_RandomNumber in the [variable list](../Code/Engine/Animation/AnimationNames.cpp), to the random integer divided by 32,767. A positive time step or either of two clock flags lets the graph advance. The clock flags still have provisional names.
+
+The visibility test at 0x2E9804 can request one pending pose when a newly visible component has no generated pose. The pose callback at 0x2E9010 accepts a pending request even when the visible flag is clear. It decrements the count, clears the track weights and validity bits, runs the graph generator and copies the first track's vector. The transform update at 0x2E912C remains unrecovered.
+
+The [property name implementation](../Code/Engine/Components/PropertyNames.cpp) handles fixed names, individual descriptor fields and loops over a descriptor table. For inherited lists it calls the parent enumerator first. AnimationComponent inherits 15 scene graph properties and adds 12 of its own. The [path bindings](../config/component_identity.json) also record the parent method when a component extends a path by one level.

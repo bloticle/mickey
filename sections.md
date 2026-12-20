@@ -2,14 +2,14 @@
 
 Counts cover linked source ranges in the mixed build. Eight bytes of DOL zero-initialized arena state are excluded from file totals. The REL exception index remains unrecovered. Offsets and addresses are hexadecimal. BSS occupies no file bytes.
 
-**1,276,336 of 14,124,120 file bytes** are attributed to linked source (9.0366%). Both binaries still depend on retail objects.
+**1,291,264 of 14,124,120 file bytes** are attributed to linked source (9.1423%). Both binaries still depend on retail objects.
 
 | Target | Recovered | Remaining |
 |---|---:|---:|
 | sys/main.dol | 3,848 | 7,314,648 |
-| files/MickeyF213923.213924.rel | 1,272,488 | 5,533,136 |
+| files/MickeyF213923.213924.rel | 1,287,416 | 5,518,208 |
 
-Named source files account for 643,044 REL code bytes. Another 290,384 bytes come from shared implementations whose class identities are unresolved.
+Named source files account for 657,964 REL code bytes. Another 290,384 bytes come from shared implementations whose class identities are unresolved.
 
 ## Unidentified REL classes
 
@@ -28,8 +28,8 @@ Named source files account for 643,044 REL code bytes. Another 290,384 bytes com
 | [HashTable.cpp](Code/Engine/Containers/HashTable.cpp) | 140,740 |
 | [Array.cpp](Code/Engine/Containers/Array.cpp) | 80,072 |
 | [ScriptRegistry.cpp](Code/Engine/Scripting/ScriptRegistry.cpp) | 67,340 |
-| [ComponentIdentity.cpp](Code/Engine/Components/ComponentIdentity.cpp) | 29,552 |
-| [PropertyNames.cpp](Code/Engine/Components/PropertyNames.cpp) | 25,624 |
+| [PropertyNames.cpp](Code/Engine/Components/PropertyNames.cpp) | 37,228 |
+| [ComponentIdentity.cpp](Code/Engine/Components/ComponentIdentity.cpp) | 30,704 |
 | [RegisteredTypeName.cpp](Code/Engine/RegisteredTypeName.cpp) | 22,792 |
 | [ArrayProperty.cpp](Code/Engine/Components/ArrayProperty.cpp) | 21,064 |
 | [CameraController.cpp](Code/Game/SceneApp/CameraController.cpp) | 18,240 |
@@ -55,7 +55,7 @@ Named source files account for 643,044 REL code bytes. Another 290,384 bytes com
 | [MickeyPlayerMotionControllerComponent.cpp](Code/Engine/Components/MickeyPlayerMotionControllerComponent.cpp) | 4,012 |
 | [Brush.cpp](Code/Game/SceneApp/Brush.cpp) | 3,984 |
 | [InterfaceForwarding.cpp](Code/Engine/Components/InterfaceForwarding.cpp) | 3,848 |
-| [ComponentMetadata.cpp](Code/Engine/Components/ComponentMetadata.cpp) | 3,660 |
+| [ComponentMetadata.cpp](Code/Engine/Components/ComponentMetadata.cpp) | 3,704 |
 | [JPSComponentTemplate.cpp](Code/Engine/Components/JPSComponentTemplate.cpp) | 3,524 |
 | [GameplayEvents.cpp](Code/Engine/Scripting/GameplayEvents.cpp) | 3,468 |
 | [Hud.cpp](Code/Game/SceneApp/Hud.cpp) | 3,460 |
@@ -67,6 +67,7 @@ Named source files account for 643,044 REL code bytes. Another 290,384 bytes com
 | [CountdownTimer.cpp](Code/Game/SceneApp/CountdownTimer.cpp) | 2,772 |
 | [Objectives.cpp](Code/Game/SceneApp/Objectives.cpp) | 2,472 |
 | [ReferenceCount.cpp](Code/Engine/ReferenceCount.cpp) | 2,400 |
+| [AnimationPose.cpp](Code/Engine/Animation/AnimationPose.cpp) | 2,120 |
 | [ScriptArgs.cpp](Code/Engine/Scripting/ScriptArgs.cpp) | 2,048 |
 | [PropertyValue.cpp](Code/Engine/Components/PropertyValue.cpp) | 1,968 |
 | [PaintThinnerCounterComponent.cpp](Code/Engine/Components/PaintThinnerCounterComponent.cpp) | 1,764 |
@@ -108,6 +109,7 @@ Named source files account for 643,044 REL code bytes. Another 290,384 bytes com
 | [EffectStrings.cpp](Code/Game/SceneApp/EffectStrings.cpp) | 4,464 |
 | [LuaApiStrings.cpp](Code/Engine/Scripting/Lua/LuaApiStrings.cpp) | 40 |
 | [LogicComponents.cpp](Code/Engine/Components/LogicComponents.cpp) | 8 |
+| [AnimationPose.cpp](Code/Engine/Animation/AnimationPose.cpp) | 8 |
 
 ## Named REL writable data
 
@@ -123,8 +125,8 @@ Named source files account for 643,044 REL code bytes. Another 290,384 bytes com
 | Region | File offset | Address | Bytes | Recovered |
 |---|---:|---:|---:|---:|
 | header + table | 00000000 |  | 324 | 0 |
-| section 1 (code) | 00000144 |  | 4899484 | 934932 |
-| section 2 | 004AC3E0 |  | 170712 | 150000 |
+| section 1 (code) | 00000144 |  | 4899484 | 949852 |
+| section 2 | 004AC3E0 |  | 170712 | 150008 |
 | section 3 | 004D5EB8 |  | 276 | 4 |
 | section 4 | 004D5FCC |  | 12 | 8 |
 | section 7 | 004D5FD8 |  | 309600 | 187544 |

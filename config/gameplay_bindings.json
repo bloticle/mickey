@@ -5526,5 +5526,60 @@
     "integerVariables": "lbl_1_bss_27890",
     "floatVariables": "lbl_1_bss_27894",
     "ignoreAudio": "lbl_1_bss_27898"
+  },
+  "ReleasePoseArrays": {
+    "GetMemoryRouter": "fn_801567A8",
+    "FreeContext": "fn_1_2E8408",
+    "DestroyTransforms": "fn_1_2E8458",
+    "DestroyValues": "fn_1_2E8514"
+  },
+  "PoseArrays": {
+    "GetMemoryRouter": "fn_801567A8",
+    "ReserveArray": "fn_8013EDAC",
+    "ResizeWeights": "fn_1_2EB508",
+    "ReserveValues": "fn_1_2EB644",
+    "ResizeValues": "fn_1_2EB6A0",
+    "ResizeTransforms": "fn_1_2EB710",
+    "ValueCount": "fn_1_2EB780",
+    "InitValues": "fn_1_2EB788",
+    "SetFlag": "fn_1_2EB7A0",
+    "InitTransforms": "fn_1_2EB7A8",
+    "InitWeights": "fn_1_2EB7C0"
+  },
+  "PropagatePose": {
+    "TransformAt": "fn_1_2E9754"
+  },
+  "GenerateAnimationPose": {
+    "Pose": "fn_1_2E9010",
+    "Generate": "fn_801F0208",
+    "CopyVector": "fn_1_23BACC",
+    "zero": "lbl_1_rodata_1A648"
+  },
+  "AnimationVisibility": {
+    "CheckVisibility": "fn_1_2E9804",
+    "GetSceneObject": "fn_1_3516F0",
+    "FindActivity": "fn_1_18EB04",
+    "IsActive": "fn_1_3582C8",
+    "GetTime": "JPSGeneralEntity_GetTime",
+    "Submit": "fn_1_2F23AC"
+  },
+  "AnimationTick": {
+    "Tick": "fn_1_2E8EE8",
+    "BaseTick": "fn_1_35127C",
+    "FindActivity": "fn_1_18EB04",
+    "IsActive": "fn_1_3582C8",
+    "RandomInt": "fn_80017940",
+    "randomMax": "lbl_1_rodata_1A684",
+    "SetFloat": "fn_1_2F3388",
+    "DeltaTime": "JPSGeneralEntity_GetDeltaTime",
+    "zero": "lbl_1_rodata_1A648",
+    "clockState": "lbl_1_bss_FFB8",
+    "Flag66": "fn_1_14B93C",
+    "Flag64": "fn_1_14B944",
+    "Advance": "fn_1_2F14F4"
+  },
+  "AnimationClock": {
+    "Flag66": "fn_1_14B93C",
+    "Flag64": "fn_1_14B944"
   }
 }

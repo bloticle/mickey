@@ -124,10 +124,10 @@ def module(split):
                     aliases+=['-DCOMPONENT_NAME','-DCopyName='+symbol,
                               '-DregisteredName='+params[0],*imports('RetainName')]
                 elif method=='APPEND_LEVEL':
-                    offset,value=params
+                    offset,value,*parent=params
                     aliases+=['-DCOMPONENT_LEVEL','-DGetPath='+symbol,
                               f'-DINTERFACE_OFFSET={offset}',f'-DLEVEL_VALUE={value}',
-                              '-DRootPath=fn_804280F8']
+                              '-DRootPath='+(parent[0] if parent else 'fn_804280F8')]
                 else:
                     raise ValueError(f'Unknown identity method {method}')
             elif key in cleanup:
@@ -168,11 +168,17 @@ def module(split):
                          f'-DClearName=fn_1_{a+220:X}',f'-DregisteredName=lbl_1_bss_{storage:X}',
                          *imports('Intern','RetainName','ReleaseName')]
             elif Path(source).stem in lists:
-                method, table, count = lists[Path(source).stem]
+                spec = lists[Path(source).stem]
                 source='Code/Engine/Components/PropertyNames.cpp'
-                aliases=['-sdata','0','-sdata2','0','-DReserveNames=fn_1_69988',
-                         '-DStoreName=fn_1_30F4',f'-DAppendPropertyNames={method}',
-                         f'-Ddescriptors={table}',f'-DPROPERTY_COUNT={count}']
+                aliases=['-sdata','0','-sdata2','0','-DReserveNames=fn_1_69988','-DStoreName=fn_1_30F4']
+                if isinstance(spec, dict):
+                    aliases += [f'-D{name}={value}' for name, value in spec.items()]
+                else:
+                    method, table, count, *base = spec
+                    aliases += [f'-DAppendPropertyNames={method}', f'-Ddescriptors={table}',
+                                f'-DPROPERTY_COUNT={count}']
+                    if base:
+                        aliases.append('-DBaseNames='+base[0])
             elif Path(source).stem in gameplay:
                 bindings=gameplay[Path(source).stem]
                 aliases=['-i','Code/Engine/Components','-i','Code/Engine/Entities','-i','Code/Game/SceneApp','-sdata','0','-sdata2','0']+[f'-D{k}={v}' for k,v in bindings.items()]

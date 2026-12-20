@@ -7,7 +7,7 @@ from pathlib import Path
 from struct import pack_into, unpack_from, iter_unpack
 
 # Unit, section-relative address in the REL, size of the compiler literal.
-EXPORTS = {'SetNewInterval': (0x21360, 8)}
+EXPORTS = {'SetNewInterval': (0x21360, 8), 'AnimationTick': (0x1A678, 8)}
 
 
 def literal_symbol(obj):
