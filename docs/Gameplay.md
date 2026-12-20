@@ -77,6 +77,24 @@ The [projectile event routine](../Code/Engine/Components/ProjectileEvent.cpp) cr
 
 The [command index](ScriptCommands.md) lists 480 names from the recovered registration routines. Each row gives the callback and registration call offsets in the game REL. Linked callbacks have recovered source.
 
+## How does the scripted reticle work?
+
+[The HUD handlers](../Code/Game/SceneApp/Hud.cpp) write three integers to `_global.P1_CURSOR_DATA`. The first is the type value 7, followed by X and Y. Omitted coordinates default to zero. The two position commands use the same data but invoke different methods on `Cursor`.
+
+| Script command | Movie method |
+| --- | --- |
+| `MoveScriptedReticleLocation` | `UpdateScriptedReticleDestination` |
+| `SetScriptedReticleLocation` | `UpdateScriptedReticleLocation` |
+
+At REL .text+0x7C60, `SetScriptedReticleType` selects the cursor ID from the mode and target strings.
+
+| Mode | Unrecognized or missing target | Hostile | Friendly |
+| --- | ---: | ---: | ---: |
+| Hose | 4 | 5 | 6 |
+| Shotgun or any other mode | 1 | 2 | 3 |
+
+`ShowReticleOnly` and `HideReticleOnly` update the HUD and a separate flag at screen offset 0xBD. Both fade-in commands default to a duration of -1.0 when called without arguments. `ToggleDebugText` checks the argument count, then calls a function that immediately returns in the USA retail build.
+
 ## How do player scripts choose their target?
 
 [The player controller](../Code/Engine/Components/MickeyPlayerControllerComponent.cpp) handles 13 commands in the block starting at REL .text+0x90CB8. The command names can be misleading.

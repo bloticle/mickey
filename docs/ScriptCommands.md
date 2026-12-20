@@ -225,8 +225,8 @@ Offsets are hexadecimal and relative to the indicated REL section. Regenerate wi
 | `HasItem` | 345780 | 346150 | 21959 |
 | `Hide` | 263D34 | 267CB8 | 14B14 |
 | `HideDropdownCounter` | EE640 | EE848 | CB53 |
-| `HideHud` | 73BC | 8194 | CD0 |
-| `HideReticleOnly` | 7900 | 8374 | CFD |
+| `HideHud` | [73BC](../Code/Game/SceneApp/Hud.cpp) | 8194 | CD0 |
+| `HideReticleOnly` | [7900](../Code/Game/SceneApp/Hud.cpp) | 8374 | CFD |
 | `IncrementCollectibleCount` | 111D3C | 112078 | EE58 |
 | `InitGlobal` | 2098C8 | 209F38 | 150DB |
 | `InLevelSummaryScreen` | 1F9028 | 1F9970 | 14ACF |
@@ -247,7 +247,7 @@ Offsets are hexadecimal and relative to the indicated REL section. Regenerate wi
 | `LoadSavedCameraOverride` | 113F4 | 12750 | 1B83 |
 | `LongBark` | 1E7310 | 1E76C0 | 1453C |
 | `MakeNoticeableNoise` | 320650 | 3209CC | 20E73 |
-| `MoveScriptedReticleLocation` | 7A18 | 8414 | E12 |
+| `MoveScriptedReticleLocation` | [7A18](../Code/Game/SceneApp/Hud.cpp) | 8414 | E12 |
 | `MoveToEntity` | 26B098 | 26F634 | 18BD8 |
 | `MultiPosSoundStart` | 2FED4C | 2FF004 | 1F863 |
 | `MultiPosSoundStop` | 2FEE78 | 2FF054 | 1F876 |
@@ -378,7 +378,7 @@ Offsets are hexadecimal and relative to the indicated REL section. Regenerate wi
 | `SetR3MTLockAnimation` | 3AD51C | 3AD9E4 | 24DAE |
 | `SetR3MTOverrideTransparent` | 3AD24C | 3AD994 | 24D69 |
 | `SetR3MTUnlockAnimation` | 3AD664 | 3ADA34 | 24DC3 |
-| `SetReticleScriptDriven` | 7BD8 | 8464 | D6A |
+| `SetReticleScriptDriven` | [7BD8](../Code/Game/SceneApp/Hud.cpp) | 8464 | D6A |
 | `SetReversed` | 2637C0 | 267E98 | 1825E |
 | `SetRobotArmAttackTypeAngleInfo` | 5DA54 | 5EB94 | 5A25 |
 | `SetRobotArmAttackTypeCooldownInfo` | 5DDDC | 5EC34 | 5A63 |
@@ -388,8 +388,8 @@ Offsets are hexadecimal and relative to the indicated REL section. Regenerate wi
 | `SetRobotArmSpotlightEntity` | 5E4D4 | 5ECD4 | 5ACF |
 | `SetRobotArmSpotlightStatus` | 5E6D8 | 5ED24 | 5AEA |
 | `SetRotatorMaxSpeed` | 264580 | 267F88 | 182E4 |
-| `SetScriptedReticleLocation` | 7AF8 | 83C4 | DF7 |
-| `SetScriptedReticleType` | 7C60 | 84B4 | D9F |
+| `SetScriptedReticleLocation` | [7AF8](../Code/Game/SceneApp/Hud.cpp) | 83C4 | DF7 |
+| `SetScriptedReticleType` | [7C60](../Code/Game/SceneApp/Hud.cpp) | 84B4 | D9F |
 | `SetSecondaryCameraTarget` | EC9C | 11DF0 | 18DF |
 | `SetSecondaryCameraTargetReverse` | EE5C | 11E40 | 18F8 |
 | `SetShadowScale` | 3B5B34 | 3B5DE4 | 25371 |
@@ -417,8 +417,8 @@ Offsets are hexadecimal and relative to the indicated REL section. Regenerate wi
 | `Shooter_SetTargetPoint` | 3B992C | 3B9DBC | 255A4 |
 | `Show` | 263E38 | 267DA8 | 14B0F |
 | `ShowDropdownCounter` | EE4EC | EE7F4 | CB3F |
-| `ShowHud` | 74C8 | 81E4 | CD8 |
-| `ShowReticleOnly` | 77E8 | 8324 | CED |
+| `ShowHud` | [74C8](../Code/Game/SceneApp/Hud.cpp) | 81E4 | CD8 |
+| `ShowReticleOnly` | [77E8](../Code/Game/SceneApp/Hud.cpp) | 8324 | CED |
 | `ShowWatchParticle` | 1F912C | 1F99C0 | 14BCB |
 | `SplineFollower_ClearDeadEndFlag` | 3BE198 | 3BE8C4 | 257AD |
 | `SplineFollower_ClearStopPosition` | 3BE598 | 3BE964 | 257EB |
@@ -437,9 +437,9 @@ Offsets are hexadecimal and relative to the indicated REL section. Regenerate wi
 | `StartEmitterByName` | 31BC30 | 31C1AC | 20C46 |
 | `StartEmitterByNameFireForget` | 31BDA8 | 31C24C | 20C6B |
 | `StartEmitters` | 36ACB0 | 36B18C | 23329 |
-| `StartFadeIn` | 76E0 | 8284 | DDA |
-| `StartFadeInNoHUD` | 7764 | 82D4 | DE6 |
-| `StartFadeOut` | 75D4 | 8234 | CE0 |
+| `StartFadeIn` | [76E0](../Code/Game/SceneApp/Hud.cpp) | 8284 | DDA |
+| `StartFadeInNoHUD` | [7764](../Code/Game/SceneApp/Hud.cpp) | 82D4 | DE6 |
+| `StartFadeOut` | [75D4](../Code/Game/SceneApp/Hud.cpp) | 8234 | CE0 |
 | `StartRotateToPosition` | 264BB0 | 2681B8 | 18331 |
 | `StartSequence` | 1F8834 | 1F97E0 | 14B88 |
 | `StartTrackingCurrentLevelForScoring` | 1CFA4 | 1D70C | 24CD |
@@ -474,8 +474,8 @@ Offsets are hexadecimal and relative to the indicated REL section. Regenerate wi
 | `ToggleBool` | 359F5C | 35A4F8 | 22635 |
 | `ToggleBoolThenTest` | 35A0EC | 35A548 | 22640 |
 | `ToggleCameraOcclusion` | EB58 | 11DA0 | 18C9 |
-| `ToggleDebugText` | 7F2C | 8504 | DB6 |
-| `ToggleHudVisibility` | 8024 | 8554 | DC6 |
+| `ToggleDebugText` | [7F2C](../Code/Game/SceneApp/Hud.cpp) | 8504 | DB6 |
+| `ToggleHudVisibility` | [8024](../Code/Game/SceneApp/Hud.cpp) | 8554 | DC6 |
 | `ToggleLetterbox` | D7C8 | 118A0 | 17B0 |
 | `Trigger` | 2641BC | 267DF8 | 182B5 |
 | `Unhide` | 263E38 | 267D08 | 18294 |
