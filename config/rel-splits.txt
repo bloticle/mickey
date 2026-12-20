@@ -1725,6 +1725,21 @@ Code/Game/AI/AnvilReaction.cpp:
 Code/Game/AI/ReactionBase.cpp:
     .text start:0x0005737C end:0x00057430
 
+Code/Game/AI/CrawlerTarget.cpp:
+    .text start:0x0004B504 end:0x0004B594
+
+Code/Game/AI/CrawlerHandle.cpp:
+    .text start:0x0004B230 end:0x0004B278
+
+Code/Game/AI/CrawlerEffects.cpp:
+    .text start:0x0004B5F4 end:0x0004B6B8
+
+Code/Game/AI/CrawlerLookup.cpp:
+    .text start:0x0004B770 end:0x0004B7F8
+
+Code/Game/AI/CrawlerDeferred.cpp:
+    .text start:0x0004B83C end:0x0004B95C
+
 swarm/r00.cpp:
     .text start:0x002847CC end:0x002847F0
 

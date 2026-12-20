@@ -63,7 +63,12 @@
   ],
   "Code/Game/AI/BeetleworxCrawlerSpin.cpp": [
     "CrawlerEvents",
-    "CrawlerPhases"
+    "CrawlerPhases",
+    "CrawlerTarget",
+    "CrawlerHandle",
+    "CrawlerEffects",
+    "CrawlerLookup",
+    "CrawlerDeferred"
   ],
   "Code/Game/AI/DamageReaction.cpp": [
     "PaintReaction",

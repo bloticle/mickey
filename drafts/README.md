@@ -12,6 +12,6 @@ The DRAFT_ sections at the end of the owning class files are excluded from the v
 
 - [Health and damage](../Code/Engine/Components/HealthComponent.cpp) includes the two damage totals. The player-only notification now matches retail. The accumulator still differs in register selection.
 
-- [Crawler control](../Code/Game/AI/BeetleworxCrawlerSpin.cpp) covers deferred spin, child collider changes and effects. The event handlers and phase transitions are separate matching ranges.
+- [Crawler control](../Code/Game/AI/BeetleworxCrawlerSpin.cpp) covers the first child check, collider switching, deferred contacts and impact distribution. Target checks, effect handling and phase transitions are linked matching ranges.
 
 Run `python drafts/check.py` for a length comparison. Full linked verification is required to promote any of these to a match.

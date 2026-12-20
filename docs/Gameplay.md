@@ -69,6 +69,10 @@ The [retail behavior index](BehaviorNames.md) ties the name `BeetleworxCrawlerSp
 
 On entry, the crawler prepares the owner, runs the base behavior and starts the entry action. When a motion controller exists, it receives the scaled setting from the behavior. Exit finishes motion first, switches off the effect and runs the base exit and exit action before clearing the deferred state.
 
+The spin check resolves the actor's target handle before calling the behavior's context check. An unresolved target fails immediately. The normal spin effect uses a single interned name, released after either start or stop. Deferred spin instead walks a shared list of named effects and resolves the owner for each one.
+
+The draft contact code shows two paths. A deferred spin applies contact to every valid child using the owner's position and forward axis. An incoming impact skips the originating child and takes its magnitude from the entry corresponding to the selected contact type.
+
 ## Why are there several damage IDs?
 
 Paint and thinner exchange positions in two different virtual methods. In [DamageReaction.cpp](../Code/Game/AI/DamageReaction.cpp) the paint behavior returns 1 and 0 while thinner returns 0 and 1. Keeping those values separate avoids assuming they belong to one enumeration. The shared readiness test returns false if the timer has no ticks or if its remaining time is positive.

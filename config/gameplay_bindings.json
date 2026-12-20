@@ -571,5 +571,47 @@
     "IsWaiting": "fn_1_573A4",
     "TimerReady": "fn_1_573D8",
     "zeroTime": "lbl_1_rodata_8"
+  },
+  "CrawlerTarget": {
+    "CheckSpin": "fn_1_4B504",
+    "FirstChildActive": "fn_1_4B594",
+    "ChildCollider": "fn_1_4B230",
+    "IsActive": "fn_1_37B7BC",
+    "world": "lbl_1_bss_111C0",
+    "Resolve": "fn_1_1238F4"
+  },
+  "CrawlerHandle": {
+    "ChildCollider": "fn_1_4B230",
+    "GetCollider": "fn_1_3B70C",
+    "world": "lbl_1_bss_111C0",
+    "Resolve": "fn_1_1238F4"
+  },
+  "CrawlerEffects": {
+    "UpdateEffect": "fn_1_4B5F4",
+    "StartEffect": "fn_1_31B6D4",
+    "StopEffect": "fn_1_31BB54",
+    "Intern": "fn_8046F6C0",
+    "Release": "fn_1_ABC",
+    "world": "lbl_1_bss_111C0",
+    "Resolve": "fn_1_1238F4"
+  },
+  "CrawlerLookup": {
+    "FindEffectController": "fn_1_4B770",
+    "effectType": "lbl_1_bss_27A20",
+    "GetLookup": "fn_1_E24",
+    "FindTypeIndex": "fn_1_D78"
+  },
+  "CrawlerDeferred": {
+    "SetDeferred": "fn_1_4B83C",
+    "deferredEffects": "lbl_1_bss_208",
+    "BeginEffects": "fn_1_11FF70",
+    "EndEffects": "fn_1_11FF2C",
+    "EffectName": "fn_1_1200E4",
+    "AdvanceEffect": "fn_1_120108",
+    "HasMoreEffects": "fn_1_1200EC",
+    "StartEffect": "fn_1_31B6D4",
+    "StopEffect": "fn_1_31BB54",
+    "world": "lbl_1_bss_111C0",
+    "Resolve": "fn_1_1238F4"
   }
 }

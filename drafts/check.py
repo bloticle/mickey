@@ -5,6 +5,7 @@ from rebuild import compile_unit
 from check_rel import section
 
 for path, method, size in [
+    ('Code/Game/AI/BeetleworxCrawlerSpin.cpp', 'CrawlerControl', 0x3C + 0x158 + 0x128 + 0x18C),
     ('Code/Engine/Components/HealthComponent.cpp', 'HealthDamage', 0x324F04 - 0x324C28),
     ('Code/Game/SceneApp/Brush.cpp', 'BrushStreamUpdate', 1012),
     ('Code/Engine/Components/PlayerPickupComponent.cpp', 'PlayerPickupUpdate', 1416),
@@ -14,7 +15,9 @@ for path, method, size in [
     ('Code/Engine/Components/MickeyPlayerMotionControllerComponent.cpp', 'MantleQuery', 536),
 ]:
     extra = ['-i', 'Code/Engine/Components', '-DDRAFT_' + method]
-    if method == 'BrushStreamUpdate':
+    if method == 'CrawlerControl':
+        extra += ['-i', 'Code/Engine/Entities']
+    elif method == 'BrushStreamUpdate':
         extra += ['-fp_contract', 'on']
     elif method == 'PlayerPickupAttraction':
         extra += ['-use_lmw_stmw', 'off']

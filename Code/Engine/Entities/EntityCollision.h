@@ -8,6 +8,8 @@ struct CollisionBody {
     char unknown10[0x1C];
     unsigned filter;
 };
+struct Handle;
+struct SpinVector;
 struct Collider {
     virtual void Unknown008();
     virtual void Unknown00C();
@@ -215,7 +217,7 @@ struct Collider {
     virtual void Unknown334();
     virtual void Unknown338();
     virtual void Unknown33C();
-    virtual void Unknown340();
+    virtual void Toggle(int, const Handle*, int, int, int);
     virtual void Unknown344();
     virtual void Unknown348();
     virtual void Unknown34C();
@@ -232,6 +234,13 @@ struct Collider {
 
     virtual void SetLayer(int);
     virtual void SetFilter(unsigned,unsigned,unsigned);
+    virtual void Unknown380(); virtual void Unknown384();
+    virtual void Unknown388(); virtual void Unknown38C();
+    virtual void Unknown390(); virtual void Unknown394();
+    virtual void Unknown398(); virtual void Unknown39C();
+    virtual void Unknown3A0();
+    virtual void ApplyContact(int, const SpinVector&, const SpinVector&,
+                              float, const Handle&, int);
 };
 struct EntityView;
 struct FilterInfo { char padding[12]; unsigned group, index; };
