@@ -1,0 +1,503 @@
+#pragma use_lmw_stmw on
+// SEME4Q module 1, .text [0x1EE208, 0x1EFD1C). See docs/JPSGeneralEntity.md.
+// Partial interfaces. Unidentified slots reserve their observed vtable positions.
+struct NiFixedString;
+struct NiEntityRenderingContext;
+struct NiEntityErrorInterface;
+struct PropertyNames;
+struct NiPoint2;
+struct NiPoint3;
+struct NiQuaternion;
+struct NiMatrix3;
+struct NiColor;
+struct NiColorA;
+struct NiObject;
+struct NiEntityInterface;
+
+struct NiEntityComponentInterface {
+    virtual void unknown_08() = 0;
+    virtual void unknown_0C() = 0;
+    virtual void unknown_10() = 0;
+    virtual void unknown_14() = 0;
+    virtual void unknown_18() = 0;
+    virtual void unknown_1C() = 0;
+    virtual void unknown_20() = 0;
+    virtual void unknown_24() = 0;
+    virtual void unknown_28() = 0;
+    virtual void unknown_2C() = 0;
+    virtual void unknown_30() = 0;
+    virtual void BuildVisibleSet(NiEntityRenderingContext* context, NiEntityErrorInterface* errors) = 0;
+    virtual void GetPropertyNames(PropertyNames& names) = 0;
+    virtual unsigned char CanResetProperty(const NiFixedString& property, bool& result) = 0;
+    virtual unsigned char ResetProperty(const NiFixedString& property) = 0;
+    virtual unsigned char MakePropertyUnique(const NiFixedString& property, bool& result) = 0;
+    virtual void unknown_48() = 0;
+    virtual void unknown_4C() = 0;
+    virtual void unknown_50() = 0;
+    virtual void unknown_54() = 0;
+    virtual unsigned char GetDisplayName(const NiFixedString& property, NiFixedString& value) = 0;
+    virtual unsigned char SetDisplayName(const NiFixedString& property, const NiFixedString& value) = 0;
+    virtual unsigned char GetPrimitiveType(const NiFixedString& property, NiFixedString& value) = 0;
+    virtual unsigned char SetPrimitiveType(const NiFixedString& property, const NiFixedString& value) = 0;
+    virtual unsigned char GetSemanticType(const NiFixedString& property, NiFixedString& value) = 0;
+    virtual unsigned char SetSemanticType(const NiFixedString& property, const NiFixedString& value) = 0;
+    virtual unsigned char GetDescription(const NiFixedString& property, NiFixedString& value) = 0;
+    virtual unsigned char SetDescription(const NiFixedString& property, const NiFixedString& value) = 0;
+    virtual unsigned char GetCategory(const NiFixedString& property, NiFixedString& value) = 0;
+    virtual unsigned char IsPropertyReadOnly(const NiFixedString& property, bool& result) = 0;
+    virtual unsigned char IsPropertyUnique(const NiFixedString& property, bool& result) = 0;
+    virtual unsigned char IsPropertySerializable(const NiFixedString& property, bool& result) = 0;
+    virtual unsigned char IsPropertyInheritable(const NiFixedString& property, bool& result) = 0;
+    virtual unsigned char IsExternalAssetPath(const NiFixedString& property, unsigned index, bool& result) = 0;
+    virtual unsigned char GetElementCount(const NiFixedString& property, unsigned& count) = 0;
+    virtual unsigned char SetElementCount(const NiFixedString& property, unsigned count, bool& changed) = 0;
+    virtual unsigned char IsCollection(const NiFixedString& property, bool& result) = 0;
+    virtual unsigned char GetPropertyData_Float(const NiFixedString& property, float& value, unsigned index) = 0;
+    virtual unsigned char GetPropertyData_Bool(const NiFixedString& property, bool& value, unsigned index) = 0;
+    virtual unsigned char GetPropertyData_Int(const NiFixedString& property, int& value, unsigned index) = 0;
+    virtual unsigned char GetPropertyData_Unsigned(const NiFixedString& property, unsigned& value, unsigned index) = 0;
+    virtual unsigned char GetPropertyData_Short(const NiFixedString& property, short& value, unsigned index) = 0;
+    virtual unsigned char GetPropertyData_Unsigned_Short(const NiFixedString& property, unsigned short& value, unsigned index) = 0;
+    virtual unsigned char GetPropertyData_NiFixedString(const NiFixedString& property, NiFixedString& value, unsigned index) = 0;
+    virtual unsigned char GetPropertyData_NiPoint2(const NiFixedString& property, NiPoint2& value, unsigned index) = 0;
+    virtual unsigned char GetPropertyData_NiPoint3(const NiFixedString& property, NiPoint3& value, unsigned index) = 0;
+    virtual unsigned char GetPropertyData_NiQuaternion(const NiFixedString& property, NiQuaternion& value, unsigned index) = 0;
+    virtual unsigned char GetPropertyData_NiMatrix3(const NiFixedString& property, NiMatrix3& value, unsigned index) = 0;
+    virtual unsigned char GetPropertyData_NiColor(const NiFixedString& property, NiColor& value, unsigned index) = 0;
+    virtual unsigned char GetPropertyData_NiColorA(const NiFixedString& property, NiColorA& value, unsigned index) = 0;
+    virtual unsigned char GetPropertyData_NiObject(const NiFixedString& property, NiObject*& value, unsigned index) = 0;
+    virtual unsigned char GetPropertyData_NiEntityInterface(const NiFixedString& property, NiEntityInterface*& value, unsigned index) = 0;
+    virtual unsigned char GetPropertyData_Buffer(const NiFixedString& property, void*& data, unsigned& size, unsigned index) = 0;
+    virtual unsigned char SetPropertyData_Float(const NiFixedString& property, float value, unsigned index) = 0;
+    virtual unsigned char SetPropertyData_Bool(const NiFixedString& property, bool value, unsigned index) = 0;
+    virtual unsigned char SetPropertyData_Int(const NiFixedString& property, int value, unsigned index) = 0;
+    virtual unsigned char SetPropertyData_Unsigned(const NiFixedString& property, unsigned value, unsigned index) = 0;
+    virtual unsigned char SetPropertyData_Short(const NiFixedString& property, short value, unsigned index) = 0;
+    virtual unsigned char SetPropertyData_Unsigned_Short(const NiFixedString& property, unsigned short value, unsigned index) = 0;
+    virtual unsigned char SetPropertyData_NiFixedString(const NiFixedString& property, const NiFixedString& value, unsigned index) = 0;
+    virtual unsigned char SetPropertyData_NiPoint2(const NiFixedString& property, const NiPoint2& value, unsigned index) = 0;
+    virtual unsigned char SetPropertyData_NiPoint3(const NiFixedString& property, const NiPoint3& value, unsigned index) = 0;
+    virtual unsigned char SetPropertyData_NiQuaternion(const NiFixedString& property, const NiQuaternion& value, unsigned index) = 0;
+    virtual unsigned char SetPropertyData_NiMatrix3(const NiFixedString& property, const NiMatrix3& value, unsigned index) = 0;
+    virtual unsigned char SetPropertyData_NiColor(const NiFixedString& property, const NiColor& value, unsigned index) = 0;
+    virtual unsigned char SetPropertyData_NiColorA(const NiFixedString& property, const NiColorA& value, unsigned index) = 0;
+    virtual unsigned char SetPropertyData_NiObject(const NiFixedString& property, NiObject* value, unsigned index) = 0;
+    virtual unsigned char SetPropertyData_NiEntityInterface(const NiFixedString& property, NiEntityInterface* value, unsigned index) = 0;
+    virtual unsigned char SetPropertyData_Buffer(const NiFixedString& property, const void* data, unsigned size, unsigned index) = 0;
+};
+
+struct JPSGeneralEntity {
+    unsigned char unknown00[0x18];
+    NiEntityComponentInterface** components;
+    unsigned unknown1C;
+    unsigned componentCount;
+    unsigned char unknown24[0x10];
+    unsigned char hidden;
+};
+
+extern "C" {
+void JPSGeneralEntity_BuildVisibleSet(JPSGeneralEntity* entity, NiEntityRenderingContext* context, NiEntityErrorInterface* errors) {
+    if (!entity->hidden) {
+        unsigned count = entity->componentCount;
+        for (unsigned i = 0; i < count; ++i)
+            entity->components[i]->BuildVisibleSet(context, errors);
+    }
+}
+
+void JPSGeneralEntity_GetPropertyNames(JPSGeneralEntity* entity, PropertyNames& names) {
+    for (unsigned i = 0; i < entity->componentCount; ++i)
+        entity->components[i]->GetPropertyNames(names);
+}
+
+bool JPSGeneralEntity_CanResetProperty(JPSGeneralEntity* entity, const NiFixedString& property, bool& result) {
+    for (unsigned i = 0; i < entity->componentCount; ++i) {
+        if (entity->components[i]->CanResetProperty(property, result))
+            return true;
+    }
+    return false;
+}
+
+bool JPSGeneralEntity_ResetProperty(JPSGeneralEntity* entity, const NiFixedString& property) {
+    for (unsigned i = 0; i < entity->componentCount; ++i) {
+        if (entity->components[i]->ResetProperty(property))
+            return true;
+    }
+    return false;
+}
+
+bool JPSGeneralEntity_MakePropertyUnique(JPSGeneralEntity* entity, const NiFixedString& property, bool& result) {
+    for (unsigned i = 0; i < entity->componentCount; ++i) {
+        if (entity->components[i]->MakePropertyUnique(property, result))
+            return true;
+    }
+    return false;
+}
+
+bool JPSGeneralEntity_GetDisplayName(JPSGeneralEntity* entity, const NiFixedString& property, NiFixedString& value) {
+    for (unsigned i = 0; i < entity->componentCount; ++i) {
+        if (entity->components[i]->GetDisplayName(property, value))
+            return true;
+    }
+    return false;
+}
+
+bool JPSGeneralEntity_SetDisplayName(JPSGeneralEntity* entity, const NiFixedString& property, const NiFixedString& value) { return false; }
+
+bool JPSGeneralEntity_GetPrimitiveType(JPSGeneralEntity* entity, const NiFixedString& property, NiFixedString& value) {
+    for (unsigned i = 0; i < entity->componentCount; ++i) {
+        if (entity->components[i]->GetPrimitiveType(property, value))
+            return true;
+    }
+    return false;
+}
+
+bool JPSGeneralEntity_SetPrimitiveType(JPSGeneralEntity* entity, const NiFixedString& property, const NiFixedString& value) { return false; }
+
+bool JPSGeneralEntity_GetSemanticType(JPSGeneralEntity* entity, const NiFixedString& property, NiFixedString& value) {
+    for (unsigned i = 0; i < entity->componentCount; ++i) {
+        if (entity->components[i]->GetSemanticType(property, value))
+            return true;
+    }
+    return false;
+}
+
+bool JPSGeneralEntity_SetSemanticType(JPSGeneralEntity* entity, const NiFixedString& property, const NiFixedString& value) { return false; }
+
+bool JPSGeneralEntity_GetDescription(JPSGeneralEntity* entity, const NiFixedString& property, NiFixedString& value) {
+    for (unsigned i = 0; i < entity->componentCount; ++i) {
+        if (entity->components[i]->GetDescription(property, value))
+            return true;
+    }
+    return false;
+}
+
+bool JPSGeneralEntity_SetDescription(JPSGeneralEntity* entity, const NiFixedString& property, const NiFixedString& value) { return false; }
+
+bool JPSGeneralEntity_GetCategory(JPSGeneralEntity* entity, const NiFixedString& property, NiFixedString& value) {
+    for (unsigned i = 0; i < entity->componentCount; ++i) {
+        if (entity->components[i]->GetCategory(property, value))
+            return true;
+    }
+    return false;
+}
+
+bool JPSGeneralEntity_IsPropertyReadOnly(JPSGeneralEntity* entity, const NiFixedString& property, bool& result) {
+    for (unsigned i = 0; i < entity->componentCount; ++i) {
+        if (entity->components[i]->IsPropertyReadOnly(property, result))
+            return true;
+    }
+    return false;
+}
+
+bool JPSGeneralEntity_IsPropertyUnique(JPSGeneralEntity* entity, const NiFixedString& property, bool& result) {
+    for (unsigned i = 0; i < entity->componentCount; ++i) {
+        if (entity->components[i]->IsPropertyUnique(property, result))
+            return true;
+    }
+    return false;
+}
+
+bool JPSGeneralEntity_IsPropertySerializable(JPSGeneralEntity* entity, const NiFixedString& property, bool& result) {
+    for (unsigned i = 0; i < entity->componentCount; ++i) {
+        if (entity->components[i]->IsPropertySerializable(property, result))
+            return true;
+    }
+    return false;
+}
+
+bool JPSGeneralEntity_IsPropertyInheritable(JPSGeneralEntity* entity, const NiFixedString& property, bool& result) {
+    for (unsigned i = 0; i < entity->componentCount; ++i) {
+        if (entity->components[i]->IsPropertyInheritable(property, result))
+            return true;
+    }
+    return false;
+}
+
+bool JPSGeneralEntity_IsExternalAssetPath(JPSGeneralEntity* entity, const NiFixedString& property, unsigned index, bool& result) {
+    for (unsigned i = 0; i < entity->componentCount; ++i) {
+        if (entity->components[i]->IsExternalAssetPath(property, index, result))
+            return true;
+    }
+    return false;
+}
+
+bool JPSGeneralEntity_GetElementCount(JPSGeneralEntity* entity, const NiFixedString& property, unsigned& count) {
+    for (unsigned i = 0; i < entity->componentCount; ++i) {
+        if (entity->components[i]->GetElementCount(property, count))
+            return true;
+    }
+    return false;
+}
+
+bool JPSGeneralEntity_SetElementCount(JPSGeneralEntity* entity, const NiFixedString& property, unsigned count, bool& changed) {
+    for (unsigned i = 0; i < entity->componentCount; ++i) {
+        if (entity->components[i]->SetElementCount(property, count, changed))
+            return true;
+    }
+    return false;
+}
+
+bool JPSGeneralEntity_IsCollection(JPSGeneralEntity* entity, const NiFixedString& property, bool& result) {
+    for (unsigned i = 0; i < entity->componentCount; ++i) {
+        if (entity->components[i]->IsCollection(property, result))
+            return true;
+    }
+    return false;
+}
+
+bool JPSGeneralEntity_GetPropertyData_Float(JPSGeneralEntity* entity, const NiFixedString& property, float& value, unsigned index) {
+    for (unsigned i = 0; i < entity->componentCount; ++i) {
+        if (entity->components[i]->GetPropertyData_Float(property, value, index))
+            return true;
+    }
+    return false;
+}
+
+bool JPSGeneralEntity_GetPropertyData_Bool(JPSGeneralEntity* entity, const NiFixedString& property, bool& value, unsigned index) {
+    for (unsigned i = 0; i < entity->componentCount; ++i) {
+        if (entity->components[i]->GetPropertyData_Bool(property, value, index))
+            return true;
+    }
+    return false;
+}
+
+bool JPSGeneralEntity_GetPropertyData_Int(JPSGeneralEntity* entity, const NiFixedString& property, int& value, unsigned index) {
+    for (unsigned i = 0; i < entity->componentCount; ++i) {
+        if (entity->components[i]->GetPropertyData_Int(property, value, index))
+            return true;
+    }
+    return false;
+}
+
+bool JPSGeneralEntity_GetPropertyData_Unsigned(JPSGeneralEntity* entity, const NiFixedString& property, unsigned& value, unsigned index) {
+    for (unsigned i = 0; i < entity->componentCount; ++i) {
+        if (entity->components[i]->GetPropertyData_Unsigned(property, value, index))
+            return true;
+    }
+    return false;
+}
+
+bool JPSGeneralEntity_GetPropertyData_Short(JPSGeneralEntity* entity, const NiFixedString& property, short& value, unsigned index) {
+    for (unsigned i = 0; i < entity->componentCount; ++i) {
+        if (entity->components[i]->GetPropertyData_Short(property, value, index))
+            return true;
+    }
+    return false;
+}
+
+bool JPSGeneralEntity_GetPropertyData_Unsigned_Short(JPSGeneralEntity* entity, const NiFixedString& property, unsigned short& value, unsigned index) {
+    for (unsigned i = 0; i < entity->componentCount; ++i) {
+        if (entity->components[i]->GetPropertyData_Unsigned_Short(property, value, index))
+            return true;
+    }
+    return false;
+}
+
+bool JPSGeneralEntity_GetPropertyData_NiFixedString(JPSGeneralEntity* entity, const NiFixedString& property, NiFixedString& value, unsigned index) {
+    for (unsigned i = 0; i < entity->componentCount; ++i) {
+        if (entity->components[i]->GetPropertyData_NiFixedString(property, value, index))
+            return true;
+    }
+    return false;
+}
+
+bool JPSGeneralEntity_GetPropertyData_NiPoint2(JPSGeneralEntity* entity, const NiFixedString& property, NiPoint2& value, unsigned index) {
+    for (unsigned i = 0; i < entity->componentCount; ++i) {
+        if (entity->components[i]->GetPropertyData_NiPoint2(property, value, index))
+            return true;
+    }
+    return false;
+}
+
+bool JPSGeneralEntity_GetPropertyData_NiPoint3(JPSGeneralEntity* entity, const NiFixedString& property, NiPoint3& value, unsigned index) {
+    for (unsigned i = 0; i < entity->componentCount; ++i) {
+        if (entity->components[i]->GetPropertyData_NiPoint3(property, value, index))
+            return true;
+    }
+    return false;
+}
+
+bool JPSGeneralEntity_GetPropertyData_NiQuaternion(JPSGeneralEntity* entity, const NiFixedString& property, NiQuaternion& value, unsigned index) {
+    for (unsigned i = 0; i < entity->componentCount; ++i) {
+        if (entity->components[i]->GetPropertyData_NiQuaternion(property, value, index))
+            return true;
+    }
+    return false;
+}
+
+bool JPSGeneralEntity_GetPropertyData_NiMatrix3(JPSGeneralEntity* entity, const NiFixedString& property, NiMatrix3& value, unsigned index) {
+    for (unsigned i = 0; i < entity->componentCount; ++i) {
+        if (entity->components[i]->GetPropertyData_NiMatrix3(property, value, index))
+            return true;
+    }
+    return false;
+}
+
+bool JPSGeneralEntity_GetPropertyData_NiColor(JPSGeneralEntity* entity, const NiFixedString& property, NiColor& value, unsigned index) {
+    for (unsigned i = 0; i < entity->componentCount; ++i) {
+        if (entity->components[i]->GetPropertyData_NiColor(property, value, index))
+            return true;
+    }
+    return false;
+}
+
+bool JPSGeneralEntity_GetPropertyData_NiColorA(JPSGeneralEntity* entity, const NiFixedString& property, NiColorA& value, unsigned index) {
+    for (unsigned i = 0; i < entity->componentCount; ++i) {
+        if (entity->components[i]->GetPropertyData_NiColorA(property, value, index))
+            return true;
+    }
+    return false;
+}
+
+bool JPSGeneralEntity_GetPropertyData_NiObject(JPSGeneralEntity* entity, const NiFixedString& property, NiObject*& value, unsigned index) {
+    for (unsigned i = 0; i < entity->componentCount; ++i) {
+        if (entity->components[i]->GetPropertyData_NiObject(property, value, index))
+            return true;
+    }
+    return false;
+}
+
+bool JPSGeneralEntity_GetPropertyData_NiEntityInterface(JPSGeneralEntity* entity, const NiFixedString& property, NiEntityInterface*& value, unsigned index) {
+    for (unsigned i = 0; i < entity->componentCount; ++i) {
+        if (entity->components[i]->GetPropertyData_NiEntityInterface(property, value, index))
+            return true;
+    }
+    return false;
+}
+
+bool JPSGeneralEntity_GetPropertyData_Buffer(JPSGeneralEntity* entity, const NiFixedString& property, void*& data, unsigned& size, unsigned index) {
+    for (unsigned i = 0; i < entity->componentCount; ++i) {
+        if (entity->components[i]->GetPropertyData_Buffer(property, data, size, index))
+            return true;
+    }
+    return false;
+}
+
+bool JPSGeneralEntity_SetPropertyData_Float(JPSGeneralEntity* entity, const NiFixedString& property, float value, unsigned index) {
+    for (unsigned i = 0; i < entity->componentCount; ++i) {
+        if (entity->components[i]->SetPropertyData_Float(property, value, index))
+            return true;
+    }
+    return false;
+}
+
+bool JPSGeneralEntity_SetPropertyData_Bool(JPSGeneralEntity* entity, const NiFixedString& property, bool value, unsigned index) {
+    for (unsigned i = 0; i < entity->componentCount; ++i) {
+        if (entity->components[i]->SetPropertyData_Bool(property, value, index))
+            return true;
+    }
+    return false;
+}
+
+bool JPSGeneralEntity_SetPropertyData_Int(JPSGeneralEntity* entity, const NiFixedString& property, int value, unsigned index) {
+    for (unsigned i = 0; i < entity->componentCount; ++i) {
+        if (entity->components[i]->SetPropertyData_Int(property, value, index))
+            return true;
+    }
+    return false;
+}
+
+bool JPSGeneralEntity_SetPropertyData_Unsigned(JPSGeneralEntity* entity, const NiFixedString& property, unsigned value, unsigned index) {
+    for (unsigned i = 0; i < entity->componentCount; ++i) {
+        if (entity->components[i]->SetPropertyData_Unsigned(property, value, index))
+            return true;
+    }
+    return false;
+}
+
+bool JPSGeneralEntity_SetPropertyData_Short(JPSGeneralEntity* entity, const NiFixedString& property, short value, unsigned index) {
+    for (unsigned i = 0; i < entity->componentCount; ++i) {
+        if (entity->components[i]->SetPropertyData_Short(property, value, index))
+            return true;
+    }
+    return false;
+}
+
+bool JPSGeneralEntity_SetPropertyData_Unsigned_Short(JPSGeneralEntity* entity, const NiFixedString& property, unsigned short value, unsigned index) {
+    for (unsigned i = 0; i < entity->componentCount; ++i) {
+        if (entity->components[i]->SetPropertyData_Unsigned_Short(property, value, index))
+            return true;
+    }
+    return false;
+}
+
+bool JPSGeneralEntity_SetPropertyData_NiFixedString(JPSGeneralEntity* entity, const NiFixedString& property, const NiFixedString& value, unsigned index) {
+    for (unsigned i = 0; i < entity->componentCount; ++i) {
+        if (entity->components[i]->SetPropertyData_NiFixedString(property, value, index))
+            return true;
+    }
+    return false;
+}
+
+bool JPSGeneralEntity_SetPropertyData_NiPoint2(JPSGeneralEntity* entity, const NiFixedString& property, const NiPoint2& value, unsigned index) {
+    for (unsigned i = 0; i < entity->componentCount; ++i) {
+        if (entity->components[i]->SetPropertyData_NiPoint2(property, value, index))
+            return true;
+    }
+    return false;
+}
+
+bool JPSGeneralEntity_SetPropertyData_NiPoint3(JPSGeneralEntity* entity, const NiFixedString& property, const NiPoint3& value, unsigned index) {
+    for (unsigned i = 0; i < entity->componentCount; ++i) {
+        if (entity->components[i]->SetPropertyData_NiPoint3(property, value, index))
+            return true;
+    }
+    return false;
+}
+
+bool JPSGeneralEntity_SetPropertyData_NiQuaternion(JPSGeneralEntity* entity, const NiFixedString& property, const NiQuaternion& value, unsigned index) {
+    for (unsigned i = 0; i < entity->componentCount; ++i) {
+        if (entity->components[i]->SetPropertyData_NiQuaternion(property, value, index))
+            return true;
+    }
+    return false;
+}
+
+bool JPSGeneralEntity_SetPropertyData_NiMatrix3(JPSGeneralEntity* entity, const NiFixedString& property, const NiMatrix3& value, unsigned index) {
+    for (unsigned i = 0; i < entity->componentCount; ++i) {
+        if (entity->components[i]->SetPropertyData_NiMatrix3(property, value, index))
+            return true;
+    }
+    return false;
+}
+
+bool JPSGeneralEntity_SetPropertyData_NiColor(JPSGeneralEntity* entity, const NiFixedString& property, const NiColor& value, unsigned index) {
+    for (unsigned i = 0; i < entity->componentCount; ++i) {
+        if (entity->components[i]->SetPropertyData_NiColor(property, value, index))
+            return true;
+    }
+    return false;
+}
+
+bool JPSGeneralEntity_SetPropertyData_NiColorA(JPSGeneralEntity* entity, const NiFixedString& property, const NiColorA& value, unsigned index) {
+    for (unsigned i = 0; i < entity->componentCount; ++i) {
+        if (entity->components[i]->SetPropertyData_NiColorA(property, value, index))
+            return true;
+    }
+    return false;
+}
+
+bool JPSGeneralEntity_SetPropertyData_NiObject(JPSGeneralEntity* entity, const NiFixedString& property, NiObject* value, unsigned index) {
+    for (unsigned i = 0; i < entity->componentCount; ++i) {
+        if (entity->components[i]->SetPropertyData_NiObject(property, value, index))
+            return true;
+    }
+    return false;
+}
+
+bool JPSGeneralEntity_SetPropertyData_NiEntityInterface(JPSGeneralEntity* entity, const NiFixedString& property, NiEntityInterface* value, unsigned index) {
+    for (unsigned i = 0; i < entity->componentCount; ++i) {
+        if (entity->components[i]->SetPropertyData_NiEntityInterface(property, value, index))
+            return true;
+    }
+    return false;
+}
+
+bool JPSGeneralEntity_SetPropertyData_Buffer(JPSGeneralEntity* entity, const NiFixedString& property, const void* data, unsigned size, unsigned index) {
+    for (unsigned i = 0; i < entity->componentCount; ++i) {
+        if (entity->components[i]->SetPropertyData_Buffer(property, data, size, index))
+            return true;
+    }
+    return false;
+}
+}

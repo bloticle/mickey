@@ -1,0 +1,10 @@
+#include "cleanup.h"
+
+// Retail REL .text. Function labels use section-relative addresses.
+LEAF_DESTRUCTOR(fn_1_3A30C0, 8)
+LEAF_DESTRUCTOR(fn_1_3A3104, 8)
+LEAF_DESTRUCTOR(fn_1_3A3148, 8)
+LEAF_DESTRUCTOR(fn_1_3A318C, 8)
+LEAF_DESTRUCTOR(fn_1_3A31D0, 8)
+LEAF_DESTRUCTOR(fn_1_3A3214, 8)
+LEAF_DESTRUCTOR(fn_1_3A3258, 16)

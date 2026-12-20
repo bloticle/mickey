@@ -1,0 +1,620 @@
+Sections:
+	.text       type:code align:4
+	.rodata     type:rodata align:8
+	.ctors      type:rodata align:4
+	.dtors      type:rodata align:4
+	.data       type:data align:8
+	.bss        type:bss align:32
+
+Code/Engine/Archive.cpp:
+    .text start:0x0025DF74 end:0x0025E284
+
+Code/Engine/Entities/JPSGeneralEntity.cpp:
+    .text start:0x001EE208 end:0x001EFD1C
+
+Code/Engine/WadFiles/CounterNormalized.cpp:
+    .text start:0x00363744 end:0x00363838
+
+Code/Engine/WadFiles/CounterComponent.cpp:
+    .text start:0x00363838 end:0x00363904
+
+Code/Engine/WadFiles/CounterProperties.cpp:
+    .text start:0x00362048 end:0x00362088
+
+Code/Engine/WadFiles/CounterValue.cpp:
+    .text start:0x0036528C end:0x00365308
+
+Code/Engine/WadFiles/CounterUpdate.cpp:
+    .text start:0x00363640 end:0x003636F8
+
+Code/Engine/WadFiles/CounterStatus.cpp:
+    .text start:0x00364C40 end:0x00364C78
+
+Code/Engine/WadFiles/CounterEffect.cpp:
+    .text start:0x00365308 end:0x00365334
+
+Code/Engine/WadFiles/CounterTransitions.cpp:
+    .text start:0x00364C78 end:0x00364E14
+
+Code/Engine/WadFiles/CounterReset.cpp:
+    .text start:0x00364E14 end:0x00364E98
+
+Code/Engine/Components/PlayerPickupComponent.cpp:
+    .text start:0x003885A8 end:0x003885E8
+
+Code/Engine/Entities/JPSGeneralEntityTime.cpp:
+    .text start:0x001EFD1C end:0x001EFF50
+
+Code/Game/SceneApp/Brush.cpp:
+    .text start:0x000A94F8 end:0x000A9704
+
+Code/Game/SceneApp/BrushIndex.cpp:
+    .text start:0x000A897C end:0x000A8990
+
+Code/Game/SceneApp/BrushHandle.cpp:
+    .text start:0x000A8D84 end:0x000A8DDC
+
+Code/Game/SceneApp/BrushStreams.cpp:
+    .text start:0x000A7E28 end:0x000A7F70
+
+Code/Game/SceneApp/BrushContext.cpp:
+    .text start:0x000AA9E8 end:0x000AAA94
+
+Code/Engine/Components/PlayerPickupTarget.cpp:
+    .text start:0x0038A0F8 end:0x0038A2C0
+
+Code/Game/SceneApp/BrushStop.cpp:
+    .text start:0x000A98C8 end:0x000A9A30
+
+unidentified/destructors/cleanup_A9E0.cpp:
+    .text start:0x0000A9E0 end:0x0000AAAC
+
+unidentified/destructors/cleanup_42E88.cpp:
+    .text start:0x00042E88 end:0x00042F44
+
+unidentified/destructors/cleanup_6943C.cpp:
+    .text start:0x0006943C end:0x000695B4
+
+unidentified/destructors/cleanup_6E318.cpp:
+    .text start:0x0006E318 end:0x0006E608
+
+unidentified/destructors/cleanup_75B08.cpp:
+    .text start:0x00075B08 end:0x00075D3C
+
+unidentified/destructors/cleanup_80870.cpp:
+    .text start:0x00080870 end:0x00080934
+
+unidentified/destructors/cleanup_80C18.cpp:
+    .text start:0x00080C18 end:0x00080D28
+
+unidentified/destructors/cleanup_95C2C.cpp:
+    .text start:0x00095C2C end:0x000960B0
+
+unidentified/destructors/cleanup_A058C.cpp:
+    .text start:0x000A058C end:0x000A0670
+
+unidentified/destructors/cleanup_1138F0.cpp:
+    .text start:0x001138F0 end:0x00114CD4
+
+unidentified/destructors/cleanup_114D2C.cpp:
+    .text start:0x00114D2C end:0x00114DE8
+
+unidentified/destructors/cleanup_1152E0.cpp:
+    .text start:0x001152E0 end:0x001153A4
+
+unidentified/destructors/cleanup_116B60.cpp:
+    .text start:0x00116B60 end:0x00116C18
+
+unidentified/destructors/cleanup_1176A8.cpp:
+    .text start:0x001176A8 end:0x00117760
+
+unidentified/destructors/cleanup_117C94.cpp:
+    .text start:0x00117C94 end:0x00117D50
+
+unidentified/destructors/cleanup_11A22C.cpp:
+    .text start:0x0011A22C end:0x0011A2EC
+
+unidentified/destructors/cleanup_11A420.cpp:
+    .text start:0x0011A420 end:0x0011B870
+
+unidentified/destructors/cleanup_11B978.cpp:
+    .text start:0x0011B978 end:0x0011DBDC
+
+unidentified/destructors/cleanup_127404.cpp:
+    .text start:0x00127404 end:0x001274C0
+
+unidentified/destructors/cleanup_1338BC.cpp:
+    .text start:0x001338BC end:0x00133BA8
+
+unidentified/destructors/cleanup_133C18.cpp:
+    .text start:0x00133C18 end:0x00133D28
+
+unidentified/destructors/cleanup_133F2C.cpp:
+    .text start:0x00133F2C end:0x00133FB4
+
+unidentified/destructors/cleanup_134484.cpp:
+    .text start:0x00134484 end:0x00134550
+
+unidentified/destructors/cleanup_1348D0.cpp:
+    .text start:0x001348D0 end:0x001368F4
+
+unidentified/destructors/cleanup_1369D4.cpp:
+    .text start:0x001369D4 end:0x00136AE4
+
+unidentified/destructors/cleanup_136CA4.cpp:
+    .text start:0x00136CA4 end:0x00136DB4
+
+unidentified/destructors/cleanup_15B664.cpp:
+    .text start:0x0015B664 end:0x0015B774
+
+unidentified/destructors/cleanup_17AF3C.cpp:
+    .text start:0x0017AF3C end:0x0017B164
+
+unidentified/destructors/cleanup_1E8520.cpp:
+    .text start:0x001E8520 end:0x001E85C0
+
+unidentified/destructors/cleanup_201E2C.cpp:
+    .text start:0x00201E2C end:0x00201EB4
+
+unidentified/destructors/cleanup_202450.cpp:
+    .text start:0x00202450 end:0x00202604
+
+unidentified/destructors/cleanup_202674.cpp:
+    .text start:0x00202674 end:0x0020291C
+
+unidentified/destructors/cleanup_202F98.cpp:
+    .text start:0x00202F98 end:0x0020314C
+
+unidentified/destructors/cleanup_2041BC.cpp:
+    .text start:0x002041BC end:0x00204244
+
+unidentified/destructors/cleanup_20436C.cpp:
+    .text start:0x0020436C end:0x00204410
+
+unidentified/destructors/cleanup_204644.cpp:
+    .text start:0x00204644 end:0x00204754
+
+unidentified/destructors/cleanup_204EDC.cpp:
+    .text start:0x00204EDC end:0x00204F64
+
+unidentified/destructors/cleanup_205120.cpp:
+    .text start:0x00205120 end:0x002052B8
+
+unidentified/destructors/cleanup_2055EC.cpp:
+    .text start:0x002055EC end:0x00205784
+
+unidentified/destructors/cleanup_206660.cpp:
+    .text start:0x00206660 end:0x002066E8
+
+unidentified/destructors/cleanup_2067F0.cpp:
+    .text start:0x002067F0 end:0x00206900
+
+unidentified/destructors/cleanup_2075FC.cpp:
+    .text start:0x002075FC end:0x0020770C
+
+unidentified/destructors/cleanup_207C2C.cpp:
+    .text start:0x00207C2C end:0x00207CB4
+
+unidentified/destructors/cleanup_207EC0.cpp:
+    .text start:0x00207EC0 end:0x00207FEC
+
+unidentified/destructors/cleanup_208730.cpp:
+    .text start:0x00208730 end:0x002087FC
+
+unidentified/destructors/cleanup_2089EC.cpp:
+    .text start:0x002089EC end:0x00208AB8
+
+unidentified/destructors/cleanup_29B680.cpp:
+    .text start:0x0029B680 end:0x0029B738
+
+unidentified/destructors/cleanup_29C750.cpp:
+    .text start:0x0029C750 end:0x0029C810
+
+unidentified/destructors/cleanup_29CACC.cpp:
+    .text start:0x0029CACC end:0x0029CB84
+
+unidentified/destructors/cleanup_29D0E0.cpp:
+    .text start:0x0029D0E0 end:0x0029D1F4
+
+unidentified/destructors/cleanup_29E19C.cpp:
+    .text start:0x0029E19C end:0x0029E254
+
+unidentified/destructors/cleanup_29E364.cpp:
+    .text start:0x0029E364 end:0x0029E41C
+
+unidentified/destructors/cleanup_29E534.cpp:
+    .text start:0x0029E534 end:0x0029E648
+
+unidentified/destructors/cleanup_2E7644.cpp:
+    .text start:0x002E7644 end:0x002E7708
+
+unidentified/destructors/cleanup_2F458C.cpp:
+    .text start:0x002F458C end:0x002F46B0
+
+unidentified/destructors/cleanup_303E04.cpp:
+    .text start:0x00303E04 end:0x00303EC8
+
+unidentified/destructors/cleanup_3290BC.cpp:
+    .text start:0x003290BC end:0x00329958
+
+unidentified/destructors/cleanup_329A80.cpp:
+    .text start:0x00329A80 end:0x00329E04
+
+unidentified/destructors/cleanup_329E44.cpp:
+    .text start:0x00329E44 end:0x0032B5EC
+
+unidentified/destructors/cleanup_32B668.cpp:
+    .text start:0x0032B668 end:0x0032E9B4
+
+unidentified/destructors/cleanup_338398.cpp:
+    .text start:0x00338398 end:0x00338464
+
+unidentified/destructors/cleanup_338624.cpp:
+    .text start:0x00338624 end:0x003386F0
+
+unidentified/destructors/cleanup_338840.cpp:
+    .text start:0x00338840 end:0x00338B70
+
+unidentified/destructors/cleanup_338BE0.cpp:
+    .text start:0x00338BE0 end:0x00338DBC
+
+unidentified/destructors/cleanup_338E2C.cpp:
+    .text start:0x00338E2C end:0x00338EB4
+
+unidentified/destructors/cleanup_338F94.cpp:
+    .text start:0x00338F94 end:0x003394E4
+
+unidentified/destructors/cleanup_339554.cpp:
+    .text start:0x00339554 end:0x003396EC
+
+unidentified/destructors/cleanup_3399A4.cpp:
+    .text start:0x003399A4 end:0x00339A2C
+
+unidentified/destructors/cleanup_339DAC.cpp:
+    .text start:0x00339DAC end:0x00339E34
+
+unidentified/destructors/cleanup_33A2D8.cpp:
+    .text start:0x0033A2D8 end:0x0033A3A4
+
+unidentified/destructors/cleanup_33A6CC.cpp:
+    .text start:0x0033A6CC end:0x0033A754
+
+unidentified/destructors/cleanup_33AAD4.cpp:
+    .text start:0x0033AAD4 end:0x0033B024
+
+unidentified/destructors/cleanup_33B094.cpp:
+    .text start:0x0033B094 end:0x0033B1E8
+
+unidentified/destructors/cleanup_33B2C8.cpp:
+    .text start:0x0033B2C8 end:0x0033B96C
+
+unidentified/destructors/cleanup_33BD30.cpp:
+    .text start:0x0033BD30 end:0x0033C01C
+
+unidentified/destructors/cleanup_33C0FC.cpp:
+    .text start:0x0033C0FC end:0x0033C1C8
+
+unidentified/destructors/cleanup_34A5E8.cpp:
+    .text start:0x0034A5E8 end:0x0034A6AC
+
+unidentified/destructors/cleanup_34F970.cpp:
+    .text start:0x0034F970 end:0x0034FA38
+
+unidentified/destructors/cleanup_352A98.cpp:
+    .text start:0x00352A98 end:0x00352B60
+
+unidentified/destructors/cleanup_3583EC.cpp:
+    .text start:0x003583EC end:0x00358474
+
+unidentified/destructors/cleanup_361CEC.cpp:
+    .text start:0x00361CEC end:0x00361E40
+
+unidentified/destructors/cleanup_38A7C4.cpp:
+    .text start:0x0038A7C4 end:0x0038A8D4
+
+unidentified/destructors/cleanup_38C380.cpp:
+    .text start:0x0038C380 end:0x0038C408
+
+unidentified/destructors/cleanup_392700.cpp:
+    .text start:0x00392700 end:0x00392BC0
+
+unidentified/destructors/cleanup_392C34.cpp:
+    .text start:0x00392C34 end:0x00393150
+
+unidentified/destructors/cleanup_3931E8.cpp:
+    .text start:0x003931E8 end:0x00396D28
+
+unidentified/destructors/cleanup_396DF0.cpp:
+    .text start:0x00396DF0 end:0x003978E8
+
+unidentified/destructors/cleanup_3979B0.cpp:
+    .text start:0x003979B0 end:0x00399494
+
+unidentified/destructors/cleanup_3A25E0.cpp:
+    .text start:0x003A25E0 end:0x003A2668
+
+unidentified/destructors/cleanup_3A2CA0.cpp:
+    .text start:0x003A2CA0 end:0x003A2D28
+
+unidentified/destructors/cleanup_3A30C0.cpp:
+    .text start:0x003A30C0 end:0x003A329C
+
+unidentified/destructors/cleanup_3A330C.cpp:
+    .text start:0x003A330C end:0x003A3394
+
+unidentified/destructors/cleanup_3A3474.cpp:
+    .text start:0x003A3474 end:0x003A3694
+
+unidentified/destructors/cleanup_3A37E4.cpp:
+    .text start:0x003A37E4 end:0x003A39C0
+
+unidentified/destructors/cleanup_3A3A30.cpp:
+    .text start:0x003A3A30 end:0x003A41A0
+
+unidentified/destructors/cleanup_3A4280.cpp:
+    .text start:0x003A4280 end:0x003A45F4
+
+unidentified/destructors/cleanup_3A4744.cpp:
+    .text start:0x003A4744 end:0x003A4C50
+
+unidentified/destructors/cleanup_3A4CC0.cpp:
+    .text start:0x003A4CC0 end:0x003A4F24
+
+unidentified/destructors/cleanup_3A53C8.cpp:
+    .text start:0x003A53C8 end:0x003A551C
+
+unidentified/destructors/cleanup_3A558C.cpp:
+    .text start:0x003A558C end:0x003A5658
+
+unidentified/destructors/cleanup_3A56C8.cpp:
+    .text start:0x003A56C8 end:0x003A60E0
+
+unidentified/destructors/cleanup_3A6150.cpp:
+    .text start:0x003A6150 end:0x003A62A4
+
+unidentified/destructors/cleanup_3A64EC.cpp:
+    .text start:0x003A64EC end:0x003A65FC
+
+unidentified/destructors/cleanup_3A674C.cpp:
+    .text start:0x003A674C end:0x003A6A7C
+
+unidentified/destructors/cleanup_3DC120.cpp:
+    .text start:0x003DC120 end:0x003DF224
+
+unidentified/destructors/cleanup_3DF2E8.cpp:
+    .text start:0x003DF2E8 end:0x003E1B48
+
+unidentified/destructors/cleanup_3E8620.cpp:
+    .text start:0x003E8620 end:0x003E8F6C
+
+unidentified/destructors/cleanup_3E90BC.cpp:
+    .text start:0x003E90BC end:0x003E9364
+
+unidentified/destructors/cleanup_3E93D4.cpp:
+    .text start:0x003E93D4 end:0x003E9814
+
+unidentified/destructors/cleanup_3E9884.cpp:
+    .text start:0x003E9884 end:0x003E990C
+
+unidentified/destructors/cleanup_3E9BC4.cpp:
+    .text start:0x003E9BC4 end:0x003E9C90
+
+unidentified/destructors/cleanup_3E9D00.cpp:
+    .text start:0x003E9D00 end:0x003EA470
+
+unidentified/destructors/cleanup_3EA6B8.cpp:
+    .text start:0x003EA6B8 end:0x003EA784
+
+unidentified/destructors/cleanup_3EA9CC.cpp:
+    .text start:0x003EA9CC end:0x003EAA54
+
+unidentified/destructors/cleanup_3EAAC4.cpp:
+    .text start:0x003EAAC4 end:0x003EAC18
+
+unidentified/destructors/cleanup_3EACF8.cpp:
+    .text start:0x003EACF8 end:0x003EAD80
+
+unidentified/destructors/cleanup_3EADF0.cpp:
+    .text start:0x003EADF0 end:0x003EB1EC
+
+unidentified/destructors/cleanup_3EB310.cpp:
+    .text start:0x003EB310 end:0x003EB398
+
+unidentified/destructors/cleanup_3EB408.cpp:
+    .text start:0x003EB408 end:0x003EB914
+
+unidentified/destructors/cleanup_3EB984.cpp:
+    .text start:0x003EB984 end:0x003EBAD8
+
+unidentified/destructors/cleanup_3EBC28.cpp:
+    .text start:0x003EBC28 end:0x003EC244
+
+Code/Engine/Components/MickeyPlayerMotionControllerComponent.cpp:
+    .text start:0x0009CA0C end:0x0009CA8C
+
+Code/Game/SceneApp/BrushCursor.cpp:
+    .text start:0x000AA6A8 end:0x000AA7E0
+
+Code/Engine/Components/CameraOverrideComponent.cpp:
+    .text start:0x000C85C8 end:0x000C8610
+
+Code/Engine/Components/MickeyPlayerMotionHeights.cpp:
+    .text start:0x00097678 end:0x000978F8
+
+Code/Game/SceneApp/CameraController.cpp:
+    .text start:0x0000B904 end:0x0000BEF4
+
+Code/Engine/Components/GuardianManagerComponent.cpp:
+    .text start:0x0008225C end:0x00082390
+
+Code/Engine/Components/GuardianManagerIdle.cpp:
+    .text start:0x00086CD8 end:0x00086D74
+
+Code/Game/SceneApp/BrushRelease.cpp:
+    .text start:0x000A9DEC end:0x000AA030
+
+Code/Engine/Components/MickeyPlayerMotionStop.cpp:
+    .text start:0x00096DD4 end:0x00096E68
+
+Code/Game/SceneApp/BrushClone.cpp:
+    .text start:0x000AA7E0 end:0x000AA8CC
+
+Code/Game/SceneApp/BrushStreamSetup.cpp:
+    .text start:0x000AA8CC end:0x000AA9E8
+
+swarm/r00.cpp:
+    .text start:0x002847CC end:0x002847F0
+
+swarm/r01.cpp:
+    .text start:0x00288138 end:0x00288140
+
+swarm/r02.cpp:
+    .text start:0x00290854 end:0x0029086C
+
+swarm/r04.cpp:
+    .text start:0x002A00B8 end:0x002A00D0
+
+swarm/r05.cpp:
+    .text start:0x002A80D4 end:0x002A8104
+
+swarm/r06.cpp:
+    .text start:0x002B1D98 end:0x002B1E30
+
+swarm/r07.cpp:
+    .text start:0x002B8010 end:0x002B806C
+
+swarm/r08.cpp:
+    .text start:0x002C6AB8 end:0x002C6AE8
+
+swarm/r09.cpp:
+    .text start:0x002C92DC end:0x002C92EC
+
+swarm/r10.cpp:
+    .text start:0x002D0FE0 end:0x002D0FF8
+
+swarm/r11.cpp:
+    .text start:0x002DDE44 end:0x002DDE64
+
+swarm/r12.cpp:
+    .text start:0x002E00F4 end:0x002E0104
+
+swarm/r13.cpp:
+    .text start:0x002E9710 end:0x002E9720
+
+swarm/r14.cpp:
+    .text start:0x002F6680 end:0x002F6690
+
+swarm/r15.cpp:
+    .text start:0x002F8DF4 end:0x002F8E10
+
+swarm/r16.cpp:
+    .text start:0x00306758 end:0x00306768
+
+swarm/r17.cpp:
+    .text start:0x0030A61C end:0x0030A644
+
+swarm/r18.cpp:
+    .text start:0x00310294 end:0x003102B0
+
+swarm/r19.cpp:
+    .text start:0x00319718 end:0x00319728
+
+swarm/r20.cpp:
+    .text start:0x00324A00 end:0x00324A10
+
+swarm/r21.cpp:
+    .text start:0x0032F868 end:0x0032F878
+
+swarm/r22.cpp:
+    .text start:0x00331264 end:0x003312B4
+
+swarm/r24.cpp:
+    .text start:0x00340C2C end:0x00340C80
+
+swarm/r25.cpp:
+    .text start:0x003497DC end:0x0034980C
+
+swarm/r26.cpp:
+    .text start:0x00350220 end:0x00350240
+
+swarm/r27.cpp:
+    .text start:0x003582A8 end:0x003582D0
+
+swarm/r28.cpp:
+    .text start:0x00360C6C end:0x00360C88
+
+swarm/r29.cpp:
+    .text start:0x00368B58 end:0x00368B74
+
+swarm/r30.cpp:
+    .text start:0x00370240 end:0x0037025C
+
+swarm/r31.cpp:
+    .text start:0x0037B210 end:0x0037B220
+
+swarm/r32.cpp:
+    .text start:0x003865A0 end:0x003865B8
+
+
+swarm/r34.cpp:
+    .text start:0x00391DA4 end:0x00391DB0
+
+swarm/r37.cpp:
+    .text start:0x003AA8AC end:0x003AA8B4
+
+swarm/r38.cpp:
+    .text start:0x003B0F58 end:0x003B0F60
+
+swarm/r39.cpp:
+    .text start:0x003BA2CC end:0x003BA2DC
+
+swarm/r40.cpp:
+    .text start:0x003C00AC end:0x003C00B4
+
+swarm/r41.cpp:
+    .text start:0x003CAD40 end:0x003CAD5C
+
+swarm/r42.cpp:
+    .text start:0x003D0A08 end:0x003D0A34
+
+swarm/r43.cpp:
+    .text start:0x003D82FC end:0x003D8304
+
+swarm/r46.cpp:
+    .text start:0x003F2E30 end:0x003F2E44
+
+swarm/r47.cpp:
+    .text start:0x003F82C4 end:0x003F82E8
+
+swarm/r48.cpp:
+    .text start:0x004013D8 end:0x004013F4
+
+swarm/r49.cpp:
+    .text start:0x00408A40 end:0x00408A48
+
+swarm/r50.cpp:
+    .text start:0x00417734 end:0x00417740
+
+swarm/r51.cpp:
+    .text start:0x004182A4 end:0x004182B8
+
+swarm/r52.cpp:
+    .text start:0x00420814 end:0x00420820
+
+swarm/r54.cpp:
+    .text start:0x0043253C end:0x0043254C
+
+swarm/r56.cpp:
+    .text start:0x004407C8 end:0x004407D8
+
+swarm/r60.cpp:
+    .text start:0x004604D8 end:0x004604E8
+
+swarm/r61.cpp:
+    .text start:0x004688A0 end:0x004688D0
+
+swarm/r62.cpp:
+    .text start:0x00470548 end:0x00470554
+
+swarm/r63.cpp:
+    .text start:0x0047CB98 end:0x0047CBC0

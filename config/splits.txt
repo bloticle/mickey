@@ -1,0 +1,70 @@
+Sections:
+	.init       type:code align:4
+	extab       type:rodata align:32
+	extabindex  type:rodata align:32
+	.text       type:code align:32
+	.ctors      type:rodata align:32
+	.dtors      type:rodata align:32
+	.rodata     type:rodata align:64
+	.data       type:data align:32
+	.sdata      type:data align:32
+	.sbss       type:bss align:32
+	.sdata2     type:rodata align:16
+	.sbss2      type:bss align:32
+	.bss        type:bss align:64
+
+__init_cpp_exceptions.cpp:
+    .text start:0x8000E150 end:0x8000E1C0
+    .ctors start:0x8064A5A0 end:0x8064A5A4
+    .dtors start:0x8064B300 end:0x8064B308
+    .sdata start:0x806FC520 end:0x806FC524
+
+memory.c:
+    .init start:0x8000429C end:0x80004380
+
+dol_group.cpp:
+    .text start:0x8049B5E8 end:0x8049B704
+
+group2.cpp:
+    .text start:0x803D4818 end:0x803D4898
+
+group3.cpp:
+    .text start:0x803D570C end:0x803D5794
+
+group4.cpp:
+    .text start:0x803D794C end:0x803D79CC
+
+group5.cpp:
+    .text start:0x803D8CE8 end:0x803D8D70
+
+group6.cpp:
+    .text start:0x803E91A8 end:0x803E9228
+
+group7.cpp:
+    .text start:0x803EA514 end:0x803EA59C
+
+group8.cpp:
+    .text start:0x803BEE68 end:0x803BEEBC
+
+group9.cpp:
+    .text start:0x803C7B30 end:0x803C7B84
+
+group10.cpp:
+    .text start:0x803BDCCC end:0x803BDD18
+
+group11.cpp:
+    .text start:0x803C5F88 end:0x803C5FD4
+
+math_80120E14.cpp:
+    .text start:0x80120E14 end:0x80120E58
+
+math_80122E48.cpp:
+    .text start:0x80122E48 end:0x80122E7C
+
+math_80133B74.cpp:
+    .text start:0x80133B74 end:0x80133B98
+
+sdkArena.c:
+    .text start:0x80599D60 end:0x80599E18
+    .sdata start:0x806FCD30 end:0x806FCD38
+    .sbss start:0x806FD418 end:0x806FD420

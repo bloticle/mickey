@@ -1,0 +1,8 @@
+object: orig/SEME4Q/sys/main.dol
+symbols: config/symbols.txt
+splits: config/splits.txt
+modules:
+  - object: orig/SEME4Q/files/MickeyF213923.213924.rel
+    name: MickeyF213923.213924
+    symbols: config/rel-symbols.txt
+    splits: config/rel-splits.txt
