@@ -74,7 +74,7 @@ int CheckHealth(Health* self, int force) {
     if (!force && ReadState(self))
         return 1;
     unsigned char result = 0;
-    self->query(propertyRegistry.descriptor + 4, &result, 0);
+    self->ReadBool(&propertyRegistry.descriptor->fields[0], &result, 0);
     return self->health > threshold || result;
 }
 #endif

@@ -2646,6 +2646,18 @@ Code/Engine/Components/FloatFactory_3E712C.cpp:
 Code/Engine/Components/FloatFactory_3E8594.cpp:
     .text start:0x003E8594 end:0x003E8608
 
+Code/Engine/Components/ComponentProperties.cpp:
+    .text start:0x00045248 end:0x000454C8
+
+Code/Engine/Components/PropertyValue.cpp:
+    .text start:0x00145C0C end:0x00145CC4
+
+Code/Engine/Components/BoolArrayValue.cpp:
+    .text start:0x00124A64 end:0x00124A6C
+
+Code/Engine/Components/PropertyDefaults.cpp:
+    .text start:0x001EA8D8 end:0x001EAD3C
+
 Code/Engine/Components/PropertyDescriptor.cpp:
     .text start:0x0014361C end:0x001436A0
 

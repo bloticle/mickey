@@ -1070,5 +1070,33 @@
   },
   "ComponentLookup": {
     "$engine": "GetLookup FindTypeIndex"
+  },
+  "ComponentProperties": {
+    "$engine": "FindValue GetArray DefaultBool",
+    "ReadBool": "fn_1_45248",
+    "ReadByName": "fn_1_4524C",
+    "ReadByDescriptor": "fn_1_452FC",
+    "ReadArray": "fn_1_45428",
+    "ReadScalar": "fn_1_45478"
+  },
+  "PropertyValue": {
+    "$engine": "FindValue"
+  },
+  "PropertyDefaults": {
+    "$engine": "DefaultBool",
+    "FindEntry": "fn_1_1EA8D8",
+    "GetLength": "fn_1_1EA934",
+    "GetItem": "fn_1_1EA998",
+    "initialized": "lbl_1_bss_1CF70",
+    "emptyValue": "lbl_1_bss_1CF74",
+    "zeroValue": "lbl_1_rodata_10B90",
+    "DefaultFloat": "fn_1_1EAA6C",
+    "DefaultInt": "fn_1_1EAB5C",
+    "DefaultUnsigned": "fn_1_1EABD4",
+    "DefaultShort": "fn_1_1EAC4C",
+    "DefaultUShort": "fn_1_1EACC4"
+  },
+  "BoolArrayValue": {
+    "$engine": "GetArray"
   }
 }

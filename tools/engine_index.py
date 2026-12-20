@@ -1,0 +1,233 @@
+"""Local symbol and dependency index for the two SEME4Q binaries."""
+import argparse
+from bisect import bisect_right
+from collections import defaultdict
+import json
+from pathlib import Path
+import re
+import sqlite3
+from struct import iter_unpack, unpack_from
+
+from retail import root, verify
+from tools.component_lookup import component_rows, reference_names
+from tools.float_properties import descriptor_data
+from tools.references import prototype_module, wiiu_strings
+from tools.rel_batch import owner_path, ranges
+from tools.rel_diff import reference
+
+DATABASE = Path('build/engine.sqlite')
+SCHEMA = """
+CREATE TABLE symbol(binary TEXT, section TEXT, address INTEGER, label TEXT,
+                    kind TEXT, size INTEGER, source TEXT);
+CREATE INDEX by_label ON symbol(label);
+CREATE INDEX by_address ON symbol(binary, section, address);
+CREATE UNIQUE INDEX function_at ON symbol(address) WHERE kind='function';
+CREATE TABLE binding(unit TEXT, name TEXT, label TEXT);
+CREATE INDEX by_target ON binding(label);
+CREATE TABLE call(caller INTEGER, site INTEGER PRIMARY KEY, target INTEGER, kind TEXT);
+CREATE INDEX by_callee ON call(target);
+CREATE INDEX by_caller ON call(caller);
+CREATE TABLE relocation(section TEXT, site INTEGER, module INTEGER,
+                        slot INTEGER, kind INTEGER, target INTEGER);
+CREATE INDEX by_reference ON relocation(module, slot, target);
+CREATE TABLE component(name TEXT, name_slot INTEGER, getter INTEGER, reader INTEGER,
+                       type_byte INTEGER, lookup INTEGER, prototype_cpp INTEGER, wiiu_lookup INTEGER);
+CREATE TABLE dispatch(component TEXT, base INTEGER, offset INTEGER, target INTEGER,
+                      PRIMARY KEY(base, offset));
+CREATE INDEX dispatch_target ON dispatch(target);
+CREATE TABLE prototype_file(filename TEXT, file_offset INTEGER);
+CREATE TABLE wiiu_method(owner TEXT, method TEXT, signature TEXT, PRIMARY KEY(owner, signature));
+CREATE VIEW conflicts AS
+    SELECT label, group_concat(DISTINCT name) AS spellings
+    FROM binding GROUP BY label HAVING count(DISTINCT name) > 1;
+CREATE VIEW dependencies AS
+    SELECT src.source, src.label AS caller, c.site, c.kind, dst.binary, dst.label AS target,
+           dst.address, dst.source AS implementation
+    FROM call c JOIN symbol src ON src.address=c.caller AND src.kind='function'
+                JOIN symbol dst ON dst.address=c.target AND dst.kind='function';
+CREATE VIEW missing AS
+    SELECT target, binary, address, count(DISTINCT source) AS files,
+           count(DISTINCT caller) AS callers, count(*) AS sites
+    FROM dependencies WHERE source IS NOT NULL AND implementation IS NULL
+    GROUP BY target, binary, address;
+"""
+
+
+def ownership():
+    spans = defaultdict(list)
+    for name, intervals in ranges():
+        for start, end in intervals:
+            spans['REL', '.text'].append((start, end, owner_path(name).as_posix()))
+    for line in Path('config/splits.txt').read_text().splitlines():
+        if line.endswith(':'):
+            name = line[:-1]
+            if name.startswith('math_'):
+                name = 'math_group.cpp'
+            path = name if name.startswith('Code/') else 'src/' + name
+        m = re.fullmatch(r'\s*(\S+)\s+start:0x(\w+) end:0x(\w+)', line)
+        if m:
+            spans['DOL', m[1]].append((int(m[2], 16), int(m[3], 16), path))
+    for intervals in spans.values():
+        intervals.sort()
+        for i, (start, end, path) in enumerate(intervals):
+            if start >= end or (i and intervals[i-1][1] > start) or not Path(path).is_file():
+                raise ValueError((path, start, end))
+    return spans
+
+
+def symbols():
+    spans = ownership()
+    pattern = re.compile(r'(\S+) = (\S+):0x(\w+); // type:(\w+)(?: size:0x(\w+))?')
+    for binary, filename in [('REL', 'rel-symbols.txt'), ('DOL', 'symbols.txt')]:
+        for line in (Path('config') / filename).read_text().splitlines():
+            m = pattern.match(line)
+            if not m:
+                raise ValueError(line)
+            label, section, address, kind, size = m.groups()
+            address, size = int(address, 16), int(size or '0', 16)
+            intervals = spans[binary, section]
+            i = bisect_right(intervals, (address, float('inf'))) - 1
+            source = None
+            if i >= 0 and address + max(1, size) <= intervals[i][1]:
+                source = intervals[i][2]
+            yield binary, section, address, label, kind, size, source
+
+
+def calls(db):
+    # DOL addresses are virtual, REL offsets are section-relative. Their code
+    # intervals are disjoint in this build. Skip dynamic and indirect branches.
+    module, text, refs, _ = reference()
+    dol = (root / 'sys/main.dol').read_bytes()
+    segments = []
+    for i in range(7):
+        offset, address, size = (unpack_from('>I', dol, j + 4*i)[0] for j in (0, 72, 144))
+        if size:
+            segments.append((address, address + size, offset - address))
+    functions = dict(db.execute("SELECT address,size FROM symbol WHERE kind='function'"))
+    for start, size in functions.items():
+        is_rel = start < len(text)
+        code, offset = (text, start) if is_rel else (
+            dol, start + next(delta for a, b, delta in segments if a <= start and start + size <= b))
+        for i, (op,) in enumerate(iter_unpack('>I', code[offset:offset+size])):
+            if op >> 26 != 18:
+                continue
+            pc = start + 4*i
+            if is_rel and pc in refs:
+                mod, slot, kind, target, _ = refs[pc]
+                if kind != 10 or not (mod == 0 or (mod == module and slot == 1)):
+                    continue
+            else:
+                disp = ((op & 0x3FFFFFC) ^ 0x2000000) - 0x2000000
+                target = (disp if op & 2 else pc + disp) & 0xFFFFFFFF
+            if target in functions and (op & 1 or target != start):
+                yield start, pc, target, 'call' if op & 1 else 'branch'
+
+
+def bindings():
+    config = Path('config')
+    for name, label in json.loads((config / 'engine_bindings.json').read_text()).items():
+        yield '$engine', name, label
+    for unit, bindings in json.loads((config / 'gameplay_bindings.json').read_text()).items():
+        for name, label in bindings.items():
+            if name != '$engine':
+                yield unit, name, label
+
+
+def dispatch_rows(components):
+    module, _, refs, _ = reference()
+    _, data = descriptor_data()
+    bases = {v[3] for v in refs.values() if v[:3] == (module, 7, 4)}
+    seen = set()
+    for name, slot, getter, reader, _, _ in components:
+        base = slot - 0x1EC
+        if base in seen:
+            continue
+        seen.add(base)
+        # Require a code reference to the base, both header gaps and all
+        # function relocations through the descriptor getter. Later entries
+        # vary by component and are deliberately left out.
+        if base not in bases:
+            raise ValueError(f'{name} has no reference to .data+{base:X}')
+        for offset in range(0, 0x310, 4):
+            ref = data.get(base + offset)
+            if offset in (0, 4, 0x10, 0x14):
+                if ref:
+                    raise ValueError(f'{name} has an unexpected header relocation')
+                continue
+            if not ref or ref[:3] not in ((module, 1, 1), (0, 4, 1)) or ref[4]:
+                raise ValueError(f'Invalid dispatch slot for {name} at {offset:X}')
+            expected = {0x1EC: getter, 0x274: 0x45248, 0x304: reader}
+            if offset in expected and ref[3] != expected[offset]:
+                raise ValueError(f'Unexpected method for {name} at {offset:X}')
+            yield name, base, offset, ref[3]
+
+
+def index_references(db):
+    # Record basename occurrences and directly encoded class members. Do not
+    # assign sequel addresses or use substring matches to rename EM1 symbols.
+    files = re.compile(rb'(?:^|(?<=\x00))([\w./\\: -]+\.(?:cpp|h|hpp|inl|c))\x00')
+    db.executemany('INSERT INTO prototype_file VALUES (?,?)',
+                   ((m[1].decode(), m.start(1)) for m in files.finditer(prototype_module())))
+    member = re.compile(rb'^([A-Za-z_]\w*?)__(\d+)([A-Za-z_]\w*)$')
+    def methods():
+        for table in wiiu_strings():
+            for label in table.split(b'\x00'):
+                m = member.match(label)
+                if not m:
+                    continue
+                size = int(m[2])
+                if size and m[3][size:].startswith((b'F', b'CF', b'SF')):
+                    yield m[3][:size].decode(), m[1].decode(), label.decode()
+    db.executemany('INSERT OR IGNORE INTO wiiu_method VALUES (?,?,?)', methods())
+
+
+def build(with_references):
+    if verify(root):
+        raise ValueError('Retail inputs differ from targets.json')
+    DATABASE.parent.mkdir(exist_ok=True)
+    db = sqlite3.connect(':memory:')
+    db.executescript(SCHEMA)
+    db.executemany('INSERT INTO symbol VALUES (?,?,?,?,?,?,?)', symbols())
+    db.executemany('INSERT INTO binding VALUES (?,?,?)', bindings())
+    db.executemany('INSERT INTO call VALUES (?,?,?,?)', calls(db))
+    for section, refs in [('.text', reference()[2]), ('.data', descriptor_data()[1])]:
+        db.executemany('INSERT INTO relocation VALUES (?,?,?,?,?,?)',
+                       ((section, site + field, mod, slot, kind, value)
+                        for site, (mod, slot, kind, value, field) in refs.items()))
+    components = list(component_rows())
+    db.executemany('INSERT INTO dispatch VALUES (?,?,?,?)', dispatch_rows(components))
+    if with_references:
+        sources, instances = reference_names()
+        index_references(db)
+    for name, slot, getter, reader, storage, targets in components:
+        evidence = (name in sources, name in instances) if with_references else (None, None)
+        for target in targets or [None]:
+            db.execute('INSERT INTO component VALUES (?,?,?,?,?,?,?,?)',
+                       (name, slot, getter, reader, storage, target, *evidence))
+    unknown = db.execute('SELECT label FROM binding EXCEPT SELECT label FROM symbol').fetchall()
+    if unknown:
+        raise ValueError(f'Unknown linker labels {unknown}')
+    invalid = db.execute("SELECT target FROM dispatch EXCEPT SELECT address FROM symbol WHERE kind='function'").fetchall()
+    if invalid:
+        raise ValueError(f'Unrecognized dispatch targets {invalid}')
+    db.commit()
+    for table in ('symbol', 'call', 'relocation', 'component', 'dispatch', 'prototype_file', 'wiiu_method', 'conflicts'):
+        print(table, db.execute(f'SELECT count(*) FROM {table}').fetchone()[0])
+    with sqlite3.connect(DATABASE) as output:
+        db.backup(output)
+    db.close()
+
+
+if __name__ == '__main__':
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--references', action='store_true', help='include prototype and Wii U evidence')
+    parser.add_argument('--query', help='run read-only SQL against the existing index')
+    args = parser.parse_args()
+    if args.query:
+        with sqlite3.connect(DATABASE.resolve().as_uri() + '?mode=ro', uri=True) as db:
+            rows = db.execute(args.query)
+            print(*(col[0] for col in rows.description), sep='\t')
+            for row in rows:
+                print(*row, sep='\t')
+    else:
+        build(args.references)
