@@ -1,0 +1,9 @@
+typedef void (*constraint_handler_t)(const char *msg, void *ptr, int error);
+
+static constraint_handler_t __msl_constraint_handler;
+
+void __msl_runtime_constraint_violation_s(const char *msg, void *ptr, int error) {
+    if (__msl_constraint_handler) {
+        __msl_constraint_handler(msg, ptr, error);
+    }
+}

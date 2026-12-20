@@ -136,6 +136,72 @@ Code/ThirdParty/Revolution/OSError.c:
     .sdata start:0x806FCD38 end:0x806FCD40
     .bss start:0x8076B750 end:0x8076B794
 
+Code/ThirdParty/Revolution/OSAlarm.c:
+    .text start:0x80599260 end:0x80599B28
+    .data start:0x806D94B0 end:0x806D94C0
+    .sbss start:0x806FD408 end:0x806FD410
+
+Code/ThirdParty/Revolution/OSAlloc.c:
+    .text start:0x80599B30 end:0x80599D58
+    .sbss start:0x806FD410 end:0x806FD418
+
+Code/ThirdParty/Revolution/OSLink.c:
+    .text start:0x8059FAD0 end:0x8059FAE8
+
+Code/ThirdParty/Revolution/OSMessage.c:
+    .text start:0x8059FAF0 end:0x8059FDD0
+
+Code/ThirdParty/Revolution/OSMutex.c:
+    .text start:0x805A0570 end:0x805A0984
+
+Code/ThirdParty/Revolution/OSSync.c:
+    .text start:0x805A1E60 end:0x805A1EE0
+
+Code/ThirdParty/Revolution/OSTime.c:
+    .text start:0x805A35E0 end:0x805A3A0C
+    .data start:0x806DACB8 end:0x806DAD18
+
+Code/ThirdParty/Revolution/GXLight.c:
+    .text start:0x805B32A0 end:0x805B3724
+    .sdata2 start:0x806FEFB0 end:0x806FEFC0
+
+Code/ThirdParty/Revolution/GXPixel.c:
+    .text start:0x805B5380 end:0x805B59A0
+    .data start:0x806E8438 end:0x806E8458
+    .sdata2 start:0x806FEFF0 end:0x806FF028
+
+Code/ThirdParty/MSL/strtod_atof.c:
+    .text start:0x8001B4A0 end:0x8001B584
+
+Code/ThirdParty/MSL/wctype_wmem.c:
+    .text start:0x8001DB6C end:0x8001DBF4
+
+Code/ThirdParty/MSL/fwide.c:
+    .text start:0x8001FF24 end:0x8001FFA0
+
+Code/ThirdParty/MSL/time_dolphin.c:
+    .text start:0x8001FFA0 end:0x80020014
+
+Code/ThirdParty/MSL/uart_stubs.c:
+    .text start:0x80020014 end:0x800200FC
+    .sbss start:0x806FD1F8 end:0x806FD200
+
+Code/ThirdParty/MSL/abort_dolphin.c:
+    .text start:0x800200FC end:0x80020130
+
+Code/ThirdParty/MSL/runtime_constraint_s.c:
+    .text start:0x80020130 end:0x80020148
+    .sbss start:0x806FD208 end:0x806FD210
+
+Code/ThirdParty/MSL/str_extras.c:
+    .text start:0x800249FC end:0x80024AF0
+
+Code/ThirdParty/MSL/strcmpi.c:
+    .text start:0x80024AF8 end:0x80024B98
+
+Code/ThirdParty/MSL/wcsicmp.c:
+    .text start:0x80024B9C end:0x80024C1C
+
 Code/ThirdParty/zlib/deflate.c:
     .text start:0x801361AC end:0x80138970
     .rodata start:0x80658500 end:0x80658580
