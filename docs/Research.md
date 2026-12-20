@@ -91,6 +91,8 @@ Two independent REL comparisons changed when the source-level pointer qualificat
 
 The scene graph serialization fallback at REL .text+0x3516F8 ends in a tail branch to .text+0x144910. CodeWarrior emits a final return instruction after that branch. The split tool gave the return its own label at .text+0x351728. No direct branch or indexed relocation targets this word. The source range extends through the return, ending at .text+0x35172C exclusive.
 
+The movement notification at REL .text+0x18E7D8 ends with a virtual tail call followed by a return at 0x18E7F4. The return has no independent direct call or REL relocation targeting it. CodeWarrior emits both instructions from the listener check. The original split label remains in the symbol inventory. The movement lookup at 0x18AFA0 stays out of line so that both following wrappers call the same implementation.
+
 ## Shared Wii strings
 
 The first entry in the game string pool at .rodata+0x1A814 is the script argument error format. In `BrainScripts.cpp` and `GameplayEvents.cpp`, CodeWarrior Wii 1.3 with `-opt noprop` preserves the local format pointer in `CheckCount`. With propagation enabled, 50 callbacks move the low relocation for this pointer two instructions later. The source and flag combination reproduces the Wii instruction and relocation order. The exact original compiler options remain uncertain.

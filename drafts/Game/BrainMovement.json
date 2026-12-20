@@ -1,0 +1,64 @@
+{
+  "Script_ForceKamikaze": {
+    "start": "0x002D4D68",
+    "end": "0x002D4F20",
+    "bindings": {
+      "Script_ForceKamikaze": "fn_1_2D4D68",
+      "$argument": "Script_ForceKamikazeArgs",
+      "$engine": "Resolve Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopHandle world",
+      "SendEvent": "fn_1_1F3FCC",
+      "zero": "lbl_1_rodata_1A648",
+      "brainEventType": "lbl_1_data_8FC8",
+      "directory": "lbl_1_bss_1CFC8"
+    }
+  },
+  "Script_GoToPoint": {
+    "start": "0x002D4F20",
+    "end": "0x002D5158",
+    "bindings": {
+      "Script_GoToPoint": "fn_1_2D4F20",
+      "$argument": "Script_GoToPointMinimumArgs",
+      "$engine": "Resolve Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopHandle PopFloat world",
+      "AppendUnsigned": "fn_1_147508",
+      "GetMovement": "fn_1_18AFE8",
+      "HasMovement": "fn_1_18AFEC",
+      "SetMovementLimit": "fn_1_18E6B8",
+      "SendEvent": "fn_1_1F3FCC",
+      "PopVector": "fn_1_278A00",
+      "defaultLimit": "lbl_1_rodata_1A64C",
+      "brainEventType": "lbl_1_data_8FC8",
+      "directory": "lbl_1_bss_1CFC8"
+    }
+  },
+  "Script_GoToEntity": {
+    "start": "0x002D5158",
+    "end": "0x002D53A4",
+    "bindings": {
+      "Script_GoToEntity": "fn_1_2D5158",
+      "$argument": "Script_GoToEntityMinimumArgs",
+      "$engine": "Resolve Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopHandle PopFloat world",
+      "AppendUnsigned": "fn_1_147508",
+      "GetMovement": "fn_1_18AFE8",
+      "HasMovement": "fn_1_18AFEC",
+      "SetMovementLimit": "fn_1_18E6B8",
+      "SendEvent": "fn_1_1F3FCC",
+      "defaultLimit": "lbl_1_rodata_1A64C",
+      "zero": "lbl_1_rodata_1A648",
+      "brainEventType": "lbl_1_data_8FC8",
+      "directory": "lbl_1_bss_1CFC8"
+    }
+  },
+  "Script_FacePoint": {
+    "start": "0x002D53A4",
+    "end": "0x002D555C",
+    "bindings": {
+      "Script_FacePoint": "fn_1_2D53A4",
+      "$argument": "Script_FacePointArgs",
+      "$engine": "Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopEntityPointer MakeHandle world",
+      "SendEvent": "fn_1_1F3FCC",
+      "PopVector": "fn_1_278A00",
+      "brainEventType": "lbl_1_data_8FC8",
+      "directory": "lbl_1_bss_1CFC8"
+    }
+  }
+}

@@ -5676,7 +5676,7 @@ swarm/r14.cpp:
 swarm/r16.cpp:
     .text start:0x00306758 end:0x00306768
 
-swarm/r17.cpp:
+Code/Engine/Components/MotionFlags.cpp:
     .text start:0x0030A61C end:0x0030A644
 
 swarm/r19.cpp:
@@ -12104,3 +12104,60 @@ Code/Engine/Scripting/Script_JigsawStateChangedEvent_Position.cpp:
 
 Code/Engine/Scripting/Script_JigsawStateChangedEvent_AmmoType.cpp:
     .text start:0x0037606C end:0x00376174
+
+Code/Game/AI/Script_QueueBrainEvent.cpp:
+    .text start:0x002D4B18 end:0x002D4D68
+
+Code/Game/AI/Script_SendReachedPositionEvent.cpp:
+    .text start:0x002D555C end:0x002D56D4
+
+Code/Game/AI/MovementLookup.cpp:
+    .text start:0x0018AFA0 end:0x0018B018
+
+Code/Game/AI/MovementLimit.cpp:
+    .text start:0x0018E614 end:0x0018E800
+
+Code/Game/AI/MovementDriver.cpp:
+    .text start:0x00196778 end:0x00196808
+
+Code/Engine/Components/MotionTurnRates.cpp:
+    .text start:0x0030C724 end:0x0030C820
+
+Code/Engine/Components/MotionDrive.cpp:
+    .text start:0x0030AAB4 end:0x0030AAC0
+
+Code/Engine/Components/Script_SetExternalVelocity.cpp:
+    .text start:0x0030AAC8 end:0x0030AC04
+
+Code/Engine/Components/Script_LandEvent_HighVelocity.cpp:
+    .text start:0x0030AC04 end:0x0030AD4C
+
+Code/Engine/Components/Script_FallFromAir.cpp:
+    .text start:0x0030AD4C end:0x0030AE90
+
+Code/Engine/Components/Script_DriveMotionWithPhysics.cpp:
+    .text start:0x0030AE90 end:0x0030AFC8
+
+Code/Engine/Components/Script_KillAIAndRescuePlayer.cpp:
+    .text start:0x0030AFC8 end:0x0030B110
+
+Code/Engine/Components/Script_AllowJumpBoost.cpp:
+    .text start:0x0030B110 end:0x0030B258
+
+Code/Engine/Components/Script_AllowMoveBackwards.cpp:
+    .text start:0x0030B258 end:0x0030B3A0
+
+Code/Engine/Components/Script_EndHindrance.cpp:
+    .text start:0x0030B3A0 end:0x0030B4D8
+
+Code/Engine/Components/Script_EnableMovementInput.cpp:
+    .text start:0x0030B4D8 end:0x0030B62C
+
+Code/Engine/Components/Script_DisableMovementInput.cpp:
+    .text start:0x0030B62C end:0x0030B780
+
+Code/Engine/Components/Script_SetOverrideTurnRate.cpp:
+    .text start:0x0030B780 end:0x0030B8D0
+
+Code/Engine/Components/Script_ResetOverrideTurnRate.cpp:
+    .text start:0x0030B8D0 end:0x0030BA10

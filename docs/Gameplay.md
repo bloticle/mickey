@@ -40,6 +40,14 @@ The three adjacent fields starting at 0x78 use floating-point loads and stores. 
 
 [Event layouts](../Code/Engine/Scripting/EventArgs.h) cover the fields read by the [motion and stimulus](../Code/Engine/Scripting/EventScripts.cpp), [AI, animation and damage](../Code/Engine/Scripting/GameplayEvents.cpp) and [jigsaw](../Code/Engine/Scripting/JigsawEvents.cpp) callbacks. Damage events follow a stimulus pointer at 0x18 to read the instigator, source and alias. Type and field names describe these accesses and may change as more code is recovered.
 
+## Movement commands
+
+[Brain movement](../Code/Game/AI/BrainMovement.cpp) builds a type 12 event for `QueueBrainEvent`. Its required arguments are the actor handle and action number. An optional position and target handle default to zero. The callback checks that the actor resolves, then queues the command. `SendReachedPositionEvent` sends type 13 through a different entry point.
+
+The movement controller limits a requested value to the configured maximum, updates its driver and lowers the current value when necessary. The driver ignores nonpositive requests. The exact units of the value and the names of the two adjacent float settings remain unconfirmed.
+
+[Motion callbacks](../Code/Engine/Components/MotionScripts.cpp) control movement input, jump boost, backward movement, external velocity and turn rates. Enabling or disabling movement changes bit 1 in both input words. The turn-rate override sets both rates to the same value. Resetting reads two separate properties and multiplies each by a full turn in radians. The landing check compares velocity to `AIHardLandSpeed`, whose default is `-8.0`.
+
 ## Animation and Lua constants
 
 [AnimationNames.cpp](../Code/Engine/Animation/AnimationNames.cpp) gives the animation IDs in retail order. Attributes, variables and events each start at zero. The tables contain 3 attributes, 73 variables and 543 events. For example, `VAR_In_Conversation` is variable 72 and `EVENT_PaintThinner` is event 542.

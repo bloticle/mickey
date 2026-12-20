@@ -1,8 +1,11 @@
 from pathlib import Path
-import sys, struct
+import json, sys, struct
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from rebuild import compile_unit
 from check_rel import section
+from tools.gameplay_bindings import script_arguments
+from tools.rel_diff import compare
+from tools.string_pools import prepare
 
 for path, method, size in [
     ('Code/Game/AI/BeetleworxCrawlerSpin.cpp', 'CrawlerControl', 0x3C + 0x18C + 0x1A4 + 0x54),
@@ -30,3 +33,22 @@ for path, method, size in [
         if names[offset:].startswith(b'ForceStatusChange__'):
             code_size=length
     print(method,code_size,'method bytes compiled,',size,'retail. Unmatched.')
+
+# These commands share their implementation file with the linked movement routines.
+# Compile only the selected draft and resolve its external calls for comparison.
+source = prepare()['Code/Game/AI/BrainMovement.cpp']
+engine = json.loads(Path('config/engine_bindings.json').read_text())
+counts = script_arguments(json.loads(Path('config/gameplay_bindings.json').read_text()))
+for method, draft in json.loads(Path('drafts/Game/BrainMovement.json').read_text()).items():
+    start, end = int(draft['start'], 16), int(draft['end'], 16)
+    bindings = draft['bindings'].copy()
+    bindings['expectedArgs'] = counts[bindings.pop('$argument')]
+    for role in bindings.pop('$engine').split():
+        bindings[role] = engine[role]
+    output = Path('build') / ('draft_' + method + '.o')
+    compile_unit(source, output, '-i', 'build/pooled/Code/Engine', '-i', 'Code/Engine',
+                 '-sdata', '0', '-sdata2', '0', '-opt', 'noprop', '-DDRAFT_' + method,
+                 *(f'-D{name}={label}' for name, label in bindings.items()))
+    size, differences, errors = compare(output, start, end)
+    print(method, size, 'bytes compiled,', end-start, 'retail,',
+          len(differences), 'different words,', len(errors), 'relocation errors. Excluded.')

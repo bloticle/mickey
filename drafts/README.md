@@ -1,6 +1,6 @@
 # Gameplay drafts
 
-The DRAFT_ sections at the end of the owning class files are excluded from the verified build and recovery totals. The names describe inferred behavior. The compiler still emits different instructions.
+The DRAFT_ sections in the owning source files are excluded from the verified build and recovery totals. The names describe inferred behavior. The compiler still emits different instructions.
 
 - [Brush stream selection and firing](../Code/Game/SceneApp/Brush.cpp) follows the stream handles, adjusts aim, switches the active stream and checks the projectile interval. The current vector reduction takes three extra instructions. See [the retail trace](../docs/Brush.md).
 - [Pickup update](../Code/Engine/Components/PlayerPickupComponent.cpp) covers delayed activation, movement, detaching the pickup from a parent and the idle bobbing animation. It compiles to the retail size of 1,416 bytes. All 33 direct call targets occur in order, but just 232 of 354 instruction words match at their original positions after local branch resolution.
@@ -15,3 +15,8 @@ The DRAFT_ sections at the end of the owning class files are excluded from the v
 - [Crawler control](../Code/Game/AI/BeetleworxCrawlerSpin.cpp) covers the first child check, impact distribution, phase changes and child membership. Actor entry search, child mode changes, deferred contacts and the phase group check are linked matching ranges.
 
 Run `python drafts/check.py` for a length comparison. Full linked verification is required to promote any of these to a match.
+
+
+## AI movement
+
+[BrainMovement.cpp](../Code/Game/AI/BrainMovement.cpp) includes four pending callbacks alongside the linked routines. Run `python drafts/check.py` to compile them against the [retail targets and bindings](Game/BrainMovement.json). The two destination commands and the explosion command still differ in register allocation. The facing command also differs in how the temporary handle is passed. None of these four callbacks contributes to the recovery total.

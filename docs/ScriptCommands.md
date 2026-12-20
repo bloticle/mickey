@@ -77,8 +77,8 @@ Offsets are hexadecimal and relative to the indicated REL section. Regenerate wi
 | `AIHintGetEntityOfInterest` | 2E1A9C | 2E2354 | 1B67E |
 | `AIHintIsType` | 2E17E8 | 2E2304 | 1B671 |
 | `AIHintUsed` | 2E1BFC | 2E23A4 | 1B698 |
-| `AllowJumpBoost` | 30B110 | 30BC00 | 20113 |
-| `AllowMoveBackwards` | 30B258 | 30BC50 | 20122 |
+| `AllowJumpBoost` | [30B110](../Code/Engine/Components/MotionScripts.cpp) | 30BC00 | 20113 |
+| `AllowMoveBackwards` | [30B258](../Code/Engine/Components/MotionScripts.cpp) | 30BC50 | 20122 |
 | `AnimEvent` | 2E99C4 | 2F3A58 | 1F23A |
 | `AnimEvent_Type` | [2EA3E0](../Code/Engine/Scripting/GameplayEvents.cpp) | 2F3A08 | 1EBFB |
 | `AnimGBGetIdle` | 2F8298 | 2F8998 | 1F46C |
@@ -172,10 +172,10 @@ Offsets are hexadecimal and relative to the indicated REL section. Regenerate wi
 | `DisableGuardianSystem` | [15D48](../Code/Game/SceneApp/PlayerScore.cpp) | 16194 | 1D9B |
 | `DisableMotion` | 263C10 | 267BC8 | 18286 |
 | `DisableMotion_Player` | 263C10 | 267C68 | 18433 |
-| `DisableMovementInput` | 30B62C | 30BD40 | 20156 |
+| `DisableMovementInput` | [30B62C](../Code/Engine/Components/MotionScripts.cpp) | 30BD40 | 20156 |
 | `Display` | 26DB8C | 26FE54 | 18CAE |
 | `DisplayLevelScore` | 1CD9C | 1D6BC | 2390 |
-| `DriveMotionWithPhysics` | 30AE90 | 30BB60 | 200E6 |
+| `DriveMotionWithPhysics` | [30AE90](../Code/Engine/Components/MotionScripts.cpp) | 30BB60 | 200E6 |
 | `Enable` | 263908 | 267AD8 | 1826A |
 | `EnableAbilities_Player` | [91444](../Code/Engine/Components/MickeyPlayerControllerComponent.cpp) | 920A4 | 7FC1 |
 | `EnableAbility_Player` | [9116C](../Code/Engine/Components/MickeyPlayerControllerComponent.cpp) | 92004 | 7F94 |
@@ -183,9 +183,9 @@ Offsets are hexadecimal and relative to the indicated REL section. Regenerate wi
 | `EnableGuardianSystem` | [15CDC](../Code/Game/SceneApp/PlayerScore.cpp) | 16144 | 1D86 |
 | `EnableMotion` | 263B10 | 267B78 | 18279 |
 | `EnableMotion_Player` | 263B10 | 267C18 | 1841F |
-| `EnableMovementInput` | 30B4D8 | 30BCF0 | 20142 |
+| `EnableMovementInput` | [30B4D8](../Code/Engine/Components/MotionScripts.cpp) | 30BCF0 | 20142 |
 | `EndFogChanges` | 3AFB88 | 3B0C30 | 2504F |
-| `EndHindrance` | 30B3A0 | 30BCA0 | 20135 |
+| `EndHindrance` | [30B3A0](../Code/Engine/Components/MotionScripts.cpp) | 30BCA0 | 20135 |
 | `EndTrackingCurrentLevelForScoring` | [1D0BC](../Code/Game/SceneApp/PlayerScore.cpp) | 1D75C | 24F1 |
 | `EndTrackingCurrentLevelForScoringSD` | [1D300](../Code/Game/SceneApp/PlayerScore.cpp) | 1D7FC | 2539 |
 | `EndTrackingLevelScore` | [1CC68](../Code/Game/SceneApp/PlayerScore.cpp) | 1D66C | 237A |
@@ -196,7 +196,7 @@ Offsets are hexadecimal and relative to the indicated REL section. Regenerate wi
 | `ExitCutscene` | 184DDC | 185A20 | 119B8 |
 | `FaceEntity` | 184F90 | 185980 | 1199F |
 | `FacePoint` | 2D53A4 | 2D94E4 | 1AD24 |
-| `FallFromAir` | 30AD4C | 30BB10 | 200DA |
+| `FallFromAir` | [30AD4C](../Code/Engine/Components/MotionScripts.cpp) | 30BB10 | 200DA |
 | `FindNearestAttraction` | 2FCED0 | 2FD2E0 | 1F6E2 |
 | `FindNearestRepelGoal` | 2FD09C | 2FD330 | 1F6F8 |
 | `FireSequence` | 283144 | 28377C | 19B1E |
@@ -312,8 +312,8 @@ Offsets are hexadecimal and relative to the indicated REL section. Regenerate wi
 | `JigsawStateChangedEvent_AmmoType` | [37606C](../Code/Engine/Scripting/JigsawEvents.cpp) | 376274 | 239C8 |
 | `JigsawStateChangedEvent_Position` | [375F64](../Code/Engine/Scripting/JigsawEvents.cpp) | 376224 | 239A7 |
 | `Kill` | 299180 | 299304 | 1A0FE |
-| `KillAIAndRescuePlayer` | 30AFC8 | 30BBB0 | 200FD |
-| `LandEvent_HighVelocity` | 30AC04 | 30BAC0 | 1FFAE |
+| `KillAIAndRescuePlayer` | [30AFC8](../Code/Engine/Components/MotionScripts.cpp) | 30BBB0 | 200FD |
+| `LandEvent_HighVelocity` | [30AC04](../Code/Engine/Components/MotionScripts.cpp) | 30BAC0 | 1FFAE |
 | `LaunchEntity` | 2629DC | 268528 | 18211 |
 | `LoadGameFromMemory` | [2FCC8](../Code/Game/SceneApp/SceneScripts.cpp) | 3A734 | 437F |
 | `LoadMainMenu` | 1F89F4 | 1F9830 | 14B96 |
@@ -359,7 +359,7 @@ Offsets are hexadecimal and relative to the indicated REL section. Regenerate wi
 | `PrintLuaStack` | [39B0C](../Code/Game/SceneApp/SceneScripts.cpp) | 3AAA4 | 4231 |
 | `ProjectileComponent_CalculateLobVelocity` | 392160 | 392608 | 2487E |
 | `ProjectileComponent_CalculateLobVelocityTimed` | 392354 | 392658 | 248DA |
-| `QueueBrainEvent` | 2D4B18 | 2D93A4 | 1ACF1 |
+| `QueueBrainEvent` | [2D4B18](../Code/Game/AI/BrainMovement.cpp) | 2D93A4 | 1ACF1 |
 | `QueueDropdownCounter` | EE398 | EE7A0 | CB2A |
 | `RaiseCrushedByAnvilEvent` | 3BD00 | 3C12C | 4453 |
 | `RaiseDeathEvent` | 77B94 | 7825C | 6B93 |
@@ -377,7 +377,7 @@ Offsets are hexadecimal and relative to the indicated REL section. Regenerate wi
 | `RequestRobotArmSmash` | 5DFA0 | 5EAF4 | 5A85 |
 | `ResetCombatCameraValues` | [10DC8](../Code/Game/SceneApp/CameraController.cpp) | 12610 | 1B1D |
 | `ResetDefaultCameraValues` | [10BA0](../Code/Game/SceneApp/CameraController.cpp) | 125C0 | 1B04 |
-| `ResetOverrideTurnRate` | 30B8D0 | 30BDE0 | 2017F |
+| `ResetOverrideTurnRate` | [30B8D0](../Code/Engine/Components/MotionScripts.cpp) | 30BDE0 | 2017F |
 | `ResetSaveGameSlot` | 260620 | 260774 | 18035 |
 | `ResetTicketCount` | 26B75C | 26EFA4 | 18ABD |
 | `ResetTravelCameraValues` | [10FF0](../Code/Game/SceneApp/CameraController.cpp) | 12660 | 1B35 |
@@ -392,7 +392,7 @@ Offsets are hexadecimal and relative to the indicated REL section. Regenerate wi
 | `SaveGameToMemory` | [2F8E0](../Code/Game/SceneApp/SceneScripts.cpp) | 3A6E4 | 436E |
 | `SaveQuestGlobal` | 209D38 | 20A028 | 150FA |
 | `Script_UnlockAllExtras` | [11333C](../Code/Game/SceneApp/Collectibles.cpp) | 113558 | EF3C |
-| `SendReachedPositionEvent` | 2D555C | 2D9534 | 1AD2E |
+| `SendReachedPositionEvent` | [2D555C](../Code/Game/AI/BrainMovement.cpp) | 2D9534 | 1AD2E |
 | `SetActiveWeapon` | 2FB224 | 2FB7A0 | 1F5A0 |
 | `SetActiveWeaponByName` | 2FB370 | 2FB7F0 | 1F5B0 |
 | `SetAppCulled` | 267870 | 268B18 | 18403 |
@@ -427,7 +427,7 @@ Offsets are hexadecimal and relative to the indicated REL section. Regenerate wi
 | `SetEmitterSpawnRate` | 36AF90 | 36B22C | 23344 |
 | `SetEndingGame` | 26C944 | 26FBD4 | 1888D |
 | `SetEntitiesToNotCollide` | 37B45C | 37B678 | 23CFA |
-| `SetExternalVelocity` | 30AAC8 | 30BA70 | 200C6 |
+| `SetExternalVelocity` | [30AAC8](../Code/Engine/Components/MotionScripts.cpp) | 30BA70 | 200C6 |
 | `SetFacing` | 26BE34 | 26F864 | 18C26 |
 | `SetFirstPersonCameraEnabled` | [110EC](../Code/Game/SceneApp/CameraController.cpp) | 126B0 | 1B4D |
 | `SetFogColor` | 3AF798 | 3B0AF0 | 25022 |
@@ -453,7 +453,7 @@ Offsets are hexadecimal and relative to the indicated REL section. Regenerate wi
 | `SetNIFLoaded` | [39C18](../Code/Game/SceneApp/SceneScripts.cpp) | 3AAF4 | 423F |
 | `SetNPCMood` | 2EA0E8 | 2F3BE8 | 1F27D |
 | `SetNPCState` | 2EA264 | 2F3C38 | 1F288 |
-| `SetOverrideTurnRate` | 30B780 | 30BD90 | 2016B |
+| `SetOverrideTurnRate` | [30B780](../Code/Engine/Components/MotionScripts.cpp) | 30BD90 | 2016B |
 | `SetPaintMax` | 345938 | 3461A0 | 21961 |
 | `SetParent` | 357304 | 357660 | 22458 |
 | `SetParentEntity` | 35714C | 357610 | 22448 |

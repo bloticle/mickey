@@ -77,8 +77,8 @@ Run `python -m tools.script_arguments` after rebuilding the engine index to refr
 | `AIHintGetEntityOfInterest` | 1 | `Script_AIHintGetEntityOfInterest` | `2E1A9C` |  |
 | `AIHintIsType` | 2 | `Script_AIHintIsType` | `2E17E8` |  |
 | `AIHintUsed` | 2 | `Script_AIHintUsed` | `2E1BFC` |  |
-| `AllowJumpBoost` | 2 | `Script_AllowJumpBoost` | `30B110` |  |
-| `AllowMoveBackwards` | 2 | `Script_AllowMoveBackwards` | `30B258` |  |
+| `AllowJumpBoost` | 2 | `Script_AllowJumpBoost` | `30B110` | [MotionScripts.cpp](../Code/Engine/Components/MotionScripts.cpp) |
+| `AllowMoveBackwards` | 2 | `Script_AllowMoveBackwards` | `30B258` | [MotionScripts.cpp](../Code/Engine/Components/MotionScripts.cpp) |
 | `AnimEvent` | 2 | `Script_AnimEvent` | `2E99C4` |  |
 | `AnimEvent_Type` | 1 |  | `2EA3E0` | [GameplayEvents.cpp](../Code/Engine/Scripting/GameplayEvents.cpp) |
 | `AnimGBGetIdle` | 1 | `Script_GetIdle` | `2F8298` |  |
@@ -172,10 +172,10 @@ Run `python -m tools.script_arguments` after rebuilding the engine index to refr
 | `DisableGuardianSystem` | - |  | `015D48` | [PlayerScore.cpp](../Code/Game/SceneApp/PlayerScore.cpp) |
 | `DisableMotion` | 1 |  | `263C10` |  |
 | `DisableMotion_Player` | 1 | `DisableMotion` | `263C10` |  |
-| `DisableMovementInput` | 1 | `Script_DisableMovementInput` | `30B62C` |  |
+| `DisableMovementInput` | 1 | `Script_DisableMovementInput` | `30B62C` | [MotionScripts.cpp](../Code/Engine/Components/MotionScripts.cpp) |
 | `Display` | - |  | `26DB8C` |  |
 | `DisplayLevelScore` | 2 |  | `01CD9C` |  |
-| `DriveMotionWithPhysics` | 1 | `Script_DriveMotionWithPhysics` | `30AE90` |  |
+| `DriveMotionWithPhysics` | 1 | `Script_DriveMotionWithPhysics` | `30AE90` | [MotionScripts.cpp](../Code/Engine/Components/MotionScripts.cpp) |
 | `Enable` | 1 |  | `263908` |  |
 | `EnableAbilities_Player` | 1 | `EnableAllAbilities` | `091444` | [MickeyPlayerControllerComponent.cpp](../Code/Engine/Components/MickeyPlayerControllerComponent.cpp) |
 | `EnableAbility_Player` | 3 | `MickeyPlayerController_EnableAbility` | `09116C` | [MickeyPlayerControllerComponent.cpp](../Code/Engine/Components/MickeyPlayerControllerComponent.cpp) |
@@ -183,9 +183,9 @@ Run `python -m tools.script_arguments` after rebuilding the engine index to refr
 | `EnableGuardianSystem` | - |  | `015CDC` | [PlayerScore.cpp](../Code/Game/SceneApp/PlayerScore.cpp) |
 | `EnableMotion` | 1 |  | `263B10` |  |
 | `EnableMotion_Player` | 1 | `EnableMotion` | `263B10` |  |
-| `EnableMovementInput` | 1 | `Script_EnableMovementInput` | `30B4D8` |  |
+| `EnableMovementInput` | 1 | `Script_EnableMovementInput` | `30B4D8` | [MotionScripts.cpp](../Code/Engine/Components/MotionScripts.cpp) |
 | `EndFogChanges` | 1 | `Script_EndFogChanges` | `3AFB88` |  |
-| `EndHindrance` | 1 | `Script_EndHindrance` | `30B3A0` |  |
+| `EndHindrance` | 1 | `Script_EndHindrance` | `30B3A0` | [MotionScripts.cpp](../Code/Engine/Components/MotionScripts.cpp) |
 | `EndTrackingCurrentLevelForScoring` | 1 | `MickeyScoreManager_EndTrackingCurrentLevelForScoring` | `01D0BC` | [PlayerScore.cpp](../Code/Game/SceneApp/PlayerScore.cpp) |
 | `EndTrackingCurrentLevelForScoringSD` | 2 | `MickeyScoreManager_EndTrackingCurrentLevelForScoringSD` | `01D300` | [PlayerScore.cpp](../Code/Game/SceneApp/PlayerScore.cpp) |
 | `EndTrackingLevelScore` | 1 |  | `01CC68` | [PlayerScore.cpp](../Code/Game/SceneApp/PlayerScore.cpp) |
@@ -196,7 +196,7 @@ Run `python -m tools.script_arguments` after rebuilding the engine index to refr
 | `ExitCutscene` | 1 | `AI_ExitCutscene` | `184DDC` |  |
 | `FaceEntity` | 2 | `AI_FaceEntity` | `184F90` |  |
 | `FacePoint` | 2 | `Script_FacePoint` | `2D53A4` |  |
-| `FallFromAir` | 1 | `Script_FallFromAir` | `30AD4C` |  |
+| `FallFromAir` | 1 | `Script_FallFromAir` | `30AD4C` | [MotionScripts.cpp](../Code/Engine/Components/MotionScripts.cpp) |
 | `FindNearestAttraction` | 1 | `AttractRepelComponent_FindNearestAttraction` | `2FCED0` |  |
 | `FindNearestRepelGoal` | 1 | `AttractRepelComponent_FindNearestRepelGoal` | `2FD09C` |  |
 | `FireSequence` | 2 | `Script_StartSequence` | `283144` |  |
@@ -312,8 +312,8 @@ Run `python -m tools.script_arguments` after rebuilding the engine index to refr
 | `JigsawStateChangedEvent_AmmoType` | 1 |  | `37606C` | [JigsawEvents.cpp](../Code/Engine/Scripting/JigsawEvents.cpp) |
 | `JigsawStateChangedEvent_Position` | 1 |  | `375F64` | [JigsawEvents.cpp](../Code/Engine/Scripting/JigsawEvents.cpp) |
 | `Kill` | 1 | `Script_Kill` | `299180` |  |
-| `KillAIAndRescuePlayer` | 1 | `Script_KillAIAndRescuePlayer` | `30AFC8` |  |
-| `LandEvent_HighVelocity` | 1 |  | `30AC04` |  |
+| `KillAIAndRescuePlayer` | 1 | `Script_KillAIAndRescuePlayer` | `30AFC8` | [MotionScripts.cpp](../Code/Engine/Components/MotionScripts.cpp) |
+| `LandEvent_HighVelocity` | 1 |  | `30AC04` | [MotionScripts.cpp](../Code/Engine/Components/MotionScripts.cpp) |
 | `LaunchEntity` | 4+ |  | `2629DC` |  |
 | `LoadGameFromMemory` | - |  | `02FCC8` | [SceneScripts.cpp](../Code/Game/SceneApp/SceneScripts.cpp) |
 | `LoadMainMenu` | 2 | `GameState::LoadMainMenu` | `1F89F4` |  |
@@ -359,7 +359,7 @@ Run `python -m tools.script_arguments` after rebuilding the engine index to refr
 | `PrintLuaStack` | 1 |  | `039B0C` | [SceneScripts.cpp](../Code/Game/SceneApp/SceneScripts.cpp) |
 | `ProjectileComponent_CalculateLobVelocity` | 3 |  | `392160` |  |
 | `ProjectileComponent_CalculateLobVelocityTimed` | 3+ |  | `392354` |  |
-| `QueueBrainEvent` | 2+ | `Script_QueueBrainEvent` | `2D4B18` |  |
+| `QueueBrainEvent` | 2+ | `Script_QueueBrainEvent` | `2D4B18` | [BrainMovement.cpp](../Code/Game/AI/BrainMovement.cpp) |
 | `QueueDropdownCounter` | 2 | `DropDownCounter_QueueDropdownCounter` | `0EE398` |  |
 | `RaiseCrushedByAnvilEvent` | 2 |  | `03BD00` |  |
 | `RaiseDeathEvent` | 2 | `RaiseDeathEventScript` | `077B94` |  |
@@ -377,7 +377,7 @@ Run `python -m tools.script_arguments` after rebuilding the engine index to refr
 | `RequestRobotArmSmash` | 4 |  | `05DFA0` |  |
 | `ResetCombatCameraValues` | 0 | `MickeyCameraController_ResetCombatCamera` | `010DC8` | [CameraController.cpp](../Code/Game/SceneApp/CameraController.cpp) |
 | `ResetDefaultCameraValues` | 0 | `MickeyCameraController_ResetDefaultCamera` | `010BA0` | [CameraController.cpp](../Code/Game/SceneApp/CameraController.cpp) |
-| `ResetOverrideTurnRate` | 1 | `Script_ResetOverrideTurnRate` | `30B8D0` |  |
+| `ResetOverrideTurnRate` | 1 | `Script_ResetOverrideTurnRate` | `30B8D0` | [MotionScripts.cpp](../Code/Engine/Components/MotionScripts.cpp) |
 | `ResetSaveGameSlot` | 0 | `Script_ResetSaveGameSlot` | `260620` |  |
 | `ResetTicketCount` | 0 | `Call_ResetTicketCount` | `26B75C` |  |
 | `ResetTravelCameraValues` | 0 | `MickeyCameraController_ResetTravelCamera` | `010FF0` | [CameraController.cpp](../Code/Game/SceneApp/CameraController.cpp) |
@@ -392,7 +392,7 @@ Run `python -m tools.script_arguments` after rebuilding the engine index to refr
 | `SaveGameToMemory` | 1+ | `SceneApp::IScriptSaveCheckpoint` | `02F8E0` | [SceneScripts.cpp](../Code/Game/SceneApp/SceneScripts.cpp) |
 | `SaveQuestGlobal` | 1 | `ScriptSaveQuestGlobal` | `209D38` |  |
 | `Script_UnlockAllExtras` | 1 |  | `11333C` | [Collectibles.cpp](../Code/Game/SceneApp/Collectibles.cpp) |
-| `SendReachedPositionEvent` | 1 | `Script_SendReachedPositionEvent` | `2D555C` |  |
+| `SendReachedPositionEvent` | 1 | `Script_SendReachedPositionEvent` | `2D555C` | [BrainMovement.cpp](../Code/Game/AI/BrainMovement.cpp) |
 | `SetActiveWeapon` | 2 | `Script_SetActiveWeapon` | `2FB224` |  |
 | `SetActiveWeaponByName` | 2 | `Script_SetActiveWeaponByName` | `2FB370` |  |
 | `SetAppCulled` | 1 |  | `267870` |  |
@@ -427,7 +427,7 @@ Run `python -m tools.script_arguments` after rebuilding the engine index to refr
 | `SetEmitterSpawnRate` | 3 | `Script_SetEmitterSpawnRate` | `36AF90` |  |
 | `SetEndingGame` | 1 |  | `26C944` |  |
 | `SetEntitiesToNotCollide` | 2 | `CharacterRigidBody_SetEntitiesToNotCollide` | `37B45C` |  |
-| `SetExternalVelocity` | 3 | `Script_SetExternalVelocity` | `30AAC8` |  |
+| `SetExternalVelocity` | 3 | `Script_SetExternalVelocity` | `30AAC8` | [MotionScripts.cpp](../Code/Engine/Components/MotionScripts.cpp) |
 | `SetFacing` | 2 | `Call_SetFacing` | `26BE34` |  |
 | `SetFirstPersonCameraEnabled` | 1 | `MickeyCameraController_SetFirstPersonEnabled` | `0110EC` | [CameraController.cpp](../Code/Game/SceneApp/CameraController.cpp) |
 | `SetFogColor` | 1 | `Script_SetFogColor` | `3AF798` |  |
@@ -453,7 +453,7 @@ Run `python -m tools.script_arguments` after rebuilding the engine index to refr
 | `SetNIFLoaded` | 2 |  | `039C18` | [SceneScripts.cpp](../Code/Game/SceneApp/SceneScripts.cpp) |
 | `SetNPCMood` | 2 | `Script_SetNPCMood` | `2EA0E8` |  |
 | `SetNPCState` | 2 | `Script_SetNPCState` | `2EA264` |  |
-| `SetOverrideTurnRate` | 2 | `Script_SetOverrideTurnRate` | `30B780` |  |
+| `SetOverrideTurnRate` | 2 | `Script_SetOverrideTurnRate` | `30B780` | [MotionScripts.cpp](../Code/Engine/Components/MotionScripts.cpp) |
 | `SetPaintMax` | 3 | `Script_SetPaintMax` | `345938` |  |
 | `SetParent` | 2 | `Call_SetParent` | `357304` |  |
 | `SetParentEntity` | 2 | `Call_SetParentEntity` | `35714C` |  |

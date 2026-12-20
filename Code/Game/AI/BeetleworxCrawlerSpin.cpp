@@ -116,8 +116,8 @@ void BaseEnter(Spin*, Context*);
 void BaseExit(Spin*, Context*);
 void PlayAction(Spin*, const SpinAction*, Context*);
 Motion* GetMotion(EntityView*);
-void SetMotionScale(Motion*, float);
-void FinishMotion(Motion*);
+void SetOverrideTurnRate(Motion*, float);
+void ResetOverrideTurnRate(Motion*);
 void SetEffect(Spin*, int);
 void SetDeferred(Spin*, int);
 
@@ -128,13 +128,13 @@ void EnterSpin(Spin* self, Context* context) {
     self->started = true;
     if (Motion* motion = GetMotion(context->actor->owner)) {
         float scale = self->settings->motionScale;
-        SetMotionScale(motion, scaleFactor * scale);
+        SetOverrideTurnRate(motion, scaleFactor * scale);
     }
 }
 
 void ExitSpin(Spin* self, Context* context) {
     if (Motion* motion = GetMotion(context->actor->owner))
-        FinishMotion(motion);
+        ResetOverrideTurnRate(motion);
     SetEffect(self, 0);
     BaseExit(self, context);
     PlayAction(self, &exitAction, context);

@@ -2,14 +2,14 @@
 
 Counts cover linked source ranges in the mixed build. Eight bytes of DOL zero-initialized arena state are excluded from file totals. The REL exception index remains unrecovered. Offsets and addresses are hexadecimal. BSS occupies no file bytes.
 
-**1,251,728 of 14,124,120 file bytes** are attributed to linked source (8.8623%). Both binaries still depend on retail objects.
+**1,257,628 of 14,124,120 file bytes** are attributed to linked source (8.9041%). Both binaries still depend on retail objects.
 
 | Target | Recovered | Remaining |
 |---|---:|---:|
 | sys/main.dol | 3,848 | 7,314,648 |
-| files/MickeyF213923.213924.rel | 1,247,880 | 5,557,744 |
+| files/MickeyF213923.213924.rel | 1,253,780 | 5,551,844 |
 
-Named source files account for 618,312 REL code bytes. Another 290,384 bytes come from shared implementations whose class identities are unresolved.
+Named source files account for 624,252 REL code bytes. Another 290,384 bytes come from shared implementations whose class identities are unresolved.
 
 ## Unidentified REL classes
 
@@ -48,6 +48,7 @@ Named source files account for 618,312 REL code bytes. Another 290,384 bytes com
 | [PropertyConstruction.cpp](Code/Engine/Components/PropertyConstruction.cpp) | 5,476 |
 | [ComponentFactories.cpp](Code/Engine/Components/ComponentFactories.cpp) | 5,396 |
 | [PlayerScore.cpp](Code/Game/SceneApp/PlayerScore.cpp) | 4,916 |
+| [MotionScripts.cpp](Code/Engine/Components/MotionScripts.cpp) | 4,216 |
 | [MickeyPlayerMotionControllerComponent.cpp](Code/Engine/Components/MickeyPlayerMotionControllerComponent.cpp) | 4,012 |
 | [Brush.cpp](Code/Game/SceneApp/Brush.cpp) | 3,984 |
 | [InterfaceForwarding.cpp](Code/Engine/Components/InterfaceForwarding.cpp) | 3,848 |
@@ -68,6 +69,7 @@ Named source files account for 618,312 REL code bytes. Another 290,384 bytes com
 | [PaintThinnerCounterComponent.cpp](Code/Engine/Components/PaintThinnerCounterComponent.cpp) | 1,764 |
 | [GuardianManagerComponent.cpp](Code/Engine/Components/GuardianManagerComponent.cpp) | 1,732 |
 | [Collectibles.cpp](Code/Game/SceneApp/Collectibles.cpp) | 1,732 |
+| [BrainMovement.cpp](Code/Game/AI/BrainMovement.cpp) | 1,724 |
 | [PropertyStorage.cpp](Code/Engine/Components/PropertyStorage.cpp) | 1,692 |
 | [lapi.cpp](Code/Engine/Scripting/Lua/lapi.cpp) | 1,488 |
 | [Name.cpp](Code/Engine/Name.cpp) | 1,440 |
@@ -118,7 +120,7 @@ Named source files account for 618,312 REL code bytes. Another 290,384 bytes com
 | Region | File offset | Address | Bytes | Recovered |
 |---|---:|---:|---:|---:|
 | header + table | 00000000 |  | 324 | 0 |
-| section 1 (code) | 00000144 |  | 4899484 | 910324 |
+| section 1 (code) | 00000144 |  | 4899484 | 916224 |
 | section 2 | 004AC3E0 |  | 170712 | 150000 |
 | section 3 | 004D5EB8 |  | 276 | 4 |
 | section 4 | 004D5FCC |  | 12 | 8 |

@@ -394,7 +394,7 @@
   },
   "MickeyMotionReset": {
     "NotifyTarget": "fn_1_2F32BC",
-    "SetMotionFlag": "fn_1_30A62C",
+    "AllowMoveBackwards": "fn_1_30A62C",
     "FinishReset": "fn_1_307FA8",
     "ResetMotion": "fn_1_987FC",
     "motionGlobals": "lbl_1_bss_27B64"
@@ -482,8 +482,8 @@
     "BaseExit": "fn_1_19F274",
     "PlayAction": "fn_1_4B278",
     "GetMotion": "fn_1_B858",
-    "SetMotionScale": "fn_1_30C7DC",
-    "FinishMotion": "fn_1_30C724",
+    "SetOverrideTurnRate": "fn_1_30C7DC",
+    "ResetOverrideTurnRate": "fn_1_30C724",
     "SetEffect": "fn_1_4B7F8",
     "SetDeferred": "fn_1_4B83C",
     "EnterSpin": "fn_1_4A8D8",
@@ -5165,5 +5165,154 @@
     "Script_JigsawStateChangedEvent_AmmoType": "fn_1_37606C",
     "expectedArgs": "lbl_1_data_240B8",
     "$engine": "Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PushInt PopPointer"
+  },
+  "Script_QueueBrainEvent": {
+    "Script_QueueBrainEvent": "fn_1_2D4B18",
+    "$argument": "Script_QueueBrainEventMinimumArgs",
+    "$engine": "Resolve Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopHandle PopInt world",
+    "AppendUnsigned": "fn_1_147508",
+    "Dispatch": "fn_1_1F42F4",
+    "PopVector": "fn_1_278A00",
+    "zero": "lbl_1_rodata_1A648",
+    "brainEventType": "lbl_1_data_8FC8",
+    "directory": "lbl_1_bss_1CFC8"
+  },
+  "Script_SendReachedPositionEvent": {
+    "Script_SendReachedPositionEvent": "fn_1_2D555C",
+    "$argument": "Script_SendReachedPositionEventArgs",
+    "$engine": "Resolve Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopHandle world",
+    "SendEvent": "fn_1_1F3FCC",
+    "reachedEventType": "lbl_1_data_9510",
+    "directory": "lbl_1_bss_1CFC8"
+  },
+  "MovementLookup": {
+    "FindMovement": "fn_1_18AFA0",
+    "GetMovement": "fn_1_18AFE8",
+    "HasMovement": "fn_1_18AFEC",
+    "FindController": "fn_1_41654"
+  },
+  "MovementLimit": {
+    "SetMovementLimit": "fn_1_18E6B8",
+    "FindLimit": "fn_1_45F850",
+    "ApplyLimit": "fn_1_196778",
+    "limitKey": "lbl_1_bss_360E4",
+    "FindSetting": "fn_1_455C70",
+    "firstKey": "lbl_1_bss_35F54",
+    "secondKey": "lbl_1_bss_35F7C",
+    "zero": "lbl_1_rodata_10B90",
+    "SetFirstSetting": "fn_1_18E614",
+    "SetSecondSetting": "fn_1_18E65C",
+    "ResetSecondSetting": "fn_1_18E6A4",
+    "GetMovementLimit": "fn_1_18E6B0",
+    "SetCurrentLimit": "fn_1_18E740",
+    "RestoreLimit": "fn_1_18E7C8",
+    "NotifyListener": "fn_1_18E7D8",
+    "CanChangeMovement": "fn_1_18E7F8"
+  },
+  "MovementDriver": {
+    "ApplyLimit": "fn_1_196778",
+    "FindLimit": "fn_1_45F850",
+    "zero": "lbl_1_rodata_10B90",
+    "limitKey": "lbl_1_bss_360E4"
+  },
+  "MotionFlags": {
+    "AllowJumpBoost": "fn_1_30A624",
+    "AllowMoveBackwards": "fn_1_30A62C",
+    "CanMoveBackwards": "fn_1_30A634"
+  },
+  "MotionTurnRates": {
+    "ResetOverrideTurnRate": "fn_1_30C724",
+    "SetFirstRate": "fn_1_30C7CC",
+    "SetSecondRate": "fn_1_30C7D4",
+    "SetOverrideTurnRate": "fn_1_30C7DC",
+    "motionGlobals": "lbl_1_bss_27B64",
+    "fullTurn": "lbl_1_rodata_1A764"
+  },
+  "MotionDrive": {
+    "DriveMotionWithPhysics": "fn_1_30AAB4",
+    "SetMotionState": "fn_1_3061DC"
+  },
+  "Script_SetExternalVelocity": {
+    "Script_SetExternalVelocity": "fn_1_30AAC8",
+    "expectedArgs": "lbl_1_data_18A6C",
+    "PopVector": "fn_1_278A00",
+    "SetExternalVelocity": "fn_1_30C4AC",
+    "GetMotion": "fn_1_B858",
+    "$engine": "Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopFloat PopEntityPointer"
+  },
+  "Script_LandEvent_HighVelocity": {
+    "Script_LandEvent_HighVelocity": "fn_1_30AC04",
+    "$argument": "LandEvent_HighVelocityArgs",
+    "GetSetting": "fn_1_149F94",
+    "settings": "lbl_1_bss_FFA8",
+    "minimum": "lbl_1_rodata_1A654",
+    "maximum": "lbl_1_rodata_1A658",
+    "$engine": "Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PushBool PopPointer"
+  },
+  "Script_FallFromAir": {
+    "Script_FallFromAir": "fn_1_30AD4C",
+    "$argument": "Script_FallFromAirArgs",
+    "GetMotion": "fn_1_B858",
+    "$engine": "Resolve Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopHandle world"
+  },
+  "Script_DriveMotionWithPhysics": {
+    "Script_DriveMotionWithPhysics": "fn_1_30AE90",
+    "$argument": "Script_DriveMotionWithPhysicsArgs",
+    "DriveMotionWithPhysics": "fn_1_30AAB4",
+    "GetMotion": "fn_1_B858",
+    "$engine": "Resolve Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopHandle world"
+  },
+  "Script_KillAIAndRescuePlayer": {
+    "Script_KillAIAndRescuePlayer": "fn_1_30AFC8",
+    "$argument": "Script_KillAIAndRescuePlayerArgs",
+    "GetMotion": "fn_1_B858",
+    "$engine": "Resolve Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopHandle world"
+  },
+  "Script_AllowJumpBoost": {
+    "Script_AllowJumpBoost": "fn_1_30B110",
+    "$argument": "Script_AllowJumpBoostArgs",
+    "AllowJumpBoost": "fn_1_30A624",
+    "GetMotion": "fn_1_B858",
+    "$engine": "Resolve Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopHandle PopBool world"
+  },
+  "Script_AllowMoveBackwards": {
+    "Script_AllowMoveBackwards": "fn_1_30B258",
+    "$argument": "Script_AllowMoveBackwardsArgs",
+    "AllowMoveBackwards": "fn_1_30A62C",
+    "GetMotion": "fn_1_B858",
+    "$engine": "Resolve Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopHandle PopBool world"
+  },
+  "Script_EndHindrance": {
+    "Script_EndHindrance": "fn_1_30B3A0",
+    "$argument": "Script_EndHindranceArgs",
+    "EndHindrance": "fn_1_30C0D4",
+    "GetMotion": "fn_1_B858",
+    "$engine": "Resolve Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopHandle world"
+  },
+  "Script_EnableMovementInput": {
+    "Script_EnableMovementInput": "fn_1_30B4D8",
+    "$argument": "Script_EnableMovementInputArgs",
+    "GetMotion": "fn_1_B858",
+    "$engine": "Resolve Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopHandle world"
+  },
+  "Script_DisableMovementInput": {
+    "Script_DisableMovementInput": "fn_1_30B62C",
+    "$argument": "Script_DisableMovementInputArgs",
+    "GetMotion": "fn_1_B858",
+    "$engine": "Resolve Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopHandle world"
+  },
+  "Script_SetOverrideTurnRate": {
+    "Script_SetOverrideTurnRate": "fn_1_30B780",
+    "$argument": "Script_SetOverrideTurnRateArgs",
+    "SetOverrideTurnRate": "fn_1_30C7DC",
+    "GetMotion": "fn_1_B858",
+    "$engine": "Resolve Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopHandle PopFloat world"
+  },
+  "Script_ResetOverrideTurnRate": {
+    "Script_ResetOverrideTurnRate": "fn_1_30B8D0",
+    "$argument": "Script_ResetOverrideTurnRateArgs",
+    "ResetOverrideTurnRate": "fn_1_30C724",
+    "GetMotion": "fn_1_B858",
+    "$engine": "Resolve Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopHandle world"
   }
 }

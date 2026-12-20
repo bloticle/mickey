@@ -232,13 +232,13 @@ void OnDoubleJumpStop(MotionProperties* self) {
 extern "C" {
 extern MotionGlobals motionGlobals;
 void NotifyTarget(void*, int);
-void SetMotionFlag(Actor*, int);
+void AllowMoveBackwards(Actor*, bool);
 void FinishReset(Actor*, int);
 void ResetMotion(Actor* self, int notify) {
     if (self->eventTarget && notify) NotifyTarget(self->eventTarget, 17);
     self->pending = 0;
     self->state = 0;
-    SetMotionFlag(self, 0);
+    AllowMoveBackwards(self, false);
     self->flags |= 1;
     self->play(motionGlobals.motion + 4, self->speed, 0);
     FinishReset(self, notify);

@@ -213,11 +213,12 @@ def module(split):
             if key in owners:
                 source=owners[key]
                 aliases+=['-DRANGE_'+key,'-i',str(Path(source).parent)]
-            if key in ('EntityTransform','EntityRotation'):
+            if key in ('EntityTransform','EntityRotation','MovementLookup'):
                 aliases+=['-inline','on']
             if source.endswith('/PropertyAccess.cpp') or key in ('Scripts_AnimEvent_Type','TestListener','PlayerAbilityLookup','PlayerEnableGroups','PropertyValue','PropertyReferences','PropertyInfo','PropertyCounts','ApplyDefaults'):
                 aliases+=['-use_lmw_stmw','on']
-            if key=='StartTimer' or Path(source).stem in ('BrainScripts', 'GameplayEvents'):
+            if (key=='StartTimer' or Path(source).stem in ('BrainScripts', 'GameplayEvents')
+                    or (key.startswith('Script_') and Path(source).stem in ('BrainMovement', 'MotionScripts'))):
                 aliases+=['-opt','noprop']
             if key=='EntityCollision':
                 aliases+=['-i','Code/Engine/Entities']

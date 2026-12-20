@@ -920,5 +920,29 @@
   "Code/Engine/Scripting/JigsawEvents.cpp": [
     "Script_JigsawStateChangedEvent_Position",
     "Script_JigsawStateChangedEvent_AmmoType"
+  ],
+  "Code/Game/AI/BrainMovement.cpp": [
+    "Script_QueueBrainEvent",
+    "Script_SendReachedPositionEvent",
+    "MovementLookup",
+    "MovementLimit",
+    "MovementDriver"
+  ],
+  "Code/Engine/Components/MotionScripts.cpp": [
+    "MotionFlags",
+    "MotionTurnRates",
+    "MotionDrive",
+    "Script_SetExternalVelocity",
+    "Script_LandEvent_HighVelocity",
+    "Script_FallFromAir",
+    "Script_DriveMotionWithPhysics",
+    "Script_KillAIAndRescuePlayer",
+    "Script_AllowJumpBoost",
+    "Script_AllowMoveBackwards",
+    "Script_EndHindrance",
+    "Script_EnableMovementInput",
+    "Script_DisableMovementInput",
+    "Script_SetOverrideTurnRate",
+    "Script_ResetOverrideTurnRate"
   ]
 }
