@@ -1,13 +1,13 @@
+#include "NiSystem/NiMemObject.h"
 // Retail registrations pair each name with its creation callback.
 // The caller receives the secondary interface at a class-specific offset into the object.
 // The allocation tag type and constructor signatures are provisional.
-extern "C" void* Allocate(unsigned size, const unsigned* allocationTag);
 
 #define COMPONENT_FACTORY(Type, Size, Offset)                                       \
     extern "C" void* Construct##Type(void* storage);                         \
     extern "C" void* Create##Type() {                                        \
         unsigned allocationTag = 0;                                         \
-        void* object = Allocate(Size, &allocationTag);                        \
+        void* object = NiNewObject(Size, &allocationTag);                        \
         if (object) object = Construct##Type(object);                         \
         if (object) object = static_cast<char*>(object) + Offset;                  \
         return object;                                                       \

@@ -1,4 +1,5 @@
 #include "Name.h"
+#include "NiSystem/NiMemObject.h"
 #include "ReferenceCount.h"
 
 // Managed strings store the reference count and bucket metadata before the text.
@@ -72,7 +73,6 @@ unsigned DropReference(NameHeader*);
 unsigned NameBucket(Name*);
 NameHeader* GetHeader(const Name*);
 bool IsStaticText(const char*);
-void FreeName(void*, unsigned);
 
 inline void ReleaseStorage(Name* name) {
     if (name->text == emptyName || IsStaticText(name->text))
@@ -89,7 +89,7 @@ Name* DestroyName(Name* name, int mode) {
     if (name) {
         ReleaseStorage(name);
         if (mode > 0)
-            FreeName(name, sizeof(Name));
+            NiDeleteObject(name, sizeof(Name));
     }
     return name;
 }

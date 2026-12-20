@@ -121,24 +121,20 @@
     "SetActive": "fn_1_36A440"
   },
   "Factory_MoodComponent": {
-    "Allocate": "fn_804FFB1C",
     "CreateMoodComponent": "fn_1_C8580",
     "ConstructMoodComponent": "fn_1_9CA8C"
   },
   "Factory_TrackingComponent": {
-    "Allocate": "fn_804FFB1C",
     "CreateTrackingComponent": "fn_1_C8AE8",
     "ConstructTrackingComponent": "fn_1_A157C",
     "CreateCursor3DComponent": "fn_1_C8B30",
     "ConstructCursor3DComponent": "fn_1_70A98"
   },
   "Factory_JPSGeneralEntity": {
-    "Allocate": "fn_804FFB1C",
     "CreateJPSGeneralEntity": "fn_1_200F4C",
     "ConstructJPSGeneralEntity": "fn_1_1EC390"
   },
   "Factory_BeamComponent": {
-    "Allocate": "fn_804FFB1C",
     "CreateBeamComponent": "fn_1_2018C4",
     "ConstructBeamComponent": "fn_1_30ED48",
     "CreatePatrolNodeComponent": "fn_1_20190C",
@@ -147,24 +143,20 @@
     "ConstructStatusComponent": "fn_1_3C4E58"
   },
   "Factory_ShadowComponent": {
-    "Allocate": "fn_804FFB1C",
     "CreateShadowComponent": "fn_1_201A7C",
     "ConstructShadowComponent": "fn_1_3B46B8",
     "CreateJPSLightReceiverComponent": "fn_1_201AC4",
     "ConstructJPSLightReceiverComponent": "fn_1_34C1AC"
   },
   "Factory_ConversationComponent": {
-    "Allocate": "fn_804FFB1C",
     "CreateConversationComponent": "fn_1_201B9C",
     "ConstructConversationComponent": "fn_1_3130BC"
   },
   "Factory_RadialEffectComponent": {
-    "Allocate": "fn_804FFB1C",
     "CreateRadialEffectComponent": "fn_1_201CB4",
     "ConstructRadialEffectComponent": "fn_1_3ADEAC"
   },
   "Factory_R3MTEffectsComponent": {
-    "Allocate": "fn_804FFB1C",
     "CreateR3MTEffectsComponent": "fn_1_202184",
     "ConstructR3MTEffectsComponent": "fn_1_3AA990",
     "CreateDecalComponent": "fn_1_2021CC",
@@ -173,22 +165,18 @@
     "ConstructJPSCameraComponent": "fn_1_3470B4"
   },
   "Factory_SkyboxComponent": {
-    "Allocate": "fn_804FFB1C",
     "CreateSkyboxComponent": "fn_1_2035D8",
     "ConstructSkyboxComponent": "fn_1_3B9F88"
   },
   "Factory_ProjectileComponent": {
-    "Allocate": "fn_804FFB1C",
     "CreateProjectileComponent": "fn_1_204A08",
     "ConstructProjectileComponent": "fn_1_38C1FC"
   },
   "Factory_SplineTrackerComponent": {
-    "Allocate": "fn_804FFB1C",
     "CreateSplineTrackerComponent": "fn_1_205498",
     "ConstructSplineTrackerComponent": "fn_1_3C19E8"
   },
   "Factory_PathVolumeComponent": {
-    "Allocate": "fn_804FFB1C",
     "CreatePathVolumeComponent": "fn_1_205A2C",
     "ConstructPathVolumeComponent": "fn_1_36B244",
     "CreateSeedPointComponent": "fn_1_205A74",
@@ -229,12 +217,10 @@
     "ConstructTemplateSpawnerComponent": "fn_1_3C9DDC"
   },
   "Factory_AIPathDatabaseComponent": {
-    "Allocate": "fn_804FFB1C",
     "CreateAIPathDatabaseComponent": "fn_1_206108",
     "ConstructAIPathDatabaseComponent": "fn_1_2E23BC"
   },
   "Factory_PhysicsJigsawComponent": {
-    "Allocate": "fn_804FFB1C",
     "CreatePhysicsJigsawComponent": "fn_1_2080DC",
     "ConstructPhysicsJigsawComponent": "fn_1_371A7C"
   },
@@ -1071,13 +1057,16 @@
     "$engine": "emptyName RetainName arenas arenaMode"
   },
   "NameDestroy": {
-    "$engine": "emptyName names RemoveName NameBucket GetHeader IsStaticText DestroyName DropReference FreeName"
+    "$engine": "emptyName names RemoveName NameBucket GetHeader IsStaticText DestroyName DropReference"
   },
   "NameAssignment": {
     "$engine": "emptyName names RemoveName NameBucket GetHeader IsStaticText AssignName Intern DropReference"
   },
   "NameStorage": {
     "$engine": "arenas arenaMode GetHeader IsStaticText"
+  },
+  "PropertyDescriptor": {
+    "$engine": "ReleaseName"
   },
   "ComponentLookup": {
     "$engine": "GetLookup FindTypeIndex"

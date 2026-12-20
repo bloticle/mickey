@@ -1,3 +1,4 @@
+#include "NiSystem/NiMemObject.h"
 // Factories with a floating-point member immediately after the dispatch pointer.
 // Most have a companion accessor that writes the same default to caller storage.
 struct FloatInstance {
@@ -6,14 +7,13 @@ struct FloatInstance {
 };
 
 extern "C" {
-FloatInstance* Allocate(unsigned size, const unsigned* tag);
 void Initialize(FloatInstance*);
 extern const char dispatchTable[];
 extern const float initialValue;
 
 FloatInstance* Create() {
     unsigned tag = 0;
-    FloatInstance* instance = Allocate(sizeof(FloatInstance), &tag);
+    FloatInstance* instance = static_cast<FloatInstance*>(NiNewObject(sizeof(FloatInstance), &tag));
     if (instance) {
         Initialize(instance);
         instance->dispatch = dispatchTable;

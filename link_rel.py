@@ -49,7 +49,7 @@ def module(split):
                 aliases=['-i','src/unidentified/destructors']
             if u['name'].startswith('unidentified/Registered_'):
                 source='src/unidentified/RegisteredFactories.cpp'
-                aliases=['-DAllocate=fn_804FFB1C','-D'+Path(u['name']).stem,'-sdata','0','-sdata2','0']
+                aliases=['-D'+Path(u['name']).stem,'-sdata','0','-sdata2','0']
             key=Path(u['name']).stem
             if key.startswith('Members_'):
                 source='src/unidentified/destructors/MemberCleanup.cpp'
@@ -116,7 +116,7 @@ def module(split):
                 source=source_for(source)
                 ctor,table,value,accessor=float_factories[key]
                 start=int(key.removeprefix('FloatFactory_'),16)
-                aliases=['-sdata','0','-sdata2','0','-DAllocate=fn_804FFB1C',
+                aliases=['-sdata','0','-sdata2','0',
                          f'-DCreate=fn_1_{start:X}','-DInitialize='+ctor,
                          '-DdispatchTable='+table,'-DinitialValue='+value]
                 if accessor:
@@ -145,7 +145,7 @@ def module(split):
             elif source.endswith('/MickeyPlayerMotionControllerComponent.cpp'):
                 aliases=['-DFindHealth=fn_1_1329C','-DLoseHealth=fn_1_324588']
             elif source.endswith('/CameraOverrideComponent.cpp'):
-                aliases=['-DCreateCameraOverride=fn_1_C85C8','-DAllocate=fn_804FFB1C','-DConstructCameraOverride=fn_1_6AA98']
+                aliases=['-DCreateCameraOverride=fn_1_C85C8','-DConstructCameraOverride=fn_1_6AA98']
             elif source.endswith('/BrushStreams.cpp'):
                 aliases=['-sdata','0','-sdata2','0','-inline','off','-DstreamHandleManager=lbl_1_bss_111C0',
                          *imports('RetainName','ReleaseName'),'-DSetupStreamList=fn_1_AA8CC',

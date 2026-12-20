@@ -17,7 +17,7 @@ inline void DestroyContents(void* object, void (*destroyMember)(void*, int)) {
     extern "C" void* name(void* object, int mode) { \
         if (object) { \
             DestroyContents(object, destroyMember); \
-            if (mode > 0) fn_804FFC94(object, bytes); \
+            if (mode > 0) NiDeleteObject(object, bytes); \
         } \
         return object; \
     }

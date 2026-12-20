@@ -1,3 +1,4 @@
+#include "NiSystem/NiMemObject.h"
 #include "Components/ComponentLookup.h"
 #include "Entities/EntityLookup.h"
 #include "Name.h"
@@ -321,7 +322,6 @@ struct TransitionSettings {
 };
 struct Transition;
 extern const float transitionValue, transitionWeight;
-void* Allocate(unsigned, unsigned*);
 Transition* InitTransition(void*, const TransitionSettings&);
 void SubmitTransition(Spin*, Context*, Transition*, int);
 int IsSpinPhase(Spin*, const int&);
@@ -336,7 +336,7 @@ inline void QueueTransition(Spin* self, Context* context, int action, int event)
     settings.action = action;
     settings.enabled = true;
     unsigned tag = 0;
-    Transition* transition = static_cast<Transition*>(Allocate(0x48, &tag));
+    Transition* transition = static_cast<Transition*>(NiNewObject(0x48, &tag));
     if (transition)
         transition = InitTransition(transition, settings);
     SubmitTransition(self, context, transition, 1);

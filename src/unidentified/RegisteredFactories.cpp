@@ -1,3 +1,4 @@
+#include "NiSystem/NiMemObject.h"
 // Registered constructors recovered from the Wii REL. Each row identifies
 // a factory, allocation size, base initializer and derived dispatch table.
 // Type names and the meaning of the allocation tag are still unresolved.
@@ -5,14 +6,13 @@ struct Instance {
     const void* dispatch;
 };
 
-extern "C" Instance* Allocate(unsigned size, const unsigned* tag);
 
 #define REGISTERED_FACTORY(Create, Size, Initialize, Table)  \
     extern "C" void Initialize(Instance*);                    \
     extern "C" const char Table[];                            \
     extern "C" Instance* Create() {                           \
         unsigned tag = 0;                                     \
-        Instance* instance = Allocate(Size, &tag);            \
+        Instance* instance = static_cast<Instance*>(NiNewObject(Size, &tag));            \
         if (instance) {                                       \
             Initialize(instance);                             \
             instance->dispatch = Table;                        \

@@ -22,6 +22,11 @@ def link(split):
             if name=='Code/Engine/Components/ComponentIdentity.cpp':
                 compile_unit(name,out,'-DCOMPONENT_PATH_RUNTIME','-DResetPath=fn_80428048',
                              '-DBasePath=fn_804280F4','-DRootPath=fn_804280F8')
+            elif name=='Code/Engine/NiSystem/NiMemObject.cpp':
+                compile_unit(name,out,'-i','Code/Engine','-sdata','0','-sdata2','0',
+                             '-DmemoryManager=lbl_80768140','-DuseFallback=lbl_80768148',
+                             '-DAllocateFallback=fn_805032D0','-DIsFallback=fn_80503504',
+                             '-DFreeFallback=fn_805034C8')
             elif name.startswith('math_'):
                 compile_unit('src/math_group.cpp',out,'-DMATH_UNIT=0x'+Path(name).stem[5:])
             else:
