@@ -244,6 +244,12 @@ def link(split):
                              '-D__OSFpscrEnableBits=lbl_806FCD38',
                              *sdk_defs,
                              alignment=16)
+            elif name.startswith('Code/ThirdParty/Gamebryo/'):
+                compile_unit(name,out,'-fp','fmadd','-Cpp_exceptions','off','-RTTI','off',
+                             '-use_lmw_stmw','on','-inline','on,noauto','-str','pool,readonly',
+                             '-enum','int','-sdata','0','-sdata2','0',
+                             *sdk_defs,
+                             alignment=4)
             elif name.startswith('Code/ThirdParty/zlib/'):
                 compile_unit(name,out,'-i','Code/ThirdParty/zlib','-Cpp_exceptions','on','-use_lmw_stmw','on','-inline','noauto',
                              '-str','pool,readonly','-enum','int','-sdata','0','-sdata2','0',
