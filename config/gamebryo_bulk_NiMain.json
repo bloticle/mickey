@@ -1,0 +1,1051 @@
+{
+ "corelib": "NiMain",
+ "tested": 217,
+ "compiled_ok": 200,
+ "failed": 17,
+ "total_text_bytes": 981116,
+ "ok": [
+  {
+   "file": "JPSJigsawNode.cpp",
+   "funcs": 31,
+   "text_bytes": 2812
+  },
+  {
+   "file": "Ni2DBuffer.cpp",
+   "funcs": 19,
+   "text_bytes": 1664
+  },
+  {
+   "file": "Ni2DRenderView.cpp",
+   "funcs": 14,
+   "text_bytes": 1748
+  },
+  {
+   "file": "Ni3DRenderView.cpp",
+   "funcs": 18,
+   "text_bytes": 3020
+  },
+  {
+   "file": "NiAccumulator.cpp",
+   "funcs": 14,
+   "text_bytes": 268
+  },
+  {
+   "file": "NiAccumulatorProcessor.cpp",
+   "funcs": 8,
+   "text_bytes": 1020
+  },
+  {
+   "file": "NiAdditionalGeometryData.cpp",
+   "funcs": 53,
+   "text_bytes": 14072
+  },
+  {
+   "file": "NiAlphaAccumulator.cpp",
+   "funcs": 19,
+   "text_bytes": 1784
+  },
+  {
+   "file": "NiAlphaProperty.cpp",
+   "funcs": 29,
+   "text_bytes": 6356
+  },
+  {
+   "file": "NiAlphaSortProcessor.cpp",
+   "funcs": 7,
+   "text_bytes": 1040
+  },
+  {
+   "file": "NiAmbientLight.cpp",
+   "funcs": 15,
+   "text_bytes": 888
+  },
+  {
+   "file": "NiAVObjectPalette.cpp",
+   "funcs": 11,
+   "text_bytes": 636
+  },
+  {
+   "file": "NiBackToFrontAccumulator.cpp",
+   "funcs": 24,
+   "text_bytes": 2612
+  },
+  {
+   "file": "NiBackToFrontSortProcessor.cpp",
+   "funcs": 8,
+   "text_bytes": 1260
+  },
+  {
+   "file": "NiBinaryExtraData.cpp",
+   "funcs": 22,
+   "text_bytes": 2196
+  },
+  {
+   "file": "NiBMPReader.cpp",
+   "funcs": 17,
+   "text_bytes": 6632
+  },
+  {
+   "file": "NiBooleanExtraData.cpp",
+   "funcs": 18,
+   "text_bytes": 1844
+  },
+  {
+   "file": "NiBound.cpp",
+   "funcs": 29,
+   "text_bytes": 5544
+  },
+  {
+   "file": "NiBSPNode.cpp",
+   "funcs": 18,
+   "text_bytes": 4080
+  },
+  {
+   "file": "NiCamera.cpp",
+   "funcs": 45,
+   "text_bytes": 12828
+  },
+  {
+   "file": "NiClickRenderStep.cpp",
+   "funcs": 15,
+   "text_bytes": 1600
+  },
+  {
+   "file": "NiCodeBlock.cpp",
+   "funcs": 12,
+   "text_bytes": 1292
+  },
+  {
+   "file": "NiCollisionObject.cpp",
+   "funcs": 20,
+   "text_bytes": 2480
+  },
+  {
+   "file": "NiColor.cpp",
+   "funcs": 21,
+   "text_bytes": 1880
+  },
+  {
+   "file": "NiColorExtraData.cpp",
+   "funcs": 18,
+   "text_bytes": 2160
+  },
+  {
+   "file": "NiCommonSemantics.cpp",
+   "funcs": 6,
+   "text_bytes": 6572
+  },
+  {
+   "file": "NiCompositeValidator.cpp",
+   "funcs": 1,
+   "text_bytes": 28
+  },
+  {
+   "file": "NiCompUtility.cpp",
+   "funcs": 3,
+   "text_bytes": 852
+  },
+  {
+   "file": "NiCulledObjectValidator.cpp",
+   "funcs": 10,
+   "text_bytes": 1216
+  },
+  {
+   "file": "NiCullingProcess.cpp",
+   "funcs": 11,
+   "text_bytes": 1540
+  },
+  {
+   "file": "NiDDSReader.cpp",
+   "funcs": 21,
+   "text_bytes": 12268
+  },
+  {
+   "file": "NiDefaultAVObjectPalette.cpp",
+   "funcs": 35,
+   "text_bytes": 6516
+  },
+  {
+   "file": "NiDefaultClickRenderStep.cpp",
+   "funcs": 13,
+   "text_bytes": 1832
+  },
+  {
+   "file": "NiDepthStencilBuffer.cpp",
+   "funcs": 9,
+   "text_bytes": 768
+  },
+  {
+   "file": "NiDevImageConverter.cpp",
+   "funcs": 74,
+   "text_bytes": 70616
+  },
+  {
+   "file": "NiDirectionalLight.cpp",
+   "funcs": 16,
+   "text_bytes": 1084
+  },
+  {
+   "file": "NiDirectionalShadowWriteMaterial.cpp",
+   "funcs": 34,
+   "text_bytes": 15448
+  },
+  {
+   "file": "NiDitherProperty.cpp",
+   "funcs": 22,
+   "text_bytes": 2348
+  },
+  {
+   "file": "NiDrawSceneUtility.cpp",
+   "funcs": 5,
+   "text_bytes": 884
+  },
+  {
+   "file": "NiDynamicEffect.cpp",
+   "funcs": 38,
+   "text_bytes": 6468
+  },
+  {
+   "file": "NiDynamicEffectState.cpp",
+   "funcs": 9,
+   "text_bytes": 1996
+  },
+  {
+   "file": "NiDynamicTexture.cpp",
+   "funcs": 11,
+   "text_bytes": 1304
+  },
+  {
+   "file": "NiExtraData.cpp",
+   "funcs": 19,
+   "text_bytes": 2104
+  },
+  {
+   "file": "NiFloatExtraData.cpp",
+   "funcs": 18,
+   "text_bytes": 1824
+  },
+  {
+   "file": "NiFloatsExtraData.cpp",
+   "funcs": 26,
+   "text_bytes": 3364
+  },
+  {
+   "file": "NiFogProperty.cpp",
+   "funcs": 28,
+   "text_bytes": 4584
+  },
+  {
+   "file": "NiFragmentMaterial.cpp",
+   "funcs": 108,
+   "text_bytes": 27472
+  },
+  {
+   "file": "NiFragmentShaderInstanceDescriptor.cpp",
+   "funcs": 1,
+   "text_bytes": 28
+  },
+  {
+   "file": "NiFrustum.cpp",
+   "funcs": 4,
+   "text_bytes": 392
+  },
+  {
+   "file": "NiFrustumPlanes.cpp",
+   "funcs": 2,
+   "text_bytes": 1896
+  },
+  {
+   "file": "NiGeometry.cpp",
+   "funcs": 53,
+   "text_bytes": 10152
+  },
+  {
+   "file": "NiGeometryData.cpp",
+   "funcs": 44,
+   "text_bytes": 6044
+  },
+  {
+   "file": "NiGlobalConstantEntry.cpp",
+   "funcs": 1,
+   "text_bytes": 168
+  },
+  {
+   "file": "NiGlobalStringTable.cpp",
+   "funcs": 14,
+   "text_bytes": 3420
+  },
+  {
+   "file": "NiGPUProgram.cpp",
+   "funcs": 1,
+   "text_bytes": 24
+  },
+  {
+   "file": "NiGPUProgramCache.cpp",
+   "funcs": 66,
+   "text_bytes": 19160
+  },
+  {
+   "file": "NiGPUProgramDescriptor.cpp",
+   "funcs": 7,
+   "text_bytes": 924
+  },
+  {
+   "file": "NiImageConverter.cpp",
+   "funcs": 19,
+   "text_bytes": 4080
+  },
+  {
+   "file": "NiIntegerExtraData.cpp",
+   "funcs": 18,
+   "text_bytes": 1824
+  },
+  {
+   "file": "NiIntegersExtraData.cpp",
+   "funcs": 26,
+   "text_bytes": 3360
+  },
+  {
+   "file": "NiLight.cpp",
+   "funcs": 17,
+   "text_bytes": 3240
+  },
+  {
+   "file": "NiLines.cpp",
+   "funcs": 15,
+   "text_bytes": 628
+  },
+  {
+   "file": "NiLinesData.cpp",
+   "funcs": 20,
+   "text_bytes": 1376
+  },
+  {
+   "file": "NiLODData.cpp",
+   "funcs": 10,
+   "text_bytes": 220
+  },
+  {
+   "file": "NiLODNode.cpp",
+   "funcs": 22,
+   "text_bytes": 2940
+  },
+  {
+   "file": "NiLogicalANDCompositeValidator.cpp",
+   "funcs": 12,
+   "text_bytes": 1644
+  },
+  {
+   "file": "NiMainPCH.cpp",
+   "funcs": 1,
+   "text_bytes": 4
+  },
+  {
+   "file": "NiMaterial.cpp",
+   "funcs": 19,
+   "text_bytes": 3640
+  },
+  {
+   "file": "NiMaterialConfigurator.cpp",
+   "funcs": 69,
+   "text_bytes": 27672
+  },
+  {
+   "file": "NiMaterialDescriptor.cpp",
+   "funcs": 6,
+   "text_bytes": 804
+  },
+  {
+   "file": "NiMaterialFragmentNode.cpp",
+   "funcs": 17,
+   "text_bytes": 3448
+  },
+  {
+   "file": "NiMaterialInstance.cpp",
+   "funcs": 5,
+   "text_bytes": 2212
+  },
+  {
+   "file": "NiMaterialLibrary.cpp",
+   "funcs": 21,
+   "text_bytes": 2204
+  },
+  {
+   "file": "NiMaterialNode.cpp",
+   "funcs": 33,
+   "text_bytes": 6256
+  },
+  {
+   "file": "NiMaterialNodeLibrary.cpp",
+   "funcs": 13,
+   "text_bytes": 3064
+  },
+  {
+   "file": "NiMaterialProperty.cpp",
+   "funcs": 23,
+   "text_bytes": 5048
+  },
+  {
+   "file": "NiMaterialResource.cpp",
+   "funcs": 23,
+   "text_bytes": 2364
+  },
+  {
+   "file": "NiMaterialResourceBinding.cpp",
+   "funcs": 12,
+   "text_bytes": 1608
+  },
+  {
+   "file": "NiMaterialResourceConsumerNode.cpp",
+   "funcs": 6,
+   "text_bytes": 588
+  },
+  {
+   "file": "NiMaterialResourceProducerNode.cpp",
+   "funcs": 6,
+   "text_bytes": 588
+  },
+  {
+   "file": "NiMaterialSwapProcessor.cpp",
+   "funcs": 7,
+   "text_bytes": 860
+  },
+  {
+   "file": "NiMath.cpp",
+   "funcs": 1,
+   "text_bytes": 408
+  },
+  {
+   "file": "NiNIFImageReader.cpp",
+   "funcs": 9,
+   "text_bytes": 1100
+  },
+  {
+   "file": "NiObjectGroup.cpp",
+   "funcs": 2,
+   "text_bytes": 200
+  },
+  {
+   "file": "NiObjectNET.cpp",
+   "funcs": 40,
+   "text_bytes": 9212
+  },
+  {
+   "file": "NiOldScreenSpace.cpp",
+   "funcs": 98,
+   "text_bytes": 23592
+  },
+  {
+   "file": "NiOutputStreamDescriptor.cpp",
+   "funcs": 32,
+   "text_bytes": 6388
+  },
+  {
+   "file": "NiPalette.cpp",
+   "funcs": 30,
+   "text_bytes": 3120
+  },
+  {
+   "file": "NiParallelUpdateTaskManager.cpp",
+   "funcs": 29,
+   "text_bytes": 3256
+  },
+  {
+   "file": "NiParticles.cpp",
+   "funcs": 11,
+   "text_bytes": 276
+  },
+  {
+   "file": "NiParticlesData.cpp",
+   "funcs": 29,
+   "text_bytes": 3072
+  },
+  {
+   "file": "NiPersistentSrcTextureRendererData.cpp",
+   "funcs": 36,
+   "text_bytes": 12684
+  },
+  {
+   "file": "NiPixelData.cpp",
+   "funcs": 28,
+   "text_bytes": 8672
+  },
+  {
+   "file": "NiPixelFormat.cpp",
+   "funcs": 39,
+   "text_bytes": 12820
+  },
+  {
+   "file": "NiPlane.cpp",
+   "funcs": 12,
+   "text_bytes": 1128
+  },
+  {
+   "file": "NiPoint2.cpp",
+   "funcs": 9,
+   "text_bytes": 732
+  },
+  {
+   "file": "NiPoint3.cpp",
+   "funcs": 10,
+   "text_bytes": 1004
+  },
+  {
+   "file": "NiPointLight.cpp",
+   "funcs": 20,
+   "text_bytes": 2780
+  },
+  {
+   "file": "NiPointShadowWriteMaterial.cpp",
+   "funcs": 34,
+   "text_bytes": 14320
+  },
+  {
+   "file": "NiPrimitiveType.cpp",
+   "funcs": 1,
+   "text_bytes": 112
+  },
+  {
+   "file": "NiProperty.cpp",
+   "funcs": 12,
+   "text_bytes": 728
+  },
+  {
+   "file": "NiPropertyState.cpp",
+   "funcs": 9,
+   "text_bytes": 2136
+  },
+  {
+   "file": "NiQuaternion.cpp",
+   "funcs": 24,
+   "text_bytes": 3000
+  },
+  {
+   "file": "NiRangeLODData.cpp",
+   "funcs": 28,
+   "text_bytes": 4244
+  },
+  {
+   "file": "NiRefObject.cpp",
+   "funcs": 2,
+   "text_bytes": 128
+  },
+  {
+   "file": "NiRenderClick.cpp",
+   "funcs": 5,
+   "text_bytes": 1704
+  },
+  {
+   "file": "NiRenderClickValidator.cpp",
+   "funcs": 1,
+   "text_bytes": 24
+  },
+  {
+   "file": "NiRenderedCubeMap.cpp",
+   "funcs": 16,
+   "text_bytes": 1832
+  },
+  {
+   "file": "NiRenderedTexture.cpp",
+   "funcs": 13,
+   "text_bytes": 2100
+  },
+  {
+   "file": "NiRenderer.cpp",
+   "funcs": 56,
+   "text_bytes": 14220
+  },
+  {
+   "file": "NiRendererSpecificProperty.cpp",
+   "funcs": 18,
+   "text_bytes": 1428
+  },
+  {
+   "file": "NiRenderFrame.cpp",
+   "funcs": 4,
+   "text_bytes": 648
+  },
+  {
+   "file": "NiRenderListProcessor.cpp",
+   "funcs": 6,
+   "text_bytes": 364
+  },
+  {
+   "file": "NiRenderObject.cpp",
+   "funcs": 52,
+   "text_bytes": 8896
+  },
+  {
+   "file": "NiRenderObjectMaterialOption.cpp",
+   "funcs": 6,
+   "text_bytes": 1172
+  },
+  {
+   "file": "NiRenderStep.cpp",
+   "funcs": 2,
+   "text_bytes": 252
+  },
+  {
+   "file": "NiRenderTargetGroup.cpp",
+   "funcs": 41,
+   "text_bytes": 3640
+  },
+  {
+   "file": "NiRenderView.cpp",
+   "funcs": 3,
+   "text_bytes": 364
+  },
+  {
+   "file": "NiRTTI.cpp",
+   "funcs": 2,
+   "text_bytes": 216
+  },
+  {
+   "file": "NiSCMExtraData.cpp",
+   "funcs": 7,
+   "text_bytes": 432
+  },
+  {
+   "file": "NiScreenElements.cpp",
+   "funcs": 14,
+   "text_bytes": 496
+  },
+  {
+   "file": "NiScreenElementsData.cpp",
+   "funcs": 50,
+   "text_bytes": 5584
+  },
+  {
+   "file": "NiScreenFillingRenderView.cpp",
+   "funcs": 16,
+   "text_bytes": 2208
+  },
+  {
+   "file": "NiScreenLODData.cpp",
+   "funcs": 29,
+   "text_bytes": 4764
+  },
+  {
+   "file": "NiScreenTexture.cpp",
+   "funcs": 31,
+   "text_bytes": 2780
+  },
+  {
+   "file": "NiSemanticAdapterTable.cpp",
+   "funcs": 34,
+   "text_bytes": 13656
+  },
+  {
+   "file": "NiSGIReader.cpp",
+   "funcs": 18,
+   "text_bytes": 3908
+  },
+  {
+   "file": "NiShadeProperty.cpp",
+   "funcs": 22,
+   "text_bytes": 2360
+  },
+  {
+   "file": "NiShader.cpp",
+   "funcs": 44,
+   "text_bytes": 2668
+  },
+  {
+   "file": "NiShaderConstantMapEntry.cpp",
+   "funcs": 3,
+   "text_bytes": 580
+  },
+  {
+   "file": "NiShaderDeclaration.cpp",
+   "funcs": 23,
+   "text_bytes": 9616
+  },
+  {
+   "file": "NiShaderDesc.cpp",
+   "funcs": 26,
+   "text_bytes": 4272
+  },
+  {
+   "file": "NiShaderDescBase.cpp",
+   "funcs": 7,
+   "text_bytes": 704
+  },
+  {
+   "file": "NiShaderError.cpp",
+   "funcs": 0,
+   "text_bytes": 0
+  },
+  {
+   "file": "NiShaderFactory.cpp",
+   "funcs": 54,
+   "text_bytes": 6300
+  },
+  {
+   "file": "NiShaderLibrary.cpp",
+   "funcs": 8,
+   "text_bytes": 568
+  },
+  {
+   "file": "NiShaderLibraryDesc.cpp",
+   "funcs": 15,
+   "text_bytes": 3444
+  },
+  {
+   "file": "NiShaderRequirementDesc.cpp",
+   "funcs": 44,
+   "text_bytes": 1344
+  },
+  {
+   "file": "NiShaderTimeController.cpp",
+   "funcs": 22,
+   "text_bytes": 3780
+  },
+  {
+   "file": "NiShadowClickGenerator.cpp",
+   "funcs": 29,
+   "text_bytes": 5540
+  },
+  {
+   "file": "NiShadowClickValidator.cpp",
+   "funcs": 10,
+   "text_bytes": 1304
+  },
+  {
+   "file": "NiShadowCubeMap.cpp",
+   "funcs": 31,
+   "text_bytes": 6528
+  },
+  {
+   "file": "NiShadowGenerator.cpp",
+   "funcs": 66,
+   "text_bytes": 12944
+  },
+  {
+   "file": "NiShadowMap.cpp",
+   "funcs": 33,
+   "text_bytes": 6500
+  },
+  {
+   "file": "NiShadowRenderClick.cpp",
+   "funcs": 2,
+   "text_bytes": 184
+  },
+  {
+   "file": "NiShadowTechnique.cpp",
+   "funcs": 9,
+   "text_bytes": 2164
+  },
+  {
+   "file": "NiSingleShaderMaterial.cpp",
+   "funcs": 15,
+   "text_bytes": 2708
+  },
+  {
+   "file": "NiSingleShaderMaterialLibrary.cpp",
+   "funcs": 10,
+   "text_bytes": 1520
+  },
+  {
+   "file": "NiSkinData.cpp",
+   "funcs": 39,
+   "text_bytes": 4544
+  },
+  {
+   "file": "NiSkinInstance.cpp",
+   "funcs": 35,
+   "text_bytes": 8300
+  },
+  {
+   "file": "NiSkinPartition.cpp",
+   "funcs": 38,
+   "text_bytes": 3524
+  },
+  {
+   "file": "NiSortAdjustNode.cpp",
+   "funcs": 19,
+   "text_bytes": 1192
+  },
+  {
+   "file": "NiSourceCubeMap.cpp",
+   "funcs": 36,
+   "text_bytes": 8488
+  },
+  {
+   "file": "NiSourceTexture.cpp",
+   "funcs": 44,
+   "text_bytes": 7772
+  },
+  {
+   "file": "NiSpecularProperty.cpp",
+   "funcs": 22,
+   "text_bytes": 2348
+  },
+  {
+   "file": "NiSpotLight.cpp",
+   "funcs": 21,
+   "text_bytes": 3512
+  },
+  {
+   "file": "NiSpotShadowWriteMaterial.cpp",
+   "funcs": 34,
+   "text_bytes": 14864
+  },
+  {
+   "file": "NiStandardMaterial.cpp",
+   "funcs": 117,
+   "text_bytes": 95112
+  },
+  {
+   "file": "NiStandardMaterialDescriptor.cpp",
+   "funcs": 90,
+   "text_bytes": 18864
+  },
+  {
+   "file": "NiStandardPixelProgramDescriptor.cpp",
+   "funcs": 45,
+   "text_bytes": 9740
+  },
+  {
+   "file": "NiStandardVertexProgramDescriptor.cpp",
+   "funcs": 41,
+   "text_bytes": 8820
+  },
+  {
+   "file": "NiStencilProperty.cpp",
+   "funcs": 38,
+   "text_bytes": 7620
+  },
+  {
+   "file": "NiStringExtraData.cpp",
+   "funcs": 17,
+   "text_bytes": 2356
+  },
+  {
+   "file": "NiStringsExtraData.cpp",
+   "funcs": 22,
+   "text_bytes": 3664
+  },
+  {
+   "file": "NiSwitchStringExtraData.cpp",
+   "funcs": 24,
+   "text_bytes": 4164
+  },
+  {
+   "file": "NiSyncArgs.cpp",
+   "funcs": 1,
+   "text_bytes": 272
+  },
+  {
+   "file": "NiTask.cpp",
+   "funcs": 1,
+   "text_bytes": 28
+  },
+  {
+   "file": "NiTaskManager.cpp",
+   "funcs": 15,
+   "text_bytes": 2352
+  },
+  {
+   "file": "NiTexture.cpp",
+   "funcs": 23,
+   "text_bytes": 8084
+  },
+  {
+   "file": "NiTextureAddressSwizzler.cpp",
+   "funcs": 2,
+   "text_bytes": 436
+  },
+  {
+   "file": "NiTextureCodec.cpp",
+   "funcs": 8,
+   "text_bytes": 3948
+  },
+  {
+   "file": "NiTextureEffect.cpp",
+   "funcs": 57,
+   "text_bytes": 11516
+  },
+  {
+   "file": "NiTextureStage.cpp",
+   "funcs": 2,
+   "text_bytes": 200
+  },
+  {
+   "file": "NiTextureTransform.cpp",
+   "funcs": 16,
+   "text_bytes": 1736
+  },
+  {
+   "file": "NiTexturingProperty.cpp",
+   "funcs": 94,
+   "text_bytes": 34748
+  },
+  {
+   "file": "NiTGAReader.cpp",
+   "funcs": 24,
+   "text_bytes": 5320
+  },
+  {
+   "file": "NiTimeController.cpp",
+   "funcs": 43,
+   "text_bytes": 10580
+  },
+  {
+   "file": "NiTimeSyncController.cpp",
+   "funcs": 23,
+   "text_bytes": 2536
+  },
+  {
+   "file": "NiTransform.cpp",
+   "funcs": 10,
+   "text_bytes": 1620
+  },
+  {
+   "file": "NiTriBasedGeom.cpp",
+   "funcs": 13,
+   "text_bytes": 284
+  },
+  {
+   "file": "NiTriBasedGeomData.cpp",
+   "funcs": 20,
+   "text_bytes": 784
+  },
+  {
+   "file": "NiTriShape.cpp",
+   "funcs": 16,
+   "text_bytes": 736
+  },
+  {
+   "file": "NiTriShapeData.cpp",
+   "funcs": 36,
+   "text_bytes": 3644
+  },
+  {
+   "file": "NiTriShapeDynamicData.cpp",
+   "funcs": 20,
+   "text_bytes": 904
+  },
+  {
+   "file": "NiTriStrips.cpp",
+   "funcs": 17,
+   "text_bytes": 1292
+  },
+  {
+   "file": "NiTriStripsData.cpp",
+   "funcs": 28,
+   "text_bytes": 2036
+  },
+  {
+   "file": "NiUpdateProcess.cpp",
+   "funcs": 4,
+   "text_bytes": 236
+  },
+  {
+   "file": "NiVectorExtraData.cpp",
+   "funcs": 24,
+   "text_bytes": 2496
+  },
+  {
+   "file": "NiVertexColorProperty.cpp",
+   "funcs": 29,
+   "text_bytes": 3792
+  },
+  {
+   "file": "NiVertWeightsExtraData.cpp",
+   "funcs": 13,
+   "text_bytes": 852
+  },
+  {
+   "file": "NiViewerStrings.cpp",
+   "funcs": 15,
+   "text_bytes": 2196
+  },
+  {
+   "file": "NiViewRenderClick.cpp",
+   "funcs": 19,
+   "text_bytes": 2884
+  },
+  {
+   "file": "NiVisibleArray.cpp",
+   "funcs": 1,
+   "text_bytes": 160
+  },
+  {
+   "file": "NiVSMBlurMaterial.cpp",
+   "funcs": 34,
+   "text_bytes": 18040
+  },
+  {
+   "file": "NiVSMBlurMaterialDescriptor.cpp",
+   "funcs": 5,
+   "text_bytes": 1188
+  },
+  {
+   "file": "NiVSMBlurPixelProgramDescriptor.cpp",
+   "funcs": 5,
+   "text_bytes": 860
+  },
+  {
+   "file": "NiVSMBlurVertexProgramDescriptor.cpp",
+   "funcs": 5,
+   "text_bytes": 1180
+  },
+  {
+   "file": "NiVSMShadowTechnique.cpp",
+   "funcs": 24,
+   "text_bytes": 7940
+  },
+  {
+   "file": "NiWireframeProperty.cpp",
+   "funcs": 22,
+   "text_bytes": 2348
+  },
+  {
+   "file": "NiZBufferProperty.cpp",
+   "funcs": 24,
+   "text_bytes": 3492
+  }
+ ],
+ "sample_errors": [
+  {
+   "file": "NiAVObject.cpp",
+   "err": "#   Error:         ^"
+  },
+  {
+   "file": "NiBillboardNode.cpp",
+   "err": "#   Error:         ^"
+  },
+  {
+   "file": "NiDefaultShadowClickGenerator.cpp",
+   "err": "#   Error:                                    ^"
+  },
+  {
+   "file": "NiMainMetrics.cpp",
+   "err": "#   Error:         ^"
+  },
+  {
+   "file": "NiMainSDM.cpp",
+   "err": "#   Error:         ^"
+  },
+  {
+   "file": "NiMetricsLayer.cpp",
+   "err": "#   Error:         ^"
+  },
+  {
+   "file": "NiNode.cpp",
+   "err": "#   Error:         ^"
+  },
+  {
+   "file": "NiObject.cpp",
+   "err": "#   Error:         ^"
+  },
+  {
+   "file": "NiSemanticAdapterTableParser.cpp",
+   "err": "#   Error:          ^^^^^^^^^"
+  },
+  {
+   "file": "NiShaderAttributeDesc.cpp",
+   "err": "#   Error:          ^^^^^^^^^"
+  }
+ ]
+}

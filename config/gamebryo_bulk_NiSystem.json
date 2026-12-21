@@ -1,0 +1,109 @@
+{
+ "corelib": "NiSystem",
+ "tested": 21,
+ "compiled_ok": 14,
+ "failed": 7,
+ "total_text_bytes": 13224,
+ "ok": [
+  {
+   "file": "NiBinaryStream.cpp",
+   "funcs": 14,
+   "text_bytes": 1216
+  },
+  {
+   "file": "NiDebug.cpp",
+   "funcs": 2,
+   "text_bytes": 260
+  },
+  {
+   "file": "NiFile.cpp",
+   "funcs": 18,
+   "text_bytes": 1164
+  },
+  {
+   "file": "NiLogBehavior.cpp",
+   "funcs": 5,
+   "text_bytes": 152
+  },
+  {
+   "file": "NiLoopedThread.cpp",
+   "funcs": 6,
+   "text_bytes": 520
+  },
+  {
+   "file": "NiLoopedThreadProcedure.cpp",
+   "funcs": 3,
+   "text_bytes": 272
+  },
+  {
+   "file": "NiMemManager.cpp",
+   "funcs": 4,
+   "text_bytes": 232
+  },
+  {
+   "file": "NiMemoryDefines.cpp",
+   "funcs": 8,
+   "text_bytes": 956
+  },
+  {
+   "file": "NiMemStream.cpp",
+   "funcs": 19,
+   "text_bytes": 1324
+  },
+  {
+   "file": "NiPath.cpp",
+   "funcs": 9,
+   "text_bytes": 2708
+  },
+  {
+   "file": "NiSearchPath.cpp",
+   "funcs": 6,
+   "text_bytes": 1192
+  },
+  {
+   "file": "NiStaticDataManager.cpp",
+   "funcs": 12,
+   "text_bytes": 3144
+  },
+  {
+   "file": "NiSystemPCH.cpp",
+   "funcs": 0,
+   "text_bytes": 0
+  },
+  {
+   "file": "NiThreadProcedure.cpp",
+   "funcs": 2,
+   "text_bytes": 84
+  }
+ ],
+ "sample_errors": [
+  {
+   "file": "NiFixedAllocator.cpp",
+   "err": "#   Error:          ^^^^^^^^^^^"
+  },
+  {
+   "file": "NiInitOptions.cpp",
+   "err": "#   Error:          ^^^^^^^^^^^^^^^^^^^^^"
+  },
+  {
+   "file": "NiLog.cpp",
+   "err": "#   Error:                                       ^"
+  },
+  {
+   "file": "NiMemObject.cpp",
+   "err": "#   Error:          ^^^^^^^^^^^"
+  },
+  {
+   "file": "NiMemTracker.cpp",
+   "err": "#   Error:              ^^^^^^^^^^^^^^^"
+  },
+  {
+   "file": "NiSystemSDM.cpp",
+   "err": "#   Error:              ^^^^^^^^^^^^^"
+  },
+  {
+   "file": "NiThread.cpp",
+   "err": "#   Error:         ^"
+  }
+ ]
+}

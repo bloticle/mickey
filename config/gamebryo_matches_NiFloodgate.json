@@ -1,0 +1,246 @@
+{
+ "corelib": "NiFloodgate",
+ "compiled_ok": 6,
+ "total_files": 8,
+ "total_funcs_checked": 65,
+ "total_compiled_bytes": 11764,
+ "unique_retail_matches": 29,
+ "exact_bytes": 7,
+ "exact_masked": 22,
+ "matched_text_bytes": 3196,
+ "gb_region_bytes": 2852,
+ "matches": [
+  {
+   "file": "NiFloodgateSDM.cpp",
+   "gb_sym": "Init__14NiFloodgateSDMFv",
+   "retail_addr": "0x8058D728",
+   "retail_sym": "fn_8058D728",
+   "size": 76,
+   "kind": "exact_masked"
+  },
+  {
+   "file": "NiFloodgateSDM.cpp",
+   "gb_sym": "Shutdown__14NiFloodgateSDMFv",
+   "retail_addr": "0x80501A04",
+   "retail_sym": "fn_80501A04",
+   "size": 72,
+   "kind": "exact_masked"
+  },
+  {
+   "file": "NiSPAnalyzer.cpp",
+   "gb_sym": "__ct__12NiSPAnalyzerFv",
+   "retail_addr": "0x803E01B0",
+   "retail_sym": "fn_803E01B0",
+   "size": 4,
+   "kind": "exact_bytes"
+  },
+  {
+   "file": "NiSPAnalyzer.cpp",
+   "gb_sym": "__dt__12NiSPAnalyzerFv",
+   "retail_addr": "0x8041D58C",
+   "retail_sym": "fn_8041D58C",
+   "size": 68,
+   "kind": "exact_masked"
+  },
+  {
+   "file": "NiSPStream.cpp",
+   "gb_sym": "__dt__29NiTPrimitiveArray<P8NiSPTask>Fv",
+   "retail_addr": "0x803E1D04",
+   "retail_sym": "fn_803E1D04",
+   "size": 108,
+   "kind": "exact_masked"
+  },
+  {
+   "file": "NiSPStream.cpp",
+   "gb_sym": "__dt__53NiTArray<P8NiSPTask,30NiTMallocInterface<P8NiSPTask>>Fv",
+   "retail_addr": "0x803E1D70",
+   "retail_sym": "fn_803E1D70",
+   "size": 104,
+   "kind": "exact_masked"
+  },
+  {
+   "file": "NiSPStream.cpp",
+   "gb_sym": "__dt__10NiSPStreamFv",
+   "retail_addr": "0x8058DAC8",
+   "retail_sym": "fn_8058DAC8",
+   "size": 164,
+   "kind": "exact_masked"
+  },
+  {
+   "file": "NiSPStream.cpp",
+   "gb_sym": "NiNullFunction__FPCce",
+   "retail_addr": "0x8048E97C",
+   "retail_sym": "fn_8048E97C",
+   "size": 80,
+   "kind": "exact_bytes"
+  },
+  {
+   "file": "NiSPStream.cpp",
+   "gb_sym": "GetDataOffsetForBlockIndex__10NiSPStreamFUi",
+   "retail_addr": "0x8058DB6C",
+   "retail_sym": "fn_8058DB6C",
+   "size": 52,
+   "kind": "exact_bytes"
+  },
+  {
+   "file": "NiSPWorkflowManager.cpp",
+   "gb_sym": "__ct__19NiSPWorkflowManagerFUsQ217NiStreamProcessor8PriorityUi",
+   "retail_addr": "0x8058F710",
+   "retail_sym": "fn_8058F710",
+   "size": 148,
+   "kind": "exact_masked"
+  },
+  {
+   "file": "NiSPWorkflowManager.cpp",
+   "gb_sym": "__dt__100NiTMap<Ui,PQ219NiSPWorkflowManager13TaskGroupInfo,21NiTMapHashFunctor<Ui>,23NiTMapEqualsFunctor<Ui>>Fv",
+   "retail_addr": "0x803E01B4",
+   "retail_sym": "fn_803E01B4",
+   "size": 356,
+   "kind": "exact_masked"
+  },
+  {
+   "file": "NiSPWorkflowManager.cpp",
+   "gb_sym": "__dt__153NiTMapBase<46DFALL<PQ219NiSPWorkflowManager13TaskGroupInfo>,Ui,PQ219NiSPWorkflowManager13TaskGroupInfo,21NiTMapHashFunctor<Ui>,23NiTMapEqualsFunctor<Ui>>Fv",
+   "retail_addr": "0x803E00D8",
+   "retail_sym": "fn_803E00D8",
+   "size": 216,
+   "kind": "exact_masked"
+  },
+  {
+   "file": "NiSPWorkflowManager.cpp",
+   "gb_sym": "ClearTaskGroupInfoMap__19NiSPWorkflowManagerFv",
+   "retail_addr": "0x8058FFBC",
+   "retail_sym": "fn_8058FFBC",
+   "size": 240,
+   "kind": "exact_masked"
+  },
+  {
+   "file": "NiSPWorkflowManager.cpp",
+   "gb_sym": "__dt__19NiSPWorkflowManagerFv",
+   "retail_addr": "0x8058F9E4",
+   "retail_sym": "fn_8058F9E4",
+   "size": 368,
+   "kind": "exact_masked"
+  },
+  {
+   "file": "NiSPWorkflowManager.cpp",
+   "gb_sym": "SetWorkflowPriority__19NiSPWorkflowManagerFQ217NiStreamProcessor8Priority",
+   "retail_addr": "0x8052C30C",
+   "retail_sym": "fn_8052C30C",
+   "size": 8,
+   "kind": "exact_bytes"
+  },
+  {
+   "file": "NiSPWorkflowManager.cpp",
+   "gb_sym": "SetValue__153NiTMapBase<46DFALL<PQ219NiSPWorkflowManager13TaskGroupInfo>,Ui,PQ219NiSPWorkflowManager13TaskGroupInfo,21NiTMapHashFunctor<Ui>,23NiTMapEqualsFunctor<Ui>>FP54NiTMapItem<Ui,PQ219NiSPWorkflowManager13TaskGroupInfo>UiPQ219NiSPWorkflowManager13TaskGroupInfo",
+   "retail_addr": "0x803BACF0",
+   "retail_sym": "fn_803BACF0",
+   "size": 12,
+   "kind": "exact_bytes"
+  },
+  {
+   "file": "NiSPWorkflowManager.cpp",
+   "gb_sym": "AddRelatedTask__19NiSPWorkflowManagerFP8NiSPTaskUib",
+   "retail_addr": "0x8058FE3C",
+   "retail_sym": "fn_8058FE3C",
+   "size": 384,
+   "kind": "exact_masked"
+  },
+  {
+   "file": "NiSPWorkflowManager.cpp",
+   "gb_sym": "NewItem__100NiTMap<Ui,PQ219NiSPWorkflowManager13TaskGroupInfo,21NiTMapHashFunctor<Ui>,23NiTMapEqualsFunctor<Ui>>Fv",
+   "retail_addr": "0x8042C2C4",
+   "retail_sym": "fn_8042C2C4",
+   "size": 60,
+   "kind": "exact_masked"
+  },
+  {
+   "file": "NiSPWorkflowManager.cpp",
+   "gb_sym": "DeleteItem__100NiTMap<Ui,PQ219NiSPWorkflowManager13TaskGroupInfo,21NiTMapHashFunctor<Ui>,23NiTMapEqualsFunctor<Ui>>FP54NiTMapItem<Ui,PQ219NiSPWorkflowManager13TaskGroupInfo>",
+   "retail_addr": "0x8042C2B0",
+   "retail_sym": "fn_8042C2B0",
+   "size": 20,
+   "kind": "exact_masked"
+  },
+  {
+   "file": "NiStreamProcessor.cpp",
+   "gb_sym": "__dt__17NiCriticalSectionFv",
+   "retail_addr": "0x8041896C",
+   "retail_sym": "fn_8041896C",
+   "size": 64,
+   "kind": "exact_masked"
+  },
+  {
+   "file": "NiStreamProcessor.cpp",
+   "gb_sym": "__dt__43NiTObjectArray<25NiPointer<12NiSPWorkflow>>Fv",
+   "retail_addr": "0x803E1C08",
+   "retail_sym": "fn_803E1C08",
+   "size": 128,
+   "kind": "exact_masked"
+  },
+  {
+   "file": "NiStreamProcessor.cpp",
+   "gb_sym": "__dt__84NiTArray<25NiPointer<12NiSPWorkflow>,44NiTNewInterface<25NiPointer<12NiSPWorkflow>>>Fv",
+   "retail_addr": "0x803E1C88",
+   "retail_sym": "fn_803E1C88",
+   "size": 124,
+   "kind": "exact_masked"
+  },
+  {
+   "file": "NiStreamProcessor.cpp",
+   "gb_sym": "InitializePools__17NiStreamProcessorFv",
+   "retail_addr": "0x80590800",
+   "retail_sym": "fn_80590800",
+   "size": 52,
+   "kind": "exact_masked"
+  },
+  {
+   "file": "NiStreamProcessor.cpp",
+   "gb_sym": "ShutdownPools__17NiStreamProcessorFv",
+   "retail_addr": "0x802FFB5C",
+   "retail_sym": "fn_802FFB5C",
+   "size": 40,
+   "kind": "exact_masked"
+  },
+  {
+   "file": "NiStreamProcessor.cpp",
+   "gb_sym": "Start__17NiStreamProcessorFv",
+   "retail_addr": "0x80590A9C",
+   "retail_sym": "fn_80590A9C",
+   "size": 68,
+   "kind": "exact_masked"
+  },
+  {
+   "file": "NiStreamProcessor.cpp",
+   "gb_sym": "Initialize__17NiStreamProcessorFv",
+   "retail_addr": "0x805908EC",
+   "retail_sym": "fn_805908EC",
+   "size": 76,
+   "kind": "exact_masked"
+  },
+  {
+   "file": "NiStreamProcessor.cpp",
+   "gb_sym": "Shutdown__17NiStreamProcessorFv",
+   "retail_addr": "0x80590938",
+   "retail_sym": "fn_80590938",
+   "size": 60,
+   "kind": "exact_masked"
+  },
+  {
+   "file": "NiStreamProcessor.cpp",
+   "gb_sym": "Poll__17NiStreamProcessorFPC12NiSPWorkflow",
+   "retail_addr": "0x80590974",
+   "retail_sym": "fn_80590974",
+   "size": 36,
+   "kind": "exact_bytes"
+  },
+  {
+   "file": "NiStreamProcessor.cpp",
+   "gb_sym": "GetActiveWorkflowCount__17NiStreamProcessorCFv",
+   "retail_addr": "0x803E5F8C",
+   "retail_sym": "fn_803E5F8C",
+   "size": 8,
+   "kind": "exact_bytes"
+  }
+ ]
+}

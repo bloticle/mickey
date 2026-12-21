@@ -34,6 +34,7 @@
   },
   "gamebryo": {
     "compiler": "local/Wii/1.3/mwcceppc.exe",
-    "flags": ["-proc", "gekko", "-O4,p", "-func_align", "4", "-fp", "hard", "-Cpp_exceptions", "off", "-RTTI", "off", "-use_lmw_stmw", "off", "-inline", "auto", "-str", "pool,readonly", "-enum", "int", "-sdata", "0", "-sdata2", "0"]
+    "flags": ["-proc", "gekko", "-O4,p", "-func_align", "4", "-fp", "hard", "-fp", "fmadd", "-Cpp_exceptions", "off", "-RTTI", "off", "-use_lmw_stmw", "on", "-inline", "on,noauto", "-str", "pool,readonly", "-enum", "int", "-sdata", "0", "-sdata2", "0"],
+    "notes": "DISCOVERED: -use_lmw_stmw on jumped exact bytes 4.04x (3,040B -> 12,276B) and total matched 2.35x (17,416B -> 41,012B) on 5 NiMain test TUs!"
   }
 }

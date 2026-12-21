@@ -1,0 +1,40 @@
+{
+ "corelib": "NiPortal",
+ "tested": 7,
+ "compiled_ok": 1,
+ "failed": 6,
+ "total_text_bytes": 0,
+ "ok": [
+  {
+   "file": "NiPortalPCH.cpp",
+   "funcs": 0,
+   "text_bytes": 0
+  }
+ ],
+ "sample_errors": [
+  {
+   "file": "NiFixtureCuller.cpp",
+   "err": "#   Error:         ^"
+  },
+  {
+   "file": "NiPortal.cpp",
+   "err": "#   Error:         ^"
+  },
+  {
+   "file": "NiPortalMetrics.cpp",
+   "err": "#   Error:         ^"
+  },
+  {
+   "file": "NiPortalSDM.cpp",
+   "err": "#   Error:         ^"
+  },
+  {
+   "file": "NiRoom.cpp",
+   "err": "#   Error:         ^"
+  },
+  {
+   "file": "NiRoomGroup.cpp",
+   "err": "#   Error:         ^"
+  }
+ ]
+}

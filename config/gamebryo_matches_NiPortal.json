@@ -1,0 +1,166 @@
+{
+ "corelib": "NiPortal",
+ "compiled_ok": 7,
+ "total_files": 7,
+ "total_funcs_checked": 131,
+ "total_compiled_bytes": 30588,
+ "unique_retail_matches": 19,
+ "exact_bytes": 6,
+ "exact_masked": 13,
+ "matched_text_bytes": 1916,
+ "gb_region_bytes": 1496,
+ "matches": [
+  {
+   "file": "NiFixtureCuller.cpp",
+   "gb_sym": "__dt__107NiTMap<P14NiRenderObject,i,36NiTMapHashFunctor<P14NiRenderObject>,38NiTMapEqualsFunctor<P14NiRenderObject>>Fv",
+   "retail_addr": "0x803E01B4",
+   "retail_sym": "fn_803E01B4",
+   "size": 356,
+   "kind": "exact_masked"
+  },
+  {
+   "file": "NiFixtureCuller.cpp",
+   "gb_sym": "ClearValue__121NiTMapBase<8DFALL<i>,P14NiRenderObject,i,36NiTMapHashFunctor<P14NiRenderObject>,38NiTMapEqualsFunctor<P14NiRenderObject>>FP31NiTMapItem<P14NiRenderObject,i>",
+   "retail_addr": "0x803E01B0",
+   "retail_sym": "fn_803E01B0",
+   "size": 4,
+   "kind": "exact_bytes"
+  },
+  {
+   "file": "NiFixtureCuller.cpp",
+   "gb_sym": "__dt__121NiTMapBase<8DFALL<i>,P14NiRenderObject,i,36NiTMapHashFunctor<P14NiRenderObject>,38NiTMapEqualsFunctor<P14NiRenderObject>>Fv",
+   "retail_addr": "0x803E00D8",
+   "retail_sym": "fn_803E00D8",
+   "size": 216,
+   "kind": "exact_masked"
+  },
+  {
+   "file": "NiFixtureCuller.cpp",
+   "gb_sym": "SetValue__121NiTMapBase<8DFALL<i>,P14NiRenderObject,i,36NiTMapHashFunctor<P14NiRenderObject>,38NiTMapEqualsFunctor<P14NiRenderObject>>FP31NiTMapItem<P14NiRenderObject,i>P14NiRenderObjecti",
+   "retail_addr": "0x803BACF0",
+   "retail_sym": "fn_803BACF0",
+   "size": 12,
+   "kind": "exact_bytes"
+  },
+  {
+   "file": "NiFixtureCuller.cpp",
+   "gb_sym": "NewItem__107NiTMap<P14NiRenderObject,i,36NiTMapHashFunctor<P14NiRenderObject>,38NiTMapEqualsFunctor<P14NiRenderObject>>Fv",
+   "retail_addr": "0x8042C2C4",
+   "retail_sym": "fn_8042C2C4",
+   "size": 60,
+   "kind": "exact_masked"
+  },
+  {
+   "file": "NiFixtureCuller.cpp",
+   "gb_sym": "DeleteItem__107NiTMap<P14NiRenderObject,i,36NiTMapHashFunctor<P14NiRenderObject>,38NiTMapEqualsFunctor<P14NiRenderObject>>FP31NiTMapItem<P14NiRenderObject,i>",
+   "retail_addr": "0x8042C2B0",
+   "retail_sym": "fn_8042C2B0",
+   "size": 20,
+   "kind": "exact_masked"
+  },
+  {
+   "file": "NiPortal.cpp",
+   "gb_sym": "__sinit_\\NiPortal_cpp",
+   "retail_addr": "0x804C7AE8",
+   "retail_sym": "fn_804C7AE8",
+   "size": 68,
+   "kind": "exact_masked"
+  },
+  {
+   "file": "NiPortal.cpp",
+   "gb_sym": "NiBinaryStreamLoad<Us>__FR14NiBinaryStreamPUsUi_v",
+   "retail_addr": "0x803C4498",
+   "retail_sym": "fn_803C4498",
+   "size": 84,
+   "kind": "exact_bytes"
+  },
+  {
+   "file": "NiPortal.cpp",
+   "gb_sym": "NiBinaryStreamSave<Us>__FR14NiBinaryStreamPCUsUi_v",
+   "retail_addr": "0x803C457C",
+   "retail_sym": "fn_803C457C",
+   "size": 84,
+   "kind": "exact_bytes"
+  },
+  {
+   "file": "NiPortal.cpp",
+   "gb_sym": "SaveLinkID__8NiStreamFPC8NiObject",
+   "retail_addr": "0x803C4EB4",
+   "retail_sym": "fn_803C4EB4",
+   "size": 72,
+   "kind": "exact_masked"
+  },
+  {
+   "file": "NiPortal.cpp",
+   "gb_sym": "NiBinaryStreamSave<Ui>__FR14NiBinaryStreamPCUiUi_v",
+   "retail_addr": "0x803BC918",
+   "retail_sym": "fn_803BC918",
+   "size": 84,
+   "kind": "exact_bytes"
+  },
+  {
+   "file": "NiRoom.cpp",
+   "gb_sym": "__dt__20NiTPrimitiveArray<b>Fv",
+   "retail_addr": "0x803E1D04",
+   "retail_sym": "fn_803E1D04",
+   "size": 108,
+   "kind": "exact_masked"
+  },
+  {
+   "file": "NiRoom.cpp",
+   "gb_sym": "__dt__35NiTArray<b,21NiTMallocInterface<b>>Fv",
+   "retail_addr": "0x803E1D70",
+   "retail_sym": "fn_803E1D70",
+   "size": 104,
+   "kind": "exact_masked"
+  },
+  {
+   "file": "NiRoom.cpp",
+   "gb_sym": "__dt__38NiTPointerList<20NiPointer<8NiPortal>>Fv",
+   "retail_addr": "0x80432738",
+   "retail_sym": "fn_80432738",
+   "size": 168,
+   "kind": "exact_masked"
+  },
+  {
+   "file": "NiRoom.cpp",
+   "gb_sym": "__dt__68NiTPointerListBase<23NiTPointerAllocator<Ul>,20NiPointer<8NiPortal>>Fv",
+   "retail_addr": "0x804327E0",
+   "retail_sym": "fn_804327E0",
+   "size": 164,
+   "kind": "exact_masked"
+  },
+  {
+   "file": "NiRoom.cpp",
+   "gb_sym": "__dt__61NiTListBase<23NiTPointerAllocator<Ul>,20NiPointer<8NiPortal>>Fv",
+   "retail_addr": "0x8041D58C",
+   "retail_sym": "fn_8041D58C",
+   "size": 68,
+   "kind": "exact_masked"
+  },
+  {
+   "file": "NiRoom.cpp",
+   "gb_sym": "NiBinaryStreamLoad<Ui>__FR14NiBinaryStreamPUiUi_v",
+   "retail_addr": "0x803BC8B4",
+   "retail_sym": "fn_803BC8B4",
+   "size": 84,
+   "kind": "exact_bytes"
+  },
+  {
+   "file": "NiRoom.cpp",
+   "gb_sym": "LoadBinary__9NiOldWallFR8NiStream",
+   "retail_addr": "0x8040B0E8",
+   "retail_sym": "fn_8040B0E8",
+   "size": 68,
+   "kind": "exact_masked"
+  },
+  {
+   "file": "NiRoom.cpp",
+   "gb_sym": "__dt__9NiOldWallFv",
+   "retail_addr": "0x803E0318",
+   "retail_sym": "fn_803E0318",
+   "size": 92,
+   "kind": "exact_masked"
+  }
+ ]
+}

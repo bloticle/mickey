@@ -1,0 +1,381 @@
+{
+ "corelib": "NiAnimation",
+ "tested": 133,
+ "compiled_ok": 66,
+ "failed": 67,
+ "total_text_bytes": 223980,
+ "ok": [
+  {
+   "file": "NiAnimationConstants.cpp",
+   "funcs": 4,
+   "text_bytes": 2700
+  },
+  {
+   "file": "NiAnimationPCH.cpp",
+   "funcs": 0,
+   "text_bytes": 0
+  },
+  {
+   "file": "NiBezFloatKey.cpp",
+   "funcs": 24,
+   "text_bytes": 2380
+  },
+  {
+   "file": "NiBezPosKey.cpp",
+   "funcs": 23,
+   "text_bytes": 4436
+  },
+  {
+   "file": "NiBezRotKey.cpp",
+   "funcs": 20,
+   "text_bytes": 2364
+  },
+  {
+   "file": "NiBoolData.cpp",
+   "funcs": 27,
+   "text_bytes": 3172
+  },
+  {
+   "file": "NiBoolEvaluator.cpp",
+   "funcs": 38,
+   "text_bytes": 4096
+  },
+  {
+   "file": "NiBoolKey.cpp",
+   "funcs": 26,
+   "text_bytes": 1928
+  },
+  {
+   "file": "NiBoolTimelineEvaluator.cpp",
+   "funcs": 20,
+   "text_bytes": 2096
+  },
+  {
+   "file": "NiBSplineBasisData.cpp",
+   "funcs": 21,
+   "text_bytes": 1576
+  },
+  {
+   "file": "NiBSplineColorEvaluator.cpp",
+   "funcs": 31,
+   "text_bytes": 5252
+  },
+  {
+   "file": "NiBSplineCompColorEvaluator.cpp",
+   "funcs": 29,
+   "text_bytes": 3564
+  },
+  {
+   "file": "NiBSplineCompFloatEvaluator.cpp",
+   "funcs": 29,
+   "text_bytes": 3564
+  },
+  {
+   "file": "NiBSplineCompPoint3Evaluator.cpp",
+   "funcs": 29,
+   "text_bytes": 3564
+  },
+  {
+   "file": "NiBSplineCompTransformEvaluator.cpp",
+   "funcs": 29,
+   "text_bytes": 3944
+  },
+  {
+   "file": "NiBSplineData.cpp",
+   "funcs": 30,
+   "text_bytes": 7320
+  },
+  {
+   "file": "NiBSplineEvaluator.cpp",
+   "funcs": 32,
+   "text_bytes": 4192
+  },
+  {
+   "file": "NiBSplineFloatEvaluator.cpp",
+   "funcs": 31,
+   "text_bytes": 4924
+  },
+  {
+   "file": "NiBSplinePoint3Evaluator.cpp",
+   "funcs": 31,
+   "text_bytes": 5212
+  },
+  {
+   "file": "NiBSplineTransformEvaluator.cpp",
+   "funcs": 38,
+   "text_bytes": 8756
+  },
+  {
+   "file": "NiColorData.cpp",
+   "funcs": 25,
+   "text_bytes": 2956
+  },
+  {
+   "file": "NiColorEvaluator.cpp",
+   "funcs": 38,
+   "text_bytes": 4468
+  },
+  {
+   "file": "NiColorKey.cpp",
+   "funcs": 15,
+   "text_bytes": 1996
+  },
+  {
+   "file": "NiConstBoolEvaluator.cpp",
+   "funcs": 24,
+   "text_bytes": 2216
+  },
+  {
+   "file": "NiConstColorEvaluator.cpp",
+   "funcs": 20,
+   "text_bytes": 2352
+  },
+  {
+   "file": "NiConstFloatEvaluator.cpp",
+   "funcs": 24,
+   "text_bytes": 2244
+  },
+  {
+   "file": "NiConstPoint3Evaluator.cpp",
+   "funcs": 20,
+   "text_bytes": 2312
+  },
+  {
+   "file": "NiConstQuaternionEvaluator.cpp",
+   "funcs": 20,
+   "text_bytes": 2328
+  },
+  {
+   "file": "NiConstTransformEvaluator.cpp",
+   "funcs": 20,
+   "text_bytes": 2616
+  },
+  {
+   "file": "NiEulerRotKey.cpp",
+   "funcs": 29,
+   "text_bytes": 3720
+  },
+  {
+   "file": "NiEvaluator.cpp",
+   "funcs": 35,
+   "text_bytes": 10604
+  },
+  {
+   "file": "NiEvaluatorSPData.cpp",
+   "funcs": 1,
+   "text_bytes": 88
+  },
+  {
+   "file": "NiFloatData.cpp",
+   "funcs": 25,
+   "text_bytes": 3004
+  },
+  {
+   "file": "NiFloatEvaluator.cpp",
+   "funcs": 38,
+   "text_bytes": 4200
+  },
+  {
+   "file": "NiFloatKey.cpp",
+   "funcs": 21,
+   "text_bytes": 1660
+  },
+  {
+   "file": "NiInterpController.cpp",
+   "funcs": 25,
+   "text_bytes": 2196
+  },
+  {
+   "file": "NiInterpScalar.cpp",
+   "funcs": 4,
+   "text_bytes": 272
+  },
+  {
+   "file": "NiKeyBasedEvaluator.cpp",
+   "funcs": 16,
+   "text_bytes": 1584
+  },
+  {
+   "file": "NiLinColorKey.cpp",
+   "funcs": 19,
+   "text_bytes": 2076
+  },
+  {
+   "file": "NiLinFloatKey.cpp",
+   "funcs": 20,
+   "text_bytes": 1660
+  },
+  {
+   "file": "NiLinPosKey.cpp",
+   "funcs": 23,
+   "text_bytes": 2088
+  },
+  {
+   "file": "NiLinRotKey.cpp",
+   "funcs": 20,
+   "text_bytes": 1912
+  },
+  {
+   "file": "NiLookAtEvaluator.cpp",
+   "funcs": 36,
+   "text_bytes": 10464
+  },
+  {
+   "file": "NiMultiTargetTransformController.cpp",
+   "funcs": 33,
+   "text_bytes": 1384
+  },
+  {
+   "file": "NiPathEvaluator.cpp",
+   "funcs": 60,
+   "text_bytes": 12540
+  },
+  {
+   "file": "NiPoint3Evaluator.cpp",
+   "funcs": 38,
+   "text_bytes": 4520
+  },
+  {
+   "file": "NiPosData.cpp",
+   "funcs": 25,
+   "text_bytes": 3028
+  },
+  {
+   "file": "NiPosKey.cpp",
+   "funcs": 21,
+   "text_bytes": 2888
+  },
+  {
+   "file": "NiPrimeNumber.cpp",
+   "funcs": 4,
+   "text_bytes": 228
+  },
+  {
+   "file": "NiQuaternionEvaluator.cpp",
+   "funcs": 41,
+   "text_bytes": 6108
+  },
+  {
+   "file": "NiQuatTransform.cpp",
+   "funcs": 12,
+   "text_bytes": 4408
+  },
+  {
+   "file": "NiRotData.cpp",
+   "funcs": 26,
+   "text_bytes": 3056
+  },
+  {
+   "file": "NiRotKey.cpp",
+   "funcs": 18,
+   "text_bytes": 2724
+  },
+  {
+   "file": "NiStepBoolKey.cpp",
+   "funcs": 20,
+   "text_bytes": 1636
+  },
+  {
+   "file": "NiStepColorKey.cpp",
+   "funcs": 19,
+   "text_bytes": 1952
+  },
+  {
+   "file": "NiStepFloatKey.cpp",
+   "funcs": 20,
+   "text_bytes": 1624
+  },
+  {
+   "file": "NiStepPosKey.cpp",
+   "funcs": 23,
+   "text_bytes": 1984
+  },
+  {
+   "file": "NiStepRotKey.cpp",
+   "funcs": 20,
+   "text_bytes": 1960
+  },
+  {
+   "file": "NiStringPalette.cpp",
+   "funcs": 18,
+   "text_bytes": 1036
+  },
+  {
+   "file": "NiTCBFloatKey.cpp",
+   "funcs": 25,
+   "text_bytes": 2648
+  },
+  {
+   "file": "NiTCBPosKey.cpp",
+   "funcs": 28,
+   "text_bytes": 5024
+  },
+  {
+   "file": "NiTCBRotKey.cpp",
+   "funcs": 25,
+   "text_bytes": 3648
+  },
+  {
+   "file": "NiTextKey.cpp",
+   "funcs": 12,
+   "text_bytes": 1164
+  },
+  {
+   "file": "NiTextKeyExtraData.cpp",
+   "funcs": 21,
+   "text_bytes": 3436
+  },
+  {
+   "file": "NiTransformData.cpp",
+   "funcs": 31,
+   "text_bytes": 5556
+  },
+  {
+   "file": "NiTransformEvaluator.cpp",
+   "funcs": 35,
+   "text_bytes": 7372
+  }
+ ],
+ "sample_errors": [
+  {
+   "file": "NiActorManager.cpp",
+   "err": "#   Error:         ^"
+  },
+  {
+   "file": "NiAlphaController.cpp",
+   "err": "#   Error:         ^"
+  },
+  {
+   "file": "NiAnimationKey.cpp",
+   "err": "#   Error:         ^"
+  },
+  {
+   "file": "NiAnimationMetrics.cpp",
+   "err": "#   Error:         ^"
+  },
+  {
+   "file": "NiAnimationSDM.cpp",
+   "err": "#   Error:         ^"
+  },
+  {
+   "file": "NiBlendBoolInterpolator.cpp",
+   "err": "#   Error:         ^"
+  },
+  {
+   "file": "NiBlendColorInterpolator.cpp",
+   "err": "#   Error:         ^"
+  },
+  {
+   "file": "NiBlendFloatInterpolator.cpp",
+   "err": "#   Error:         ^"
+  },
+  {
+   "file": "NiBlendInterpolator.cpp",
+   "err": "#   Error:         ^"
+  },
+  {
+   "file": "NiBlendPoint3Interpolator.cpp",
+   "err": "#   Error:         ^"
+  }
+ ]
+}

@@ -1,0 +1,222 @@
+{
+ "corelib": "NiAudio",
+ "compiled_ok": 4,
+ "total_files": 4,
+ "total_funcs_checked": 147,
+ "total_compiled_bytes": 12316,
+ "unique_retail_matches": 26,
+ "exact_bytes": 12,
+ "exact_masked": 14,
+ "matched_text_bytes": 1528,
+ "gb_region_bytes": 928,
+ "matches": [
+  {
+   "file": "NiAudioListener.cpp",
+   "gb_sym": "__sinit_\\NiAudioListener_cpp",
+   "retail_addr": "0x803ED1FC",
+   "retail_sym": "fn_803ED1FC",
+   "size": 28,
+   "kind": "exact_masked"
+  },
+  {
+   "file": "NiAudioListener.cpp",
+   "gb_sym": "__dt__15NiAudioListenerFv",
+   "retail_addr": "0x80441238",
+   "retail_sym": "fn_80441238",
+   "size": 120,
+   "kind": "exact_masked"
+  },
+  {
+   "file": "NiAudioListener.cpp",
+   "gb_sym": "Release__15NiAudioListenerFv",
+   "retail_addr": "0x803E01B0",
+   "retail_sym": "fn_803E01B0",
+   "size": 4,
+   "kind": "exact_bytes"
+  },
+  {
+   "file": "NiAudioListener.cpp",
+   "gb_sym": "UpdateDownwardPass__15NiAudioListenerFR15NiUpdateProcess",
+   "retail_addr": "0x8044B454",
+   "retail_sym": "fn_8044B454",
+   "size": 64,
+   "kind": "exact_masked"
+  },
+  {
+   "file": "NiAudioListener.cpp",
+   "gb_sym": "CreateObject__15NiAudioListenerFPPCcUi",
+   "retail_addr": "0x80497560",
+   "retail_sym": "fn_80497560",
+   "size": 36,
+   "kind": "exact_masked"
+  },
+  {
+   "file": "NiAudioListener.cpp",
+   "gb_sym": "LoadBinary__15NiAudioListenerFR8NiStream",
+   "retail_addr": "0x803CB234",
+   "retail_sym": "fn_803CB234",
+   "size": 80,
+   "kind": "exact_masked"
+  },
+  {
+   "file": "NiAudioSource.cpp",
+   "gb_sym": "__sinit_\\NiAudioSource_cpp",
+   "retail_addr": "0x803E6D2C",
+   "retail_sym": "fn_803E6D2C",
+   "size": 32,
+   "kind": "exact_masked"
+  },
+  {
+   "file": "NiAudioSource.cpp",
+   "gb_sym": "CreateObject__13NiAudioSourceFPPCcUi",
+   "retail_addr": "0x803E5F8C",
+   "retail_sym": "fn_803E5F8C",
+   "size": 8,
+   "kind": "exact_bytes"
+  },
+  {
+   "file": "NiAudioSource.cpp",
+   "gb_sym": "NiBinaryStreamLoad<Us>__FR14NiBinaryStreamPUsUi_v",
+   "retail_addr": "0x803C4498",
+   "retail_sym": "fn_803C4498",
+   "size": 84,
+   "kind": "exact_bytes"
+  },
+  {
+   "file": "NiAudioSource.cpp",
+   "gb_sym": "NiBinaryStreamLoad<b>__FR14NiBinaryStreamPbUi_v",
+   "retail_addr": "0x803CC248",
+   "retail_sym": "fn_803CC248",
+   "size": 80,
+   "kind": "exact_bytes"
+  },
+  {
+   "file": "NiAudioSource.cpp",
+   "gb_sym": "NiBinaryStreamLoad<i>__FR14NiBinaryStreamPiUi_v",
+   "retail_addr": "0x803BC8B4",
+   "retail_sym": "fn_803BC8B4",
+   "size": 84,
+   "kind": "exact_bytes"
+  },
+  {
+   "file": "NiAudioSource.cpp",
+   "gb_sym": "NiBinaryStreamSave<Us>__FR14NiBinaryStreamPCUsUi_v",
+   "retail_addr": "0x803C457C",
+   "retail_sym": "fn_803C457C",
+   "size": 84,
+   "kind": "exact_bytes"
+  },
+  {
+   "file": "NiAudioSource.cpp",
+   "gb_sym": "NiBinaryStreamSave<b>__FR14NiBinaryStreamPCbUi_v",
+   "retail_addr": "0x803CC2F0",
+   "retail_sym": "fn_803CC2F0",
+   "size": 80,
+   "kind": "exact_bytes"
+  },
+  {
+   "file": "NiAudioSource.cpp",
+   "gb_sym": "NiBinaryStreamSave<i>__FR14NiBinaryStreamPCiUi_v",
+   "retail_addr": "0x803BC918",
+   "retail_sym": "fn_803BC918",
+   "size": 84,
+   "kind": "exact_bytes"
+  },
+  {
+   "file": "NiAudioSource.cpp",
+   "gb_sym": "GetFilename__13NiAudioSourceFv",
+   "retail_addr": "0x80115024",
+   "retail_sym": "fn_80115024",
+   "size": 8,
+   "kind": "exact_bytes"
+  },
+  {
+   "file": "NiAudioSource.cpp",
+   "gb_sym": "SetDirectionVector__13NiAudioSourceFRC8NiPoint3",
+   "retail_addr": "0x8044E4D8",
+   "retail_sym": "fn_8044E4D8",
+   "size": 28,
+   "kind": "exact_masked"
+  },
+  {
+   "file": "NiAudioSource.cpp",
+   "gb_sym": "GetLoopCount__13NiAudioSourceFv",
+   "retail_addr": "0x800E93A4",
+   "retail_sym": "fn_800E93A4",
+   "size": 8,
+   "kind": "exact_bytes"
+  },
+  {
+   "file": "NiAudioSource.cpp",
+   "gb_sym": "SetLoaded__13NiAudioSourceFb",
+   "retail_addr": "0x8049BE34",
+   "retail_sym": "fn_8049BE34",
+   "size": 40,
+   "kind": "exact_masked"
+  },
+  {
+   "file": "NiAudioSource.cpp",
+   "gb_sym": "SetCone__13NiAudioSourceFb",
+   "retail_addr": "0x8049C000",
+   "retail_sym": "fn_8049C000",
+   "size": 40,
+   "kind": "exact_masked"
+  },
+  {
+   "file": "NiAudioSource.cpp",
+   "gb_sym": "SetStreamed__13NiAudioSourceFb",
+   "retail_addr": "0x8049BFD8",
+   "retail_sym": "fn_8049BFD8",
+   "size": 40,
+   "kind": "exact_masked"
+  },
+  {
+   "file": "NiAudioSystem.cpp",
+   "gb_sym": "__dt__62NiTPointerListBase<23NiTPointerAllocator<Ul>,P13NiAudioSource>Fv",
+   "retail_addr": "0x804327E0",
+   "retail_sym": "fn_804327E0",
+   "size": 164,
+   "kind": "exact_masked"
+  },
+  {
+   "file": "NiAudioSystem.cpp",
+   "gb_sym": "__dt__55NiTListBase<23NiTPointerAllocator<Ul>,P13NiAudioSource>Fv",
+   "retail_addr": "0x8041D58C",
+   "retail_sym": "fn_8041D58C",
+   "size": 68,
+   "kind": "exact_masked"
+  },
+  {
+   "file": "NiAudioSystem.cpp",
+   "gb_sym": "__dt__32NiTPointerList<P13NiAudioSource>Fv",
+   "retail_addr": "0x80432738",
+   "retail_sym": "fn_80432738",
+   "size": 168,
+   "kind": "exact_masked"
+  },
+  {
+   "file": "NiAudioSystem.cpp",
+   "gb_sym": "GetListener__13NiAudioSystemFv",
+   "retail_addr": "0x8049B5E8",
+   "retail_sym": "fn_8049B5E8",
+   "size": 8,
+   "kind": "exact_bytes"
+  },
+  {
+   "file": "NiAudioSystem.cpp",
+   "gb_sym": "SaveBinary__13NiAudioSystemFR8NiStream",
+   "retail_addr": "0x804478DC",
+   "retail_sym": "fn_804478DC",
+   "size": 80,
+   "kind": "exact_masked"
+  },
+  {
+   "file": "NiAudioSystem.cpp",
+   "gb_sym": "GetUnitsPerMeter__13NiAudioSystemFv",
+   "retail_addr": "0x8028F4F0",
+   "retail_sym": "fn_8028F4F0",
+   "size": 8,
+   "kind": "exact_bytes"
+  }
+ ]
+}

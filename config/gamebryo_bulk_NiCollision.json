@@ -1,0 +1,216 @@
+{
+ "corelib": "NiCollision",
+ "tested": 44,
+ "compiled_ok": 33,
+ "failed": 11,
+ "total_text_bytes": 179192,
+ "ok": [
+  {
+   "file": "NiBoxBV.cpp",
+   "funcs": 33,
+   "text_bytes": 47576
+  },
+  {
+   "file": "NiBoxCapsuleIntersector.cpp",
+   "funcs": 4,
+   "text_bytes": 1076
+  },
+  {
+   "file": "NiBoxSphereIntersector.cpp",
+   "funcs": 4,
+   "text_bytes": 2012
+  },
+  {
+   "file": "NiCapsule.cpp",
+   "funcs": 8,
+   "text_bytes": 468
+  },
+  {
+   "file": "NiCapsuleBV.cpp",
+   "funcs": 30,
+   "text_bytes": 7584
+  },
+  {
+   "file": "NiCapsuleCapsuleIntersector.cpp",
+   "funcs": 4,
+   "text_bytes": 1388
+  },
+  {
+   "file": "NiCapsuleSphereIntersector.cpp",
+   "funcs": 4,
+   "text_bytes": 1332
+  },
+  {
+   "file": "NiCapsuleTriIntersector.cpp",
+   "funcs": 4,
+   "text_bytes": 1032
+  },
+  {
+   "file": "NiCollisionPCH.cpp",
+   "funcs": 0,
+   "text_bytes": 0
+  },
+  {
+   "file": "NiDistPntBox.cpp",
+   "funcs": 1,
+   "text_bytes": 224
+  },
+  {
+   "file": "NiDistPntPgm.cpp",
+   "funcs": 1,
+   "text_bytes": 2036
+  },
+  {
+   "file": "NiDistPntSeg.cpp",
+   "funcs": 1,
+   "text_bytes": 260
+  },
+  {
+   "file": "NiDistPntTri.cpp",
+   "funcs": 1,
+   "text_bytes": 1532
+  },
+  {
+   "file": "NiDistSegBox.cpp",
+   "funcs": 6,
+   "text_bytes": 3452
+  },
+  {
+   "file": "NiDistSegPgm.cpp",
+   "funcs": 1,
+   "text_bytes": 7408
+  },
+  {
+   "file": "NiDistSegSeg.cpp",
+   "funcs": 1,
+   "text_bytes": 2380
+  },
+  {
+   "file": "NiDistSegTri.cpp",
+   "funcs": 1,
+   "text_bytes": 5776
+  },
+  {
+   "file": "NiDistTriPgm.cpp",
+   "funcs": 1,
+   "text_bytes": 1016
+  },
+  {
+   "file": "NiDistTriTri.cpp",
+   "funcs": 1,
+   "text_bytes": 884
+  },
+  {
+   "file": "NiHalfSpaceBV.cpp",
+   "funcs": 28,
+   "text_bytes": 8908
+  },
+  {
+   "file": "NiIntersector.cpp",
+   "funcs": 4,
+   "text_bytes": 1060
+  },
+  {
+   "file": "NiOBBLeaf.cpp",
+   "funcs": 22,
+   "text_bytes": 10564
+  },
+  {
+   "file": "NiOBBNode.cpp",
+   "funcs": 14,
+   "text_bytes": 7960
+  },
+  {
+   "file": "NiOBBox.cpp",
+   "funcs": 8,
+   "text_bytes": 22676
+  },
+  {
+   "file": "NiOBBRoot.cpp",
+   "funcs": 6,
+   "text_bytes": 772
+  },
+  {
+   "file": "NiParallelogram.cpp",
+   "funcs": 5,
+   "text_bytes": 504
+  },
+  {
+   "file": "NiSegment.cpp",
+   "funcs": 5,
+   "text_bytes": 372
+  },
+  {
+   "file": "NiSphere.cpp",
+   "funcs": 8,
+   "text_bytes": 448
+  },
+  {
+   "file": "NiSphereBV.cpp",
+   "funcs": 25,
+   "text_bytes": 7320
+  },
+  {
+   "file": "NiSphereTriIntersector.cpp",
+   "funcs": 4,
+   "text_bytes": 992
+  },
+  {
+   "file": "NiTrigon.cpp",
+   "funcs": 6,
+   "text_bytes": 716
+  },
+  {
+   "file": "NiTriIntersect.cpp",
+   "funcs": 47,
+   "text_bytes": 22800
+  },
+  {
+   "file": "NiUnionBV.cpp",
+   "funcs": 32,
+   "text_bytes": 6664
+  }
+ ],
+ "sample_errors": [
+  {
+   "file": "NiBoundingVolume.cpp",
+   "err": "#   Error:                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^"
+  },
+  {
+   "file": "NiBox.cpp",
+   "err": "#   Error:                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^"
+  },
+  {
+   "file": "NiCollision.cpp",
+   "err": "#   Error:         ^"
+  },
+  {
+   "file": "NiCollisionData.cpp",
+   "err": "#   Error:                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^"
+  },
+  {
+   "file": "NiCollisionGroup.cpp",
+   "err": "#   Error:         ^"
+  },
+  {
+   "file": "NiCollisionMetrics.cpp",
+   "err": "#   Error:         ^"
+  },
+  {
+   "file": "NiCollisionSDM.cpp",
+   "err": "#   Error:         ^"
+  },
+  {
+   "file": "NiCollisionTraversals.cpp",
+   "err": "#   Error:                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^"
+  },
+  {
+   "file": "NiCollisionUtils.cpp",
+   "err": "#   Error:                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^"
+  },
+  {
+   "file": "NiDrawableBV.cpp",
+   "err": "#   Error:                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^"
+  }
+ ]
+}

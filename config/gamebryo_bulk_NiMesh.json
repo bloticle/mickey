@@ -1,0 +1,91 @@
+{
+ "corelib": "NiMesh",
+ "tested": 29,
+ "compiled_ok": 8,
+ "failed": 21,
+ "total_text_bytes": 33952,
+ "ok": [
+  {
+   "file": "NiDataStream.cpp",
+   "funcs": 74,
+   "text_bytes": 11784
+  },
+  {
+   "file": "NiDataStreamElement.cpp",
+   "funcs": 24,
+   "text_bytes": 6204
+  },
+  {
+   "file": "NiDataStreamFactory.cpp",
+   "funcs": 3,
+   "text_bytes": 524
+  },
+  {
+   "file": "NiDataStreamRef.cpp",
+   "funcs": 32,
+   "text_bytes": 5412
+  },
+  {
+   "file": "NiMeshPCH.cpp",
+   "funcs": 0,
+   "text_bytes": 0
+  },
+  {
+   "file": "NiMeshRequirements.cpp",
+   "funcs": 18,
+   "text_bytes": 5056
+  },
+  {
+   "file": "NiMeshVertexOperators.cpp",
+   "funcs": 17,
+   "text_bytes": 2924
+  },
+  {
+   "file": "NiToolDataStream.cpp",
+   "funcs": 36,
+   "text_bytes": 2048
+  }
+ ],
+ "sample_errors": [
+  {
+   "file": "NiBatchedUpdateProcess.cpp",
+   "err": "#   Error:                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^"
+  },
+  {
+   "file": "NiDataStreamElementLock.cpp",
+   "err": "#   Error:                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^"
+  },
+  {
+   "file": "NiDataStreamPrimitiveLock.cpp",
+   "err": "#   Error:                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^"
+  },
+  {
+   "file": "NiGeometryConverter.cpp",
+   "err": "#   Error:                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^"
+  },
+  {
+   "file": "NiImmediateModeAdapter.cpp",
+   "err": "#   Error:                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^"
+  },
+  {
+   "file": "NiImmediateModeMacro.cpp",
+   "err": "#   Error:                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^"
+  },
+  {
+   "file": "NiInstancingMeshModifier.cpp",
+   "err": "#   Error:                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^"
+  },
+  {
+   "file": "NiInstancingUtilities.cpp",
+   "err": "#   Error:                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^"
+  },
+  {
+   "file": "NiMesh.cpp",
+   "err": "#   Error:                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^"
+  },
+  {
+   "file": "NiMesh2DRenderView.cpp",
+   "err": "#   Error:                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^"
+  }
+ ]
+}

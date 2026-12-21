@@ -1,0 +1,86 @@
+{
+ "corelib": "NiParticle",
+ "tested": 62,
+ "compiled_ok": 7,
+ "failed": 55,
+ "total_text_bytes": 22632,
+ "ok": [
+  {
+   "file": "NiParticlePCH.cpp",
+   "funcs": 0,
+   "text_bytes": 0
+  },
+  {
+   "file": "NiPSBoxEmitter.cpp",
+   "funcs": 23,
+   "text_bytes": 4184
+  },
+  {
+   "file": "NiPSCommonSemantics.cpp",
+   "funcs": 7,
+   "text_bytes": 3108
+  },
+  {
+   "file": "NiPSCylinderEmitter.cpp",
+   "funcs": 23,
+   "text_bytes": 3676
+  },
+  {
+   "file": "NiPSFieldForce.cpp",
+   "funcs": 30,
+   "text_bytes": 4924
+  },
+  {
+   "file": "NiPSForce.cpp",
+   "funcs": 22,
+   "text_bytes": 3512
+  },
+  {
+   "file": "NiPSSphereEmitter.cpp",
+   "funcs": 23,
+   "text_bytes": 3228
+  }
+ ],
+ "sample_errors": [
+  {
+   "file": "NiParticleSDM.cpp",
+   "err": "#   Error:                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^"
+  },
+  {
+   "file": "NiPSAirFieldAirFrictionCtlr.cpp",
+   "err": "#   Error:         ^"
+  },
+  {
+   "file": "NiPSAirFieldForce.cpp",
+   "err": "#   Error:                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^"
+  },
+  {
+   "file": "NiPSAirFieldInheritedVelocityCtlr.cpp",
+   "err": "#   Error:         ^"
+  },
+  {
+   "file": "NiPSAirFieldSpreadCtlr.cpp",
+   "err": "#   Error:         ^"
+  },
+  {
+   "file": "NiPSBombForce.cpp",
+   "err": "#   Error:                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^"
+  },
+  {
+   "file": "NiPSBoundUpdater.cpp",
+   "err": "#   Error:                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^"
+  },
+  {
+   "file": "NiPSCollider.cpp",
+   "err": "#   Error:                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^"
+  },
+  {
+   "file": "NiPSConverter.cpp",
+   "err": "#   Error:                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^"
+  },
+  {
+   "file": "NiPSDragFieldForce.cpp",
+   "err": "#   Error:                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^"
+  }
+ ]
+}
