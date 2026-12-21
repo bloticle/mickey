@@ -1,11 +1,39 @@
 from pathlib import Path
-import subprocess,json,sys
+from concurrent.futures import ThreadPoolExecutor
+import subprocess,json,sys,hashlib,shutil
 from retail import sha,manifest
 def run(*args):
     subprocess.run(args,check=True)
 mw=Path('local/Wii/1.3')
-def compile_unit(src,out,*extra,alignment=4):
+_compile_jobs=[]
+_cache_dir=Path('build/.obj_cache')
+def _compile_key(src,extra,alignment):
+    h=hashlib.sha256()
+    h.update(Path(src).read_bytes())
+    h.update(('\0'.join([str(alignment),*extra])).encode())
+    # Include sibling headers from any -i directory so header edits invalidate cache
+    for i,tok in enumerate(extra):
+        if tok=='-i' and i+1<len(extra):
+            inc=Path(extra[i+1])
+            if inc.is_dir():
+                for hp in sorted(inc.glob('*.h')):
+                    h.update(hp.name.encode())
+                    h.update(hp.read_bytes())
+    return h.hexdigest()
+def _run_compile(job):
+    src,out,extra,alignment=job
+    _cache_dir.mkdir(parents=True,exist_ok=True)
+    cached=_cache_dir/(_compile_key(src,extra,alignment)+'.o')
+    if cached.exists():
+        shutil.copyfile(cached,out)
+        return
     run(mw/'mwcceppc.exe','-proc','gekko','-O4,p','-func_align',str(alignment),'-fp','hard','-Cpp_exceptions','off','-RTTI','off',*extra,'-c',src,'-o',out)
+    shutil.copyfile(out,cached)
+def compile_unit(src,out,*extra,alignment=4):
+    if _compile_jobs is not None:
+        _compile_jobs.append((src,out,list(extra),alignment))
+    else:
+        _run_compile((src,out,list(extra),alignment))
 interface_units = {'InterfaceDefaults', 'InterfaceID', 'InterfaceHooks', 'InterfaceCleanup'}
 interface_source = 'Code/Engine/Components/PropertyInterface.cpp'
 
@@ -15,6 +43,8 @@ def compile_interface(unit, out):
                  '-D'+unit, *[f'-D{name}={label}' for name,label in bindings.items()])
 
 def link(split):
+    global _compile_jobs
+    _compile_jobs=[]
     config=json.loads((split/'config.json').read_text())
     sdk_defs=[f'-D{k}={v}' for k,v in json.loads(Path('config/sdk_bindings.json').read_text()).items()]
     objects=[]
@@ -98,6 +128,13 @@ def link(split):
                              '-DGXSetZCompLoc=fn_805B57B0','-DGXSetPixelFmt=fn_805B57E0',
                              '-DGXSetDither=fn_805B5890','-DGXSetDstAlpha=fn_805B58C0',
                              '-DGXSetFieldMask=fn_805B58F0','-DGXSetFieldMode=fn_805B5930',
+                             '-DGXBeginDisplayList=fn_805B59A0','-DGXEndDisplayList=fn_805B5A60',
+                             '-DGXCallDisplayList=fn_805B5B10',
+                             '-DGXFlush=fn_805B17C0','-DGXGetCPUFifo=fn_805B0520',
+                             '-DGXResetWriteGatherPipe=fn_805B1820',
+                             '-DGXGetFifoCount=fn_805B0660',
+                             '-DGXGetFifoWrap=fn_805B0670','-D__GXSetDirtyState=fn_805B20B0',
+                             '-D__GXSendFlushPrim=fn_805B2480',
                              alignment=16)
             elif name=='Code/ThirdParty/Revolution/EXIBios.c':
                 compile_unit(name,out,'-use_lmw_stmw','off','-inline','auto','-opt','noschedule',
@@ -119,6 +156,11 @@ def link(split):
                              alignment=16)
             elif name=='Code/ThirdParty/Revolution/SISamplingRate.c':
                 compile_unit(name,out,'-use_lmw_stmw','off','-inline','noauto',
+                             '-str','reuse','-enum','int','-sdata','8','-sdata2','8',
+                             *sdk_defs,
+                             alignment=16)
+            elif name=='Code/ThirdParty/Revolution/dvderror.c':
+                compile_unit(name,out,'-use_lmw_stmw','off','-inline','noauto','-ipa','file',
                              '-str','reuse','-enum','int','-sdata','8','-sdata2','8',
                              *sdk_defs,
                              alignment=16)
@@ -221,6 +263,11 @@ def link(split):
             objects.append(out)
         elif unit['object']:
             objects.append(unit['object'])
+    if _compile_jobs:
+        with ThreadPoolExecutor(max_workers=8) as ex:
+            list(ex.map(_run_compile,_compile_jobs))
+        _compile_jobs.clear()
+    _compile_jobs=None
     Path('build/main.rsp').write_text('\n'.join(objects)+'\n')
     lcf=(split/'ldscript.lcf').read_text().replace('(_db_stack_addr + 0x1f) & ~0x1f','_db_stack_addr')
     lcf=lcf.replace('FORCEACTIVE\n{\n','FORCEACTIVE\n{\n    fn_8000FFD0\n    fn_805B6990\n    fn_805B6B30\n')
@@ -235,8 +282,14 @@ def link(split):
 if __name__=='__main__':
     Path('build').mkdir(exist_ok=True)
     split=Path('build/integrated')
-    if '--fresh' in sys.argv:
+    split_stamp=Path('build/.splits_sha')
+    cur_sha=hashlib.sha256(Path('config/splits.txt').read_bytes()+Path('config/symbols.txt').read_bytes()).hexdigest()
+    need_split='--force-split' in sys.argv or not (split/'config.json').exists() or ('--fresh' in sys.argv and (not split_stamp.exists() or split_stamp.read_text().strip()!=cur_sha))
+    if need_split:
+        run(sys.executable,'tools/snap_splits.py')
         run('local/dtk.exe','dol','split','--no-update','-j','4','config/config.yml',split)
+        cur_sha=hashlib.sha256(Path('config/splits.txt').read_bytes()+Path('config/symbols.txt').read_bytes()).hexdigest()
+        split_stamp.write_text(cur_sha)
     link(split)
     from link_rel import module
     module(split)

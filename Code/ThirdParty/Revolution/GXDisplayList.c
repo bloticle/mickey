@@ -27,6 +27,7 @@ extern u32 GXGetFifoCount(GXFifoObj* fifo);
 extern void __GXSendFlushPrim(void);
 
 static GXFifoObj DisplayListFifo;
+static u8 _gx_dl_tail_pad[0x38];
 static GXData SavedGXdata;
 static GXFifoObj OldCPUFifo;
 

@@ -62,7 +62,8 @@ def main():
     lo, hi = int(sys.argv[3], 16), int(sys.argv[4], 16)
     extra = sys.argv[5:]
     cfg = json.loads((ROOT / 'config/flags.json').read_text())[profile]
-    out_obj = ROOT / 'build/_check_tu.o'
+    import os
+    out_obj = ROOT / f'build/_check_tu_{os.getpid()}_{Path(src).stem}.o'
     out_obj.parent.mkdir(exist_ok=True)
     cmd = [str(ROOT / cfg['compiler']), *cfg['flags'], *extra, '-c', src, '-o', str(out_obj)]
     subprocess.run(cmd, check=True)

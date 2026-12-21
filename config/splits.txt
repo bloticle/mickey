@@ -178,6 +178,10 @@ Code/ThirdParty/Revolution/OSMessage.c:
 Code/ThirdParty/Revolution/OSMutex.c:
     .text start:0x805A0570 end:0x805A0984
 
+Code/ThirdParty/Revolution/OSRtc.c:
+    .text start:0x805A1350 end:0x805A1E00
+    .bss start:0x8076BAA0 end:0x8076BAF4
+
 Code/ThirdParty/Revolution/OSSemaphore.c:
     .text start:0x805A1E00 end:0x805A1E58
 
@@ -207,6 +211,22 @@ Code/ThirdParty/Revolution/SISamplingRate.c:
     .data start:0x806E6F10 end:0x806E6FA8
     .sbss start:0x806FD530 end:0x806FD538
 
+Code/ThirdParty/Revolution/mtx.c:
+    .text start:0x805AE080 end:0x805AE724
+    .sdata start:0x806FCDD0 end:0x806FCDD8
+    .sdata2 start:0x806FEF50 end:0x806FEF60
+
+Code/ThirdParty/Revolution/mtxvec.c:
+    .text start:0x805AE730 end:0x805AE7E4
+
+Code/ThirdParty/Revolution/mtx44.c:
+    .text start:0x805AE7F0 end:0x805AE928
+    .sdata2 start:0x806FEF60 end:0x806FEF70
+
+Code/ThirdParty/Revolution/vec.c:
+    .text start:0x805AE930 end:0x805AEACC
+    .sdata2 start:0x806FEF70 end:0x806FEF78
+
 Code/ThirdParty/Revolution/GXFrameBuf.c:
     .text start:0x805B26C0 end:0x805B3298
     .sdata2 start:0x806FEFA0 end:0x806FEFB0
@@ -219,6 +239,10 @@ Code/ThirdParty/Revolution/GXPixel.c:
     .text start:0x805B5380 end:0x805B59A0
     .data start:0x806E8438 end:0x806E8458
     .sdata2 start:0x806FEFF0 end:0x806FF028
+
+Code/ThirdParty/Revolution/GXDisplayList.c:
+    .text start:0x805B59A0 end:0x805B5B84
+    .bss start:0x8076D408 end:0x8076DB40
 
 Code/ThirdParty/Revolution/GXPerf.c:
     .text start:0x805B6170 end:0x805B6BD4
@@ -233,6 +257,12 @@ Code/ThirdParty/Revolution/dvdfs.c:
 Code/ThirdParty/Revolution/dvdqueue.c:
     .text start:0x805BC5F0 end:0x805BC870
     .bss start:0x807727F0 end:0x80772810
+
+Code/ThirdParty/Revolution/dvderror.c:
+    .text start:0x805BC870 end:0x805BD288
+    .data start:0x806E8B80 end:0x806E8BB0
+    .bss start:0x80772820 end:0x80772A80
+    .sbss start:0x806FD738 end:0x806FD748
 
 Code/ThirdParty/Revolution/dvdidutils.c:
     .text start:0x805BD290 end:0x805BD380
@@ -265,9 +295,23 @@ Code/ThirdParty/Revolution/dsp_task.c:
 Code/ThirdParty/Revolution/scapi.c:
     .text start:0x805D16D0 end:0x805D1B78
 
+Code/ThirdParty/Revolution/scapi_prdinfo.c:
+    .text start:0x805D1B80 end:0x805D1E04
+    .data start:0x806F0610 end:0x806F0670
+    .sdata start:0x806FD000 end:0x806FD010
+
 Code/ThirdParty/Revolution/ipcMain.c:
     .text start:0x805D2AC0 end:0x805D2BA8
     .sbss start:0x806FD960 end:0x806FD978
+
+Code/ThirdParty/Revolution/ipcMemory.c:
+    .text start:0x805D4610 end:0x805D4B38
+    .bss start:0x80790BE0 end:0x80790C60
+
+Code/ThirdParty/Revolution/ipcProfile.c:
+    .text start:0x805D4B40 end:0x805D4F4C
+    .bss start:0x80790C60 end:0x807946E0
+    .sbss start:0x806FD988 end:0x806FD990
 
 Code/ThirdParty/MSL/arith.c:
     .text start:0x8000FFC0 end:0x80010224
