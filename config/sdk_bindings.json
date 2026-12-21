@@ -270,5 +270,22 @@
  "__GXCalculateVLim": "fn_805B0F10",
  "__GXSetMatrixIndex": "fn_805B60E0",
  "__GXSetViewport": "fn_805B5EE0",
- "__GXSetProjection": "fn_805B5B90"
+ "__GXSetProjection": "fn_805B5B90",
+ "GXSetTevOp": "fn_805B4CB0",
+ "GXSetTevColorIn": "fn_805B4D50",
+ "GXSetTevAlphaIn": "fn_805B4D90",
+ "GXSetTevColorOp": "fn_805B4DD0",
+ "GXSetTevAlphaOp": "fn_805B4E30",
+ "GXSetTevColor": "fn_805B4E90",
+ "GXSetTevColorS10": "fn_805B4EF0",
+ "GXSetTevKColor": "fn_805B4F60",
+ "GXSetTevKColorSel": "fn_805B4FC0",
+ "GXSetTevKAlphaSel": "fn_805B5010",
+ "GXSetTevSwapMode": "fn_805B5060",
+ "GXSetTevSwapModeTable": "fn_805B50A0",
+ "GXSetAlphaCompare": "fn_805B5120",
+ "GXSetZTexture": "fn_805B5160",
+ "GXSetTevOrder": "fn_805B51F0",
+ "GXSetNumTevStages": "fn_805B5350",
+ "NANDInitBanner": "fn_805CF140"
 }
