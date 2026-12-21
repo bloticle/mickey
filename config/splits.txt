@@ -356,3 +356,132 @@ Code/ThirdParty/zlib/trees.c:
     .text start:0x8013B2FC end:0x8013D624
     .rodata start:0x80659180 end:0x80659BB8
     .data start:0x806A91A0 end:0x806A91E0
+
+Code/ThirdParty/MSL/mem_funcs.c:
+    .text start:0x80015048 end:0x8001525C
+
+Code/ThirdParty/MSL/math_api.c:
+    .text start:0x8001525C end:0x800152F0
+
+Code/ThirdParty/MSL/wstring.c:
+    .text start:0x8001FE14 end:0x8001FF24
+
+Code/ThirdParty/MSL/scalbn.c:
+    .text start:0x80020148 end:0x80020188
+
+Code/ThirdParty/MSL/e_acos.c:
+    .text start:0x80020188 end:0x80020454
+    .sdata2 start:0x806FDC10 end:0x806FDC98
+
+Code/ThirdParty/MSL/e_asin.c:
+    .text start:0x80020454 end:0x800206EC
+    .sdata2 start:0x806FDC98 end:0x806FDD20
+
+Code/ThirdParty/MSL/e_atan2.c:
+    .text start:0x800206EC end:0x80020944
+    .sdata2 start:0x806FDD20 end:0x806FDD78
+
+Code/ThirdParty/MSL/e_cosh.c:
+    .text start:0x80020944 end:0x80020A78
+    .sdata2 start:0x806FDD78 end:0x806FDD98
+
+Code/ThirdParty/MSL/e_exp.c:
+    .text start:0x80020A78 end:0x80020CA8
+    .rodata start:0x8064D618 end:0x8064D648
+    .sdata2 start:0x806FDD98 end:0x806FDE10
+
+Code/ThirdParty/MSL/e_fmod.c:
+    .text start:0x80020CA8 end:0x80021028
+    .rodata start:0x8064D648 end:0x8064D658
+
+Code/ThirdParty/MSL/e_log.c:
+    .text start:0x80021028 end:0x800212DC
+    .sdata2 start:0x806FDE10 end:0x806FDE90
+    .sbss start:0x806FD210 end:0x806FD218
+
+Code/ThirdParty/MSL/e_log10.c:
+    .text start:0x800212DC end:0x800213F0
+    .sdata2 start:0x806FDE90 end:0x806FDEC0
+    .sbss start:0x806FD218 end:0x806FD220
+
+Code/ThirdParty/MSL/e_pow.c:
+    .text start:0x800213F0 end:0x80021C04
+    .rodata start:0x8064D658 end:0x8064D688
+    .sdata2 start:0x806FDEC0 end:0x806FDFD0
+
+Code/ThirdParty/MSL/e_rem_pio2.c:
+    .text start:0x80021C04 end:0x80021F88
+    .rodata start:0x8064D688 end:0x8064D810
+    .sdata2 start:0x806FDFD0 end:0x806FE028
+
+Code/ThirdParty/MSL/e_sinh.c:
+    .text start:0x80021F88 end:0x800220E8
+    .sdata2 start:0x806FE028 end:0x806FE050
+
+Code/ThirdParty/MSL/k_cos.c:
+    .text start:0x800220E8 end:0x800221F8
+    .sdata2 start:0x806FE050 end:0x806FE098
+
+Code/ThirdParty/MSL/k_rem_pio2.c:
+    .text start:0x800221F8 end:0x800238B0
+    .rodata start:0x8064D810 end:0x8064D860
+    .sdata2 start:0x806FE098 end:0x806FE0D8
+
+Code/ThirdParty/MSL/k_sin.c:
+    .text start:0x800238B0 end:0x80023970
+    .sdata2 start:0x806FE0D8 end:0x806FE110
+
+Code/ThirdParty/MSL/k_tan.c:
+    .text start:0x80023970 end:0x80023BC0
+    .rodata start:0x8064D860 end:0x8064D8C8
+    .sdata2 start:0x806FE110 end:0x806FE148
+
+Code/ThirdParty/MSL/s_atan.c:
+    .text start:0x80023BC0 end:0x80023DF0
+    .rodata start:0x8064D8C8 end:0x8064D960
+    .sdata2 start:0x806FE148 end:0x806FE170
+
+Code/ThirdParty/MSL/s_ceil.c:
+    .text start:0x80023DF0 end:0x80023F3C
+    .sdata2 start:0x806FE170 end:0x806FE180
+
+Code/ThirdParty/MSL/s_copysign.c:
+    .text start:0x80023F3C end:0x80023F68
+
+Code/ThirdParty/MSL/s_cos.c:
+    .text start:0x80023F68 end:0x80024030
+    .sdata2 start:0x806FE180 end:0x806FE188
+
+Code/ThirdParty/MSL/s_expm1.c:
+    .text start:0x80024030 end:0x80024354
+    .sdata2 start:0x806FE188 end:0x806FE248
+
+Code/ThirdParty/MSL/s_floor.c:
+    .text start:0x80024354 end:0x800244A4
+    .sdata2 start:0x806FE248 end:0x806FE258
+
+Code/ThirdParty/MSL/s_frexp.c:
+    .text start:0x800244A4 end:0x8002452C
+    .sdata2 start:0x806FE258 end:0x806FE260
+
+Code/ThirdParty/MSL/s_ldexp.c:
+    .text start:0x8002452C end:0x80024698
+    .sdata2 start:0x806FE260 end:0x806FE288
+
+Code/ThirdParty/MSL/s_modf.c:
+    .text start:0x80024698 end:0x80024794
+
+Code/ThirdParty/MSL/s_sin.c:
+    .text start:0x80024794 end:0x80024860
+    .sdata2 start:0x806FE288 end:0x806FE290
+
+Code/ThirdParty/MSL/s_tan.c:
+    .text start:0x80024860 end:0x800248D8
+    .sdata2 start:0x806FE290 end:0x806FE298
+
+Code/ThirdParty/MSL/s_tanh.c:
+    .text start:0x800248D8 end:0x800249D0
+    .sdata2 start:0x806FE298 end:0x806FE2B0
+
+Code/ThirdParty/MSL/w_math.c:
+    .text start:0x800249D0 end:0x800249F8

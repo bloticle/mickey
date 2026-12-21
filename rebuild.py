@@ -100,7 +100,10 @@ def link(split):
                              '-D__msl_mod=fn_800101C8',
                              '-Dabs=fn_8000FFC0','-Ddiv=fn_8000FFD0','-Dldiv=fn_80010150',
                              '-Dtime2tm=fn_8001C26C','-D__tm2time=fn_8001C440',
-                             '-D__empty_str=lbl_806FDBC0')
+                             '-D__empty_str=lbl_806FDBC0',
+                             '-Dsqrt=fn_800071F0',
+                             '-D__float_nan=lbl_806FC540',
+                             *sdk_defs)
             elif name.startswith('Code/ThirdParty/Revolution/GX'):
                 compile_unit(name,out,'-i','Code/ThirdParty/Revolution',
                              '-use_lmw_stmw','off','-inline','noauto',
