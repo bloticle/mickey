@@ -253,5 +253,22 @@
  "fmod": "fn_800249E4",
  "log": "fn_800249E8",
  "log10": "fn_800249EC",
- "sinh": "fn_800249F4"
+ "sinh": "fn_800249F4",
+ "__GXSetDirtyState": "fn_805B20B0",
+ "GXBegin": "fn_805B2330",
+ "__GXSendFlushPrim": "fn_805B2480",
+ "GXSetLineWidth": "fn_805B2560",
+ "GXSetPointSize": "fn_805B25A0",
+ "GXEnableTexOffsets": "fn_805B25E0",
+ "GXSetCullMode": "fn_805B2620",
+ "GXSetCoPlanar": "fn_805B2650",
+ "__GXSetGenMode": "fn_805B2690",
+ "__GXSetSUTexRegs": "fn_805B42E0",
+ "__GXUpdateBPMask": "fn_805B4C40",
+ "__GXSetVCD": "fn_805B0E60",
+ "__GXSetVAT": "fn_805B13F0",
+ "__GXCalculateVLim": "fn_805B0F10",
+ "__GXSetMatrixIndex": "fn_805B60E0",
+ "__GXSetViewport": "fn_805B5EE0",
+ "__GXSetProjection": "fn_805B5B90"
 }

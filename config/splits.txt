@@ -227,6 +227,9 @@ Code/ThirdParty/Revolution/vec.c:
     .text start:0x805AE930 end:0x805AEACC
     .sdata2 start:0x806FEF70 end:0x806FEF78
 
+Code/ThirdParty/Revolution/GXGeometry.c:
+    .text start:0x805B20B0 end:0x805B26B4
+
 Code/ThirdParty/Revolution/GXFrameBuf.c:
     .text start:0x805B26C0 end:0x805B3298
     .sdata2 start:0x806FEFA0 end:0x806FEFB0

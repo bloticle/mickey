@@ -138,6 +138,7 @@ def link(split):
                              '-DGXGetFifoCount=fn_805B0660',
                              '-DGXGetFifoWrap=fn_805B0670','-D__GXSetDirtyState=fn_805B20B0',
                              '-D__GXSendFlushPrim=fn_805B2480',
+                             *sdk_defs,
                              alignment=16)
             elif name=='Code/ThirdParty/Revolution/EXIBios.c':
                 compile_unit(name,out,'-use_lmw_stmw','off','-inline','auto','-opt','noschedule',
