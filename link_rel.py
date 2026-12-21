@@ -303,7 +303,7 @@ def module(split):
     run('local/dtk.exe','rel','make','-c','config/config.yml','build/main.elf',name+'.plf')
     target=next(key for key in manifest if key.endswith('.rel'))
     built=Path(name+'.rel')
-    if sha(built)!=manifest[target]['sha256']:
+    if '--mod' not in sys.argv and sha(built)!=manifest[target]['sha256']:
         raise SystemExit('REL differs')
     out=Path('build/SEME4Q')/target
     out.parent.mkdir(parents=True,exist_ok=True)
