@@ -191,6 +191,7 @@ Code/ThirdParty/Revolution/OSTime.c:
 Code/ThirdParty/Revolution/EXIBios.c:
     .text start:0x805A6090 end:0x805A7988
     .data start:0x806E6E58 end:0x806E6EA0
+    .sdata start:0x806FCD88 end:0x806FCD90
     .bss start:0x8076C8D0 end:0x8076C990
     .sbss start:0x806FD508 end:0x806FD510
 

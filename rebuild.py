@@ -16,6 +16,7 @@ def compile_interface(unit, out):
 
 def link(split):
     config=json.loads((split/'config.json').read_text())
+    sdk_defs=[f'-D{k}={v}' for k,v in json.loads(Path('config/sdk_bindings.json').read_text()).items()]
     objects=[]
     for unit in config['units']:
         if unit['name']=='__init_cpp_exceptions.cpp':
@@ -101,13 +102,10 @@ def link(split):
             elif name=='Code/ThirdParty/Revolution/EXIBios.c':
                 compile_unit(name,out,'-use_lmw_stmw','off','-inline','auto','-opt','noschedule',
                              '-str','reuse','-enum','int','-sdata','8','-sdata2','8',
-                             
-                             
                              '-D__OSGetInterruptHandler=fn_8059E970',
-                             
-                             
                              '-DOSGetAppType=fn_80599190',
-                             
+                             '-DEXISetExiCallback=fn_805A6830',
+                             *sdk_defs,
                              alignment=16)
             elif name=='Code/ThirdParty/Revolution/dvdfs.c':
                 compile_unit(name,out,'-use_lmw_stmw','off','-inline','noauto','-ipa','file',
@@ -116,27 +114,27 @@ def link(split):
                              
                              '-DOSWakeupThread=fn_805A33B0',
                              '-DDVDReadAbsAsyncPrio=fn_805BB720','-DDVDCancel=fn_805BBE30',
-                             '-D_current_locale=lbl_8069F790',
+                             '-D__DVDShift=__DVDLayoutFormat',
+                             *sdk_defs,
                              alignment=16)
             elif name=='Code/ThirdParty/Revolution/SISamplingRate.c':
                 compile_unit(name,out,'-use_lmw_stmw','off','-inline','noauto',
                              '-str','reuse','-enum','int','-sdata','8','-sdata2','8',
-                             
-                             
-                             
+                             *sdk_defs,
                              alignment=16)
             elif name=='Code/ThirdParty/Revolution/dvdqueue.c':
                 compile_unit(name,out,'-use_lmw_stmw','off','-inline','auto','-ipa','file',
                              '-str','reuse','-enum','int','-sdata','8','-sdata2','8',
-                             
+                             *sdk_defs,
                              alignment=16)
             elif name.startswith('Code/ThirdParty/Revolution/dvd'):
                 compile_unit(name,out,'-use_lmw_stmw','off','-inline','noauto','-ipa','file',
                              '-str','reuse','-enum','int','-sdata','8','-sdata2','8',
-                             
                              '-Dstrncmp=fn_80019340',
                              '-DSCGetProductGameRegion=fn_805D1D80',
-                             
+                             '-D__DVD_FatalMsgJP=lbl_8069DC08',
+                             '-D__DVD_FatalMsgEU=lbl_8069DC24',
+                             *sdk_defs,
                              alignment=16)
             elif name.startswith('Code/ThirdParty/Revolution/'):
                 compile_unit(name,out,'-use_lmw_stmw','off','-inline','auto',
@@ -198,6 +196,7 @@ def link(split):
                              '-D__OSTimeToSystemTime=fn_805A3680','-DOSTicksToCalendarTime=fn_805A36E0',
                              '-D__DVDTestAlarm=fn_805BC5B0',
                              '-D__OSFpscrEnableBits=lbl_806FCD38',
+                             *sdk_defs,
                              alignment=16)
             elif name.startswith('Code/ThirdParty/zlib/'):
                 compile_unit(name,out,'-i','Code/ThirdParty/zlib','-Cpp_exceptions','on','-use_lmw_stmw','on','-inline','noauto',
@@ -224,7 +223,7 @@ def link(split):
             objects.append(unit['object'])
     Path('build/main.rsp').write_text('\n'.join(objects)+'\n')
     lcf=(split/'ldscript.lcf').read_text().replace('(_db_stack_addr + 0x1f) & ~0x1f','_db_stack_addr')
-    lcf=lcf.replace('FORCEACTIVE\n{\n','FORCEACTIVE\n{\n    fn_805B6990\n    fn_805B6B30\n')
+    lcf=lcf.replace('FORCEACTIVE\n{\n','FORCEACTIVE\n{\n    fn_8000FFD0\n    fn_805B6990\n    fn_805B6B30\n')
     Path('build/main.lcf').write_text(lcf)
     run(mw/'mwldeppc.exe','-nodefaults','-fp','hardware','-lcf','build/main.lcf','-o','build/main.elf','@build/main.rsp')
     out=Path('build/SEME4Q/sys/main.dol')

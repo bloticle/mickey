@@ -1,0 +1,200 @@
+typedef unsigned char u8;
+typedef unsigned short u16;
+typedef unsigned long u32;
+typedef signed long s32;
+typedef unsigned long long u64;
+typedef volatile unsigned short vu16;
+typedef volatile unsigned long vu32;
+
+typedef int BOOL;
+#define TRUE 1
+#define FALSE 0
+
+#define OS_BUS_CLOCK (*(u32*)0x800000F8)
+#define OS_TIMER_CLOCK (OS_BUS_CLOCK / 4)
+#define OSTicksToMicroseconds(ticks) (((ticks) * 8) / (OS_TIMER_CLOCK / 125000))
+
+extern u32 OSGetTick(void);
+extern void* OSGetArenaHi(void);
+extern void DCFlushRange(void* addr, u32 nBytes);
+extern void* memcpy(void* dst, const void* src, u32 n);
+extern BOOL __OSInIPL;
+
+static u8 DspInitCode[128] = {
+    0x02, 0x9F, 0x00, 0x10, 0x02, 0x9F, 0x00, 0x33,
+    0x02, 0x9F, 0x00, 0x34, 0x02, 0x9F, 0x00, 0x35,
+    0x02, 0x9F, 0x00, 0x36, 0x02, 0x9F, 0x00, 0x37,
+    0x02, 0x9F, 0x00, 0x38, 0x02, 0x9F, 0x00, 0x39,
+    0x12, 0x06, 0x12, 0x03, 0x12, 0x04, 0x12, 0x05,
+    0x00, 0x80, 0x80, 0x00, 0x00, 0x88, 0xFF, 0xFF,
+    0x00, 0x84, 0x10, 0x00, 0x00, 0x64, 0x00, 0x1D,
+    0x02, 0x18, 0x00, 0x00, 0x81, 0x00, 0x1C, 0x1E,
+    0x00, 0x44, 0x1B, 0x1E, 0x00, 0x84, 0x08, 0x00,
+    0x00, 0x64, 0x00, 0x27, 0x19, 0x1E, 0x00, 0x00,
+    0x00, 0xDE, 0xFF, 0xFC, 0x02, 0xA0, 0x80, 0x00,
+    0x02, 0x9C, 0x00, 0x28, 0x16, 0xFC, 0x00, 0x54,
+    0x16, 0xFD, 0x43, 0x48, 0x00, 0x21, 0x02, 0xFF,
+    0x02, 0xFF, 0x02, 0xFF, 0x02, 0xFF, 0x02, 0xFF,
+    0x02, 0xFF, 0x02, 0xFF, 0x00, 0x00, 0x00, 0x00,
+    0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00,
+};
+
+#define ACR_REG(off) (*(vu32*)(0xCD800000 + (off)))
+#define DSP_REG(off) (*(vu16*)(0xCC005000 + (off)))
+#define DSP_REG32(off) (*(vu32*)(0xCC005000 + (off)))
+
+static inline void WaitUs(u32 us) {
+    u32 start = OSGetTick();
+    while (OSTicksToMicroseconds(OSGetTick() - start) < us) {
+    }
+}
+
+void __AIClockInit(BOOL compat) {
+    u32 reg;
+
+    reg = ACR_REG(0x180);
+    reg = reg & ~0x100;
+    reg = reg | (compat << 8);
+    reg = reg & ~0x80;
+    ACR_REG(0x180) = reg;
+
+    reg = ACR_REG(0x1D0);
+    reg &= ~0xC0000000;
+    ACR_REG(0x1D0) = reg;
+
+    WaitUs(100);
+
+    if (!compat) {
+        reg = ACR_REG(0x1CC);
+        reg &= ~0x0003FFC0;
+        reg |= 0x00000FC0;
+        reg &= ~0x3F;
+        reg &= ~0x07FC0000;
+        reg |= 0x04640000;
+        ACR_REG(0x1CC) = reg;
+    } else {
+        reg = ACR_REG(0x1CC);
+        reg &= ~0x0003FFC0;
+        reg |= 0x0000FFC0;
+        reg &= ~0x3F;
+        reg |= 0xE;
+        reg &= ~0x07FC0000;
+        reg |= 0x04B00000;
+        ACR_REG(0x1CC) = reg;
+    }
+
+    WaitUs(100);
+
+    reg = ACR_REG(0x1D0);
+    reg &= ~0x10000000;
+    ACR_REG(0x1D0) = reg;
+
+    WaitUs(1000);
+
+    reg = ACR_REG(0x1D0);
+    reg = (reg & ~0x40000000) | 0x40000000;
+    ACR_REG(0x1D0) = reg;
+
+    WaitUs(1000);
+
+    reg = ACR_REG(0x1D0);
+    reg = (reg & ~0x80000000) | 0x80000000;
+    ACR_REG(0x1D0) = reg;
+
+    WaitUs(1000);
+}
+
+void __OSInitAudioSystem(void) {
+    u32 tick;
+    u16 reg;
+
+    if (!__OSInIPL) {
+        __AIClockInit(TRUE);
+    }
+
+    memcpy((u8*)OSGetArenaHi() - 0x80, (void*)0x81000000, 0x80);
+    memcpy((void*)0x81000000, DspInitCode, 0x80);
+    DCFlushRange((void*)0x81000000, 0x80);
+
+    DSP_REG(0x12) = 0x43;
+    DSP_REG(0x0A) = 0x8AC;
+    DSP_REG(0x0A) |= 0x1;
+    while (DSP_REG(0x0A) & 0x1) {
+    }
+
+    DSP_REG(0x00) = 0;
+    while (((DSP_REG(0x04) << 16) | DSP_REG(0x06)) & 0x80000000) {
+    }
+
+    DSP_REG32(0x20) = 0x01000000;
+    DSP_REG32(0x24) = 0;
+    DSP_REG32(0x28) = 0x20;
+    reg = DSP_REG(0x0A);
+    while (!(reg & 0x20)) {
+        reg = DSP_REG(0x0A);
+    }
+    DSP_REG(0x0A) = reg;
+
+    tick = OSGetTick();
+    while ((s32)(OSGetTick() - tick) < 2194) {
+    }
+
+    DSP_REG32(0x20) = 0x01000000;
+    DSP_REG32(0x24) = 0;
+    DSP_REG32(0x28) = 0x20;
+    reg = DSP_REG(0x0A);
+    while (!(reg & 0x20)) {
+        reg = DSP_REG(0x0A);
+    }
+    DSP_REG(0x0A) = reg;
+
+    DSP_REG(0x0A) = DSP_REG(0x0A) & ~0x800U;
+    while (DSP_REG(0x0A) & 0x400) {
+    }
+
+    DSP_REG(0x0A) = DSP_REG(0x0A) & ~0x4U;
+    reg = DSP_REG(0x04);
+    while (!(reg & 0x8000)) {
+        reg = DSP_REG(0x04);
+    }
+
+    (void)DSP_REG(0x06);
+    DSP_REG(0x0A) |= 0x4;
+    DSP_REG(0x0A) = 0x8AC;
+    DSP_REG(0x0A) |= 0x1;
+    while (DSP_REG(0x0A) & 0x1) {
+    }
+
+    memcpy((void*)0x81000000, (u8*)OSGetArenaHi() - 0x80, 0x80);
+}
+
+void __OSStopAudioSystem(void) {
+    u32 tick;
+    u16 reg;
+
+    DSP_REG(0x0A) = 0x804;
+    DSP_REG(0x36) &= ~0x8000;
+    reg = DSP_REG(0x0A);
+    while (reg & 0x400) {
+        reg = DSP_REG(0x0A);
+    }
+    reg = DSP_REG(0x0A);
+    while (reg & 0x200) {
+        reg = DSP_REG(0x0A);
+    }
+
+    DSP_REG(0x0A) = 0x8AC;
+    DSP_REG(0x00) = 0;
+    while (((DSP_REG(0x04) << 16) | DSP_REG(0x06)) & 0x80000000) {
+    }
+
+    tick = OSGetTick();
+    while ((s32)(OSGetTick() - tick) < 44) {
+    }
+
+    DSP_REG(0x0A) |= 0x1;
+    reg = DSP_REG(0x0A);
+    while (reg & 0x1) {
+        reg = DSP_REG(0x0A);
+    }
+}

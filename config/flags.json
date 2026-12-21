@@ -1,0 +1,35 @@
+{
+  "lua": {
+    "compiler": "local/Wii/1.3/mwcceppc.exe",
+    "flags": ["-proc", "gekko", "-O4,p", "-func_align", "4", "-fp", "hard", "-Cpp_exceptions", "off", "-RTTI", "off", "-use_lmw_stmw", "on", "-inline", "noauto", "-str", "pool,readonly", "-enum", "int", "-sdata", "0", "-sdata2", "0"]
+  },
+  "zlib": {
+    "compiler": "local/Wii/1.3/mwcceppc.exe",
+    "flags": ["-proc", "gekko", "-O4,p", "-func_align", "4", "-fp", "hard", "-Cpp_exceptions", "on", "-RTTI", "off", "-use_lmw_stmw", "on", "-inline", "noauto", "-str", "pool,readonly", "-enum", "int", "-sdata", "0", "-sdata2", "0"]
+  },
+  "msl": {
+    "compiler": "local/Wii/1.3/mwcceppc.exe",
+    "flags": ["-proc", "gekko", "-O4,p", "-func_align", "4", "-fp", "hard", "-Cpp_exceptions", "off", "-RTTI", "off", "-use_lmw_stmw", "on", "-inline", "auto", "-str", "pool,readonly", "-enum", "int", "-sdata", "8", "-sdata2", "8"]
+  },
+  "rvl_os": {
+    "compiler": "local/Wii/1.3/mwcceppc.exe",
+    "flags": ["-proc", "gekko", "-O4,p", "-func_align", "16", "-fp", "hard", "-Cpp_exceptions", "off", "-RTTI", "off", "-use_lmw_stmw", "off", "-inline", "auto", "-str", "reuse", "-enum", "int", "-sdata", "8", "-sdata2", "8"]
+  },
+  "rvl_gx": {
+    "compiler": "local/Wii/1.3/mwcceppc.exe",
+    "flags": ["-proc", "gekko", "-O4,p", "-func_align", "16", "-fp", "hard", "-Cpp_exceptions", "off", "-RTTI", "off", "-use_lmw_stmw", "off", "-inline", "noauto", "-str", "pool,readonly", "-enum", "int", "-sdata", "8", "-sdata2", "8"],
+    "notes": "GXMisc/GXGeometry use -inline auto; GXBump uses local/Wii/1.0/mwcceppc.exe; GXPerf uses #pragma scheduling off"
+  },
+  "rvl_dvd": {
+    "compiler": "local/Wii/1.3/mwcceppc.exe",
+    "flags": ["-proc", "gekko", "-O4,p", "-func_align", "16", "-fp", "hard", "-Cpp_exceptions", "off", "-RTTI", "off", "-use_lmw_stmw", "off", "-inline", "noauto", "-ipa", "file", "-str", "reuse", "-enum", "int", "-sdata", "8", "-sdata2", "8"]
+  },
+  "rvl_exi": {
+    "compiler": "local/Wii/1.3/mwcceppc.exe",
+    "flags": ["-proc", "gekko", "-O4,p", "-opt", "noschedule", "-func_align", "16", "-fp", "hard", "-Cpp_exceptions", "off", "-RTTI", "off", "-use_lmw_stmw", "off", "-inline", "auto", "-str", "reuse", "-enum", "int", "-sdata", "8", "-sdata2", "8"]
+  },
+  "kynapse": {
+    "compiler": "local/Wii/1.3/mwcceppc.exe",
+    "flags": ["-proc", "gekko", "-O4,p", "-schedule", "off", "-func_align", "4", "-fp", "hard", "-Cpp_exceptions", "off", "-RTTI", "off", "-sdata", "0", "-sdata2", "0"]
+  }
+}
