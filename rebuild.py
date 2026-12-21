@@ -287,7 +287,7 @@ def link(split):
     out.parent.mkdir(parents=True,exist_ok=True)
     run('local/dtk.exe','elf2dol','build/main.elf',out)
     print(sha(out))
-    if sha(out)!=manifest['sys/main.dol']['sha256']:
+    if '--mod' not in sys.argv and sha(out)!=manifest['sys/main.dol']['sha256']:
         raise SystemExit('DOL differs')
 if __name__=='__main__':
     Path('build').mkdir(exist_ok=True)
@@ -303,4 +303,5 @@ if __name__=='__main__':
     link(split)
     from link_rel import module
     module(split)
-    run(sys.executable,'retail.py','verify')
+    if '--mod' not in sys.argv:
+        run(sys.executable,'retail.py','verify')
