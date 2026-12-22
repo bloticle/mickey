@@ -34,6 +34,11 @@ def load_text():
 def s16(x):
     return x - 0x10000 if x & 0x8000 else x
 
+def ptr_offset(x):
+    """Spell a signed PPC D-form displacement as ordinary pointer arithmetic."""
+    x = s16(x)
+    return f" - 0x{-x:X}" if x < 0 else f" + 0x{x:X}"
+
 def decompile(words, name):
     n = len(words)
     if n == 1 and words[0] == 0x4E800020:
@@ -42,31 +47,55 @@ def decompile(words, name):
         w = words[0]
         imm = s16(w & 0xFFFF)
         uimm = w & 0xFFFF
+        offset = ptr_offset(uimm)
         op = w & 0xFFFF0000
         if op == 0x38600000:
             return "return_imm", f'extern "C" int {name}(void) {{ return {imm}; }}\n'
         if op == 0x80630000:
-            return "getter_u32", f'extern "C" unsigned int {name}(const unsigned char* self) {{ return *(const unsigned int*)(self + 0x{uimm:X}); }}\n'
+            return "getter_u32", f'extern "C" unsigned int {name}(const unsigned char* self) {{ return *(const unsigned int*)(self{offset}); }}\n'
         if op == 0x88630000:
-            return "getter_u8", f'extern "C" unsigned char {name}(const unsigned char* self) {{ return *(const unsigned char*)(self + 0x{uimm:X}); }}\n'
+            return "getter_u8", f'extern "C" unsigned char {name}(const unsigned char* self) {{ return *(const unsigned char*)(self{offset}); }}\n'
         if op == 0xA0630000:
-            return "getter_u16", f'extern "C" unsigned short {name}(const unsigned char* self) {{ return *(const unsigned short*)(self + 0x{uimm:X}); }}\n'
+            return "getter_u16", f'extern "C" unsigned short {name}(const unsigned char* self) {{ return *(const unsigned short*)(self{offset}); }}\n'
         if op == 0xA8630000:
-            return "getter_s16", f'extern "C" short {name}(const unsigned char* self) {{ return *(const short*)(self + 0x{uimm:X}); }}\n'
+            return "getter_s16", f'extern "C" short {name}(const unsigned char* self) {{ return *(const short*)(self{offset}); }}\n'
         if op == 0xC0230000:
-            return "getter_f32", f'extern "C" float {name}(const unsigned char* self) {{ return *(const float*)(self + 0x{uimm:X}); }}\n'
+            return "getter_f32", f'extern "C" float {name}(const unsigned char* self) {{ return *(const float*)(self{offset}); }}\n'
         if op == 0x38630000:
-            return "this_plus_off", f'extern "C" unsigned char* {name}(unsigned char* self) {{ return self + 0x{uimm:X}; }}\n'
+            return "this_plus_off", f'extern "C" unsigned char* {name}(unsigned char* self) {{ return self{offset}; }}\n'
         if op == 0x90830000:
-            return "setter_u32", f'extern "C" void {name}(unsigned char* self, unsigned int v) {{ *(unsigned int*)(self + 0x{uimm:X}) = v; }}\n'
+            return "setter_u32", f'extern "C" void {name}(unsigned char* self, unsigned int v) {{ *(unsigned int*)(self{offset}) = v; }}\n'
         if op == 0x98830000:
-            return "setter_u8", f'extern "C" void {name}(unsigned char* self, unsigned char v) {{ *(unsigned char*)(self + 0x{uimm:X}) = v; }}\n'
+            return "setter_u8", f'extern "C" void {name}(unsigned char* self, unsigned char v) {{ *(unsigned char*)(self{offset}) = v; }}\n'
         if op == 0xB0830000:
-            return "setter_u16", f'extern "C" void {name}(unsigned char* self, unsigned short v) {{ *(unsigned short*)(self + 0x{uimm:X}) = v; }}\n'
+            return "setter_u16", f'extern "C" void {name}(unsigned char* self, unsigned short v) {{ *(unsigned short*)(self{offset}) = v; }}\n'
         if op == 0xD0230000:
-            return "setter_f32", f'extern "C" void {name}(unsigned char* self, float v) {{ *(float*)(self + 0x{uimm:X}) = v; }}\n'
+            return "setter_f32", f'extern "C" void {name}(unsigned char* self, float v) {{ *(float*)(self{offset}) = v; }}\n'
     if n == 3 and words[2] == 0x4E800020:
         w0, w1 = words[0], words[1]
+        # Absolute-address helpers generated from a constant pointer or global.
+        # Addi uses a signed displacement while ori uses its unsigned immediate.
+        if (w0 & 0xFFFF0000) == 0x3C600000:
+            hi = w0 & 0xFFFF
+            if (w1 & 0xFFFF0000) == 0x38630000:
+                addr = ((hi << 16) + s16(w1 & 0xFFFF)) & 0xFFFFFFFF
+                return "return_abs_ptr", f'extern "C" unsigned char* {name}(void) {{ return (unsigned char*)0x{addr:08X}; }}\n'
+            if (w1 & 0xFFFF0000) == 0x60630000:
+                addr = (hi << 16) | (w1 & 0xFFFF)
+                return "return_abs_ptr", f'extern "C" unsigned char* {name}(void) {{ return (unsigned char*)0x{addr:08X}; }}\n'
+            # Global scalar getters. The address is the lis base plus the
+            # signed D-form displacement used by the load instruction.
+            if (w1 & 0xFFFF0000) in (0x80630000, 0x88630000, 0xA0630000, 0xA8630000, 0xC0230000):
+                addr = ((hi << 16) + s16(w1 & 0xFFFF)) & 0xFFFFFFFF
+                typ = {
+                    0x80630000: ("global_u32", "unsigned int"),
+                    0x88630000: ("global_u8", "unsigned char"),
+                    0xA0630000: ("global_u16", "unsigned short"),
+                    0xA8630000: ("global_s16", "short"),
+                    0xC0230000: ("global_f32", "float"),
+                }[w1 & 0xFFFF0000]
+                kind, ctype = typ
+                return kind, f'extern "C" {ctype} {name}(void) {{ return *({ctype}*)0x{addr:08X}; }}\n'
         if (w0 & 0xFFFF0000) == 0x80630000 and (w1 & 0xFFFF0000) == 0x38630000:
             o0 = s16(w0 & 0xFFFF)
             o1 = s16(w1 & 0xFFFF)
@@ -134,6 +163,12 @@ def main():
         for addr, sz, name, kind, words, _ in chunk:
             if syms.get(name) == struct.pack(f">{len(words)}I", *words):
                 verified.append({"addr": f"0x{addr:08X}", "size": sz, "name": name, "kind": kind})
+        # Only expose implementations that survived the compiler check.
+        verified_names = {row["name"] for row in verified[-len(chunk):]}
+        cpp.write_text(
+            "// Auto-recovered trivial main.dol functions (verified 0-diff)\n"
+            + "".join(item[5] for item in chunk if item[2] in verified_names)
+        )
 
     (ROOT / "config/all_trivial_dol.json").write_text(json.dumps(verified, indent=1))
     print(f"VERIFIED 0-DIFF: {len(verified)}/{len(items)} functions ({sum(x['size'] for x in verified):,} B) across {(len(items) + chunk_size - 1) // chunk_size} files!")

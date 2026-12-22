@@ -73,6 +73,7 @@ extern "C" int fn_1_250D8(void) { return 0; }
 extern "C" int fn_1_27F3C(void) { return 1; }
 extern "C" void fn_1_29FB4(void) {}
 extern "C" int fn_1_2B3A0(void) { return 3; }
+extern "C" unsigned char* fn_1_2B3A8(void) { return (unsigned char*)0x4D49434B; }
 extern "C" void fn_1_2CA14(void) {}
 extern "C" void fn_1_2CD3C(void) {}
 extern "C" int fn_1_345AC(void) { return 1; }
@@ -147,6 +148,7 @@ extern "C" int fn_1_5737C(void) { return 32; }
 extern "C" int fn_1_57384(void) { return 1; }
 extern "C" int fn_1_5738C(void) { return 1; }
 extern "C" void fn_1_579AC(void) {}
+extern "C" unsigned char* fn_1_58B9C(void) { return (unsigned char*)0x00008061; }
 extern "C" int fn_1_59180(void) { return 15; }
 extern "C" int fn_1_59188(void) { return 1; }
 extern "C" void fn_1_59D9C(void) {}
@@ -179,6 +181,7 @@ extern "C" void fn_1_5A5A8(void) {}
 extern "C" void fn_1_5A5AC(void) {}
 extern "C" int fn_1_5A5B0(void) { return 4; }
 extern "C" int fn_1_5A5B8(void) { return 9; }
+extern "C" unsigned char* fn_1_5A5C0(void) { return (unsigned char*)0x00008023; }
 extern "C" unsigned char fn_1_5A908(const unsigned char* self) { return *(const unsigned char*)(self + 0xE5); }
 extern "C" void fn_1_5B36C(void) {}
 extern "C" void fn_1_5B370(void) {}
@@ -350,6 +353,7 @@ extern "C" void fn_1_AD984(void) {}
 extern "C" int fn_1_B0D58(void) { return 0; }
 extern "C" unsigned int fn_1_B39E4(const unsigned char* self) { return *(const unsigned int*)(self + 0x34); }
 extern "C" void fn_1_B460C(void) {}
+extern "C" unsigned char* fn_1_B7DC4(void) { return (unsigned char*)0x00700003; }
 extern "C" void fn_1_B8920(void) {}
 extern "C" void fn_1_B93A8(void) {}
 extern "C" void fn_1_B93E0(void) {}
@@ -468,7 +472,9 @@ extern "C" void fn_1_1104DC(void) {}
 extern "C" int fn_1_11059C(void) { return 0; }
 extern "C" int fn_1_1105A4(void) { return 0; }
 extern "C" int fn_1_1105AC(void) { return 2; }
+extern "C" unsigned char* fn_1_111820(void) { return (unsigned char*)0x434F4C4C; }
 extern "C" int fn_1_11182C(void) { return 2; }
+extern "C" unsigned char* fn_1_112EC8(void) { return (unsigned char*)0x45585452; }
 extern "C" int fn_1_112ED4(void) { return 1; }
 extern "C" unsigned int fn_1_1200E4(const unsigned char* self) { return *(const unsigned int*)(self + 0x0); }
 extern "C" unsigned int fn_1_120118(const unsigned char* self) { return *(const unsigned int*)(self + 0x0); }
@@ -535,8 +541,10 @@ extern "C" int fn_1_12535C(void) { return 1; }
 extern "C" int fn_1_1297D0(void) { return 2; }
 extern "C" int fn_1_1297D8(void) { return 1; }
 extern "C" int fn_1_1297E0(void) { return 1; }
+extern "C" unsigned char* fn_1_1297E8(void) { return (unsigned char*)0x4F50544E; }
 extern "C" int fn_1_1297F4(void) { return 1; }
 extern "C" int fn_1_1297FC(void) { return 1; }
+extern "C" unsigned char* fn_1_129804(void) { return (unsigned char*)0x57524C44; }
 extern "C" void fn_1_1299A4(void) {}
 extern "C" void fn_1_1299A8(void) {}
 extern "C" void fn_1_1299AC(void) {}
@@ -704,298 +712,3 @@ extern "C" unsigned char* fn_1_13D93C(unsigned char* self) { return self + 0x4; 
 extern "C" unsigned char* fn_1_13D944(unsigned char* self) { return self + 0x4; }
 extern "C" unsigned char* fn_1_13D94C(unsigned char* self) { return self + 0x4; }
 extern "C" unsigned char* fn_1_13D954(unsigned char* self) { return self + 0x4; }
-extern "C" unsigned int fn_1_13E398(const unsigned char* self) { return *(const unsigned int*)(self + 0x1C); }
-extern "C" unsigned int fn_1_13E3F8(const unsigned char* self) { return *(const unsigned int*)(self + 0x1C); }
-extern "C" unsigned int fn_1_1400FC(const unsigned char* self) { return *(const unsigned int*)(self + 0x1C); }
-extern "C" unsigned int fn_1_140858(const unsigned char* self) { return *(const unsigned int*)(self + 0x1C); }
-extern "C" unsigned int fn_1_1411EC(const unsigned char* self) { return *(const unsigned int*)(self + 0x1C); }
-extern "C" unsigned int fn_1_14124C(const unsigned char* self) { return *(const unsigned int*)(self + 0x1C); }
-extern "C" unsigned int fn_1_141254(const unsigned char* self) { return *(const unsigned int*)(self + 0x1C); }
-extern "C" unsigned int fn_1_1412B4(const unsigned char* self) { return *(const unsigned int*)(self + 0x1C); }
-extern "C" unsigned int fn_1_141314(const unsigned char* self) { return *(const unsigned int*)(self + 0x1C); }
-extern "C" unsigned int fn_1_141374(const unsigned char* self) { return *(const unsigned int*)(self + 0x1C); }
-extern "C" int fn_1_1436AC(void) { return 1; }
-extern "C" int fn_1_143BF0(void) { return 0; }
-extern "C" void fn_1_143BF8(void) {}
-extern "C" void fn_1_143BFC(void) {}
-extern "C" void fn_1_143C00(void) {}
-extern "C" int fn_1_1440A8(void) { return 255; }
-extern "C" int fn_1_144784(void) { return 0; }
-extern "C" int fn_1_144854(void) { return 1; }
-extern "C" int fn_1_14485C(void) { return 0; }
-extern "C" int fn_1_144864(void) { return 0; }
-extern "C" int fn_1_14486C(void) { return 0; }
-extern "C" int fn_1_144874(void) { return 0; }
-extern "C" void fn_1_14487C(void) {}
-extern "C" int fn_1_144908(void) { return 1; }
-extern "C" int fn_1_144910(void) { return 1; }
-extern "C" int fn_1_144918(void) { return 1; }
-extern "C" int fn_1_144EEC(void) { return 0; }
-extern "C" void fn_1_145D90(void) {}
-extern "C" void fn_1_145DD4(void) {}
-extern "C" unsigned char fn_1_146AA4(const unsigned char* self) { return *(const unsigned char*)(self + 0x23); }
-extern "C" unsigned int fn_1_148F98(const unsigned char* self) { return *(const unsigned int*)(self + 0x4); }
-extern "C" unsigned int fn_1_148FA0(const unsigned char* self) { return *(const unsigned int*)(self + 0x8); }
-extern "C" void fn_1_148FA8(unsigned char* self, unsigned int v) { *(unsigned int*)(self + 0x4) = v; }
-extern "C" void fn_1_14B088(void) {}
-extern "C" void fn_1_14B934(unsigned char* self, unsigned char v) { *(unsigned char*)(self + 0x66) = v; }
-extern "C" unsigned char fn_1_14B93C(const unsigned char* self) { return *(const unsigned char*)(self + 0x66); }
-extern "C" unsigned char fn_1_14B944(const unsigned char* self) { return *(const unsigned char*)(self + 0x64); }
-extern "C" unsigned char* fn_1_14CE68(unsigned char* self) { return self + 0x4; }
-extern "C" void fn_1_14CE70(void) {}
-extern "C" void fn_1_14CE74(void) {}
-extern "C" void fn_1_14CE78(void) {}
-extern "C" void fn_1_14CE7C(void) {}
-extern "C" void fn_1_14CE8C(void) {}
-extern "C" void fn_1_14CED4(void) {}
-extern "C" void fn_1_14CED8(void) {}
-extern "C" unsigned int fn_1_14E000(const unsigned char* self) { return *(const unsigned int*)(self + 0x1C); }
-extern "C" unsigned int fn_1_14E008(const unsigned char* self) { return *(const unsigned int*)(self + 0x1C); }
-extern "C" unsigned int fn_1_14E18C(const unsigned char* self) { return *(const unsigned int*)(self + 0x8); }
-extern "C" void fn_1_14F4E4(void) {}
-extern "C" int fn_1_14F6C8(void) { return 1; }
-extern "C" int fn_1_152B48(void) { return 0; }
-extern "C" int fn_1_153C50(void) { return 0; }
-extern "C" void fn_1_154494(void) {}
-extern "C" void fn_1_1544BC(void) {}
-extern "C" void fn_1_1544E4(void) {}
-extern "C" void fn_1_15450C(void) {}
-extern "C" unsigned int fn_1_155174(const unsigned char* self) { return *(const unsigned int*)(self + 0x0); }
-extern "C" int fn_1_155188(void) { return 1; }
-extern "C" void fn_1_15847C(void) {}
-extern "C" void fn_1_15903C(void) {}
-extern "C" void fn_1_159868(void) {}
-extern "C" void fn_1_15A2D8(void) {}
-extern "C" void fn_1_15A450(void) {}
-extern "C" void fn_1_15A470(void) {}
-extern "C" void fn_1_15B2F0(unsigned char* self, unsigned char v) { *(unsigned char*)(self + 0xC) = v; }
-extern "C" void fn_1_15B774(void) {}
-extern "C" void fn_1_15B910(void) {}
-extern "C" void fn_1_15B914(void) {}
-extern "C" int fn_1_15B918(void) { return 0; }
-extern "C" int fn_1_15B920(void) { return 0; }
-extern "C" int fn_1_15B928(void) { return 0; }
-extern "C" unsigned char fn_1_15E804(const unsigned char* self) { return *(const unsigned char*)(self + 0x2A); }
-extern "C" void fn_1_15E80C(unsigned char* self, unsigned char v) { *(unsigned char*)(self + 0x2A) = v; }
-extern "C" unsigned char fn_1_15E814(const unsigned char* self) { return *(const unsigned char*)(self + 0x29); }
-extern "C" void fn_1_15E81C(unsigned char* self, unsigned char v) { *(unsigned char*)(self + 0x29) = v; }
-extern "C" unsigned int fn_1_15E838(const unsigned char* self) { return *(const unsigned int*)(self + 0x14C); }
-extern "C" unsigned int fn_1_15E840(const unsigned char* self) { return *(const unsigned int*)(self + 0x148); }
-extern "C" unsigned char* fn_1_15E848(unsigned char* self) { return self + 0x118; }
-extern "C" int fn_1_160E64(void) { return 0; }
-extern "C" int fn_1_160E6C(void) { return 0; }
-extern "C" int fn_1_166E20(void) { return 0; }
-extern "C" void fn_1_166E28(void) {}
-extern "C" unsigned int fn_1_16705C(const unsigned char* self) { return *(const unsigned int*)(self + 0x48); }
-extern "C" void fn_1_16E898(unsigned char* self, unsigned char v) { *(unsigned char*)(self + 0x4) = v; }
-extern "C" unsigned char fn_1_16E8A0(const unsigned char* self) { return *(const unsigned char*)(self + 0x4); }
-extern "C" int fn_1_170FF4(void) { return 0; }
-extern "C" int fn_1_172458(void) { return 0; }
-extern "C" int fn_1_172D40(void) { return 0; }
-extern "C" void fn_1_172FA0(void) {}
-extern "C" unsigned int fn_1_173DA8(const unsigned char* self) { return *(const unsigned int*)(self + 0x2B8); }
-extern "C" unsigned int fn_1_173DB0(const unsigned char* self) { return *(const unsigned int*)(self + 0x2BC); }
-extern "C" void fn_1_174324(void) {}
-extern "C" int fn_1_175930(void) { return 0; }
-extern "C" unsigned char* fn_1_176010(unsigned char* self) { return self + 0x74; }
-extern "C" void fn_1_1767D4(void) {}
-extern "C" unsigned char* fn_1_178D78(unsigned char* self) { return self + 0x64; }
-extern "C" void fn_1_178D80(void) {}
-extern "C" void fn_1_178E84(void) {}
-extern "C" unsigned char* fn_1_178E88(unsigned char* self) { return self + 0x20; }
-extern "C" unsigned char* fn_1_178E90(unsigned char* self) { return self + 0x134; }
-extern "C" unsigned char* fn_1_178EFC(unsigned char* self) { return self + 0x1C; }
-extern "C" unsigned char fn_1_1790E0(const unsigned char* self) { return *(const unsigned char*)(self + 0x0); }
-extern "C" unsigned int fn_1_17AF34(const unsigned char* self) { return *(const unsigned int*)(self + 0xB8); }
-extern "C" int fn_1_17BBDC(void) { return 3; }
-extern "C" int fn_1_17BC20(void) { return 1; }
-extern "C" int fn_1_17BC28(void) { return 1; }
-extern "C" unsigned int fn_1_17BC6C(const unsigned char* self) { return *(const unsigned int*)(self + 0x20); }
-extern "C" int fn_1_17BD3C(void) { return 1; }
-extern "C" void fn_1_17EB90(void) {}
-extern "C" void fn_1_17F0F8(void) {}
-extern "C" void fn_1_17F8C8(void) {}
-extern "C" void fn_1_180C20(void) {}
-extern "C" void fn_1_185D3C(unsigned char* self, unsigned char v) { *(unsigned char*)(self + 0x18) = v; }
-extern "C" unsigned char fn_1_185D6C(const unsigned char* self) { return *(const unsigned char*)(self + 0x10); }
-extern "C" void fn_1_185D74(unsigned char* self, unsigned char v) { *(unsigned char*)(self + 0x10) = v; }
-extern "C" void fn_1_186280(void) {}
-extern "C" int fn_1_1871EC(void) { return 1; }
-extern "C" void fn_1_1871F4(void) {}
-extern "C" void fn_1_1882FC(void) {}
-extern "C" void fn_1_18D9D0(unsigned char* self, unsigned int v) { *(unsigned int*)(self + 0xC) = v; }
-extern "C" void fn_1_18DC00(void) {}
-extern "C" void fn_1_18DC48(void) {}
-extern "C" unsigned int fn_1_18DC4C(const unsigned char* self) { return *(const unsigned int*)(self + 0xC); }
-extern "C" unsigned char fn_1_18E54C(const unsigned char* self) { return *(const unsigned char*)(self + 0x68); }
-extern "C" void fn_1_18E554(unsigned char* self, unsigned char v) { *(unsigned char*)(self + 0x68) = v; }
-extern "C" float fn_1_18E6B0(const unsigned char* self) { return *(const float*)(self + 0x3C); }
-extern "C" void fn_1_18E7F4(void) {}
-extern "C" int fn_1_18E7F8(void) { return 0; }
-extern "C" void fn_1_18EB20(void) {}
-extern "C" void fn_1_18EDBC(void) {}
-extern "C" void fn_1_18F230(void) {}
-extern "C" int fn_1_18F258(void) { return 0; }
-extern "C" unsigned char fn_1_18F260(const unsigned char* self) { return *(const unsigned char*)(self + 0x5B); }
-extern "C" unsigned char fn_1_18F280(const unsigned char* self) { return *(const unsigned char*)(self + 0x5A); }
-extern "C" void fn_1_18FB78(void) {}
-extern "C" float fn_1_1906B0(const unsigned char* self) { return *(const float*)(self + 0x78); }
-extern "C" float fn_1_1906B8(const unsigned char* self) { return *(const float*)(self + 0x74); }
-extern "C" unsigned int fn_1_192BFC(const unsigned char* self) { return *(const unsigned int*)(self + 0x44); }
-extern "C" void fn_1_194B50(void) {}
-extern "C" int fn_1_194D3C(void) { return 0; }
-extern "C" unsigned int fn_1_19502C(const unsigned char* self) { return *(const unsigned int*)(self + 0x36C); }
-extern "C" unsigned char fn_1_195034(const unsigned char* self) { return *(const unsigned char*)(self + 0x369); }
-extern "C" void fn_1_19503C(unsigned char* self, float v) { *(float*)(self + 0x14) = v; }
-extern "C" unsigned char fn_1_195E2C(const unsigned char* self) { return *(const unsigned char*)(self + 0x8); }
-extern "C" unsigned char fn_1_195E34(const unsigned char* self) { return *(const unsigned char*)(self + 0x80); }
-extern "C" void fn_1_1966C4(void) {}
-extern "C" int fn_1_196890(void) { return 0; }
-extern "C" void fn_1_197304(unsigned char* self, float v) { *(float*)(self + 0xA4) = v; }
-extern "C" void fn_1_197908(void) {}
-extern "C" unsigned int fn_1_19790C(const unsigned char* self) { return *(const unsigned int*)(self + 0x4); }
-extern "C" void fn_1_197EEC(void) {}
-extern "C" void fn_1_1981F4(void) {}
-extern "C" void fn_1_198760(void) {}
-extern "C" void fn_1_19878C(void) {}
-extern "C" int fn_1_19880C(void) { return 0; }
-extern "C" void fn_1_1989F0(void) {}
-extern "C" void fn_1_1989F4(void) {}
-extern "C" void fn_1_199008(void) {}
-extern "C" void fn_1_199018(unsigned char* self, unsigned int v) { *(unsigned int*)(self + 0x0) = v; }
-extern "C" unsigned int fn_1_199020(const unsigned char* self) { return *(const unsigned int*)(self + 0x0); }
-extern "C" void fn_1_19CDB4(void) {}
-extern "C" void fn_1_19D170(void) {}
-extern "C" void fn_1_19D174(void) {}
-extern "C" int fn_1_19D388(void) { return 6; }
-extern "C" int fn_1_19D76C(void) { return 1; }
-extern "C" void fn_1_19D8D8(void) {}
-extern "C" void fn_1_19D8DC(void) {}
-extern "C" int fn_1_19E010(void) { return 1; }
-extern "C" int fn_1_19EF30(void) { return 1; }
-extern "C" void fn_1_19F6F0(void) {}
-extern "C" void fn_1_19F6F4(void) {}
-extern "C" void fn_1_1A22CC(void) {}
-extern "C" void fn_1_1A22D0(void) {}
-extern "C" int fn_1_1A3DCC(void) { return 5; }
-extern "C" int fn_1_1A3FF8(void) { return 1; }
-extern "C" void fn_1_1A430C(void) {}
-extern "C" void fn_1_1A4310(void) {}
-extern "C" void fn_1_1A6438(void) {}
-extern "C" void fn_1_1A643C(void) {}
-extern "C" void fn_1_1A7260(void) {}
-extern "C" void fn_1_1A7264(void) {}
-extern "C" int fn_1_1A7390(void) { return 45; }
-extern "C" void fn_1_1A7C54(void) {}
-extern "C" void fn_1_1A7C58(void) {}
-extern "C" int fn_1_1A7E80(void) { return 30; }
-extern "C" void fn_1_1A8278(void) {}
-extern "C" void fn_1_1A827C(void) {}
-extern "C" int fn_1_1A82F0(void) { return 0; }
-extern "C" int fn_1_1A8578(void) { return 38; }
-extern "C" unsigned char fn_1_1A8580(const unsigned char* self) { return *(const unsigned char*)(self + 0x3C); }
-extern "C" void fn_1_1A8764(void) {}
-extern "C" void fn_1_1A8AE8(void) {}
-extern "C" void fn_1_1A8AEC(void) {}
-extern "C" int fn_1_1A8C6C(void) { return 22; }
-extern "C" int fn_1_1A90FC(void) { return 1; }
-extern "C" void fn_1_1A928C(void) {}
-extern "C" void fn_1_1A9290(void) {}
-extern "C" int fn_1_1A9318(void) { return 25; }
-extern "C" void fn_1_1A97A0(void) {}
-extern "C" void fn_1_1A97A4(void) {}
-extern "C" void fn_1_1AA430(void) {}
-extern "C" void fn_1_1AA434(void) {}
-extern "C" void fn_1_1AA69C(void) {}
-extern "C" void fn_1_1AA6A0(void) {}
-extern "C" int fn_1_1AA6EC(void) { return 10; }
-extern "C" int fn_1_1AA808(void) { return 32; }
-extern "C" int fn_1_1AA810(void) { return 1; }
-extern "C" int fn_1_1AB2E8(void) { return 2; }
-extern "C" int fn_1_1AB2F0(void) { return 26; }
-extern "C" int fn_1_1AB57C(void) { return 1; }
-extern "C" void fn_1_1AB6E8(void) {}
-extern "C" void fn_1_1AB6EC(void) {}
-extern "C" int fn_1_1ABB0C(void) { return 4; }
-extern "C" void fn_1_1AC3B0(void) {}
-extern "C" void fn_1_1AC504(void) {}
-extern "C" void fn_1_1ACC24(void) {}
-extern "C" void fn_1_1ACC28(void) {}
-extern "C" int fn_1_1ACEB8(void) { return 1; }
-extern "C" void fn_1_1ADA3C(void) {}
-extern "C" void fn_1_1ADA40(void) {}
-extern "C" int fn_1_1AE0D8(void) { return 24; }
-extern "C" void fn_1_1AE698(void) {}
-extern "C" void fn_1_1AE69C(void) {}
-extern "C" int fn_1_1AE944(void) { return 3; }
-extern "C" int fn_1_1AEB18(void) { return 1; }
-extern "C" void fn_1_1AEC84(void) {}
-extern "C" void fn_1_1AEC88(void) {}
-extern "C" int fn_1_1AECE4(void) { return 0; }
-extern "C" int fn_1_1AEF64(void) { return 27; }
-extern "C" void fn_1_1AF5CC(void) {}
-extern "C" void fn_1_1AF5D0(void) {}
-extern "C" int fn_1_1AF73C(void) { return 27; }
-extern "C" int fn_1_1AF87C(void) { return 2; }
-extern "C" void fn_1_1AFAC0(void) {}
-extern "C" void fn_1_1AFAC4(void) {}
-extern "C" int fn_1_1B0010(void) { return 2; }
-extern "C" void fn_1_1B088C(void) {}
-extern "C" void fn_1_1B0890(void) {}
-extern "C" unsigned char fn_1_1B0AB8(const unsigned char* self) { return *(const unsigned char*)(self + 0x38); }
-extern "C" int fn_1_1B0D5C(void) { return 41; }
-extern "C" unsigned char fn_1_1B0D64(const unsigned char* self) { return *(const unsigned char*)(self + 0x38); }
-extern "C" void fn_1_1B0ED0(void) {}
-extern "C" void fn_1_1B0ED4(void) {}
-extern "C" int fn_1_1B0F14(void) { return 1; }
-extern "C" int fn_1_1B0F1C(void) { return 1; }
-extern "C" int fn_1_1B0F68(void) { return 1; }
-extern "C" void fn_1_1B0F70(void) {}
-extern "C" void fn_1_1B10D8(void) {}
-extern "C" void fn_1_1B10DC(void) {}
-extern "C" void fn_1_1B111C(void) {}
-extern "C" int fn_1_1B1120(void) { return 29; }
-extern "C" void fn_1_1B11E4(void) {}
-extern "C" void fn_1_1B1298(void) {}
-extern "C" void fn_1_1B1488(void) {}
-extern "C" void fn_1_1B148C(void) {}
-extern "C" int fn_1_1B15AC(void) { return 0; }
-extern "C" void fn_1_1B1D0C(void) {}
-extern "C" int fn_1_1B1D98(void) { return 37; }
-extern "C" void fn_1_1B29F8(void) {}
-extern "C" void fn_1_1B29FC(void) {}
-extern "C" int fn_1_1B2C08(void) { return 24; }
-extern "C" void fn_1_1B30FC(void) {}
-extern "C" void fn_1_1B3100(void) {}
-extern "C" int fn_1_1B3140(void) { return 1; }
-extern "C" int fn_1_1B3148(void) { return 1; }
-extern "C" int fn_1_1B3150(void) { return 1; }
-extern "C" void fn_1_1B32BC(void) {}
-extern "C" void fn_1_1B32C0(void) {}
-extern "C" int fn_1_1B3E6C(void) { return 1; }
-extern "C" void fn_1_1B4484(void) {}
-extern "C" void fn_1_1B4488(void) {}
-extern "C" void fn_1_1B44A0(void) {}
-extern "C" void fn_1_1B44B8(void) {}
-extern "C" void fn_1_1B47D8(void) {}
-extern "C" void fn_1_1B47DC(void) {}
-extern "C" unsigned int fn_1_1B4F28(const unsigned char* self) { return *(const unsigned int*)(self + 0x98); }
-extern "C" void fn_1_1B6514(void) {}
-extern "C" void fn_1_1B6518(void) {}
-extern "C" int fn_1_1B6CB0(void) { return 42; }
-extern "C" void fn_1_1B7DC4(void) {}
-extern "C" void fn_1_1B7DC8(void) {}
-extern "C" int fn_1_1B81A4(void) { return 21; }
-extern "C" void fn_1_1B864C(void) {}
-extern "C" void fn_1_1B8650(void) {}
-extern "C" unsigned char fn_1_1B86A8(const unsigned char* self) { return *(const unsigned char*)(self + 0x38); }
-extern "C" int fn_1_1B8758(void) { return 40; }
-extern "C" unsigned char fn_1_1B8760(const unsigned char* self) { return *(const unsigned char*)(self + 0x38); }
-extern "C" void fn_1_1B88CC(void) {}
-extern "C" void fn_1_1B88D0(void) {}
-extern "C" int fn_1_1B8988(void) { return 43; }
-extern "C" void fn_1_1B8B68(void) {}
-extern "C" void fn_1_1B8B6C(void) {}
-extern "C" unsigned char fn_1_1B8BD4(const unsigned char* self) { return *(const unsigned char*)(self + 0x38); }
-extern "C" int fn_1_1B8D3C(void) { return 44; }
-extern "C" void fn_1_1B90D4(void) {}

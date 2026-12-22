@@ -1,5 +1,17 @@
 [
  {
+  "addr": "0x80006AFC",
+  "size": 12,
+  "name": "fn_80006AFC",
+  "kind": "global_u32"
+ },
+ {
+  "addr": "0x80006B08",
+  "size": 12,
+  "name": "fn_80006B08",
+  "kind": "global_u8"
+ },
+ {
   "addr": "0x80006DC8",
   "size": 4,
   "name": "fn_80006DC8",
@@ -18,6 +30,12 @@
   "kind": "return_imm"
  },
  {
+  "addr": "0x80007480",
+  "size": 12,
+  "name": "fn_80007480",
+  "kind": "return_abs_ptr"
+ },
+ {
   "addr": "0x80009AA8",
   "size": 4,
   "name": "fn_80009AA8",
@@ -30,6 +48,12 @@
   "kind": "return_imm"
  },
  {
+  "addr": "0x80009AB4",
+  "size": 12,
+  "name": "fn_80009AB4",
+  "kind": "return_abs_ptr"
+ },
+ {
   "addr": "0x8000A4C0",
   "size": 4,
   "name": "fn_8000A4C0",
@@ -40,6 +64,18 @@
   "size": 4,
   "name": "fn_8000A6CC",
   "kind": "empty_blr"
+ },
+ {
+  "addr": "0x8000A7CC",
+  "size": 12,
+  "name": "fn_8000A7CC",
+  "kind": "return_abs_ptr"
+ },
+ {
+  "addr": "0x8000A89C",
+  "size": 12,
+  "name": "fn_8000A89C",
+  "kind": "return_abs_ptr"
  },
  {
   "addr": "0x8000C908",
@@ -60,6 +96,18 @@
   "kind": "empty_blr"
  },
  {
+  "addr": "0x8000D0EC",
+  "size": 12,
+  "name": "fn_8000D0EC",
+  "kind": "global_u32"
+ },
+ {
+  "addr": "0x8000D0F8",
+  "size": 12,
+  "name": "fn_8000D0F8",
+  "kind": "global_u32"
+ },
+ {
   "addr": "0x8000D104",
   "size": 4,
   "name": "fn_8000D104",
@@ -76,6 +124,12 @@
   "size": 4,
   "name": "fn_8000D150",
   "kind": "empty_blr"
+ },
+ {
+  "addr": "0x8000D1A0",
+  "size": 12,
+  "name": "fn_8000D1A0",
+  "kind": "return_abs_ptr"
  },
  {
   "addr": "0x80020004",
@@ -504,6 +558,12 @@
   "kind": "empty_blr"
  },
  {
+  "addr": "0x80078114",
+  "size": 12,
+  "name": "fn_80078114",
+  "kind": "return_abs_ptr"
+ },
+ {
   "addr": "0x80078178",
   "size": 4,
   "name": "fn_80078178",
@@ -558,6 +618,12 @@
   "kind": "empty_blr"
  },
  {
+  "addr": "0x8007D580",
+  "size": 12,
+  "name": "fn_8007D580",
+  "kind": "return_abs_ptr"
+ },
+ {
   "addr": "0x8007D5EC",
   "size": 4,
   "name": "fn_8007D5EC",
@@ -586,6 +652,12 @@
   "size": 8,
   "name": "fn_8007DD2C",
   "kind": "getter_u32"
+ },
+ {
+  "addr": "0x8007E8C8",
+  "size": 12,
+  "name": "fn_8007E8C8",
+  "kind": "return_abs_ptr"
  },
  {
   "addr": "0x8008058C",
@@ -664,6 +736,12 @@
   "size": 4,
   "name": "fn_80080CF4",
   "kind": "empty_blr"
+ },
+ {
+  "addr": "0x8008444C",
+  "size": 12,
+  "name": "fn_8008444C",
+  "kind": "return_abs_ptr"
  },
  {
   "addr": "0x80086344",
@@ -786,10 +864,22 @@
   "kind": "empty_blr"
  },
  {
+  "addr": "0x800A2F40",
+  "size": 12,
+  "name": "fn_800A2F40",
+  "kind": "return_abs_ptr"
+ },
+ {
   "addr": "0x800A2F54",
   "size": 8,
   "name": "fn_800A2F54",
   "kind": "return_imm"
+ },
+ {
+  "addr": "0x800A459C",
+  "size": 12,
+  "name": "fn_800A459C",
+  "kind": "return_abs_ptr"
  },
  {
   "addr": "0x800A4FD0",
@@ -936,6 +1026,12 @@
   "kind": "this_plus_off"
  },
  {
+  "addr": "0x800E0B10",
+  "size": 12,
+  "name": "fn_800E0B10",
+  "kind": "return_abs_ptr"
+ },
+ {
   "addr": "0x800E0B2C",
   "size": 4,
   "name": "fn_800E0B2C",
@@ -994,6 +1090,12 @@
   "size": 4,
   "name": "fn_800FA674",
   "kind": "empty_blr"
+ },
+ {
+  "addr": "0x800FEAA8",
+  "size": 12,
+  "name": "fn_800FEAA8",
+  "kind": "global_f32"
  },
  {
   "addr": "0x800FEB3C",
@@ -1128,10 +1230,28 @@
   "kind": "empty_blr"
  },
  {
+  "addr": "0x8010BE1C",
+  "size": 12,
+  "name": "fn_8010BE1C",
+  "kind": "global_f32"
+ },
+ {
+  "addr": "0x8010BEFC",
+  "size": 12,
+  "name": "fn_8010BEFC",
+  "kind": "return_abs_ptr"
+ },
+ {
   "addr": "0x8010BF84",
   "size": 8,
   "name": "fn_8010BF84",
   "kind": "return_imm"
+ },
+ {
+  "addr": "0x8010D59C",
+  "size": 12,
+  "name": "fn_8010D59C",
+  "kind": "return_abs_ptr"
  },
  {
   "addr": "0x8010E750",
@@ -1476,6 +1596,12 @@
   "kind": "empty_blr"
  },
  {
+  "addr": "0x801496A8",
+  "size": 12,
+  "name": "fn_801496A8",
+  "kind": "return_abs_ptr"
+ },
+ {
   "addr": "0x8014DB58",
   "size": 4,
   "name": "fn_8014DB58",
@@ -1558,6 +1684,18 @@
   "size": 8,
   "name": "fn_80156794",
   "kind": "return_imm"
+ },
+ {
+  "addr": "0x801567A8",
+  "size": 12,
+  "name": "fn_801567A8",
+  "kind": "global_u32"
+ },
+ {
+  "addr": "0x801567B4",
+  "size": 12,
+  "name": "fn_801567B4",
+  "kind": "global_u32"
  },
  {
   "addr": "0x8015772C",
@@ -1842,6 +1980,12 @@
   "kind": "getter_u32"
  },
  {
+  "addr": "0x80160AEC",
+  "size": 12,
+  "name": "fn_80160AEC",
+  "kind": "return_abs_ptr"
+ },
+ {
   "addr": "0x80161420",
   "size": 4,
   "name": "fn_80161420",
@@ -1888,6 +2032,18 @@
   "size": 8,
   "name": "fn_80161DB4",
   "kind": "return_imm"
+ },
+ {
+  "addr": "0x801621A4",
+  "size": 12,
+  "name": "fn_801621A4",
+  "kind": "return_abs_ptr"
+ },
+ {
+  "addr": "0x80162964",
+  "size": 12,
+  "name": "fn_80162964",
+  "kind": "return_abs_ptr"
  },
  {
   "addr": "0x80162D7C",
@@ -2016,10 +2172,34 @@
   "kind": "this_plus_off"
  },
  {
+  "addr": "0x80168434",
+  "size": 12,
+  "name": "fn_80168434",
+  "kind": "return_abs_ptr"
+ },
+ {
+  "addr": "0x80168778",
+  "size": 12,
+  "name": "fn_80168778",
+  "kind": "return_abs_ptr"
+ },
+ {
+  "addr": "0x80168784",
+  "size": 12,
+  "name": "fn_80168784",
+  "kind": "return_abs_ptr"
+ },
+ {
   "addr": "0x80168FF0",
   "size": 4,
   "name": "fn_80168FF0",
   "kind": "empty_blr"
+ },
+ {
+  "addr": "0x80168FF4",
+  "size": 12,
+  "name": "fn_80168FF4",
+  "kind": "global_u32"
  },
  {
   "addr": "0x80169260",
@@ -2032,6 +2212,12 @@
   "size": 4,
   "name": "fn_80169348",
   "kind": "empty_blr"
+ },
+ {
+  "addr": "0x801694E0",
+  "size": 12,
+  "name": "fn_801694E0",
+  "kind": "return_abs_ptr"
  },
  {
   "addr": "0x80169674",
@@ -2068,6 +2254,12 @@
   "size": 12,
   "name": "fn_8018B260",
   "kind": "getter_then_add"
+ },
+ {
+  "addr": "0x8018BD10",
+  "size": 12,
+  "name": "fn_8018BD10",
+  "kind": "global_u32"
  },
  {
   "addr": "0x801977B4",
@@ -2152,6 +2344,12 @@
   "size": 4,
   "name": "fn_801AEF88",
   "kind": "empty_blr"
+ },
+ {
+  "addr": "0x801AEF8C",
+  "size": 12,
+  "name": "fn_801AEF8C",
+  "kind": "global_f32"
  },
  {
   "addr": "0x801AEF98",
@@ -2346,10 +2544,40 @@
   "kind": "getter_u32"
  },
  {
+  "addr": "0x801CFFBC",
+  "size": 12,
+  "name": "fn_801CFFBC",
+  "kind": "global_u32"
+ },
+ {
+  "addr": "0x801CFFC8",
+  "size": 12,
+  "name": "fn_801CFFC8",
+  "kind": "global_u32"
+ },
+ {
+  "addr": "0x801CFFD4",
+  "size": 12,
+  "name": "fn_801CFFD4",
+  "kind": "global_u32"
+ },
+ {
   "addr": "0x801D3680",
   "size": 4,
   "name": "fn_801D3680",
   "kind": "empty_blr"
+ },
+ {
+  "addr": "0x801D3D2C",
+  "size": 12,
+  "name": "fn_801D3D2C",
+  "kind": "global_u32"
+ },
+ {
+  "addr": "0x801D4658",
+  "size": 12,
+  "name": "fn_801D4658",
+  "kind": "global_u32"
  },
  {
   "addr": "0x801D4E44",
@@ -2544,6 +2772,48 @@
   "kind": "empty_blr"
  },
  {
+  "addr": "0x801F3F9C",
+  "size": 12,
+  "name": "fn_801F3F9C",
+  "kind": "return_abs_ptr"
+ },
+ {
+  "addr": "0x801F3FD8",
+  "size": 12,
+  "name": "fn_801F3FD8",
+  "kind": "return_abs_ptr"
+ },
+ {
+  "addr": "0x801F403C",
+  "size": 12,
+  "name": "fn_801F403C",
+  "kind": "return_abs_ptr"
+ },
+ {
+  "addr": "0x801F4184",
+  "size": 12,
+  "name": "fn_801F4184",
+  "kind": "return_abs_ptr"
+ },
+ {
+  "addr": "0x801F4200",
+  "size": 12,
+  "name": "fn_801F4200",
+  "kind": "return_abs_ptr"
+ },
+ {
+  "addr": "0x801F431C",
+  "size": 12,
+  "name": "fn_801F431C",
+  "kind": "return_abs_ptr"
+ },
+ {
+  "addr": "0x801F4354",
+  "size": 12,
+  "name": "fn_801F4354",
+  "kind": "return_abs_ptr"
+ },
+ {
   "addr": "0x801F5154",
   "size": 8,
   "name": "fn_801F5154",
@@ -2554,6 +2824,12 @@
   "size": 4,
   "name": "fn_801F52DC",
   "kind": "empty_blr"
+ },
+ {
+  "addr": "0x801F8324",
+  "size": 12,
+  "name": "fn_801F8324",
+  "kind": "return_abs_ptr"
  },
  {
   "addr": "0x801FD824",
@@ -3000,6 +3276,18 @@
   "kind": "empty_blr"
  },
  {
+  "addr": "0x80244B0C",
+  "size": 12,
+  "name": "fn_80244B0C",
+  "kind": "return_abs_ptr"
+ },
+ {
+  "addr": "0x80244B18",
+  "size": 12,
+  "name": "fn_80244B18",
+  "kind": "return_abs_ptr"
+ },
+ {
   "addr": "0x80244B24",
   "size": 4,
   "name": "fn_80244B24",
@@ -3252,6 +3540,12 @@
   "kind": "empty_blr"
  },
  {
+  "addr": "0x80272F48",
+  "size": 12,
+  "name": "fn_80272F48",
+  "kind": "return_abs_ptr"
+ },
+ {
   "addr": "0x802730AC",
   "size": 4,
   "name": "fn_802730AC",
@@ -3286,6 +3580,12 @@
   "size": 4,
   "name": "fn_802762C0",
   "kind": "empty_blr"
+ },
+ {
+  "addr": "0x80276F00",
+  "size": 12,
+  "name": "fn_80276F00",
+  "kind": "return_abs_ptr"
  },
  {
   "addr": "0x802776CC",
@@ -3700,6 +4000,12 @@
   "size": 8,
   "name": "fn_802A3020",
   "kind": "this_plus_off"
+ },
+ {
+  "addr": "0x802A4738",
+  "size": 12,
+  "name": "fn_802A4738",
+  "kind": "return_abs_ptr"
  },
  {
   "addr": "0x802A47B8",
@@ -4206,6 +4512,12 @@
   "kind": "empty_blr"
  },
  {
+  "addr": "0x802A7CC0",
+  "size": 12,
+  "name": "fn_802A7CC0",
+  "kind": "global_f32"
+ },
+ {
   "addr": "0x802A7CCC",
   "size": 4,
   "name": "fn_802A7CCC",
@@ -4396,6 +4708,12 @@
   "size": 8,
   "name": "fn_802AD110",
   "kind": "return_imm"
+ },
+ {
+  "addr": "0x802AD118",
+  "size": 8,
+  "name": "fn_802AD118",
+  "kind": "this_plus_off"
  },
  {
   "addr": "0x802AD938",
@@ -4746,6 +5064,12 @@
   "kind": "empty_blr"
  },
  {
+  "addr": "0x802D96EC",
+  "size": 12,
+  "name": "fn_802D96EC",
+  "kind": "return_abs_ptr"
+ },
+ {
   "addr": "0x802DEB74",
   "size": 4,
   "name": "fn_802DEB74",
@@ -4812,6 +5136,12 @@
   "kind": "empty_blr"
  },
  {
+  "addr": "0x802EDC84",
+  "size": 12,
+  "name": "fn_802EDC84",
+  "kind": "return_abs_ptr"
+ },
+ {
   "addr": "0x802F55E4",
   "size": 8,
   "name": "fn_802F55E4",
@@ -4822,6 +5152,12 @@
   "size": 8,
   "name": "fn_802F55EC",
   "kind": "return_imm"
+ },
+ {
+  "addr": "0x802F55F4",
+  "size": 12,
+  "name": "fn_802F55F4",
+  "kind": "return_abs_ptr"
  },
  {
   "addr": "0x802F6BC8",
@@ -4890,6 +5226,12 @@
   "kind": "empty_blr"
  },
  {
+  "addr": "0x802F8664",
+  "size": 12,
+  "name": "fn_802F8664",
+  "kind": "return_abs_ptr"
+ },
+ {
   "addr": "0x802F8E1C",
   "size": 4,
   "name": "fn_802F8E1C",
@@ -4936,6 +5278,12 @@
   "size": 8,
   "name": "fn_802FEF58",
   "kind": "getter_u32"
+ },
+ {
+  "addr": "0x802FF58C",
+  "size": 12,
+  "name": "fn_802FF58C",
+  "kind": "global_u32"
  },
  {
   "addr": "0x80300210",
@@ -6174,6 +6522,12 @@
   "kind": "empty_blr"
  },
  {
+  "addr": "0x803BC184",
+  "size": 12,
+  "name": "fn_803BC184",
+  "kind": "return_abs_ptr"
+ },
+ {
   "addr": "0x803BC198",
   "size": 4,
   "name": "fn_803BC198",
@@ -6186,10 +6540,22 @@
   "kind": "this_plus_off"
  },
  {
+  "addr": "0x803BDC54",
+  "size": 12,
+  "name": "fn_803BDC54",
+  "kind": "return_abs_ptr"
+ },
+ {
   "addr": "0x803BDCCC",
   "size": 8,
   "name": "fn_803BDCCC",
   "kind": "return_imm"
+ },
+ {
+  "addr": "0x803BEC18",
+  "size": 12,
+  "name": "fn_803BEC18",
+  "kind": "return_abs_ptr"
  },
  {
   "addr": "0x803BECFC",
@@ -6204,10 +6570,22 @@
   "kind": "return_imm"
  },
  {
+  "addr": "0x803BF184",
+  "size": 12,
+  "name": "fn_803BF184",
+  "kind": "return_abs_ptr"
+ },
+ {
   "addr": "0x803BF1FC",
   "size": 8,
   "name": "fn_803BF1FC",
   "kind": "return_imm"
+ },
+ {
+  "addr": "0x803BFBE4",
+  "size": 12,
+  "name": "fn_803BFBE4",
+  "kind": "return_abs_ptr"
  },
  {
   "addr": "0x803BFE00",
@@ -6216,10 +6594,22 @@
   "kind": "return_imm"
  },
  {
+  "addr": "0x803C00AC",
+  "size": 12,
+  "name": "fn_803C00AC",
+  "kind": "return_abs_ptr"
+ },
+ {
   "addr": "0x803C017C",
   "size": 8,
   "name": "fn_803C017C",
   "kind": "return_imm"
+ },
+ {
+  "addr": "0x803C0AF8",
+  "size": 12,
+  "name": "fn_803C0AF8",
+  "kind": "return_abs_ptr"
  },
  {
   "addr": "0x803C0D10",
@@ -6228,10 +6618,22 @@
   "kind": "return_imm"
  },
  {
+  "addr": "0x803C0FBC",
+  "size": 12,
+  "name": "fn_803C0FBC",
+  "kind": "return_abs_ptr"
+ },
+ {
   "addr": "0x803C1034",
   "size": 8,
   "name": "fn_803C1034",
   "kind": "return_imm"
+ },
+ {
+  "addr": "0x803C19B0",
+  "size": 12,
+  "name": "fn_803C19B0",
+  "kind": "return_abs_ptr"
  },
  {
   "addr": "0x803C1C0C",
@@ -6240,16 +6642,40 @@
   "kind": "return_imm"
  },
  {
+  "addr": "0x803C1EB8",
+  "size": 12,
+  "name": "fn_803C1EB8",
+  "kind": "return_abs_ptr"
+ },
+ {
   "addr": "0x803C1F98",
   "size": 8,
   "name": "fn_803C1F98",
   "kind": "return_imm"
  },
  {
+  "addr": "0x803C29B4",
+  "size": 12,
+  "name": "fn_803C29B4",
+  "kind": "return_abs_ptr"
+ },
+ {
   "addr": "0x803C2E74",
   "size": 8,
   "name": "fn_803C2E74",
   "kind": "return_imm"
+ },
+ {
+  "addr": "0x803C3140",
+  "size": 12,
+  "name": "fn_803C3140",
+  "kind": "return_abs_ptr"
+ },
+ {
+  "addr": "0x803C45D0",
+  "size": 12,
+  "name": "fn_803C45D0",
+  "kind": "return_abs_ptr"
  },
  {
   "addr": "0x803C481C",
@@ -6276,10 +6702,22 @@
   "kind": "return_imm"
  },
  {
+  "addr": "0x803C4EFC",
+  "size": 12,
+  "name": "fn_803C4EFC",
+  "kind": "return_abs_ptr"
+ },
+ {
   "addr": "0x803C5020",
   "size": 8,
   "name": "fn_803C5020",
   "kind": "return_imm"
+ },
+ {
+  "addr": "0x803C5DB0",
+  "size": 12,
+  "name": "fn_803C5DB0",
+  "kind": "return_abs_ptr"
  },
  {
   "addr": "0x803C5E7C",
@@ -6292,6 +6730,12 @@
   "size": 8,
   "name": "fn_803C5E84",
   "kind": "return_imm"
+ },
+ {
+  "addr": "0x803C6228",
+  "size": 12,
+  "name": "fn_803C6228",
+  "kind": "return_abs_ptr"
  },
  {
   "addr": "0x803C6474",
@@ -6330,10 +6774,22 @@
   "kind": "return_imm"
  },
  {
+  "addr": "0x803C69E8",
+  "size": 12,
+  "name": "fn_803C69E8",
+  "kind": "return_abs_ptr"
+ },
+ {
   "addr": "0x803C6A64",
   "size": 8,
   "name": "fn_803C6A64",
   "kind": "return_imm"
+ },
+ {
+  "addr": "0x803C7914",
+  "size": 12,
+  "name": "fn_803C7914",
+  "kind": "return_abs_ptr"
  },
  {
   "addr": "0x803C79E0",
@@ -6348,10 +6804,22 @@
   "kind": "return_imm"
  },
  {
+  "addr": "0x803C7DE8",
+  "size": 12,
+  "name": "fn_803C7DE8",
+  "kind": "return_abs_ptr"
+ },
+ {
   "addr": "0x803C7ECC",
   "size": 8,
   "name": "fn_803C7ECC",
   "kind": "return_imm"
+ },
+ {
+  "addr": "0x803C93A0",
+  "size": 12,
+  "name": "fn_803C93A0",
+  "kind": "return_abs_ptr"
  },
  {
   "addr": "0x803C94C8",
@@ -6364,6 +6832,12 @@
   "size": 8,
   "name": "fn_803C94D0",
   "kind": "return_imm"
+ },
+ {
+  "addr": "0x803C9C90",
+  "size": 12,
+  "name": "fn_803C9C90",
+  "kind": "return_abs_ptr"
  },
  {
   "addr": "0x803C9E54",
@@ -6390,10 +6864,22 @@
   "kind": "return_imm"
  },
  {
+  "addr": "0x803CC340",
+  "size": 12,
+  "name": "fn_803CC340",
+  "kind": "return_abs_ptr"
+ },
+ {
   "addr": "0x803CC444",
   "size": 8,
   "name": "fn_803CC444",
   "kind": "return_imm"
+ },
+ {
+  "addr": "0x803CCBAC",
+  "size": 12,
+  "name": "fn_803CCBAC",
+  "kind": "return_abs_ptr"
  },
  {
   "addr": "0x803CCC68",
@@ -6402,10 +6888,28 @@
   "kind": "return_imm"
  },
  {
+  "addr": "0x803CD1A8",
+  "size": 12,
+  "name": "fn_803CD1A8",
+  "kind": "return_abs_ptr"
+ },
+ {
+  "addr": "0x803CEAB8",
+  "size": 12,
+  "name": "fn_803CEAB8",
+  "kind": "return_abs_ptr"
+ },
+ {
   "addr": "0x803CEBAC",
   "size": 8,
   "name": "fn_803CEBAC",
   "kind": "return_imm"
+ },
+ {
+  "addr": "0x803CF258",
+  "size": 12,
+  "name": "fn_803CF258",
+  "kind": "return_abs_ptr"
  },
  {
   "addr": "0x803CF2E8",
@@ -6414,10 +6918,34 @@
   "kind": "return_imm"
  },
  {
+  "addr": "0x803CF9FC",
+  "size": 12,
+  "name": "fn_803CF9FC",
+  "kind": "return_abs_ptr"
+ },
+ {
   "addr": "0x803CFAA0",
   "size": 8,
   "name": "fn_803CFAA0",
   "kind": "return_imm"
+ },
+ {
+  "addr": "0x803D02B4",
+  "size": 12,
+  "name": "fn_803D02B4",
+  "kind": "return_abs_ptr"
+ },
+ {
+  "addr": "0x803D3F88",
+  "size": 12,
+  "name": "fn_803D3F88",
+  "kind": "return_abs_ptr"
+ },
+ {
+  "addr": "0x803D46E0",
+  "size": 12,
+  "name": "fn_803D46E0",
+  "kind": "return_abs_ptr"
  },
  {
   "addr": "0x803D4818",
@@ -6438,6 +6966,18 @@
   "kind": "empty_blr"
  },
  {
+  "addr": "0x803D52D8",
+  "size": 12,
+  "name": "fn_803D52D8",
+  "kind": "return_abs_ptr"
+ },
+ {
+  "addr": "0x803D55C0",
+  "size": 12,
+  "name": "fn_803D55C0",
+  "kind": "return_abs_ptr"
+ },
+ {
   "addr": "0x803D570C",
   "size": 8,
   "name": "fn_803D570C",
@@ -6454,6 +6994,12 @@
   "size": 8,
   "name": "fn_803D5754",
   "kind": "return_imm"
+ },
+ {
+  "addr": "0x803D6150",
+  "size": 12,
+  "name": "fn_803D6150",
+  "kind": "return_abs_ptr"
  },
  {
   "addr": "0x803D627C",
@@ -6474,6 +7020,12 @@
   "kind": "empty_blr"
  },
  {
+  "addr": "0x803D6364",
+  "size": 12,
+  "name": "fn_803D6364",
+  "kind": "global_f32"
+ },
+ {
   "addr": "0x803D66F4",
   "size": 8,
   "name": "fn_803D66F4",
@@ -6486,6 +7038,24 @@
   "kind": "empty_blr"
  },
  {
+  "addr": "0x803D6D70",
+  "size": 12,
+  "name": "fn_803D6D70",
+  "kind": "return_abs_ptr"
+ },
+ {
+  "addr": "0x803D7294",
+  "size": 12,
+  "name": "fn_803D7294",
+  "kind": "return_abs_ptr"
+ },
+ {
+  "addr": "0x803D7814",
+  "size": 12,
+  "name": "fn_803D7814",
+  "kind": "return_abs_ptr"
+ },
+ {
   "addr": "0x803D794C",
   "size": 8,
   "name": "fn_803D794C",
@@ -6496,6 +7066,18 @@
   "size": 8,
   "name": "fn_803D798C",
   "kind": "return_imm"
+ },
+ {
+  "addr": "0x803D8504",
+  "size": 12,
+  "name": "fn_803D8504",
+  "kind": "return_abs_ptr"
+ },
+ {
+  "addr": "0x803D8B64",
+  "size": 12,
+  "name": "fn_803D8B64",
+  "kind": "return_abs_ptr"
  },
  {
   "addr": "0x803D8CE8",
@@ -6514,6 +7096,12 @@
   "size": 8,
   "name": "fn_803D8D30",
   "kind": "return_imm"
+ },
+ {
+  "addr": "0x803D9868",
+  "size": 12,
+  "name": "fn_803D9868",
+  "kind": "return_abs_ptr"
  },
  {
   "addr": "0x803D9994",
@@ -6540,6 +7128,42 @@
   "kind": "empty_blr"
  },
  {
+  "addr": "0x803DA4D4",
+  "size": 12,
+  "name": "fn_803DA4D4",
+  "kind": "return_abs_ptr"
+ },
+ {
+  "addr": "0x803DAAB4",
+  "size": 12,
+  "name": "fn_803DAAB4",
+  "kind": "return_abs_ptr"
+ },
+ {
+  "addr": "0x803DAF44",
+  "size": 12,
+  "name": "fn_803DAF44",
+  "kind": "return_abs_ptr"
+ },
+ {
+  "addr": "0x803DB50C",
+  "size": 12,
+  "name": "fn_803DB50C",
+  "kind": "return_abs_ptr"
+ },
+ {
+  "addr": "0x803DBA7C",
+  "size": 12,
+  "name": "fn_803DBA7C",
+  "kind": "return_abs_ptr"
+ },
+ {
+  "addr": "0x803DC2B8",
+  "size": 12,
+  "name": "fn_803DC2B8",
+  "kind": "return_abs_ptr"
+ },
+ {
   "addr": "0x803DCC70",
   "size": 4,
   "name": "fn_803DCC70",
@@ -6550,6 +7174,12 @@
   "size": 4,
   "name": "fn_803E01B0",
   "kind": "empty_blr"
+ },
+ {
+  "addr": "0x803E1998",
+  "size": 12,
+  "name": "fn_803E1998",
+  "kind": "return_abs_ptr"
  },
  {
   "addr": "0x803E19A4",
@@ -6574,6 +7204,12 @@
   "size": 4,
   "name": "fn_803E19B0",
   "kind": "empty_blr"
+ },
+ {
+  "addr": "0x803E4E00",
+  "size": 12,
+  "name": "fn_803E4E00",
+  "kind": "return_abs_ptr"
  },
  {
   "addr": "0x803E5F88",
@@ -6606,10 +7242,34 @@
   "kind": "empty_blr"
  },
  {
+  "addr": "0x803E6494",
+  "size": 12,
+  "name": "fn_803E6494",
+  "kind": "return_abs_ptr"
+ },
+ {
   "addr": "0x803E6984",
   "size": 8,
   "name": "fn_803E6984",
   "kind": "getter_u32"
+ },
+ {
+  "addr": "0x803E6D20",
+  "size": 12,
+  "name": "fn_803E6D20",
+  "kind": "return_abs_ptr"
+ },
+ {
+  "addr": "0x803E8A18",
+  "size": 12,
+  "name": "fn_803E8A18",
+  "kind": "return_abs_ptr"
+ },
+ {
+  "addr": "0x803E9070",
+  "size": 12,
+  "name": "fn_803E9070",
+  "kind": "return_abs_ptr"
  },
  {
   "addr": "0x803E91A8",
@@ -6630,6 +7290,24 @@
   "kind": "empty_blr"
  },
  {
+  "addr": "0x803E9C14",
+  "size": 12,
+  "name": "fn_803E9C14",
+  "kind": "return_abs_ptr"
+ },
+ {
+  "addr": "0x803EA148",
+  "size": 12,
+  "name": "fn_803EA148",
+  "kind": "return_abs_ptr"
+ },
+ {
+  "addr": "0x803EA3C8",
+  "size": 12,
+  "name": "fn_803EA3C8",
+  "kind": "return_abs_ptr"
+ },
+ {
   "addr": "0x803EA514",
   "size": 8,
   "name": "fn_803EA514",
@@ -6646,6 +7324,12 @@
   "size": 8,
   "name": "fn_803EA55C",
   "kind": "return_imm"
+ },
+ {
+  "addr": "0x803EAE64",
+  "size": 12,
+  "name": "fn_803EAE64",
+  "kind": "return_abs_ptr"
  },
  {
   "addr": "0x803EAF78",
@@ -6684,6 +7368,18 @@
   "kind": "empty_blr"
  },
  {
+  "addr": "0x803EBBA8",
+  "size": 12,
+  "name": "fn_803EBBA8",
+  "kind": "return_abs_ptr"
+ },
+ {
+  "addr": "0x803EC488",
+  "size": 12,
+  "name": "fn_803EC488",
+  "kind": "return_abs_ptr"
+ },
+ {
   "addr": "0x803EC968",
   "size": 4,
   "name": "fn_803EC968",
@@ -6712,6 +7408,12 @@
   "size": 8,
   "name": "fn_803ED168",
   "kind": "return_imm"
+ },
+ {
+  "addr": "0x803ED184",
+  "size": 12,
+  "name": "fn_803ED184",
+  "kind": "return_abs_ptr"
  },
  {
   "addr": "0x803EDD10",
@@ -6760,6 +7462,12 @@
   "size": 8,
   "name": "fn_803EF0F4",
   "kind": "return_imm"
+ },
+ {
+  "addr": "0x803EF0FC",
+  "size": 12,
+  "name": "fn_803EF0FC",
+  "kind": "return_abs_ptr"
  },
  {
   "addr": "0x803EF2F0",
@@ -6852,10 +7560,40 @@
   "kind": "return_imm"
  },
  {
+  "addr": "0x803EF3F8",
+  "size": 12,
+  "name": "fn_803EF3F8",
+  "kind": "return_abs_ptr"
+ },
+ {
   "addr": "0x803F5688",
   "size": 8,
   "name": "fn_803F5688",
   "kind": "return_imm"
+ },
+ {
+  "addr": "0x803F69E8",
+  "size": 12,
+  "name": "fn_803F69E8",
+  "kind": "return_abs_ptr"
+ },
+ {
+  "addr": "0x803F6CA0",
+  "size": 12,
+  "name": "fn_803F6CA0",
+  "kind": "return_abs_ptr"
+ },
+ {
+  "addr": "0x803F744C",
+  "size": 12,
+  "name": "fn_803F744C",
+  "kind": "return_abs_ptr"
+ },
+ {
+  "addr": "0x803F7968",
+  "size": 12,
+  "name": "fn_803F7968",
+  "kind": "return_abs_ptr"
  },
  {
   "addr": "0x803F8264",
@@ -6870,10 +7608,22 @@
   "kind": "empty_blr"
  },
  {
+  "addr": "0x803F880C",
+  "size": 12,
+  "name": "fn_803F880C",
+  "kind": "global_f32"
+ },
+ {
   "addr": "0x803F889C",
   "size": 4,
   "name": "fn_803F889C",
   "kind": "empty_blr"
+ },
+ {
+  "addr": "0x803FB374",
+  "size": 12,
+  "name": "fn_803FB374",
+  "kind": "return_abs_ptr"
  },
  {
   "addr": "0x803FB6F8",
@@ -6886,6 +7636,18 @@
   "size": 8,
   "name": "fn_803FC360",
   "kind": "return_imm"
+ },
+ {
+  "addr": "0x803FCA40",
+  "size": 12,
+  "name": "fn_803FCA40",
+  "kind": "return_abs_ptr"
+ },
+ {
+  "addr": "0x803FD1A8",
+  "size": 12,
+  "name": "fn_803FD1A8",
+  "kind": "return_abs_ptr"
  },
  {
   "addr": "0x803FD388",
@@ -6906,6 +7668,30 @@
   "kind": "getter_u32"
  },
  {
+  "addr": "0x803FDACC",
+  "size": 12,
+  "name": "fn_803FDACC",
+  "kind": "return_abs_ptr"
+ },
+ {
+  "addr": "0x80401740",
+  "size": 12,
+  "name": "fn_80401740",
+  "kind": "return_abs_ptr"
+ },
+ {
+  "addr": "0x804036F4",
+  "size": 12,
+  "name": "fn_804036F4",
+  "kind": "return_abs_ptr"
+ },
+ {
+  "addr": "0x804037B8",
+  "size": 12,
+  "name": "fn_804037B8",
+  "kind": "return_abs_ptr"
+ },
+ {
   "addr": "0x80403890",
   "size": 4,
   "name": "fn_80403890",
@@ -6922,6 +7708,12 @@
   "size": 8,
   "name": "fn_8040389C",
   "kind": "return_imm"
+ },
+ {
+  "addr": "0x804038A4",
+  "size": 12,
+  "name": "fn_804038A4",
+  "kind": "global_u16"
  },
  {
   "addr": "0x804038B0",
@@ -6978,6 +7770,12 @@
   "kind": "return_imm"
  },
  {
+  "addr": "0x80403B6C",
+  "size": 12,
+  "name": "fn_80403B6C",
+  "kind": "return_abs_ptr"
+ },
+ {
   "addr": "0x80404BDC",
   "size": 8,
   "name": "fn_80404BDC",
@@ -6988,6 +7786,12 @@
   "size": 8,
   "name": "fn_80404E30",
   "kind": "return_imm"
+ },
+ {
+  "addr": "0x80406418",
+  "size": 12,
+  "name": "fn_80406418",
+  "kind": "return_abs_ptr"
  },
  {
   "addr": "0x804067E4",
@@ -7008,6 +7812,12 @@
   "kind": "return_imm"
  },
  {
+  "addr": "0x80408634",
+  "size": 12,
+  "name": "fn_80408634",
+  "kind": "return_abs_ptr"
+ },
+ {
   "addr": "0x80408778",
   "size": 8,
   "name": "fn_80408778",
@@ -7018,6 +7828,18 @@
   "size": 8,
   "name": "fn_804087B8",
   "kind": "return_imm"
+ },
+ {
+  "addr": "0x804092B8",
+  "size": 12,
+  "name": "fn_804092B8",
+  "kind": "return_abs_ptr"
+ },
+ {
+  "addr": "0x8040956C",
+  "size": 12,
+  "name": "fn_8040956C",
+  "kind": "return_abs_ptr"
  },
  {
   "addr": "0x804096E0",
@@ -7038,6 +7860,18 @@
   "kind": "return_imm"
  },
  {
+  "addr": "0x8040A1F8",
+  "size": 12,
+  "name": "fn_8040A1F8",
+  "kind": "return_abs_ptr"
+ },
+ {
+  "addr": "0x8040A7C8",
+  "size": 12,
+  "name": "fn_8040A7C8",
+  "kind": "return_abs_ptr"
+ },
+ {
   "addr": "0x8040A8F4",
   "size": 4,
   "name": "fn_8040A8F4",
@@ -7056,6 +7890,12 @@
   "kind": "empty_blr"
  },
  {
+  "addr": "0x8040A9F0",
+  "size": 12,
+  "name": "fn_8040A9F0",
+  "kind": "global_f32"
+ },
+ {
   "addr": "0x8040B0E0",
   "size": 8,
   "name": "fn_8040B0E0",
@@ -7068,6 +7908,24 @@
   "kind": "empty_blr"
  },
  {
+  "addr": "0x8040D84C",
+  "size": 12,
+  "name": "fn_8040D84C",
+  "kind": "return_abs_ptr"
+ },
+ {
+  "addr": "0x8040F24C",
+  "size": 12,
+  "name": "fn_8040F24C",
+  "kind": "return_abs_ptr"
+ },
+ {
+  "addr": "0x804105CC",
+  "size": 12,
+  "name": "fn_804105CC",
+  "kind": "return_abs_ptr"
+ },
+ {
   "addr": "0x80410B60",
   "size": 8,
   "name": "fn_80410B60",
@@ -7078,6 +7936,12 @@
   "size": 8,
   "name": "fn_80410BA0",
   "kind": "return_imm"
+ },
+ {
+  "addr": "0x80411CEC",
+  "size": 12,
+  "name": "fn_80411CEC",
+  "kind": "return_abs_ptr"
  },
  {
   "addr": "0x80411E10",
@@ -7096,6 +7960,18 @@
   "size": 8,
   "name": "fn_80411E58",
   "kind": "return_imm"
+ },
+ {
+  "addr": "0x80412978",
+  "size": 12,
+  "name": "fn_80412978",
+  "kind": "return_abs_ptr"
+ },
+ {
+  "addr": "0x80412F74",
+  "size": 12,
+  "name": "fn_80412F74",
+  "kind": "return_abs_ptr"
  },
  {
   "addr": "0x804130A0",
@@ -7122,6 +7998,18 @@
   "kind": "empty_blr"
  },
  {
+  "addr": "0x804160FC",
+  "size": 12,
+  "name": "fn_804160FC",
+  "kind": "return_abs_ptr"
+ },
+ {
+  "addr": "0x804189AC",
+  "size": 12,
+  "name": "fn_804189AC",
+  "kind": "return_abs_ptr"
+ },
+ {
   "addr": "0x80418A8C",
   "size": 8,
   "name": "fn_80418A8C",
@@ -7146,6 +8034,12 @@
   "kind": "return_imm"
  },
  {
+  "addr": "0x80418ED0",
+  "size": 12,
+  "name": "fn_80418ED0",
+  "kind": "return_abs_ptr"
+ },
+ {
   "addr": "0x804192F8",
   "size": 8,
   "name": "fn_804192F8",
@@ -7156,6 +8050,12 @@
   "size": 8,
   "name": "fn_804194EC",
   "kind": "setter_u16"
+ },
+ {
+  "addr": "0x8041B044",
+  "size": 12,
+  "name": "fn_8041B044",
+  "kind": "return_abs_ptr"
  },
  {
   "addr": "0x8041B234",
@@ -7182,10 +8082,22 @@
   "kind": "empty_blr"
  },
  {
+  "addr": "0x8041C3EC",
+  "size": 12,
+  "name": "fn_8041C3EC",
+  "kind": "global_f32"
+ },
+ {
   "addr": "0x8041C47C",
   "size": 4,
   "name": "fn_8041C47C",
   "kind": "empty_blr"
+ },
+ {
+  "addr": "0x8041D274",
+  "size": 12,
+  "name": "fn_8041D274",
+  "kind": "return_abs_ptr"
  },
  {
   "addr": "0x8041D5D0",
@@ -7200,16 +8112,46 @@
   "kind": "empty_blr"
  },
  {
+  "addr": "0x8041FEC4",
+  "size": 12,
+  "name": "fn_8041FEC4",
+  "kind": "return_abs_ptr"
+ },
+ {
+  "addr": "0x80420CD8",
+  "size": 12,
+  "name": "fn_80420CD8",
+  "kind": "return_abs_ptr"
+ },
+ {
   "addr": "0x80421460",
   "size": 8,
   "name": "fn_80421460",
   "kind": "return_imm"
  },
  {
+  "addr": "0x804215E4",
+  "size": 12,
+  "name": "fn_804215E4",
+  "kind": "return_abs_ptr"
+ },
+ {
+  "addr": "0x8042211C",
+  "size": 12,
+  "name": "fn_8042211C",
+  "kind": "return_abs_ptr"
+ },
+ {
   "addr": "0x80422258",
   "size": 8,
   "name": "fn_80422258",
   "kind": "return_imm"
+ },
+ {
+  "addr": "0x804239B4",
+  "size": 12,
+  "name": "fn_804239B4",
+  "kind": "return_abs_ptr"
  },
  {
   "addr": "0x80423BC4",
@@ -7224,6 +8166,12 @@
   "kind": "return_imm"
  },
  {
+  "addr": "0x80424ED4",
+  "size": 12,
+  "name": "fn_80424ED4",
+  "kind": "return_abs_ptr"
+ },
+ {
   "addr": "0x80425190",
   "size": 8,
   "name": "fn_80425190",
@@ -7234,6 +8182,12 @@
   "size": 8,
   "name": "fn_80425198",
   "kind": "getter_u8"
+ },
+ {
+  "addr": "0x80425378",
+  "size": 12,
+  "name": "fn_80425378",
+  "kind": "return_abs_ptr"
  },
  {
   "addr": "0x80425B88",
@@ -7614,10 +8568,22 @@
   "kind": "getter_u8"
  },
  {
+  "addr": "0x80429FBC",
+  "size": 12,
+  "name": "fn_80429FBC",
+  "kind": "return_abs_ptr"
+ },
+ {
   "addr": "0x8042A00C",
   "size": 8,
   "name": "fn_8042A00C",
   "kind": "getter_u32"
+ },
+ {
+  "addr": "0x8042C308",
+  "size": 12,
+  "name": "fn_8042C308",
+  "kind": "return_abs_ptr"
  },
  {
   "addr": "0x8042C318",
@@ -7644,6 +8610,12 @@
   "kind": "getter_u8"
  },
  {
+  "addr": "0x80430B10",
+  "size": 12,
+  "name": "fn_80430B10",
+  "kind": "return_abs_ptr"
+ },
+ {
   "addr": "0x80430EC8",
   "size": 8,
   "name": "fn_80430EC8",
@@ -7660,6 +8632,12 @@
   "size": 8,
   "name": "fn_80431BAC",
   "kind": "getter_u32"
+ },
+ {
+  "addr": "0x80431C8C",
+  "size": 12,
+  "name": "fn_80431C8C",
+  "kind": "return_abs_ptr"
  },
  {
   "addr": "0x804320AC",
@@ -7692,6 +8670,24 @@
   "kind": "this_plus_off"
  },
  {
+  "addr": "0x80435C00",
+  "size": 12,
+  "name": "fn_80435C00",
+  "kind": "return_abs_ptr"
+ },
+ {
+  "addr": "0x80435E90",
+  "size": 12,
+  "name": "fn_80435E90",
+  "kind": "global_u32"
+ },
+ {
+  "addr": "0x80435E9C",
+  "size": 12,
+  "name": "fn_80435E9C",
+  "kind": "global_u32"
+ },
+ {
   "addr": "0x80436A54",
   "size": 4,
   "name": "fn_80436A54",
@@ -7716,6 +8712,12 @@
   "kind": "this_plus_off"
  },
  {
+  "addr": "0x804395AC",
+  "size": 12,
+  "name": "fn_804395AC",
+  "kind": "return_abs_ptr"
+ },
+ {
   "addr": "0x80439714",
   "size": 8,
   "name": "fn_80439714",
@@ -7732,6 +8734,24 @@
   "size": 8,
   "name": "fn_80439724",
   "kind": "getter_u32"
+ },
+ {
+  "addr": "0x804397EC",
+  "size": 12,
+  "name": "fn_804397EC",
+  "kind": "return_abs_ptr"
+ },
+ {
+  "addr": "0x80439B78",
+  "size": 12,
+  "name": "fn_80439B78",
+  "kind": "return_abs_ptr"
+ },
+ {
+  "addr": "0x8043AAE8",
+  "size": 12,
+  "name": "fn_8043AAE8",
+  "kind": "return_abs_ptr"
  },
  {
   "addr": "0x8043CE84",
@@ -7770,6 +8790,12 @@
   "kind": "return_imm"
  },
  {
+  "addr": "0x8043D1B0",
+  "size": 12,
+  "name": "fn_8043D1B0",
+  "kind": "return_abs_ptr"
+ },
+ {
   "addr": "0x8043D4FC",
   "size": 8,
   "name": "fn_8043D4FC",
@@ -7780,6 +8806,12 @@
   "size": 8,
   "name": "fn_8043D504",
   "kind": "return_imm"
+ },
+ {
+  "addr": "0x8043E07C",
+  "size": 12,
+  "name": "fn_8043E07C",
+  "kind": "return_abs_ptr"
  },
  {
   "addr": "0x8043F014",
@@ -7824,6 +8856,12 @@
   "kind": "empty_blr"
  },
  {
+  "addr": "0x80440658",
+  "size": 12,
+  "name": "fn_80440658",
+  "kind": "return_abs_ptr"
+ },
+ {
   "addr": "0x804408AC",
   "size": 8,
   "name": "fn_804408AC",
@@ -7854,10 +8892,34 @@
   "kind": "return_imm"
  },
  {
+  "addr": "0x80441094",
+  "size": 12,
+  "name": "fn_80441094",
+  "kind": "return_abs_ptr"
+ },
+ {
+  "addr": "0x80442464",
+  "size": 12,
+  "name": "fn_80442464",
+  "kind": "return_abs_ptr"
+ },
+ {
   "addr": "0x804427F0",
   "size": 8,
   "name": "fn_804427F0",
   "kind": "return_imm"
+ },
+ {
+  "addr": "0x80442920",
+  "size": 12,
+  "name": "fn_80442920",
+  "kind": "return_abs_ptr"
+ },
+ {
+  "addr": "0x80442E98",
+  "size": 12,
+  "name": "fn_80442E98",
+  "kind": "return_abs_ptr"
  },
  {
   "addr": "0x80443B5C",
@@ -7890,6 +8952,18 @@
   "kind": "empty_blr"
  },
  {
+  "addr": "0x804448EC",
+  "size": 12,
+  "name": "fn_804448EC",
+  "kind": "return_abs_ptr"
+ },
+ {
+  "addr": "0x8044586C",
+  "size": 12,
+  "name": "fn_8044586C",
+  "kind": "return_abs_ptr"
+ },
+ {
   "addr": "0x804458D8",
   "size": 8,
   "name": "fn_804458D8",
@@ -7902,10 +8976,82 @@
   "kind": "empty_blr"
  },
  {
+  "addr": "0x8044591C",
+  "size": 12,
+  "name": "fn_8044591C",
+  "kind": "return_abs_ptr"
+ },
+ {
+  "addr": "0x80445C14",
+  "size": 12,
+  "name": "fn_80445C14",
+  "kind": "return_abs_ptr"
+ },
+ {
+  "addr": "0x80446FF0",
+  "size": 12,
+  "name": "fn_80446FF0",
+  "kind": "return_abs_ptr"
+ },
+ {
+  "addr": "0x8044764C",
+  "size": 12,
+  "name": "fn_8044764C",
+  "kind": "return_abs_ptr"
+ },
+ {
+  "addr": "0x80447B28",
+  "size": 12,
+  "name": "fn_80447B28",
+  "kind": "return_abs_ptr"
+ },
+ {
+  "addr": "0x80447DDC",
+  "size": 12,
+  "name": "fn_80447DDC",
+  "kind": "return_abs_ptr"
+ },
+ {
   "addr": "0x804497F4",
   "size": 8,
   "name": "fn_804497F4",
   "kind": "setter_u16"
+ },
+ {
+  "addr": "0x80449E48",
+  "size": 12,
+  "name": "fn_80449E48",
+  "kind": "return_abs_ptr"
+ },
+ {
+  "addr": "0x8044A648",
+  "size": 12,
+  "name": "fn_8044A648",
+  "kind": "return_abs_ptr"
+ },
+ {
+  "addr": "0x8044B86C",
+  "size": 12,
+  "name": "fn_8044B86C",
+  "kind": "return_abs_ptr"
+ },
+ {
+  "addr": "0x8044BC10",
+  "size": 12,
+  "name": "fn_8044BC10",
+  "kind": "return_abs_ptr"
+ },
+ {
+  "addr": "0x8044BF20",
+  "size": 12,
+  "name": "fn_8044BF20",
+  "kind": "return_abs_ptr"
+ },
+ {
+  "addr": "0x8044DB70",
+  "size": 12,
+  "name": "fn_8044DB70",
+  "kind": "return_abs_ptr"
  },
  {
   "addr": "0x8044DD88",
@@ -7926,10 +9072,28 @@
   "kind": "getter_f32"
  },
  {
+  "addr": "0x8044DF24",
+  "size": 12,
+  "name": "fn_8044DF24",
+  "kind": "return_abs_ptr"
+ },
+ {
+  "addr": "0x8044DF30",
+  "size": 12,
+  "name": "fn_8044DF30",
+  "kind": "return_abs_ptr"
+ },
+ {
   "addr": "0x8044DF58",
   "size": 8,
   "name": "fn_8044DF58",
   "kind": "getter_u32"
+ },
+ {
+  "addr": "0x8044E87C",
+  "size": 12,
+  "name": "fn_8044E87C",
+  "kind": "return_abs_ptr"
  },
  {
   "addr": "0x8044FB40",
@@ -7938,10 +9102,22 @@
   "kind": "setter_u8"
  },
  {
+  "addr": "0x8044FBE4",
+  "size": 12,
+  "name": "fn_8044FBE4",
+  "kind": "return_abs_ptr"
+ },
+ {
   "addr": "0x8044FBF0",
   "size": 4,
   "name": "fn_8044FBF0",
   "kind": "empty_blr"
+ },
+ {
+  "addr": "0x80453684",
+  "size": 12,
+  "name": "fn_80453684",
+  "kind": "return_abs_ptr"
  },
  {
   "addr": "0x804536B4",
@@ -7950,16 +9126,40 @@
   "kind": "this_plus_off"
  },
  {
+  "addr": "0x80453788",
+  "size": 12,
+  "name": "fn_80453788",
+  "kind": "return_abs_ptr"
+ },
+ {
   "addr": "0x80453A70",
   "size": 4,
   "name": "fn_80453A70",
   "kind": "empty_blr"
  },
  {
+  "addr": "0x8045475C",
+  "size": 12,
+  "name": "fn_8045475C",
+  "kind": "return_abs_ptr"
+ },
+ {
   "addr": "0x80454DB0",
   "size": 4,
   "name": "fn_80454DB0",
   "kind": "empty_blr"
+ },
+ {
+  "addr": "0x804566C8",
+  "size": 12,
+  "name": "fn_804566C8",
+  "kind": "return_abs_ptr"
+ },
+ {
+  "addr": "0x804568F8",
+  "size": 12,
+  "name": "fn_804568F8",
+  "kind": "return_abs_ptr"
  },
  {
   "addr": "0x8045E4A0",
@@ -7974,10 +9174,40 @@
   "kind": "setter_u8"
  },
  {
+  "addr": "0x80468988",
+  "size": 12,
+  "name": "fn_80468988",
+  "kind": "return_abs_ptr"
+ },
+ {
   "addr": "0x80468994",
   "size": 8,
   "name": "fn_80468994",
   "kind": "this_plus_off"
+ },
+ {
+  "addr": "0x80468C94",
+  "size": 12,
+  "name": "fn_80468C94",
+  "kind": "return_abs_ptr"
+ },
+ {
+  "addr": "0x804690E4",
+  "size": 12,
+  "name": "fn_804690E4",
+  "kind": "return_abs_ptr"
+ },
+ {
+  "addr": "0x8046A230",
+  "size": 12,
+  "name": "fn_8046A230",
+  "kind": "return_abs_ptr"
+ },
+ {
+  "addr": "0x8046AD98",
+  "size": 12,
+  "name": "fn_8046AD98",
+  "kind": "return_abs_ptr"
  },
  {
   "addr": "0x8046AF48",
@@ -8004,6 +9234,60 @@
   "kind": "empty_blr"
  },
  {
+  "addr": "0x8046B2D4",
+  "size": 12,
+  "name": "fn_8046B2D4",
+  "kind": "return_abs_ptr"
+ },
+ {
+  "addr": "0x8046B57C",
+  "size": 12,
+  "name": "fn_8046B57C",
+  "kind": "return_abs_ptr"
+ },
+ {
+  "addr": "0x8046B9AC",
+  "size": 12,
+  "name": "fn_8046B9AC",
+  "kind": "return_abs_ptr"
+ },
+ {
+  "addr": "0x8046BFD4",
+  "size": 12,
+  "name": "fn_8046BFD4",
+  "kind": "return_abs_ptr"
+ },
+ {
+  "addr": "0x8046C070",
+  "size": 12,
+  "name": "fn_8046C070",
+  "kind": "global_u8"
+ },
+ {
+  "addr": "0x8046C07C",
+  "size": 12,
+  "name": "fn_8046C07C",
+  "kind": "global_u8"
+ },
+ {
+  "addr": "0x8046C088",
+  "size": 12,
+  "name": "fn_8046C088",
+  "kind": "global_u8"
+ },
+ {
+  "addr": "0x8046C094",
+  "size": 12,
+  "name": "fn_8046C094",
+  "kind": "global_u8"
+ },
+ {
+  "addr": "0x8046C0A0",
+  "size": 12,
+  "name": "fn_8046C0A0",
+  "kind": "return_abs_ptr"
+ },
+ {
   "addr": "0x8046C0CC",
   "size": 8,
   "name": "fn_8046C0CC",
@@ -8022,6 +9306,12 @@
   "kind": "setter_u8"
  },
  {
+  "addr": "0x8046E7FC",
+  "size": 12,
+  "name": "fn_8046E7FC",
+  "kind": "return_abs_ptr"
+ },
+ {
   "addr": "0x8046F3F8",
   "size": 8,
   "name": "fn_8046F3F8",
@@ -8034,10 +9324,70 @@
   "kind": "setter_u32"
  },
  {
+  "addr": "0x8046F408",
+  "size": 12,
+  "name": "fn_8046F408",
+  "kind": "return_abs_ptr"
+ },
+ {
   "addr": "0x8046F414",
   "size": 4,
   "name": "fn_8046F414",
   "kind": "empty_blr"
+ },
+ {
+  "addr": "0x80470438",
+  "size": 12,
+  "name": "fn_80470438",
+  "kind": "global_u32"
+ },
+ {
+  "addr": "0x804713AC",
+  "size": 12,
+  "name": "fn_804713AC",
+  "kind": "return_abs_ptr"
+ },
+ {
+  "addr": "0x804716B0",
+  "size": 12,
+  "name": "fn_804716B0",
+  "kind": "return_abs_ptr"
+ },
+ {
+  "addr": "0x80471AA0",
+  "size": 12,
+  "name": "fn_80471AA0",
+  "kind": "return_abs_ptr"
+ },
+ {
+  "addr": "0x80471B74",
+  "size": 12,
+  "name": "fn_80471B74",
+  "kind": "return_abs_ptr"
+ },
+ {
+  "addr": "0x804722F8",
+  "size": 12,
+  "name": "fn_804722F8",
+  "kind": "return_abs_ptr"
+ },
+ {
+  "addr": "0x80472568",
+  "size": 12,
+  "name": "fn_80472568",
+  "kind": "return_abs_ptr"
+ },
+ {
+  "addr": "0x804727A4",
+  "size": 12,
+  "name": "fn_804727A4",
+  "kind": "return_abs_ptr"
+ },
+ {
+  "addr": "0x80472A30",
+  "size": 12,
+  "name": "fn_80472A30",
+  "kind": "return_abs_ptr"
  },
  {
   "addr": "0x804738B4",
@@ -8070,10 +9420,34 @@
   "kind": "empty_blr"
  },
  {
+  "addr": "0x8047490C",
+  "size": 12,
+  "name": "fn_8047490C",
+  "kind": "global_u8"
+ },
+ {
+  "addr": "0x80474F88",
+  "size": 12,
+  "name": "fn_80474F88",
+  "kind": "return_abs_ptr"
+ },
+ {
+  "addr": "0x80475274",
+  "size": 12,
+  "name": "fn_80475274",
+  "kind": "return_abs_ptr"
+ },
+ {
   "addr": "0x8047529C",
   "size": 4,
   "name": "fn_8047529C",
   "kind": "empty_blr"
+ },
+ {
+  "addr": "0x8047AE80",
+  "size": 12,
+  "name": "fn_8047AE80",
+  "kind": "return_abs_ptr"
  },
  {
   "addr": "0x8047AFA4",
@@ -8130,16 +9504,88 @@
   "kind": "return_imm"
  },
  {
+  "addr": "0x8047D654",
+  "size": 12,
+  "name": "fn_8047D654",
+  "kind": "return_abs_ptr"
+ },
+ {
+  "addr": "0x80482108",
+  "size": 12,
+  "name": "fn_80482108",
+  "kind": "return_abs_ptr"
+ },
+ {
   "addr": "0x80482114",
   "size": 4,
   "name": "fn_80482114",
   "kind": "empty_blr"
  },
  {
+  "addr": "0x80482124",
+  "size": 12,
+  "name": "fn_80482124",
+  "kind": "return_abs_ptr"
+ },
+ {
+  "addr": "0x80482130",
+  "size": 12,
+  "name": "fn_80482130",
+  "kind": "return_abs_ptr"
+ },
+ {
+  "addr": "0x8048213C",
+  "size": 12,
+  "name": "fn_8048213C",
+  "kind": "return_abs_ptr"
+ },
+ {
   "addr": "0x80482EAC",
   "size": 4,
   "name": "fn_80482EAC",
   "kind": "empty_blr"
+ },
+ {
+  "addr": "0x80483448",
+  "size": 12,
+  "name": "fn_80483448",
+  "kind": "return_abs_ptr"
+ },
+ {
+  "addr": "0x804836F0",
+  "size": 12,
+  "name": "fn_804836F0",
+  "kind": "return_abs_ptr"
+ },
+ {
+  "addr": "0x80483FB8",
+  "size": 12,
+  "name": "fn_80483FB8",
+  "kind": "return_abs_ptr"
+ },
+ {
+  "addr": "0x80484900",
+  "size": 12,
+  "name": "fn_80484900",
+  "kind": "return_abs_ptr"
+ },
+ {
+  "addr": "0x80485B6C",
+  "size": 12,
+  "name": "fn_80485B6C",
+  "kind": "return_abs_ptr"
+ },
+ {
+  "addr": "0x80488FC8",
+  "size": 12,
+  "name": "fn_80488FC8",
+  "kind": "return_abs_ptr"
+ },
+ {
+  "addr": "0x8048AAC4",
+  "size": 12,
+  "name": "fn_8048AAC4",
+  "kind": "return_abs_ptr"
  },
  {
   "addr": "0x8048B420",
@@ -8152,6 +9598,18 @@
   "size": 4,
   "name": "fn_8048B498",
   "kind": "empty_blr"
+ },
+ {
+  "addr": "0x8048B49C",
+  "size": 12,
+  "name": "fn_8048B49C",
+  "kind": "return_abs_ptr"
+ },
+ {
+  "addr": "0x8048C5D0",
+  "size": 12,
+  "name": "fn_8048C5D0",
+  "kind": "return_abs_ptr"
  },
  {
   "addr": "0x8048D3DC",
@@ -8170,6 +9628,18 @@
   "size": 8,
   "name": "fn_8048D5E0",
   "kind": "getter_u32"
+ },
+ {
+  "addr": "0x8048D6A8",
+  "size": 12,
+  "name": "fn_8048D6A8",
+  "kind": "return_abs_ptr"
+ },
+ {
+  "addr": "0x8048D908",
+  "size": 12,
+  "name": "fn_8048D908",
+  "kind": "return_abs_ptr"
  },
  {
   "addr": "0x8048DC20",
@@ -8200,6 +9670,54 @@
   "size": 4,
   "name": "fn_8048F7FC",
   "kind": "empty_blr"
+ },
+ {
+  "addr": "0x8048FB28",
+  "size": 12,
+  "name": "fn_8048FB28",
+  "kind": "return_abs_ptr"
+ },
+ {
+  "addr": "0x8048FFAC",
+  "size": 12,
+  "name": "fn_8048FFAC",
+  "kind": "return_abs_ptr"
+ },
+ {
+  "addr": "0x80490EBC",
+  "size": 12,
+  "name": "fn_80490EBC",
+  "kind": "return_abs_ptr"
+ },
+ {
+  "addr": "0x804912C4",
+  "size": 12,
+  "name": "fn_804912C4",
+  "kind": "return_abs_ptr"
+ },
+ {
+  "addr": "0x8049155C",
+  "size": 12,
+  "name": "fn_8049155C",
+  "kind": "return_abs_ptr"
+ },
+ {
+  "addr": "0x80491E98",
+  "size": 12,
+  "name": "fn_80491E98",
+  "kind": "return_abs_ptr"
+ },
+ {
+  "addr": "0x80492578",
+  "size": 12,
+  "name": "fn_80492578",
+  "kind": "return_abs_ptr"
+ },
+ {
+  "addr": "0x80493C68",
+  "size": 12,
+  "name": "fn_80493C68",
+  "kind": "return_abs_ptr"
  },
  {
   "addr": "0x80493C74",
@@ -8370,10 +9888,22 @@
   "kind": "empty_blr"
  },
  {
+  "addr": "0x804945E0",
+  "size": 12,
+  "name": "fn_804945E0",
+  "kind": "return_abs_ptr"
+ },
+ {
   "addr": "0x804945EC",
   "size": 8,
   "name": "fn_804945EC",
   "kind": "getter_u8"
+ },
+ {
+  "addr": "0x80498BE8",
+  "size": 12,
+  "name": "fn_80498BE8",
+  "kind": "return_abs_ptr"
  },
  {
   "addr": "0x80499420",
@@ -8386,6 +9916,12 @@
   "size": 8,
   "name": "fn_80499428",
   "kind": "getter_u32"
+ },
+ {
+  "addr": "0x80499B0C",
+  "size": 12,
+  "name": "fn_80499B0C",
+  "kind": "global_u32"
  },
  {
   "addr": "0x80499B3C",
@@ -8616,10 +10152,58 @@
   "kind": "empty_blr"
  },
  {
+  "addr": "0x8049B918",
+  "size": 12,
+  "name": "fn_8049B918",
+  "kind": "return_abs_ptr"
+ },
+ {
+  "addr": "0x8049BC50",
+  "size": 12,
+  "name": "fn_8049BC50",
+  "kind": "return_abs_ptr"
+ },
+ {
+  "addr": "0x8049C1E0",
+  "size": 12,
+  "name": "fn_8049C1E0",
+  "kind": "return_abs_ptr"
+ },
+ {
+  "addr": "0x8049E22C",
+  "size": 12,
+  "name": "fn_8049E22C",
+  "kind": "return_abs_ptr"
+ },
+ {
   "addr": "0x804A0978",
   "size": 8,
   "name": "fn_804A0978",
   "kind": "return_imm"
+ },
+ {
+  "addr": "0x804A212C",
+  "size": 12,
+  "name": "fn_804A212C",
+  "kind": "return_abs_ptr"
+ },
+ {
+  "addr": "0x804A2B4C",
+  "size": 12,
+  "name": "fn_804A2B4C",
+  "kind": "return_abs_ptr"
+ },
+ {
+  "addr": "0x804A347C",
+  "size": 12,
+  "name": "fn_804A347C",
+  "kind": "return_abs_ptr"
+ },
+ {
+  "addr": "0x804A4030",
+  "size": 12,
+  "name": "fn_804A4030",
+  "kind": "return_abs_ptr"
  },
  {
   "addr": "0x804A5088",
@@ -8644,6 +10228,30 @@
   "size": 8,
   "name": "fn_804A50A0",
   "kind": "getter_u32"
+ },
+ {
+  "addr": "0x804A50A8",
+  "size": 12,
+  "name": "fn_804A50A8",
+  "kind": "return_abs_ptr"
+ },
+ {
+  "addr": "0x804A591C",
+  "size": 12,
+  "name": "fn_804A591C",
+  "kind": "return_abs_ptr"
+ },
+ {
+  "addr": "0x804A5D6C",
+  "size": 12,
+  "name": "fn_804A5D6C",
+  "kind": "return_abs_ptr"
+ },
+ {
+  "addr": "0x804A772C",
+  "size": 12,
+  "name": "fn_804A772C",
+  "kind": "return_abs_ptr"
  },
  {
   "addr": "0x804A7B60",
@@ -8680,6 +10288,36 @@
   "size": 4,
   "name": "fn_804A7B88",
   "kind": "empty_blr"
+ },
+ {
+  "addr": "0x804A7B8C",
+  "size": 12,
+  "name": "fn_804A7B8C",
+  "kind": "return_abs_ptr"
+ },
+ {
+  "addr": "0x804A8EE8",
+  "size": 12,
+  "name": "fn_804A8EE8",
+  "kind": "return_abs_ptr"
+ },
+ {
+  "addr": "0x804A9354",
+  "size": 12,
+  "name": "fn_804A9354",
+  "kind": "return_abs_ptr"
+ },
+ {
+  "addr": "0x804A9838",
+  "size": 12,
+  "name": "fn_804A9838",
+  "kind": "return_abs_ptr"
+ },
+ {
+  "addr": "0x804A9E74",
+  "size": 12,
+  "name": "fn_804A9E74",
+  "kind": "return_abs_ptr"
  },
  {
   "addr": "0x804A9E80",
@@ -8766,6 +10404,18 @@
   "kind": "return_imm"
  },
  {
+  "addr": "0x804B268C",
+  "size": 12,
+  "name": "fn_804B268C",
+  "kind": "return_abs_ptr"
+ },
+ {
+  "addr": "0x804B269C",
+  "size": 12,
+  "name": "fn_804B269C",
+  "kind": "return_abs_ptr"
+ },
+ {
   "addr": "0x804B2C08",
   "size": 8,
   "name": "fn_804B2C08",
@@ -8784,6 +10434,48 @@
   "kind": "getter_u32"
  },
  {
+  "addr": "0x804B5478",
+  "size": 12,
+  "name": "fn_804B5478",
+  "kind": "return_abs_ptr"
+ },
+ {
+  "addr": "0x804B5948",
+  "size": 12,
+  "name": "fn_804B5948",
+  "kind": "return_abs_ptr"
+ },
+ {
+  "addr": "0x804B5D00",
+  "size": 12,
+  "name": "fn_804B5D00",
+  "kind": "return_abs_ptr"
+ },
+ {
+  "addr": "0x804B6238",
+  "size": 12,
+  "name": "fn_804B6238",
+  "kind": "return_abs_ptr"
+ },
+ {
+  "addr": "0x804B8FD0",
+  "size": 12,
+  "name": "fn_804B8FD0",
+  "kind": "return_abs_ptr"
+ },
+ {
+  "addr": "0x804BAF9C",
+  "size": 12,
+  "name": "fn_804BAF9C",
+  "kind": "return_abs_ptr"
+ },
+ {
+  "addr": "0x804BEF20",
+  "size": 12,
+  "name": "fn_804BEF20",
+  "kind": "return_abs_ptr"
+ },
+ {
   "addr": "0x804BF8DC",
   "size": 4,
   "name": "fn_804BF8DC",
@@ -8796,10 +10488,40 @@
   "kind": "empty_blr"
  },
  {
+  "addr": "0x804C088C",
+  "size": 12,
+  "name": "fn_804C088C",
+  "kind": "return_abs_ptr"
+ },
+ {
   "addr": "0x804C0958",
   "size": 4,
   "name": "fn_804C0958",
   "kind": "empty_blr"
+ },
+ {
+  "addr": "0x804C09F4",
+  "size": 12,
+  "name": "fn_804C09F4",
+  "kind": "return_abs_ptr"
+ },
+ {
+  "addr": "0x804C0C2C",
+  "size": 12,
+  "name": "fn_804C0C2C",
+  "kind": "return_abs_ptr"
+ },
+ {
+  "addr": "0x804C12B8",
+  "size": 12,
+  "name": "fn_804C12B8",
+  "kind": "return_abs_ptr"
+ },
+ {
+  "addr": "0x804C1518",
+  "size": 12,
+  "name": "fn_804C1518",
+  "kind": "return_abs_ptr"
  },
  {
   "addr": "0x804C1524",
@@ -8826,6 +10548,30 @@
   "kind": "setter_u16"
  },
  {
+  "addr": "0x804C17B4",
+  "size": 12,
+  "name": "fn_804C17B4",
+  "kind": "return_abs_ptr"
+ },
+ {
+  "addr": "0x804C1D18",
+  "size": 12,
+  "name": "fn_804C1D18",
+  "kind": "return_abs_ptr"
+ },
+ {
+  "addr": "0x804C1DC8",
+  "size": 12,
+  "name": "fn_804C1DC8",
+  "kind": "return_abs_ptr"
+ },
+ {
+  "addr": "0x804C216C",
+  "size": 12,
+  "name": "fn_804C216C",
+  "kind": "return_abs_ptr"
+ },
+ {
   "addr": "0x804C237C",
   "size": 4,
   "name": "fn_804C237C",
@@ -8836,6 +10582,18 @@
   "size": 4,
   "name": "fn_804C2388",
   "kind": "empty_blr"
+ },
+ {
+  "addr": "0x804C238C",
+  "size": 12,
+  "name": "fn_804C238C",
+  "kind": "return_abs_ptr"
+ },
+ {
+  "addr": "0x804C298C",
+  "size": 12,
+  "name": "fn_804C298C",
+  "kind": "return_abs_ptr"
  },
  {
   "addr": "0x804C2A68",
@@ -8856,6 +10614,48 @@
   "kind": "getter_f32"
  },
  {
+  "addr": "0x804C2C34",
+  "size": 12,
+  "name": "fn_804C2C34",
+  "kind": "return_abs_ptr"
+ },
+ {
+  "addr": "0x804C3AC0",
+  "size": 12,
+  "name": "fn_804C3AC0",
+  "kind": "return_abs_ptr"
+ },
+ {
+  "addr": "0x804C3EF0",
+  "size": 12,
+  "name": "fn_804C3EF0",
+  "kind": "return_abs_ptr"
+ },
+ {
+  "addr": "0x804C43E4",
+  "size": 12,
+  "name": "fn_804C43E4",
+  "kind": "return_abs_ptr"
+ },
+ {
+  "addr": "0x804C67F4",
+  "size": 12,
+  "name": "fn_804C67F4",
+  "kind": "return_abs_ptr"
+ },
+ {
+  "addr": "0x804C75A4",
+  "size": 12,
+  "name": "fn_804C75A4",
+  "kind": "return_abs_ptr"
+ },
+ {
+  "addr": "0x804C7ADC",
+  "size": 12,
+  "name": "fn_804C7ADC",
+  "kind": "return_abs_ptr"
+ },
+ {
   "addr": "0x804C7C70",
   "size": 8,
   "name": "fn_804C7C70",
@@ -8868,10 +10668,34 @@
   "kind": "this_plus_off"
  },
  {
+  "addr": "0x804C8934",
+  "size": 12,
+  "name": "fn_804C8934",
+  "kind": "return_abs_ptr"
+ },
+ {
+  "addr": "0x804C8D0C",
+  "size": 12,
+  "name": "fn_804C8D0C",
+  "kind": "return_abs_ptr"
+ },
+ {
+  "addr": "0x804C90C0",
+  "size": 12,
+  "name": "fn_804C90C0",
+  "kind": "return_abs_ptr"
+ },
+ {
   "addr": "0x804C9964",
   "size": 8,
   "name": "fn_804C9964",
   "kind": "return_imm"
+ },
+ {
+  "addr": "0x804CB868",
+  "size": 12,
+  "name": "fn_804CB868",
+  "kind": "return_abs_ptr"
  },
  {
   "addr": "0x804CB9E8",
@@ -8886,10 +10710,28 @@
   "kind": "this_plus_off"
  },
  {
+  "addr": "0x804CC2E0",
+  "size": 12,
+  "name": "fn_804CC2E0",
+  "kind": "return_abs_ptr"
+ },
+ {
   "addr": "0x804CCBC0",
   "size": 4,
   "name": "fn_804CCBC0",
   "kind": "empty_blr"
+ },
+ {
+  "addr": "0x804CCE70",
+  "size": 12,
+  "name": "fn_804CCE70",
+  "kind": "return_abs_ptr"
+ },
+ {
+  "addr": "0x804CD52C",
+  "size": 12,
+  "name": "fn_804CD52C",
+  "kind": "return_abs_ptr"
  },
  {
   "addr": "0x804CD600",
@@ -8904,6 +10746,24 @@
   "kind": "getter_f32"
  },
  {
+  "addr": "0x804CDA48",
+  "size": 12,
+  "name": "fn_804CDA48",
+  "kind": "return_abs_ptr"
+ },
+ {
+  "addr": "0x804CF398",
+  "size": 12,
+  "name": "fn_804CF398",
+  "kind": "return_abs_ptr"
+ },
+ {
+  "addr": "0x804CF954",
+  "size": 12,
+  "name": "fn_804CF954",
+  "kind": "return_abs_ptr"
+ },
+ {
   "addr": "0x804CF9BC",
   "size": 8,
   "name": "fn_804CF9BC",
@@ -8914,6 +10774,12 @@
   "size": 8,
   "name": "fn_804CF9C4",
   "kind": "this_plus_off"
+ },
+ {
+  "addr": "0x804D01C0",
+  "size": 12,
+  "name": "fn_804D01C0",
+  "kind": "return_abs_ptr"
  },
  {
   "addr": "0x804D0258",
@@ -8928,6 +10794,12 @@
   "kind": "this_plus_off"
  },
  {
+  "addr": "0x804D0B1C",
+  "size": 12,
+  "name": "fn_804D0B1C",
+  "kind": "return_abs_ptr"
+ },
+ {
   "addr": "0x804D2BD0",
   "size": 8,
   "name": "fn_804D2BD0",
@@ -8940,10 +10812,124 @@
   "kind": "empty_blr"
  },
  {
+  "addr": "0x804D3694",
+  "size": 12,
+  "name": "fn_804D3694",
+  "kind": "return_abs_ptr"
+ },
+ {
+  "addr": "0x804D4528",
+  "size": 12,
+  "name": "fn_804D4528",
+  "kind": "return_abs_ptr"
+ },
+ {
   "addr": "0x804D4618",
   "size": 8,
   "name": "fn_804D4618",
   "kind": "getter_u32"
+ },
+ {
+  "addr": "0x804D4950",
+  "size": 12,
+  "name": "fn_804D4950",
+  "kind": "return_abs_ptr"
+ },
+ {
+  "addr": "0x804D4BD8",
+  "size": 12,
+  "name": "fn_804D4BD8",
+  "kind": "return_abs_ptr"
+ },
+ {
+  "addr": "0x804D4DFC",
+  "size": 12,
+  "name": "fn_804D4DFC",
+  "kind": "return_abs_ptr"
+ },
+ {
+  "addr": "0x804D51D0",
+  "size": 12,
+  "name": "fn_804D51D0",
+  "kind": "return_abs_ptr"
+ },
+ {
+  "addr": "0x804D5404",
+  "size": 12,
+  "name": "fn_804D5404",
+  "kind": "return_abs_ptr"
+ },
+ {
+  "addr": "0x804D5628",
+  "size": 12,
+  "name": "fn_804D5628",
+  "kind": "return_abs_ptr"
+ },
+ {
+  "addr": "0x804D584C",
+  "size": 12,
+  "name": "fn_804D584C",
+  "kind": "return_abs_ptr"
+ },
+ {
+  "addr": "0x804D5A70",
+  "size": 12,
+  "name": "fn_804D5A70",
+  "kind": "return_abs_ptr"
+ },
+ {
+  "addr": "0x804D5C94",
+  "size": 12,
+  "name": "fn_804D5C94",
+  "kind": "return_abs_ptr"
+ },
+ {
+  "addr": "0x804D5EB8",
+  "size": 12,
+  "name": "fn_804D5EB8",
+  "kind": "return_abs_ptr"
+ },
+ {
+  "addr": "0x804D60DC",
+  "size": 12,
+  "name": "fn_804D60DC",
+  "kind": "return_abs_ptr"
+ },
+ {
+  "addr": "0x804D6300",
+  "size": 12,
+  "name": "fn_804D6300",
+  "kind": "return_abs_ptr"
+ },
+ {
+  "addr": "0x804D6524",
+  "size": 12,
+  "name": "fn_804D6524",
+  "kind": "return_abs_ptr"
+ },
+ {
+  "addr": "0x804D6748",
+  "size": 12,
+  "name": "fn_804D6748",
+  "kind": "return_abs_ptr"
+ },
+ {
+  "addr": "0x804D696C",
+  "size": 12,
+  "name": "fn_804D696C",
+  "kind": "return_abs_ptr"
+ },
+ {
+  "addr": "0x804D6B90",
+  "size": 12,
+  "name": "fn_804D6B90",
+  "kind": "return_abs_ptr"
+ },
+ {
+  "addr": "0x804D6DB4",
+  "size": 12,
+  "name": "fn_804D6DB4",
+  "kind": "return_abs_ptr"
  },
  {
   "addr": "0x804D7290",
@@ -8952,10 +10938,70 @@
   "kind": "return_imm"
  },
  {
+  "addr": "0x804D824C",
+  "size": 12,
+  "name": "fn_804D824C",
+  "kind": "return_abs_ptr"
+ },
+ {
+  "addr": "0x804D85D8",
+  "size": 12,
+  "name": "fn_804D85D8",
+  "kind": "return_abs_ptr"
+ },
+ {
+  "addr": "0x804D89E0",
+  "size": 12,
+  "name": "fn_804D89E0",
+  "kind": "return_abs_ptr"
+ },
+ {
+  "addr": "0x804D8D48",
+  "size": 12,
+  "name": "fn_804D8D48",
+  "kind": "return_abs_ptr"
+ },
+ {
+  "addr": "0x804D9108",
+  "size": 12,
+  "name": "fn_804D9108",
+  "kind": "return_abs_ptr"
+ },
+ {
+  "addr": "0x804D9370",
+  "size": 12,
+  "name": "fn_804D9370",
+  "kind": "return_abs_ptr"
+ },
+ {
+  "addr": "0x804D9580",
+  "size": 12,
+  "name": "fn_804D9580",
+  "kind": "return_abs_ptr"
+ },
+ {
+  "addr": "0x804D9980",
+  "size": 12,
+  "name": "fn_804D9980",
+  "kind": "return_abs_ptr"
+ },
+ {
   "addr": "0x804D9A68",
   "size": 8,
   "name": "fn_804D9A68",
   "kind": "getter_u32"
+ },
+ {
+  "addr": "0x804D9F80",
+  "size": 12,
+  "name": "fn_804D9F80",
+  "kind": "return_abs_ptr"
+ },
+ {
+  "addr": "0x804DA358",
+  "size": 12,
+  "name": "fn_804DA358",
+  "kind": "return_abs_ptr"
  },
  {
   "addr": "0x804DA3E4",
@@ -8970,6 +11016,12 @@
   "kind": "this_plus_off"
  },
  {
+  "addr": "0x804DAE70",
+  "size": 12,
+  "name": "fn_804DAE70",
+  "kind": "return_abs_ptr"
+ },
+ {
   "addr": "0x804DAF08",
   "size": 8,
   "name": "fn_804DAF08",
@@ -8982,16 +11034,46 @@
   "kind": "this_plus_off"
  },
  {
+  "addr": "0x804DB820",
+  "size": 12,
+  "name": "fn_804DB820",
+  "kind": "return_abs_ptr"
+ },
+ {
+  "addr": "0x804DBBA8",
+  "size": 12,
+  "name": "fn_804DBBA8",
+  "kind": "return_abs_ptr"
+ },
+ {
+  "addr": "0x804E04B8",
+  "size": 12,
+  "name": "fn_804E04B8",
+  "kind": "return_abs_ptr"
+ },
+ {
   "addr": "0x804E1654",
   "size": 8,
   "name": "fn_804E1654",
   "kind": "getter_u16"
  },
  {
+  "addr": "0x804E41C8",
+  "size": 12,
+  "name": "fn_804E41C8",
+  "kind": "return_abs_ptr"
+ },
+ {
   "addr": "0x804E4600",
   "size": 4,
   "name": "fn_804E4600",
   "kind": "empty_blr"
+ },
+ {
+  "addr": "0x804E84F0",
+  "size": 12,
+  "name": "fn_804E84F0",
+  "kind": "return_abs_ptr"
  },
  {
   "addr": "0x804E8708",
@@ -9006,6 +11088,12 @@
   "kind": "this_plus_off"
  },
  {
+  "addr": "0x804E9408",
+  "size": 12,
+  "name": "fn_804E9408",
+  "kind": "return_abs_ptr"
+ },
+ {
   "addr": "0x804E9498",
   "size": 8,
   "name": "fn_804E9498",
@@ -9018,10 +11106,46 @@
   "kind": "this_plus_off"
  },
  {
+  "addr": "0x804E9BE0",
+  "size": 12,
+  "name": "fn_804E9BE0",
+  "kind": "return_abs_ptr"
+ },
+ {
+  "addr": "0x804E9FC8",
+  "size": 12,
+  "name": "fn_804E9FC8",
+  "kind": "return_abs_ptr"
+ },
+ {
   "addr": "0x804EA500",
   "size": 8,
   "name": "fn_804EA500",
   "kind": "return_imm"
+ },
+ {
+  "addr": "0x804EAA00",
+  "size": 12,
+  "name": "fn_804EAA00",
+  "kind": "return_abs_ptr"
+ },
+ {
+  "addr": "0x804EBBA0",
+  "size": 12,
+  "name": "fn_804EBBA0",
+  "kind": "return_abs_ptr"
+ },
+ {
+  "addr": "0x804EBFA4",
+  "size": 12,
+  "name": "fn_804EBFA4",
+  "kind": "return_abs_ptr"
+ },
+ {
+  "addr": "0x804ECC98",
+  "size": 12,
+  "name": "fn_804ECC98",
+  "kind": "return_abs_ptr"
  },
  {
   "addr": "0x804ED454",
@@ -9030,10 +11154,40 @@
   "kind": "this_plus_off"
  },
  {
+  "addr": "0x804EE2EC",
+  "size": 12,
+  "name": "fn_804EE2EC",
+  "kind": "return_abs_ptr"
+ },
+ {
+  "addr": "0x804F052C",
+  "size": 12,
+  "name": "fn_804F052C",
+  "kind": "return_abs_ptr"
+ },
+ {
   "addr": "0x804F0598",
   "size": 4,
   "name": "fn_804F0598",
   "kind": "empty_blr"
+ },
+ {
+  "addr": "0x804F0600",
+  "size": 12,
+  "name": "fn_804F0600",
+  "kind": "return_abs_ptr"
+ },
+ {
+  "addr": "0x804F1E3C",
+  "size": 12,
+  "name": "fn_804F1E3C",
+  "kind": "return_abs_ptr"
+ },
+ {
+  "addr": "0x804F2410",
+  "size": 12,
+  "name": "fn_804F2410",
+  "kind": "return_abs_ptr"
  },
  {
   "addr": "0x804F2710",
@@ -9048,6 +11202,18 @@
   "kind": "this_plus_off"
  },
  {
+  "addr": "0x804F319C",
+  "size": 12,
+  "name": "fn_804F319C",
+  "kind": "return_abs_ptr"
+ },
+ {
+  "addr": "0x804F373C",
+  "size": 12,
+  "name": "fn_804F373C",
+  "kind": "return_abs_ptr"
+ },
+ {
   "addr": "0x804F37B4",
   "size": 8,
   "name": "fn_804F37B4",
@@ -9058,6 +11224,18 @@
   "size": 8,
   "name": "fn_804F37BC",
   "kind": "this_plus_off"
+ },
+ {
+  "addr": "0x804F3E94",
+  "size": 12,
+  "name": "fn_804F3E94",
+  "kind": "return_abs_ptr"
+ },
+ {
+  "addr": "0x804F4668",
+  "size": 12,
+  "name": "fn_804F4668",
+  "kind": "return_abs_ptr"
  },
  {
   "addr": "0x804F46F8",
@@ -9072,10 +11250,22 @@
   "kind": "this_plus_off"
  },
  {
+  "addr": "0x804F4E88",
+  "size": 12,
+  "name": "fn_804F4E88",
+  "kind": "return_abs_ptr"
+ },
+ {
   "addr": "0x804F5ECC",
   "size": 4,
   "name": "fn_804F5ECC",
   "kind": "empty_blr"
+ },
+ {
+  "addr": "0x804FE718",
+  "size": 12,
+  "name": "fn_804FE718",
+  "kind": "global_u8"
  },
  {
   "addr": "0x804FE804",
@@ -9210,6 +11400,18 @@
   "kind": "empty_blr"
  },
  {
+  "addr": "0x80504874",
+  "size": 12,
+  "name": "fn_80504874",
+  "kind": "return_abs_ptr"
+ },
+ {
+  "addr": "0x80505010",
+  "size": 12,
+  "name": "fn_80505010",
+  "kind": "global_u16"
+ },
+ {
   "addr": "0x805055F8",
   "size": 4,
   "name": "fn_805055F8",
@@ -9228,10 +11430,34 @@
   "kind": "empty_blr"
  },
  {
+  "addr": "0x80506710",
+  "size": 12,
+  "name": "fn_80506710",
+  "kind": "return_abs_ptr"
+ },
+ {
   "addr": "0x8050672C",
   "size": 8,
   "name": "fn_8050672C",
   "kind": "getter_u8"
+ },
+ {
+  "addr": "0x80506DF8",
+  "size": 12,
+  "name": "fn_80506DF8",
+  "kind": "return_abs_ptr"
+ },
+ {
+  "addr": "0x8050704C",
+  "size": 12,
+  "name": "fn_8050704C",
+  "kind": "return_abs_ptr"
+ },
+ {
+  "addr": "0x80507300",
+  "size": 12,
+  "name": "fn_80507300",
+  "kind": "return_abs_ptr"
  },
  {
   "addr": "0x80507550",
@@ -9244,6 +11470,18 @@
   "size": 4,
   "name": "fn_80507790",
   "kind": "empty_blr"
+ },
+ {
+  "addr": "0x80509F40",
+  "size": 12,
+  "name": "fn_80509F40",
+  "kind": "return_abs_ptr"
+ },
+ {
+  "addr": "0x8050A510",
+  "size": 12,
+  "name": "fn_8050A510",
+  "kind": "return_abs_ptr"
  },
  {
   "addr": "0x8050E450",
@@ -9262,6 +11500,12 @@
   "size": 8,
   "name": "fn_80510B84",
   "kind": "getter_u8"
+ },
+ {
+  "addr": "0x80510B8C",
+  "size": 12,
+  "name": "fn_80510B8C",
+  "kind": "return_abs_ptr"
  },
  {
   "addr": "0x805129B8",
@@ -9286,6 +11530,12 @@
   "size": 8,
   "name": "fn_80514650",
   "kind": "getter_u8"
+ },
+ {
+  "addr": "0x80514664",
+  "size": 12,
+  "name": "fn_80514664",
+  "kind": "global_f32"
  },
  {
   "addr": "0x80514670",
@@ -9378,6 +11628,12 @@
   "kind": "getter_f32"
  },
  {
+  "addr": "0x80519A64",
+  "size": 12,
+  "name": "fn_80519A64",
+  "kind": "return_abs_ptr"
+ },
+ {
   "addr": "0x8051A944",
   "size": 8,
   "name": "fn_8051A944",
@@ -9418,6 +11674,12 @@
   "size": 8,
   "name": "fn_8051A9AC",
   "kind": "return_imm"
+ },
+ {
+  "addr": "0x8051AAB0",
+  "size": 12,
+  "name": "fn_8051AAB0",
+  "kind": "return_abs_ptr"
  },
  {
   "addr": "0x8051B0E8",
@@ -9486,6 +11748,12 @@
   "kind": "return_imm"
  },
  {
+  "addr": "0x8051CD70",
+  "size": 12,
+  "name": "fn_8051CD70",
+  "kind": "global_u32"
+ },
+ {
   "addr": "0x8051CD7C",
   "size": 8,
   "name": "fn_8051CD7C",
@@ -9514,6 +11782,30 @@
   "size": 4,
   "name": "fn_8051CD94",
   "kind": "empty_blr"
+ },
+ {
+  "addr": "0x8051D224",
+  "size": 12,
+  "name": "fn_8051D224",
+  "kind": "return_abs_ptr"
+ },
+ {
+  "addr": "0x8051D7F0",
+  "size": 12,
+  "name": "fn_8051D7F0",
+  "kind": "return_abs_ptr"
+ },
+ {
+  "addr": "0x8051EDD0",
+  "size": 12,
+  "name": "fn_8051EDD0",
+  "kind": "return_abs_ptr"
+ },
+ {
+  "addr": "0x8051F560",
+  "size": 12,
+  "name": "fn_8051F560",
+  "kind": "return_abs_ptr"
  },
  {
   "addr": "0x8051FA00",
@@ -9624,6 +11916,18 @@
   "kind": "empty_blr"
  },
  {
+  "addr": "0x8052B564",
+  "size": 12,
+  "name": "fn_8052B564",
+  "kind": "return_abs_ptr"
+ },
+ {
+  "addr": "0x8052B574",
+  "size": 12,
+  "name": "fn_8052B574",
+  "kind": "global_f32"
+ },
+ {
   "addr": "0x8052B580",
   "size": 8,
   "name": "fn_8052B580",
@@ -9696,16 +12000,40 @@
   "kind": "empty_blr"
  },
  {
+  "addr": "0x805356B8",
+  "size": 12,
+  "name": "fn_805356B8",
+  "kind": "return_abs_ptr"
+ },
+ {
   "addr": "0x80539E10",
   "size": 4,
   "name": "fn_80539E10",
   "kind": "empty_blr"
  },
  {
+  "addr": "0x805422D4",
+  "size": 12,
+  "name": "fn_805422D4",
+  "kind": "return_abs_ptr"
+ },
+ {
   "addr": "0x80542688",
   "size": 4,
   "name": "fn_80542688",
   "kind": "empty_blr"
+ },
+ {
+  "addr": "0x80546C8C",
+  "size": 12,
+  "name": "fn_80546C8C",
+  "kind": "return_abs_ptr"
+ },
+ {
+  "addr": "0x80548BB4",
+  "size": 12,
+  "name": "fn_80548BB4",
+  "kind": "return_abs_ptr"
  },
  {
   "addr": "0x80548DB4",
@@ -9718,6 +12046,24 @@
   "size": 4,
   "name": "fn_80548DB8",
   "kind": "empty_blr"
+ },
+ {
+  "addr": "0x80548DBC",
+  "size": 12,
+  "name": "fn_80548DBC",
+  "kind": "return_abs_ptr"
+ },
+ {
+  "addr": "0x805492EC",
+  "size": 12,
+  "name": "fn_805492EC",
+  "kind": "return_abs_ptr"
+ },
+ {
+  "addr": "0x80549554",
+  "size": 12,
+  "name": "fn_80549554",
+  "kind": "global_u8"
  },
  {
   "addr": "0x80549748",
@@ -9750,6 +12096,12 @@
   "kind": "return_imm"
  },
  {
+  "addr": "0x80549F60",
+  "size": 12,
+  "name": "fn_80549F60",
+  "kind": "return_abs_ptr"
+ },
+ {
   "addr": "0x8054D56C",
   "size": 8,
   "name": "fn_8054D56C",
@@ -9774,6 +12126,12 @@
   "kind": "setter_u16"
  },
  {
+  "addr": "0x8054DA50",
+  "size": 12,
+  "name": "fn_8054DA50",
+  "kind": "return_abs_ptr"
+ },
+ {
   "addr": "0x8054DB28",
   "size": 4,
   "name": "fn_8054DB28",
@@ -9784,6 +12142,12 @@
   "size": 4,
   "name": "fn_8054DB2C",
   "kind": "empty_blr"
+ },
+ {
+  "addr": "0x8054DB30",
+  "size": 12,
+  "name": "fn_8054DB30",
+  "kind": "return_abs_ptr"
  },
  {
   "addr": "0x8054F150",
@@ -9804,10 +12168,28 @@
   "kind": "return_imm"
  },
  {
+  "addr": "0x80561DF4",
+  "size": 12,
+  "name": "fn_80561DF4",
+  "kind": "return_abs_ptr"
+ },
+ {
+  "addr": "0x80562374",
+  "size": 12,
+  "name": "fn_80562374",
+  "kind": "return_abs_ptr"
+ },
+ {
   "addr": "0x80562FA8",
   "size": 8,
   "name": "fn_80562FA8",
   "kind": "return_imm"
+ },
+ {
+  "addr": "0x80575C70",
+  "size": 12,
+  "name": "fn_80575C70",
+  "kind": "return_abs_ptr"
  },
  {
   "addr": "0x80575FAC",
@@ -9826,6 +12208,12 @@
   "size": 4,
   "name": "fn_80575FBC",
   "kind": "empty_blr"
+ },
+ {
+  "addr": "0x80575FC0",
+  "size": 12,
+  "name": "fn_80575FC0",
+  "kind": "return_abs_ptr"
  },
  {
   "addr": "0x8058D7C8",
@@ -9960,10 +12348,40 @@
   "kind": "getter_u32"
  },
  {
+  "addr": "0x8059AB60",
+  "size": 12,
+  "name": "fn_8059AB60",
+  "kind": "global_u32"
+ },
+ {
+  "addr": "0x8059FDD0",
+  "size": 12,
+  "name": "OSGetPhysicalMem2Size",
+  "kind": "global_u32"
+ },
+ {
+  "addr": "0x8059FDE0",
+  "size": 12,
+  "name": "OSGetConsoleSimulatedMem1Size",
+  "kind": "global_u32"
+ },
+ {
+  "addr": "0x8059FDF0",
+  "size": 12,
+  "name": "OSGetConsoleSimulatedMem2Size",
+  "kind": "global_u32"
+ },
+ {
   "addr": "0x805A1EE0",
   "size": 4,
   "name": "fn_805A1EE0",
   "kind": "empty_blr"
+ },
+ {
+  "addr": "0x805A2190",
+  "size": 12,
+  "name": "fn_805A2190",
+  "kind": "global_u32"
  },
  {
   "addr": "0x805A4230",
@@ -10044,6 +12462,24 @@
   "kind": "empty_blr"
  },
  {
+  "addr": "0x805BF810",
+  "size": 12,
+  "name": "fn_805BF810",
+  "kind": "global_u32"
+ },
+ {
+  "addr": "0x805BF820",
+  "size": 12,
+  "name": "fn_805BF820",
+  "kind": "global_u32"
+ },
+ {
+  "addr": "0x805BFC80",
+  "size": 12,
+  "name": "DVDLowGetImmBufferReg",
+  "kind": "global_u32"
+ },
+ {
   "addr": "0x805BFC90",
   "size": 8,
   "name": "DVDLowUnmaskStatusInterrupts",
@@ -10074,10 +12510,34 @@
   "kind": "empty_blr"
  },
  {
+  "addr": "0x805C2660",
+  "size": 12,
+  "name": "fn_805C2660",
+  "kind": "return_abs_ptr"
+ },
+ {
   "addr": "0x805C2930",
   "size": 4,
   "name": "fn_805C2930",
   "kind": "empty_blr"
+ },
+ {
+  "addr": "0x805C98F0",
+  "size": 12,
+  "name": "fn_805C98F0",
+  "kind": "return_abs_ptr"
+ },
+ {
+  "addr": "0x805CA890",
+  "size": 8,
+  "name": "fn_805CA890",
+  "kind": "getter_u32"
+ },
+ {
+  "addr": "0x805CF130",
+  "size": 12,
+  "name": "fn_805CF130",
+  "kind": "return_abs_ptr"
  },
  {
   "addr": "0x805D28F0",
@@ -10120,6 +12580,12 @@
   "size": 4,
   "name": "fn_805E7A60",
   "kind": "empty_blr"
+ },
+ {
+  "addr": "0x805EE7D0",
+  "size": 12,
+  "name": "fn_805EE7D0",
+  "kind": "return_abs_ptr"
  },
  {
   "addr": "0x805EEDD0",
@@ -10302,6 +12768,12 @@
   "kind": "setter_u32"
  },
  {
+  "addr": "0x806278F0",
+  "size": 12,
+  "name": "fn_806278F0",
+  "kind": "return_abs_ptr"
+ },
+ {
   "addr": "0x80627CC0",
   "size": 8,
   "name": "fn_80627CC0",
@@ -10380,6 +12852,18 @@
   "kind": "empty_blr"
  },
  {
+  "addr": "0x8062ABD0",
+  "size": 12,
+  "name": "fn_8062ABD0",
+  "kind": "global_u32"
+ },
+ {
+  "addr": "0x80633EA0",
+  "size": 12,
+  "name": "fn_80633EA0",
+  "kind": "return_abs_ptr"
+ },
+ {
   "addr": "0x80639490",
   "size": 4,
   "name": "fn_80639490",
@@ -10416,10 +12900,28 @@
   "kind": "getter_u32"
  },
  {
+  "addr": "0x8063A6F0",
+  "size": 12,
+  "name": "fn_8063A6F0",
+  "kind": "return_abs_ptr"
+ },
+ {
   "addr": "0x8063A770",
   "size": 8,
   "name": "fn_8063A770",
   "kind": "return_imm"
+ },
+ {
+  "addr": "0x8063BB70",
+  "size": 12,
+  "name": "fn_8063BB70",
+  "kind": "return_abs_ptr"
+ },
+ {
+  "addr": "0x8063E1A0",
+  "size": 12,
+  "name": "fn_8063E1A0",
+  "kind": "return_abs_ptr"
  },
  {
   "addr": "0x8063E9F0",
@@ -10548,6 +13050,18 @@
   "kind": "getter_u32"
  },
  {
+  "addr": "0x80642FB0",
+  "size": 12,
+  "name": "fn_80642FB0",
+  "kind": "global_u32"
+ },
+ {
+  "addr": "0x80642FC0",
+  "size": 12,
+  "name": "fn_80642FC0",
+  "kind": "global_u32"
+ },
+ {
   "addr": "0x80644310",
   "size": 8,
   "name": "fn_80644310",
@@ -10606,6 +13120,18 @@
   "size": 8,
   "name": "fn_806443B0",
   "kind": "getter_u32"
+ },
+ {
+  "addr": "0x80645970",
+  "size": 12,
+  "name": "fn_80645970",
+  "kind": "global_u32"
+ },
+ {
+  "addr": "0x80645980",
+  "size": 12,
+  "name": "fn_80645980",
+  "kind": "global_u32"
  },
  {
   "addr": "0x8064A560",

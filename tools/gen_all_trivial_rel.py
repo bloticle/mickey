@@ -75,6 +75,14 @@ def main():
         for addr, sz, name, kind, words, _ in chunk:
             if syms.get(name) == struct.pack(f">{len(words)}I", *words):
                 verified.append({"addr": f"0x{addr:08X}", "size": sz, "name": name, "kind": kind})
+        # Keep generated source honest. Any candidate whose isolated object
+        # did not emit the exact retail bytes is removed from the source file,
+        # so later integration cannot accidentally compile an unverified body.
+        verified_names = {row["name"] for row in verified[-len(chunk):]}
+        cpp.write_text(
+            "// Auto-recovered trivial REL functions (verified 0-diff)\n"
+            + "".join(item[5] for item in chunk if item[2] in verified_names)
+        )
 
     (ROOT / "config/all_trivial_rel.json").write_text(json.dumps(verified, indent=1))
     print(f"VERIFIED 0-DIFF: {len(verified)}/{len(items)} functions ({sum(x['size'] for x in verified):,} B) across {(len(items) + chunk_size - 1) // chunk_size} files!")

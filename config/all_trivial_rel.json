@@ -444,6 +444,12 @@
   "kind": "return_imm"
  },
  {
+  "addr": "0x0002B3A8",
+  "size": 12,
+  "name": "fn_1_2B3A8",
+  "kind": "return_abs_ptr"
+ },
+ {
   "addr": "0x0002CA14",
   "size": 4,
   "name": "fn_1_2CA14",
@@ -888,6 +894,12 @@
   "kind": "empty_blr"
  },
  {
+  "addr": "0x00058B9C",
+  "size": 12,
+  "name": "fn_1_58B9C",
+  "kind": "return_abs_ptr"
+ },
+ {
   "addr": "0x00059180",
   "size": 8,
   "name": "fn_1_59180",
@@ -1078,6 +1090,12 @@
   "size": 8,
   "name": "fn_1_5A5B8",
   "kind": "return_imm"
+ },
+ {
+  "addr": "0x0005A5C0",
+  "size": 12,
+  "name": "fn_1_5A5C0",
+  "kind": "return_abs_ptr"
  },
  {
   "addr": "0x0005A908",
@@ -2106,6 +2124,12 @@
   "kind": "empty_blr"
  },
  {
+  "addr": "0x000B7DC4",
+  "size": 12,
+  "name": "fn_1_B7DC4",
+  "kind": "return_abs_ptr"
+ },
+ {
   "addr": "0x000B8920",
   "size": 4,
   "name": "fn_1_B8920",
@@ -2814,10 +2838,22 @@
   "kind": "return_imm"
  },
  {
+  "addr": "0x00111820",
+  "size": 12,
+  "name": "fn_1_111820",
+  "kind": "return_abs_ptr"
+ },
+ {
   "addr": "0x0011182C",
   "size": 8,
   "name": "fn_1_11182C",
   "kind": "return_imm"
+ },
+ {
+  "addr": "0x00112EC8",
+  "size": 12,
+  "name": "fn_1_112EC8",
+  "kind": "return_abs_ptr"
  },
  {
   "addr": "0x00112ED4",
@@ -3216,6 +3252,12 @@
   "kind": "return_imm"
  },
  {
+  "addr": "0x001297E8",
+  "size": 12,
+  "name": "fn_1_1297E8",
+  "kind": "return_abs_ptr"
+ },
+ {
   "addr": "0x001297F4",
   "size": 8,
   "name": "fn_1_1297F4",
@@ -3226,6 +3268,12 @@
   "size": 8,
   "name": "fn_1_1297FC",
   "kind": "return_imm"
+ },
+ {
+  "addr": "0x00129804",
+  "size": 12,
+  "name": "fn_1_129804",
+  "kind": "return_abs_ptr"
  },
  {
   "addr": "0x001299A4",
@@ -6882,6 +6930,12 @@
   "kind": "empty_blr"
  },
  {
+  "addr": "0x002096F8",
+  "size": 12,
+  "name": "fn_1_2096F8",
+  "kind": "return_abs_ptr"
+ },
+ {
   "addr": "0x00209704",
   "size": 8,
   "name": "fn_1_209704",
@@ -7722,6 +7776,12 @@
   "kind": "empty_blr"
  },
  {
+  "addr": "0x00245B30",
+  "size": 12,
+  "name": "fn_1_245B30",
+  "kind": "return_abs_ptr"
+ },
+ {
   "addr": "0x00245B3C",
   "size": 8,
   "name": "fn_1_245B3C",
@@ -7948,6 +8008,12 @@
   "size": 4,
   "name": "fn_1_2651C4",
   "kind": "empty_blr"
+ },
+ {
+  "addr": "0x002763E4",
+  "size": 12,
+  "name": "fn_1_2763E4",
+  "kind": "return_abs_ptr"
  },
  {
   "addr": "0x002763F0",
@@ -8974,6 +9040,12 @@
   "size": 8,
   "name": "fn_1_2B7614",
   "kind": "return_imm"
+ },
+ {
+  "addr": "0x002B761C",
+  "size": 12,
+  "name": "fn_1_2B761C",
+  "kind": "return_abs_ptr"
  },
  {
   "addr": "0x002B7628",

@@ -1,17 +1,26 @@
 // Auto-recovered trivial main.dol functions (verified 0-diff)
+extern "C" unsigned int fn_80006AFC(void) { return *(unsigned int*)0x806FF4E8; }
+extern "C" unsigned char fn_80006B08(void) { return *(unsigned char*)0x806FF4EC; }
 extern "C" void fn_80006DC8(void) {}
 extern "C" void fn_80006DCC(void) {}
 extern "C" int fn_80006F64(void) { return 1; }
+extern "C" unsigned char* fn_80007480(void) { return (unsigned char*)0x80765AF8; }
 extern "C" void fn_80009AA8(void) {}
 extern "C" int fn_80009AAC(void) { return 0; }
+extern "C" unsigned char* fn_80009AB4(void) { return (unsigned char*)0x8069EE28; }
 extern "C" void fn_8000A4C0(void) {}
 extern "C" void fn_8000A6CC(void) {}
+extern "C" unsigned char* fn_8000A7CC(void) { return (unsigned char*)0x80767238; }
+extern "C" unsigned char* fn_8000A89C(void) { return (unsigned char*)0x807671B0; }
 extern "C" void fn_8000C908(void) {}
 extern "C" void fn_8000D074(void) {}
 extern "C" void fn_8000D078(void) {}
+extern "C" unsigned int fn_8000D0EC(void) { return *(unsigned int*)0x806FF9A0; }
+extern "C" unsigned int fn_8000D0F8(void) { return *(unsigned int*)0x806FF9A4; }
 extern "C" void fn_8000D104(void) {}
 extern "C" int fn_8000D11C(void) { return 1; }
 extern "C" void fn_8000D150(void) {}
+extern "C" unsigned char* fn_8000D1A0(void) { return (unsigned char*)0x807192C0; }
 extern "C" int fn_80020004(void) { return 0; }
 extern "C" int fn_8002000C(void) { return 0; }
 extern "C" int fn_800200E4(void) { return 0; }
@@ -83,6 +92,7 @@ extern "C" void fn_800772C4(void) {}
 extern "C" void fn_800780D4(void) {}
 extern "C" void fn_800780D8(void) {}
 extern "C" void fn_800780DC(void) {}
+extern "C" unsigned char* fn_80078114(void) { return (unsigned char*)0x00008500; }
 extern "C" void fn_80078178(void) {}
 extern "C" void fn_800797D4(void) {}
 extern "C" void fn_800797D8(void) {}
@@ -92,11 +102,13 @@ extern "C" void fn_8007B1CC(void) {}
 extern "C" void fn_8007BC30(void) {}
 extern "C" void fn_8007D10C(void) {}
 extern "C" void fn_8007D57C(void) {}
+extern "C" unsigned char* fn_8007D580(void) { return (unsigned char*)0x00008300; }
 extern "C" void fn_8007D5EC(void) {}
 extern "C" void fn_8007D5FC(void) {}
 extern "C" void fn_8007D600(void) {}
 extern "C" int fn_8007D714(void) { return 13; }
 extern "C" unsigned int fn_8007DD2C(const unsigned char* self) { return *(const unsigned int*)(self + 0x9C); }
+extern "C" unsigned char* fn_8007E8C8(void) { return (unsigned char*)0x627DAFCF; }
 extern "C" void fn_8008058C(void) {}
 extern "C" void fn_80080948(void) {}
 extern "C" unsigned char fn_80080BB0(const unsigned char* self) { return *(const unsigned char*)(self + 0x92); }
@@ -110,6 +122,7 @@ extern "C" void fn_80080CA4(void) {}
 extern "C" void fn_80080CC0(void) {}
 extern "C" void fn_80080CEC(void) {}
 extern "C" void fn_80080CF4(void) {}
+extern "C" unsigned char* fn_8008444C(void) { return (unsigned char*)0x806A4C84; }
 extern "C" void fn_80086344(void) {}
 extern "C" void fn_80086574(void) {}
 extern "C" void fn_80086578(void) {}
@@ -130,7 +143,9 @@ extern "C" void fn_8009F084(void) {}
 extern "C" void fn_800A26F8(void) {}
 extern "C" unsigned int fn_800A29D4(const unsigned char* self) { return *(const unsigned int*)(self + 0xA0); }
 extern "C" void fn_800A2C14(void) {}
+extern "C" unsigned char* fn_800A2F40(void) { return (unsigned char*)0x00008100; }
 extern "C" int fn_800A2F54(void) { return 12; }
+extern "C" unsigned char* fn_800A459C(void) { return (unsigned char*)0xEFFFAFCF; }
 extern "C" void fn_800A4FD0(void) {}
 extern "C" unsigned int fn_800AB6F8(const unsigned char* self) { return *(const unsigned int*)(self + 0x68); }
 extern "C" void fn_800AB80C(void) {}
@@ -155,6 +170,7 @@ extern "C" float fn_800D5F84(const unsigned char* self) { return *(const float*)
 extern "C" void fn_800D7430(void) {}
 extern "C" unsigned char* fn_800D7548(unsigned char* self) { return self + 0x34; }
 extern "C" unsigned char* fn_800D7574(unsigned char* self) { return self + 0x10; }
+extern "C" unsigned char* fn_800E0B10(void) { return (unsigned char*)0x00008000; }
 extern "C" void fn_800E0B2C(void) {}
 extern "C" int fn_800E0D3C(void) { return 768; }
 extern "C" unsigned int fn_800E9378(const unsigned char* self) { return *(const unsigned int*)(self + 0x68); }
@@ -165,6 +181,7 @@ extern "C" unsigned int fn_800F21B0(const unsigned char* self) { return *(const 
 extern "C" unsigned int fn_800F2274(const unsigned char* self) { return *(const unsigned int*)(self + 0x9C8); }
 extern "C" void fn_800F227C(unsigned char* self, unsigned int v) { *(unsigned int*)(self + 0x9C8) = v; }
 extern "C" void fn_800FA674(void) {}
+extern "C" float fn_800FEAA8(void) { return *(float*)0x8065528C; }
 extern "C" void fn_800FEB3C(unsigned char* self, float v) { *(float*)(self + 0x3C) = v; }
 extern "C" float fn_800FEB44(const unsigned char* self) { return *(const float*)(self + 0x3C); }
 extern "C" unsigned int fn_800FEB4C(const unsigned char* self) { return *(const unsigned int*)(self + 0x28); }
@@ -187,7 +204,10 @@ extern "C" void fn_80106264(void) {}
 extern "C" unsigned int fn_801073D4(const unsigned char* self) { return *(const unsigned int*)(self + 0xA4); }
 extern "C" void fn_8010ACD8(void) {}
 extern "C" void fn_8010B9B4(void) {}
+extern "C" float fn_8010BE1C(void) { return *(float*)0x80655568; }
+extern "C" unsigned char* fn_8010BEFC(void) { return (unsigned char*)0x00008400; }
 extern "C" int fn_8010BF84(void) { return 11; }
+extern "C" unsigned char* fn_8010D59C(void) { return (unsigned char*)0x00008200; }
 extern "C" unsigned int fn_8010E750(const unsigned char* self) { return *(const unsigned int*)(self + 0x4); }
 extern "C" unsigned int fn_8010F930(const unsigned char* self) { return *(const unsigned int*)(self + 0x18); }
 extern "C" void fn_8010F978(void) {}
@@ -245,6 +265,7 @@ extern "C" unsigned int fn_80147E18(const unsigned char* self) { return *(const 
 extern "C" void fn_80147EF8(void) {}
 extern "C" void fn_80147F38(void) {}
 extern "C" void fn_8014949C(void) {}
+extern "C" unsigned char* fn_801496A8(void) { return (unsigned char*)0x8070AFB0; }
 extern "C" void fn_8014DB58(void) {}
 extern "C" void fn_8014F568(void) {}
 extern "C" void fn_80150880(void) {}
@@ -259,6 +280,8 @@ extern "C" int fn_8015454C(void) { return 0; }
 extern "C" void fn_80154554(void) {}
 extern "C" void fn_801565F0(void) {}
 extern "C" int fn_80156794(void) { return 1; }
+extern "C" unsigned int fn_801567A8(void) { return *(unsigned int*)0x8070B190; }
+extern "C" unsigned int fn_801567B4(void) { return *(unsigned int*)0x8070B190; }
 extern "C" void fn_8015772C(void) {}
 extern "C" void fn_80157730(void) {}
 extern "C" int fn_80157FA8(void) { return 1; }
@@ -306,6 +329,7 @@ extern "C" void fn_8015C044(void) {}
 extern "C" void fn_8015E140(void) {}
 extern "C" void fn_8015E144(void) {}
 extern "C" unsigned int fn_8016056C(const unsigned char* self) { return *(const unsigned int*)(self + 0x8); }
+extern "C" unsigned char* fn_80160AEC(void) { return (unsigned char*)0x8070E9A0; }
 extern "C" void fn_80161420(void) {}
 extern "C" unsigned int fn_80161CB4(const unsigned char* self) { return *(const unsigned int*)(self + 0xC); }
 extern "C" int fn_80161D8C(void) { return 0; }
@@ -314,6 +338,8 @@ extern "C" int fn_80161D9C(void) { return 1; }
 extern "C" int fn_80161DA4(void) { return 0; }
 extern "C" int fn_80161DAC(void) { return 1; }
 extern "C" int fn_80161DB4(void) { return -1; }
+extern "C" unsigned char* fn_801621A4(void) { return (unsigned char*)0x8070EA18; }
+extern "C" unsigned char* fn_80162964(void) { return (unsigned char*)0x8070EA48; }
 extern "C" void fn_80162D7C(void) {}
 extern "C" int fn_80163A1C(void) { return 0; }
 extern "C" int fn_80163A24(void) { return 1; }
@@ -335,15 +361,21 @@ extern "C" void fn_80165F60(void) {}
 extern "C" void fn_80166008(void) {}
 extern "C" void fn_80166138(void) {}
 extern "C" unsigned char* fn_80166678(unsigned char* self) { return self + 0x30; }
+extern "C" unsigned char* fn_80168434(void) { return (unsigned char*)0x8070B0A0; }
+extern "C" unsigned char* fn_80168778(void) { return (unsigned char*)0x8070B040; }
+extern "C" unsigned char* fn_80168784(void) { return (unsigned char*)0x8070AFB0; }
 extern "C" void fn_80168FF0(void) {}
+extern "C" unsigned int fn_80168FF4(void) { return *(unsigned int*)0x8070E260; }
 extern "C" unsigned int fn_80169260(const unsigned char* self) { return *(const unsigned int*)(self + 0xC); }
 extern "C" void fn_80169348(void) {}
+extern "C" unsigned char* fn_801694E0(void) { return (unsigned char*)0x8070EE50; }
 extern "C" void fn_80169674(void) {}
 extern "C" void fn_80169678(void) {}
 extern "C" void fn_801781E8(unsigned char* self, unsigned int v) { *(unsigned int*)(self + 0x18) = v; }
 extern "C" void fn_8017B9BC(unsigned char* self, unsigned short v) { *(unsigned short*)(self + 0x26) = v; }
 extern "C" void fn_8017ED60(unsigned char* self, unsigned short v) { *(unsigned short*)(self + 0x12) = v; }
 extern "C" unsigned char* fn_8018B260(const unsigned char* self) { return *(unsigned char* const*)(self + 0x0) + 0x20; }
+extern "C" unsigned int fn_8018BD10(void) { return *(unsigned int*)0x8070E970; }
 extern "C" void fn_801977B4(void) {}
 extern "C" void fn_8019B214(void) {}
 extern "C" void fn_8019CFB8(void) {}
@@ -358,6 +390,7 @@ extern "C" void fn_801AD4A0(void) {}
 extern "C" void fn_801AE8B0(void) {}
 extern "C" void fn_801AEF80(void) {}
 extern "C" void fn_801AEF88(void) {}
+extern "C" float fn_801AEF8C(void) { return *(float*)0x80660B1C; }
 extern "C" void fn_801AEF98(void) {}
 extern "C" void fn_801AEFAC(void) {}
 extern "C" void fn_801AEFB4(void) {}
@@ -390,7 +423,12 @@ extern "C" void fn_801C2318(unsigned char* self, unsigned int v) { *(unsigned in
 extern "C" unsigned int fn_801C2848(const unsigned char* self) { return *(const unsigned int*)(self + 0x14); }
 extern "C" unsigned int fn_801C2BA8(const unsigned char* self) { return *(const unsigned int*)(self + 0x8); }
 extern "C" unsigned int fn_801C45C0(const unsigned char* self) { return *(const unsigned int*)(self + 0x20); }
+extern "C" unsigned int fn_801CFFBC(void) { return *(unsigned int*)0x8070E5E0; }
+extern "C" unsigned int fn_801CFFC8(void) { return *(unsigned int*)0x8070E5C8; }
+extern "C" unsigned int fn_801CFFD4(void) { return *(unsigned int*)0x8070E5F8; }
 extern "C" void fn_801D3680(void) {}
+extern "C" unsigned int fn_801D3D2C(void) { return *(unsigned int*)0x8070FED8; }
+extern "C" unsigned int fn_801D4658(void) { return *(unsigned int*)0x8070FEC0; }
 extern "C" int fn_801D4E44(void) { return 1; }
 extern "C" unsigned int fn_801D4E74(const unsigned char* self) { return *(const unsigned int*)(self + 0x8); }
 extern "C" unsigned int fn_801DF724(const unsigned char* self) { return *(const unsigned int*)(self + 0x28); }
@@ -423,8 +461,16 @@ extern "C" void fn_801F3C0C(void) {}
 extern "C" void fn_801F3C10(void) {}
 extern "C" void fn_801F3C14(void) {}
 extern "C" void fn_801F3D90(void) {}
+extern "C" unsigned char* fn_801F3F9C(void) { return (unsigned char*)0x80710B10; }
+extern "C" unsigned char* fn_801F3FD8(void) { return (unsigned char*)0x80710B50; }
+extern "C" unsigned char* fn_801F403C(void) { return (unsigned char*)0x80710B90; }
+extern "C" unsigned char* fn_801F4184(void) { return (unsigned char*)0x80710C10; }
+extern "C" unsigned char* fn_801F4200(void) { return (unsigned char*)0x80710C50; }
+extern "C" unsigned char* fn_801F431C(void) { return (unsigned char*)0x80710C90; }
+extern "C" unsigned char* fn_801F4354(void) { return (unsigned char*)0x80710CD0; }
 extern "C" int fn_801F5154(void) { return 1; }
 extern "C" void fn_801F52DC(void) {}
+extern "C" unsigned char* fn_801F8324(void) { return (unsigned char*)0x8070B000; }
 extern "C" void fn_801FD824(void) {}
 extern "C" int fn_801FEA6C(void) { return 1; }
 extern "C" void fn_801FEE04(void) {}
@@ -499,6 +545,8 @@ extern "C" void fn_80242394(void) {}
 extern "C" void fn_80244B00(void) {}
 extern "C" void fn_80244B04(void) {}
 extern "C" void fn_80244B08(void) {}
+extern "C" unsigned char* fn_80244B0C(void) { return (unsigned char*)0x807127E0; }
+extern "C" unsigned char* fn_80244B18(void) { return (unsigned char*)0x807127E0; }
 extern "C" void fn_80244B24(void) {}
 extern "C" void fn_80244B28(void) {}
 extern "C" void fn_80244B2C(void) {}
@@ -541,12 +589,14 @@ extern "C" void fn_80271CC0(void) {}
 extern "C" void fn_80271CC4(void) {}
 extern "C" void fn_80271CC8(void) {}
 extern "C" void fn_80272F00(void) {}
+extern "C" unsigned char* fn_80272F48(void) { return (unsigned char*)0x80712FE0; }
 extern "C" void fn_802730AC(void) {}
 extern "C" void fn_80273264(unsigned char* self, unsigned char v) { *(unsigned char*)(self + 0x40) = v; }
 extern "C" void fn_802738FC(void) {}
 extern "C" void fn_802756B4(void) {}
 extern "C" void fn_802762BC(void) {}
 extern "C" void fn_802762C0(void) {}
+extern "C" unsigned char* fn_80276F00(void) { return (unsigned char*)0x80713290; }
 extern "C" int fn_802776CC(void) { return 8; }
 extern "C" int fn_80277D30(void) { return 48; }
 extern "C" int fn_802780CC(void) { return 2; }
@@ -616,6 +666,7 @@ extern "C" void fn_802A2B8C(void) {}
 extern "C" void fn_802A2B94(void) {}
 extern "C" void fn_802A2B98(void) {}
 extern "C" unsigned char* fn_802A3020(unsigned char* self) { return self + 0x44; }
+extern "C" unsigned char* fn_802A4738(void) { return (unsigned char*)0x80713E08; }
 extern "C" void fn_802A47B8(void) {}
 extern "C" void fn_802A47BC(void) {}
 extern "C" void fn_802A487C(void) {}
@@ -700,6 +751,7 @@ extern "C" void fn_802A7B20(void) {}
 extern "C" void fn_802A7B24(void) {}
 extern "C" int fn_802A7CB4(void) { return 255; }
 extern "C" void fn_802A7CBC(void) {}
+extern "C" float fn_802A7CC0(void) { return *(float*)0x80676F70; }
 extern "C" void fn_802A7CCC(void) {}
 extern "C" int fn_802A7EB8(void) { return 14; }
 extern "C" void fn_802A7EF0(void) {}
@@ -732,7 +784,7 @@ extern "C" void fn_802AC444(void) {}
 extern "C" void fn_802AC808(void) {}
 extern "C" int fn_802AC80C(void) { return 0; }
 extern "C" int fn_802AD110(void) { return 0; }
-extern "C" unsigned char* fn_802AD118(unsigned char* self) { return self + 0xFFEC; }
+extern "C" unsigned char* fn_802AD118(unsigned char* self) { return self - 0x14; }
 extern "C" int fn_802AD938(void) { return 11; }
 extern "C" void fn_802AD940(void) {}
 extern "C" void fn_802AD944(void) {}
@@ -791,6 +843,7 @@ extern "C" void fn_802D17B8(void) {}
 extern "C" unsigned char* fn_802D5744(unsigned char* self) { return self + 0x48; }
 extern "C" void fn_802D589C(unsigned char* self, unsigned int v) { *(unsigned int*)(self + 0xC) = v; }
 extern "C" void fn_802D96E8(void) {}
+extern "C" unsigned char* fn_802D96EC(void) { return (unsigned char*)0x80715710; }
 extern "C" void fn_802DEB74(void) {}
 extern "C" void fn_802DEB78(void) {}
 extern "C" unsigned int fn_802DEE40(const unsigned char* self) { return *(const unsigned int*)(self + 0x50); }
@@ -802,8 +855,10 @@ extern "C" unsigned char* fn_802E07F4(unsigned char* self) { return self + 0x8; 
 extern "C" int fn_802E0EF4(void) { return 1; }
 extern "C" void fn_802EDC50(void) {}
 extern "C" void fn_802EDC54(void) {}
+extern "C" unsigned char* fn_802EDC84(void) { return (unsigned char*)0x80715950; }
 extern "C" int fn_802F55E4(void) { return 1; }
 extern "C" int fn_802F55EC(void) { return 0; }
+extern "C" unsigned char* fn_802F55F4(void) { return (unsigned char*)0x807159B0; }
 extern "C" unsigned int fn_802F6BC8(const unsigned char* self) { return *(const unsigned int*)(self + 0x10); }
 extern "C" unsigned char* fn_802F6BE4(const unsigned char* self) { return *(unsigned char* const*)(self + 0x10) + 0x1B0; }
 extern "C" unsigned char* fn_802F6BF0(const unsigned char* self) { return *(unsigned char* const*)(self + 0x10) + 0x120; }
@@ -815,6 +870,7 @@ extern "C" void fn_802F80D4(unsigned char* self, unsigned int v) { *(unsigned in
 extern "C" void fn_802F80DC(void) {}
 extern "C" void fn_802F80E0(void) {}
 extern "C" void fn_802F8660(void) {}
+extern "C" unsigned char* fn_802F8664(void) { return (unsigned char*)0x807159E0; }
 extern "C" void fn_802F8E1C(void) {}
 extern "C" void fn_802FD664(void) {}
 extern "C" void fn_802FD668(void) {}
@@ -823,6 +879,7 @@ extern "C" void fn_802FDCFC(void) {}
 extern "C" void fn_802FDD08(void) {}
 extern "C" void fn_802FE328(void) {}
 extern "C" unsigned int fn_802FEF58(const unsigned char* self) { return *(const unsigned int*)(self + 0x34); }
+extern "C" unsigned int fn_802FF58C(void) { return *(unsigned int*)0x80715E08; }
 extern "C" int fn_80300210(void) { return 1; }
 extern "C" int fn_80300BD0(void) { return 3180; }
 extern "C" void fn_80300D70(void) {}
@@ -942,60 +999,3 @@ extern "C" void fn_8035A730(void) {}
 extern "C" int fn_8035B740(void) { return -1; }
 extern "C" int fn_8035B750(void) { return -1; }
 extern "C" int fn_8035B760(void) { return 0; }
-extern "C" void fn_8035DD40(unsigned char* self, unsigned char v) { *(unsigned char*)(self + 0xE) = v; }
-extern "C" unsigned int fn_80362180(const unsigned char* self) { return *(const unsigned int*)(self + 0x0); }
-extern "C" unsigned int fn_803621C0(const unsigned char* self) { return *(const unsigned int*)(self + 0x4); }
-extern "C" unsigned char* fn_803621D0(const unsigned char* self) { return *(unsigned char* const*)(self + 0x0) + 0x4; }
-extern "C" int fn_8036BEE0(void) { return 16; }
-extern "C" int fn_8036BEF0(void) { return 36; }
-extern "C" int fn_8036BF00(void) { return 16; }
-extern "C" int fn_8036BF10(void) { return 16; }
-extern "C" int fn_8036BF20(void) { return 16; }
-extern "C" int fn_8036BF30(void) { return 12; }
-extern "C" int fn_8036BF40(void) { return 8; }
-extern "C" int fn_8036BF50(void) { return 36; }
-extern "C" int fn_8036BF60(void) { return 12; }
-extern "C" int fn_8036BF70(void) { return 44; }
-extern "C" int fn_8036BF80(void) { return 44; }
-extern "C" int fn_8036BF90(void) { return 12; }
-extern "C" int fn_8036BFA0(void) { return 12; }
-extern "C" int fn_8036BFB0(void) { return 8; }
-extern "C" int fn_8036BFC0(void) { return 8; }
-extern "C" int fn_8036BFD0(void) { return 8; }
-extern "C" int fn_8037A0E0(void) { return 1; }
-extern "C" unsigned int fn_8037B0C0(const unsigned char* self) { return *(const unsigned int*)(self + 0x38); }
-extern "C" unsigned char* fn_8037B1B0(unsigned char* self) { return self + 0x4; }
-extern "C" unsigned short fn_8037B220(const unsigned char* self) { return *(const unsigned short*)(self + 0x4); }
-extern "C" unsigned char fn_8037B250(const unsigned char* self) { return *(const unsigned char*)(self + 0x6); }
-extern "C" float fn_8037B260(const unsigned char* self) { return *(const float*)(self + 0x58); }
-extern "C" unsigned int fn_8037B270(const unsigned char* self) { return *(const unsigned int*)(self + 0x70); }
-extern "C" unsigned int fn_8037B690(const unsigned char* self) { return *(const unsigned int*)(self + 0x50); }
-extern "C" void fn_8037C150(void) {}
-extern "C" int fn_8037C160(void) { return 1; }
-extern "C" void fn_8037CBC0(void) {}
-extern "C" unsigned char fn_8037D5E0(const unsigned char* self) { return *(const unsigned char*)(self + 0xC); }
-extern "C" int fn_8037D5F0(void) { return 2; }
-extern "C" int fn_8037D600(void) { return 0; }
-extern "C" unsigned int fn_8037D690(const unsigned char* self) { return *(const unsigned int*)(self + 0xC); }
-extern "C" int fn_8037D6C0(void) { return 784; }
-extern "C" int fn_8037D6E0(void) { return 96; }
-extern "C" void fn_80387184(void) {}
-extern "C" void fn_80387190(void) {}
-extern "C" int fn_803878F0(void) { return 1; }
-extern "C" int fn_8038EE20(void) { return 1; }
-extern "C" int fn_8038EE30(void) { return 1; }
-extern "C" unsigned char fn_8038EE60(const unsigned char* self) { return *(const unsigned char*)(self + 0xEC); }
-extern "C" void fn_80390AD0(void) {}
-extern "C" unsigned int fn_80390F50(const unsigned char* self) { return *(const unsigned int*)(self + 0x94); }
-extern "C" int fn_803915B0(void) { return 0; }
-extern "C" unsigned int fn_80392190(const unsigned char* self) { return *(const unsigned int*)(self + 0x94); }
-extern "C" void fn_8039A000(void) {}
-extern "C" void fn_8039A16C(void) {}
-extern "C" void fn_8039B3F0(void) {}
-extern "C" unsigned int fn_8039B760(const unsigned char* self) { return *(const unsigned int*)(self + 0x8C); }
-extern "C" unsigned int fn_8039CAE0(const unsigned char* self) { return *(const unsigned int*)(self + 0xC0); }
-extern "C" void fn_8039E6A4(void) {}
-extern "C" void fn_803A4300(void) {}
-extern "C" void fn_803A43BC(void) {}
-extern "C" int fn_803A4680(void) { return 1; }
-extern "C" void fn_803A46B0(void) {}
