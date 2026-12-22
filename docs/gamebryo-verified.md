@@ -114,6 +114,13 @@ for 2,384 retail bytes. Its 528-byte `Update` at `80413CCC`, 332-byte
 match with relocation fields masked. The constructor range is shared by two
 overloads with identical emitted bodies.
 
+`NiTransformInterpolator.cpp` implements runtime transform interpolation from
+translation, rotation, and scale keys. Its focused compile matches 17 methods
+totaling 2,564 retail bytes, with 536 exact bytes. `Update` is a 748-byte
+relocation-masked match at `80424124`, and `GetActiveTimeRange` is 480 bytes at
+`80423018`. The six key-channel accessors and transform-support predicate
+match exactly.
+
 `NiControllerSequence.cpp` restores the sequence state machine, sequence-time
 scaling, text-key scheduling, morph-key correspondence, and blend/morph start
 paths. A focused Gamebryo compile emits 28 methods. Nine methods match 2,616
