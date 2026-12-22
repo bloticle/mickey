@@ -42,6 +42,14 @@ relocation-masked comparison because they call retail RTTI and helper symbols.
 The method names and class relationships come from the upstream Gamebryo source
 and are independently confirmed by the retail function catalog.
 
+`NiOldAnimationConverter.cpp` includes the version-gated conversion entry point
+and recursive scene traversal used to remove obsolete multi-target transform
+controllers and visit node children. `Convert` at `80403B94` is 204 bytes and
+`RecurseScene` at `80403C60` is 444 bytes. Both compile at the retail sizes and
+match with relocation fields masked. The translation unit also emits a
+228-byte static initializer matching `80403E1C`, plus a 12-byte `NiObject::GetRTTI`
+helper that is outside the three catalogued converter ranges.
+
 The focused checker compiles one translation unit and compares its `.text`
 against the stated retail range. For example:
 
