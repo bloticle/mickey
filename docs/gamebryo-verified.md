@@ -34,6 +34,14 @@ pose storage, texture decoding, and mesh data.
 | `Code/ThirdParty/Gamebryo/NiMain/NiSyncArgs.cpp` | `804B6264–804B6374` | 272 |
 | `Code/ThirdParty/Gamebryo/NiMain/NiRTTI.cpp` | `8048A274–8048A34C` | 216 |
 
+`NiLightDimmerController.cpp` is an additional isolated candidate. Its three
+modding-relevant methods cover 584 retail bytes at `803F75A8-803F77F0`. A
+Gamebryo 2.6 source compile emits the matching 388-byte `Update`, 172-byte
+`UpdateValue`, and 24-byte `GetTargetFloatValue` functions. The first two use
+relocation-masked comparison because they call retail RTTI and helper symbols.
+The method names and class relationships come from the upstream Gamebryo source
+and are independently confirmed by the retail function catalog.
+
 The focused checker compiles one translation unit and compares its `.text`
 against the stated retail range. For example:
 
