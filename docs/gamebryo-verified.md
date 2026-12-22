@@ -67,6 +67,14 @@ match at `80422C5C`, `GetActiveTimeRange` is 480 bytes at `80423018`, and
 `GetChannelScratchPadInfo` is an exact 260-byte match at `80422B58`. The six
 key-channel metadata accessors also match exactly.
 
+`NiPathInterpolator.cpp` is the direct interpolator counterpart to the path
+evaluator. It exposes path key access, constant-velocity remapping, point and
+reference-frame interpolation, and transform output used by animated scene
+nodes. A focused compile matches 23 methods totaling 2,904 retail bytes. The
+580-byte `Update` at `80406A80`, 388-byte `GetLoc` at `80406EB8`, and 232-byte
+`GetTotalPathLength` at `80404D48` use relocation-masked comparisons. The key
+channel accessors and transform-support predicates contribute 384 exact bytes.
+
 `NiControllerSequence.cpp` restores the sequence state machine, sequence-time
 scaling, text-key scheduling, morph-key correspondence, and blend/morph start
 paths. A focused Gamebryo compile emits 28 methods. Nine methods match 2,616
