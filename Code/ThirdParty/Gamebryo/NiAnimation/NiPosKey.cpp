@@ -100,7 +100,7 @@ protected:
     static NiPoint3 ms_kDefault;
 };
 
-NiPoint3 NiPosKey::ms_kDefault = NiPoint3::ZERO;
+// Defined with static initializer in the NiPosKey .bss/.ctors range.
 
 NiPoint3 NiPosKey::GenInterp(float fTime, NiPosKey* pkKeys,
     NiPosKey::KeyType eType, unsigned int uiNumKeys, unsigned int& uiLastIdx,

@@ -267,7 +267,7 @@ void GXSetZTexture(u32 op, s32 fmt, u32 bias) {
 }
 
 void GXSetTevOrder(s32 stage, s32 coord, s32 map, s32 color) {
-    static int c2r[8] = {0, 1, 0, 1, 0, 1, 7, 5};
+    static int c2r[10] = {0, 1, 0, 1, 0, 1, 7, 5, 6, 0};
     u32* ptref;
     u32 tmap;
     u32 tcoord;

@@ -252,6 +252,8 @@ def module(split):
                             '-DluaH_get=fn_1_411A50', '-DluaH_set=fn_1_411B34', '-DluaH_setnum=fn_1_411C00',
                             '-DluaH_setstr=fn_1_411C9C', '-DluaH_getn=fn_1_411E08',
                             '-Dfindindex=fn_1_410B38']
+            elif source.startswith('Code/ThirdParty/Kynapse/'):
+                aliases += ['-schedule', 'off', '-sdata', '0', '-sdata2', '0']
             elif source.endswith(('/lstrlib_match_class.c', '/lstrlib_match.c', '/lstrlib_case.c', '/lauxlib_loadfile.c', '/lbaselib_print_tonumber.c', '/lbaselib_open.c', '/lfunc_gaps.c', '/ldebug_gaps.c', '/lobject_str2d.c')):
                 lua_w4 = json.loads(Path('config/lua_wave4_bindings.json').read_text())
                 aliases += ['-use_lmw_stmw', 'on', '-inline', 'noauto', '-str', 'pool,readonly', '-enum', 'int', '-sdata', '0', '-sdata2', '0']
@@ -287,8 +289,9 @@ def module(split):
     from concurrent.futures import ThreadPoolExecutor
     if len({j[1] for j in jobs}) != len(jobs):
         raise ValueError('Conflicting output paths')
+    from rebuild import _run_compile
     with ThreadPoolExecutor(6) as workers:
-        list(workers.map(lambda job: compile_unit(*job),jobs))
+        list(workers.map(lambda job: _run_compile((job[0], job[1], list(job[2:]), 4)),jobs))
     from tools.literal_exports import link_object
     objects = [link_object(obj) for obj in objects]
     compile_unit('config/rel_layout.c','build/reserve.o')

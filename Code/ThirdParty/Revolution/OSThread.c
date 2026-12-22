@@ -138,7 +138,8 @@ extern void __OSUnlockAllMutex(OSThread* thread);
 extern void OSCreateAlarm(OSAlarm* alarm);
 extern void OSSetAlarm(OSAlarm* alarm, OSTime tick, void (*handler)(OSAlarm*, OSContext*));
 extern void OSCancelAlarm(OSAlarm* alarm);
-extern void OSSetAlarmUserData(OSAlarm* alarm, void* userData);
+extern void OSCancelAlarms(u32 tag);
+extern void OSSetAlarmTag(OSAlarm* alarm, u32 tag);
 extern void* OSGetAlarmUserData(const OSAlarm* alarm);
 
 void OSInitThreadQueue(OSThreadQueue* queue);
@@ -540,7 +541,7 @@ void OSCancelThread(OSThread* thread) {
     BOOL enabled;
 
     enabled = OSDisableInterrupts();
-    OSCancelAlarm((OSAlarm*)thread); // wait: __OSCancelThreadMutex or similar
+    OSCancelAlarms((u32)thread);
     switch (thread->state) {
     case OS_THREAD_STATE_READY:
         if (thread->suspend <= 0) {
@@ -770,7 +771,7 @@ void OSSleepTicks(OSTime ticks) {
         return;
     }
     OSCreateAlarm((OSAlarm*)&alarm);
-    OSSetAlarmUserData((OSAlarm*)&alarm, currentThread);
+    OSSetAlarmTag((OSAlarm*)&alarm, (u32)currentThread);
     OSSetAlarm((OSAlarm*)&alarm, ticks, SleepAlarmHandler);
     OSSuspendThread(currentThread);
     OSCancelAlarm((OSAlarm*)&alarm);

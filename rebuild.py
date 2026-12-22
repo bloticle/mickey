@@ -29,6 +29,29 @@ def _run_compile(job):
         return
     run(mw/'mwcceppc.exe','-proc','gekko','-O4,p','-func_align',str(alignment),'-fp','hard','-Cpp_exceptions','off','-RTTI','off',*extra,'-c',src,'-o',out)
     shutil.copyfile(out,cached)
+def _fix_abs_sym_sections(elf_path):
+    """Map SHN_ABS LCF alias symbols inside real sections back to their section index for dtk rel make."""
+    import struct
+    data=bytearray(elf_path.read_bytes())
+    shoff=struct.unpack_from('>I',data,32)[0]
+    shentsize,shnum,_=struct.unpack_from('>HHH',data,46)
+    secs=[struct.unpack_from('>IIIIIIIIII',data,shoff+i*shentsize) for i in range(shnum)]
+    ranges=[(i,s[3],s[3]+s[5]) for i,s in enumerate(secs) if s[1] in (1,8) and (s[2]&2) and s[5]>0]
+    symtab=next(s for s in secs if s[1]==2)
+    off,sz=symtab[4],symtab[5]
+    changed=0
+    for j in range(0,sz,16):
+        val=struct.unpack_from('>I',data,off+j+4)[0]
+        shndx=struct.unpack_from('>H',data,off+j+14)[0]
+        if shndx==0xFFF1:
+            for si,lo,hi in ranges:
+                if lo<=val<hi:
+                    struct.pack_into('>H',data,off+j+14,si)
+                    changed+=1
+                    break
+    if changed:
+        elf_path.write_bytes(data)
+
 def compile_unit(src,out,*extra,alignment=4):
     if _compile_jobs is not None:
         _compile_jobs.append((src,out,list(extra),alignment))
@@ -182,6 +205,22 @@ def link(split):
                              '-D__DVD_FatalMsgEU=lbl_8069DC24',
                              *sdk_defs,
                              alignment=16)
+            elif name=='Code/ThirdParty/Revolution/nand.c':
+                compile_unit(name,out,'-use_lmw_stmw','off','-inline','noauto',
+                             '-str','pool,readonly','-enum','int','-sdata','8','-sdata2','8',
+                             *sdk_defs,
+                             alignment=16)
+            elif name=='Code/ThirdParty/Revolution/NANDOpenClose.c':
+                compile_unit(name,out,'-use_lmw_stmw','off','-inline','noauto',
+                             '-str','reuse','-enum','int','-sdata','8','-sdata2','8',
+                             *sdk_defs,
+                             alignment=16)
+            elif name=='Code/ThirdParty/Revolution/GXTev.c':
+                compile_unit(name,out,'-use_lmw_stmw','off','-inline','noauto',
+                             '-i','Code/ThirdParty/Revolution',
+                             '-str','pool,readonly','-enum','int','-sdata','8','-sdata2','8',
+                             *sdk_defs,
+                             alignment=16)
             elif name.startswith('Code/ThirdParty/Revolution/'):
                 compile_unit(name,out,'-use_lmw_stmw','off','-inline','auto',
                              '-str','reuse','-enum','int','-sdata','8','-sdata2','8',
@@ -281,8 +320,25 @@ def link(split):
     Path('build/main.rsp').write_text('\n'.join(objects)+'\n')
     lcf=(split/'ldscript.lcf').read_text().replace('(_db_stack_addr + 0x1f) & ~0x1f','_db_stack_addr')
     lcf=lcf.replace('FORCEACTIVE\n{\n','FORCEACTIVE\n{\n    fn_8000FFD0\n    fn_805B6990\n    fn_805B6B30\n')
+    gb_alias_path=Path('config/gamebryo_lcf_aliases.json')
+    if gb_alias_path.exists():
+        gb_aliases=json.loads(gb_alias_path.read_text())
+        if gb_aliases:
+            def _fmt_sym(k):
+                return f'"{k}"' if ('<' in k or '>' in k) else k
+            alias_lines='\n'.join(f'    {_fmt_sym(k)} = {v};' for k,v in gb_aliases.items())
+            lcf=lcf.replace('    __ArenaHi = 0x81700000;','    __ArenaHi = 0x81700000;\n'+alias_lines)
+    gb_force_path=Path('config/gamebryo_forceactive.json')
+    if gb_force_path.exists():
+        gb_force=json.loads(gb_force_path.read_text())
+        if gb_force:
+            def _fmt_fa(k):
+                return f'"{k}"' if ('<' in k or '>' in k) else k
+            force_lines='\n'.join(f'    {_fmt_fa(k)}' for k in gb_force)
+            lcf=lcf.replace('FORCEACTIVE\n{\n','FORCEACTIVE\n{\n'+force_lines+'\n')
     Path('build/main.lcf').write_text(lcf)
     run(mw/'mwldeppc.exe','-nodefaults','-fp','hardware','-lcf','build/main.lcf','-o','build/main.elf','@build/main.rsp')
+    _fix_abs_sym_sections(Path('build/main.elf'))
     out=Path('build/SEME4Q/sys/main.dol')
     out.parent.mkdir(parents=True,exist_ok=True)
     run('local/dtk.exe','elf2dol','build/main.elf',out)

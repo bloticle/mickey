@@ -23,9 +23,9 @@ The goal is to recover readable C and C++ for Disney Epic Mickey, from the game 
 
 | Target | Source bytes | File bytes | Recovered |
 | --- | ---: | ---: | ---: |
-| `main.dol` | 124,036 | 7,318,496 | 1.6948% |
-| `MickeyF213923.213924.rel` | 1,484,332 | 6,805,624 | 21.8104% |
-| **Total** | **1,608,368** | **14,124,120** | **11.3874%** |
+| `main.dol` | 250,928 | 7,318,496 | 3.4287% |
+| `MickeyF213923.213924.rel` | 1,485,160 | 6,805,624 | 21.8225% |
+| **Total** | **1,736,088** | **14,124,120** | **12.2917%** |
 
 <!-- progress:end -->
 

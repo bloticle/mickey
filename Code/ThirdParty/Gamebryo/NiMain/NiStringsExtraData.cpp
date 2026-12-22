@@ -50,6 +50,7 @@ public:
 class NiRefObject : public NiMemObject {
 public:
     virtual ~NiRefObject();
+    virtual void DeleteThis();
     unsigned int m_uiRefCount;
     inline void IncRefCount() { NiAtomicIncrement(m_uiRefCount); }
     inline unsigned int GetRefCount() const { return m_uiRefCount; }
@@ -69,10 +70,20 @@ void NiStreamSaveBinary(NiStream& kStream, const unsigned int& uiValue);
 
 class NiObject : public NiRefObject {
 public:
-    void LoadBinary(NiStream& kStream);
-    void LinkObject(NiStream& kStream);
-    bool RegisterStreamables(NiStream& kStream);
-    void SaveBinary(NiStream& kStream);
+    virtual const void* GetRTTI() const;
+    virtual void* CreateClone();
+    virtual void LoadBinary(NiStream& kStream);
+    virtual void LinkObject(NiStream& kStream);
+    virtual bool RegisterStreamables(NiStream& kStream);
+    virtual void SaveBinary(NiStream& kStream);
+    virtual bool IsEqual(NiObject* pkObject);
+    virtual void ProcessClone();
+    virtual void PostLinkObject(NiStream& kStream);
+    virtual bool StreamCanSkip();
+    virtual const void* GetStreamableRTTI() const;
+    virtual unsigned int GetBlockAllocationSize() const;
+    virtual void* GetGroup() const;
+    virtual void SetGroup(void* pkGroup);
     void CopyMembers(NiObject* pkDest, NiCloningProcess& kCloning);
 };
 
@@ -92,6 +103,7 @@ class NiStringsExtraData : public NiExtraData {
 public:
     inline NiStringsExtraData() { m_ppcValue = NULL; m_uiSize = 0; }
     virtual ~NiStringsExtraData();
+    virtual const void* GetRTTI() const;
     void CopyMembers(NiStringsExtraData* pDest, NiCloningProcess& kCloning);
     static NiObject* CreateObject(const char** ppkArguments, unsigned int uiArgCount);
     virtual void LoadBinary(NiStream& kStream);

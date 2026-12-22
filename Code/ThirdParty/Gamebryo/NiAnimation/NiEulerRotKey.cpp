@@ -33,16 +33,10 @@ void NiStreamLoadBinary(NiStream& kStream, unsigned int& uiValue);
 void NiStreamSaveBinary(NiStream& kStream, const unsigned int& uiValue);
 
 template <class T>
-inline void NiStreamLoadEnum(NiStream& kStream, T& eValue)
-{
-    NiStreamLoadBinary(kStream, (unsigned int&)eValue);
-}
+void NiStreamLoadEnum(NiStream& kStream, T& eValue);
 
 template <class T>
-inline void NiStreamSaveEnum(NiStream& kStream, const T& eValue)
-{
-    NiStreamSaveBinary(kStream, (const unsigned int&)eValue);
-}
+void NiStreamSaveEnum(NiStream& kStream, const T& eValue);
 
 class NiQuaternion {
 public:

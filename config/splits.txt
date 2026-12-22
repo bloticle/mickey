@@ -143,6 +143,10 @@ Code/ThirdParty/Revolution/OSInterrupt.c:
     .data start:0x806DA9C0 end:0x806DA9F0
     .sbss start:0x806FD448 end:0x806FD460
 
+Code/ThirdParty/Revolution/OSLinkMain.c:
+    .text start:0x8059F0B0 end:0x8059FAC4
+    .data start:0x806DA9F0 end:0x806DAA40
+
 Code/ThirdParty/Revolution/OSMemory.c:
     .text start:0x8059FDD0 end:0x805A056C
     .data start:0x806DAA40 end:0x806DAA50
@@ -178,6 +182,11 @@ Code/ThirdParty/Revolution/OSMessage.c:
 Code/ThirdParty/Revolution/OSMutex.c:
     .text start:0x805A0570 end:0x805A0984
 
+Code/ThirdParty/Revolution/OSReset.c:
+    .text start:0x805A0990 end:0x805A134C
+    .data start:0x806DAA50 end:0x806DACB8
+    .sbss start:0x806FD468 end:0x806FD480
+
 Code/ThirdParty/Revolution/OSRtc.c:
     .text start:0x805A1350 end:0x805A1E00
     .bss start:0x8076BAA0 end:0x8076BAF4
@@ -187,6 +196,11 @@ Code/ThirdParty/Revolution/OSSemaphore.c:
 
 Code/ThirdParty/Revolution/OSSync.c:
     .text start:0x805A1E60 end:0x805A1EE0
+
+Code/ThirdParty/Revolution/OSThread.c:
+    .text start:0x805A1EE0 end:0x805A35D8
+    .sbss start:0x806FD480 end:0x806FD490
+    .bss start:0x8076BAF8 end:0x8076C1D8
 
 Code/ThirdParty/Revolution/OSTime.c:
     .text start:0x805A35E0 end:0x805A3A0C
@@ -295,9 +309,48 @@ Code/ThirdParty/Revolution/dsp_task.c:
     .data start:0x806EE400 end:0x806EE540
     .sbss start:0x806FD910 end:0x806FD928
 
+Code/ThirdParty/Revolution/nand.c:
+    .text start:0x805CB850 end:0x805CC9B4
+    .rodata start:0x8069DC60 end:0x8069DCA8
+
+Code/ThirdParty/Revolution/NANDOpenClose.c:
+    .text start:0x805CC9C0 end:0x805CDF7C
+    .data start:0x806EE540 end:0x806EE598
+    .sdata start:0x806FCEA0 end:0x806FCEB0
+    .sbss start:0x806FD928 end:0x806FD92C
+
+Code/ThirdParty/Revolution/GXTev.c:
+    .text start:0x805B4CB0 end:0x805B5374
+    .data start:0x806E83C0 end:0x806E8438
+
+Code/ThirdParty/Revolution/encutility.c:
+    .text start:0x80626080 end:0x806262C0
+    .sbss start:0x806FDB50 end:0x806FDB54
+
+Code/ThirdParty/Revolution/encunicode.c:
+    .text start:0x806262C0 end:0x80626694
+
+Code/ThirdParty/Revolution/NANDCore.c:
+    .text start:0x805CDF80 end:0x805CF13C
+    .rodata start:0x8069DCA8 end:0x8069DDF0
+    .data start:0x806EE5A0 end:0x806EE6F0
+    .sdata start:0x806FCEB0 end:0x806FCED0
+    .sbss start:0x806FD930 end:0x806FD938
+    .bss start:0x807885A0 end:0x807885E0
+
 Code/ThirdParty/Revolution/NANDBanner.c:
     .text start:0x805CF140 end:0x805CF21C
     .sdata start:0x806FCED0 end:0x806FCED8
+
+Code/ThirdParty/Revolution/NANDCheck.c:
+    .text start:0x805CF220 end:0x805CF3E8
+    .data start:0x806EE6F0 end:0x806EE7A0
+    .sdata start:0x806FCED8 end:0x806FCEE8
+
+Code/ThirdParty/Revolution/NANDErrorMessage.c:
+    .text start:0x805CFA40 end:0x805CFD38
+    .sbss start:0x806FD940 end:0x806FD944
+    .sdata2 start:0x806FF250 end:0x806FF254
 
 Code/ThirdParty/Revolution/scapi.c:
     .text start:0x805D16D0 end:0x805D1B78
@@ -492,3 +545,163 @@ Code/ThirdParty/MSL/s_tanh.c:
 
 Code/ThirdParty/MSL/w_math.c:
     .text start:0x800249D0 end:0x800249F8
+
+Code/ThirdParty/Gamebryo/NiAnimation/NiInterpolatorConverter.cpp:
+    .text start:0x803EFA38 end:0x803F1558
+    .rodata start:0x80691E30 end:0x80691E3C
+
+Code/ThirdParty/Gamebryo/NiAnimation/NiLinRotKey.cpp:
+    .text start:0x803F907C end:0x803F933C
+
+Code/ThirdParty/Gamebryo/NiAnimation/NiPosKey.cpp:
+    .text start:0x8040A9FC end:0x8040AE18
+    .rodata start:0x80692780 end:0x80692788
+
+Code/ThirdParty/Gamebryo/NiAnimation/NiPoseBuffer.cpp:
+    .text start:0x8040F474 end:0x8040FDD0
+
+Code/ThirdParty/Gamebryo/NiAnimation/NiRotKey.cpp:
+    .text start:0x80413164 end:0x80413950
+    .rodata start:0x80692B98 end:0x80692BA8
+
+Code/ThirdParty/Gamebryo/NiAnimation/NiSkinningLODController.cpp:
+    .text start:0x80419004 end:0x8041A5F8
+    .rodata start:0x80692C10 end:0x80692C14
+    .data start:0x806CEDC8 end:0x806CEE38
+
+Code/ThirdParty/Gamebryo/NiAnimation/NiTextureTransformController.cpp:
+    .text start:0x8041FEF0 end:0x80420CD0
+    .rodata start:0x80692D18 end:0x80692D80
+    .data start:0x806CEEE8 end:0x806CEFAC
+
+Code/ThirdParty/Gamebryo/NiMain/NiAdditionalGeometryData.cpp:
+    .text start:0x80445C3C end:0x80446FF0
+    .data start:0x806D0180 end:0x806D0268
+
+Code/ThirdParty/Gamebryo/NiMain/NiBackToFrontAccumulator.cpp:
+    .text start:0x80449E74 end:0x8044A5BC
+    .data start:0x806D0470 end:0x806D04F8
+
+Code/ThirdParty/Gamebryo/NiMain/NiColor.cpp:
+    .text start:0x8044E000 end:0x8044E304
+    .rodata start:0x80695C00 end:0x80695C58
+
+Code/ThirdParty/Gamebryo/NiMain/NiCompUtility.cpp:
+    .text start:0x8044F488 end:0x8044F650
+    .rodata start:0x80695DA8 end:0x80695DB8
+
+Code/ThirdParty/Gamebryo/NiMain/NiDDSReader.cpp:
+    .text start:0x80450A48 end:0x80451124
+
+Code/ThirdParty/Gamebryo/NiMain/NiDevImageConverter.cpp:
+    .text start:0x80463D5C end:0x80468988
+
+Code/ThirdParty/Gamebryo/NiMain/NiDynamicEffect.cpp:
+    .text start:0x80469654 end:0x8046A230
+
+Code/ThirdParty/Gamebryo/NiMain/NiDynamicEffectState.cpp:
+    .text start:0x8046A5D0 end:0x8046A8E0
+
+Code/ThirdParty/Gamebryo/NiMain/NiPixelData.cpp:
+    .text start:0x80485150 end:0x80485B6C
+
+Code/ThirdParty/Gamebryo/NiMain/NiPoint2.cpp:
+    .text start:0x80488974 end:0x80488A4C
+    .rodata start:0x80696C28 end:0x80696C30
+    .bss start:0x80767128 end:0x80767140
+
+Code/ThirdParty/Gamebryo/NiMain/NiPoint3.cpp:
+    .text start:0x80488A4C end:0x80488CB8
+    .rodata start:0x80696C30 end:0x80696C48
+    .bss start:0x80767140 end:0x8076717C
+
+Code/ThirdParty/Gamebryo/NiMain/NiQuaternion.cpp:
+    .text start:0x804899E0 end:0x8048A274
+    .ctors start:0x8064AFCC end:0x8064AFD0
+    .rodata start:0x80696D00 end:0x80696D2C
+    .data start:0x806D1A70 end:0x806D1A7C
+    .bss start:0x80767190 end:0x807671A0
+
+Code/ThirdParty/Gamebryo/NiMain/NiRTTI.cpp:
+    .text start:0x8048A274 end:0x8048A34C
+    .rodata start:0x80696D48 end:0x80696D50
+
+Code/ThirdParty/Gamebryo/NiMain/NiScreenTexture.cpp:
+    .text start:0x80492414 end:0x80492578
+
+Code/ThirdParty/Gamebryo/NiMain/NiShaderConstantMapEntry.cpp:
+    .text start:0x80497560 end:0x80497774
+    .bss start:0x80767570 end:0x80767618
+
+Code/ThirdParty/Gamebryo/NiMain/NiSingleShaderMaterialLibrary.cpp:
+    .text start:0x804A350C end:0x804A3928
+    .data start:0x806D2860 end:0x806D2884
+
+Code/ThirdParty/Gamebryo/NiMain/NiStringsExtraData.cpp:
+    .text start:0x804B5534 end:0x804B5948
+    .data start:0x806D2FC8 end:0x806D3010
+
+Code/ThirdParty/Gamebryo/NiMain/NiSyncArgs.cpp:
+    .text start:0x804B6264 end:0x804B6374
+    .rodata start:0x806984C0 end:0x80698548
+
+Code/ThirdParty/Gamebryo/NiMain/NiTextureCodec.cpp:
+    .text start:0x804B9408 end:0x804B9D00
+
+Code/ThirdParty/Gamebryo/NiMain/NiTextureTransform.cpp:
+    .text start:0x804BB040 end:0x804BB3C0
+    .rodata start:0x80698740 end:0x80698748
+
+Code/ThirdParty/Gamebryo/NiMain/NiTransform.cpp:
+    .text start:0x804C026C end:0x804C0384
+    .rodata start:0x80698BD8 end:0x80698BDC
+
+Code/ThirdParty/Gamebryo/NiMain/NiTriShapeData.cpp:
+    .text start:0x804C0C54 end:0x804C12B8
+    .data start:0x806D35D8 end:0x806D3638
+
+Code/ThirdParty/Gamebryo/NiMain/NiTriStripsData.cpp:
+    .text start:0x804C17DC end:0x804C1D18
+    .data start:0x806D3730 end:0x806D3790
+
+Code/ThirdParty/Gamebryo/NiMesh/NiInstancingUtilities.cpp:
+    .text start:0x805426D4 end:0x8054447C
+    .rodata start:0x8069C648 end:0x8069C6F8
+
+Code/ThirdParty/Gamebryo/NiMesh/NiMeshModifier.cpp:
+    .text start:0x80549668 end:0x80549E5C
+    .data start:0x806D8488 end:0x806D8500
+
+Code/ThirdParty/Gamebryo/NiMesh/NiMeshVertexOperators.cpp:
+    .text start:0x8055D184 end:0x8055DAF8
+    .data start:0x806D8608 end:0x806D8640
+    .bss start:0x8076B548 end:0x8076B54C
+
+Code/ThirdParty/Gamebryo/NiSystem/NiBinaryStream.cpp:
+    .text start:0x804FE558 end:0x804FE80C
+    .data start:0x806D5F30 end:0x806D5F50
+
+Code/ThirdParty/Gamebryo/NiSystem/NiMemStream.cpp:
+    .text start:0x804FFD90 end:0x80500264
+    .data start:0x806D5FC8 end:0x806D5FF0
+
+Code/ThirdParty/MSL/signal.c:
+    .text start:0x80019000 end:0x800190A8
+    .bss start:0x806FFE30 end:0x806FFE50
+
+Code/ThirdParty/Gamebryo/NiAnimation/NiEulerRotKey.cpp:
+    .text start:0x803E4F50 end:0x803E5980
+    .rodata start:0x80691A98 end:0x80691AA0
+
+Code/ThirdParty/Gamebryo/NiMain/NiColorExtraData.cpp:
+    .text start:0x8044E398 end:0x8044E60C
+    .rodata start:0x80695C58 end:0x80695C60
+
+Code/ThirdParty/Gamebryo/NiMain/NiPixelFormat.cpp:
+    .text start:0x80485B98 end:0x80488844
+    .data start:0x806D19B0 end:0x806D19D8
+    .bss start:0x80765BA0 end:0x80767128
+
+Code/ThirdParty/Gamebryo/NiMain/NiPlane.cpp:
+    .text start:0x80488844 end:0x80488974
+    .rodata start:0x80696C20 end:0x80696C28

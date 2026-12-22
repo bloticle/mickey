@@ -76,6 +76,7 @@ class NiMaterialLibrary {
 public:
     static void operator delete(void* pvMem, unsigned long stElementSize);
     virtual ~NiMaterialLibrary();
+    virtual void DeleteThis();
     unsigned int m_uiRefCount;
     unsigned int m_kName;
 };
@@ -84,10 +85,10 @@ class NiSingleShaderMaterialLibrary : public NiMaterialLibrary {
 public:
     virtual ~NiSingleShaderMaterialLibrary();
     virtual NiMaterial* GetMaterial(const NiFixedString& kName);
+    virtual const char* GetMaterialName(unsigned int uiMaterial);
+    virtual unsigned int GetMaterialCount() const;
     virtual NiShaderDesc* GetFirstMaterialDesc();
     virtual NiShaderDesc* GetNextMaterialDesc();
-    virtual unsigned int GetMaterialCount() const;
-    virtual const char* GetMaterialName(unsigned int uiMaterial);
 
 protected:
     NiShaderLibrary* m_pkLastLibrary;

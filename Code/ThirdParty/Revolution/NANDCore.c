@@ -112,7 +112,7 @@ static void nandGetHeadToken(char* token, char* newp, const char* oldp) {
     }
 }
 
-static void nandGetRelativeName(char* name, const char* path) {
+void nandGetRelativeName(char* name, const char* path) {
     int i;
 
     if (strcmp("/", path) == 0) {
@@ -462,7 +462,7 @@ s32 NANDGetCurrentDir(char* path) {
     if (!nandIsInitialized()) {
         return -128;
     }
-    strcpy(path, s_currentDir);
+    strcpy(path, s_homeDir);
     return 0;
 }
 

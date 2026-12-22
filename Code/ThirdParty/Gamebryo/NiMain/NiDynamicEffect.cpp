@@ -81,6 +81,8 @@ protected:
     AntiBloatAllocator m_kAllocator;
 };
 
+extern "C" void NiTPointerList_DeleteItem(void* pkThis, void* pkItem);
+
 template <class TheAllocator, class T>
 class NiTPointerListBase : public NiTListBase<TheAllocator, T>
 {
@@ -181,8 +183,7 @@ protected:
     }
     virtual void DeleteItem(NiTListItem<T>* pkItem)
     {
-        pkItem->m_element = 0;
-        this->m_kAllocator.Deallocate(pkItem);
+        NiTPointerList_DeleteItem(this, pkItem);
     }
 };
 

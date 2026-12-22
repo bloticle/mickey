@@ -67,6 +67,8 @@ extern u32 __OSCheckDVD(void);
 extern void __OSGetExecParams(OSExecParams* params);
 extern void __OSInitPlayRecord(void);
 extern void __OSStopPlayRecord(void);
+extern void __OSLaunchMenu(void);
+extern void fn_805BC470(void);
 extern void __OSStopSTM(void);
 extern BOOL __OSReadStateFlags(OSStateFlags* flags);
 extern BOOL __OSWriteStateFlags(OSStateFlags* flags);
@@ -74,35 +76,39 @@ extern u32 __OSGetDiscState(void);
 extern BOOL __OSReadNandInfo(u32* out);
 extern void __OSPrepareReset(void);
 extern void __OSStartTime(void* out);
-extern void __OSPlayTimeInit(void);
+extern void __OSPlayTimeInit();
 extern void __OSPlayTimeStop(void);
 extern void __OSSTMReboot(void);
 extern u32 __OSGetResetCode(void);
-extern void __OSRebootToDol(u32 resetCode);
+extern void __OSRebootToDol();
 extern void __OSSTMShutdown(void);
 extern void __OSSTMHotReset(void);
 extern void __OSCheckStateEvent(void);
 extern void __OSLaunchMenu(void);
-extern int __OSIsPlayTimeExpired(void);
+extern int __OSIsPlayTimeExpired();
 extern void* OSAllocFromMEM1ArenaLo(u32 size, u32 align);
-extern BOOL __OSReadNandBootInfo(u32 a, OSNandbootInfo* info);
+extern BOOL __OSReadNandBootInfo();
 extern BOOL __OSIsNandBoot(void);
 extern void __OSInitNandBootArgs(OSNandbootInfo* info, u32* a, s32* b);
 extern void __OSLaunchExpired(void);
 extern void OSPanic(const char* file, int line, const char* msg, ...);
 
 /* Extern globals */
-extern BOOL __OSInIPL;
 extern BOOL __OSInNandBoot;
+#define __OSInIPL __OSInNandBoot
+extern BOOL __OSInReboot;
+#define __OSInNandBoot_ref __OSInReboot
 extern OSThread* __OSActiveThreadQueue_head;
 
 /* Static globals (order matches .sdata/.sbss r13 offsets) */
-static BOOL __OSIsReturnToMenu;
-static u32 SaveBootDol;
-static u32 SaveStart;
-static u32 SaveEnd;
-static u32 SaveMagic;
-static OSShutdownFunctionQueue ShutdownFunctionQueue;
+OSShutdownFunctionQueue ShutdownFunctionQueue;
+BOOL lbl_806FD474;
+#define __OSIsReturnToMenu lbl_806FD474
+u32 SaveBootDol;
+u32 SaveEnd;
+u32 SaveStart;
+extern u32 lbl_806FD420;
+#define SaveMagic lbl_806FD420
 
 typedef struct ResetInfo {
     u32 valid;
@@ -110,7 +116,8 @@ typedef struct ResetInfo {
     u32 pad;
 } ResetInfo;
 
-static ResetInfo __OSResetInfo;
+extern ResetInfo __OSRebootParams;
+#define __OSResetInfo __OSRebootParams
 
 #define OS_RESET_SHUTDOWN 1
 #define OS_RESET_RESTART  2
@@ -118,7 +125,7 @@ static ResetInfo __OSResetInfo;
 #define OS_RESET_RETURNTOMENU 5
 
 static inline void __OSDoHotReset(void) {
-    if (__OSInIPL || __OSInNandBoot) {
+    if (__OSInIPL || __OSInNandBoot_ref) {
         __OSCheckStateEvent();
     }
     __OSSTMHotReset();
@@ -266,7 +273,7 @@ void __OSShutdownSystem(void) {
     __OSGetExecParams(&params);
     __OSInitPlayRecord();
     __OSStopSTM();
-    __OSStopPlayRecord();
+    fn_805BC470();
     __OSReadStateFlags(&state);
     prevDisc = state.discState;
     state.discState = GetDiscState(prevDisc);
@@ -320,7 +327,7 @@ static void ReturnToMenu(u8 menuMode) {
 
     __OSInitPlayRecord();
     __OSStopSTM();
-    __OSStopPlayRecord();
+    fn_805BC470();
     __OSReadStateFlags(&state);
     prevDisc = state.discState;
     state.discState = GetDiscState(prevDisc);
@@ -338,7 +345,7 @@ static void ReturnToMenu(u8 menuMode) {
         sf.shutdown = 3;
         __OSPrepareReset();
         __OSWriteStateFlags(&sf);
-        __OSStopPlayRecord();
+        __OSLaunchMenu();
         __OSPlayTimeInit();
         __OSSTMShutdown();
         __OSReturnToMenuInner();
@@ -352,7 +359,7 @@ static void ReturnToMenu(u8 menuMode) {
         sf.shutdown = 3;
         __OSPrepareReset();
         __OSWriteStateFlags(&sf);
-        __OSStopPlayRecord();
+        __OSLaunchMenu();
         __OSPlayTimeInit();
         __OSSTMShutdown();
         __OSReturnToMenuInner();
@@ -371,7 +378,7 @@ static void ReturnToMenu(u8 menuMode) {
     __OSPlayTimeInit();
     __OSShutdownDevices(5);
     __OSPlayTimeStop();
-    __OSStopPlayRecord();
+    __OSLaunchMenu();
     __OSPlayTimeInit();
     __OSSTMShutdown();
     __OSDoHotReset();
@@ -395,7 +402,7 @@ void __OSReturnToMenuForError(void) {
     state.shutdown = 3;
     __OSPrepareReset();
     __OSWriteStateFlags(&state);
-    __OSStopPlayRecord();
+    __OSLaunchMenu();
     __OSPlayTimeInit();
     __OSSTMShutdown();
     __OSReturnToMenuInner();
@@ -412,6 +419,26 @@ u32 OSGetResetCode(void) {
     return (*(volatile u32*)0xCC003024) >> 3;
 }
 
+extern void __OSLaunchSetting(const char* path);
+void OSReturnToSetting(u32 flag) {
+    switch (flag) {
+    case 0: __OSLaunchSetting("Calendar/Calendar_index.html"); break;
+    case 1: __OSLaunchSetting("Display/Display_index.html"); break;
+    case 2: __OSLaunchSetting("Sound/Sound_index.html"); break;
+    case 3: __OSLaunchSetting("Parental_Control/Parental_Control_index.html"); break;
+    case 4: __OSLaunchSetting("Internet/Internet_index.html"); break;
+    case 5: __OSLaunchSetting("WiiConnect24/Wiiconnect24_index.html"); break;
+    case 6: __OSLaunchSetting("Update/Update_index.html"); break;
+    default:
+        OSPanic("OSReset.c", 0x410, "OSReturnToSetting(): You can't specify %d.  \n", flag);
+        break;
+    }
+}
+
 void OSResetSystem(int reset, u32 resetCode, BOOL forceMenu) {
     OSPanic("OSReset.c", 0x4A1, "OSResetSystem() is obsoleted. It doesn't work any longer.\n");
+}
+
+void OSSetBootDol(void) {
+    OSPanic("OSReset.c", 0x4B0, "OSSetBootDol() is obsoleted. It doesn't work any longer.\n");
 }

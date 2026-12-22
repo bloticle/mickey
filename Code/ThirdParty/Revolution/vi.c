@@ -216,10 +216,10 @@ static BOOL s_dimmingActive;
 static VIPositionCallback PositionCallback;
 static s16 displayOffsetH;
 static s16 displayOffsetV;
-static u32 changeMode;
+static volatile u32 changeMode;
 static volatile u64 shdwChanged;
 static volatile u64 regsChanged;
-static u32 changed;
+static volatile u32 changed;
 static u32 fbSet;
 static const VITimingInfo* s_customTiming;
 static u32 s_retraceCountAtReset;
@@ -246,7 +246,7 @@ static u32 s_3in1Mask;
 
 static BOOL OnShutdown(BOOL final, u32 event);
 static void __VIInit(u32 mode);
-void VIGetCurrentPosition(u32 h, u32 v, s16* x, s16* y);
+static void VIGetCurrentPosition(u32 h, u32 v, s16* x, s16* y);
 static void setFbbRegs(HorVerInfo* hv, u32* tfbb, u32* bfbb, u32* rtfbb, u32* rbfbb);
 static void setHorizontalRegs(const VITimingInfo* tm, u16 dispPosX, u16 dispSizeX);
 static void setVerticalRegs(u16 dispPosY, u16 dispSizeY, u8 equ, u16 acv, u16 prbOdd, u16 prbEven, u16 psbOdd, u16 psbEven, BOOL black);
@@ -259,11 +259,10 @@ static OSShutdownFunctionInfo ShutdownFunctionInfo = {
 };
 
 static inline s32 getCntlzw64(u64 val) {
-    int n = __cntlzw((u32)(val >> 32));
-    if (n < 32) {
-        return n;
-    }
-    return __cntlzw((u32)(val & 0xFFFFFFFFULL)) + 32;
+    u32 hi = (u32)(val >> 32);
+    u32 lo = (u32)(val & 0xFFFFFFFFULL);
+    int n = __cntlzw(hi);
+    return (n < 32) ? n : (__cntlzw(lo) + 32);
 }
 
 static inline u32 getTvFormat(u32 tvMode) {
@@ -941,14 +940,15 @@ static void setFbbRegs(HorVerInfo* hv, u32* tfbb, u32* bfbb, u32* rtfbb, u32* rb
         *rbfbb &= 0x3FFFFFFF;
     }
 
+    shifted = 0;
     if (*tfbb >= 0x01000000 || *bfbb >= 0x01000000 || *rtfbb >= 0x01000000 || *rbfbb >= 0x01000000) {
         shifted = 1;
+    }
+    if (shifted) {
         *tfbb >>= 5;
         *bfbb >>= 5;
         *rtfbb >>= 5;
         *rbfbb >>= 5;
-    } else {
-        shifted = 0;
     }
 
     shdwRegs[15] = (u16)(*tfbb & 0xFFFF);
@@ -973,8 +973,8 @@ static void setFbbRegs(HorVerInfo* hv, u32* tfbb, u32* bfbb, u32* rtfbb, u32* rb
 }
 
 static void setHorizontalRegs(const VITimingInfo* tm, u16 dispPosX, u16 dispSizeX) {
-    u32 hbe, hbs;
     u32 dce;
+    u32 hbe, hbs;
 
     shdwRegs[3] = tm->hlw;
     shdwChanged |= ((u64)1) << (63 - 3);
@@ -1330,65 +1330,57 @@ u32 VIGetDTVStatus(void) {
     return status & 1;
 }
 
-void VIGetCurrentPosition(u32 h, u32 v, s16* x, s16* y) {
-    const VITimingInfo* tm = currTiming;
-    u32 halfLine = 2 * (v - 1) + (h - 1) / tm->hlw;
-    u32 nonInter = HorVer.nonInter;
-
-    if (nonInter == 0) {
+static void VIGetCurrentPosition(u32 h, u32 v, s16* x, s16* y) {
+    u32 halfLine = 2 * (v - 1) + (h - 1) / currTiming->hlw;
+    if (HorVer.nonInter == 0) {
+        const VITimingInfo* tm = currTiming;
         if (halfLine < tm->nhlines) {
-            u32 prb = tm->prbOdd + 3 * tm->equ;
-            if (halfLine < prb) {
+            if (halfLine < (u32)(3 * tm->equ + tm->prbOdd)) {
                 *y = -1;
             } else if (halfLine >= (u32)(tm->nhlines - tm->psbOdd)) {
                 *y = -1;
             } else {
-                *y = (s16)((halfLine - prb) & ~1);
+                *y = (s16)((halfLine - 3 * tm->equ - tm->prbOdd) & ~1);
             }
         } else {
-            u32 half = halfLine - tm->nhlines;
-            u32 prb = tm->prbEven + 3 * tm->equ;
-            if (half < prb) {
-                *y = -1;
-            } else if (half >= (u32)(tm->nhlines - tm->psbEven)) {
-                *y = -1;
-            } else {
-                *y = (s16)(((half - prb) & ~1) + 1);
-            }
-        }
-    } else if (nonInter == 1) {
-        if (halfLine >= tm->nhlines) {
             halfLine -= tm->nhlines;
-        }
-        {
-            u32 prb = currTiming->prbOdd + 3 * currTiming->equ;
-            if (halfLine < prb) {
+            if (halfLine < (u32)(3 * tm->equ + tm->prbEven)) {
                 *y = -1;
-            } else if (halfLine >= (u32)(tm->nhlines - tm->psbOdd)) {
+            } else if (halfLine >= (u32)(tm->nhlines - tm->psbEven)) {
                 *y = -1;
             } else {
-                *y = (s16)((halfLine - prb) & ~1);
+                *y = (s16)(((halfLine - 3 * tm->equ - tm->prbEven) & ~1) + 1);
             }
         }
-    } else if (nonInter == 2) {
+    } else if (HorVer.nonInter == 1) {
+        if (halfLine >= currTiming->nhlines) {
+            halfLine -= currTiming->nhlines;
+        }
+        if (halfLine < (u32)(3 * currTiming->equ + currTiming->prbOdd)) {
+            *y = -1;
+        } else if (halfLine >= (u32)(currTiming->nhlines - currTiming->psbOdd)) {
+            *y = -1;
+        } else {
+            *y = (s16)((halfLine - 3 * currTiming->equ - currTiming->prbOdd) & ~1);
+        }
+    } else if (HorVer.nonInter == 2) {
+        const VITimingInfo* tm = currTiming;
         if (halfLine < tm->nhlines) {
-            u32 prb = tm->prbOdd + 3 * tm->equ;
-            if (halfLine < prb) {
+            if (halfLine < (u32)(3 * tm->equ + tm->prbOdd)) {
                 *y = -1;
             } else if (halfLine >= (u32)(tm->nhlines - tm->psbOdd)) {
                 *y = -1;
             } else {
-                *y = (s16)(halfLine - prb);
+                *y = (s16)(halfLine - 3 * tm->equ - tm->prbOdd);
             }
         } else {
-            u32 half = halfLine - tm->nhlines;
-            u32 prb = tm->prbEven + 3 * tm->equ;
-            if (half < prb) {
+            halfLine -= tm->nhlines;
+            if (halfLine < (u32)(3 * tm->equ + tm->prbEven)) {
                 *y = -1;
-            } else if (half >= (u32)(tm->nhlines - tm->psbEven)) {
+            } else if (halfLine >= (u32)(tm->nhlines - tm->psbEven)) {
                 *y = -1;
             } else {
-                *y = (s16)((half - prb) & ~1);
+                *y = (s16)((halfLine - 3 * tm->equ - tm->prbEven) & ~1);
             }
         }
     }

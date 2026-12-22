@@ -15,13 +15,13 @@ static OSThreadQueue FinishQueue;
 
 static inline u32 __GXReadCP32(void) {
     u32 h0, h1, l;
-    h1 = GX_GET_CP_REG(0x27);
+    h0 = GX_GET_CP_REG(0x27);
     do {
-        h0 = h1;
+        h1 = h0;
         l = GX_GET_CP_REG(0x28);
-        h1 = GX_GET_CP_REG(0x27);
+        h0 = GX_GET_CP_REG(0x27);
     } while (h1 != h0);
-    return (h1 << 16) | l;
+    return (h0 << 16) | l;
 }
 
 static inline void __GXAbortWait(s32 clocks) {

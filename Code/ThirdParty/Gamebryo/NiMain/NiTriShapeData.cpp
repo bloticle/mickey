@@ -41,6 +41,7 @@ public:
 class NiRefObject : public NiMemObject {
 public:
     virtual ~NiRefObject();
+    virtual void DeleteThis();
     unsigned int m_uiRefCount;
     inline void IncRefCount() { NiAtomicIncrement(m_uiRefCount); }
     inline unsigned int GetRefCount() const { return m_uiRefCount; }
@@ -48,12 +49,31 @@ public:
 
 class NiStream;
 
+class NiObjectGroup;
+
 class NiObject : public NiRefObject {
 public:
-    void LoadBinary(NiStream& kStream);
-    void LinkObject(NiStream& kStream);
-    bool RegisterStreamables(NiStream& kStream);
-    void SaveBinary(NiStream& kStream);
+    virtual const void* GetRTTI() const;
+    virtual void _pad01();
+    virtual void LoadBinary(NiStream& kStream);
+    virtual void LinkObject(NiStream& kStream);
+    virtual bool RegisterStreamables(NiStream& kStream);
+    virtual void SaveBinary(NiStream& kStream);
+    virtual void _pad06();
+    virtual void _pad07();
+    virtual void _pad08();
+    virtual void _pad09();
+    virtual void _pad10();
+    virtual unsigned int GetBlockAllocationSize() const;
+    virtual NiObjectGroup* GetGroup() const;
+    virtual void _pad16();
+    virtual void _pad17();
+    virtual void _pad18();
+    virtual void _pad19();
+    virtual void GetTriangleIndices(unsigned short i, unsigned short& i0,
+        unsigned short& i1, unsigned short& i2) const;
+    virtual void _pad20();
+    virtual void _pad21();
 };
 
 class NiGeometryData : public NiObject {
@@ -61,6 +81,7 @@ public:
     unsigned char m_pad[0x34];
     unsigned short m_usTriangles;
     unsigned char m_pad2[2];
+    unsigned int GetBlockAllocationSize() const;
 };
 
 class NiTriBasedGeomData : public NiGeometryData {
@@ -71,6 +92,7 @@ public:
     void LinkObject(NiStream& kStream);
     bool RegisterStreamables(NiStream& kStream);
     void SaveBinary(NiStream& kStream);
+    unsigned int GetBlockAllocationSize() const;
 };
 
 void NiStreamLoadBinary(NiStream& kStream, unsigned int& uiValue);
@@ -86,6 +108,11 @@ class NiTriShapeData : public NiTriBasedGeomData {
 public:
     NiTriShapeData();
     virtual ~NiTriShapeData();
+    virtual const void* GetRTTI() const;
+    virtual NiObjectGroup* GetGroup() const;
+    virtual void _pad17();
+    virtual void _pad18();
+    virtual void _pad19();
     virtual void GetTriangleIndices(unsigned short i, unsigned short& i0,
         unsigned short& i1, unsigned short& i2) const;
     inline void GetTriangleIndices_Inline(unsigned short i, unsigned short& i0,
@@ -111,11 +138,7 @@ protected:
 
     class SharedNormalArray : public NiMemObject {
     public:
-        SharedNormalArray()
-        {
-            m_usNumSharedNormals = 0;
-            m_pusSharedNormalIndexArray = 0;
-        }
+        SharedNormalArray();
         unsigned short GetCount() { return m_usNumSharedNormals; }
         unsigned short* GetArray() { return m_pusSharedNormalIndexArray; }
         void SetArray(unsigned short usCount, unsigned short* aArray)
@@ -186,6 +209,12 @@ void NiTriShapeData::GetTriangleIndices(unsigned short i, unsigned short& i0,
     unsigned short& i1, unsigned short& i2) const
 {
     GetTriangleIndices_Inline(i, i0, i1, i2);
+}
+
+NiTriShapeData::SharedNormalArray::SharedNormalArray()
+{
+    m_usNumSharedNormals = 0;
+    m_pusSharedNormalIndexArray = 0;
 }
 
 NiObject* NiTriShapeData::CreateObject(const char** ppkArguments,

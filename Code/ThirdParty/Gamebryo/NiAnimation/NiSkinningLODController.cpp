@@ -342,6 +342,9 @@ class NiMesh : public NiAVObject {};
 
 class NiTimeController : public NiObject {
 public:
+    virtual void ProcessClone(NiCloningProcess& kCloning);
+    virtual bool RegisterStreamables(NiStream& kStream);
+    virtual void SaveBinary(NiStream& kStream);
     virtual void Start(float fTime);
     virtual void Stop();
     virtual void Update(float fTime) = 0;
@@ -383,8 +386,12 @@ public:
     void AddSkin(NiUInt32 uiBoneLOD, NiMesh* pkSkin);
     void InitializeNewController();
     NiUInt32 GetLODForNode(const NiAVObject* pkObject) const;
+    virtual const NiRTTI* GetRTTI() const;
     virtual NiObject* CreateClone(NiCloningProcess& kCloning);
+    virtual void LoadBinary(NiStream& kStream);
+    virtual void LinkObject(NiStream& kStream);
     virtual void ProcessClone(NiCloningProcess& kCloning);
+    virtual void PostLinkObject(NiStream& kStream);
     virtual bool RegisterStreamables(NiStream& kStream);
     virtual void SaveBinary(NiStream& kStream);
 
@@ -492,6 +499,8 @@ void NiSkinningLODController::AddBoneLOD(NiUInt32 uiBoneLOD,
     pkNewInfo->m_kActiveSkins.SetSize(uiActiveSkins);
     pkNewInfo->m_uiNumBones = uiNumBones;
 }
+
+template NiTPrimitiveArray<NiUInt32>::NiTPrimitiveArray(unsigned int, unsigned int);
 
 void NiSkinningLODController::AddSkin(NiUInt32 uiBoneLOD, NiMesh* pkSkin)
 {

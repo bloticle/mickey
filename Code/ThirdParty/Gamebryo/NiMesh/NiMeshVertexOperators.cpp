@@ -15,6 +15,7 @@ struct NiMemHint {
     NiMemHint(unsigned int ui = 0) : m_uiRaw(ui) {}
 };
 
+extern "C" void* memset(void*, int, size_t);
 void* _NiMalloc(size_t stSize, const NiMemHint& kHint);
 void _NiFree(void* pvMem);
 
@@ -56,8 +57,7 @@ public:
         m_uiHashSize = uiHashSize;
         m_uiCount = 0;
         m_ppkHashTable = (Item**)_NiMalloc(uiHashSize * sizeof(Item*), NiMemHint(0));
-        for (unsigned int ui = 0; ui < uiHashSize; ui++)
-            m_ppkHashTable[ui] = 0;
+        memset(m_ppkHashTable, 0, uiHashSize * sizeof(Item*));
     }
     virtual ~NiTMapBase()
     {
@@ -172,6 +172,7 @@ NiMeshVertexOperators::NiMeshVertexOperators()
     RegisterEqualsOp<float>(NiDataStreamElement::T_FLOAT32);
     RegisterEqualsOp<NiInt32>(NiDataStreamElement::T_INT32);
     RegisterEqualsOp<NiInt16>(NiDataStreamElement::T_INT16);
+    RegisterEqualsOp<NiInt16>((NiDataStreamElement::Type)9);
     RegisterEqualsOp<NiInt8>(NiDataStreamElement::T_INT8);
     RegisterEqualsOp<NiUInt32>(NiDataStreamElement::T_UINT32);
     RegisterEqualsOp<NiUInt16>(NiDataStreamElement::T_UINT16);

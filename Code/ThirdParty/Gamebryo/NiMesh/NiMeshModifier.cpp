@@ -185,7 +185,7 @@ public:
     virtual void LinkObject(NiStream& kStream);
     virtual bool RegisterStreamables(NiStream& kStream);
     virtual void SaveBinary(NiStream& kStream);
-    virtual bool IsEqual(NiObject* pkObject);
+    virtual bool _pad06(NiObject* pkObject);
     virtual void ProcessClone(NiCloningProcess& kCloning);
     virtual void PostLinkObject(NiStream& kStream);
     virtual bool StreamCanSkip();
@@ -195,6 +195,8 @@ public:
     virtual void SetGroup(NiObjectGroup* pkGroup);
 
     void CopyMembers(NiObject* pkDest, NiCloningProcess& kCloning);
+    void ProcessCloneBase(NiCloningProcess& kCloning);
+    bool IsEqualBase(NiObject* pkObject);
 
 protected:
     NiObject();
@@ -236,12 +238,13 @@ public:
     virtual void RetrieveRequirements(NiMeshRequirements& kRequirements) const;
 
     void CopyMembers(NiMeshModifier* pkDest, NiCloningProcess& kCloning);
+    virtual const NiRTTI* GetRTTI() const;
     virtual void ProcessClone(NiCloningProcess& kCloning);
     virtual void LoadBinary(NiStream& kStream);
     virtual void LinkObject(NiStream& kStream);
     virtual bool RegisterStreamables(NiStream& kStream);
     virtual void SaveBinary(NiStream& kStream);
-    virtual bool IsEqual(NiObject* pkObject);
+    bool IsEqual(NiObject* pkObject);
     virtual void PostLinkObject(NiStream& kStream);
 
 protected:
@@ -310,7 +313,7 @@ void NiMeshModifier::CopyMembers(NiMeshModifier* pkDest,
 
 void NiMeshModifier::ProcessClone(NiCloningProcess& kCloning)
 {
-    NiObject::ProcessClone(kCloning);
+    NiObject::ProcessCloneBase(kCloning);
 }
 
 void NiMeshModifier::PostLinkObject(NiStream& kStream)
@@ -379,7 +382,7 @@ void NiMeshModifier::SaveBinary(NiStream& kStream)
 
 bool NiMeshModifier::IsEqual(NiObject* pkObject)
 {
-    if (!NiObject::IsEqual(pkObject))
+    if (!NiObject::IsEqualBase(pkObject))
         return false;
 
     NiMeshModifier* pkMod = (NiMeshModifier*)pkObject;

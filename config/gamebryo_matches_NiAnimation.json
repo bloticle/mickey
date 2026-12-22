@@ -1,14 +1,14 @@
 {
  "corelib": "NiAnimation",
- "compiled_ok": 130,
+ "compiled_ok": 119,
  "total_files": 133,
- "total_funcs_checked": 3611,
- "total_compiled_bytes": 642056,
- "unique_retail_matches": 688,
- "exact_bytes": 181,
- "exact_masked": 507,
- "matched_text_bytes": 120376,
- "gb_region_bytes": 81524,
+ "total_funcs_checked": 3214,
+ "total_compiled_bytes": 591632,
+ "unique_retail_matches": 649,
+ "exact_bytes": 176,
+ "exact_masked": 473,
+ "matched_text_bytes": 115708,
+ "gb_region_bytes": 77584,
  "matches": [
   {
    "file": "NiAlphaController.cpp",
@@ -76,14 +76,6 @@
   },
   {
    "file": "NiAlphaController.cpp",
-   "gb_sym": "AddViewerStrings__8NiObjectFP21NiTPrimitiveArray<Pc>",
-   "retail_addr": "0x803E01B0",
-   "retail_sym": "fn_803E01B0",
-   "size": 4,
-   "kind": "exact_bytes"
-  },
-  {
-   "file": "NiAlphaController.cpp",
    "gb_sym": "IsStreamable__16NiTimeControllerCFv",
    "retail_addr": "0x803E91A8",
    "retail_sym": "fn_803E91A8",
@@ -120,6 +112,14 @@
    "retail_addr": "0x803BC8B4",
    "retail_sym": "fn_803BC8B4",
    "size": 84,
+   "kind": "exact_bytes"
+  },
+  {
+   "file": "NiAnimationKey.cpp",
+   "gb_sym": "SaveToStream__14NiAnimationKeyFR8NiStreamP14NiAnimationKeyUi",
+   "retail_addr": "0x803E01B0",
+   "retail_sym": "fn_803E01B0",
+   "size": 4,
    "kind": "exact_bytes"
   },
   {
@@ -437,8 +437,8 @@
   {
    "file": "NiBlendBoolInterpolator.cpp",
    "gb_sym": "InterpolatorIsCorrectType__23NiBlendBoolInterpolatorCFP14NiInterpolator",
-   "retail_addr": "0x803CF2F0",
-   "retail_sym": "fn_803CF2F0",
+   "retail_addr": "0x803E9FB8",
+   "retail_sym": "fn_803E9FB8",
    "size": 20,
    "kind": "exact_bytes"
   },
@@ -501,10 +501,10 @@
   {
    "file": "NiBlendColorInterpolator.cpp",
    "gb_sym": "InterpolatorIsCorrectType__24NiBlendColorInterpolatorCFP14NiInterpolator",
-   "retail_addr": "0x803E9FB8",
-   "retail_sym": "fn_803E9FB8",
+   "retail_addr": "0x8042144C",
+   "retail_sym": "fn_8042144C",
    "size": 20,
-   "kind": "exact_masked"
+   "kind": "exact_bytes"
   },
   {
    "file": "NiBlendColorInterpolator.cpp",
@@ -565,8 +565,8 @@
   {
    "file": "NiBlendFloatInterpolator.cpp",
    "gb_sym": "InterpolatorIsCorrectType__24NiBlendFloatInterpolatorCFP14NiInterpolator",
-   "retail_addr": "0x803EC240",
-   "retail_sym": "fn_803EC240",
+   "retail_addr": "0x803CF2F0",
+   "retail_sym": "fn_803CF2F0",
    "size": 20,
    "kind": "exact_bytes"
   },
@@ -613,8 +613,8 @@
   {
    "file": "NiBlendPoint3Interpolator.cpp",
    "gb_sym": "InterpolatorIsCorrectType__25NiBlendPoint3InterpolatorCFP14NiInterpolator",
-   "retail_addr": "0x8042144C",
-   "retail_sym": "fn_8042144C",
+   "retail_addr": "0x803CC44C",
+   "retail_sym": "fn_803CC44C",
    "size": 20,
    "kind": "exact_bytes"
   },
@@ -661,8 +661,8 @@
   {
    "file": "NiBlendQuaternionInterpolator.cpp",
    "gb_sym": "InterpolatorIsCorrectType__29NiBlendQuaternionInterpolatorCFP14NiInterpolator",
-   "retail_addr": "0x803CC44C",
-   "retail_sym": "fn_803CC44C",
+   "retail_addr": "0x803EC240",
+   "retail_sym": "fn_803EC240",
    "size": 20,
    "kind": "exact_bytes"
   },
@@ -835,70 +835,6 @@
    "kind": "exact_masked"
   },
   {
-   "file": "NiBoolData.cpp",
-   "gb_sym": "__sinit_\\NiBoolData_cpp",
-   "retail_addr": "0x803E907C",
-   "retail_sym": "fn_803E907C",
-   "size": 72,
-   "kind": "exact_masked"
-  },
-  {
-   "file": "NiBoolData.cpp",
-   "gb_sym": "__dt__10NiBoolDataFv",
-   "retail_addr": "0x803FD5E0",
-   "retail_sym": "fn_803FD5E0",
-   "size": 136,
-   "kind": "exact_masked"
-  },
-  {
-   "file": "NiBoolData.cpp",
-   "gb_sym": "SetAnim__10NiBoolDataFP9NiBoolKeyUiQ214NiAnimationKey7KeyType",
-   "retail_addr": "0x8040A378",
-   "retail_sym": "fn_8040A378",
-   "size": 76,
-   "kind": "exact_masked"
-  },
-  {
-   "file": "NiBoolData.cpp",
-   "gb_sym": "ReplaceAnim__10NiBoolDataFP9NiBoolKeyUiQ214NiAnimationKey7KeyType",
-   "retail_addr": "0x8040A2E8",
-   "retail_sym": "fn_8040A2E8",
-   "size": 144,
-   "kind": "exact_masked"
-  },
-  {
-   "file": "NiBoolData.cpp",
-   "gb_sym": "GuaranteeKeysAtStartAndEnd__10NiBoolDataFff",
-   "retail_addr": "0x803E8C7C",
-   "retail_sym": "fn_803E8C7C",
-   "size": 76,
-   "kind": "exact_masked"
-  },
-  {
-   "file": "NiBoolData.cpp",
-   "gb_sym": "NiBinaryStreamLoadEnum<Q214NiAnimationKey7KeyType>__FR14NiBinaryStreamPQ214NiAnimationKey7KeyType_v",
-   "retail_addr": "0x803D4588",
-   "retail_sym": "fn_803D4588",
-   "size": 108,
-   "kind": "exact_bytes"
-  },
-  {
-   "file": "NiBoolData.cpp",
-   "gb_sym": "SaveBinary__10NiBoolDataFR8NiStream",
-   "retail_addr": "0x8040A740",
-   "retail_sym": "fn_8040A740",
-   "size": 136,
-   "kind": "exact_masked"
-  },
-  {
-   "file": "NiBoolData.cpp",
-   "gb_sym": "NiBinaryStreamSaveEnum<Q214NiAnimationKey7KeyType>__FR14NiBinaryStreamRCQ214NiAnimationKey7KeyType_v",
-   "retail_addr": "0x803D468C",
-   "retail_sym": "fn_803D468C",
-   "size": 84,
-   "kind": "exact_bytes"
-  },
-  {
    "file": "NiBoolEvaluator.cpp",
    "gb_sym": "__sinit_\\NiBoolEvaluator_cpp",
    "retail_addr": "0x803E8A90",
@@ -1056,6 +992,14 @@
    "retail_addr": "0x803E9E18",
    "retail_sym": "fn_803E9E18",
    "size": 108,
+   "kind": "exact_masked"
+  },
+  {
+   "file": "NiBoolInterpolator.cpp",
+   "gb_sym": "__sinit_\\NiBoolInterpolator_cpp",
+   "retail_addr": "0x803E907C",
+   "retail_sym": "fn_803E907C",
+   "size": 72,
    "kind": "exact_masked"
   },
   {
@@ -1224,38 +1168,6 @@
    "retail_addr": "0x803D6E30",
    "retail_sym": "fn_803D6E30",
    "size": 552,
-   "kind": "exact_masked"
-  },
-  {
-   "file": "NiBSplineBasisData.cpp",
-   "gb_sym": "__ct__18NiBSplineBasisDataFv",
-   "retail_addr": "0x803BD8CC",
-   "retail_sym": "fn_803BD8CC",
-   "size": 92,
-   "kind": "exact_masked"
-  },
-  {
-   "file": "NiBSplineBasisData.cpp",
-   "gb_sym": "SetBasis__18NiBSplineBasisDataFPC19NiBSplineBasis<f,3>",
-   "retail_addr": "0x803BD984",
-   "retail_sym": "fn_803BD984",
-   "size": 68,
-   "kind": "exact_bytes"
-  },
-  {
-   "file": "NiBSplineBasisData.cpp",
-   "gb_sym": "GetDegree3Basis__18NiBSplineBasisDataFv",
-   "retail_addr": "0x80428A50",
-   "retail_sym": "fn_80428A50",
-   "size": 8,
-   "kind": "exact_bytes"
-  },
-  {
-   "file": "NiBSplineBasisData.cpp",
-   "gb_sym": "CopyMembers__18NiBSplineBasisDataFP18NiBSplineBasisDataR16NiCloningProcess",
-   "retail_addr": "0x803BDA48",
-   "retail_sym": "fn_803BDA48",
-   "size": 120,
    "kind": "exact_masked"
   },
   {
@@ -1601,70 +1513,6 @@
    "retail_sym": "fn_803C2AE4",
    "size": 784,
    "kind": "exact_masked"
-  },
-  {
-   "file": "NiBSplineData.cpp",
-   "gb_sym": "__ct__13NiBSplineDataFv",
-   "retail_addr": "0x803C3168",
-   "retail_sym": "fn_803C3168",
-   "size": 80,
-   "kind": "exact_masked"
-  },
-  {
-   "file": "NiBSplineData.cpp",
-   "gb_sym": "__dt__13NiBSplineDataFv",
-   "retail_addr": "0x80490F3C",
-   "retail_sym": "fn_80490F3C",
-   "size": 124,
-   "kind": "exact_masked"
-  },
-  {
-   "file": "NiBSplineData.cpp",
-   "gb_sym": "GetControlPoint__13NiBSplineDataCFUiUiUi",
-   "retail_addr": "0x803C3234",
-   "retail_sym": "fn_803C3234",
-   "size": 28,
-   "kind": "exact_bytes"
-  },
-  {
-   "file": "NiBSplineData.cpp",
-   "gb_sym": "GetCompactControlPoint__13NiBSplineDataCFUiUiUi",
-   "retail_addr": "0x803C3250",
-   "retail_sym": "fn_803C3250",
-   "size": 28,
-   "kind": "exact_bytes"
-  },
-  {
-   "file": "NiBSplineData.cpp",
-   "gb_sym": "LoadBinary__13NiBSplineDataFR8NiStream",
-   "retail_addr": "0x803C43D8",
-   "retail_sym": "fn_803C43D8",
-   "size": 184,
-   "kind": "exact_masked"
-  },
-  {
-   "file": "NiBSplineData.cpp",
-   "gb_sym": "NiBinaryStreamLoad<s>__FR14NiBinaryStreamPsUi_v",
-   "retail_addr": "0x803C4498",
-   "retail_sym": "fn_803C4498",
-   "size": 84,
-   "kind": "exact_bytes"
-  },
-  {
-   "file": "NiBSplineData.cpp",
-   "gb_sym": "SaveBinary__13NiBSplineDataFR8NiStream",
-   "retail_addr": "0x803C44F4",
-   "retail_sym": "fn_803C44F4",
-   "size": 128,
-   "kind": "exact_masked"
-  },
-  {
-   "file": "NiBSplineData.cpp",
-   "gb_sym": "NiBinaryStreamSave<s>__FR14NiBinaryStreamPCsUi_v",
-   "retail_addr": "0x803C457C",
-   "retail_sym": "fn_803C457C",
-   "size": 84,
-   "kind": "exact_bytes"
   },
   {
    "file": "NiBSplineEvaluator.cpp",
@@ -2057,14 +1905,6 @@
    "retail_sym": "fn_803C9990",
    "size": 52,
    "kind": "exact_bytes"
-  },
-  {
-   "file": "NiColorData.cpp",
-   "gb_sym": "__dt__11NiColorDataFv",
-   "retail_addr": "0x8040A24C",
-   "retail_sym": "fn_8040A24C",
-   "size": 156,
-   "kind": "exact_masked"
   },
   {
    "file": "NiColorEvaluator.cpp",
@@ -2796,6 +2636,14 @@
   },
   {
    "file": "NiEulerRotKey.cpp",
+   "gb_sym": "NiBinaryStreamLoadEnum<Q214NiAnimationKey7KeyType>__FR14NiBinaryStreamPQ214NiAnimationKey7KeyType_v",
+   "retail_addr": "0x803D4588",
+   "retail_sym": "fn_803D4588",
+   "size": 108,
+   "kind": "exact_bytes"
+  },
+  {
+   "file": "NiEulerRotKey.cpp",
    "gb_sym": "SaveBinary__13NiEulerRotKeyFR8NiStreamP14NiAnimationKey",
    "retail_addr": "0x803E58E4",
    "retail_sym": "fn_803E58E4",
@@ -2803,60 +2651,12 @@
    "kind": "exact_masked"
   },
   {
-   "file": "NiEvaluator.cpp",
-   "gb_sym": "__sinit_\\NiEvaluator_cpp",
-   "retail_addr": "0x803E64A0",
-   "retail_sym": "fn_803E64A0",
-   "size": 148,
-   "kind": "exact_masked"
-  },
-  {
-   "file": "NiEvaluator.cpp",
-   "gb_sym": "__ct__13NiFixedStringFv",
-   "retail_addr": "0x8041FB4C",
-   "retail_sym": "fn_8041FB4C",
-   "size": 16,
-   "kind": "exact_masked"
-  },
-  {
-   "file": "NiEvaluator.cpp",
-   "gb_sym": "UpdateHashTableValues__Q211NiEvaluator5IDTagFv",
-   "retail_addr": "0x803E5A58",
-   "retail_sym": "fn_803E5A58",
-   "size": 352,
+   "file": "NiEulerRotKey.cpp",
+   "gb_sym": "NiBinaryStreamSaveEnum<Q214NiAnimationKey7KeyType>__FR14NiBinaryStreamRCQ214NiAnimationKey7KeyType_v",
+   "retail_addr": "0x803D468C",
+   "retail_sym": "fn_803D468C",
+   "size": 84,
    "kind": "exact_bytes"
-  },
-  {
-   "file": "NiEvaluator.cpp",
-   "gb_sym": "GetActiveTimeRange__11NiEvaluatorCFRfRf",
-   "retail_addr": "0x803E5FA0",
-   "retail_sym": "fn_803E5FA0",
-   "size": 20,
-   "kind": "exact_masked"
-  },
-  {
-   "file": "NiEvaluator.cpp",
-   "gb_sym": "RegisterStreamables__Q211NiEvaluator5IDTagFR8NiStream",
-   "retail_addr": "0x803E6060",
-   "retail_sym": "fn_803E6060",
-   "size": 172,
-   "kind": "exact_bytes"
-  },
-  {
-   "file": "NiEvaluator.cpp",
-   "gb_sym": "SaveBinary__Q211NiEvaluator5IDTagFR8NiStream",
-   "retail_addr": "0x803E610C",
-   "retail_sym": "fn_803E610C",
-   "size": 112,
-   "kind": "exact_masked"
-  },
-  {
-   "file": "NiEvaluator.cpp",
-   "gb_sym": "LoadBinary__Q211NiEvaluator5IDTagFR8NiStream",
-   "retail_addr": "0x803E617C",
-   "retail_sym": "fn_803E617C",
-   "size": 460,
-   "kind": "exact_masked"
   },
   {
    "file": "NiEvaluatorSPData.cpp",
@@ -2984,38 +2784,6 @@
    "retail_addr": "0x8046B1F4",
    "retail_sym": "fn_8046B1F4",
    "size": 92,
-   "kind": "exact_masked"
-  },
-  {
-   "file": "NiFloatData.cpp",
-   "gb_sym": "__dt__11NiFloatDataFv",
-   "retail_addr": "0x803E8B08",
-   "retail_sym": "fn_803E8B08",
-   "size": 152,
-   "kind": "exact_masked"
-  },
-  {
-   "file": "NiFloatData.cpp",
-   "gb_sym": "SetAnim__11NiFloatDataFP10NiFloatKeyUiQ214NiAnimationKey7KeyType",
-   "retail_addr": "0x803E8C2C",
-   "retail_sym": "fn_803E8C2C",
-   "size": 80,
-   "kind": "exact_masked"
-  },
-  {
-   "file": "NiFloatData.cpp",
-   "gb_sym": "ReplaceAnim__11NiFloatDataFP10NiFloatKeyUiQ214NiAnimationKey7KeyType",
-   "retail_addr": "0x803E8BA0",
-   "retail_sym": "fn_803E8BA0",
-   "size": 140,
-   "kind": "exact_masked"
-  },
-  {
-   "file": "NiFloatData.cpp",
-   "gb_sym": "SaveBinary__11NiFloatDataFR8NiStream",
-   "retail_addr": "0x803E8FEC",
-   "retail_sym": "fn_803E8FEC",
-   "size": 132,
    "kind": "exact_masked"
   },
   {
@@ -3284,6 +3052,14 @@
   },
   {
    "file": "NiGeomMorpherController.cpp",
+   "gb_sym": "NiBinaryStreamLoad<Us>__FR14NiBinaryStreamPUsUi_v",
+   "retail_addr": "0x803C4498",
+   "retail_sym": "fn_803C4498",
+   "size": 84,
+   "kind": "exact_bytes"
+  },
+  {
+   "file": "NiGeomMorpherController.cpp",
    "gb_sym": "GetInterpolatorCount__23NiGeomMorpherControllerCFv",
    "retail_addr": "0x803ECF64",
    "retail_sym": "fn_803ECF64",
@@ -3328,22 +3104,6 @@
    "retail_addr": "0x803EF0A4",
    "retail_sym": "fn_803EF0A4",
    "size": 32,
-   "kind": "exact_masked"
-  },
-  {
-   "file": "NiInterpolator.cpp",
-   "gb_sym": "__sinit_\\NiInterpolator_cpp",
-   "retail_addr": "0x803EF404",
-   "retail_sym": "fn_803EF404",
-   "size": 144,
-   "kind": "exact_masked"
-  },
-  {
-   "file": "NiInterpolator.cpp",
-   "gb_sym": "LoadBinary__14NiInterpolatorFR8NiStream",
-   "retail_addr": "0x803EF37C",
-   "retail_sym": "fn_803EF37C",
-   "size": 112,
    "kind": "exact_masked"
   },
   {
@@ -3401,6 +3161,22 @@
    "retail_sym": "fn_803F1300",
    "size": 600,
    "kind": "exact_masked"
+  },
+  {
+   "file": "NiInterpolatorConverter.cpp",
+   "gb_sym": "__ct__13NiFixedStringFv",
+   "retail_addr": "0x8041FB4C",
+   "retail_sym": "fn_8041FB4C",
+   "size": 16,
+   "kind": "exact_masked"
+  },
+  {
+   "file": "NiInterpolatorConverter.cpp",
+   "gb_sym": "UpdateHashTableValues__Q211NiEvaluator5IDTagFv",
+   "retail_addr": "0x803E5A58",
+   "retail_sym": "fn_803E5A58",
+   "size": 352,
+   "kind": "exact_bytes"
   },
   {
    "file": "NiInterpScalar.cpp",
@@ -3585,6 +3361,14 @@
    "retail_sym": "fn_80468CDC",
    "size": 140,
    "kind": "exact_masked"
+  },
+  {
+   "file": "NiLightColorController.cpp",
+   "gb_sym": "NiBinaryStreamSave<Us>__FR14NiBinaryStreamPCUsUi_v",
+   "retail_addr": "0x803C457C",
+   "retail_sym": "fn_803C457C",
+   "size": 84,
+   "kind": "exact_bytes"
   },
   {
    "file": "NiLightDimmerController.cpp",
@@ -3904,46 +3688,6 @@
    "retail_addr": "0x803FCF08",
    "retail_sym": "fn_803FCF08",
    "size": 108,
-   "kind": "exact_masked"
-  },
-  {
-   "file": "NiMorphData.cpp",
-   "gb_sym": "ReplaceTargetVerts__Q211NiMorphData11MorphTargetFP8NiPoint3",
-   "retail_addr": "0x803FD338",
-   "retail_sym": "fn_803FD338",
-   "size": 80,
-   "kind": "exact_masked"
-  },
-  {
-   "file": "NiMorphData.cpp",
-   "gb_sym": "GetName__Q211NiMorphData11MorphTargetFv",
-   "retail_addr": "0x803FD388",
-   "retail_sym": "fn_803FD388",
-   "size": 8,
-   "kind": "exact_bytes"
-  },
-  {
-   "file": "NiMorphData.cpp",
-   "gb_sym": "LoadBinary__Q211NiMorphData11MorphTargetFR8NiStreamUi",
-   "retail_addr": "0x803FD3E4",
-   "retail_sym": "fn_803FD3E4",
-   "size": 224,
-   "kind": "exact_masked"
-  },
-  {
-   "file": "NiMorphData.cpp",
-   "gb_sym": "GetLegacyInterpolator__Q211NiMorphData11MorphTargetFv",
-   "retail_addr": "0x803FD4C8",
-   "retail_sym": "fn_803FD4C8",
-   "size": 8,
-   "kind": "exact_bytes"
-  },
-  {
-   "file": "NiMorphData.cpp",
-   "gb_sym": "__ct__11NiMorphDataFv",
-   "retail_addr": "0x803FD590",
-   "retail_sym": "fn_803FD590",
-   "size": 80,
    "kind": "exact_masked"
   },
   {
@@ -4441,6 +4185,14 @@
    "retail_sym": "fn_8040CE28",
    "size": 232,
    "kind": "exact_masked"
+  },
+  {
+   "file": "NiPoseBinding.cpp",
+   "gb_sym": "RegisterStreamables__Q213NiPoseBinding8BindInfoFR8NiStream",
+   "retail_addr": "0x803E6060",
+   "retail_sym": "fn_803E6060",
+   "size": 172,
+   "kind": "exact_bytes"
   },
   {
    "file": "NiPoseBinding.cpp",
@@ -5219,6 +4971,14 @@
    "kind": "exact_masked"
   },
   {
+   "file": "NiTextKeyExtraData.cpp",
+   "gb_sym": "__dt__18NiTextKeyExtraDataFv",
+   "retail_addr": "0x803FD5E0",
+   "retail_sym": "fn_803FD5E0",
+   "size": 136,
+   "kind": "exact_masked"
+  },
+  {
    "file": "NiTextureTransformController.cpp",
    "gb_sym": "SetMap__28NiTextureTransformControllerFPQ219NiTexturingProperty3MapP19NiTexturingProperty",
    "retail_addr": "0x80420008",
@@ -5296,78 +5056,6 @@
    "retail_addr": "0x80420D6C",
    "retail_sym": "fn_80420D6C",
    "size": 152,
-   "kind": "exact_masked"
-  },
-  {
-   "file": "NiTransformData.cpp",
-   "gb_sym": "__sinit_\\NiTransformData_cpp",
-   "retail_addr": "0x80422128",
-   "retail_sym": "fn_80422128",
-   "size": 104,
-   "kind": "exact_masked"
-  },
-  {
-   "file": "NiTransformData.cpp",
-   "gb_sym": "__ct__15NiTransformDataFv",
-   "retail_addr": "0x8042164C",
-   "retail_sym": "fn_8042164C",
-   "size": 112,
-   "kind": "exact_masked"
-  },
-  {
-   "file": "NiTransformData.cpp",
-   "gb_sym": "CleanRotAnim__15NiTransformDataFP8NiRotKeyUiQ214NiAnimationKey7KeyType",
-   "retail_addr": "0x804219F8",
-   "retail_sym": "fn_804219F8",
-   "size": 120,
-   "kind": "exact_masked"
-  },
-  {
-   "file": "NiTransformData.cpp",
-   "gb_sym": "__dt__15NiTransformDataFv",
-   "retail_addr": "0x804216BC",
-   "retail_sym": "fn_804216BC",
-   "size": 208,
-   "kind": "exact_masked"
-  },
-  {
-   "file": "NiTransformData.cpp",
-   "gb_sym": "SetRotAnim__15NiTransformDataFP8NiRotKeyUiQ214NiAnimationKey7KeyType",
-   "retail_addr": "0x80421918",
-   "retail_sym": "fn_80421918",
-   "size": 76,
-   "kind": "exact_masked"
-  },
-  {
-   "file": "NiTransformData.cpp",
-   "gb_sym": "ReplaceRotAnim__15NiTransformDataFP8NiRotKeyUiQ214NiAnimationKey7KeyType",
-   "retail_addr": "0x8042178C",
-   "retail_sym": "fn_8042178C",
-   "size": 112,
-   "kind": "exact_masked"
-  },
-  {
-   "file": "NiTransformData.cpp",
-   "gb_sym": "SetScaleAnim__15NiTransformDataFP10NiFloatKeyUiQ214NiAnimationKey7KeyType",
-   "retail_addr": "0x804219B0",
-   "retail_sym": "fn_804219B0",
-   "size": 72,
-   "kind": "exact_masked"
-  },
-  {
-   "file": "NiTransformData.cpp",
-   "gb_sym": "GuaranteeKeysAtStartAndEnd__15NiTransformDataFff",
-   "retail_addr": "0x80421A70",
-   "retail_sym": "fn_80421A70",
-   "size": 224,
-   "kind": "exact_masked"
-  },
-  {
-   "file": "NiTransformData.cpp",
-   "gb_sym": "SaveBinary__15NiTransformDataFR8NiStream",
-   "retail_addr": "0x80421FF8",
-   "retail_sym": "fn_80421FF8",
-   "size": 292,
    "kind": "exact_masked"
   },
   {

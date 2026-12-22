@@ -41,6 +41,15 @@ public:
 
     NiQuaternion() {}
     NiQuaternion(float w, float x, float y, float z);
+    NiQuaternion operator+(const NiQuaternion& q) const;
+    NiQuaternion operator-(const NiQuaternion& q) const;
+    NiQuaternion operator-() const;
+    NiQuaternion operator*(const NiQuaternion& q) const;
+    static NiQuaternion UnitInverse(const NiQuaternion& q);
+    static NiQuaternion Log(const NiQuaternion& q);
+    static NiQuaternion Exp(const NiQuaternion& q);
+    static NiQuaternion Intermediate(const NiQuaternion& q0,
+        const NiQuaternion& q1, const NiQuaternion& q2);
     static NiQuaternion Slerp(float t, const NiQuaternion& p, const NiQuaternion& q);
     static NiQuaternion Squad(float t, const NiQuaternion& p,
         const NiQuaternion& a, const NiQuaternion& b, const NiQuaternion& q);
@@ -69,14 +78,84 @@ inline float NiACos(float fValue)
     }
 }
 
+inline float NiSin(float fRadians)
+{
+    return static_cast<float>(sin(fRadians));
+}
+
 inline void NiSinCos(float fRadians, float& fSin, float& fCos)
 {
     fSin = static_cast<float>(sin(fRadians));
     fCos = static_cast<float>(cos(fRadians));
 }
 
+NiQuaternion operator*(float c, const NiQuaternion& q);
+
 const NiQuaternion NiQuaternion::IDENTITY(1.0f, 0.0f, 0.0f, 0.0f);
 const float NiQuaternion::ms_fEpsilon = 1e-03f;
+
+NiQuaternion::NiQuaternion(float w, float x, float y, float z)
+{
+    m_fW = w;
+    m_fX = x;
+    m_fY = y;
+    m_fZ = z;
+}
+
+NiQuaternion NiQuaternion::operator+(const NiQuaternion& q) const
+{
+    return NiQuaternion(m_fW + q.m_fW, m_fX + q.m_fX,
+        m_fY + q.m_fY, m_fZ + q.m_fZ);
+}
+
+NiQuaternion NiQuaternion::operator-(const NiQuaternion& q) const
+{
+    return NiQuaternion(m_fW - q.m_fW, m_fX - q.m_fX,
+        m_fY - q.m_fY, m_fZ - q.m_fZ);
+}
+
+NiQuaternion NiQuaternion::operator-() const
+{
+    return NiQuaternion(-m_fW, -m_fX, -m_fY, -m_fZ);
+}
+
+NiQuaternion NiQuaternion::operator*(const NiQuaternion& q) const
+{
+    return NiQuaternion(
+        m_fW * q.m_fW - m_fX * q.m_fX - m_fY * q.m_fY - m_fZ * q.m_fZ,
+        m_fW * q.m_fX + m_fX * q.m_fW + m_fY * q.m_fZ - m_fZ * q.m_fY,
+        m_fW * q.m_fY + m_fY * q.m_fW + m_fZ * q.m_fX - m_fX * q.m_fZ,
+        m_fW * q.m_fZ + m_fZ * q.m_fW + m_fX * q.m_fY - m_fY * q.m_fX);
+}
+
+NiQuaternion NiQuaternion::UnitInverse(const NiQuaternion& q)
+{
+    return NiQuaternion(q.m_fW, -q.m_fX, -q.m_fY, -q.m_fZ);
+}
+
+NiQuaternion NiQuaternion::Log(const NiQuaternion& q)
+{
+    float fAngle = NiACos(q.m_fW);
+    float fSin = NiSin(fAngle);
+    float fCoeff;
+    if (NiAbs(fSin) < ms_fEpsilon)
+    {
+        fCoeff = 1.0f;
+    }
+    else
+    {
+        fCoeff = fAngle / fSin;
+    }
+
+    return NiQuaternion(0.0f, fCoeff * q.m_fX, fCoeff * q.m_fY, fCoeff * q.m_fZ);
+}
+
+NiQuaternion NiQuaternion::Intermediate(const NiQuaternion& q0,
+    const NiQuaternion& q1, const NiQuaternion& q2)
+{
+    NiQuaternion q1inv = UnitInverse(q1);
+    return q1 * Exp(-0.25f * (Log(q1inv * q0) + Log(q1inv * q2)));
+}
 
 NiQuaternion NiQuaternion::Squad(float t, const NiQuaternion& p,
     const NiQuaternion& a, const NiQuaternion& b, const NiQuaternion& q)

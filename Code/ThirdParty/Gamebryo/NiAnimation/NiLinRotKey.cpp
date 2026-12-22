@@ -68,6 +68,8 @@ public:
     NiLinRotKey();
     ~NiLinRotKey();
     static bool Insert(float fTime, NiAnimationKey*& pkKeys, unsigned int& uiNumKeys);
+    static void FillDerivedVals(NiAnimationKey* pkKeys,
+        unsigned int uiNumKeys, unsigned char ucSize);
     static void CubicCoefs(const NiAnimationKey* pkKeys, unsigned int uiNumKeys,
         unsigned int uiIndex, void* pvQuat0, void* pvQuat1,
         void* pvOutQuat0, void* pvInQuat1);
@@ -105,7 +107,7 @@ bool NiLinRotKey::Insert(float fTime, NiAnimationKey*& pkKeys,
         uiNumKeys++;
         delete[] pkLinRotKeys;
         pkKeys = pkNewKeys;
-        NiRotKey::FillDerivedVals(pkKeys, uiNumKeys, sizeof(NiLinRotKey));
+        NiLinRotKey::FillDerivedVals(pkKeys, uiNumKeys, sizeof(NiLinRotKey));
         return true;
     }
     else

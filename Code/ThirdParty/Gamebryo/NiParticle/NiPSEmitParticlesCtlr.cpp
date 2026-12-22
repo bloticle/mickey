@@ -65,6 +65,8 @@ protected:
 
 template <class T>
 class NiTPrimitiveSet : public NiTSet<T, NiTMallocInterface<T> > {
+public:
+    inline ~NiTPrimitiveSet() {}
 };
 
 typedef NiTPrimitiveSet<float> NiFloatSet;
@@ -447,6 +449,7 @@ protected:
 
 class NiPSEmitterCtlr : public NiSingleInterpController {
 public:
+    inline virtual ~NiPSEmitterCtlr() {}
     static const NiRTTI ms_RTTI;
     virtual void Stop();
     virtual void GuaranteeTimeRange(float fStartTime, float fEndTime);
@@ -474,7 +477,7 @@ public:
     virtual void SaveBinary(NiStream& kStream);
 
     NiPSEmitParticlesCtlr();
-    virtual ~NiPSEmitParticlesCtlr() {}
+    virtual ~NiPSEmitParticlesCtlr();
 
     virtual void Stop();
     virtual void GuaranteeTimeRange(float fStartTime, float fEndTime);
@@ -1059,6 +1062,8 @@ NiObject* NiPSEmitParticlesCtlr::CreateObject(const char** ppcArguments, unsigne
         pkObject = NiNew NiPSEmitParticlesCtlr();
     return pkObject;
 }
+
+NiPSEmitParticlesCtlr::~NiPSEmitParticlesCtlr() {}
 
 void NiPSEmitParticlesCtlr::LoadBinary(NiStream& kStream)
 {

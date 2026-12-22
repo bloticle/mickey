@@ -174,6 +174,7 @@ protected:
 class NiRefObject : public NiMemObject {
 public:
     virtual ~NiRefObject();
+    virtual void DeleteThis();
     inline unsigned int GetRefCount() const { return m_uiRefCount; }
     inline void IncRefCount() { NiAtomicIncrement(m_uiRefCount); }
     void DecRefCount();
@@ -190,7 +191,6 @@ public:
     virtual bool RegisterStreamables(NiStream& kStream);
     virtual void SaveBinary(NiStream& kStream);
     virtual bool IsEqual(NiObject* pkObject);
-    virtual void GetViewerStrings(NiViewerStringsArray* pkStrings);
     virtual void ProcessClone(NiCloningProcess& kCloning);
     virtual void PostLinkObject(NiStream& kStream);
     virtual bool StreamCanSkip();
@@ -431,6 +431,11 @@ protected:
     NiFloatInterpController();
     inline ~NiFloatInterpController() {}
     void CopyMembers(NiFloatInterpController* pkDest, NiCloningProcess& kCloning);
+    void LoadBinary(NiStream& kStream);
+    void LinkObject(NiStream& kStream);
+    bool RegisterStreamables(NiStream& kStream);
+    void SaveBinary(NiStream& kStream);
+    virtual bool InterpolatorIsCorrectType(NiInterpolator* pkInterpolator, unsigned short usIndex) const;
     virtual void GetTargetFloatValue(float& fValue) = 0;
 };
 
@@ -448,6 +453,7 @@ public:
         NiTexturingProperty::Map* pkMap = 0,
         TransformMember eMember = TT_TRANSLATE_U);
     virtual ~NiTextureTransformController();
+    virtual const NiRTTI* GetRTTI() const;
     virtual void Update(float fTime);
     virtual bool UpdateValue(float fTime, float fFloat, unsigned short usIndex = 0);
     bool SetMap(NiTexturingProperty::Map* pkMap, NiTexturingProperty* pkTarget = 0);
@@ -477,6 +483,7 @@ protected:
         return true;
     }
     virtual bool InterpTargetIsCorrectType(NiObjectNET* pkTarget) const;
+    virtual bool InterpolatorIsCorrectType(NiInterpolator* pkInterpolator, unsigned short usIndex) const;
     virtual void GetTargetFloatValue(float& fValue);
     void ResetCtlrID();
 

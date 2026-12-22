@@ -9,6 +9,36 @@ Sections:
 Code/Engine/Archive.cpp:
     .text start:0x0025DF74 end:0x0025E284
 
+Code/ThirdParty/Kynapse/Kaim_4171B0.cpp:
+    .text start:0x004171B0 end:0x004172E0
+
+Code/ThirdParty/Kynapse/Kaim_41A858.cpp:
+    .text start:0x0041A858 end:0x0041A85C
+
+Code/ThirdParty/Kynapse/Kaim_41ACC8.cpp:
+    .text start:0x0041ACC8 end:0x0041ACD4
+
+Code/ThirdParty/Kynapse/Kaim_41DF30.cpp:
+    .text start:0x0041DF30 end:0x0041DF3C
+
+Code/ThirdParty/Kynapse/Kaim_41E6CC.cpp:
+    .text start:0x0041E6CC end:0x0041E6D4
+
+Code/ThirdParty/Kynapse/Kaim_41F028.cpp:
+    .text start:0x0041F028 end:0x0041F0C0
+
+Code/ThirdParty/Kynapse/Kaim_41F860.cpp:
+    .text start:0x0041F860 end:0x0041F8A0
+
+Code/ThirdParty/Kynapse/Kaim_41F8A0.cpp:
+    .text start:0x0041F8A0 end:0x0041F904
+
+Code/ThirdParty/Kynapse/Kaim_421EE0.cpp:
+    .text start:0x00421EE0 end:0x00421F00
+
+Code/ThirdParty/Kynapse/Kaim_422004.cpp:
+    .text start:0x00422004 end:0x00422090
+
 Code/Engine/Entities/JPSGeneralEntity.cpp:
     .text start:0x001EE208 end:0x001EFD1C
 

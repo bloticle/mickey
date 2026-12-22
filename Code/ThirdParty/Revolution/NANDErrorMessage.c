@@ -24,10 +24,10 @@ extern BOOL OSDisableInterrupts(void);
 extern BOOL OSRestoreInterrupts(BOOL level);
 extern void OSFatal(GXColor fg, GXColor bg, const char* msg);
 extern u8 SCGetLanguage(void);
-extern s8 SCGetProductArea(void);
-extern void OSReport_or_FontEncoding(BOOL shiftJis);
+extern s8 SCGetProductGameRegion(void);
+extern void OSSetFontEncode(BOOL shiftJis);
 
-static const GXColor sFgColor = { 0xFF, 0xFF, 0xFF, 0xFF };
+static const GXColor sFgColor = { 0xFF, 0xFF, 0xFF, 0x00 };
 extern const char* sFallbackMsgs[7];
 extern const ErrorMsgTable sErrorMsgTable;
 static NANDErrorMsgFunc sErrorMsgFunc;
@@ -57,12 +57,12 @@ static void __nandPrintErrorMessage(s32 code) {
     const char* msg;
 
     if (SCGetLanguage() == 0) {
-        OSReport_or_FontEncoding(1);
+        OSSetFontEncode(1);
     } else {
-        OSReport_or_FontEncoding(0);
+        OSSetFontEncode(0);
     }
 
-    switch (SCGetProductArea()) {
+    switch (SCGetProductGameRegion()) {
     default:
         msgs = search(code, 0);
         break;
@@ -93,7 +93,7 @@ BOOL NANDSetAutoErrorMessaging(BOOL flag) {
     return prev;
 }
 
-void __NANDCallErrorMessageFunc(s32 code) {
+void __NANDPrintErrorMessage(s32 code) {
     if (sErrorMsgFunc != 0) {
         sErrorMsgFunc(code);
     }

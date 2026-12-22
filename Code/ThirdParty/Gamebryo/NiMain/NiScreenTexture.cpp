@@ -36,6 +36,7 @@ public:
 
 class NiObject : public NiRefObject {
 public:
+    virtual ~NiObject();
     virtual void _pad01();
     virtual void _pad02();
     virtual void _pad03();
@@ -87,6 +88,7 @@ public:
         NiColorA m_kColor;
     };
 
+    virtual ~NiScreenTexture();
     virtual bool RegisterStreamables(NiStream& kStream);
     virtual void SaveBinary(NiStream& kStream);
 

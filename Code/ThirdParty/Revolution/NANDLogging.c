@@ -125,7 +125,7 @@ static void asyncRoutine(s32 result, void* ctxt) {
         }
     } else if (s_stage == 3) {
         if (result == 0) {
-            if (ISFS_ReadAsync(s_fd, s_workBuf[1], 256, asyncRoutine, 0) != 0) {
+            if (ISFS_ReadAsync(s_fd, buf + 256, 256, asyncRoutine, 0) != 0) {
                 callbackCaller(FALSE);
             }
         } else {
@@ -141,30 +141,31 @@ static void asyncRoutine(s32 result, void* ctxt) {
         }
     } else if (s_stage == 5) {
         if (result == 0) {
-            int count;
             OSCalendarTime td;
             char title[64];
+            int count;
             int n;
-            s_workBuf[1][255] = '\0';
-            count = atoi(s_workBuf[1]);
-            memset(s_workBuf[2], ' ', 254);
+            char* p = buf + 256;
+            p[255] = '\0';
+            count = atoi(p);
+            memset(buf + 512, ' ', 254);
 
             OSTicksToCalendarTime(OSGetTime(), &td);
             strncpy(title, nandGetHomeDir() + 7, 17);
             title[8] = '-';
             title[17] = '\0';
 
-            n = snprintf(s_workBuf[2], 256, "%d %04d/%02d/%02d %02d:%02d:%02d %s %s",
+            n = snprintf(buf + 512, 256, "%d %04d/%02d/%02d %02d:%02d:%02d %s %s",
                          count % 63 + 1,
                          td.year, td.mon + 1, td.mday, td.hour, td.min, td.sec,
                          title, buf);
             if (n < 256) {
-                s_workBuf[2][n] = ' ';
+                (buf + 512)[n] = ' ';
             }
-            s_workBuf[2][254] = '\r';
-            s_workBuf[2][255] = '\n';
+            (buf + 512)[254] = '\r';
+            (buf + 512)[255] = '\n';
 
-            if (ISFS_WriteAsync(s_fd, s_workBuf[2], 256, asyncRoutine, 0) != 0) {
+            if (ISFS_WriteAsync(s_fd, buf + 512, 256, asyncRoutine, 0) != 0) {
                 callbackCaller(FALSE);
             }
         } else {
@@ -172,15 +173,17 @@ static void asyncRoutine(s32 result, void* ctxt) {
         }
     } else if (s_stage == 6) {
         if (result == 256) {
-            if (ISFS_SeekAsync(s_fd, atoi(s_workBuf[1]) * 256, 0, asyncRoutine, 0) != 0) {
+            int pos = atoi(buf + 256);
+            if (ISFS_SeekAsync(s_fd, pos * 256, 0, asyncRoutine, 0) != 0) {
                 callbackCaller(FALSE);
             }
         } else {
             callbackCaller(FALSE);
         }
     } else if (s_stage == 7) {
-        if (result == atoi(s_workBuf[1]) * 256) {
-            if (ISFS_WriteAsync(s_fd, s_workBuf[2], 256, asyncRoutine, 0) != 0) {
+        int pos = atoi(buf + 256);
+        if (result == pos * 256) {
+            if (ISFS_WriteAsync(s_fd, buf + 512, 256, asyncRoutine, 0) != 0) {
                 callbackCaller(FALSE);
             }
         } else {

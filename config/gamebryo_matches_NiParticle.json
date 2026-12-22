@@ -1,14 +1,14 @@
 {
  "corelib": "NiParticle",
- "compiled_ok": 59,
+ "compiled_ok": 53,
  "total_files": 62,
- "total_funcs_checked": 1690,
- "total_compiled_bytes": 332912,
- "unique_retail_matches": 197,
- "exact_bytes": 70,
- "exact_masked": 127,
- "matched_text_bytes": 19236,
- "gb_region_bytes": 18408,
+ "total_funcs_checked": 1494,
+ "total_compiled_bytes": 293224,
+ "unique_retail_matches": 188,
+ "exact_bytes": 69,
+ "exact_masked": 119,
+ "matched_text_bytes": 18392,
+ "gb_region_bytes": 17564,
  "matches": [
   {
    "file": "NiPSAirFieldAirFrictionCtlr.cpp",
@@ -65,14 +65,6 @@
    "retail_sym": "fn_80403954",
    "size": 128,
    "kind": "exact_masked"
-  },
-  {
-   "file": "NiPSAirFieldAirFrictionCtlr.cpp",
-   "gb_sym": "AddViewerStrings__8NiObjectFP21NiTPrimitiveArray<Pc>",
-   "retail_addr": "0x803E01B0",
-   "retail_sym": "fn_803E01B0",
-   "size": 4,
-   "kind": "exact_bytes"
   },
   {
    "file": "NiPSAirFieldAirFrictionCtlr.cpp",
@@ -267,54 +259,6 @@
    "kind": "exact_masked"
   },
   {
-   "file": "NiPSBoundUpdater.cpp",
-   "gb_sym": "__ct__16NiPSBoundUpdaterFs",
-   "retail_addr": "0x804CC334",
-   "retail_sym": "fn_804CC334",
-   "size": 100,
-   "kind": "exact_masked"
-  },
-  {
-   "file": "NiPSBoundUpdater.cpp",
-   "gb_sym": "__dt__16NiPSBoundUpdaterFv",
-   "retail_addr": "0x804CC398",
-   "retail_sym": "fn_804CC398",
-   "size": 132,
-   "kind": "exact_masked"
-  },
-  {
-   "file": "NiPSBoundUpdater.cpp",
-   "gb_sym": "NiBinaryStreamLoad<s>__FR14NiBinaryStreamPsUi_v",
-   "retail_addr": "0x803C4498",
-   "retail_sym": "fn_803C4498",
-   "size": 84,
-   "kind": "exact_bytes"
-  },
-  {
-   "file": "NiPSBoundUpdater.cpp",
-   "gb_sym": "SaveBinary__16NiPSBoundUpdaterFR8NiStream",
-   "retail_addr": "0x803E6CDC",
-   "retail_sym": "fn_803E6CDC",
-   "size": 68,
-   "kind": "exact_masked"
-  },
-  {
-   "file": "NiPSBoundUpdater.cpp",
-   "gb_sym": "NiBinaryStreamSave<s>__FR14NiBinaryStreamPCsUi_v",
-   "retail_addr": "0x803C457C",
-   "retail_sym": "fn_803C457C",
-   "size": 84,
-   "kind": "exact_bytes"
-  },
-  {
-   "file": "NiPSBoundUpdater.cpp",
-   "gb_sym": "IsEqual__16NiPSBoundUpdaterFP8NiObject",
-   "retail_addr": "0x804CCE14",
-   "retail_sym": "fn_804CCE14",
-   "size": 92,
-   "kind": "exact_masked"
-  },
-  {
    "file": "NiPSBoxEmitter.cpp",
    "gb_sym": "__sinit_\\NiPSBoxEmitter_cpp",
    "retail_addr": "0x803E6D2C",
@@ -344,22 +288,6 @@
    "retail_addr": "0x8041DA34",
    "retail_sym": "fn_8041DA34",
    "size": 92,
-   "kind": "exact_masked"
-  },
-  {
-   "file": "NiPSCollider.cpp",
-   "gb_sym": "CopyMembers__12NiPSColliderFP12NiPSColliderR16NiCloningProcess",
-   "retail_addr": "0x804CD6A4",
-   "retail_sym": "fn_804CD6A4",
-   "size": 72,
-   "kind": "exact_masked"
-  },
-  {
-   "file": "NiPSCollider.cpp",
-   "gb_sym": "SaveColliderData__12NiPSColliderFR8NiStream",
-   "retail_addr": "0x804CD86C",
-   "retail_sym": "fn_804CD86C",
-   "size": 124,
    "kind": "exact_masked"
   },
   {
@@ -580,6 +508,14 @@
   },
   {
    "file": "NiPSEmitParticlesCtlr.cpp",
+   "gb_sym": "SynchronizePoseInterpolator__21NiPSEmitParticlesCtlrFP14NiInterpolatorUs",
+   "retail_addr": "0x803E01B0",
+   "retail_sym": "fn_803E01B0",
+   "size": 4,
+   "kind": "exact_bytes"
+  },
+  {
+   "file": "NiPSEmitParticlesCtlr.cpp",
    "gb_sym": "CreateBlendInterpolator__21NiPSEmitParticlesCtlrCFUsbfUc",
    "retail_addr": "0x804D2EFC",
    "retail_sym": "fn_804D2EFC",
@@ -635,14 +571,6 @@
    "kind": "exact_masked"
   },
   {
-   "file": "NiPSEmitter.cpp",
-   "gb_sym": "RegisterStreamables__11NiPSEmitterFR8NiStream",
-   "retail_addr": "0x803E6C78",
-   "retail_sym": "fn_803E6C78",
-   "size": 100,
-   "kind": "exact_masked"
-  },
-  {
    "file": "NiPSEmitterCtlr.cpp",
    "gb_sym": "__ct__15NiPSEmitterCtlrFv",
    "retail_addr": "0x804D457C",
@@ -684,10 +612,26 @@
   },
   {
    "file": "NiPSEmitterCtlr.cpp",
+   "gb_sym": "LoadBinary__15NiPSEmitterCtlrFR8NiStream",
+   "retail_addr": "0x803E6CDC",
+   "retail_sym": "fn_803E6CDC",
+   "size": 68,
+   "kind": "exact_masked"
+  },
+  {
+   "file": "NiPSEmitterCtlr.cpp",
    "gb_sym": "PostLinkObject__15NiPSEmitterCtlrFR8NiStream",
    "retail_addr": "0x804D4864",
    "retail_sym": "fn_804D4864",
    "size": 68,
+   "kind": "exact_masked"
+  },
+  {
+   "file": "NiPSEmitterCtlr.cpp",
+   "gb_sym": "RegisterStreamables__15NiPSEmitterCtlrFR8NiStream",
+   "retail_addr": "0x803E6C78",
+   "retail_sym": "fn_803E6C78",
+   "size": 100,
    "kind": "exact_masked"
   },
   {
@@ -773,8 +717,8 @@
   {
    "file": "NiPSEmitterFloatCtlr.cpp",
    "gb_sym": "InterpolatorIsCorrectType__20NiPSEmitterFloatCtlrCFP14NiInterpolatorUs",
-   "retail_addr": "0x803EC240",
-   "retail_sym": "fn_803EC240",
+   "retail_addr": "0x803CF2F0",
+   "retail_sym": "fn_803CF2F0",
    "size": 20,
    "kind": "exact_bytes"
   },
@@ -987,30 +931,6 @@
    "kind": "exact_bytes"
   },
   {
-   "file": "NiPSForce.cpp",
-   "gb_sym": "__ct__9NiPSForceFv",
-   "retail_addr": "0x804D9158",
-   "retail_sym": "fn_804D9158",
-   "size": 88,
-   "kind": "exact_masked"
-  },
-  {
-   "file": "NiPSForce.cpp",
-   "gb_sym": "LoadBinary__9NiPSForceFR8NiStream",
-   "retail_addr": "0x804D9224",
-   "retail_sym": "fn_804D9224",
-   "size": 112,
-   "kind": "exact_masked"
-  },
-  {
-   "file": "NiPSForce.cpp",
-   "gb_sym": "SaveBinary__9NiPSForceFR8NiStream",
-   "retail_addr": "0x804D9304",
-   "retail_sym": "fn_804D9304",
-   "size": 100,
-   "kind": "exact_masked"
-  },
-  {
    "file": "NiPSForceActiveCtlr.cpp",
    "gb_sym": "__sinit_\\NiPSForceActiveCtlr_cpp",
    "retail_addr": "0x803EA154",
@@ -1077,8 +997,8 @@
   {
    "file": "NiPSForceBoolCtlr.cpp",
    "gb_sym": "InterpolatorIsCorrectType__17NiPSForceBoolCtlrCFP14NiInterpolatorUs",
-   "retail_addr": "0x803CF2F0",
-   "retail_sym": "fn_803CF2F0",
+   "retail_addr": "0x803E9FB8",
+   "retail_sym": "fn_803E9FB8",
    "size": 20,
    "kind": "exact_bytes"
   },
@@ -1515,11 +1435,19 @@
    "kind": "exact_bytes"
   },
   {
-   "file": "NiPSSimulatorStep.cpp",
-   "gb_sym": "Detach__17NiPSSimulatorStepFP18NiPSParticleSystem",
-   "retail_addr": "0x804F0580",
-   "retail_sym": "fn_804F0580",
-   "size": 24,
+   "file": "NiPSSimulatorGeneralStep.cpp",
+   "gb_sym": "NiBinaryStreamLoad<Us>__FR14NiBinaryStreamPUsUi_v",
+   "retail_addr": "0x803C4498",
+   "retail_sym": "fn_803C4498",
+   "size": 84,
+   "kind": "exact_bytes"
+  },
+  {
+   "file": "NiPSSimulatorGeneralStep.cpp",
+   "gb_sym": "NiBinaryStreamSave<Us>__FR14NiBinaryStreamPCUsUi_v",
+   "retail_addr": "0x803C457C",
+   "retail_sym": "fn_803C457C",
+   "size": 84,
    "kind": "exact_bytes"
   },
   {

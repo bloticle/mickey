@@ -59,6 +59,7 @@ public:
 class NiRefObject : public NiMemObject {
 public:
     virtual ~NiRefObject();
+    virtual void DeleteThis();
     unsigned int m_uiRefCount;
     inline void IncRefCount() { NiAtomicIncrement(m_uiRefCount); }
     inline unsigned int GetRefCount() const { return m_uiRefCount; }
@@ -70,23 +71,25 @@ class NiObject : public NiRefObject {
 public:
     virtual const void* GetRTTI() const;
     virtual void _pad01();
-    virtual void _pad02();
-    virtual void _pad03();
-    virtual void _pad04();
-    virtual void _pad05();
+    virtual void LoadBinary(NiStream& kStream);
+    virtual void LinkObject(NiStream& kStream);
+    virtual bool RegisterStreamables(NiStream& kStream);
+    virtual void SaveBinary(NiStream& kStream);
     virtual void _pad06();
     virtual void _pad07();
     virtual void _pad08();
     virtual void _pad09();
     virtual void _pad10();
-    virtual void _pad11();
-    virtual void _pad12();
+    virtual unsigned int GetBlockAllocationSize() const;
     virtual NiObjectGroup* GetGroup() const;
     virtual void _pad16();
-    void LoadBinary(NiStream& kStream);
-    void LinkObject(NiStream& kStream);
-    bool RegisterStreamables(NiStream& kStream);
-    void SaveBinary(NiStream& kStream);
+    virtual void _pad17();
+    virtual void _pad18();
+    virtual void _pad19();
+    virtual void GetTriangleIndices(unsigned short i, unsigned short& i0,
+        unsigned short& i1, unsigned short& i2) const;
+    virtual void _pad20();
+    virtual void _pad21();
 };
 
 class NiGeometryData : public NiObject {
@@ -119,6 +122,11 @@ class NiTriStripsData : public NiTriBasedGeomData {
 public:
     NiTriStripsData();
     virtual ~NiTriStripsData();
+    virtual const void* GetRTTI() const;
+    virtual NiObjectGroup* GetGroup() const;
+    virtual void _pad17();
+    virtual void _pad18();
+    virtual void _pad19();
     virtual void GetTriangleIndices(unsigned short i, unsigned short& i0,
         unsigned short& i1, unsigned short& i2) const;
     inline void GetTriangleIndices_Inline(unsigned short i, unsigned short& i0,

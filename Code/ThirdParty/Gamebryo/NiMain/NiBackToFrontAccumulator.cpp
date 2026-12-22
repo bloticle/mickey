@@ -21,26 +21,30 @@ public:
 class NiRefObject : public NiMemObject {
 public:
     virtual ~NiRefObject();
+    virtual void DeleteThis();
     unsigned int m_uiRefCount;
 };
+
+class NiObjectGroup;
+class NiStream;
 
 class NiObject : public NiRefObject {
 public:
     virtual ~NiObject();
     virtual const void* GetRTTI() const;
-    virtual void _pad01();
-    virtual void _pad02();
-    virtual void _pad03();
-    virtual void _pad04();
-    virtual void _pad05();
+    virtual void* CreateClone();
+    virtual void LoadBinary(NiStream& kStream);
+    virtual void LinkObject(NiStream& kStream);
+    virtual bool RegisterStreamables(NiStream& kStream);
+    virtual void SaveBinary(NiStream& kStream);
     virtual void _pad06();
     virtual void _pad07();
     virtual void _pad08();
     virtual void _pad09();
     virtual void _pad10();
-    virtual void _pad11();
-    virtual void _pad12();
-    virtual void _pad13();
+    virtual unsigned int GetBlockAllocationSize() const;
+    virtual NiObjectGroup* GetGroup() const;
+    virtual void SetGroup(NiObjectGroup* pkGroup);
 };
 
 class NiPoint3 : public NiMemObject {
@@ -85,7 +89,6 @@ public:
     virtual void _pad29();
     virtual void _pad30();
     virtual void _pad31();
-    virtual void _pad32();
     virtual void RenderImmediate(NiRenderer* pkRenderer);
 };
 
@@ -174,8 +177,8 @@ public:
         m_pkTail = pkNode;
         m_uiCount++;
     }
-    virtual NiTListItem<T>* NewItem() = 0;
-    virtual void DeleteItem(NiTListItem<T>* pkItem) = 0;
+    virtual NiTListItem<T>* NewItem();
+    virtual void DeleteItem(NiTListItem<T>* pkItem);
 
     NiTListItem<T>* m_pkHead;
     NiTListItem<T>* m_pkTail;
@@ -224,24 +227,37 @@ public:
     virtual void DeleteItem(NiTListItem<T>* pkItem);
 };
 
+extern "C" void NiTPointerList_DeleteItem(void* pkThis, void* pkItem);
+
+template <class T>
+void NiTPointerList<T>::DeleteItem(NiTListItem<T>* pkItem)
+{
+    NiTPointerList_DeleteItem(this, pkItem);
+}
+
 class NiAccumulator : public NiObject {
 public:
     NiAccumulator();
     virtual ~NiAccumulator() {}
     const NiCamera* m_pkCamera;
-    virtual void _padA1();
-    virtual void _padA2();
-    virtual void _padA3();
-    virtual void RegisterObjectArray(NiVisibleArray& kArray);
+    virtual void StartAccumulating();
     virtual void FinishAccumulating();
+    virtual void RegisterObjectArray(NiVisibleArray& kArray);
+    virtual bool CheckWithinFrustum();
 };
 
 class NiBackToFrontAccumulator : public NiAccumulator {
 public:
     NiBackToFrontAccumulator();
     virtual ~NiBackToFrontAccumulator();
-    virtual void RegisterObjectArray(NiVisibleArray& kArray);
+    virtual const void* GetRTTI() const;
+    virtual void* CreateClone();
+    virtual void LoadBinary(NiStream& kStream);
+    virtual void LinkObject(NiStream& kStream);
+    virtual bool RegisterStreamables(NiStream& kStream);
+    virtual void SaveBinary(NiStream& kStream);
     virtual void FinishAccumulating();
+    virtual void RegisterObjectArray(NiVisibleArray& kArray);
 
 protected:
     virtual void Sort();
@@ -272,6 +288,8 @@ NiBackToFrontAccumulator::~NiBackToFrontAccumulator()
     while (m_kItems.GetSize())
         m_kItems.RemoveHead();
 }
+
+template void NiTPointerList<NiRenderObject*>::DeleteItem(NiTListItem<NiRenderObject*>*);
 
 void NiBackToFrontAccumulator::RegisterObjectArray(NiVisibleArray& kArray)
 {

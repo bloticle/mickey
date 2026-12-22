@@ -1,5 +1,15 @@
 extern "C" {
 typedef unsigned int size_t;
+int OSDisableInterrupts();
+int OSRestoreInterrupts(int level);
+}
+
+inline unsigned int NiAtomicIncrement(unsigned int& uiValue)
+{
+    bool bEnabled = OSDisableInterrupts() != 0;
+    unsigned int uiRet = ++uiValue;
+    OSRestoreInterrupts(bEnabled);
+    return uiRet;
 }
 
 class NiBinaryStream
@@ -82,8 +92,10 @@ public:
 };
 
 void NiStreamLoadBinary(NiStream& kStream, unsigned int& uiValue);
+void NiStreamLoadBinary(NiStream& kStream, unsigned short& usValue);
 void NiStreamLoadBinary(NiStream& kStream, unsigned char& ucValue);
 void NiStreamSaveBinary(NiStream& kStream, const unsigned int& uiValue);
+void NiStreamSaveBinary(NiStream& kStream, const unsigned short& usValue);
 void NiStreamSaveBinary(NiStream& kStream, const unsigned char& ucValue);
 
 template <class T>
@@ -132,7 +144,9 @@ void NiFree(void* pvMem);
 class NiMemObject
 {
 public:
-    static void* operator new(unsigned long stSize);
+    static inline void* operator new(unsigned long, void* pvMem) { return pvMem; }
+    static void* operator new(unsigned long stSize, const NiMemHint& kHint);
+    static void* operator new[](unsigned long stSize, const NiMemHint& kHint);
     static void operator delete(void* pvMem, unsigned long stElementSize);
     static void operator delete[](void* pvMem, unsigned long stElementSize);
 };
@@ -141,6 +155,10 @@ template <class T>
 class NiTMallocInterface
 {
 public:
+    inline static T* Allocate(unsigned int uiNumElements)
+    {
+        return (T*)NiMalloc(uiNumElements * sizeof(T));
+    }
     inline static void Deallocate(T* pArray) { NiFree(pArray); }
 };
 
@@ -148,9 +166,62 @@ template <class T, class TAlloc>
 class NiTArray : public NiMemObject
 {
 public:
+    inline NiTArray(unsigned int uiMaxSize = 0, unsigned int uiGrowBy = 1)
+    {
+        m_pBase = 0;
+        m_usMaxSize = 0;
+        m_usSize = 0;
+        m_usESize = 0;
+        m_usGrowBy = (unsigned short)(uiGrowBy & 0xFFFF);
+        SetSize(uiMaxSize);
+    }
     virtual ~NiTArray() { TAlloc::Deallocate(m_pBase); }
     inline unsigned int GetSize() const { return m_usSize; }
     inline T& GetAt(unsigned int uiIndex) { return m_pBase[uiIndex]; }
+    void RemoveAll();
+    inline void SetSize(unsigned int uiMaxSize)
+    {
+        unsigned short usNewMaxSize = (unsigned short)(uiMaxSize & 0xFFFF);
+        if (usNewMaxSize == m_usMaxSize)
+        {
+            return;
+        }
+
+        unsigned short i;
+        if (usNewMaxSize < m_usSize)
+        {
+            for (i = usNewMaxSize; i < m_usSize; i++)
+            {
+                if (m_pBase[i] != T(0))
+                {
+                    m_pBase[i] = T(0);
+                    m_usESize--;
+                }
+            }
+            m_usSize = usNewMaxSize;
+        }
+
+        T* pSaveBase = m_pBase;
+        m_usMaxSize = usNewMaxSize;
+        if (usNewMaxSize > 0)
+        {
+            m_pBase = TAlloc::Allocate(m_usMaxSize);
+            for (i = 0; i < m_usSize; i++)
+            {
+                m_pBase[i] = pSaveBase[i];
+            }
+            for (i = m_usSize; i < m_usMaxSize; i++)
+            {
+                m_pBase[i] = T(0);
+            }
+        }
+        else
+        {
+            m_pBase = 0;
+        }
+
+        TAlloc::Deallocate(pSaveBase);
+    }
     inline void SetAt(unsigned int uiIndex, const T& element)
     {
         unsigned short usIndex = (unsigned short)(uiIndex & 0xFFFF);
@@ -190,24 +261,60 @@ protected:
     unsigned short m_usGrowBy;
 };
 
+template <class T, class TAlloc>
+void NiTArray<T, TAlloc>::RemoveAll()
+{
+    for (unsigned short i = 0; i < m_usSize; i++)
+    {
+        m_pBase[i] = T(0);
+    }
+    m_usSize = 0;
+    m_usESize = 0;
+}
+
 template <class T>
 class NiTPrimitiveArray : public NiTArray<T, NiTMallocInterface<T> >
 {
 public:
     NiTPrimitiveArray(unsigned int uiMaxSize = 0, unsigned int uiGrowBy = 1);
+    virtual ~NiTPrimitiveArray() {}
 };
+
+template <class T>
+NiTPrimitiveArray<T>::NiTPrimitiveArray(unsigned int uiMaxSize, unsigned int uiGrowBy)
+    : NiTArray<T, NiTMallocInterface<T> >(uiMaxSize, uiGrowBy)
+{
+}
 
 class NiRefObject : public NiMemObject
 {
 public:
     virtual ~NiRefObject();
+    virtual void DeleteThis();
     unsigned int m_uiRefCount;
+    inline void IncRefCount() { NiAtomicIncrement(m_uiRefCount); }
+    inline unsigned int GetRefCount() const { return m_uiRefCount; }
 };
 
 class NiObject : public NiRefObject
 {
 public:
+    NiObject();
     virtual ~NiObject();
+    virtual const void* GetRTTI() const;
+    virtual void* _pad01();
+    virtual void LoadBinary(NiStream& kStream);
+    virtual void LinkObject(NiStream& kStream);
+    virtual bool RegisterStreamables(NiStream& kStream);
+    virtual void SaveBinary(NiStream& kStream);
+    virtual bool IsEqual(NiObject* pkObject);
+    virtual void ProcessClone();
+    virtual void PostLinkObject(NiStream& kStream);
+    virtual bool StreamCanSkip();
+    virtual const void* GetStreamableRTTI() const;
+    virtual unsigned int GetBlockAllocationSize() const;
+    virtual void* GetGroup() const;
+    virtual void SetGroup(void* pkGroup);
 };
 
 class NiGeometryData
@@ -266,7 +373,11 @@ public:
         AGD_NITYPE_CUSTOM
     };
 
+    NiAdditionalGeometryData();
     virtual ~NiAdditionalGeometryData();
+
+    static NiObject* CreateObject(const char** pcArguments = 0,
+        unsigned int uiArgCount = 0);
 
     bool RemoveDataBlock(unsigned int uiIndex,
         bool bRemoveAssociatedStreams = true);
@@ -279,6 +390,11 @@ public:
     bool GetConsistency(unsigned int uiStreamIndex,
         NiGeometryData::Consistency& eConsistency) const;
     bool GetKeep(unsigned int uiStreamIndex, bool& bKeep) const;
+    virtual const void* GetRTTI() const;
+    virtual void LoadBinary(NiStream& kStream);
+    virtual void LinkObject(NiStream& kStream);
+    virtual bool RegisterStreamables(NiStream& kStream);
+    virtual void SaveBinary(NiStream& kStream);
 
 protected:
     class NiAGDDataStream : public NiMemObject
@@ -358,6 +474,7 @@ protected:
     class NiAGDDataBlock : public NiMemObject
     {
     public:
+        NiAGDDataBlock() : m_uiDataBlockSize(0), m_pucDataBlock(0) {}
         unsigned int m_uiDataBlockSize;
         unsigned char* m_pucDataBlock;
 
@@ -732,4 +849,116 @@ bool NiAdditionalGeometryData::GetKeep(unsigned int uiStreamIndex,
     NiAGDDataStream* pkDataStream = &m_pkDataStreamEntries[uiStreamIndex];
     bKeep = pkDataStream->GetKeep();
     return true;
+}
+
+inline NiAdditionalGeometryData::NiAdditionalGeometryData()
+    : m_aDataBlocks(0, 1)
+{
+    m_uiRevID = 0;
+    m_uiDataStreamCount = 0;
+    m_pkDataStreamEntries = 0;
+    m_usVertexCount = 0;
+    m_aDataBlocks.RemoveAll();
+}
+
+NiObject* NiAdditionalGeometryData::CreateObject(const char** pcArguments,
+    unsigned int uiArgCount)
+{
+    NiAdditionalGeometryData* pkData = 0;
+
+    if (uiArgCount == 2 && pcArguments != 0 && *(const int*)pcArguments[0] == -1)
+    {
+        pkData = (NiAdditionalGeometryData*)pcArguments[1];
+        unsigned int uiRefCount = pkData->GetRefCount();
+        pkData->~NiAdditionalGeometryData();
+        new (pkData) NiAdditionalGeometryData();
+        for (unsigned int i = 0; i < uiRefCount; i++)
+        {
+            pkData->IncRefCount();
+        }
+    }
+
+    if (pkData == 0)
+    {
+        pkData = new (NiMemHint(0)) NiAdditionalGeometryData();
+    }
+
+    return pkData;
+}
+
+template void NiTArray<NiAdditionalGeometryData::NiAGDDataBlock*, NiTMallocInterface<NiAdditionalGeometryData::NiAGDDataBlock*> >::RemoveAll();
+template NiTPrimitiveArray<NiAdditionalGeometryData::NiAGDDataBlock*>::NiTPrimitiveArray(unsigned int, unsigned int);
+
+void NiAdditionalGeometryData::LoadBinary(NiStream& kStream)
+{
+    NiObject::LoadBinary(kStream);
+
+    NiStreamLoadBinary(kStream, m_usVertexCount);
+
+    NiStreamLoadBinary(kStream, m_uiDataStreamCount);
+    if (m_uiDataStreamCount > 0)
+    {
+        m_pkDataStreamEntries = new (NiMemHint(0)) NiAGDDataStream[m_uiDataStreamCount];
+        for (unsigned int ui = 0; ui < m_uiDataStreamCount; ui++)
+        {
+            m_pkDataStreamEntries[ui].LoadBinary(kStream);
+        }
+    }
+
+    unsigned int uiNumBlocks = 0;
+    NiStreamLoadBinary(kStream, uiNumBlocks);
+    m_aDataBlocks.SetSize(uiNumBlocks);
+    for (unsigned int ui = 0; ui < uiNumBlocks; ui++)
+    {
+        unsigned char ucExists;
+        NiStreamLoadBinary(kStream, ucExists);
+        if (ucExists)
+        {
+            NiAGDDataBlock* pkBlock = new (NiMemHint(0)) NiAGDDataBlock();
+            pkBlock->LoadBinary(kStream, ui, m_pkDataStreamEntries,
+                m_uiDataStreamCount, m_usVertexCount);
+            m_aDataBlocks.SetAt(ui, pkBlock);
+        }
+        else
+        {
+            m_aDataBlocks.SetAt(ui, 0);
+        }
+    }
+}
+
+void NiAdditionalGeometryData::LinkObject(NiStream& kStream)
+{
+    NiObject::LinkObject(kStream);
+}
+
+bool NiAdditionalGeometryData::RegisterStreamables(NiStream& kStream)
+{
+    return NiObject::RegisterStreamables(kStream);
+}
+
+void NiAdditionalGeometryData::SaveBinary(NiStream& kStream)
+{
+    NiObject::SaveBinary(kStream);
+
+    NiStreamSaveBinary(kStream, m_usVertexCount);
+
+    NiStreamSaveBinary(kStream, m_uiDataStreamCount);
+    for (unsigned int ui = 0; ui < m_uiDataStreamCount; ui++)
+    {
+        m_pkDataStreamEntries[ui].SaveBinary(kStream);
+    }
+
+    unsigned int uiNumBlocks = m_aDataBlocks.GetSize();
+    NiStreamSaveBinary(kStream, uiNumBlocks);
+    for (unsigned int ui = 0; ui < m_aDataBlocks.GetSize(); ui++)
+    {
+        NiAGDDataBlock* pkBlock = m_aDataBlocks.GetAt(ui);
+        unsigned char ucExists = pkBlock != 0;
+        NiStreamSaveBinary(kStream, ucExists);
+        if (ucExists)
+        {
+            pkBlock->SaveBinary(kStream, ui, m_pkDataStreamEntries,
+                m_uiDataStreamCount, m_usVertexCount);
+        }
+    }
 }

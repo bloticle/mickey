@@ -2,14 +2,14 @@
 
 Counts cover linked source ranges in the mixed build. Eight bytes of DOL zero-initialized arena state are excluded from file totals. The REL exception index remains unrecovered. Offsets and addresses are hexadecimal. BSS occupies no file bytes.
 
-**1,608,368 of 14,124,120 file bytes** are attributed to linked source (11.3874%). Both binaries still depend on retail objects.
+**1,736,088 of 14,124,120 file bytes** are attributed to linked source (12.2917%). Both binaries still depend on retail objects.
 
 | Target | Recovered | Remaining |
 |---|---:|---:|
-| sys/main.dol | 124,036 | 7,194,460 |
-| files/MickeyF213923.213924.rel | 1,484,332 | 5,321,292 |
+| sys/main.dol | 250,928 | 7,067,568 |
+| files/MickeyF213923.213924.rel | 1,485,160 | 5,320,464 |
 
-Named source files account for 848,336 REL code bytes. Another 290,384 bytes come from shared implementations whose class identities are unresolved.
+Named source files account for 849,164 REL code bytes. Another 290,384 bytes come from shared implementations whose class identities are unresolved.
 
 ## Unidentified REL classes
 
@@ -141,17 +141,27 @@ Named source files account for 848,336 REL code bytes. Another 290,384 bytes com
 | [lmem.cpp](Code/Engine/Scripting/Lua/lmem.cpp) | 364 |
 | [DamageReaction.cpp](Code/Game/AI/DamageReaction.cpp) | 328 |
 | [lobject.cpp](Code/Engine/Scripting/Lua/lobject.cpp) | 308 |
+| [Kaim_4171B0.cpp](Code/ThirdParty/Kynapse/Kaim_4171B0.cpp) | 304 |
 | [EntityLookup.cpp](Code/Engine/Entities/EntityLookup.cpp) | 292 |
 | [lobject_str2d.c](Code/Engine/Scripting/Lua/lobject_str2d.c) | 276 |
 | [ProjectileEvent.cpp](Code/Engine/Components/ProjectileEvent.cpp) | 272 |
 | [ltm.cpp](Code/Engine/Scripting/Lua/ltm.cpp) | 208 |
 | [ComponentLookup.cpp](Code/Engine/Components/ComponentLookup.cpp) | 180 |
+| [Kaim_41F028.cpp](Code/ThirdParty/Kynapse/Kaim_41F028.cpp) | 152 |
 | [lobject_part1.c](Code/Engine/Scripting/Lua/lobject_part1.c) | 144 |
+| [Kaim_422004.cpp](Code/ThirdParty/Kynapse/Kaim_422004.cpp) | 140 |
 | [PropertyDescriptor.cpp](Code/Engine/Components/PropertyDescriptor.cpp) | 132 |
 | [Brain.cpp](Code/Game/AI/Brain.cpp) | 124 |
 | [linit.c](Code/Engine/Scripting/Lua/linit.c) | 124 |
+| [Kaim_41F8A0.cpp](Code/ThirdParty/Kynapse/Kaim_41F8A0.cpp) | 100 |
 | [CameraOverrideComponent.cpp](Code/Engine/Components/CameraOverrideComponent.cpp) | 72 |
+| [Kaim_41F860.cpp](Code/ThirdParty/Kynapse/Kaim_41F860.cpp) | 64 |
 | [JPSLightComponent.cpp](Code/Engine/Components/JPSLightComponent.cpp) | 32 |
+| [Kaim_421EE0.cpp](Code/ThirdParty/Kynapse/Kaim_421EE0.cpp) | 32 |
+| [Kaim_41ACC8.cpp](Code/ThirdParty/Kynapse/Kaim_41ACC8.cpp) | 12 |
+| [Kaim_41DF30.cpp](Code/ThirdParty/Kynapse/Kaim_41DF30.cpp) | 12 |
+| [Kaim_41E6CC.cpp](Code/ThirdParty/Kynapse/Kaim_41E6CC.cpp) | 8 |
+| [Kaim_41A858.cpp](Code/ThirdParty/Kynapse/Kaim_41A858.cpp) | 4 |
 
 ## Named REL read-only data
 
@@ -205,7 +215,7 @@ Named source files account for 848,336 REL code bytes. Another 290,384 bytes com
 | Region | File offset | Address | Bytes | Recovered |
 |---|---:|---:|---:|---:|
 | header + table | 00000000 |  | 324 | 0 |
-| section 1 (code) | 00000144 |  | 4899484 | 1140180 |
+| section 1 (code) | 00000144 |  | 4899484 | 1141008 |
 | section 2 | 004AC3E0 |  | 170712 | 153752 |
 | section 3 | 004D5EB8 |  | 276 | 4 |
 | section 4 | 004D5FCC |  | 12 | 8 |
@@ -220,7 +230,7 @@ Named source files account for 848,336 REL code bytes. Another 290,384 bytes com
 |---|---:|---:|---:|---:|
 | header | 00000000 |  | 256 | 0 |
 | slot 0 | 00000100 | 80004000 | 10048 | 228 |
-| slot 1 | 00002840 | 80006AE0 | 6568640 | 123440 |
+| slot 1 | 00002840 | 80006AE0 | 6568640 | 250332 |
 | slot 7 | 00646300 | 80006740 | 384 | 0 |
 | slot 8 | 00646480 | 800068C0 | 544 | 0 |
 | slot 9 | 006466A0 | 8064A5A0 | 3424 | 4 |
