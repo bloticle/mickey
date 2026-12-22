@@ -59,6 +59,14 @@ compile emits 21 functions matching 2,520 retail bytes. Eight functions match
 metadata accessors. The 608-byte `InitChannelScratchPadData` at `80404FCC` and
 232-byte `GetTotalPathLength` at `80404D48` match with relocation fields masked.
 
+`NiTransformEvaluator.cpp` evaluates translation, rotation, and scale channels
+for scene transforms, with support for key reduction and per-channel scratch
+data. Its focused compile matches 16 retail methods totaling 2,892 bytes, with
+748 exact bytes. `InitChannelScratchPadData` is a 956-byte relocation-masked
+match at `80422C5C`, `GetActiveTimeRange` is 480 bytes at `80423018`, and
+`GetChannelScratchPadInfo` is an exact 260-byte match at `80422B58`. The six
+key-channel metadata accessors also match exactly.
+
 `NiControllerSequence.cpp` restores the sequence state machine, sequence-time
 scaling, text-key scheduling, morph-key correspondence, and blend/morph start
 paths. A focused Gamebryo compile emits 28 methods. Nine methods match 2,616
