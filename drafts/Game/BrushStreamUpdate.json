@@ -1,0 +1,39 @@
+{
+  "BrushStreamUpdate": {
+    "start": "0x000A8990",
+    "end": "0x000A8D84",
+    "bindings": {
+      "constants": "lbl_1_rodata_0",
+      "streamHandleManager": "lbl_1_bss_1CFC8",
+      "UpdateStreamState": "fn_1_306758",
+      "ResolveStreamHandle": "fn_1_296720",
+      "RetainName": "fn_1_1A9024",
+      "ReleaseName": "fn_1_1A90FC",
+      "Intern": "fn_1_1B448C",
+      "LookupPart": "fn_1_296720",
+      "AsBrushPart": "fn_1_A897C",
+      "LookupNamedEntity": "fn_1_A897C",
+      "AssignHandle": "fn_1_A897C",
+      "AsStreamProperty": "fn_1_A897C",
+      "SetStreamProperty": "fn_1_A897C",
+      "AdjustTarget": "fn_1_A83A8",
+      "GetOrigin": "fn_1_A8188",
+      "SetPosition": "fn_1_296720",
+      "Length": "fn_1_2D6250",
+      "Scale": "fn_1_2D6270",
+      "SetDirection": "fn_1_296720",
+      "Brush_GetBrushStreamIndex": "Brush_GetBrushStreamIndex",
+      "Brush_ResolveStream": "Brush_ResolveStream",
+      "SetActive": "fn_1_36A440",
+      "CastToProjectileStream": "fn_1_296720",
+      "ResetStream": "fn_1_369258",
+      "CheckMeter": "fn_1_296720",
+      "SpawnProjectile": "fn_1_AA030",
+      "$engine": ""
+    },
+    "flags": [
+      "-fp_contract",
+      "on"
+    ]
+  }
+}

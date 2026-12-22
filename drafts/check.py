@@ -1,7 +1,11 @@
 from pathlib import Path
 import json, sys, struct
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+import rebuild
 from rebuild import compile_unit
+# Draft checks are standalone object builds.  The linker batches jobs by
+# default, so disable that queue here or an isolated check has no output file.
+rebuild._compile_jobs = None
 from check_rel import section
 from tools.gameplay_bindings import script_arguments
 from tools.rel_diff import compare

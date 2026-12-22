@@ -222,6 +222,14 @@ def module(split):
             if key in owners:
                 source=owners[key]
                 aliases+=['-DRANGE_'+key,'-i',str(Path(source).parent)]
+            if key=='WeaponChargeTarget':
+                aliases+=['-sdata','0','-sdata2','0','-opt','noprop',
+                          '-DCanChargeTarget=fn_1_3DAB6C',
+                          '-DGetType=fn_1_3DA368','-DGetNode=fn_1_54988',
+                          '-DGetTarget=fn_1_3536E4','-DGetChargeDestination=fn_1_3DAC98',
+                          '-DAdjustDestination=fn_1_18B220','-DGetPosition=fn_1_18A2FC',
+                          '-DCanReach=fn_1_18C1EC','-DchargeTolerance=lbl_1_rodata_24954',
+                          '-Dworld=lbl_1_bss_111C0','-DMakeHandle=fn_1_12397C']
             if key in ('EntityTransform','EntityRotation','MovementLookup'):
                 aliases+=['-inline','on']
             if source.endswith('/PropertyAccess.cpp') or source.endswith('/lauxlib.cpp') or source.endswith('/lbaselib.cpp') or source.endswith('/lmem.cpp') or source.endswith('/ltablib.cpp') or source.endswith('/ldblib.cpp') or source.endswith('/lstring.cpp') or source.endswith('/lstrlib.cpp') or source.endswith('/lstate.cpp') or source.endswith('/ltable.cpp') or source.endswith('/ldebug.cpp') or source.endswith('/ldo.cpp') or source.endswith('/lvm.cpp') or source.endswith('/lobject.cpp') or source.endswith('/lgc.cpp') or source.endswith('/ltm.cpp') or source.endswith('/lfunc.cpp') or source.endswith('/lgc_rest.cpp') or source.endswith('/lstr_pat.cpp') or source.endswith('/lundump.cpp') or source.endswith('/loadlib.c') or source.endswith('/ldebug_rest.cpp') or source.endswith('/liolib.cpp') or key in ('ShooterPrepare','DisableEntity','CullHierarchy','DescriptorNames','Scripts_AnimEvent_Type','TestListener','PlayerAbilityLookup','PlayerEnableGroups','PropertyValue','PropertyReferences','PropertyInfo','PropertyCounts','ApplyDefaults'):

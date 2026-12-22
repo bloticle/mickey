@@ -697,6 +697,8 @@ extern "C" void Brush_GetBrushOriginPos(Brush* brush,Vector4* out) {
 
 // Unmatched. Excluded from retail builds and progress totals.
 // SEME4Q module 1 .text 0xA8990..0xA8D84. Draft, not yet byte-matched.
+// This routine resolves the selected stream, aligns it to the brush aim,
+// handles paint/thinner transitions, then advances the firing and meter state.
 typedef __vec2x32float__ Pair;
 struct Vector4 {
     union { struct { Pair xy, zw; }; struct { float x, y, z, w; }; };
@@ -741,7 +743,7 @@ struct Brush {
     virtual void unknown70();
     virtual float getRate(void*, unsigned, int);
     char pad04[0x10];
-    unsigned selector;
+    unsigned selector; // zero selects PaintStream, nonzero selects ThinnerStream
     char pad18[0x2c];
     char budget[0x40];
     Pose* pose;
@@ -755,15 +757,15 @@ struct Brush {
     char padE8[0x2c];
     char streamState[0xc];
     float multiplier;
-    Handle streams[2];
-    int countdown;
-    int lastIndex;
+    Handle streams[2]; // cached handles indexed by paint/thinner selection
+    int countdown;     // transition delay, then negative while firing is allowed
+    int lastIndex;     // selected stream index from the preceding update
     char pad134[8];
     FloatSetting* interval;
     char pad140[0xc];
     FloatSetting* verticalOffset;
     char pad150[4];
-    float elapsed;
+    float elapsed;     // time accumulated toward the next projectile batch
     float ProjectileInterval() const { return interval->value; }
 };
 
@@ -794,6 +796,7 @@ void SpawnProjectile(Brush*, Vector4*, Vector4*, int);
 
 void Brush_UpdateStream(Brush* brush, float dt) {
     const float* values = constants;
+    // Refresh the selector-dependent state before resolving its stream handle.
     UpdateStreamState(brush->streamState, brush->selector != 0, 1);
     brush->multiplier = values[0];
     int index = Brush_GetBrushStreamIndex(brush);
@@ -845,6 +848,8 @@ void Brush_UpdateStream(Brush* brush, float dt) {
             if (length > values[1]) Scale(&direction, values[0] / length);
             SetDirection(current, &direction, values[2]);
         }
+        // Deactivate the old stream immediately. The selected stream is
+        // activated after the two-update transition countdown reaches zero.
         if (brush->lastIndex != index) {
             if (brush->lastIndex >= 0) {
                 Stream* previous = Brush_ResolveStream(&brush->streams[brush->lastIndex]);
@@ -861,6 +866,8 @@ void Brush_UpdateStream(Brush* brush, float dt) {
     }
     float cost = dt * brush->getRate(brush->budget, brush->selector, 1);
     if (brush->meter && !CheckMeter(brush->meter, brush->selector, cost, 1)) return;
+    // Stream activation and projectile cadence are independent. Once the
+    // transition is complete, emit the configured batch at each interval.
     if (brush->countdown <= -2 && brush->elapsed >= brush->ProjectileInterval()) {
         for (int i = 0; i < brush->projectileCount->value; ++i)
             SpawnProjectile(brush, &target, &origin, 1);
