@@ -62,6 +62,50 @@ def _fix_abs_sym_sections(elf_path):
     if changed:
         elf_path.write_bytes(data)
 
+def _defined_elf_symbols(objects):
+    """Return symbols provided by input objects.
+
+    LCF aliases are useful for recovered references whose defining object is
+    still absent.  They must not shadow a real definition, especially for
+    small-data objects.  MWCC emits SDA relocations based on the defining
+    section and the linker rejects an absolute alias as a large-data symbol.
+    """
+    import struct
+    defined=set()
+    for path in objects:
+        try:
+            data=Path(path).read_bytes()
+            if data[:4] != b'\x7fELF' or len(data) < 52:
+                continue
+            shoff=struct.unpack_from('>I',data,32)[0]
+            shentsize,shnum,shstrndx=struct.unpack_from('>HHH',data,46)
+            sections=[struct.unpack_from('>IIIIIIIIII',data,shoff+i*shentsize)
+                      for i in range(shnum)]
+            for sec in sections:
+                if sec[1] != 2:  # SHT_SYMTAB
+                    continue
+                stridx=sec[6]
+                if not 0 <= stridx < shnum:
+                    continue
+                strsec=sections[stridx]
+                strings=data[strsec[4]:strsec[4]+strsec[5]]
+                entsize=sec[9] or 16
+                for off in range(sec[4],sec[4]+sec[5],entsize):
+                    if off+16 > len(data):
+                        break
+                    name_off=struct.unpack_from('>I',data,off)[0]
+                    binding=data[off+12] >> 4
+                    shndx=struct.unpack_from('>H',data,off+14)[0]
+                    if binding not in (1,2) or shndx == 0 or name_off >= len(strings):
+                        continue
+                    name=strings[name_off:].split(b'\0',1)[0].decode('utf-8','replace')
+                    if name:
+                        defined.add(name)
+                break
+        except (OSError,struct.error):
+            continue
+    return defined
+
 def compile_unit(src,out,*extra,alignment=4):
     if _compile_jobs is not None:
         _compile_jobs.append((src,out,list(extra),alignment))
@@ -385,7 +429,13 @@ def link(split):
         if gb_aliases:
             def _fmt_sym(k):
                 return f'"{k}"' if ('<' in k or '>' in k) else k
-            alias_lines='\n'.join(f'    {_fmt_sym(k)} = {v};' for k,v in gb_aliases.items())
+            # Do not let an absolute alias shadow a real .sdata/.sbss/.text
+            # definition.  The latter carries the relocation class required
+            # by MWLinker, while the alias would be treated as large data.
+            defined=_defined_elf_symbols(objects)
+            alias_lines='\n'.join(f'    {_fmt_sym(k)} = {v};'
+                                  for k,v in gb_aliases.items()
+                                  if k not in defined)
             lcf=lcf.replace('    __ArenaHi = 0x81700000;','    __ArenaHi = 0x81700000;\n'+alias_lines)
     gb_force_path=Path('config/gamebryo_forceactive.json')
     if gb_force_path.exists():
@@ -412,7 +462,17 @@ if __name__=='__main__':
     need_split='--force-split' in sys.argv or not (split/'config.json').exists() or ('--fresh' in sys.argv and (not split_stamp.exists() or split_stamp.read_text().strip()!=cur_sha))
     if need_split:
         run(sys.executable,'tools/snap_splits.py')
-        run('local/dtk.exe','dol','split','--no-update','-j','4','config/config.yml',split)
+        # dtk resolves split-manifest paths relative to its config file in a
+        # way that can create a self-referential path when config/config.yml
+        # contains the repository-relative `config/splits.txt`.  Anchor both
+        # manifests explicitly while keeping the checked-in config portable.
+        dtk_config=Path('config/dtk_runtime.yml')
+        dtk_text=Path('config/config.yml').read_text()
+        for relative in ('config/splits.txt',):
+            dtk_text=dtk_text.replace(relative,
+                                      '"' + Path(relative).resolve().as_posix() + '"')
+        dtk_config.write_text(dtk_text)
+        run('local/dtk.exe','dol','split','--no-update','-j','4',dtk_config,split)
         cur_sha=split_key()
         split_stamp.write_text(cur_sha)
     link(split)
