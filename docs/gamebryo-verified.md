@@ -91,6 +91,14 @@ for 2,240 retail bytes. `UpdateChannel` is an exact 280-byte match at
 relocation-masked match at `803F9B48`. `SetEvalChannelTypes` is another exact
 132-byte match at `803FADFC`.
 
+`NiSequenceData.cpp` restores sequence-level animation data management. It
+contains text-key timing, evaluator registration, morph-key validation,
+scratch-pad sizing, cloning, and stream persistence. A focused compile matches
+16 methods totaling 2,840 retail bytes. `GetScratchPadBufferSize` is a 620-byte
+relocation-masked match at `80417354`, `VerifyMatchingMorphKeys` is 392 bytes at
+`80416F94`, and sequence-file loading contributes a 132-byte match at
+`80416724`. Two small helper methods match exactly.
+
 `NiControllerSequence.cpp` restores the sequence state machine, sequence-time
 scaling, text-key scheduling, morph-key correspondence, and blend/morph start
 paths. A focused Gamebryo compile emits 28 methods. Nine methods match 2,616
