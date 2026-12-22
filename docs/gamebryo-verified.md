@@ -1,6 +1,6 @@
 # Independently checked Gamebryo source
 
-These 21 source files compile to 50,204 bytes of retail DOL text with zero
+These 23 source files cover 61,920 bytes of retail DOL text with zero
 word differences after accounting for compiler relocations. The full retail
 link is also checked separately by `python -m tools.compare` and
 `python retail.py verify`.
@@ -10,7 +10,9 @@ pose storage, texture decoding, and mesh data.
 
 | Source | Retail address range | Text bytes |
 | --- | ---: | ---: |
+| `Code/ThirdParty/Gamebryo/NiMain/NiDevImageConverterCanConvert.cpp` | `804573A8–804596A8` | 8,960 |
 | `Code/ThirdParty/Gamebryo/NiMain/NiDevImageConverter.cpp` | `80463D5C–80468988` | 19,500 |
+| `Code/ThirdParty/Gamebryo/NiMain/NiDevImageConverterFindClosestPlatform.cpp` | `80460CE0–804617A4` | 2,756 |
 | `Code/ThirdParty/Gamebryo/NiAnimation/NiInterpolatorConverter.cpp` | `803EFA38–803F1558` | 6,944 |
 | `Code/ThirdParty/Gamebryo/NiMain/NiPixelData.cpp` | `80485150–80485B6C` | 2,588 |
 | `Code/ThirdParty/Gamebryo/NiAnimation/NiEulerRotKey.cpp` | `803E4F50–803E5980` | 2,608 |
@@ -38,6 +40,11 @@ against the stated retail range. For example:
 ```powershell
 python tools/check_tu.py Code/ThirdParty/Gamebryo/NiMain/NiDevImageConverter.cpp gamebryo 0x80463D5C 0x80468988
 ```
+
+`NiDevImageConverterCanConvert.cpp` emits 9,448 compiler text bytes in the
+focused check. Its 8,960-byte retail range has zero word differences. The
+platform-format unit emits 2,756 text bytes and matches its full range. Its
+two jump tables occupy `806D09C0–806D0A38`.
 
 These files were already linked as source in the current build, so this
 verification index does not change the project-wide source percentage.

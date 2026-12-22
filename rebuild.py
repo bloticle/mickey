@@ -298,11 +298,13 @@ def link(split):
                              *sdk_defs,
                              alignment=16)
             elif name.startswith('Code/ThirdParty/Gamebryo/'):
-                compile_unit(name,out,'-fp','fmadd','-Cpp_exceptions','off','-RTTI','off',
-                             '-use_lmw_stmw','on','-inline','on,noauto','-str','pool,readonly',
-                             '-enum','int','-sdata','0','-sdata2','0',
-                             *sdk_defs,
-                             alignment=4)
+                gb_extra=['-fp','fmadd','-Cpp_exceptions','off','-RTTI','off',
+                          '-use_lmw_stmw','on','-inline','on,noauto','-str','pool,readonly',
+                          '-enum','int','-sdata','0','-sdata2','0']
+                if name in ('Code/ThirdParty/Gamebryo/NiMain/NiDevImageConverterCanConvert.cpp',
+                            'Code/ThirdParty/Gamebryo/NiMain/NiDevImageConverterFindClosestPlatform.cpp'):
+                    gb_extra += ['-i','Code/ThirdParty/Gamebryo/NiMain']
+                compile_unit(name,out,*gb_extra,*sdk_defs,alignment=4)
             elif name.startswith('Code/ThirdParty/zlib/'):
                 compile_unit(name,out,'-i','Code/ThirdParty/zlib','-Cpp_exceptions','on','-use_lmw_stmw','on','-inline','noauto',
                              '-str','pool,readonly','-enum','int','-sdata','0','-sdata2','0',
