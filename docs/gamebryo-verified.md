@@ -137,6 +137,16 @@ focused compile matches 18 methods totaling 1,848 retail bytes. `Update` is
 relocation fields masked. `InterpolatorIsCorrectType` is an exact 20-byte
 match at `8042144C`.
 
+`NiKFMTool.cpp` edits and persists KFM sequence/transition graphs. The recovered
+logic includes adding sequence-group entries, collecting chained transition
+IDs, loading and saving graph data, and resolving delayed blend durations. Its
+focused compile matches 20 functions totaling 4,216 retail bytes. The 924-byte
+`GatherChainIDs` at `803F4284`, 844-byte `HandleDelayedBlendsInChains` at
+`803F61E0`, and 500-byte `AddSequenceToGroup` at `803F3D40` are useful for
+understanding and changing animation transition content. They match with
+relocation fields masked. The total includes compiler-emitted container
+helpers alongside KFMTool methods.
+
 `NiControllerSequence.cpp` restores the sequence state machine, sequence-time
 scaling, text-key scheduling, morph-key correspondence, and blend/morph start
 paths. A focused Gamebryo compile emits 28 methods. Nine methods match 2,616
