@@ -129,6 +129,14 @@ for 2,300 retail bytes. `Update` is 320 bytes at `803E7C24`, the evaluator
 an exact 36-byte match at `803E7BD0`. The larger controller bodies use
 relocation-masked comparison.
 
+`NiFloatsExtraDataPoint3Controller.cpp` animates a point-valued extra-data
+field, with pose evaluator/interpolator creation and runtime updates. Its
+focused compile matches 18 methods totaling 1,848 retail bytes. `Update` is
+340 bytes at `803EC068`, `UpdateValue` is 132 bytes at `803EC1BC`, and
+`SynchronizePoseInterpolator` is 252 bytes at `803EBE08`, all matched with
+relocation fields masked. `InterpolatorIsCorrectType` is an exact 20-byte
+match at `8042144C`.
+
 `NiControllerSequence.cpp` restores the sequence state machine, sequence-time
 scaling, text-key scheduling, morph-key correspondence, and blend/morph start
 paths. A focused Gamebryo compile emits 28 methods. Nine methods match 2,616
