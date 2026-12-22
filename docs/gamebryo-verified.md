@@ -50,6 +50,17 @@ match with relocation fields masked. The translation unit also emits a
 228-byte static initializer matching `80403E1C`, plus a 12-byte `NiObject::GetRTTI`
 helper that is outside the three catalogued converter ranges.
 
+`NiControllerSequence.cpp` restores the sequence state machine, sequence-time
+scaling, text-key scheduling, morph-key correspondence, and blend/morph start
+paths. A focused Gamebryo compile emits 28 methods. Nine methods match 2,616
+retail bytes, including `ComputeScaledTime` (296 bytes at `803E49D8`),
+`FindCorrespondingMorphFrame` (656 bytes at `803E4748`), `GetTimeAt` (464 bytes
+at `803E2644`), `VerifyMatchingMorphKeys` (396 bytes at `803E4C74`),
+`StartBlend` (300 bytes at `803E44FC`), and `StartMorph` (288 bytes at
+`803E4628`). `SetOwner` (40 bytes at `803E389C`) and the sequence pointer
+conversion operator (8 bytes at `804B257C`) match exactly. The other seven
+matched methods use relocation-masked comparisons.
+
 The focused checker compiles one translation unit and compares its `.text`
 against the stated retail range. For example:
 
