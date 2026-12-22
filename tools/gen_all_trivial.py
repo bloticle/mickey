@@ -160,11 +160,14 @@ def main():
                     nm, val, sz, info, other, sh = struct.unpack_from(">IIIBBH", tab, j)
                     if 0 < sh < len(secs) and shstr[secs[sh][0]:secs[sh][0] + 10].split(b"\0")[0].decode() == ".text" and sz:
                         syms[strt[nm:strt.index(0, nm)].decode()] = tbytes[val:val + sz]
+        chunk_verified = []
         for addr, sz, name, kind, words, _ in chunk:
             if syms.get(name) == struct.pack(f">{len(words)}I", *words):
-                verified.append({"addr": f"0x{addr:08X}", "size": sz, "name": name, "kind": kind})
+                row = {"addr": f"0x{addr:08X}", "size": sz, "name": name, "kind": kind}
+                verified.append(row)
+                chunk_verified.append(row)
         # Only expose implementations that survived the compiler check.
-        verified_names = {row["name"] for row in verified[-len(chunk):]}
+        verified_names = {row["name"] for row in chunk_verified}
         cpp.write_text(
             "// Auto-recovered trivial main.dol functions (verified 0-diff)\n"
             + "".join(item[5] for item in chunk if item[2] in verified_names)
