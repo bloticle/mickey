@@ -75,6 +75,14 @@ nodes. A focused compile matches 23 methods totaling 2,904 retail bytes. The
 `GetTotalPathLength` at `80404D48` use relocation-masked comparisons. The key
 channel accessors and transform-support predicates contribute 384 exact bytes.
 
+`NiMorphWeightsController.cpp` exposes morph-target animation control, including
+target naming, interpolator creation, pose synchronization, and stream state.
+Its focused compile matches 28 methods totaling 3,004 retail bytes. The
+interpolator setup methods `CreatePoseEvaluator` (164 bytes at `803FF94C`),
+`SynchronizePoseInterpolator` (248 bytes at `803FFA94`), and `CreateBlendInterpolator`
+(108 bytes at `803E9E18`) match with relocation fields masked. The controller's
+interpolator metadata and modifier-reset methods contribute exact matches.
+
 `NiControllerSequence.cpp` restores the sequence state machine, sequence-time
 scaling, text-key scheduling, morph-key correspondence, and blend/morph start
 paths. A focused Gamebryo compile emits 28 methods. Nine methods match 2,616
