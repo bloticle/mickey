@@ -3,6 +3,7 @@ import unittest
 from pathlib import Path
 
 from tools.rel_local_diff import compare
+from tools.rel_diff import compare as linked_compare
 
 
 class LocalRelDiffTests(unittest.TestCase):
@@ -15,12 +16,15 @@ class LocalRelDiffTests(unittest.TestCase):
         self.assertEqual(issues, [])
 
     def test_lua_push_integer_code_exact(self):
-        obj = Path('build/LuaPushInteger.o')
-        self.skipTest('build/LuaPushInteger.o is required') if not obj.is_file() else None
-        size, differences, issues = compare(obj, 0x3F6674, 0x3F66BC)
+        candidates = list(Path('build/integrated').glob(
+            '*/obj/Code/Engine/Scripting/Lua/LuaPushInteger.o'))
+        if not candidates:
+            self.skipTest('integrated LuaPushInteger object is required')
+        size, differences, issues = linked_compare(
+            candidates[0], 0x3F6674, 0x3F66BC)
         self.assertEqual(size, 0x48)
         self.assertEqual(differences, [])
-        self.assertGreater(len(issues), 0)
+        self.assertEqual(issues, [])
 
 
 if __name__ == '__main__':
