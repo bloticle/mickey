@@ -242,6 +242,13 @@ def module(split):
                 lua_mega = json.loads(Path('config/lua_mega_bindings.json').read_text())
                 aliases += ['-use_lmw_stmw', 'on', '-inline', 'noauto', '-str', 'pool,readonly', '-enum', 'int', '-sdata', '0', '-sdata2', '0']
                 aliases += [f'-D{k}={v}' for k, v in lua_mega.items()]
+            elif key == 'LuaCall':
+                aliases += ['-DRETAIL_F_CALL', '-Df_call=fn_1_3F7224',
+                            '-Dindex2adr=fn_1_3F572C',
+                            '-DluaC_barrierback=fn_1_402DFC',
+                            '-DluaC_barrierf=fn_1_402DCC',
+                            '-DluaD_call=fn_1_400324',
+                            '-DluaD_pcall=fn_1_4006BC']
             elif source.endswith(('/loslib.c', '/lobject_part1.c', '/lobject_part2.c', '/linit.c')):
                 aliases += ['-use_lmw_stmw', 'on', '-inline', 'noauto', '-str', 'pool,readonly', '-enum', 'int', '-sdata', '0', '-sdata2', '0',
                             '-Dluaopen_os=fn_1_409168', '-DluaO_int2fb=fn_1_408170', '-DluaO_fb2int=fn_1_4081B0',
