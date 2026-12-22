@@ -107,6 +107,13 @@ Both `GetBindInfo` overloads are exact matches totaling 668 bytes at
 `8040CC1C`, and the binding constructor and lifecycle/stream methods are also
 matched.
 
+`NiScratchPad.cpp` manages per-sequence evaluator scratch memory and transfers
+its segment outputs into the pose buffer. A focused compile matches ten methods
+for 2,384 retail bytes. Its 528-byte `Update` at `80413CCC`, 332-byte
+`PrepareForRecycling` at `80413F1C`, and 544-byte constructors at `80413A3C`
+match with relocation fields masked. The constructor range is shared by two
+overloads with identical emitted bodies.
+
 `NiControllerSequence.cpp` restores the sequence state machine, sequence-time
 scaling, text-key scheduling, morph-key correspondence, and blend/morph start
 paths. A focused Gamebryo compile emits 28 methods. Nine methods match 2,616
