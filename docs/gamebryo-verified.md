@@ -121,6 +121,14 @@ relocation-masked match at `80424124`, and `GetActiveTimeRange` is 480 bytes at
 `80423018`. The six key-channel accessors and transform-support predicate
 match exactly.
 
+`NiFlipController.cpp` drives texture-frame animation on a target object. It
+contains texture attachment and lookup, controller updates, evaluator-based
+value updates, and stream persistence. A focused compile matches 22 methods
+for 2,300 retail bytes. `Update` is 320 bytes at `803E7C24`, the evaluator
+`UpdateValue` path is 244 bytes at `803E7FA0`, and the texture lookup method is
+an exact 36-byte match at `803E7BD0`. The larger controller bodies use
+relocation-masked comparison.
+
 `NiControllerSequence.cpp` restores the sequence state machine, sequence-time
 scaling, text-key scheduling, morph-key correspondence, and blend/morph start
 paths. A focused Gamebryo compile emits 28 methods. Nine methods match 2,616
