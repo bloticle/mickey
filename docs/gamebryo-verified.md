@@ -99,6 +99,14 @@ relocation-masked match at `80417354`, `VerifyMatchingMorphKeys` is 392 bytes at
 `80416F94`, and sequence-file loading contributes a 132-byte match at
 `80416724`. Two small helper methods match exactly.
 
+`NiPoseBinding.cpp` maps evaluator identifiers and target names to pose-buffer
+handles, which connects sequence evaluators to the animated scene. The focused
+compile matches 15 functions totaling 3,448 retail bytes, with 844 exact bytes.
+Both `GetBindInfo` overloads are exact matches totaling 668 bytes at
+`8040BE58` and `8040BF14`. `ReallocHashTable` adds a 524-byte masked match at
+`8040CC1C`, and the binding constructor and lifecycle/stream methods are also
+matched.
+
 `NiControllerSequence.cpp` restores the sequence state machine, sequence-time
 scaling, text-key scheduling, morph-key correspondence, and blend/morph start
 paths. A focused Gamebryo compile emits 28 methods. Nine methods match 2,616
