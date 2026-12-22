@@ -75,8 +75,37 @@ def compile_interface(unit, out):
     compile_unit(interface_source,out,'-i','Code/Engine','-sdata','0','-sdata2','0',
                  '-D'+unit, *[f'-D{name}={label}' for name,label in bindings.items()])
 
+def prepare_gamebryo_lock_headers():
+    """Apply the retail Wii ABI corrections used by the recovered lock TUs."""
+    inc = Path('build/gb_inc')
+    mesh = inc / 'NiMesh.h'
+    if mesh.exists():
+        text = mesh.read_text()
+        marker = '    // DataStream groups\n'
+        pad = '''    // Retail Wii has a 0x1c-byte base-class span before stream fields.\n#ifdef NIMESH_LOCK_LAYOUT_ADJUST\n    NiUInt8 m_auiLockLayoutPad[0x1c];\n#endif\n\n'''
+        # Generated headers can retain an older hand-applied comment from a
+        # previous build.  The field name is the stable idempotence marker.
+        if 'm_auiLockLayoutPad[0x1c]' not in text and marker in text:
+            mesh.write_text(text.replace(marker, pad + marker, 1))
+    for name in ('NiObject.h', 'NiDataStream.h'):
+        path = inc / name
+        if not path.exists():
+            continue
+        text = path.read_text()
+        old = '''    virtual bool GetStreamableRTTIName(char* acName, \n        unsigned int uiMaxSize) const;'''
+        new = '''#ifdef NIMESH_LOCK_LAYOUT_ADJUST\n    bool GetStreamableRTTIName(char* acName, unsigned int uiMaxSize) const;\n#else\n    virtual bool GetStreamableRTTIName(char* acName, unsigned int uiMaxSize) const;\n#endif'''
+        if old in text:
+            text = text.replace(old, new, 1)
+        if name == 'NiDataStream.h':
+            old = '    virtual bool IsLockRequestValid(NiUInt8 uiLockMask) const;'
+            new = '''#ifdef NIMESH_LOCK_LAYOUT_ADJUST\n    bool IsLockRequestValid(NiUInt8 uiLockMask) const;\n#else\n    virtual bool IsLockRequestValid(NiUInt8 uiLockMask) const;\n#endif'''
+            if old in text:
+                text = text.replace(old, new, 1)
+        path.write_text(text)
+
 def link(split):
     global _compile_jobs
+    prepare_gamebryo_lock_headers()
     _compile_jobs=[]
     config=json.loads((split/'config.json').read_text())
     sdk_defs=[f'-D{k}={v}' for k,v in json.loads(Path('config/sdk_bindings.json').read_text()).items()]
@@ -309,6 +338,9 @@ def link(split):
                 if name in ('Code/ThirdParty/Gamebryo/NiMain/NiDevImageConverterCanConvert.cpp',
                             'Code/ThirdParty/Gamebryo/NiMain/NiDevImageConverterFindClosestPlatform.cpp'):
                     gb_extra += ['-i','Code/ThirdParty/Gamebryo/NiMain']
+                if name in ('Code/ThirdParty/Gamebryo/NiMesh/NiDataStreamElementLock.cpp',
+                            'Code/ThirdParty/Gamebryo/NiMesh/NiDataStreamPrimitiveLock.cpp'):
+                    gb_extra += ['-DNIMESH_LOCK_LAYOUT_ADJUST']
                 compile_unit(name,out,*gb_extra,*sdk_defs,alignment=4)
             elif name.startswith('Code/ThirdParty/zlib/'):
                 compile_unit(name,out,'-i','Code/ThirdParty/zlib','-Cpp_exceptions','on','-use_lmw_stmw','on','-inline','noauto',
