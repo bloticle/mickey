@@ -456,6 +456,7 @@ public:
     void SaveBinary(NiStream& kStream);
 };
 
+#ifndef EM2_SHADOW_CALLBACKS_ONLY
 NiShadowGenerator::NiShadowGenerator() :
     m_pkShadowTechnique(0),
     m_pfnSMTextureRetrievalCallback(0),
@@ -719,6 +720,8 @@ bool NiShadowGenerator::AreShadowMapsDirty()
     return false;
 }
 
+#endif
+
 bool NiShadowGenerator::SingleShadowMapAssignmentCallback(
     NiShadowGenerator* pkGenerator, NiRenderObject*, NiShadowMap* pkShadowMap, unsigned int uiSMIndex)
 {
@@ -758,6 +761,7 @@ void NiShadowGenerator::SingleShadowMapCleanupCallback(
     pkGenerator->SetExtraData(0);
 }
 
+#ifndef EM2_SHADOW_CALLBACKS_ONLY
 bool NiShadowGenerator::DefaultGetShaderConstantCallback(
     void* pvData, unsigned int uiDataSize, NiShadowGenerator* pkGenerator,
     NiRenderObject*, unsigned int, NiShaderConstantMap::ObjectMappings eMapping,
@@ -838,3 +842,4 @@ void NiShadowGenerator::SaveBinary(NiStream& kStream)
     NiStreamSaveBinary(kStream, m_fFarClippingDist);
     NiStreamSaveBinary(kStream, m_fDirLightFrustumWidth);
 }
+#endif

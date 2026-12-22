@@ -395,6 +395,11 @@
   "SetValue__16NiColorExtraDataF7NiColor",
   "SetValue__16NiColorExtraDataF8NiColorA",
   "SetupTransformStreamRegions__21NiInstancingUtilitiesFP6NiMesh13NiFixedStringUiUiUi",
+  "SingleShadowMapAssignmentCallback__17NiShadowGeneratorFP17NiShadowGeneratorP14NiRenderObjectP11NiShadowMapUi",
+  "SingleShadowMapCleanupCallback__17NiShadowGeneratorFP17NiShadowGenerator",
+  "SingleShadowMapCountCallback__17NiShadowGeneratorFP17NiShadowGenerator",
+  "SingleShadowMapGetOwnedCallback__17NiShadowGeneratorFP17NiShadowGeneratorUi",
+  "SingleShadowMapRetrievalCallback__17NiShadowGeneratorFP17NiShadowGeneratorP14NiRenderObjectUi",
   "Snap__12NiQuaternionFv",
   "SortObjectsByDepth__24NiBackToFrontAccumulatorFii",
   "Sort__24NiBackToFrontAccumulatorFv",
@@ -541,5 +546,7 @@
   "fn_805B5120",
   "fn_805B5160",
   "fn_805B51F0",
-  "fn_805B5350"
+  "fn_805B5350",
+  "__ct__13NiObjectGroupFUi",
+  "__dt__13NiObjectGroupFv"
 ]

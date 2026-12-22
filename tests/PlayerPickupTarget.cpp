@@ -2,29 +2,37 @@
 #include <cassert>
 #include "../Code/Engine/Components/PlayerPickupComponent.cpp"
 
-struct Entity { unsigned id; };
-struct World { Entity entities[3]; };
+struct Entity : EntityView {
+    unsigned id;
+    explicit Entity(unsigned value) : id(value) {}
+    void AddReference() {}
+    void RemoveReference() {}
+};
 static PickupTargetView pickup;
-static World storage = {{{0}, {1}, {2}}};
+static World storage = {};
+static Entity entities[] = {Entity(0), Entity(1), Entity(2)};
 extern "C" {
 World* world = &storage;
-Entity* Resolve(World* w, const Handle& h) {
-    return h.id > 0 && h.id < 3 ? &w->entities[h.id] : 0;
+EntityView* Resolve(World*, const Handle& h) {
+    return h.id > 0 && h.id < 3 ? &entities[h.id] : 0;
 }
-Entity* GetOwner(void* p) { return static_cast<Entity*>(p); }
-PickupTargetView* GetPickup(Entity*) { return &pickup; }
-Entity* GetEntity(void* p) { return static_cast<Entity*>(p); }
-int IsValid(Entity* e) { return e && e->id; }
-Handle MakeHandle(World*, Entity* e) {
+EntityView* GetOwner(void* p) { return static_cast<Entity*>(p); }
+PickupTargetView* GetPickup(EntityView*) { return &pickup; }
+EntityView* GetEntity(void* p) { return static_cast<Entity*>(p); }
+Inventory* GetInventory(EntityView* e) {
+    // The callback only checks presence and never dereferences this test token.
+    return e && static_cast<Entity*>(e)->id ? reinterpret_cast<Inventory*>(e) : 0;
+}
+Handle MakeHandle(World*, EntityView* e) {
     Handle h;
-    h.id = e->id;
+    h.id = static_cast<Entity*>(e)->id;
     return h;
 }
 }
 
 int main() {
-    void* first[] = {&storage.entities[0], &storage.entities[1]};
-    void* second[] = {&storage.entities[0], &storage.entities[2]};
+    void* first[] = {&entities[0], &entities[1]};
+    void* second[] = {&entities[0], &entities[2]};
     assert(!Pickup_HasTarget(&pickup));
     Pickup_Start(0, first);
     assert(Pickup_HasTarget(&pickup) && pickup.target.id == 1);

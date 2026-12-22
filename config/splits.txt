@@ -70,6 +70,9 @@ Code/Engine/Components/ComponentIdentity.cpp:
 Code/Engine/NiSystem/NiMemObject.cpp:
     .text start:0x804FFB1C end:0x804FFD90
 
+Code/ThirdParty/Gamebryo/NiMain/NiShadowGeneratorCallbacks.cpp:
+    .text start:0x8049D808 end:0x8049D87C
+
 Code/Engine/Components/InterfaceDefaults.cpp:
     .text start:0x804288B8 end:0x80428A74
     .data start:0x806CF4F0 end:0x806CF648
@@ -615,6 +618,9 @@ Code/ThirdParty/Gamebryo/NiMain/NiPoint3.cpp:
     .rodata start:0x80696C30 end:0x80696C48
     .bss start:0x80767140 end:0x8076717C
 
+Code/ThirdParty/Gamebryo/NiMain/NiObjectGroup.cpp:
+    .text start:0x8047B700 end:0x8047B7C8
+
 Code/ThirdParty/Gamebryo/NiMain/NiQuaternion.cpp:
     .text start:0x804899E0 end:0x8048A274
     .ctors start:0x8064AFCC end:0x8064AFD0
@@ -705,3 +711,3552 @@ Code/ThirdParty/Gamebryo/NiMain/NiPixelFormat.cpp:
 Code/ThirdParty/Gamebryo/NiMain/NiPlane.cpp:
     .text start:0x80488844 end:0x80488974
     .rodata start:0x80696C20 end:0x80696C28
+
+Code/AutoRecovered/TrivialDOL_80006DC8.cpp:
+    .text start:0x80006DC8 end:0x80006DD0
+
+Code/AutoRecovered/TrivialDOL_80006F64.cpp:
+    .text start:0x80006F64 end:0x80006F6C
+
+Code/AutoRecovered/TrivialDOL_80009AA8.cpp:
+    .text start:0x80009AA8 end:0x80009AB4
+
+Code/AutoRecovered/TrivialDOL_8000A4C0.cpp:
+    .text start:0x8000A4C0 end:0x8000A4C4
+
+Code/AutoRecovered/TrivialDOL_8000A6CC.cpp:
+    .text start:0x8000A6CC end:0x8000A6D0
+
+Code/AutoRecovered/TrivialDOL_8000C908.cpp:
+    .text start:0x8000C908 end:0x8000C90C
+
+Code/AutoRecovered/TrivialDOL_8000D074.cpp:
+    .text start:0x8000D074 end:0x8000D07C
+
+Code/AutoRecovered/TrivialDOL_8000D104.cpp:
+    .text start:0x8000D104 end:0x8000D108
+
+Code/AutoRecovered/TrivialDOL_8000D11C.cpp:
+    .text start:0x8000D11C end:0x8000D124
+
+Code/AutoRecovered/TrivialDOL_8000D150.cpp:
+    .text start:0x8000D150 end:0x8000D154
+
+Code/AutoRecovered/TrivialDOL_800249F8.cpp:
+    .text start:0x800249F8 end:0x800249FC
+
+Code/AutoRecovered/TrivialDOL_80024C78.cpp:
+    .text start:0x80024C78 end:0x80024C80
+
+Code/AutoRecovered/TrivialDOL_80024CA4.cpp:
+    .text start:0x80024CA4 end:0x80024CAC
+
+Code/AutoRecovered/TrivialDOL_80024EB4.cpp:
+    .text start:0x80024EB4 end:0x80024EB8
+
+Code/AutoRecovered/TrivialDOL_80024EF0.cpp:
+    .text start:0x80024EF0 end:0x80024EF8
+
+Code/AutoRecovered/TrivialDOL_80025B2C.cpp:
+    .text start:0x80025B2C end:0x80025B30
+
+Code/AutoRecovered/TrivialDOL_80026184.cpp:
+    .text start:0x80026184 end:0x80026194
+
+Code/AutoRecovered/TrivialDOL_8002A29C.cpp:
+    .text start:0x8002A29C end:0x8002A2A4
+
+Code/AutoRecovered/TrivialDOL_8002E468.cpp:
+    .text start:0x8002E468 end:0x8002E478
+
+Code/AutoRecovered/TrivialDOL_800307D4.cpp:
+    .text start:0x800307D4 end:0x800307E0
+
+Code/AutoRecovered/TrivialDOL_8003BAF8.cpp:
+    .text start:0x8003BAF8 end:0x8003BB00
+
+Code/AutoRecovered/TrivialDOL_8003D0F8.cpp:
+    .text start:0x8003D0F8 end:0x8003D0FC
+
+Code/AutoRecovered/TrivialDOL_8003D5B4.cpp:
+    .text start:0x8003D5B4 end:0x8003D5BC
+
+Code/AutoRecovered/TrivialDOL_8003D5F0.cpp:
+    .text start:0x8003D5F0 end:0x8003D5F4
+
+Code/AutoRecovered/TrivialDOL_8003D690.cpp:
+    .text start:0x8003D690 end:0x8003D69C
+
+Code/AutoRecovered/TrivialDOL_8003E478.cpp:
+    .text start:0x8003E478 end:0x8003E480
+
+Code/AutoRecovered/TrivialDOL_8003E848.cpp:
+    .text start:0x8003E848 end:0x8003E84C
+
+Code/AutoRecovered/TrivialDOL_8003FBD0.cpp:
+    .text start:0x8003FBD0 end:0x8003FBD8
+
+Code/AutoRecovered/TrivialDOL_800407F0.cpp:
+    .text start:0x800407F0 end:0x800407F8
+
+Code/AutoRecovered/TrivialDOL_80040E8C.cpp:
+    .text start:0x80040E8C end:0x80040E94
+
+Code/AutoRecovered/TrivialDOL_80041148.cpp:
+    .text start:0x80041148 end:0x80041150
+
+Code/AutoRecovered/TrivialDOL_80043560.cpp:
+    .text start:0x80043560 end:0x80043568
+
+Code/AutoRecovered/TrivialDOL_80043D1C.cpp:
+    .text start:0x80043D1C end:0x80043D24
+
+Code/AutoRecovered/TrivialDOL_80043D38.cpp:
+    .text start:0x80043D38 end:0x80043D40
+
+Code/AutoRecovered/TrivialDOL_80043D54.cpp:
+    .text start:0x80043D54 end:0x80043D5C
+
+Code/AutoRecovered/TrivialDOL_80045E18.cpp:
+    .text start:0x80045E18 end:0x80045E20
+
+Code/AutoRecovered/TrivialDOL_80046C54.cpp:
+    .text start:0x80046C54 end:0x80046C5C
+
+Code/AutoRecovered/TrivialDOL_80047F44.cpp:
+    .text start:0x80047F44 end:0x80047F48
+
+Code/AutoRecovered/TrivialDOL_8004CBAC.cpp:
+    .text start:0x8004CBAC end:0x8004CBB4
+
+Code/AutoRecovered/TrivialDOL_8004F0AC.cpp:
+    .text start:0x8004F0AC end:0x8004F0B4
+
+Code/AutoRecovered/TrivialDOL_80053D88.cpp:
+    .text start:0x80053D88 end:0x80053D90
+
+Code/AutoRecovered/TrivialDOL_8005773C.cpp:
+    .text start:0x8005773C end:0x80057740
+
+Code/AutoRecovered/TrivialDOL_80059D1C.cpp:
+    .text start:0x80059D1C end:0x80059D28
+
+Code/AutoRecovered/TrivialDOL_8005E038.cpp:
+    .text start:0x8005E038 end:0x8005E040
+
+Code/AutoRecovered/TrivialDOL_8005F530.cpp:
+    .text start:0x8005F530 end:0x8005F538
+
+Code/AutoRecovered/TrivialDOL_8005F558.cpp:
+    .text start:0x8005F558 end:0x8005F560
+
+Code/AutoRecovered/TrivialDOL_8005FEE0.cpp:
+    .text start:0x8005FEE0 end:0x8005FEE8
+
+Code/AutoRecovered/TrivialDOL_8005FEF4.cpp:
+    .text start:0x8005FEF4 end:0x8005FEFC
+
+Code/AutoRecovered/TrivialDOL_8005FF08.cpp:
+    .text start:0x8005FF08 end:0x8005FF10
+
+Code/AutoRecovered/TrivialDOL_8005FF1C.cpp:
+    .text start:0x8005FF1C end:0x8005FF24
+
+Code/AutoRecovered/TrivialDOL_8005FF30.cpp:
+    .text start:0x8005FF30 end:0x8005FF38
+
+Code/AutoRecovered/TrivialDOL_800687C0.cpp:
+    .text start:0x800687C0 end:0x800687C8
+
+Code/AutoRecovered/TrivialDOL_800687F4.cpp:
+    .text start:0x800687F4 end:0x800687F8
+
+Code/AutoRecovered/TrivialDOL_80068B30.cpp:
+    .text start:0x80068B30 end:0x80068B34
+
+Code/AutoRecovered/TrivialDOL_80068BB8.cpp:
+    .text start:0x80068BB8 end:0x80068BBC
+
+Code/AutoRecovered/TrivialDOL_80068E54.cpp:
+    .text start:0x80068E54 end:0x80068E5C
+
+Code/AutoRecovered/TrivialDOL_8006A64C.cpp:
+    .text start:0x8006A64C end:0x8006A650
+
+Code/AutoRecovered/TrivialDOL_8006EAAC.cpp:
+    .text start:0x8006EAAC end:0x8006EAB4
+
+Code/AutoRecovered/TrivialDOL_80071C9C.cpp:
+    .text start:0x80071C9C end:0x80071CA4
+
+Code/AutoRecovered/TrivialDOL_80073810.cpp:
+    .text start:0x80073810 end:0x80073818
+
+Code/AutoRecovered/TrivialDOL_800738E4.cpp:
+    .text start:0x800738E4 end:0x800738EC
+
+Code/AutoRecovered/TrivialDOL_800739EC.cpp:
+    .text start:0x800739EC end:0x800739F0
+
+Code/AutoRecovered/TrivialDOL_80075AE0.cpp:
+    .text start:0x80075AE0 end:0x80075AE4
+
+Code/AutoRecovered/TrivialDOL_8007659C.cpp:
+    .text start:0x8007659C end:0x800765A0
+
+Code/AutoRecovered/TrivialDOL_800772C4.cpp:
+    .text start:0x800772C4 end:0x800772C8
+
+Code/AutoRecovered/TrivialDOL_800780D4.cpp:
+    .text start:0x800780D4 end:0x800780E0
+
+Code/AutoRecovered/TrivialDOL_80078178.cpp:
+    .text start:0x80078178 end:0x8007817C
+
+Code/AutoRecovered/TrivialDOL_800797D4.cpp:
+    .text start:0x800797D4 end:0x800797E4
+
+Code/AutoRecovered/TrivialDOL_8007B1CC.cpp:
+    .text start:0x8007B1CC end:0x8007B1D0
+
+Code/AutoRecovered/TrivialDOL_8007BC30.cpp:
+    .text start:0x8007BC30 end:0x8007BC34
+
+Code/AutoRecovered/TrivialDOL_8007D10C.cpp:
+    .text start:0x8007D10C end:0x8007D110
+
+Code/AutoRecovered/TrivialDOL_8007D57C.cpp:
+    .text start:0x8007D57C end:0x8007D580
+
+Code/AutoRecovered/TrivialDOL_8007D5EC.cpp:
+    .text start:0x8007D5EC end:0x8007D5F0
+
+Code/AutoRecovered/TrivialDOL_8007D5FC.cpp:
+    .text start:0x8007D5FC end:0x8007D604
+
+Code/AutoRecovered/TrivialDOL_8007D714.cpp:
+    .text start:0x8007D714 end:0x8007D71C
+
+Code/AutoRecovered/TrivialDOL_8007DD2C.cpp:
+    .text start:0x8007DD2C end:0x8007DD34
+
+Code/AutoRecovered/TrivialDOL_8008058C.cpp:
+    .text start:0x8008058C end:0x80080590
+
+Code/AutoRecovered/TrivialDOL_80080948.cpp:
+    .text start:0x80080948 end:0x8008094C
+
+Code/AutoRecovered/TrivialDOL_80080BB0.cpp:
+    .text start:0x80080BB0 end:0x80080BB8
+
+Code/AutoRecovered/TrivialDOL_80080C00.cpp:
+    .text start:0x80080C00 end:0x80080C08
+
+Code/AutoRecovered/TrivialDOL_80080C58.cpp:
+    .text start:0x80080C58 end:0x80080C5C
+
+Code/AutoRecovered/TrivialDOL_80080C88.cpp:
+    .text start:0x80080C88 end:0x80080C90
+
+Code/AutoRecovered/TrivialDOL_80080CA0.cpp:
+    .text start:0x80080CA0 end:0x80080CA8
+
+Code/AutoRecovered/TrivialDOL_80080CC0.cpp:
+    .text start:0x80080CC0 end:0x80080CC4
+
+Code/AutoRecovered/TrivialDOL_80080CEC.cpp:
+    .text start:0x80080CEC end:0x80080CF0
+
+Code/AutoRecovered/TrivialDOL_80080CF4.cpp:
+    .text start:0x80080CF4 end:0x80080CF8
+
+Code/AutoRecovered/TrivialDOL_80086344.cpp:
+    .text start:0x80086344 end:0x80086348
+
+Code/AutoRecovered/TrivialDOL_80086574.cpp:
+    .text start:0x80086574 end:0x8008657C
+
+Code/AutoRecovered/TrivialDOL_80086590.cpp:
+    .text start:0x80086590 end:0x800865A8
+
+Code/AutoRecovered/TrivialDOL_80089D6C.cpp:
+    .text start:0x80089D6C end:0x80089D74
+
+Code/AutoRecovered/TrivialDOL_8008B16C.cpp:
+    .text start:0x8008B16C end:0x8008B174
+
+Code/AutoRecovered/TrivialDOL_8008B2C0.cpp:
+    .text start:0x8008B2C0 end:0x8008B2C8
+
+Code/AutoRecovered/TrivialDOL_8008CCE4.cpp:
+    .text start:0x8008CCE4 end:0x8008CCEC
+
+Code/AutoRecovered/TrivialDOL_8008D4C8.cpp:
+    .text start:0x8008D4C8 end:0x8008D4D0
+
+Code/AutoRecovered/TrivialDOL_8008D854.cpp:
+    .text start:0x8008D854 end:0x8008D858
+
+Code/AutoRecovered/TrivialDOL_8008F774.cpp:
+    .text start:0x8008F774 end:0x8008F778
+
+Code/AutoRecovered/TrivialDOL_800933E4.cpp:
+    .text start:0x800933E4 end:0x800933EC
+
+Code/AutoRecovered/TrivialDOL_8009DD84.cpp:
+    .text start:0x8009DD84 end:0x8009DD88
+
+Code/AutoRecovered/TrivialDOL_8009F084.cpp:
+    .text start:0x8009F084 end:0x8009F088
+
+Code/AutoRecovered/TrivialDOL_800A26F8.cpp:
+    .text start:0x800A26F8 end:0x800A26FC
+
+Code/AutoRecovered/TrivialDOL_800A29D4.cpp:
+    .text start:0x800A29D4 end:0x800A29DC
+
+Code/AutoRecovered/TrivialDOL_800A2C14.cpp:
+    .text start:0x800A2C14 end:0x800A2C18
+
+Code/AutoRecovered/TrivialDOL_800A2F54.cpp:
+    .text start:0x800A2F54 end:0x800A2F5C
+
+Code/AutoRecovered/TrivialDOL_800A4FD0.cpp:
+    .text start:0x800A4FD0 end:0x800A4FD4
+
+Code/AutoRecovered/TrivialDOL_800AB6F8.cpp:
+    .text start:0x800AB6F8 end:0x800AB700
+
+Code/AutoRecovered/TrivialDOL_800AB80C.cpp:
+    .text start:0x800AB80C end:0x800AB810
+
+Code/AutoRecovered/TrivialDOL_800AB8B4.cpp:
+    .text start:0x800AB8B4 end:0x800AB8B8
+
+Code/AutoRecovered/TrivialDOL_800AE084.cpp:
+    .text start:0x800AE084 end:0x800AE08C
+
+Code/AutoRecovered/TrivialDOL_800AF318.cpp:
+    .text start:0x800AF318 end:0x800AF320
+
+Code/AutoRecovered/TrivialDOL_800B0E48.cpp:
+    .text start:0x800B0E48 end:0x800B0E50
+
+Code/AutoRecovered/TrivialDOL_800B2670.cpp:
+    .text start:0x800B2670 end:0x800B2674
+
+Code/AutoRecovered/TrivialDOL_800BC740.cpp:
+    .text start:0x800BC740 end:0x800BC748
+
+Code/AutoRecovered/TrivialDOL_800C1EF8.cpp:
+    .text start:0x800C1EF8 end:0x800C1F00
+
+Code/AutoRecovered/TrivialDOL_800C2568.cpp:
+    .text start:0x800C2568 end:0x800C2570
+
+Code/AutoRecovered/TrivialDOL_800C26B0.cpp:
+    .text start:0x800C26B0 end:0x800C26B8
+
+Code/AutoRecovered/TrivialDOL_800C3850.cpp:
+    .text start:0x800C3850 end:0x800C3858
+
+Code/AutoRecovered/TrivialDOL_800C90B0.cpp:
+    .text start:0x800C90B0 end:0x800C90B4
+
+Code/AutoRecovered/TrivialDOL_800C9FB8.cpp:
+    .text start:0x800C9FB8 end:0x800C9FC0
+
+Code/AutoRecovered/TrivialDOL_800CA0FC.cpp:
+    .text start:0x800CA0FC end:0x800CA104
+
+Code/AutoRecovered/TrivialDOL_800CE0F8.cpp:
+    .text start:0x800CE0F8 end:0x800CE0FC
+
+Code/AutoRecovered/TrivialDOL_800CEA80.cpp:
+    .text start:0x800CEA80 end:0x800CEA84
+
+Code/AutoRecovered/TrivialDOL_800D03F8.cpp:
+    .text start:0x800D03F8 end:0x800D0400
+
+Code/AutoRecovered/TrivialDOL_800D5F84.cpp:
+    .text start:0x800D5F84 end:0x800D5F8C
+
+Code/AutoRecovered/TrivialDOL_800D7430.cpp:
+    .text start:0x800D7430 end:0x800D7434
+
+Code/AutoRecovered/TrivialDOL_800D7548.cpp:
+    .text start:0x800D7548 end:0x800D7550
+
+Code/AutoRecovered/TrivialDOL_800D7574.cpp:
+    .text start:0x800D7574 end:0x800D757C
+
+Code/AutoRecovered/TrivialDOL_800E0B2C.cpp:
+    .text start:0x800E0B2C end:0x800E0B30
+
+Code/AutoRecovered/TrivialDOL_800E0D3C.cpp:
+    .text start:0x800E0D3C end:0x800E0D44
+
+Code/AutoRecovered/TrivialDOL_800E9378.cpp:
+    .text start:0x800E9378 end:0x800E9380
+
+Code/AutoRecovered/TrivialDOL_800E93A4.cpp:
+    .text start:0x800E93A4 end:0x800E93AC
+
+Code/AutoRecovered/TrivialDOL_800EFE9C.cpp:
+    .text start:0x800EFE9C end:0x800EFEA0
+
+Code/AutoRecovered/TrivialDOL_800F09A4.cpp:
+    .text start:0x800F09A4 end:0x800F09AC
+
+Code/AutoRecovered/TrivialDOL_800F21B0.cpp:
+    .text start:0x800F21B0 end:0x800F21B8
+
+Code/AutoRecovered/TrivialDOL_800F2274.cpp:
+    .text start:0x800F2274 end:0x800F2284
+
+Code/AutoRecovered/TrivialDOL_800FA674.cpp:
+    .text start:0x800FA674 end:0x800FA678
+
+Code/AutoRecovered/TrivialDOL_800FEB3C.cpp:
+    .text start:0x800FEB3C end:0x800FEB54
+
+Code/AutoRecovered/TrivialDOL_800FEBF4.cpp:
+    .text start:0x800FEBF4 end:0x800FEBFC
+
+Code/AutoRecovered/TrivialDOL_800FF610.cpp:
+    .text start:0x800FF610 end:0x800FF618
+
+Code/AutoRecovered/TrivialDOL_80100288.cpp:
+    .text start:0x80100288 end:0x80100290
+
+Code/AutoRecovered/TrivialDOL_801002B8.cpp:
+    .text start:0x801002B8 end:0x801002C4
+
+Code/AutoRecovered/TrivialDOL_80100484.cpp:
+    .text start:0x80100484 end:0x80100488
+
+Code/AutoRecovered/TrivialDOL_80100524.cpp:
+    .text start:0x80100524 end:0x80100528
+
+Code/AutoRecovered/TrivialDOL_80100EE4.cpp:
+    .text start:0x80100EE4 end:0x80100EE8
+
+Code/AutoRecovered/TrivialDOL_80101638.cpp:
+    .text start:0x80101638 end:0x8010163C
+
+Code/AutoRecovered/TrivialDOL_80101710.cpp:
+    .text start:0x80101710 end:0x80101714
+
+Code/AutoRecovered/TrivialDOL_801018D4.cpp:
+    .text start:0x801018D4 end:0x801018D8
+
+Code/AutoRecovered/TrivialDOL_801019F4.cpp:
+    .text start:0x801019F4 end:0x801019F8
+
+Code/AutoRecovered/TrivialDOL_80101C1C.cpp:
+    .text start:0x80101C1C end:0x80101C24
+
+Code/AutoRecovered/TrivialDOL_80104658.cpp:
+    .text start:0x80104658 end:0x80104660
+
+Code/AutoRecovered/TrivialDOL_80106264.cpp:
+    .text start:0x80106264 end:0x80106268
+
+Code/AutoRecovered/TrivialDOL_801073D4.cpp:
+    .text start:0x801073D4 end:0x801073DC
+
+Code/AutoRecovered/TrivialDOL_8010ACD8.cpp:
+    .text start:0x8010ACD8 end:0x8010ACDC
+
+Code/AutoRecovered/TrivialDOL_8010B9B4.cpp:
+    .text start:0x8010B9B4 end:0x8010B9B8
+
+Code/AutoRecovered/TrivialDOL_8010BF84.cpp:
+    .text start:0x8010BF84 end:0x8010BF8C
+
+Code/AutoRecovered/TrivialDOL_8010E750.cpp:
+    .text start:0x8010E750 end:0x8010E758
+
+Code/AutoRecovered/TrivialDOL_8010F930.cpp:
+    .text start:0x8010F930 end:0x8010F938
+
+Code/AutoRecovered/TrivialDOL_8010F978.cpp:
+    .text start:0x8010F978 end:0x8010F988
+
+Code/AutoRecovered/TrivialDOL_8010F998.cpp:
+    .text start:0x8010F998 end:0x8010F99C
+
+Code/AutoRecovered/TrivialDOL_8010F9AC.cpp:
+    .text start:0x8010F9AC end:0x8010F9C8
+
+Code/AutoRecovered/TrivialDOL_8010FC90.cpp:
+    .text start:0x8010FC90 end:0x8010FC98
+
+Code/AutoRecovered/TrivialDOL_8010FF18.cpp:
+    .text start:0x8010FF18 end:0x8010FF20
+
+Code/AutoRecovered/TrivialDOL_801115D0.cpp:
+    .text start:0x801115D0 end:0x801115D8
+
+Code/AutoRecovered/TrivialDOL_801118B8.cpp:
+    .text start:0x801118B8 end:0x801118C0
+
+Code/AutoRecovered/TrivialDOL_80114C2C.cpp:
+    .text start:0x80114C2C end:0x80114C38
+
+Code/AutoRecovered/TrivialDOL_80115024.cpp:
+    .text start:0x80115024 end:0x8011502C
+
+Code/AutoRecovered/TrivialDOL_80115774.cpp:
+    .text start:0x80115774 end:0x8011577C
+
+Code/AutoRecovered/TrivialDOL_80115E18.cpp:
+    .text start:0x80115E18 end:0x80115E20
+
+Code/AutoRecovered/TrivialDOL_80115E88.cpp:
+    .text start:0x80115E88 end:0x80115EA8
+
+Code/AutoRecovered/TrivialDOL_8011623C.cpp:
+    .text start:0x8011623C end:0x80116244
+
+Code/AutoRecovered/TrivialDOL_801162CC.cpp:
+    .text start:0x801162CC end:0x801162D4
+
+Code/AutoRecovered/TrivialDOL_801162FC.cpp:
+    .text start:0x801162FC end:0x80116304
+
+Code/AutoRecovered/TrivialDOL_80116708.cpp:
+    .text start:0x80116708 end:0x80116710
+
+Code/AutoRecovered/TrivialDOL_80117010.cpp:
+    .text start:0x80117010 end:0x80117018
+
+Code/AutoRecovered/TrivialDOL_80117F48.cpp:
+    .text start:0x80117F48 end:0x80117F50
+
+Code/AutoRecovered/TrivialDOL_801182A4.cpp:
+    .text start:0x801182A4 end:0x801182AC
+
+Code/AutoRecovered/TrivialDOL_801184CC.cpp:
+    .text start:0x801184CC end:0x801184DC
+
+Code/AutoRecovered/TrivialDOL_8011958C.cpp:
+    .text start:0x8011958C end:0x801195A4
+
+Code/AutoRecovered/TrivialDOL_801195B0.cpp:
+    .text start:0x801195B0 end:0x801195B8
+
+Code/AutoRecovered/TrivialDOL_801195EC.cpp:
+    .text start:0x801195EC end:0x801195F4
+
+Code/AutoRecovered/TrivialDOL_80119790.cpp:
+    .text start:0x80119790 end:0x80119798
+
+Code/AutoRecovered/TrivialDOL_80119928.cpp:
+    .text start:0x80119928 end:0x80119930
+
+Code/AutoRecovered/TrivialDOL_8011BF88.cpp:
+    .text start:0x8011BF88 end:0x8011BF90
+
+Code/AutoRecovered/TrivialDOL_80120A94.cpp:
+    .text start:0x80120A94 end:0x80120A9C
+
+Code/AutoRecovered/TrivialDOL_80120FE0.cpp:
+    .text start:0x80120FE0 end:0x80120FF0
+
+Code/AutoRecovered/TrivialDOL_80121480.cpp:
+    .text start:0x80121480 end:0x80121488
+
+Code/AutoRecovered/TrivialDOL_80121D48.cpp:
+    .text start:0x80121D48 end:0x80121D58
+
+Code/AutoRecovered/TrivialDOL_8013F16C.cpp:
+    .text start:0x8013F16C end:0x8013F170
+
+Code/AutoRecovered/TrivialDOL_80145F64.cpp:
+    .text start:0x80145F64 end:0x80145F68
+
+Code/AutoRecovered/TrivialDOL_80147898.cpp:
+    .text start:0x80147898 end:0x801478A4
+
+Code/AutoRecovered/TrivialDOL_80147E18.cpp:
+    .text start:0x80147E18 end:0x80147E20
+
+Code/AutoRecovered/TrivialDOL_80147EF8.cpp:
+    .text start:0x80147EF8 end:0x80147EFC
+
+Code/AutoRecovered/TrivialDOL_80147F38.cpp:
+    .text start:0x80147F38 end:0x80147F3C
+
+Code/AutoRecovered/TrivialDOL_8014949C.cpp:
+    .text start:0x8014949C end:0x801494A0
+
+Code/AutoRecovered/TrivialDOL_8014DB58.cpp:
+    .text start:0x8014DB58 end:0x8014DB5C
+
+Code/AutoRecovered/TrivialDOL_8014F568.cpp:
+    .text start:0x8014F568 end:0x8014F56C
+
+Code/AutoRecovered/TrivialDOL_80150880.cpp:
+    .text start:0x80150880 end:0x80150884
+
+Code/AutoRecovered/TrivialDOL_801508C4.cpp:
+    .text start:0x801508C4 end:0x801508CC
+
+Code/AutoRecovered/TrivialDOL_80150930.cpp:
+    .text start:0x80150930 end:0x80150934
+
+Code/AutoRecovered/TrivialDOL_80152454.cpp:
+    .text start:0x80152454 end:0x80152458
+
+Code/AutoRecovered/TrivialDOL_80152C44.cpp:
+    .text start:0x80152C44 end:0x80152C48
+
+Code/AutoRecovered/TrivialDOL_80152DD8.cpp:
+    .text start:0x80152DD8 end:0x80152DE8
+
+Code/AutoRecovered/TrivialDOL_80153D38.cpp:
+    .text start:0x80153D38 end:0x80153D3C
+
+Code/AutoRecovered/TrivialDOL_8015454C.cpp:
+    .text start:0x8015454C end:0x80154558
+
+Code/AutoRecovered/TrivialDOL_801565F0.cpp:
+    .text start:0x801565F0 end:0x801565F4
+
+Code/AutoRecovered/TrivialDOL_80156794.cpp:
+    .text start:0x80156794 end:0x8015679C
+
+Code/AutoRecovered/TrivialDOL_8015772C.cpp:
+    .text start:0x8015772C end:0x80157734
+
+Code/AutoRecovered/TrivialDOL_80157FA8.cpp:
+    .text start:0x80157FA8 end:0x80157FB4
+
+Code/AutoRecovered/TrivialDOL_80157FB8.cpp:
+    .text start:0x80157FB8 end:0x80157FBC
+
+Code/AutoRecovered/TrivialDOL_80158E78.cpp:
+    .text start:0x80158E78 end:0x80158E7C
+
+Code/AutoRecovered/TrivialDOL_80159AC4.cpp:
+    .text start:0x80159AC4 end:0x80159AD4
+
+Code/AutoRecovered/TrivialDOL_8015A178.cpp:
+    .text start:0x8015A178 end:0x8015A1A4
+
+Code/AutoRecovered/TrivialDOL_8015AA5C.cpp:
+    .text start:0x8015AA5C end:0x8015AA6C
+
+Code/AutoRecovered/TrivialDOL_8015B208.cpp:
+    .text start:0x8015B208 end:0x8015B220
+
+Code/AutoRecovered/TrivialDOL_8015B2A8.cpp:
+    .text start:0x8015B2A8 end:0x8015B2B0
+
+Code/AutoRecovered/TrivialDOL_8015B38C.cpp:
+    .text start:0x8015B38C end:0x8015B394
+
+Code/AutoRecovered/TrivialDOL_8015B494.cpp:
+    .text start:0x8015B494 end:0x8015B4A4
+
+Code/AutoRecovered/TrivialDOL_8015B4CC.cpp:
+    .text start:0x8015B4CC end:0x8015B4D4
+
+Code/AutoRecovered/TrivialDOL_8015B670.cpp:
+    .text start:0x8015B670 end:0x8015B67C
+
+Code/AutoRecovered/TrivialDOL_8015B8E4.cpp:
+    .text start:0x8015B8E4 end:0x8015B8EC
+
+Code/AutoRecovered/TrivialDOL_8015BBE0.cpp:
+    .text start:0x8015BBE0 end:0x8015BBE8
+
+Code/AutoRecovered/TrivialDOL_8015BC30.cpp:
+    .text start:0x8015BC30 end:0x8015BC58
+
+Code/AutoRecovered/TrivialDOL_8015BFB0.cpp:
+    .text start:0x8015BFB0 end:0x8015BFC0
+
+Code/AutoRecovered/TrivialDOL_8015C030.cpp:
+    .text start:0x8015C030 end:0x8015C038
+
+Code/AutoRecovered/TrivialDOL_8015C044.cpp:
+    .text start:0x8015C044 end:0x8015C048
+
+Code/AutoRecovered/TrivialDOL_8015E140.cpp:
+    .text start:0x8015E140 end:0x8015E148
+
+Code/AutoRecovered/TrivialDOL_8016056C.cpp:
+    .text start:0x8016056C end:0x80160574
+
+Code/AutoRecovered/TrivialDOL_80161420.cpp:
+    .text start:0x80161420 end:0x80161424
+
+Code/AutoRecovered/TrivialDOL_80161CB4.cpp:
+    .text start:0x80161CB4 end:0x80161CBC
+
+Code/AutoRecovered/TrivialDOL_80161D8C.cpp:
+    .text start:0x80161D8C end:0x80161DBC
+
+Code/AutoRecovered/TrivialDOL_80162D7C.cpp:
+    .text start:0x80162D7C end:0x80162D80
+
+Code/AutoRecovered/TrivialDOL_80163A1C.cpp:
+    .text start:0x80163A1C end:0x80163A34
+
+Code/AutoRecovered/TrivialDOL_80163D24.cpp:
+    .text start:0x80163D24 end:0x80163D2C
+
+Code/AutoRecovered/TrivialDOL_80163E84.cpp:
+    .text start:0x80163E84 end:0x80163E88
+
+Code/AutoRecovered/TrivialDOL_8016436C.cpp:
+    .text start:0x8016436C end:0x80164370
+
+Code/AutoRecovered/TrivialDOL_80164960.cpp:
+    .text start:0x80164960 end:0x80164964
+
+Code/AutoRecovered/TrivialDOL_80164A00.cpp:
+    .text start:0x80164A00 end:0x80164A08
+
+Code/AutoRecovered/TrivialDOL_80165974.cpp:
+    .text start:0x80165974 end:0x8016597C
+
+Code/AutoRecovered/TrivialDOL_8016598C.cpp:
+    .text start:0x8016598C end:0x801659A4
+
+Code/AutoRecovered/TrivialDOL_80165CB4.cpp:
+    .text start:0x80165CB4 end:0x80165CB8
+
+Code/AutoRecovered/TrivialDOL_80165D5C.cpp:
+    .text start:0x80165D5C end:0x80165D64
+
+Code/AutoRecovered/TrivialDOL_80165F60.cpp:
+    .text start:0x80165F60 end:0x80165F64
+
+Code/AutoRecovered/TrivialDOL_80166008.cpp:
+    .text start:0x80166008 end:0x8016600C
+
+Code/AutoRecovered/TrivialDOL_80166138.cpp:
+    .text start:0x80166138 end:0x8016613C
+
+Code/AutoRecovered/TrivialDOL_80166678.cpp:
+    .text start:0x80166678 end:0x80166680
+
+Code/AutoRecovered/TrivialDOL_80168FF0.cpp:
+    .text start:0x80168FF0 end:0x80168FF4
+
+Code/AutoRecovered/TrivialDOL_80169260.cpp:
+    .text start:0x80169260 end:0x80169268
+
+Code/AutoRecovered/TrivialDOL_80169348.cpp:
+    .text start:0x80169348 end:0x8016934C
+
+Code/AutoRecovered/TrivialDOL_80169674.cpp:
+    .text start:0x80169674 end:0x8016967C
+
+Code/AutoRecovered/TrivialDOL_801781E8.cpp:
+    .text start:0x801781E8 end:0x801781F0
+
+Code/AutoRecovered/TrivialDOL_8017B9BC.cpp:
+    .text start:0x8017B9BC end:0x8017B9C4
+
+Code/AutoRecovered/TrivialDOL_8017ED60.cpp:
+    .text start:0x8017ED60 end:0x8017ED68
+
+Code/AutoRecovered/TrivialDOL_8018B260.cpp:
+    .text start:0x8018B260 end:0x8018B26C
+
+Code/AutoRecovered/TrivialDOL_801977B4.cpp:
+    .text start:0x801977B4 end:0x801977B8
+
+Code/AutoRecovered/TrivialDOL_8019B214.cpp:
+    .text start:0x8019B214 end:0x8019B218
+
+Code/AutoRecovered/TrivialDOL_8019CFB8.cpp:
+    .text start:0x8019CFB8 end:0x8019CFBC
+
+Code/AutoRecovered/TrivialDOL_8019D338.cpp:
+    .text start:0x8019D338 end:0x8019D340
+
+Code/AutoRecovered/TrivialDOL_801A24E0.cpp:
+    .text start:0x801A24E0 end:0x801A24E8
+
+Code/AutoRecovered/TrivialDOL_801A478C.cpp:
+    .text start:0x801A478C end:0x801A4794
+
+Code/AutoRecovered/TrivialDOL_801A6B94.cpp:
+    .text start:0x801A6B94 end:0x801A6B9C
+
+Code/AutoRecovered/TrivialDOL_801ACC30.cpp:
+    .text start:0x801ACC30 end:0x801ACC38
+
+Code/AutoRecovered/TrivialDOL_801AD4A0.cpp:
+    .text start:0x801AD4A0 end:0x801AD4A4
+
+Code/AutoRecovered/TrivialDOL_801AE8B0.cpp:
+    .text start:0x801AE8B0 end:0x801AE8B4
+
+Code/AutoRecovered/TrivialDOL_801AEF80.cpp:
+    .text start:0x801AEF80 end:0x801AEF84
+
+Code/AutoRecovered/TrivialDOL_801AEF88.cpp:
+    .text start:0x801AEF88 end:0x801AEF8C
+
+Code/AutoRecovered/TrivialDOL_801AEF98.cpp:
+    .text start:0x801AEF98 end:0x801AEF9C
+
+Code/AutoRecovered/TrivialDOL_801AEFAC.cpp:
+    .text start:0x801AEFAC end:0x801AEFB0
+
+Code/AutoRecovered/TrivialDOL_801AEFB4.cpp:
+    .text start:0x801AEFB4 end:0x801AEFB8
+
+Code/AutoRecovered/TrivialDOL_801AEFBC.cpp:
+    .text start:0x801AEFBC end:0x801AEFC0
+
+Code/AutoRecovered/TrivialDOL_801AEFC4.cpp:
+    .text start:0x801AEFC4 end:0x801AEFF8
+
+Code/AutoRecovered/TrivialDOL_801AF210.cpp:
+    .text start:0x801AF210 end:0x801AF214
+
+Code/AutoRecovered/TrivialDOL_801AFA0C.cpp:
+    .text start:0x801AFA0C end:0x801AFA14
+
+Code/AutoRecovered/TrivialDOL_801B544C.cpp:
+    .text start:0x801B544C end:0x801B5454
+
+Code/AutoRecovered/TrivialDOL_801B9A30.cpp:
+    .text start:0x801B9A30 end:0x801B9A38
+
+Code/AutoRecovered/TrivialDOL_801B9AD0.cpp:
+    .text start:0x801B9AD0 end:0x801B9AD8
+
+Code/AutoRecovered/TrivialDOL_801BC18C.cpp:
+    .text start:0x801BC18C end:0x801BC194
+
+Code/AutoRecovered/TrivialDOL_801BC228.cpp:
+    .text start:0x801BC228 end:0x801BC22C
+
+Code/AutoRecovered/TrivialDOL_801BC4D4.cpp:
+    .text start:0x801BC4D4 end:0x801BC4D8
+
+Code/AutoRecovered/TrivialDOL_801BDAB0.cpp:
+    .text start:0x801BDAB0 end:0x801BDAB8
+
+Code/AutoRecovered/TrivialDOL_801BDBB4.cpp:
+    .text start:0x801BDBB4 end:0x801BDBBC
+
+Code/AutoRecovered/TrivialDOL_801C2318.cpp:
+    .text start:0x801C2318 end:0x801C2320
+
+Code/AutoRecovered/TrivialDOL_801C2848.cpp:
+    .text start:0x801C2848 end:0x801C2850
+
+Code/AutoRecovered/TrivialDOL_801C2BA8.cpp:
+    .text start:0x801C2BA8 end:0x801C2BB0
+
+Code/AutoRecovered/TrivialDOL_801C45C0.cpp:
+    .text start:0x801C45C0 end:0x801C45C8
+
+Code/AutoRecovered/TrivialDOL_801D3680.cpp:
+    .text start:0x801D3680 end:0x801D3684
+
+Code/AutoRecovered/TrivialDOL_801D4E44.cpp:
+    .text start:0x801D4E44 end:0x801D4E4C
+
+Code/AutoRecovered/TrivialDOL_801D4E74.cpp:
+    .text start:0x801D4E74 end:0x801D4E7C
+
+Code/AutoRecovered/TrivialDOL_801DF724.cpp:
+    .text start:0x801DF724 end:0x801DF734
+
+Code/AutoRecovered/TrivialDOL_801E1320.cpp:
+    .text start:0x801E1320 end:0x801E1328
+
+Code/AutoRecovered/TrivialDOL_801E1C98.cpp:
+    .text start:0x801E1C98 end:0x801E1C9C
+
+Code/AutoRecovered/TrivialDOL_801E24DC.cpp:
+    .text start:0x801E24DC end:0x801E24E0
+
+Code/AutoRecovered/TrivialDOL_801E49E0.cpp:
+    .text start:0x801E49E0 end:0x801E49E4
+
+Code/AutoRecovered/TrivialDOL_801E4B98.cpp:
+    .text start:0x801E4B98 end:0x801E4BA0
+
+Code/AutoRecovered/TrivialDOL_801E4D5C.cpp:
+    .text start:0x801E4D5C end:0x801E4D64
+
+Code/AutoRecovered/TrivialDOL_801E85A4.cpp:
+    .text start:0x801E85A4 end:0x801E85A8
+
+Code/AutoRecovered/TrivialDOL_801EA2CC.cpp:
+    .text start:0x801EA2CC end:0x801EA2D4
+
+Code/AutoRecovered/TrivialDOL_801EA2F8.cpp:
+    .text start:0x801EA2F8 end:0x801EA2FC
+
+Code/AutoRecovered/TrivialDOL_801EADE4.cpp:
+    .text start:0x801EADE4 end:0x801EADE8
+
+Code/AutoRecovered/TrivialDOL_801EBB7C.cpp:
+    .text start:0x801EBB7C end:0x801EBB84
+
+Code/AutoRecovered/TrivialDOL_801EC704.cpp:
+    .text start:0x801EC704 end:0x801EC708
+
+Code/AutoRecovered/TrivialDOL_801ECCEC.cpp:
+    .text start:0x801ECCEC end:0x801ECCF4
+
+Code/AutoRecovered/TrivialDOL_801ED324.cpp:
+    .text start:0x801ED324 end:0x801ED328
+
+Code/AutoRecovered/TrivialDOL_801ED7C8.cpp:
+    .text start:0x801ED7C8 end:0x801ED7CC
+
+Code/AutoRecovered/TrivialDOL_801EEE74.cpp:
+    .text start:0x801EEE74 end:0x801EEE78
+
+Code/AutoRecovered/TrivialDOL_801EFA3C.cpp:
+    .text start:0x801EFA3C end:0x801EFA40
+
+Code/AutoRecovered/TrivialDOL_801F121C.cpp:
+    .text start:0x801F121C end:0x801F1220
+
+Code/AutoRecovered/TrivialDOL_801F3230.cpp:
+    .text start:0x801F3230 end:0x801F3238
+
+Code/AutoRecovered/TrivialDOL_801F357C.cpp:
+    .text start:0x801F357C end:0x801F3584
+
+Code/AutoRecovered/TrivialDOL_801F36E8.cpp:
+    .text start:0x801F36E8 end:0x801F36EC
+
+Code/AutoRecovered/TrivialDOL_801F3C0C.cpp:
+    .text start:0x801F3C0C end:0x801F3C18
+
+Code/AutoRecovered/TrivialDOL_801F3D90.cpp:
+    .text start:0x801F3D90 end:0x801F3D94
+
+Code/AutoRecovered/TrivialDOL_801F5154.cpp:
+    .text start:0x801F5154 end:0x801F515C
+
+Code/AutoRecovered/TrivialDOL_801F52DC.cpp:
+    .text start:0x801F52DC end:0x801F52E0
+
+Code/AutoRecovered/TrivialDOL_801FD824.cpp:
+    .text start:0x801FD824 end:0x801FD828
+
+Code/AutoRecovered/TrivialDOL_801FEA6C.cpp:
+    .text start:0x801FEA6C end:0x801FEA74
+
+Code/AutoRecovered/TrivialDOL_801FEE04.cpp:
+    .text start:0x801FEE04 end:0x801FEE08
+
+Code/AutoRecovered/TrivialDOL_801FF798.cpp:
+    .text start:0x801FF798 end:0x801FF7A4
+
+Code/AutoRecovered/TrivialDOL_802018DC.cpp:
+    .text start:0x802018DC end:0x802018E4
+
+Code/AutoRecovered/TrivialDOL_802019A0.cpp:
+    .text start:0x802019A0 end:0x802019A4
+
+Code/AutoRecovered/TrivialDOL_80206AC8.cpp:
+    .text start:0x80206AC8 end:0x80206ACC
+
+Code/AutoRecovered/TrivialDOL_802070A8.cpp:
+    .text start:0x802070A8 end:0x802070AC
+
+Code/AutoRecovered/TrivialDOL_8020B214.cpp:
+    .text start:0x8020B214 end:0x8020B218
+
+Code/AutoRecovered/TrivialDOL_8020DE2C.cpp:
+    .text start:0x8020DE2C end:0x8020DE34
+
+Code/AutoRecovered/TrivialDOL_802101C0.cpp:
+    .text start:0x802101C0 end:0x802101C4
+
+Code/AutoRecovered/TrivialDOL_802118B8.cpp:
+    .text start:0x802118B8 end:0x802118C0
+
+Code/AutoRecovered/TrivialDOL_80212414.cpp:
+    .text start:0x80212414 end:0x8021241C
+
+Code/AutoRecovered/TrivialDOL_80214F0C.cpp:
+    .text start:0x80214F0C end:0x80214F14
+
+Code/AutoRecovered/TrivialDOL_80214F40.cpp:
+    .text start:0x80214F40 end:0x80214F48
+
+Code/AutoRecovered/TrivialDOL_80214F74.cpp:
+    .text start:0x80214F74 end:0x80214F78
+
+Code/AutoRecovered/TrivialDOL_80214FA4.cpp:
+    .text start:0x80214FA4 end:0x80214FA8
+
+Code/AutoRecovered/TrivialDOL_80216464.cpp:
+    .text start:0x80216464 end:0x8021646C
+
+Code/AutoRecovered/TrivialDOL_80216894.cpp:
+    .text start:0x80216894 end:0x8021689C
+
+Code/AutoRecovered/TrivialDOL_8021BE58.cpp:
+    .text start:0x8021BE58 end:0x8021BE60
+
+Code/AutoRecovered/TrivialDOL_8021BEE0.cpp:
+    .text start:0x8021BEE0 end:0x8021BEE4
+
+Code/AutoRecovered/TrivialDOL_8021C894.cpp:
+    .text start:0x8021C894 end:0x8021C89C
+
+Code/AutoRecovered/TrivialDOL_8021DBB4.cpp:
+    .text start:0x8021DBB4 end:0x8021DBBC
+
+Code/AutoRecovered/TrivialDOL_8021DC34.cpp:
+    .text start:0x8021DC34 end:0x8021DC3C
+
+Code/AutoRecovered/TrivialDOL_8021E0C8.cpp:
+    .text start:0x8021E0C8 end:0x8021E0D8
+
+Code/AutoRecovered/TrivialDOL_8021E18C.cpp:
+    .text start:0x8021E18C end:0x8021E19C
+
+Code/AutoRecovered/TrivialDOL_8021EDD4.cpp:
+    .text start:0x8021EDD4 end:0x8021EDDC
+
+Code/AutoRecovered/TrivialDOL_8021F17C.cpp:
+    .text start:0x8021F17C end:0x8021F18C
+
+Code/AutoRecovered/TrivialDOL_8021F1E8.cpp:
+    .text start:0x8021F1E8 end:0x8021F1F8
+
+Code/AutoRecovered/TrivialDOL_8021F66C.cpp:
+    .text start:0x8021F66C end:0x8021F670
+
+Code/AutoRecovered/TrivialDOL_8021F968.cpp:
+    .text start:0x8021F968 end:0x8021F978
+
+Code/AutoRecovered/TrivialDOL_802228B0.cpp:
+    .text start:0x802228B0 end:0x802228B8
+
+Code/AutoRecovered/TrivialDOL_80222A5C.cpp:
+    .text start:0x80222A5C end:0x80222A64
+
+Code/AutoRecovered/TrivialDOL_802238B8.cpp:
+    .text start:0x802238B8 end:0x802238BC
+
+Code/AutoRecovered/TrivialDOL_80226650.cpp:
+    .text start:0x80226650 end:0x80226654
+
+Code/AutoRecovered/TrivialDOL_8022670C.cpp:
+    .text start:0x8022670C end:0x80226710
+
+Code/AutoRecovered/TrivialDOL_80227934.cpp:
+    .text start:0x80227934 end:0x8022793C
+
+Code/AutoRecovered/TrivialDOL_802279F0.cpp:
+    .text start:0x802279F0 end:0x802279F8
+
+Code/AutoRecovered/TrivialDOL_80227B24.cpp:
+    .text start:0x80227B24 end:0x80227B34
+
+Code/AutoRecovered/TrivialDOL_802280BC.cpp:
+    .text start:0x802280BC end:0x802280CC
+
+Code/AutoRecovered/TrivialDOL_802280DC.cpp:
+    .text start:0x802280DC end:0x802280EC
+
+Code/AutoRecovered/TrivialDOL_8022A30C.cpp:
+    .text start:0x8022A30C end:0x8022A310
+
+Code/AutoRecovered/TrivialDOL_8022A54C.cpp:
+    .text start:0x8022A54C end:0x8022A550
+
+Code/AutoRecovered/TrivialDOL_8022A598.cpp:
+    .text start:0x8022A598 end:0x8022A59C
+
+Code/AutoRecovered/TrivialDOL_8022BB7C.cpp:
+    .text start:0x8022BB7C end:0x8022BB80
+
+Code/AutoRecovered/TrivialDOL_8022ED6C.cpp:
+    .text start:0x8022ED6C end:0x8022ED74
+
+Code/AutoRecovered/TrivialDOL_80236490.cpp:
+    .text start:0x80236490 end:0x80236494
+
+Code/AutoRecovered/TrivialDOL_802364C4.cpp:
+    .text start:0x802364C4 end:0x802364C8
+
+Code/AutoRecovered/TrivialDOL_8023990C.cpp:
+    .text start:0x8023990C end:0x80239910
+
+Code/AutoRecovered/TrivialDOL_8023B3C8.cpp:
+    .text start:0x8023B3C8 end:0x8023B3CC
+
+Code/AutoRecovered/TrivialDOL_8023D77C.cpp:
+    .text start:0x8023D77C end:0x8023D780
+
+Code/AutoRecovered/TrivialDOL_802401A0.cpp:
+    .text start:0x802401A0 end:0x802401A8
+
+Code/AutoRecovered/TrivialDOL_80242350.cpp:
+    .text start:0x80242350 end:0x80242354
+
+Code/AutoRecovered/TrivialDOL_80242388.cpp:
+    .text start:0x80242388 end:0x80242398
+
+Code/AutoRecovered/TrivialDOL_80244B00.cpp:
+    .text start:0x80244B00 end:0x80244B0C
+
+Code/AutoRecovered/TrivialDOL_80244B24.cpp:
+    .text start:0x80244B24 end:0x80244B38
+
+Code/AutoRecovered/TrivialDOL_80244DF4.cpp:
+    .text start:0x80244DF4 end:0x80244E08
+
+Code/AutoRecovered/TrivialDOL_80245040.cpp:
+    .text start:0x80245040 end:0x80245044
+
+Code/AutoRecovered/TrivialDOL_8024646C.cpp:
+    .text start:0x8024646C end:0x80246470
+
+Code/AutoRecovered/TrivialDOL_8024E9B0.cpp:
+    .text start:0x8024E9B0 end:0x8024E9B8
+
+Code/AutoRecovered/TrivialDOL_80250E4C.cpp:
+    .text start:0x80250E4C end:0x80250E5C
+
+Code/AutoRecovered/TrivialDOL_8025310C.cpp:
+    .text start:0x8025310C end:0x80253114
+
+Code/AutoRecovered/TrivialDOL_802535E8.cpp:
+    .text start:0x802535E8 end:0x802535F0
+
+Code/AutoRecovered/TrivialDOL_80258054.cpp:
+    .text start:0x80258054 end:0x8025805C
+
+Code/AutoRecovered/TrivialDOL_8025A018.cpp:
+    .text start:0x8025A018 end:0x8025A020
+
+Code/AutoRecovered/TrivialDOL_8026368C.cpp:
+    .text start:0x8026368C end:0x80263690
+
+Code/AutoRecovered/TrivialDOL_80263868.cpp:
+    .text start:0x80263868 end:0x8026387C
+
+Code/AutoRecovered/TrivialDOL_80263C04.cpp:
+    .text start:0x80263C04 end:0x80263C0C
+
+Code/AutoRecovered/TrivialDOL_80264510.cpp:
+    .text start:0x80264510 end:0x80264518
+
+Code/AutoRecovered/TrivialDOL_802645D8.cpp:
+    .text start:0x802645D8 end:0x802645DC
+
+Code/AutoRecovered/TrivialDOL_80269DB8.cpp:
+    .text start:0x80269DB8 end:0x80269DC0
+
+Code/AutoRecovered/TrivialDOL_8026DE0C.cpp:
+    .text start:0x8026DE0C end:0x8026DE14
+
+Code/AutoRecovered/TrivialDOL_8026DE7C.cpp:
+    .text start:0x8026DE7C end:0x8026DE84
+
+Code/AutoRecovered/TrivialDOL_8026EEF4.cpp:
+    .text start:0x8026EEF4 end:0x8026EEF8
+
+Code/AutoRecovered/TrivialDOL_8026F080.cpp:
+    .text start:0x8026F080 end:0x8026F088
+
+Code/AutoRecovered/TrivialDOL_80271CBC.cpp:
+    .text start:0x80271CBC end:0x80271CCC
+
+Code/AutoRecovered/TrivialDOL_80272F00.cpp:
+    .text start:0x80272F00 end:0x80272F04
+
+Code/AutoRecovered/TrivialDOL_802730AC.cpp:
+    .text start:0x802730AC end:0x802730B0
+
+Code/AutoRecovered/TrivialDOL_80273264.cpp:
+    .text start:0x80273264 end:0x8027326C
+
+Code/AutoRecovered/TrivialDOL_802738FC.cpp:
+    .text start:0x802738FC end:0x80273900
+
+Code/AutoRecovered/TrivialDOL_802756B4.cpp:
+    .text start:0x802756B4 end:0x802756B8
+
+Code/AutoRecovered/TrivialDOL_802762BC.cpp:
+    .text start:0x802762BC end:0x802762C4
+
+Code/AutoRecovered/TrivialDOL_802776CC.cpp:
+    .text start:0x802776CC end:0x802776D4
+
+Code/AutoRecovered/TrivialDOL_80277D30.cpp:
+    .text start:0x80277D30 end:0x80277D38
+
+Code/AutoRecovered/TrivialDOL_802780CC.cpp:
+    .text start:0x802780CC end:0x802780D4
+
+Code/AutoRecovered/TrivialDOL_80278BC0.cpp:
+    .text start:0x80278BC0 end:0x80278BC8
+
+Code/AutoRecovered/TrivialDOL_80279BB4.cpp:
+    .text start:0x80279BB4 end:0x80279BBC
+
+Code/AutoRecovered/TrivialDOL_8027A800.cpp:
+    .text start:0x8027A800 end:0x8027A808
+
+Code/AutoRecovered/TrivialDOL_8027AB88.cpp:
+    .text start:0x8027AB88 end:0x8027AB90
+
+Code/AutoRecovered/TrivialDOL_8027B4A0.cpp:
+    .text start:0x8027B4A0 end:0x8027B4A8
+
+Code/AutoRecovered/TrivialDOL_8027C2D4.cpp:
+    .text start:0x8027C2D4 end:0x8027C2E4
+
+Code/AutoRecovered/TrivialDOL_8027C310.cpp:
+    .text start:0x8027C310 end:0x8027C314
+
+Code/AutoRecovered/TrivialDOL_8027C7C0.cpp:
+    .text start:0x8027C7C0 end:0x8027C7C8
+
+Code/AutoRecovered/TrivialDOL_8027CCB0.cpp:
+    .text start:0x8027CCB0 end:0x8027CCB8
+
+Code/AutoRecovered/TrivialDOL_8027DEEC.cpp:
+    .text start:0x8027DEEC end:0x8027DEF4
+
+Code/AutoRecovered/TrivialDOL_8027E904.cpp:
+    .text start:0x8027E904 end:0x8027E90C
+
+Code/AutoRecovered/TrivialDOL_80280860.cpp:
+    .text start:0x80280860 end:0x80280868
+
+Code/AutoRecovered/TrivialDOL_80280ADC.cpp:
+    .text start:0x80280ADC end:0x80280AE4
+
+Code/AutoRecovered/TrivialDOL_80281424.cpp:
+    .text start:0x80281424 end:0x8028142C
+
+Code/AutoRecovered/TrivialDOL_80281A0C.cpp:
+    .text start:0x80281A0C end:0x80281A14
+
+Code/AutoRecovered/TrivialDOL_80282840.cpp:
+    .text start:0x80282840 end:0x80282844
+
+Code/AutoRecovered/TrivialDOL_80283D20.cpp:
+    .text start:0x80283D20 end:0x80283D28
+
+Code/AutoRecovered/TrivialDOL_802845B0.cpp:
+    .text start:0x802845B0 end:0x802845C0
+
+Code/AutoRecovered/TrivialDOL_802845EC.cpp:
+    .text start:0x802845EC end:0x802845F4
+
+Code/AutoRecovered/TrivialDOL_80284BF8.cpp:
+    .text start:0x80284BF8 end:0x80284C04
+
+Code/AutoRecovered/TrivialDOL_802853D4.cpp:
+    .text start:0x802853D4 end:0x802853DC
+
+Code/AutoRecovered/TrivialDOL_80285874.cpp:
+    .text start:0x80285874 end:0x8028587C
+
+Code/AutoRecovered/TrivialDOL_80285B78.cpp:
+    .text start:0x80285B78 end:0x80285B80
+
+Code/AutoRecovered/TrivialDOL_80285BF8.cpp:
+    .text start:0x80285BF8 end:0x80285C00
+
+Code/AutoRecovered/TrivialDOL_80285FB8.cpp:
+    .text start:0x80285FB8 end:0x80285FBC
+
+Code/AutoRecovered/TrivialDOL_80285FC0.cpp:
+    .text start:0x80285FC0 end:0x80285FC4
+
+Code/AutoRecovered/TrivialDOL_80285FC8.cpp:
+    .text start:0x80285FC8 end:0x80285FD0
+
+Code/AutoRecovered/TrivialDOL_80285FD4.cpp:
+    .text start:0x80285FD4 end:0x80285FD8
+
+Code/AutoRecovered/TrivialDOL_802860A0.cpp:
+    .text start:0x802860A0 end:0x802860A4
+
+Code/AutoRecovered/TrivialDOL_802860D0.cpp:
+    .text start:0x802860D0 end:0x802860E0
+
+Code/AutoRecovered/TrivialDOL_80288A58.cpp:
+    .text start:0x80288A58 end:0x80288A5C
+
+Code/AutoRecovered/TrivialDOL_8028B684.cpp:
+    .text start:0x8028B684 end:0x8028B694
+
+Code/AutoRecovered/TrivialDOL_8028B734.cpp:
+    .text start:0x8028B734 end:0x8028B744
+
+Code/AutoRecovered/TrivialDOL_8028F4F0.cpp:
+    .text start:0x8028F4F0 end:0x8028F4F8
+
+Code/AutoRecovered/TrivialDOL_8028F5CC.cpp:
+    .text start:0x8028F5CC end:0x8028F5D0
+
+Code/AutoRecovered/TrivialDOL_80292A18.cpp:
+    .text start:0x80292A18 end:0x80292A20
+
+Code/AutoRecovered/TrivialDOL_802949D4.cpp:
+    .text start:0x802949D4 end:0x802949EC
+
+Code/AutoRecovered/TrivialDOL_80297124.cpp:
+    .text start:0x80297124 end:0x8029712C
+
+Code/AutoRecovered/TrivialDOL_8029DC0C.cpp:
+    .text start:0x8029DC0C end:0x8029DC14
+
+Code/AutoRecovered/TrivialDOL_802A0984.cpp:
+    .text start:0x802A0984 end:0x802A0988
+
+Code/AutoRecovered/TrivialDOL_802A1044.cpp:
+    .text start:0x802A1044 end:0x802A1054
+
+Code/AutoRecovered/TrivialDOL_802A219C.cpp:
+    .text start:0x802A219C end:0x802A21A0
+
+Code/AutoRecovered/TrivialDOL_802A2340.cpp:
+    .text start:0x802A2340 end:0x802A234C
+
+Code/AutoRecovered/TrivialDOL_802A2350.cpp:
+    .text start:0x802A2350 end:0x802A235C
+
+Code/AutoRecovered/TrivialDOL_802A2360.cpp:
+    .text start:0x802A2360 end:0x802A2364
+
+Code/AutoRecovered/TrivialDOL_802A2B8C.cpp:
+    .text start:0x802A2B8C end:0x802A2B90
+
+Code/AutoRecovered/TrivialDOL_802A2B94.cpp:
+    .text start:0x802A2B94 end:0x802A2B9C
+
+Code/AutoRecovered/TrivialDOL_802A3020.cpp:
+    .text start:0x802A3020 end:0x802A3028
+
+Code/AutoRecovered/TrivialDOL_802A47B8.cpp:
+    .text start:0x802A47B8 end:0x802A47C0
+
+Code/AutoRecovered/TrivialDOL_802A487C.cpp:
+    .text start:0x802A487C end:0x802A4888
+
+Code/AutoRecovered/TrivialDOL_802A49B4.cpp:
+    .text start:0x802A49B4 end:0x802A49B8
+
+Code/AutoRecovered/TrivialDOL_802A4B64.cpp:
+    .text start:0x802A4B64 end:0x802A4B68
+
+Code/AutoRecovered/TrivialDOL_802A5304.cpp:
+    .text start:0x802A5304 end:0x802A530C
+
+Code/AutoRecovered/TrivialDOL_802A5328.cpp:
+    .text start:0x802A5328 end:0x802A532C
+
+Code/AutoRecovered/TrivialDOL_802A5348.cpp:
+    .text start:0x802A5348 end:0x802A534C
+
+Code/AutoRecovered/TrivialDOL_802A537C.cpp:
+    .text start:0x802A537C end:0x802A5458
+
+Code/AutoRecovered/TrivialDOL_802A6818.cpp:
+    .text start:0x802A6818 end:0x802A6828
+
+Code/AutoRecovered/TrivialDOL_802A68B0.cpp:
+    .text start:0x802A68B0 end:0x802A68BC
+
+Code/AutoRecovered/TrivialDOL_802A68C4.cpp:
+    .text start:0x802A68C4 end:0x802A68CC
+
+Code/AutoRecovered/TrivialDOL_802A6FF0.cpp:
+    .text start:0x802A6FF0 end:0x802A7000
+
+Code/AutoRecovered/TrivialDOL_802A70D8.cpp:
+    .text start:0x802A70D8 end:0x802A70E0
+
+Code/AutoRecovered/TrivialDOL_802A7110.cpp:
+    .text start:0x802A7110 end:0x802A7118
+
+Code/AutoRecovered/TrivialDOL_802A79BC.cpp:
+    .text start:0x802A79BC end:0x802A79CC
+
+Code/AutoRecovered/TrivialDOL_802A7AEC.cpp:
+    .text start:0x802A7AEC end:0x802A7AF4
+
+Code/AutoRecovered/TrivialDOL_802A7B20.cpp:
+    .text start:0x802A7B20 end:0x802A7B28
+
+Code/AutoRecovered/TrivialDOL_802A7CB4.cpp:
+    .text start:0x802A7CB4 end:0x802A7CC0
+
+Code/AutoRecovered/TrivialDOL_802A7CCC.cpp:
+    .text start:0x802A7CCC end:0x802A7CD0
+
+Code/AutoRecovered/TrivialDOL_802A7EB8.cpp:
+    .text start:0x802A7EB8 end:0x802A7EC0
+
+Code/AutoRecovered/TrivialDOL_802A7EF0.cpp:
+    .text start:0x802A7EF0 end:0x802A7EF8
+
+Code/AutoRecovered/TrivialDOL_802A8364.cpp:
+    .text start:0x802A8364 end:0x802A836C
+
+Code/AutoRecovered/TrivialDOL_802A8398.cpp:
+    .text start:0x802A8398 end:0x802A83A0
+
+Code/AutoRecovered/TrivialDOL_802A89FC.cpp:
+    .text start:0x802A89FC end:0x802A8A0C
+
+Code/AutoRecovered/TrivialDOL_802A8CA0.cpp:
+    .text start:0x802A8CA0 end:0x802A8CA8
+
+Code/AutoRecovered/TrivialDOL_802A8D8C.cpp:
+    .text start:0x802A8D8C end:0x802A8D94
+
+Code/AutoRecovered/TrivialDOL_802A8D98.cpp:
+    .text start:0x802A8D98 end:0x802A8DA0
+
+Code/AutoRecovered/TrivialDOL_802A9350.cpp:
+    .text start:0x802A9350 end:0x802A9358
+
+Code/AutoRecovered/TrivialDOL_802A9444.cpp:
+    .text start:0x802A9444 end:0x802A944C
+
+Code/AutoRecovered/TrivialDOL_802A9450.cpp:
+    .text start:0x802A9450 end:0x802A9458
+
+Code/AutoRecovered/TrivialDOL_802A9E38.cpp:
+    .text start:0x802A9E38 end:0x802A9E40
+
+Code/AutoRecovered/TrivialDOL_802AA094.cpp:
+    .text start:0x802AA094 end:0x802AA09C
+
+Code/AutoRecovered/TrivialDOL_802AA55C.cpp:
+    .text start:0x802AA55C end:0x802AA560
+
+Code/AutoRecovered/TrivialDOL_802AA8A8.cpp:
+    .text start:0x802AA8A8 end:0x802AA8B0
+
+Code/AutoRecovered/TrivialDOL_802AA8E0.cpp:
+    .text start:0x802AA8E0 end:0x802AA8E8
+
+Code/AutoRecovered/TrivialDOL_802AABFC.cpp:
+    .text start:0x802AABFC end:0x802AAC04
+
+Code/AutoRecovered/TrivialDOL_802AB3A8.cpp:
+    .text start:0x802AB3A8 end:0x802AB3B0
+
+Code/AutoRecovered/TrivialDOL_802AB81C.cpp:
+    .text start:0x802AB81C end:0x802AB820
+
+Code/AutoRecovered/TrivialDOL_802ABCF8.cpp:
+    .text start:0x802ABCF8 end:0x802ABD00
+
+Code/AutoRecovered/TrivialDOL_802ABE68.cpp:
+    .text start:0x802ABE68 end:0x802ABE70
+
+Code/AutoRecovered/TrivialDOL_802AC444.cpp:
+    .text start:0x802AC444 end:0x802AC448
+
+Code/AutoRecovered/TrivialDOL_802AC808.cpp:
+    .text start:0x802AC808 end:0x802AC814
+
+Code/AutoRecovered/TrivialDOL_802AD110.cpp:
+    .text start:0x802AD110 end:0x802AD118
+
+Code/AutoRecovered/TrivialDOL_802AD938.cpp:
+    .text start:0x802AD938 end:0x802AD948
+
+Code/AutoRecovered/TrivialDOL_802ADE4C.cpp:
+    .text start:0x802ADE4C end:0x802ADE54
+
+Code/AutoRecovered/TrivialDOL_802ADE68.cpp:
+    .text start:0x802ADE68 end:0x802ADE78
+
+Code/AutoRecovered/TrivialDOL_802AE864.cpp:
+    .text start:0x802AE864 end:0x802AE86C
+
+Code/AutoRecovered/TrivialDOL_802AE870.cpp:
+    .text start:0x802AE870 end:0x802AE878
+
+Code/AutoRecovered/TrivialDOL_802B00B4.cpp:
+    .text start:0x802B00B4 end:0x802B00B8
+
+Code/AutoRecovered/TrivialDOL_802B1FE0.cpp:
+    .text start:0x802B1FE0 end:0x802B1FE8
+
+Code/AutoRecovered/TrivialDOL_802B24A8.cpp:
+    .text start:0x802B24A8 end:0x802B24AC
+
+Code/AutoRecovered/TrivialDOL_802B2BC8.cpp:
+    .text start:0x802B2BC8 end:0x802B2BD0
+
+Code/AutoRecovered/TrivialDOL_802B396C.cpp:
+    .text start:0x802B396C end:0x802B3970
+
+Code/AutoRecovered/TrivialDOL_802B3F30.cpp:
+    .text start:0x802B3F30 end:0x802B3F34
+
+Code/AutoRecovered/TrivialDOL_802B403C.cpp:
+    .text start:0x802B403C end:0x802B4040
+
+Code/AutoRecovered/TrivialDOL_802B6208.cpp:
+    .text start:0x802B6208 end:0x802B6214
+
+Code/AutoRecovered/TrivialDOL_802B6F40.cpp:
+    .text start:0x802B6F40 end:0x802B6F48
+
+Code/AutoRecovered/TrivialDOL_802B7C28.cpp:
+    .text start:0x802B7C28 end:0x802B7C38
+
+Code/AutoRecovered/TrivialDOL_802B9164.cpp:
+    .text start:0x802B9164 end:0x802B9168
+
+Code/AutoRecovered/TrivialDOL_802B928C.cpp:
+    .text start:0x802B928C end:0x802B9294
+
+Code/AutoRecovered/TrivialDOL_802B94C4.cpp:
+    .text start:0x802B94C4 end:0x802B94CC
+
+Code/AutoRecovered/TrivialDOL_802B956C.cpp:
+    .text start:0x802B956C end:0x802B9574
+
+Code/AutoRecovered/TrivialDOL_802B9614.cpp:
+    .text start:0x802B9614 end:0x802B9630
+
+Code/AutoRecovered/TrivialDOL_802BBFF4.cpp:
+    .text start:0x802BBFF4 end:0x802BBFFC
+
+Code/AutoRecovered/TrivialDOL_802BC1DC.cpp:
+    .text start:0x802BC1DC end:0x802BC1E4
+
+Code/AutoRecovered/TrivialDOL_802BC440.cpp:
+    .text start:0x802BC440 end:0x802BC448
+
+Code/AutoRecovered/TrivialDOL_802BED48.cpp:
+    .text start:0x802BED48 end:0x802BED50
+
+Code/AutoRecovered/TrivialDOL_802BF1D8.cpp:
+    .text start:0x802BF1D8 end:0x802BF1E0
+
+Code/AutoRecovered/TrivialDOL_802C01B8.cpp:
+    .text start:0x802C01B8 end:0x802C01BC
+
+Code/AutoRecovered/TrivialDOL_802C0B00.cpp:
+    .text start:0x802C0B00 end:0x802C0B04
+
+Code/AutoRecovered/TrivialDOL_802C1164.cpp:
+    .text start:0x802C1164 end:0x802C1168
+
+Code/AutoRecovered/TrivialDOL_802C13A4.cpp:
+    .text start:0x802C13A4 end:0x802C13AC
+
+Code/AutoRecovered/TrivialDOL_802C26FC.cpp:
+    .text start:0x802C26FC end:0x802C2700
+
+Code/AutoRecovered/TrivialDOL_802C2784.cpp:
+    .text start:0x802C2784 end:0x802C2788
+
+Code/AutoRecovered/TrivialDOL_802C2CE8.cpp:
+    .text start:0x802C2CE8 end:0x802C2CF0
+
+Code/AutoRecovered/TrivialDOL_802C7F54.cpp:
+    .text start:0x802C7F54 end:0x802C7F5C
+
+Code/AutoRecovered/TrivialDOL_802CAAAC.cpp:
+    .text start:0x802CAAAC end:0x802CAAB4
+
+Code/AutoRecovered/TrivialDOL_802CAE64.cpp:
+    .text start:0x802CAE64 end:0x802CAE70
+
+Code/AutoRecovered/TrivialDOL_802D17B8.cpp:
+    .text start:0x802D17B8 end:0x802D17BC
+
+Code/AutoRecovered/TrivialDOL_802D5744.cpp:
+    .text start:0x802D5744 end:0x802D574C
+
+Code/AutoRecovered/TrivialDOL_802D589C.cpp:
+    .text start:0x802D589C end:0x802D58A4
+
+Code/AutoRecovered/TrivialDOL_802D96E8.cpp:
+    .text start:0x802D96E8 end:0x802D96EC
+
+Code/AutoRecovered/TrivialDOL_802DEB74.cpp:
+    .text start:0x802DEB74 end:0x802DEB7C
+
+Code/AutoRecovered/TrivialDOL_802DEE40.cpp:
+    .text start:0x802DEE40 end:0x802DEE48
+
+Code/AutoRecovered/TrivialDOL_802E07E4.cpp:
+    .text start:0x802E07E4 end:0x802E07FC
+
+Code/AutoRecovered/TrivialDOL_802E0EF4.cpp:
+    .text start:0x802E0EF4 end:0x802E0EFC
+
+Code/AutoRecovered/TrivialDOL_802EDC50.cpp:
+    .text start:0x802EDC50 end:0x802EDC58
+
+Code/AutoRecovered/TrivialDOL_802F55E4.cpp:
+    .text start:0x802F55E4 end:0x802F55F4
+
+Code/AutoRecovered/TrivialDOL_802F6BC8.cpp:
+    .text start:0x802F6BC8 end:0x802F6BD0
+
+Code/AutoRecovered/TrivialDOL_802F6BE4.cpp:
+    .text start:0x802F6BE4 end:0x802F6BFC
+
+Code/AutoRecovered/TrivialDOL_802F7748.cpp:
+    .text start:0x802F7748 end:0x802F7750
+
+Code/AutoRecovered/TrivialDOL_802F78F4.cpp:
+    .text start:0x802F78F4 end:0x802F7904
+
+Code/AutoRecovered/TrivialDOL_802F7DAC.cpp:
+    .text start:0x802F7DAC end:0x802F7DB4
+
+Code/AutoRecovered/TrivialDOL_802F80D4.cpp:
+    .text start:0x802F80D4 end:0x802F80E4
+
+Code/AutoRecovered/TrivialDOL_802F8660.cpp:
+    .text start:0x802F8660 end:0x802F8664
+
+Code/AutoRecovered/TrivialDOL_802F8E1C.cpp:
+    .text start:0x802F8E1C end:0x802F8E20
+
+Code/AutoRecovered/TrivialDOL_802FD664.cpp:
+    .text start:0x802FD664 end:0x802FD66C
+
+Code/AutoRecovered/TrivialDOL_802FD810.cpp:
+    .text start:0x802FD810 end:0x802FD818
+
+Code/AutoRecovered/TrivialDOL_802FDCFC.cpp:
+    .text start:0x802FDCFC end:0x802FDD00
+
+Code/AutoRecovered/TrivialDOL_802FDD08.cpp:
+    .text start:0x802FDD08 end:0x802FDD0C
+
+Code/AutoRecovered/TrivialDOL_802FE328.cpp:
+    .text start:0x802FE328 end:0x802FE32C
+
+Code/AutoRecovered/TrivialDOL_802FEF58.cpp:
+    .text start:0x802FEF58 end:0x802FEF60
+
+Code/AutoRecovered/TrivialDOL_80300210.cpp:
+    .text start:0x80300210 end:0x80300218
+
+Code/AutoRecovered/TrivialDOL_80300BD0.cpp:
+    .text start:0x80300BD0 end:0x80300BD8
+
+Code/AutoRecovered/TrivialDOL_80300D70.cpp:
+    .text start:0x80300D70 end:0x80300D74
+
+Code/AutoRecovered/TrivialDOL_803020E8.cpp:
+    .text start:0x803020E8 end:0x803020EC
+
+Code/AutoRecovered/TrivialDOL_80302580.cpp:
+    .text start:0x80302580 end:0x80302584
+
+Code/AutoRecovered/TrivialDOL_80302E70.cpp:
+    .text start:0x80302E70 end:0x80302E78
+
+Code/AutoRecovered/TrivialDOL_80303240.cpp:
+    .text start:0x80303240 end:0x80303244
+
+Code/AutoRecovered/TrivialDOL_80303250.cpp:
+    .text start:0x80303250 end:0x80303254
+
+Code/AutoRecovered/TrivialDOL_803032D0.cpp:
+    .text start:0x803032D0 end:0x803032D8
+
+Code/AutoRecovered/TrivialDOL_80304740.cpp:
+    .text start:0x80304740 end:0x80304748
+
+Code/AutoRecovered/TrivialDOL_80304FE0.cpp:
+    .text start:0x80304FE0 end:0x80304FE8
+
+Code/AutoRecovered/TrivialDOL_80305840.cpp:
+    .text start:0x80305840 end:0x80305844
+
+Code/AutoRecovered/TrivialDOL_80305850.cpp:
+    .text start:0x80305850 end:0x80305858
+
+Code/AutoRecovered/TrivialDOL_80305980.cpp:
+    .text start:0x80305980 end:0x80305984
+
+Code/AutoRecovered/TrivialDOL_80305990.cpp:
+    .text start:0x80305990 end:0x80305998
+
+Code/AutoRecovered/TrivialDOL_803059A0.cpp:
+    .text start:0x803059A0 end:0x803059A8
+
+Code/AutoRecovered/TrivialDOL_803059B0.cpp:
+    .text start:0x803059B0 end:0x803059B4
+
+Code/AutoRecovered/TrivialDOL_803059C0.cpp:
+    .text start:0x803059C0 end:0x803059C8
+
+Code/AutoRecovered/TrivialDOL_803059D0.cpp:
+    .text start:0x803059D0 end:0x803059D8
+
+Code/AutoRecovered/TrivialDOL_80305EC0.cpp:
+    .text start:0x80305EC0 end:0x80305EC8
+
+Code/AutoRecovered/TrivialDOL_80305F20.cpp:
+    .text start:0x80305F20 end:0x80305F24
+
+Code/AutoRecovered/TrivialDOL_80306370.cpp:
+    .text start:0x80306370 end:0x80306374
+
+Code/AutoRecovered/TrivialDOL_80306400.cpp:
+    .text start:0x80306400 end:0x80306408
+
+Code/AutoRecovered/TrivialDOL_80306B30.cpp:
+    .text start:0x80306B30 end:0x80306B34
+
+Code/AutoRecovered/TrivialDOL_80306B50.cpp:
+    .text start:0x80306B50 end:0x80306B58
+
+Code/AutoRecovered/TrivialDOL_80306B60.cpp:
+    .text start:0x80306B60 end:0x80306B68
+
+Code/AutoRecovered/TrivialDOL_80306B70.cpp:
+    .text start:0x80306B70 end:0x80306B74
+
+Code/AutoRecovered/TrivialDOL_80308220.cpp:
+    .text start:0x80308220 end:0x80308228
+
+Code/AutoRecovered/TrivialDOL_8030AA20.cpp:
+    .text start:0x8030AA20 end:0x8030AA28
+
+Code/AutoRecovered/TrivialDOL_8030AF50.cpp:
+    .text start:0x8030AF50 end:0x8030AF58
+
+Code/AutoRecovered/TrivialDOL_8030C690.cpp:
+    .text start:0x8030C690 end:0x8030C698
+
+Code/AutoRecovered/TrivialDOL_8030C9B0.cpp:
+    .text start:0x8030C9B0 end:0x8030C9B8
+
+Code/AutoRecovered/TrivialDOL_8030DB70.cpp:
+    .text start:0x8030DB70 end:0x8030DB78
+
+Code/AutoRecovered/TrivialDOL_8030EB50.cpp:
+    .text start:0x8030EB50 end:0x8030EB58
+
+Code/AutoRecovered/TrivialDOL_80310170.cpp:
+    .text start:0x80310170 end:0x80310178
+
+Code/AutoRecovered/TrivialDOL_80310180.cpp:
+    .text start:0x80310180 end:0x80310188
+
+Code/AutoRecovered/TrivialDOL_803105C0.cpp:
+    .text start:0x803105C0 end:0x803105C8
+
+Code/AutoRecovered/TrivialDOL_803160EC.cpp:
+    .text start:0x803160EC end:0x803160F0
+
+Code/AutoRecovered/TrivialDOL_80317490.cpp:
+    .text start:0x80317490 end:0x80317494
+
+Code/AutoRecovered/TrivialDOL_80319B10.cpp:
+    .text start:0x80319B10 end:0x80319B18
+
+Code/AutoRecovered/TrivialDOL_8031A320.cpp:
+    .text start:0x8031A320 end:0x8031A324
+
+Code/AutoRecovered/TrivialDOL_8031A650.cpp:
+    .text start:0x8031A650 end:0x8031A658
+
+Code/AutoRecovered/TrivialDOL_8031C810.cpp:
+    .text start:0x8031C810 end:0x8031C814
+
+Code/AutoRecovered/TrivialDOL_8031D2D0.cpp:
+    .text start:0x8031D2D0 end:0x8031D2D4
+
+Code/AutoRecovered/TrivialDOL_8031D450.cpp:
+    .text start:0x8031D450 end:0x8031D458
+
+Code/AutoRecovered/TrivialDOL_8031D460.cpp:
+    .text start:0x8031D460 end:0x8031D468
+
+Code/AutoRecovered/TrivialDOL_8031DA60.cpp:
+    .text start:0x8031DA60 end:0x8031DA68
+
+Code/AutoRecovered/TrivialDOL_8031DAB0.cpp:
+    .text start:0x8031DAB0 end:0x8031DAB8
+
+Code/AutoRecovered/TrivialDOL_8031DAC0.cpp:
+    .text start:0x8031DAC0 end:0x8031DAC8
+
+Code/AutoRecovered/TrivialDOL_8031DAD0.cpp:
+    .text start:0x8031DAD0 end:0x8031DAD4
+
+Code/AutoRecovered/TrivialDOL_8031DAE0.cpp:
+    .text start:0x8031DAE0 end:0x8031DAE4
+
+Code/AutoRecovered/TrivialDOL_8031DB40.cpp:
+    .text start:0x8031DB40 end:0x8031DB44
+
+Code/AutoRecovered/TrivialDOL_8031DBFC.cpp:
+    .text start:0x8031DBFC end:0x8031DC00
+
+Code/AutoRecovered/TrivialDOL_8031DD90.cpp:
+    .text start:0x8031DD90 end:0x8031DD94
+
+Code/AutoRecovered/TrivialDOL_8031E1F0.cpp:
+    .text start:0x8031E1F0 end:0x8031E1F4
+
+Code/AutoRecovered/TrivialDOL_8031E760.cpp:
+    .text start:0x8031E760 end:0x8031E764
+
+Code/AutoRecovered/TrivialDOL_8031E838.cpp:
+    .text start:0x8031E838 end:0x8031E83C
+
+Code/AutoRecovered/TrivialDOL_8031F360.cpp:
+    .text start:0x8031F360 end:0x8031F368
+
+Code/AutoRecovered/TrivialDOL_8031F660.cpp:
+    .text start:0x8031F660 end:0x8031F668
+
+Code/AutoRecovered/TrivialDOL_8031F750.cpp:
+    .text start:0x8031F750 end:0x8031F758
+
+Code/AutoRecovered/TrivialDOL_8031FB50.cpp:
+    .text start:0x8031FB50 end:0x8031FB58
+
+Code/AutoRecovered/TrivialDOL_8031FB60.cpp:
+    .text start:0x8031FB60 end:0x8031FB68
+
+Code/AutoRecovered/TrivialDOL_8031FB70.cpp:
+    .text start:0x8031FB70 end:0x8031FB74
+
+Code/AutoRecovered/TrivialDOL_8031FB80.cpp:
+    .text start:0x8031FB80 end:0x8031FB88
+
+Code/AutoRecovered/TrivialDOL_8031FB90.cpp:
+    .text start:0x8031FB90 end:0x8031FB98
+
+Code/AutoRecovered/TrivialDOL_8031FBA0.cpp:
+    .text start:0x8031FBA0 end:0x8031FBA8
+
+Code/AutoRecovered/TrivialDOL_8031FBB0.cpp:
+    .text start:0x8031FBB0 end:0x8031FBB8
+
+Code/AutoRecovered/TrivialDOL_8031FC60.cpp:
+    .text start:0x8031FC60 end:0x8031FC68
+
+Code/AutoRecovered/TrivialDOL_803200B0.cpp:
+    .text start:0x803200B0 end:0x803200B8
+
+Code/AutoRecovered/TrivialDOL_80320900.cpp:
+    .text start:0x80320900 end:0x80320908
+
+Code/AutoRecovered/TrivialDOL_80320910.cpp:
+    .text start:0x80320910 end:0x80320918
+
+Code/AutoRecovered/TrivialDOL_80321A10.cpp:
+    .text start:0x80321A10 end:0x80321A14
+
+Code/AutoRecovered/TrivialDOL_80321A20.cpp:
+    .text start:0x80321A20 end:0x80321A24
+
+Code/AutoRecovered/TrivialDOL_80321AB0.cpp:
+    .text start:0x80321AB0 end:0x80321AB8
+
+Code/AutoRecovered/TrivialDOL_80323E50.cpp:
+    .text start:0x80323E50 end:0x80323E58
+
+Code/AutoRecovered/TrivialDOL_80328F40.cpp:
+    .text start:0x80328F40 end:0x80328F48
+
+Code/AutoRecovered/TrivialDOL_80329250.cpp:
+    .text start:0x80329250 end:0x80329258
+
+Code/AutoRecovered/TrivialDOL_80329880.cpp:
+    .text start:0x80329880 end:0x80329888
+
+Code/AutoRecovered/TrivialDOL_80329CD0.cpp:
+    .text start:0x80329CD0 end:0x80329CD4
+
+Code/AutoRecovered/TrivialDOL_80329D70.cpp:
+    .text start:0x80329D70 end:0x80329D78
+
+Code/AutoRecovered/TrivialDOL_8032A680.cpp:
+    .text start:0x8032A680 end:0x8032A688
+
+Code/AutoRecovered/TrivialDOL_8032A750.cpp:
+    .text start:0x8032A750 end:0x8032A758
+
+Code/AutoRecovered/TrivialDOL_8032BD00.cpp:
+    .text start:0x8032BD00 end:0x8032BD08
+
+Code/AutoRecovered/TrivialDOL_80331030.cpp:
+    .text start:0x80331030 end:0x80331038
+
+Code/AutoRecovered/TrivialDOL_80331380.cpp:
+    .text start:0x80331380 end:0x80331388
+
+Code/AutoRecovered/TrivialDOL_80331FF0.cpp:
+    .text start:0x80331FF0 end:0x80331FF8
+
+Code/AutoRecovered/TrivialDOL_80332290.cpp:
+    .text start:0x80332290 end:0x80332298
+
+Code/AutoRecovered/TrivialDOL_80332CE0.cpp:
+    .text start:0x80332CE0 end:0x80332CE4
+
+Code/AutoRecovered/TrivialDOL_80336AD4.cpp:
+    .text start:0x80336AD4 end:0x80336AD8
+
+Code/AutoRecovered/TrivialDOL_8033BA40.cpp:
+    .text start:0x8033BA40 end:0x8033BA44
+
+Code/AutoRecovered/TrivialDOL_8033BB50.cpp:
+    .text start:0x8033BB50 end:0x8033BB58
+
+Code/AutoRecovered/TrivialDOL_8033BB60.cpp:
+    .text start:0x8033BB60 end:0x8033BB68
+
+Code/AutoRecovered/TrivialDOL_8033DAF0.cpp:
+    .text start:0x8033DAF0 end:0x8033DAF4
+
+Code/AutoRecovered/TrivialDOL_8033DB00.cpp:
+    .text start:0x8033DB00 end:0x8033DB08
+
+Code/AutoRecovered/TrivialDOL_8033E770.cpp:
+    .text start:0x8033E770 end:0x8033E778
+
+Code/AutoRecovered/TrivialDOL_8033F1D0.cpp:
+    .text start:0x8033F1D0 end:0x8033F1D8
+
+Code/AutoRecovered/TrivialDOL_8033F4E0.cpp:
+    .text start:0x8033F4E0 end:0x8033F4E8
+
+Code/AutoRecovered/TrivialDOL_8034A490.cpp:
+    .text start:0x8034A490 end:0x8034A494
+
+Code/AutoRecovered/TrivialDOL_8034A800.cpp:
+    .text start:0x8034A800 end:0x8034A804
+
+Code/AutoRecovered/TrivialDOL_8034BCA0.cpp:
+    .text start:0x8034BCA0 end:0x8034BCA8
+
+Code/AutoRecovered/TrivialDOL_8034F7D0.cpp:
+    .text start:0x8034F7D0 end:0x8034F7D8
+
+Code/AutoRecovered/TrivialDOL_8034F800.cpp:
+    .text start:0x8034F800 end:0x8034F808
+
+Code/AutoRecovered/TrivialDOL_8034F810.cpp:
+    .text start:0x8034F810 end:0x8034F818
+
+Code/AutoRecovered/TrivialDOL_8034F840.cpp:
+    .text start:0x8034F840 end:0x8034F848
+
+Code/AutoRecovered/TrivialDOL_80353060.cpp:
+    .text start:0x80353060 end:0x80353068
+
+Code/AutoRecovered/TrivialDOL_80354DF0.cpp:
+    .text start:0x80354DF0 end:0x80354DF8
+
+Code/AutoRecovered/TrivialDOL_80354E10.cpp:
+    .text start:0x80354E10 end:0x80354E18
+
+Code/AutoRecovered/TrivialDOL_80354E30.cpp:
+    .text start:0x80354E30 end:0x80354E38
+
+Code/AutoRecovered/TrivialDOL_80354E50.cpp:
+    .text start:0x80354E50 end:0x80354E58
+
+Code/AutoRecovered/TrivialDOL_80355AC0.cpp:
+    .text start:0x80355AC0 end:0x80355AC8
+
+Code/AutoRecovered/TrivialDOL_80355AD0.cpp:
+    .text start:0x80355AD0 end:0x80355AD8
+
+Code/AutoRecovered/TrivialDOL_80355AE0.cpp:
+    .text start:0x80355AE0 end:0x80355AE8
+
+Code/AutoRecovered/TrivialDOL_8035A700.cpp:
+    .text start:0x8035A700 end:0x8035A704
+
+Code/AutoRecovered/TrivialDOL_8035A710.cpp:
+    .text start:0x8035A710 end:0x8035A714
+
+Code/AutoRecovered/TrivialDOL_8035A720.cpp:
+    .text start:0x8035A720 end:0x8035A724
+
+Code/AutoRecovered/TrivialDOL_8035A730.cpp:
+    .text start:0x8035A730 end:0x8035A734
+
+Code/AutoRecovered/TrivialDOL_8035B740.cpp:
+    .text start:0x8035B740 end:0x8035B748
+
+Code/AutoRecovered/TrivialDOL_8035B750.cpp:
+    .text start:0x8035B750 end:0x8035B758
+
+Code/AutoRecovered/TrivialDOL_8035B760.cpp:
+    .text start:0x8035B760 end:0x8035B768
+
+Code/AutoRecovered/TrivialDOL_8035DD40.cpp:
+    .text start:0x8035DD40 end:0x8035DD48
+
+Code/AutoRecovered/TrivialDOL_80362180.cpp:
+    .text start:0x80362180 end:0x80362188
+
+Code/AutoRecovered/TrivialDOL_803621C0.cpp:
+    .text start:0x803621C0 end:0x803621C8
+
+Code/AutoRecovered/TrivialDOL_803621D0.cpp:
+    .text start:0x803621D0 end:0x803621DC
+
+Code/AutoRecovered/TrivialDOL_8036BEE0.cpp:
+    .text start:0x8036BEE0 end:0x8036BEE8
+
+Code/AutoRecovered/TrivialDOL_8036BEF0.cpp:
+    .text start:0x8036BEF0 end:0x8036BEF8
+
+Code/AutoRecovered/TrivialDOL_8036BF00.cpp:
+    .text start:0x8036BF00 end:0x8036BF08
+
+Code/AutoRecovered/TrivialDOL_8036BF10.cpp:
+    .text start:0x8036BF10 end:0x8036BF18
+
+Code/AutoRecovered/TrivialDOL_8036BF20.cpp:
+    .text start:0x8036BF20 end:0x8036BF28
+
+Code/AutoRecovered/TrivialDOL_8036BF30.cpp:
+    .text start:0x8036BF30 end:0x8036BF38
+
+Code/AutoRecovered/TrivialDOL_8036BF40.cpp:
+    .text start:0x8036BF40 end:0x8036BF48
+
+Code/AutoRecovered/TrivialDOL_8036BF50.cpp:
+    .text start:0x8036BF50 end:0x8036BF58
+
+Code/AutoRecovered/TrivialDOL_8036BF60.cpp:
+    .text start:0x8036BF60 end:0x8036BF68
+
+Code/AutoRecovered/TrivialDOL_8036BF70.cpp:
+    .text start:0x8036BF70 end:0x8036BF78
+
+Code/AutoRecovered/TrivialDOL_8036BF80.cpp:
+    .text start:0x8036BF80 end:0x8036BF88
+
+Code/AutoRecovered/TrivialDOL_8036BF90.cpp:
+    .text start:0x8036BF90 end:0x8036BF98
+
+Code/AutoRecovered/TrivialDOL_8036BFA0.cpp:
+    .text start:0x8036BFA0 end:0x8036BFA8
+
+Code/AutoRecovered/TrivialDOL_8036BFB0.cpp:
+    .text start:0x8036BFB0 end:0x8036BFB8
+
+Code/AutoRecovered/TrivialDOL_8036BFC0.cpp:
+    .text start:0x8036BFC0 end:0x8036BFC8
+
+Code/AutoRecovered/TrivialDOL_8036BFD0.cpp:
+    .text start:0x8036BFD0 end:0x8036BFD8
+
+Code/AutoRecovered/TrivialDOL_8037A0E0.cpp:
+    .text start:0x8037A0E0 end:0x8037A0E8
+
+Code/AutoRecovered/TrivialDOL_8037B0C0.cpp:
+    .text start:0x8037B0C0 end:0x8037B0C8
+
+Code/AutoRecovered/TrivialDOL_8037B1B0.cpp:
+    .text start:0x8037B1B0 end:0x8037B1B8
+
+Code/AutoRecovered/TrivialDOL_8037B220.cpp:
+    .text start:0x8037B220 end:0x8037B228
+
+Code/AutoRecovered/TrivialDOL_8037B250.cpp:
+    .text start:0x8037B250 end:0x8037B258
+
+Code/AutoRecovered/TrivialDOL_8037B260.cpp:
+    .text start:0x8037B260 end:0x8037B268
+
+Code/AutoRecovered/TrivialDOL_8037B270.cpp:
+    .text start:0x8037B270 end:0x8037B278
+
+Code/AutoRecovered/TrivialDOL_8037B690.cpp:
+    .text start:0x8037B690 end:0x8037B698
+
+Code/AutoRecovered/TrivialDOL_8037C150.cpp:
+    .text start:0x8037C150 end:0x8037C154
+
+Code/AutoRecovered/TrivialDOL_8037C160.cpp:
+    .text start:0x8037C160 end:0x8037C168
+
+Code/AutoRecovered/TrivialDOL_8037CBC0.cpp:
+    .text start:0x8037CBC0 end:0x8037CBC4
+
+Code/AutoRecovered/TrivialDOL_8037D5E0.cpp:
+    .text start:0x8037D5E0 end:0x8037D5E8
+
+Code/AutoRecovered/TrivialDOL_8037D5F0.cpp:
+    .text start:0x8037D5F0 end:0x8037D5F8
+
+Code/AutoRecovered/TrivialDOL_8037D600.cpp:
+    .text start:0x8037D600 end:0x8037D608
+
+Code/AutoRecovered/TrivialDOL_8037D690.cpp:
+    .text start:0x8037D690 end:0x8037D698
+
+Code/AutoRecovered/TrivialDOL_8037D6C0.cpp:
+    .text start:0x8037D6C0 end:0x8037D6C8
+
+Code/AutoRecovered/TrivialDOL_8037D6E0.cpp:
+    .text start:0x8037D6E0 end:0x8037D6E8
+
+Code/AutoRecovered/TrivialDOL_80387184.cpp:
+    .text start:0x80387184 end:0x80387188
+
+Code/AutoRecovered/TrivialDOL_80387190.cpp:
+    .text start:0x80387190 end:0x80387194
+
+Code/AutoRecovered/TrivialDOL_803878F0.cpp:
+    .text start:0x803878F0 end:0x803878F8
+
+Code/AutoRecovered/TrivialDOL_8038EE20.cpp:
+    .text start:0x8038EE20 end:0x8038EE28
+
+Code/AutoRecovered/TrivialDOL_8038EE30.cpp:
+    .text start:0x8038EE30 end:0x8038EE38
+
+Code/AutoRecovered/TrivialDOL_8038EE60.cpp:
+    .text start:0x8038EE60 end:0x8038EE68
+
+Code/AutoRecovered/TrivialDOL_80390AD0.cpp:
+    .text start:0x80390AD0 end:0x80390AD4
+
+Code/AutoRecovered/TrivialDOL_80390F50.cpp:
+    .text start:0x80390F50 end:0x80390F58
+
+Code/AutoRecovered/TrivialDOL_803915B0.cpp:
+    .text start:0x803915B0 end:0x803915B8
+
+Code/AutoRecovered/TrivialDOL_80392190.cpp:
+    .text start:0x80392190 end:0x80392198
+
+Code/AutoRecovered/TrivialDOL_8039A000.cpp:
+    .text start:0x8039A000 end:0x8039A004
+
+Code/AutoRecovered/TrivialDOL_8039A16C.cpp:
+    .text start:0x8039A16C end:0x8039A170
+
+Code/AutoRecovered/TrivialDOL_8039B3F0.cpp:
+    .text start:0x8039B3F0 end:0x8039B3F4
+
+Code/AutoRecovered/TrivialDOL_8039B760.cpp:
+    .text start:0x8039B760 end:0x8039B768
+
+Code/AutoRecovered/TrivialDOL_8039CAE0.cpp:
+    .text start:0x8039CAE0 end:0x8039CAE8
+
+Code/AutoRecovered/TrivialDOL_8039E6A4.cpp:
+    .text start:0x8039E6A4 end:0x8039E6A8
+
+Code/AutoRecovered/TrivialDOL_803A4300.cpp:
+    .text start:0x803A4300 end:0x803A4304
+
+Code/AutoRecovered/TrivialDOL_803A43BC.cpp:
+    .text start:0x803A43BC end:0x803A43C0
+
+Code/AutoRecovered/TrivialDOL_803A4680.cpp:
+    .text start:0x803A4680 end:0x803A4688
+
+Code/AutoRecovered/TrivialDOL_803A46B0.cpp:
+    .text start:0x803A46B0 end:0x803A46B4
+
+Code/AutoRecovered/TrivialDOL_803A46E0.cpp:
+    .text start:0x803A46E0 end:0x803A46E8
+
+Code/AutoRecovered/TrivialDOL_803A4720.cpp:
+    .text start:0x803A4720 end:0x803A4724
+
+Code/AutoRecovered/TrivialDOL_803A4780.cpp:
+    .text start:0x803A4780 end:0x803A4784
+
+Code/AutoRecovered/TrivialDOL_803A4834.cpp:
+    .text start:0x803A4834 end:0x803A4838
+
+Code/AutoRecovered/TrivialDOL_803A4B50.cpp:
+    .text start:0x803A4B50 end:0x803A4B58
+
+Code/AutoRecovered/TrivialDOL_803A4B80.cpp:
+    .text start:0x803A4B80 end:0x803A4B84
+
+Code/AutoRecovered/TrivialDOL_803A4BB0.cpp:
+    .text start:0x803A4BB0 end:0x803A4BB8
+
+Code/AutoRecovered/TrivialDOL_803A4C80.cpp:
+    .text start:0x803A4C80 end:0x803A4C84
+
+Code/AutoRecovered/TrivialDOL_803A4CE0.cpp:
+    .text start:0x803A4CE0 end:0x803A4CE4
+
+Code/AutoRecovered/TrivialDOL_803A4DBC.cpp:
+    .text start:0x803A4DBC end:0x803A4DC0
+
+Code/AutoRecovered/TrivialDOL_803A50F0.cpp:
+    .text start:0x803A50F0 end:0x803A50F8
+
+Code/AutoRecovered/TrivialDOL_803A5120.cpp:
+    .text start:0x803A5120 end:0x803A5124
+
+Code/AutoRecovered/TrivialDOL_803A5150.cpp:
+    .text start:0x803A5150 end:0x803A5158
+
+Code/AutoRecovered/TrivialDOL_803A51A0.cpp:
+    .text start:0x803A51A0 end:0x803A51A4
+
+Code/AutoRecovered/TrivialDOL_803A5200.cpp:
+    .text start:0x803A5200 end:0x803A5204
+
+Code/AutoRecovered/TrivialDOL_803A52D4.cpp:
+    .text start:0x803A52D4 end:0x803A52D8
+
+Code/AutoRecovered/TrivialDOL_803A55D0.cpp:
+    .text start:0x803A55D0 end:0x803A55D8
+
+Code/AutoRecovered/TrivialDOL_803A5600.cpp:
+    .text start:0x803A5600 end:0x803A5604
+
+Code/AutoRecovered/TrivialDOL_803A5630.cpp:
+    .text start:0x803A5630 end:0x803A5638
+
+Code/AutoRecovered/TrivialDOL_803A5680.cpp:
+    .text start:0x803A5680 end:0x803A5684
+
+Code/AutoRecovered/TrivialDOL_803AA3F4.cpp:
+    .text start:0x803AA3F4 end:0x803AA3F8
+
+Code/AutoRecovered/TrivialDOL_803B09DC.cpp:
+    .text start:0x803B09DC end:0x803B09E0
+
+Code/AutoRecovered/TrivialDOL_803B2294.cpp:
+    .text start:0x803B2294 end:0x803B2298
+
+Code/AutoRecovered/TrivialDOL_803B2614.cpp:
+    .text start:0x803B2614 end:0x803B2618
+
+Code/AutoRecovered/TrivialDOL_803B37E4.cpp:
+    .text start:0x803B37E4 end:0x803B37EC
+
+Code/AutoRecovered/TrivialDOL_803B3A28.cpp:
+    .text start:0x803B3A28 end:0x803B3A2C
+
+Code/AutoRecovered/TrivialDOL_803B3C68.cpp:
+    .text start:0x803B3C68 end:0x803B3C6C
+
+Code/AutoRecovered/TrivialDOL_803B4E44.cpp:
+    .text start:0x803B4E44 end:0x803B4E48
+
+Code/AutoRecovered/TrivialDOL_803B4F20.cpp:
+    .text start:0x803B4F20 end:0x803B4F24
+
+Code/AutoRecovered/TrivialDOL_803BB5C0.cpp:
+    .text start:0x803BB5C0 end:0x803BB5C4
+
+Code/AutoRecovered/TrivialDOL_803BC198.cpp:
+    .text start:0x803BC198 end:0x803BC19C
+
+Code/AutoRecovered/TrivialDOL_803BD9C8.cpp:
+    .text start:0x803BD9C8 end:0x803BD9D0
+
+Code/AutoRecovered/TrivialDOL_803BECFC.cpp:
+    .text start:0x803BECFC end:0x803BED0C
+
+Code/AutoRecovered/TrivialDOL_803BF1FC.cpp:
+    .text start:0x803BF1FC end:0x803BF204
+
+Code/AutoRecovered/TrivialDOL_803BFE00.cpp:
+    .text start:0x803BFE00 end:0x803BFE08
+
+Code/AutoRecovered/TrivialDOL_803C017C.cpp:
+    .text start:0x803C017C end:0x803C0184
+
+Code/AutoRecovered/TrivialDOL_803C0D10.cpp:
+    .text start:0x803C0D10 end:0x803C0D18
+
+Code/AutoRecovered/TrivialDOL_803C1034.cpp:
+    .text start:0x803C1034 end:0x803C103C
+
+Code/AutoRecovered/TrivialDOL_803C1C0C.cpp:
+    .text start:0x803C1C0C end:0x803C1C14
+
+Code/AutoRecovered/TrivialDOL_803C1F98.cpp:
+    .text start:0x803C1F98 end:0x803C1FA0
+
+Code/AutoRecovered/TrivialDOL_803C2E74.cpp:
+    .text start:0x803C2E74 end:0x803C2E7C
+
+Code/AutoRecovered/TrivialDOL_803C481C.cpp:
+    .text start:0x803C481C end:0x803C482C
+
+Code/AutoRecovered/TrivialDOL_803C4960.cpp:
+    .text start:0x803C4960 end:0x803C4968
+
+Code/AutoRecovered/TrivialDOL_803C5020.cpp:
+    .text start:0x803C5020 end:0x803C5028
+
+Code/AutoRecovered/TrivialDOL_803C5E7C.cpp:
+    .text start:0x803C5E7C end:0x803C5E8C
+
+Code/AutoRecovered/TrivialDOL_803C6474.cpp:
+    .text start:0x803C6474 end:0x803C649C
+
+Code/AutoRecovered/TrivialDOL_803C6A64.cpp:
+    .text start:0x803C6A64 end:0x803C6A6C
+
+Code/AutoRecovered/TrivialDOL_803C79E0.cpp:
+    .text start:0x803C79E0 end:0x803C79F0
+
+Code/AutoRecovered/TrivialDOL_803C7ECC.cpp:
+    .text start:0x803C7ECC end:0x803C7ED4
+
+Code/AutoRecovered/TrivialDOL_803C94C8.cpp:
+    .text start:0x803C94C8 end:0x803C94D8
+
+Code/AutoRecovered/TrivialDOL_803C9E54.cpp:
+    .text start:0x803C9E54 end:0x803C9E58
+
+Code/AutoRecovered/TrivialDOL_803C9FCC.cpp:
+    .text start:0x803C9FCC end:0x803C9FD0
+
+Code/AutoRecovered/TrivialDOL_803CA848.cpp:
+    .text start:0x803CA848 end:0x803CA84C
+
+Code/AutoRecovered/TrivialDOL_803CBC98.cpp:
+    .text start:0x803CBC98 end:0x803CBCA0
+
+Code/AutoRecovered/TrivialDOL_803CC444.cpp:
+    .text start:0x803CC444 end:0x803CC44C
+
+Code/AutoRecovered/TrivialDOL_803CCC68.cpp:
+    .text start:0x803CCC68 end:0x803CCC70
+
+Code/AutoRecovered/TrivialDOL_803CEBAC.cpp:
+    .text start:0x803CEBAC end:0x803CEBB4
+
+Code/AutoRecovered/TrivialDOL_803CF2E8.cpp:
+    .text start:0x803CF2E8 end:0x803CF2F0
+
+Code/AutoRecovered/TrivialDOL_803CFAA0.cpp:
+    .text start:0x803CFAA0 end:0x803CFAA8
+
+Code/AutoRecovered/TrivialDOL_803D49F0.cpp:
+    .text start:0x803D49F0 end:0x803D49F4
+
+Code/AutoRecovered/TrivialDOL_803D627C.cpp:
+    .text start:0x803D627C end:0x803D6280
+
+Code/AutoRecovered/TrivialDOL_803D6284.cpp:
+    .text start:0x803D6284 end:0x803D6288
+
+Code/AutoRecovered/TrivialDOL_803D6348.cpp:
+    .text start:0x803D6348 end:0x803D634C
+
+Code/AutoRecovered/TrivialDOL_803D66F4.cpp:
+    .text start:0x803D66F4 end:0x803D6700
+
+Code/AutoRecovered/TrivialDOL_803D9994.cpp:
+    .text start:0x803D9994 end:0x803D9998
+
+Code/AutoRecovered/TrivialDOL_803D999C.cpp:
+    .text start:0x803D999C end:0x803D99A0
+
+Code/AutoRecovered/TrivialDOL_803D9F98.cpp:
+    .text start:0x803D9F98 end:0x803D9FA0
+
+Code/AutoRecovered/TrivialDOL_803D9FE4.cpp:
+    .text start:0x803D9FE4 end:0x803D9FE8
+
+Code/AutoRecovered/TrivialDOL_803DCC70.cpp:
+    .text start:0x803DCC70 end:0x803DCC74
+
+Code/AutoRecovered/TrivialDOL_803E01B0.cpp:
+    .text start:0x803E01B0 end:0x803E01B4
+
+Code/AutoRecovered/TrivialDOL_803E19A4.cpp:
+    .text start:0x803E19A4 end:0x803E19B4
+
+Code/AutoRecovered/TrivialDOL_803E5F88.cpp:
+    .text start:0x803E5F88 end:0x803E5FA0
+
+Code/AutoRecovered/TrivialDOL_803E5FB4.cpp:
+    .text start:0x803E5FB4 end:0x803E5FB8
+
+Code/AutoRecovered/TrivialDOL_803E6984.cpp:
+    .text start:0x803E6984 end:0x803E698C
+
+Code/AutoRecovered/TrivialDOL_803E937C.cpp:
+    .text start:0x803E937C end:0x803E9380
+
+Code/AutoRecovered/TrivialDOL_803EAF78.cpp:
+    .text start:0x803EAF78 end:0x803EAF7C
+
+Code/AutoRecovered/TrivialDOL_803EAF80.cpp:
+    .text start:0x803EAF80 end:0x803EAF84
+
+Code/AutoRecovered/TrivialDOL_803EB03C.cpp:
+    .text start:0x803EB03C end:0x803EB040
+
+Code/AutoRecovered/TrivialDOL_803EB32C.cpp:
+    .text start:0x803EB32C end:0x803EB330
+
+Code/AutoRecovered/TrivialDOL_803EB3A8.cpp:
+    .text start:0x803EB3A8 end:0x803EB3B0
+
+Code/AutoRecovered/TrivialDOL_803EB3F4.cpp:
+    .text start:0x803EB3F4 end:0x803EB3F8
+
+Code/AutoRecovered/TrivialDOL_803EC968.cpp:
+    .text start:0x803EC968 end:0x803EC96C
+
+Code/AutoRecovered/TrivialDOL_803ED154.cpp:
+    .text start:0x803ED154 end:0x803ED170
+
+Code/AutoRecovered/TrivialDOL_803EDD10.cpp:
+    .text start:0x803EDD10 end:0x803EDD18
+
+Code/AutoRecovered/TrivialDOL_803EF0C4.cpp:
+    .text start:0x803EF0C4 end:0x803EF0FC
+
+Code/AutoRecovered/TrivialDOL_803EF2F0.cpp:
+    .text start:0x803EF2F0 end:0x803EF354
+
+Code/AutoRecovered/TrivialDOL_803EF368.cpp:
+    .text start:0x803EF368 end:0x803EF36C
+
+Code/AutoRecovered/TrivialDOL_803EF370.cpp:
+    .text start:0x803EF370 end:0x803EF378
+
+Code/AutoRecovered/TrivialDOL_803F5688.cpp:
+    .text start:0x803F5688 end:0x803F5690
+
+Code/AutoRecovered/TrivialDOL_803F8264.cpp:
+    .text start:0x803F8264 end:0x803F8268
+
+Code/AutoRecovered/TrivialDOL_803F8804.cpp:
+    .text start:0x803F8804 end:0x803F8808
+
+Code/AutoRecovered/TrivialDOL_803F889C.cpp:
+    .text start:0x803F889C end:0x803F88A0
+
+Code/AutoRecovered/TrivialDOL_803FB6F8.cpp:
+    .text start:0x803FB6F8 end:0x803FB700
+
+Code/AutoRecovered/TrivialDOL_803FC360.cpp:
+    .text start:0x803FC360 end:0x803FC368
+
+Code/AutoRecovered/TrivialDOL_803FD388.cpp:
+    .text start:0x803FD388 end:0x803FD390
+
+Code/AutoRecovered/TrivialDOL_803FD4C4.cpp:
+    .text start:0x803FD4C4 end:0x803FD4D0
+
+Code/AutoRecovered/TrivialDOL_80403890.cpp:
+    .text start:0x80403890 end:0x804038A4
+
+Code/AutoRecovered/TrivialDOL_804038B0.cpp:
+    .text start:0x804038B0 end:0x804038E8
+
+Code/AutoRecovered/TrivialDOL_80404BDC.cpp:
+    .text start:0x80404BDC end:0x80404BE4
+
+Code/AutoRecovered/TrivialDOL_80404E30.cpp:
+    .text start:0x80404E30 end:0x80404E38
+
+Code/AutoRecovered/TrivialDOL_804067E4.cpp:
+    .text start:0x804067E4 end:0x804067EC
+
+Code/AutoRecovered/TrivialDOL_80406CC4.cpp:
+    .text start:0x80406CC4 end:0x80406CCC
+
+Code/AutoRecovered/TrivialDOL_80407B3C.cpp:
+    .text start:0x80407B3C end:0x80407B44
+
+Code/AutoRecovered/TrivialDOL_80408778.cpp:
+    .text start:0x80408778 end:0x80408780
+
+Code/AutoRecovered/TrivialDOL_804087B8.cpp:
+    .text start:0x804087B8 end:0x804087C0
+
+Code/AutoRecovered/TrivialDOL_804096E0.cpp:
+    .text start:0x804096E0 end:0x804096F0
+
+Code/AutoRecovered/TrivialDOL_80409728.cpp:
+    .text start:0x80409728 end:0x80409730
+
+Code/AutoRecovered/TrivialDOL_8040A8F4.cpp:
+    .text start:0x8040A8F4 end:0x8040A8F8
+
+Code/AutoRecovered/TrivialDOL_8040A8FC.cpp:
+    .text start:0x8040A8FC end:0x8040A900
+
+Code/AutoRecovered/TrivialDOL_8040A9C0.cpp:
+    .text start:0x8040A9C0 end:0x8040A9C4
+
+Code/AutoRecovered/TrivialDOL_8040B0E0.cpp:
+    .text start:0x8040B0E0 end:0x8040B0E8
+
+Code/AutoRecovered/TrivialDOL_8040B12C.cpp:
+    .text start:0x8040B12C end:0x8040B130
+
+Code/AutoRecovered/TrivialDOL_80410B60.cpp:
+    .text start:0x80410B60 end:0x80410B68
+
+Code/AutoRecovered/TrivialDOL_80410BA0.cpp:
+    .text start:0x80410BA0 end:0x80410BA8
+
+Code/AutoRecovered/TrivialDOL_80411E10.cpp:
+    .text start:0x80411E10 end:0x80411E20
+
+Code/AutoRecovered/TrivialDOL_80411E58.cpp:
+    .text start:0x80411E58 end:0x80411E60
+
+Code/AutoRecovered/TrivialDOL_804130A0.cpp:
+    .text start:0x804130A0 end:0x804130A4
+
+Code/AutoRecovered/TrivialDOL_804130A8.cpp:
+    .text start:0x804130A8 end:0x804130AC
+
+Code/AutoRecovered/TrivialDOL_80413950.cpp:
+    .text start:0x80413950 end:0x80413958
+
+Code/AutoRecovered/TrivialDOL_8041399C.cpp:
+    .text start:0x8041399C end:0x804139A0
+
+Code/AutoRecovered/TrivialDOL_80418A8C.cpp:
+    .text start:0x80418A8C end:0x80418A9C
+
+Code/AutoRecovered/TrivialDOL_80418B5C.cpp:
+    .text start:0x80418B5C end:0x80418B6C
+
+Code/AutoRecovered/TrivialDOL_8041B234.cpp:
+    .text start:0x8041B234 end:0x8041B238
+
+Code/AutoRecovered/TrivialDOL_8041BE60.cpp:
+    .text start:0x8041BE60 end:0x8041BE64
+
+Code/AutoRecovered/TrivialDOL_8041BF04.cpp:
+    .text start:0x8041BF04 end:0x8041BF08
+
+Code/AutoRecovered/TrivialDOL_8041C3E4.cpp:
+    .text start:0x8041C3E4 end:0x8041C3E8
+
+Code/AutoRecovered/TrivialDOL_8041C47C.cpp:
+    .text start:0x8041C47C end:0x8041C480
+
+Code/AutoRecovered/TrivialDOL_8041D5D0.cpp:
+    .text start:0x8041D5D0 end:0x8041D5D4
+
+Code/AutoRecovered/TrivialDOL_8041DF4C.cpp:
+    .text start:0x8041DF4C end:0x8041DF50
+
+Code/AutoRecovered/TrivialDOL_80421460.cpp:
+    .text start:0x80421460 end:0x80421468
+
+Code/AutoRecovered/TrivialDOL_80422258.cpp:
+    .text start:0x80422258 end:0x80422260
+
+Code/AutoRecovered/TrivialDOL_80423BC4.cpp:
+    .text start:0x80423BC4 end:0x80423BD4
+
+Code/AutoRecovered/TrivialDOL_80425190.cpp:
+    .text start:0x80425190 end:0x804251A0
+
+Code/AutoRecovered/TrivialDOL_80425B88.cpp:
+    .text start:0x80425B88 end:0x80425B8C
+
+Code/AutoRecovered/TrivialDOL_80425B90.cpp:
+    .text start:0x80425B90 end:0x80425B98
+
+Code/AutoRecovered/TrivialDOL_80425B9C.cpp:
+    .text start:0x80425B9C end:0x80425BA4
+
+Code/AutoRecovered/TrivialDOL_80427560.cpp:
+    .text start:0x80427560 end:0x80427570
+
+Code/AutoRecovered/TrivialDOL_80428F54.cpp:
+    .text start:0x80428F54 end:0x80428F5C
+
+Code/AutoRecovered/TrivialDOL_80429694.cpp:
+    .text start:0x80429694 end:0x80429698
+
+Code/AutoRecovered/TrivialDOL_80429B54.cpp:
+    .text start:0x80429B54 end:0x80429B58
+
+Code/AutoRecovered/TrivialDOL_80429F08.cpp:
+    .text start:0x80429F08 end:0x80429F10
+
+Code/AutoRecovered/TrivialDOL_8042A00C.cpp:
+    .text start:0x8042A00C end:0x8042A014
+
+Code/AutoRecovered/TrivialDOL_8042C318.cpp:
+    .text start:0x8042C318 end:0x8042C31C
+
+Code/AutoRecovered/TrivialDOL_8042C7F0.cpp:
+    .text start:0x8042C7F0 end:0x8042C7F4
+
+Code/AutoRecovered/TrivialDOL_8042CCB0.cpp:
+    .text start:0x8042CCB0 end:0x8042CCB4
+
+Code/AutoRecovered/TrivialDOL_8042D154.cpp:
+    .text start:0x8042D154 end:0x8042D15C
+
+Code/AutoRecovered/TrivialDOL_80430EC8.cpp:
+    .text start:0x80430EC8 end:0x80430ED8
+
+Code/AutoRecovered/TrivialDOL_80431BAC.cpp:
+    .text start:0x80431BAC end:0x80431BB4
+
+Code/AutoRecovered/TrivialDOL_804320AC.cpp:
+    .text start:0x804320AC end:0x804320B0
+
+Code/AutoRecovered/TrivialDOL_8043256C.cpp:
+    .text start:0x8043256C end:0x80432570
+
+Code/AutoRecovered/TrivialDOL_80432BA4.cpp:
+    .text start:0x80432BA4 end:0x80432BAC
+
+Code/AutoRecovered/TrivialDOL_80432C9C.cpp:
+    .text start:0x80432C9C end:0x80432CA4
+
+Code/AutoRecovered/TrivialDOL_80435A90.cpp:
+    .text start:0x80435A90 end:0x80435A98
+
+Code/AutoRecovered/TrivialDOL_80436A54.cpp:
+    .text start:0x80436A54 end:0x80436A58
+
+Code/AutoRecovered/TrivialDOL_8043946C.cpp:
+    .text start:0x8043946C end:0x8043947C
+
+Code/AutoRecovered/TrivialDOL_804394D0.cpp:
+    .text start:0x804394D0 end:0x804394D8
+
+Code/AutoRecovered/TrivialDOL_80439714.cpp:
+    .text start:0x80439714 end:0x8043972C
+
+Code/AutoRecovered/TrivialDOL_8043CE84.cpp:
+    .text start:0x8043CE84 end:0x8043CEB0
+
+Code/AutoRecovered/TrivialDOL_8043D4FC.cpp:
+    .text start:0x8043D4FC end:0x8043D50C
+
+Code/AutoRecovered/TrivialDOL_8043F014.cpp:
+    .text start:0x8043F014 end:0x8043F01C
+
+Code/AutoRecovered/TrivialDOL_8043F2AC.cpp:
+    .text start:0x8043F2AC end:0x8043F2C4
+
+Code/AutoRecovered/TrivialDOL_8043F604.cpp:
+    .text start:0x8043F604 end:0x8043F614
+
+Code/AutoRecovered/TrivialDOL_804408AC.cpp:
+    .text start:0x804408AC end:0x804408B4
+
+Code/AutoRecovered/TrivialDOL_80440B70.cpp:
+    .text start:0x80440B70 end:0x80440B80
+
+Code/AutoRecovered/TrivialDOL_80440FA0.cpp:
+    .text start:0x80440FA0 end:0x80440FB0
+
+Code/AutoRecovered/TrivialDOL_804427F0.cpp:
+    .text start:0x804427F0 end:0x804427F8
+
+Code/AutoRecovered/TrivialDOL_80443B5C.cpp:
+    .text start:0x80443B5C end:0x80443B60
+
+Code/AutoRecovered/TrivialDOL_80443D48.cpp:
+    .text start:0x80443D48 end:0x80443D4C
+
+Code/AutoRecovered/TrivialDOL_80444204.cpp:
+    .text start:0x80444204 end:0x80444208
+
+Code/AutoRecovered/TrivialDOL_80444740.cpp:
+    .text start:0x80444740 end:0x80444748
+
+Code/AutoRecovered/TrivialDOL_804458D8.cpp:
+    .text start:0x804458D8 end:0x804458E0
+
+Code/AutoRecovered/TrivialDOL_80445900.cpp:
+    .text start:0x80445900 end:0x80445904
+
+Code/AutoRecovered/TrivialDOL_804497F4.cpp:
+    .text start:0x804497F4 end:0x804497FC
+
+Code/AutoRecovered/TrivialDOL_8044DD88.cpp:
+    .text start:0x8044DD88 end:0x8044DDA0
+
+Code/AutoRecovered/TrivialDOL_8044DF58.cpp:
+    .text start:0x8044DF58 end:0x8044DF60
+
+Code/AutoRecovered/TrivialDOL_8044FB40.cpp:
+    .text start:0x8044FB40 end:0x8044FB48
+
+Code/AutoRecovered/TrivialDOL_8044FBF0.cpp:
+    .text start:0x8044FBF0 end:0x8044FBF4
+
+Code/AutoRecovered/TrivialDOL_804536B4.cpp:
+    .text start:0x804536B4 end:0x804536BC
+
+Code/AutoRecovered/TrivialDOL_80453A70.cpp:
+    .text start:0x80453A70 end:0x80453A74
+
+Code/AutoRecovered/TrivialDOL_80454DB0.cpp:
+    .text start:0x80454DB0 end:0x80454DB4
+
+Code/AutoRecovered/TrivialDOL_8045E4A0.cpp:
+    .text start:0x8045E4A0 end:0x8045E4B0
+
+Code/AutoRecovered/TrivialDOL_80468994.cpp:
+    .text start:0x80468994 end:0x8046899C
+
+Code/AutoRecovered/TrivialDOL_8046AF48.cpp:
+    .text start:0x8046AF48 end:0x8046AF50
+
+Code/AutoRecovered/TrivialDOL_8046AFA4.cpp:
+    .text start:0x8046AFA4 end:0x8046AFB4
+
+Code/AutoRecovered/TrivialDOL_8046B14C.cpp:
+    .text start:0x8046B14C end:0x8046B150
+
+Code/AutoRecovered/TrivialDOL_8046C0CC.cpp:
+    .text start:0x8046C0CC end:0x8046C0D4
+
+Code/AutoRecovered/TrivialDOL_8046D788.cpp:
+    .text start:0x8046D788 end:0x8046D790
+
+Code/AutoRecovered/TrivialDOL_8046D870.cpp:
+    .text start:0x8046D870 end:0x8046D878
+
+Code/AutoRecovered/TrivialDOL_8046F3F8.cpp:
+    .text start:0x8046F3F8 end:0x8046F408
+
+Code/AutoRecovered/TrivialDOL_8046F414.cpp:
+    .text start:0x8046F414 end:0x8046F418
+
+Code/AutoRecovered/TrivialDOL_804738B4.cpp:
+    .text start:0x804738B4 end:0x804738B8
+
+Code/AutoRecovered/TrivialDOL_80474620.cpp:
+    .text start:0x80474620 end:0x8047463C
+
+Code/AutoRecovered/TrivialDOL_8047529C.cpp:
+    .text start:0x8047529C end:0x804752A0
+
+Code/AutoRecovered/TrivialDOL_8047AFA4.cpp:
+    .text start:0x8047AFA4 end:0x8047AFB8
+
+Code/AutoRecovered/TrivialDOL_8047B1C8.cpp:
+    .text start:0x8047B1C8 end:0x8047B1CC
+
+Code/AutoRecovered/TrivialDOL_8047B238.cpp:
+    .text start:0x8047B238 end:0x8047B23C
+
+Code/AutoRecovered/TrivialDOL_8047B518.cpp:
+    .text start:0x8047B518 end:0x8047B520
+
+Code/AutoRecovered/TrivialDOL_8047B53C.cpp:
+    .text start:0x8047B53C end:0x8047B548
+
+Code/AutoRecovered/TrivialDOL_80482114.cpp:
+    .text start:0x80482114 end:0x80482118
+
+Code/AutoRecovered/TrivialDOL_80482EAC.cpp:
+    .text start:0x80482EAC end:0x80482EB0
+
+Code/AutoRecovered/TrivialDOL_8048B420.cpp:
+    .text start:0x8048B420 end:0x8048B424
+
+Code/AutoRecovered/TrivialDOL_8048B498.cpp:
+    .text start:0x8048B498 end:0x8048B49C
+
+Code/AutoRecovered/TrivialDOL_8048D3DC.cpp:
+    .text start:0x8048D3DC end:0x8048D3E4
+
+Code/AutoRecovered/TrivialDOL_8048D5D8.cpp:
+    .text start:0x8048D5D8 end:0x8048D5E8
+
+Code/AutoRecovered/TrivialDOL_8048DC20.cpp:
+    .text start:0x8048DC20 end:0x8048DC28
+
+Code/AutoRecovered/TrivialDOL_8048F284.cpp:
+    .text start:0x8048F284 end:0x8048F294
+
+Code/AutoRecovered/TrivialDOL_8048F7F4.cpp:
+    .text start:0x8048F7F4 end:0x8048F800
+
+Code/AutoRecovered/TrivialDOL_80493C74.cpp:
+    .text start:0x80493C74 end:0x80493C7C
+
+Code/AutoRecovered/TrivialDOL_80494184.cpp:
+    .text start:0x80494184 end:0x8049418C
+
+Code/AutoRecovered/TrivialDOL_804941E0.cpp:
+    .text start:0x804941E0 end:0x804941F0
+
+Code/AutoRecovered/TrivialDOL_80494200.cpp:
+    .text start:0x80494200 end:0x80494268
+
+Code/AutoRecovered/TrivialDOL_80494450.cpp:
+    .text start:0x80494450 end:0x80494498
+
+Code/AutoRecovered/TrivialDOL_804945D8.cpp:
+    .text start:0x804945D8 end:0x804945E0
+
+Code/AutoRecovered/TrivialDOL_804945EC.cpp:
+    .text start:0x804945EC end:0x804945F4
+
+Code/AutoRecovered/TrivialDOL_80499420.cpp:
+    .text start:0x80499420 end:0x80499430
+
+Code/AutoRecovered/TrivialDOL_80499B3C.cpp:
+    .text start:0x80499B3C end:0x80499B44
+
+Code/AutoRecovered/TrivialDOL_80499D58.cpp:
+    .text start:0x80499D58 end:0x80499DC0
+
+Code/AutoRecovered/TrivialDOL_8049A108.cpp:
+    .text start:0x8049A108 end:0x8049A110
+
+Code/AutoRecovered/TrivialDOL_8049A1D0.cpp:
+    .text start:0x8049A1D0 end:0x8049A1E8
+
+Code/AutoRecovered/TrivialDOL_8049B148.cpp:
+    .text start:0x8049B148 end:0x8049B150
+
+Code/AutoRecovered/TrivialDOL_8049B77C.cpp:
+    .text start:0x8049B77C end:0x8049B7AC
+
+Code/AutoRecovered/TrivialDOL_8049B914.cpp:
+    .text start:0x8049B914 end:0x8049B918
+
+Code/AutoRecovered/TrivialDOL_804A0978.cpp:
+    .text start:0x804A0978 end:0x804A0980
+
+Code/AutoRecovered/TrivialDOL_804A5088.cpp:
+    .text start:0x804A5088 end:0x804A50A8
+
+Code/AutoRecovered/TrivialDOL_804A7B60.cpp:
+    .text start:0x804A7B60 end:0x804A7B8C
+
+Code/AutoRecovered/TrivialDOL_804A9E80.cpp:
+    .text start:0x804A9E80 end:0x804A9E88
+
+Code/AutoRecovered/TrivialDOL_804AA434.cpp:
+    .text start:0x804AA434 end:0x804AA438
+
+Code/AutoRecovered/TrivialDOL_804AA788.cpp:
+    .text start:0x804AA788 end:0x804AA790
+
+Code/AutoRecovered/TrivialDOL_804AAF10.cpp:
+    .text start:0x804AAF10 end:0x804AAF14
+
+Code/AutoRecovered/TrivialDOL_804AB1E0.cpp:
+    .text start:0x804AB1E0 end:0x804AB1E4
+
+Code/AutoRecovered/TrivialDOL_804AB420.cpp:
+    .text start:0x804AB420 end:0x804AB424
+
+Code/AutoRecovered/TrivialDOL_804B00D0.cpp:
+    .text start:0x804B00D0 end:0x804B00DC
+
+Code/AutoRecovered/TrivialDOL_804B0EDC.cpp:
+    .text start:0x804B0EDC end:0x804B0EE0
+
+Code/AutoRecovered/TrivialDOL_804B1A1C.cpp:
+    .text start:0x804B1A1C end:0x804B1A24
+
+Code/AutoRecovered/TrivialDOL_804B20BC.cpp:
+    .text start:0x804B20BC end:0x804B20C4
+
+Code/AutoRecovered/TrivialDOL_804B257C.cpp:
+    .text start:0x804B257C end:0x804B2594
+
+Code/AutoRecovered/TrivialDOL_804B2C08.cpp:
+    .text start:0x804B2C08 end:0x804B2C18
+
+Code/AutoRecovered/TrivialDOL_804B3308.cpp:
+    .text start:0x804B3308 end:0x804B3310
+
+Code/AutoRecovered/TrivialDOL_804BF8DC.cpp:
+    .text start:0x804BF8DC end:0x804BF8E4
+
+Code/AutoRecovered/TrivialDOL_804C0958.cpp:
+    .text start:0x804C0958 end:0x804C095C
+
+Code/AutoRecovered/TrivialDOL_804C1524.cpp:
+    .text start:0x804C1524 end:0x804C1544
+
+Code/AutoRecovered/TrivialDOL_804C237C.cpp:
+    .text start:0x804C237C end:0x804C2380
+
+Code/AutoRecovered/TrivialDOL_804C2388.cpp:
+    .text start:0x804C2388 end:0x804C238C
+
+Code/AutoRecovered/TrivialDOL_804C2A68.cpp:
+    .text start:0x804C2A68 end:0x804C2A80
+
+Code/AutoRecovered/TrivialDOL_804C7C70.cpp:
+    .text start:0x804C7C70 end:0x804C7C80
+
+Code/AutoRecovered/TrivialDOL_804C9964.cpp:
+    .text start:0x804C9964 end:0x804C996C
+
+Code/AutoRecovered/TrivialDOL_804CB9E8.cpp:
+    .text start:0x804CB9E8 end:0x804CB9F8
+
+Code/AutoRecovered/TrivialDOL_804CCBC0.cpp:
+    .text start:0x804CCBC0 end:0x804CCBC4
+
+Code/AutoRecovered/TrivialDOL_804CD600.cpp:
+    .text start:0x804CD600 end:0x804CD610
+
+Code/AutoRecovered/TrivialDOL_804CF9BC.cpp:
+    .text start:0x804CF9BC end:0x804CF9CC
+
+Code/AutoRecovered/TrivialDOL_804D0258.cpp:
+    .text start:0x804D0258 end:0x804D0268
+
+Code/AutoRecovered/TrivialDOL_804D2BD0.cpp:
+    .text start:0x804D2BD0 end:0x804D2BD8
+
+Code/AutoRecovered/TrivialDOL_804D2EF8.cpp:
+    .text start:0x804D2EF8 end:0x804D2EFC
+
+Code/AutoRecovered/TrivialDOL_804D4618.cpp:
+    .text start:0x804D4618 end:0x804D4620
+
+Code/AutoRecovered/TrivialDOL_804D7290.cpp:
+    .text start:0x804D7290 end:0x804D7298
+
+Code/AutoRecovered/TrivialDOL_804D9A68.cpp:
+    .text start:0x804D9A68 end:0x804D9A70
+
+Code/AutoRecovered/TrivialDOL_804DA3E4.cpp:
+    .text start:0x804DA3E4 end:0x804DA3F4
+
+Code/AutoRecovered/TrivialDOL_804DAF08.cpp:
+    .text start:0x804DAF08 end:0x804DAF18
+
+Code/AutoRecovered/TrivialDOL_804E1654.cpp:
+    .text start:0x804E1654 end:0x804E165C
+
+Code/AutoRecovered/TrivialDOL_804E4600.cpp:
+    .text start:0x804E4600 end:0x804E4604
+
+Code/AutoRecovered/TrivialDOL_804E8708.cpp:
+    .text start:0x804E8708 end:0x804E8718
+
+Code/AutoRecovered/TrivialDOL_804E9498.cpp:
+    .text start:0x804E9498 end:0x804E94A8
+
+Code/AutoRecovered/TrivialDOL_804EA500.cpp:
+    .text start:0x804EA500 end:0x804EA508
+
+Code/AutoRecovered/TrivialDOL_804ED454.cpp:
+    .text start:0x804ED454 end:0x804ED45C
+
+Code/AutoRecovered/TrivialDOL_804F0598.cpp:
+    .text start:0x804F0598 end:0x804F059C
+
+Code/AutoRecovered/TrivialDOL_804F2710.cpp:
+    .text start:0x804F2710 end:0x804F2720
+
+Code/AutoRecovered/TrivialDOL_804F37B4.cpp:
+    .text start:0x804F37B4 end:0x804F37C4
+
+Code/AutoRecovered/TrivialDOL_804F46F8.cpp:
+    .text start:0x804F46F8 end:0x804F4708
+
+Code/AutoRecovered/TrivialDOL_804F5ECC.cpp:
+    .text start:0x804F5ECC end:0x804F5ED0
+
+Code/AutoRecovered/TrivialDOL_804FEA00.cpp:
+    .text start:0x804FEA00 end:0x804FEA04
+
+Code/AutoRecovered/TrivialDOL_804FEA34.cpp:
+    .text start:0x804FEA34 end:0x804FEA3C
+
+Code/AutoRecovered/TrivialDOL_804FEA54.cpp:
+    .text start:0x804FEA54 end:0x804FEA5C
+
+Code/AutoRecovered/TrivialDOL_804FF36C.cpp:
+    .text start:0x804FF36C end:0x804FF374
+
+Code/AutoRecovered/TrivialDOL_804FF5F8.cpp:
+    .text start:0x804FF5F8 end:0x804FF5FC
+
+Code/AutoRecovered/TrivialDOL_804FF684.cpp:
+    .text start:0x804FF684 end:0x804FF694
+
+Code/AutoRecovered/TrivialDOL_804FF6BC.cpp:
+    .text start:0x804FF6BC end:0x804FF6DC
+
+Code/AutoRecovered/TrivialDOL_804FFB14.cpp:
+    .text start:0x804FFB14 end:0x804FFB1C
+
+Code/AutoRecovered/TrivialDOL_80502C24.cpp:
+    .text start:0x80502C24 end:0x80502C2C
+
+Code/AutoRecovered/TrivialDOL_8050353C.cpp:
+    .text start:0x8050353C end:0x80503544
+
+Code/AutoRecovered/TrivialDOL_805036F4.cpp:
+    .text start:0x805036F4 end:0x805036F8
+
+Code/AutoRecovered/TrivialDOL_80503C64.cpp:
+    .text start:0x80503C64 end:0x80503C70
+
+Code/AutoRecovered/TrivialDOL_80504454.cpp:
+    .text start:0x80504454 end:0x8050445C
+
+Code/AutoRecovered/TrivialDOL_805055F8.cpp:
+    .text start:0x805055F8 end:0x80505608
+
+Code/AutoRecovered/TrivialDOL_8050672C.cpp:
+    .text start:0x8050672C end:0x80506734
+
+Code/AutoRecovered/TrivialDOL_80507550.cpp:
+    .text start:0x80507550 end:0x80507554
+
+Code/AutoRecovered/TrivialDOL_80507790.cpp:
+    .text start:0x80507790 end:0x80507794
+
+Code/AutoRecovered/TrivialDOL_8050E450.cpp:
+    .text start:0x8050E450 end:0x8050E454
+
+Code/AutoRecovered/TrivialDOL_8051020C.cpp:
+    .text start:0x8051020C end:0x80510210
+
+Code/AutoRecovered/TrivialDOL_80510B84.cpp:
+    .text start:0x80510B84 end:0x80510B8C
+
+Code/AutoRecovered/TrivialDOL_805129B8.cpp:
+    .text start:0x805129B8 end:0x805129C0
+
+Code/AutoRecovered/TrivialDOL_8051382C.cpp:
+    .text start:0x8051382C end:0x80513834
+
+Code/AutoRecovered/TrivialDOL_8051384C.cpp:
+    .text start:0x8051384C end:0x80513854
+
+Code/AutoRecovered/TrivialDOL_80514650.cpp:
+    .text start:0x80514650 end:0x80514658
+
+Code/AutoRecovered/TrivialDOL_80514670.cpp:
+    .text start:0x80514670 end:0x80514674
+
+Code/AutoRecovered/TrivialDOL_80514938.cpp:
+    .text start:0x80514938 end:0x80514940
+
+Code/AutoRecovered/TrivialDOL_80514990.cpp:
+    .text start:0x80514990 end:0x805149A0
+
+Code/AutoRecovered/TrivialDOL_80514B10.cpp:
+    .text start:0x80514B10 end:0x80514B24
+
+Code/AutoRecovered/TrivialDOL_80514BCC.cpp:
+    .text start:0x80514BCC end:0x80514BDC
+
+Code/AutoRecovered/TrivialDOL_805153F4.cpp:
+    .text start:0x805153F4 end:0x805153FC
+
+Code/AutoRecovered/TrivialDOL_805156E0.cpp:
+    .text start:0x805156E0 end:0x805156E8
+
+Code/AutoRecovered/TrivialDOL_80515E24.cpp:
+    .text start:0x80515E24 end:0x80515E2C
+
+Code/AutoRecovered/TrivialDOL_80516C94.cpp:
+    .text start:0x80516C94 end:0x80516CA0
+
+Code/AutoRecovered/TrivialDOL_80517DCC.cpp:
+    .text start:0x80517DCC end:0x80517DD4
+
+Code/AutoRecovered/TrivialDOL_8051A944.cpp:
+    .text start:0x8051A944 end:0x8051A958
+
+Code/AutoRecovered/TrivialDOL_8051A994.cpp:
+    .text start:0x8051A994 end:0x8051A9B4
+
+Code/AutoRecovered/TrivialDOL_8051B0E8.cpp:
+    .text start:0x8051B0E8 end:0x8051B0EC
+
+Code/AutoRecovered/TrivialDOL_8051B4F0.cpp:
+    .text start:0x8051B4F0 end:0x8051B4F4
+
+Code/AutoRecovered/TrivialDOL_8051CD28.cpp:
+    .text start:0x8051CD28 end:0x8051CD70
+
+Code/AutoRecovered/TrivialDOL_8051CD7C.cpp:
+    .text start:0x8051CD7C end:0x8051CD98
+
+Code/AutoRecovered/TrivialDOL_8051FA00.cpp:
+    .text start:0x8051FA00 end:0x8051FA30
+
+Code/AutoRecovered/TrivialDOL_80522408.cpp:
+    .text start:0x80522408 end:0x80522410
+
+Code/AutoRecovered/TrivialDOL_8052241C.cpp:
+    .text start:0x8052241C end:0x80522420
+
+Code/AutoRecovered/TrivialDOL_80526A5C.cpp:
+    .text start:0x80526A5C end:0x80526A64
+
+Code/AutoRecovered/TrivialDOL_80526A8C.cpp:
+    .text start:0x80526A8C end:0x80526A90
+
+Code/AutoRecovered/TrivialDOL_80526B0C.cpp:
+    .text start:0x80526B0C end:0x80526B10
+
+Code/AutoRecovered/TrivialDOL_80526B64.cpp:
+    .text start:0x80526B64 end:0x80526B6C
+
+Code/AutoRecovered/TrivialDOL_80526D2C.cpp:
+    .text start:0x80526D2C end:0x80526D34
+
+Code/AutoRecovered/TrivialDOL_80527834.cpp:
+    .text start:0x80527834 end:0x80527838
+
+Code/AutoRecovered/TrivialDOL_80528BCC.cpp:
+    .text start:0x80528BCC end:0x80528BD4
+
+Code/AutoRecovered/TrivialDOL_80529518.cpp:
+    .text start:0x80529518 end:0x8052951C
+
+Code/AutoRecovered/TrivialDOL_8052985C.cpp:
+    .text start:0x8052985C end:0x80529860
+
+Code/AutoRecovered/TrivialDOL_80529C2C.cpp:
+    .text start:0x80529C2C end:0x80529C30
+
+Code/AutoRecovered/TrivialDOL_8052B580.cpp:
+    .text start:0x8052B580 end:0x8052B588
+
+Code/AutoRecovered/TrivialDOL_8052B938.cpp:
+    .text start:0x8052B938 end:0x8052B93C
+
+Code/AutoRecovered/TrivialDOL_8052C30C.cpp:
+    .text start:0x8052C30C end:0x8052C314
+
+Code/AutoRecovered/TrivialDOL_8052C44C.cpp:
+    .text start:0x8052C44C end:0x8052C454
+
+Code/AutoRecovered/TrivialDOL_8052F21C.cpp:
+    .text start:0x8052F21C end:0x8052F228
+
+Code/AutoRecovered/TrivialDOL_8052F278.cpp:
+    .text start:0x8052F278 end:0x8052F27C
+
+Code/AutoRecovered/TrivialDOL_8052FF5C.cpp:
+    .text start:0x8052FF5C end:0x8052FF60
+
+Code/AutoRecovered/TrivialDOL_80530780.cpp:
+    .text start:0x80530780 end:0x80530784
+
+Code/AutoRecovered/TrivialDOL_80533EE8.cpp:
+    .text start:0x80533EE8 end:0x80533EEC
+
+Code/AutoRecovered/TrivialDOL_8053428C.cpp:
+    .text start:0x8053428C end:0x80534290
+
+Code/AutoRecovered/TrivialDOL_80539E10.cpp:
+    .text start:0x80539E10 end:0x80539E14
+
+Code/AutoRecovered/TrivialDOL_80542688.cpp:
+    .text start:0x80542688 end:0x8054268C
+
+Code/AutoRecovered/TrivialDOL_80548DB4.cpp:
+    .text start:0x80548DB4 end:0x80548DBC
+
+Code/AutoRecovered/TrivialDOL_80549F50.cpp:
+    .text start:0x80549F50 end:0x80549F60
+
+Code/AutoRecovered/TrivialDOL_8054D56C.cpp:
+    .text start:0x8054D56C end:0x8054D58C
+
+Code/AutoRecovered/TrivialDOL_8054DB28.cpp:
+    .text start:0x8054DB28 end:0x8054DB30
+
+Code/AutoRecovered/TrivialDOL_8054F150.cpp:
+    .text start:0x8054F150 end:0x8054F158
+
+Code/AutoRecovered/TrivialDOL_8055E350.cpp:
+    .text start:0x8055E350 end:0x8055E358
+
+Code/AutoRecovered/TrivialDOL_80562FA8.cpp:
+    .text start:0x80562FA8 end:0x80562FB0
+
+Code/AutoRecovered/TrivialDOL_80575FAC.cpp:
+    .text start:0x80575FAC end:0x80575FC0
+
+Code/AutoRecovered/TrivialDOL_8058D7C8.cpp:
+    .text start:0x8058D7C8 end:0x8058D7CC
+
+Code/AutoRecovered/TrivialDOL_8058F6BC.cpp:
+    .text start:0x8058F6BC end:0x8058F6C0
+
+Code/AutoRecovered/TrivialDOL_8058F908.cpp:
+    .text start:0x8058F908 end:0x8058F90C
+
+Code/AutoRecovered/TrivialDOL_80592F8C.cpp:
+    .text start:0x80592F8C end:0x80592FAC
+
+Code/AutoRecovered/TrivialDOL_80592FB8.cpp:
+    .text start:0x80592FB8 end:0x80592FBC
+
+Code/AutoRecovered/TrivialDOL_805951B0.cpp:
+    .text start:0x805951B0 end:0x805951C0
+
+Code/AutoRecovered/TrivialDOL_805951C4.cpp:
+    .text start:0x805951C4 end:0x805951CC
+
+Code/AutoRecovered/TrivialDOL_8059529C.cpp:
+    .text start:0x8059529C end:0x805952A4
+
+Code/AutoRecovered/TrivialDOL_805952B0.cpp:
+    .text start:0x805952B0 end:0x805952B8
+
+Code/AutoRecovered/TrivialDOL_80597B4C.cpp:
+    .text start:0x80597B4C end:0x80597B54
+
+Code/AutoRecovered/TrivialDOL_805A4230.cpp:
+    .text start:0x805A4230 end:0x805A4234
+
+Code/AutoRecovered/TrivialDOL_805A4240.cpp:
+    .text start:0x805A4240 end:0x805A4244
+
+Code/AutoRecovered/TrivialDOL_805B0660.cpp:
+    .text start:0x805B0660 end:0x805B0668
+
+Code/AutoRecovered/TrivialDOL_805B0670.cpp:
+    .text start:0x805B0670 end:0x805B0678
+
+Code/AutoRecovered/TrivialDOL_805B3CB0.cpp:
+    .text start:0x805B3CB0 end:0x805B3CB8
+
+Code/AutoRecovered/TrivialDOL_805B3CC0.cpp:
+    .text start:0x805B3CC0 end:0x805B3CC8
+
+Code/AutoRecovered/TrivialDOL_805B3CD0.cpp:
+    .text start:0x805B3CD0 end:0x805B3CD8
+
+Code/AutoRecovered/TrivialDOL_805B3D20.cpp:
+    .text start:0x805B3D20 end:0x805B3D28
+
+Code/AutoRecovered/TrivialDOL_805B4C40.cpp:
+    .text start:0x805B4C40 end:0x805B4C44
+
+Code/AutoRecovered/TrivialDOL_805B7780.cpp:
+    .text start:0x805B7780 end:0x805B7784
+
+Code/AutoRecovered/TrivialDOL_805BC5D0.cpp:
+    .text start:0x805BC5D0 end:0x805BC5D8
+
+Code/AutoRecovered/TrivialDOL_805BC5E0.cpp:
+    .text start:0x805BC5E0 end:0x805BC5E4
+
+Code/AutoRecovered/TrivialDOL_805BFC90.cpp:
+    .text start:0x805BFC90 end:0x805BFC98
+
+Code/AutoRecovered/TrivialDOL_805BFCA0.cpp:
+    .text start:0x805BFCA0 end:0x805BFCA8
+
+Code/AutoRecovered/TrivialDOL_805BFE20.cpp:
+    .text start:0x805BFE20 end:0x805BFE28
+
+Code/AutoRecovered/TrivialDOL_805C1D40.cpp:
+    .text start:0x805C1D40 end:0x805C1D44
+
+Code/AutoRecovered/TrivialDOL_805C2170.cpp:
+    .text start:0x805C2170 end:0x805C2174
+
+Code/AutoRecovered/TrivialDOL_805C2930.cpp:
+    .text start:0x805C2930 end:0x805C2934
+
+Code/AutoRecovered/TrivialDOL_805D28F0.cpp:
+    .text start:0x805D28F0 end:0x805D28F8
+
+Code/AutoRecovered/TrivialDOL_805D2900.cpp:
+    .text start:0x805D2900 end:0x805D2908
+
+Code/AutoRecovered/TrivialDOL_805D2AB0.cpp:
+    .text start:0x805D2AB0 end:0x805D2AB8
+
+Code/AutoRecovered/TrivialDOL_805D7F10.cpp:
+    .text start:0x805D7F10 end:0x805D7F18
+
+Code/AutoRecovered/TrivialDOL_805D7F20.cpp:
+    .text start:0x805D7F20 end:0x805D7F28
+
+Code/AutoRecovered/TrivialDOL_805D7FA0.cpp:
+    .text start:0x805D7FA0 end:0x805D7FA8
+
+Code/AutoRecovered/TrivialDOL_805E7A60.cpp:
+    .text start:0x805E7A60 end:0x805E7A64
+
+Code/AutoRecovered/TrivialDOL_805EEDD0.cpp:
+    .text start:0x805EEDD0 end:0x805EEDD4
+
+Code/AutoRecovered/TrivialDOL_805EEDE0.cpp:
+    .text start:0x805EEDE0 end:0x805EEDE4
+
+Code/AutoRecovered/TrivialDOL_805EEDF0.cpp:
+    .text start:0x805EEDF0 end:0x805EEDF8
+
+Code/AutoRecovered/TrivialDOL_805F6E60.cpp:
+    .text start:0x805F6E60 end:0x805F6E68
+
+Code/AutoRecovered/TrivialDOL_805F90F0.cpp:
+    .text start:0x805F90F0 end:0x805F90F8
+
+Code/AutoRecovered/TrivialDOL_805F9CC0.cpp:
+    .text start:0x805F9CC0 end:0x805F9CC4
+
+Code/AutoRecovered/TrivialDOL_805F9CD0.cpp:
+    .text start:0x805F9CD0 end:0x805F9CD4
+
+Code/AutoRecovered/TrivialDOL_805F9CE0.cpp:
+    .text start:0x805F9CE0 end:0x805F9CE4
+
+Code/AutoRecovered/TrivialDOL_805F9CF0.cpp:
+    .text start:0x805F9CF0 end:0x805F9CF4
+
+Code/AutoRecovered/TrivialDOL_805F9DB0.cpp:
+    .text start:0x805F9DB0 end:0x805F9DB8
+
+Code/AutoRecovered/TrivialDOL_805F9E40.cpp:
+    .text start:0x805F9E40 end:0x805F9E44
+
+Code/AutoRecovered/TrivialDOL_805FAEB0.cpp:
+    .text start:0x805FAEB0 end:0x805FAEB8
+
+Code/AutoRecovered/TrivialDOL_805FD974.cpp:
+    .text start:0x805FD974 end:0x805FD97C
+
+Code/AutoRecovered/TrivialDOL_805FE49C.cpp:
+    .text start:0x805FE49C end:0x805FE4A0
+
+Code/AutoRecovered/TrivialDOL_806057B8.cpp:
+    .text start:0x806057B8 end:0x806057BC
+
+Code/AutoRecovered/TrivialDOL_80606708.cpp:
+    .text start:0x80606708 end:0x8060670C
+
+Code/AutoRecovered/TrivialDOL_806148BC.cpp:
+    .text start:0x806148BC end:0x806148C0
+
+Code/AutoRecovered/TrivialDOL_8061BC5C.cpp:
+    .text start:0x8061BC5C end:0x8061BC60
+
+Code/AutoRecovered/TrivialDOL_8061DD58.cpp:
+    .text start:0x8061DD58 end:0x8061DD5C
+
+Code/AutoRecovered/TrivialDOL_80626D60.cpp:
+    .text start:0x80626D60 end:0x80626D64
+
+Code/AutoRecovered/TrivialDOL_80626D90.cpp:
+    .text start:0x80626D90 end:0x80626D94
+
+Code/AutoRecovered/TrivialDOL_80626DA0.cpp:
+    .text start:0x80626DA0 end:0x80626DA8
+
+Code/AutoRecovered/TrivialDOL_80626DC0.cpp:
+    .text start:0x80626DC0 end:0x80626DC4
+
+Code/AutoRecovered/TrivialDOL_80626DD0.cpp:
+    .text start:0x80626DD0 end:0x80626DD4
+
+Code/AutoRecovered/TrivialDOL_80627010.cpp:
+    .text start:0x80627010 end:0x80627018
+
+Code/AutoRecovered/TrivialDOL_806272A0.cpp:
+    .text start:0x806272A0 end:0x806272A8
+
+Code/AutoRecovered/TrivialDOL_80627350.cpp:
+    .text start:0x80627350 end:0x80627354
+
+Code/AutoRecovered/TrivialDOL_806273D0.cpp:
+    .text start:0x806273D0 end:0x806273D4
+
+Code/AutoRecovered/TrivialDOL_80627460.cpp:
+    .text start:0x80627460 end:0x80627468
+
+Code/AutoRecovered/TrivialDOL_806278E0.cpp:
+    .text start:0x806278E0 end:0x806278E8
+
+Code/AutoRecovered/TrivialDOL_80627CC0.cpp:
+    .text start:0x80627CC0 end:0x80627CC8
+
+Code/AutoRecovered/TrivialDOL_80627F70.cpp:
+    .text start:0x80627F70 end:0x80627F78
+
+Code/AutoRecovered/TrivialDOL_80628060.cpp:
+    .text start:0x80628060 end:0x80628064
+
+Code/AutoRecovered/TrivialDOL_80628070.cpp:
+    .text start:0x80628070 end:0x80628074
+
+Code/AutoRecovered/TrivialDOL_80628090.cpp:
+    .text start:0x80628090 end:0x80628098
+
+Code/AutoRecovered/TrivialDOL_806280A0.cpp:
+    .text start:0x806280A0 end:0x806280A4
+
+Code/AutoRecovered/TrivialDOL_806280B0.cpp:
+    .text start:0x806280B0 end:0x806280B8
+
+Code/AutoRecovered/TrivialDOL_806280F0.cpp:
+    .text start:0x806280F0 end:0x806280F8
+
+Code/AutoRecovered/TrivialDOL_80628110.cpp:
+    .text start:0x80628110 end:0x80628118
+
+Code/AutoRecovered/TrivialDOL_80628800.cpp:
+    .text start:0x80628800 end:0x80628804
+
+Code/AutoRecovered/TrivialDOL_80628810.cpp:
+    .text start:0x80628810 end:0x80628818
+
+Code/AutoRecovered/TrivialDOL_80628B80.cpp:
+    .text start:0x80628B80 end:0x80628B84
+
+Code/AutoRecovered/TrivialDOL_80629EA0.cpp:
+    .text start:0x80629EA0 end:0x80629EA4
+
+Code/AutoRecovered/TrivialDOL_80639490.cpp:
+    .text start:0x80639490 end:0x80639494
+
+Code/AutoRecovered/TrivialDOL_806394C0.cpp:
+    .text start:0x806394C0 end:0x806394C4
+
+Code/AutoRecovered/TrivialDOL_806394F0.cpp:
+    .text start:0x806394F0 end:0x806394F4
+
+Code/AutoRecovered/TrivialDOL_80639500.cpp:
+    .text start:0x80639500 end:0x80639508
+
+Code/AutoRecovered/TrivialDOL_80639510.cpp:
+    .text start:0x80639510 end:0x80639514
+
+Code/AutoRecovered/TrivialDOL_8063A1A0.cpp:
+    .text start:0x8063A1A0 end:0x8063A1A8
+
+Code/AutoRecovered/TrivialDOL_8063A770.cpp:
+    .text start:0x8063A770 end:0x8063A778
+
+Code/AutoRecovered/TrivialDOL_8063E9F0.cpp:
+    .text start:0x8063E9F0 end:0x8063E9F8
+
+Code/AutoRecovered/TrivialDOL_8063EA00.cpp:
+    .text start:0x8063EA00 end:0x8063EA08
+
+Code/AutoRecovered/TrivialDOL_8063F680.cpp:
+    .text start:0x8063F680 end:0x8063F688
+
+Code/AutoRecovered/TrivialDOL_8063F690.cpp:
+    .text start:0x8063F690 end:0x8063F698
+
+Code/AutoRecovered/TrivialDOL_8063F8C0.cpp:
+    .text start:0x8063F8C0 end:0x8063F8C8
+
+Code/AutoRecovered/TrivialDOL_8063F8D0.cpp:
+    .text start:0x8063F8D0 end:0x8063F8D8
+
+Code/AutoRecovered/TrivialDOL_8063FA30.cpp:
+    .text start:0x8063FA30 end:0x8063FA38
+
+Code/AutoRecovered/TrivialDOL_8063FA40.cpp:
+    .text start:0x8063FA40 end:0x8063FA48
+
+Code/AutoRecovered/TrivialDOL_8063FA70.cpp:
+    .text start:0x8063FA70 end:0x8063FA78
+
+Code/AutoRecovered/TrivialDOL_8063FA80.cpp:
+    .text start:0x8063FA80 end:0x8063FA88
+
+Code/AutoRecovered/TrivialDOL_80640790.cpp:
+    .text start:0x80640790 end:0x80640798
+
+Code/AutoRecovered/TrivialDOL_80641950.cpp:
+    .text start:0x80641950 end:0x80641958
+
+Code/AutoRecovered/TrivialDOL_80641960.cpp:
+    .text start:0x80641960 end:0x80641968
+
+Code/AutoRecovered/TrivialDOL_80641970.cpp:
+    .text start:0x80641970 end:0x80641978
+
+Code/AutoRecovered/TrivialDOL_80641980.cpp:
+    .text start:0x80641980 end:0x80641988
+
+Code/AutoRecovered/TrivialDOL_80641990.cpp:
+    .text start:0x80641990 end:0x80641998
+
+Code/AutoRecovered/TrivialDOL_806419A0.cpp:
+    .text start:0x806419A0 end:0x806419A8
+
+Code/AutoRecovered/TrivialDOL_806419B0.cpp:
+    .text start:0x806419B0 end:0x806419B8
+
+Code/AutoRecovered/TrivialDOL_806419C0.cpp:
+    .text start:0x806419C0 end:0x806419C8
+
+Code/AutoRecovered/TrivialDOL_806419D0.cpp:
+    .text start:0x806419D0 end:0x806419D8
+
+Code/AutoRecovered/TrivialDOL_806419F0.cpp:
+    .text start:0x806419F0 end:0x806419F8
+
+Code/AutoRecovered/TrivialDOL_80644310.cpp:
+    .text start:0x80644310 end:0x80644318
+
+Code/AutoRecovered/TrivialDOL_80644320.cpp:
+    .text start:0x80644320 end:0x80644328
+
+Code/AutoRecovered/TrivialDOL_80644330.cpp:
+    .text start:0x80644330 end:0x80644338
+
+Code/AutoRecovered/TrivialDOL_80644340.cpp:
+    .text start:0x80644340 end:0x80644348
+
+Code/AutoRecovered/TrivialDOL_80644350.cpp:
+    .text start:0x80644350 end:0x80644358
+
+Code/AutoRecovered/TrivialDOL_80644360.cpp:
+    .text start:0x80644360 end:0x80644368
+
+Code/AutoRecovered/TrivialDOL_80644370.cpp:
+    .text start:0x80644370 end:0x80644378
+
+Code/AutoRecovered/TrivialDOL_80644380.cpp:
+    .text start:0x80644380 end:0x80644388
+
+Code/AutoRecovered/TrivialDOL_80644390.cpp:
+    .text start:0x80644390 end:0x80644398
+
+Code/AutoRecovered/TrivialDOL_806443B0.cpp:
+    .text start:0x806443B0 end:0x806443B8
+
+Code/AutoRecovered/TrivialDOL_8064A560.cpp:
+    .text start:0x8064A560 end:0x8064A568
+
+Code/AutoRecovered/TrivialDOL_8064A578.cpp:
+    .text start:0x8064A578 end:0x8064A590

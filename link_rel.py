@@ -63,7 +63,10 @@ def module(split):
                 source='src/unidentified/RegisteredFactories.cpp'
                 aliases=['-D'+Path(u['name']).stem,'-sdata','0','-sdata2','0']
             key=Path(u['name']).stem
-            if key in table_sources:
+            if key.startswith('TrivialREL_'):
+                source=source_for(source)
+                aliases=['-DTRIVIAL_START=0x'+key.split('_')[-1],'-sdata','0','-sdata2','0']
+            elif key in table_sources:
                 source=table_sources[key]
                 aliases=['-i',str(property_tables.SOURCE.parent),'-sdata','0','-sdata2','0']
             elif key in lifecycle:

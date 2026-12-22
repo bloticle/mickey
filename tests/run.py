@@ -16,6 +16,6 @@ cases = {
 }
 for case, flags in cases.items():
     binary=Path('build')/(case+'_host.exe')
-    run(['g++',*flags,'tests/'+case+'.cpp','-o',binary],check=True)
+    run(['g++','-ICode/Engine',*flags,'tests/'+case+'.cpp','-o',binary],check=True)
     run([binary],check=True)
     print(case,'passed')

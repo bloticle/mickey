@@ -55,6 +55,9 @@ def lifecycle_flags(unit):
 
 def source_for(name):
     key = Path(name).stem
+    if key.startswith(('TrivialDOL_', 'TrivialREL_')):
+        target = 'DOL' if key.startswith('TrivialDOL_') else 'REL'
+        return f'Code/AutoRecovered/LinkedTrivial_{target}.cpp'
     if key.startswith('Forward_'):
         return 'Code/Engine/Components/InterfaceForwarding.cpp'
     if key.startswith('Dispatch_'):

@@ -2,14 +2,14 @@
 
 Counts cover linked source ranges in the mixed build. Eight bytes of DOL zero-initialized arena state are excluded from file totals. The REL exception index remains unrecovered. Offsets and addresses are hexadecimal. BSS occupies no file bytes.
 
-**1,739,376 of 14,124,120 file bytes** are attributed to linked source (12.3149%). Both binaries still depend on retail objects.
+**1,759,424 of 14,124,120 file bytes** are attributed to linked source (12.4569%). Both binaries still depend on retail objects.
 
 | Target | Recovered | Remaining |
 |---|---:|---:|
-| sys/main.dol | 254,216 | 7,064,280 |
-| files/MickeyF213923.213924.rel | 1,485,160 | 5,320,464 |
+| sys/main.dol | 264,872 | 7,053,624 |
+| files/MickeyF213923.213924.rel | 1,494,552 | 5,311,072 |
 
-Named source files account for 849,164 REL code bytes. Another 290,384 bytes come from shared implementations whose class identities are unresolved.
+Named source files account for 858,556 REL code bytes. Another 290,384 bytes come from shared implementations whose class identities are unresolved.
 
 ## Unidentified REL classes
 
@@ -45,6 +45,7 @@ Named source files account for 849,164 REL code bytes. Another 290,384 bytes com
 | [WorldScripts.cpp](Code/Engine/Scripting/WorldScripts.cpp) | 10,076 |
 | [SceneScripts.cpp](Code/Game/SceneApp/SceneScripts.cpp) | 9,976 |
 | [lvm_full.cpp](Code/Engine/Scripting/Lua/lvm_full.cpp) | 9,652 |
+| [LinkedTrivial_REL.cpp](Code/AutoRecovered/LinkedTrivial_REL.cpp) | 9,392 |
 | [lapi.cpp](Code/Engine/Scripting/Lua/lapi.cpp) | 8,180 |
 | [lcode.c](Code/Engine/Scripting/Lua/lcode.c) | 8,004 |
 | [lstr_rest.cpp](Code/Engine/Scripting/Lua/lstr_rest.cpp) | 7,828 |
@@ -215,7 +216,7 @@ Named source files account for 849,164 REL code bytes. Another 290,384 bytes com
 | Region | File offset | Address | Bytes | Recovered |
 |---|---:|---:|---:|---:|
 | header + table | 00000000 |  | 324 | 0 |
-| section 1 (code) | 00000144 |  | 4899484 | 1141008 |
+| section 1 (code) | 00000144 |  | 4899484 | 1150400 |
 | section 2 | 004AC3E0 |  | 170712 | 153752 |
 | section 3 | 004D5EB8 |  | 276 | 4 |
 | section 4 | 004D5FCC |  | 12 | 8 |
@@ -230,7 +231,7 @@ Named source files account for 849,164 REL code bytes. Another 290,384 bytes com
 |---|---:|---:|---:|---:|
 | header | 00000000 |  | 256 | 0 |
 | slot 0 | 00000100 | 80004000 | 10048 | 228 |
-| slot 1 | 00002840 | 80006AE0 | 6568640 | 253620 |
+| slot 1 | 00002840 | 80006AE0 | 6568640 | 264276 |
 | slot 7 | 00646300 | 80006740 | 384 | 0 |
 | slot 8 | 00646480 | 800068C0 | 544 | 0 |
 | slot 9 | 006466A0 | 8064A5A0 | 3424 | 4 |

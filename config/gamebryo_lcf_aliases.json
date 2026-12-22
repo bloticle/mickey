@@ -310,7 +310,6 @@
   "__dt__11NiExtraDataFv": "0x8046AEDC",
   "__dt__11NiLinRotKeyFv": "0x803F900C",
   "__dt__13NiEulerRotKeyFv": "0x803BCCAC",
-  "__dt__13NiObjectGroupFv": "0x8047B76C",
   "__dt__15NiDataStreamRefFv": "0x803EE08C",
   "__dt__16NiTimeControllerFv": "0x804BF0DC",
   "__dt__17NiMaterialLibraryFv": "0x80474524",
@@ -621,6 +620,11 @@
   "fn_8048A1E8": "0x8048A1E8",
   "fn_8048A274": "0x8048A274",
   "fn_8048A280": "0x8048A280",
+  "fn_8049D808": "0x8049D808",
+  "fn_8049D824": "0x8049D824",
+  "fn_8049D844": "0x8049D844",
+  "fn_8049D85C": "0x8049D85C",
+  "fn_8049D870": "0x8049D870",
   "fn_80492414": "0x80492414",
   "fn_80492478": "0x80492478",
   "fn_80497560": "0x80497560",
@@ -943,5 +947,8 @@
   "s_libState": "0x806FD930",
   "sin": "0x80024794",
   "sqrt": "0x800071F0",
-  "vobj2__8NiObjectFv": "0x8047B1C8"
+  "vobj2__8NiObjectFv": "0x8047B1C8",
+  "_NiMalloc__FUl9NiMemHint": "0x80500264",
+  "fn_8047B700": "0x8047B700",
+  "fn_8047B76C": "0x8047B76C"
 }
