@@ -50,6 +50,15 @@ match with relocation fields masked. The translation unit also emits a
 228-byte static initializer matching `80403E1C`, plus a 12-byte `NiObject::GetRTTI`
 helper that is outside the three catalogued converter ranges.
 
+`NiPathEvaluator.cpp` implements path-based animation evaluation. Its source
+includes cubic path-frame construction, constant-velocity remapping, channel
+sampling, scratch-pad initialization, and stream serialization. A focused
+compile emits 21 functions matching 2,520 retail bytes. Eight functions match
+876 bytes exactly, including `UpdateChannel` (256 bytes at `80404E38`),
+`GetChannelScratchPadInfo` (148 bytes at `80404F38`), and the evaluator's key
+metadata accessors. The 608-byte `InitChannelScratchPadData` at `80404FCC` and
+232-byte `GetTotalPathLength` at `80404D48` match with relocation fields masked.
+
 `NiControllerSequence.cpp` restores the sequence state machine, sequence-time
 scaling, text-key scheduling, morph-key correspondence, and blend/morph start
 paths. A focused Gamebryo compile emits 28 methods. Nine methods match 2,616
