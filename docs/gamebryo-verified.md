@@ -83,6 +83,14 @@ interpolator setup methods `CreatePoseEvaluator` (164 bytes at `803FF94C`),
 (108 bytes at `803E9E18`) match with relocation fields masked. The controller's
 interpolator metadata and modifier-reset methods contribute exact matches.
 
+`NiLookAtEvaluator.cpp` restores the evaluator that aims a transform channel at
+another scene object. It includes look-at channel updates, scratch-pad setup,
+time-range handling, and serialization. The focused compile matches 13 methods
+for 2,240 retail bytes. `UpdateChannel` is an exact 280-byte match at
+`803F9A30`, while `GetChannelScratchPadInfo` contributes a 596-byte
+relocation-masked match at `803F9B48`. `SetEvalChannelTypes` is another exact
+132-byte match at `803FADFC`.
+
 `NiControllerSequence.cpp` restores the sequence state machine, sequence-time
 scaling, text-key scheduling, morph-key correspondence, and blend/morph start
 paths. A focused Gamebryo compile emits 28 methods. Nine methods match 2,616
