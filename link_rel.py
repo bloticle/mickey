@@ -249,6 +249,8 @@ def module(split):
                             '-DluaC_barrierf=fn_1_402DCC',
                             '-DluaD_call=fn_1_400324',
                             '-DluaD_pcall=fn_1_4006BC']
+            elif key == 'LuaPushInteger':
+                aliases += ['-sdata', '0', '-sdata2', '0', '-DluaC_step=fn_1_402C2C']
             elif source.endswith(('/loslib.c', '/lobject_part1.c', '/lobject_part2.c', '/linit.c')):
                 aliases += ['-use_lmw_stmw', 'on', '-inline', 'noauto', '-str', 'pool,readonly', '-enum', 'int', '-sdata', '0', '-sdata2', '0',
                             '-Dluaopen_os=fn_1_409168', '-DluaO_int2fb=fn_1_408170', '-DluaO_fb2int=fn_1_4081B0',
@@ -318,7 +320,7 @@ def module(split):
     name='build/'+m['name']
     ld=mw/'mwldeppc.exe'
     run(ld,'-nodefaults','-fp','hardware','-r','-o',name+'.preplf','@build/rel.rsp')
-    lcf=Path(m['ldscript']).read_text().replace('.data ALIGN(0x8):{ *(.data) *(extabindex) *(extab) }','extab :{}\n        extabindex :{ *(.reserved) *(extabindex) }\n        .data ALIGN(0x8):{}').replace('fn_1_84\n','__init_cpp_exceptions\n').replace('fn_1_D4\n','__fini_cpp_exceptions\n')
+    lcf=Path(m['ldscript']).read_text().replace('.data ALIGN(0x8):{ *(.data) *(extabindex) *(extab) }','extab :{}\n        extabindex :{ *(.reserved) *(extabindex) }\n        .sdata2 ALIGN(0x8):{ *(.sdata2) }\n        .data ALIGN(0x8):{}').replace('fn_1_84\n','__init_cpp_exceptions\n').replace('fn_1_D4\n','__fini_cpp_exceptions\n')
     Path('build/rel.lcf').write_text(lcf)
     run(ld,'-nodefaults','-fp','hardware','-r1','-lcf','build/rel.lcf','-o',name+'.plf',name+'.preplf')
     run('local/dtk.exe','rel','make','-c','config/config.yml','build/main.elf',name+'.plf')
