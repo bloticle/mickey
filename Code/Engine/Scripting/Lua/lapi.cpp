@@ -346,6 +346,15 @@ void lua_pushnumber(ScriptState* state, double number) {
 }
 #endif
 
+#ifdef RANGE_LuaPushInteger
+void lua_pushinteger(ScriptState* state, int number) {
+    LuaValue* slot = state->top;
+    slot->value.number = number;
+    slot->type = Number;
+    ++state->top;
+}
+#endif
+
 #ifdef RANGE_LuaPush
 void lua_pushboolean(ScriptState* state, int value) {
     LuaValue* slot = state->top;
