@@ -262,7 +262,10 @@ static inline s32 getCntlzw64(u64 val) {
     u32 hi = (u32)(val >> 32);
     u32 lo = (u32)(val & 0xFFFFFFFFULL);
     int n = __cntlzw(hi);
-    return (n < 32) ? n : (__cntlzw(lo) + 32);
+    if (n < 32) {
+        return n;
+    }
+    return __cntlzw(lo) + 32;
 }
 
 static inline u32 getTvFormat(u32 tvMode) {
@@ -296,7 +299,7 @@ static inline void getCurrentFieldEvenOdd(u32* field, u32* vcount, u32* hcount) 
         h2 = v;
         h = __VIRegs[23] & 0x7FF;
         v = __VIRegs[22] & 0x7FF;
-    } while (h2 != v);
+    } while (v != h2);
 
     tm = currTiming;
     halfLine = 2 * (v - 1) + (h - 1) / tm->hlw;
@@ -318,7 +321,6 @@ static inline void setDimmingThreshold(u32 tvFormat) {
             s_dimmingLimitInit = 15000;
             break;
         }
-        s_shutdownCountLimit = 90000;
     } else {
         switch (s_timeToDimming) {
         case 1:
@@ -331,7 +333,6 @@ static inline void setDimmingThreshold(u32 tvFormat) {
             s_dimmingLimitInit = 18000;
             break;
         }
-        s_shutdownCountLimit = 108000;
     }
 }
 
@@ -515,6 +516,11 @@ static void __VIRetraceHandler(__OSInterrupt interrupt, OSContext* context) {
                 fn_805AC9F0(FALSE);
             }
             setDimmingThreshold(format);
+            if (format == 1) {
+                s_shutdownCountLimit = 90000;
+            } else {
+                s_shutdownCountLimit = 108000;
+            }
             s_dimmingCount = 0;
             s_shutdownCount = 0;
         }
@@ -909,12 +915,12 @@ void VIWaitForRetrace(void) {
     OSRestoreInterrupts(enabled);
 }
 
-static void setFbbRegs(HorVerInfo* hv, u32* tfbb, u32* bfbb, u32* rtfbb, u32* rbfbb) {
-    u32 shifted;
-    u32 bytesPerLine;
+static inline void calcFbb(HorVerInfo* hv, u32* tfbb, u32* bfbb, u32 bufAddr) {
+    u32 bytesPerLine = (u32)hv->wordPerLine * 32;
+    u32 yOff = bytesPerLine * hv->AdjustedPanPosY;
+    u32 xOff = (u32)(hv->PanPosX >> 4) * 32;
 
-    bytesPerLine = (u32)hv->wordPerLine * 32;
-    *tfbb = hv->bufAddr + (u32)(hv->PanPosX >> 4) * 32 + bytesPerLine * hv->AdjustedPanPosY;
+    *tfbb = bufAddr + xOff + yOff;
     *bfbb = (hv->FBMode == 0) ? *tfbb : (*tfbb + bytesPerLine);
 
     if (((s32)hv->AdjustedDispPosY % 2) == 1) {
@@ -925,24 +931,20 @@ static void setFbbRegs(HorVerInfo* hv, u32* tfbb, u32* bfbb, u32* rtfbb, u32* rb
 
     *tfbb &= 0x3FFFFFFF;
     *bfbb &= 0x3FFFFFFF;
+}
 
+static void setFbbRegs(HorVerInfo* hv, u32* tfbb, u32* bfbb, u32* rtfbb, u32* rbfbb) {
+    u32 shifted;
+
+    calcFbb(hv, tfbb, bfbb, hv->bufAddr);
     if (hv->threeD) {
-        *rtfbb = hv->rbufAddr + (u32)(hv->PanPosX >> 4) * 32 + bytesPerLine * hv->AdjustedPanPosY;
-        *rbfbb = (hv->FBMode == 0) ? *rtfbb : (*rtfbb + bytesPerLine);
-
-        if (((s32)hv->AdjustedDispPosY % 2) == 1) {
-            u32 tmp = *rtfbb;
-            *rtfbb = *rbfbb;
-            *rbfbb = tmp;
-        }
-
-        *rtfbb &= 0x3FFFFFFF;
-        *rbfbb &= 0x3FFFFFFF;
+        calcFbb(hv, rtfbb, rbfbb, hv->rbufAddr);
     }
 
-    shifted = 0;
     if (*tfbb >= 0x01000000 || *bfbb >= 0x01000000 || *rtfbb >= 0x01000000 || *rbfbb >= 0x01000000) {
         shifted = 1;
+    } else {
+        shifted = 0;
     }
     if (shifted) {
         *tfbb >>= 5;
@@ -1189,10 +1191,10 @@ void VIConfigurePan(u16 xOrg, u16 yOrg, u16 width, u16 height) {
     HorVer.PanSizeX = width;
     HorVer.PanSizeY = height;
 
-    if (HorVer.nonInter != 2 && HorVer.nonInter != 3 && HorVer.FBMode == 0) {
-        HorVer.DispSizeY = (u16)(height * 2);
-    } else {
+    if (HorVer.nonInter == 2 || HorVer.nonInter == 3 || HorVer.FBMode != 0) {
         HorVer.DispSizeY = height;
+    } else {
+        HorVer.DispSizeY = (u16)(height * 2);
     }
 
     tm = HorVer.timing;
@@ -1293,7 +1295,7 @@ u32 VIGetCurrentLine(void) {
         v2 = v;
         h = __VIRegs[23] & 0x7FF;
         v = __VIRegs[22] & 0x7FF;
-    } while (v2 != v);
+    } while (v != v2);
 
     halfLine = 2 * (v - 1) + (h - 1) / currTiming->hlw;
     OSRestoreInterrupts(enabled);
@@ -1402,35 +1404,14 @@ BOOL VIEnableDimming(BOOL enable) {
 
 u32 VISetTimeToDimming(u32 time) {
     u32 old = s_timeToDimming;
+    BOOL enabled;
     u32 fmt;
 
     s_timeToDimming = (s32)time;
-    fmt = VIGetTvFormat();
-    if (fmt == 1) {
-        switch (s_timeToDimming) {
-        case 1:
-            s_dimmingLimitInit = 30000;
-            break;
-        case 2:
-            s_dimmingLimitInit = 45000;
-            break;
-        default:
-            s_dimmingLimitInit = 15000;
-            break;
-        }
-    } else {
-        switch (s_timeToDimming) {
-        case 1:
-            s_dimmingLimitInit = 36000;
-            break;
-        case 2:
-            s_dimmingLimitInit = 54000;
-            break;
-        default:
-            s_dimmingLimitInit = 18000;
-            break;
-        }
-    }
+    enabled = OSDisableInterrupts();
+    fmt = getTvFormat(currTvMode);
+    OSRestoreInterrupts(enabled);
+    setDimmingThreshold(fmt);
     return old;
 }
 

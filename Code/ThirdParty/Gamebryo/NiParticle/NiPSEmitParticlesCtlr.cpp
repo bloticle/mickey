@@ -56,6 +56,7 @@ public:
 template <class T, class TAlloc>
 class NiTSet : public NiMemObject {
 public:
+    inline NiTSet() : m_pBase(NULL), m_uiAlloced(0), m_uiUsed(0) {}
     inline ~NiTSet() { TAlloc::Deallocate(m_pBase); }
 protected:
     T* m_pBase;
@@ -386,11 +387,40 @@ public:
     NiBlendBoolInterpolator(bool bManagerControlled, float fWeightThreshold, unsigned char ucArraySize);
 };
 
-class NiPSParticleSystem {
+struct NiPSParticleTransform {
+    float m_afRotate[3][3];
+    float m_afTranslate[3];
+    float m_fScale;
+};
+
+struct NiPSParticleEmitterData {
+    unsigned char m_pad[0x64];
+    NiPSParticleTransform m_kTransform;
+};
+
+class NiControllerSequence {
 public:
-    inline float GetLastTime() const { return m_fLastTime; }
+    inline unsigned int GetActivationID() const { return m_uiActivationID; }
 protected:
-    unsigned char m_pad[0x1FC];
+    unsigned char m_pad[0x8];
+    unsigned int m_uiActivationID;
+};
+
+class NiPSParticleSystem : public NiObject {
+public:
+    static const NiRTTI ms_RTTI;
+    inline float GetLastTime() const { return m_fLastTime; }
+    inline void SyncEmitterTransform() {
+        if (m_bSyncFlag && m_pkEmitterData) {
+            m_kTransform = m_pkEmitterData->m_kTransform;
+        }
+    }
+protected:
+    unsigned char m_pad0[0x5C - 0x08];
+    NiPSParticleEmitterData* m_pkEmitterData;
+    NiPSParticleTransform m_kTransform;
+    bool m_bSyncFlag;
+    unsigned char m_pad1[0x1FC - 0x95 + 0x08];
     float m_fLastTime;
 };
 
@@ -449,6 +479,7 @@ protected:
 
 class NiPSEmitterCtlr : public NiSingleInterpController {
 public:
+    NiPSEmitterCtlr();
     inline virtual ~NiPSEmitterCtlr() {}
     static const NiRTTI ms_RTTI;
     virtual void Stop();
@@ -504,6 +535,9 @@ protected:
     void UpdateParticleSystemEval(float fTime);
     void EmitParticles(float fTime, float fCurTime, float fLastTime,
         float fEmitStart, float fEmitStop, float fBirthRate);
+    bool UpdateValue(float fUpdateTime, NiControllerSequence* pkSequence,
+        NiEvaluator* pkEvaluator, NiEvaluatorSPData** ppkEvalSPData,
+        unsigned short usIndex);
 
     NiPointer<NiInterpolator> m_spEmitterActiveInterpolator;
     NiInterpolator* m_pkLastBirthRateInterpolator;
@@ -539,6 +573,66 @@ const NiRTTI NiPSEmitParticlesCtlr::ms_RTTI("NiPSEmitParticlesCtlr", &NiPSEmitte
 
 const NiUInt16 NiPSEmitParticlesCtlr::ms_usBirthRateIndex = 0;
 const NiUInt16 NiPSEmitParticlesCtlr::ms_usEmitterActiveIndex = 1;
+
+extern const unsigned short INVALID_INDEX_VAL;
+
+NiPSEmitParticlesCtlr::NiPSEmitParticlesCtlr() :
+    m_spEmitterActiveInterpolator(NULL),
+    m_pkLastBirthRateInterpolator(NULL),
+    m_fLastScaledTime(-NI_INFINITY),
+    m_bLastActive(false),
+    m_kParticleAges(),
+    m_pkLastBirthRateEvaluator(NULL),
+    m_uiLastSequenceActivationID(UINT_MAX),
+    m_fLastUpdateValueTimeEval(-NI_INFINITY),
+    m_usLastUpdateValueIndexEval(INVALID_INDEX_VAL)
+{
+    for (unsigned int ui = 0; ui < NUM_EVALUATORS; ui++) {
+        m_apkEvaluator[ui] = NULL;
+        m_apkEvalSPData[ui] = NULL;
+    }
+}
+
+struct NiEvalTimeHolder {
+    unsigned char m_pad[0x50];
+    float m_fScaledTime;
+};
+
+bool NiPSEmitParticlesCtlr::UpdateValue(
+    float fUpdateTime,
+    NiControllerSequence* pkSequence,
+    NiEvaluator* pkEvaluator,
+    NiEvaluatorSPData** ppkEvalSPData,
+    unsigned short usIndex)
+{
+    m_apkEvaluator[usIndex] = pkEvaluator;
+    m_apkEvalSPData[usIndex] = ppkEvalSPData ? *ppkEvalSPData : NULL;
+
+    if (fUpdateTime == m_fLastUpdateValueTimeEval &&
+        (1 - usIndex) == m_usLastUpdateValueIndexEval)
+    {
+        if (m_uiLastSequenceActivationID != pkSequence->GetActivationID()) {
+            m_pkLastBirthRateEvaluator = NULL;
+            m_uiLastSequenceActivationID = pkSequence->GetActivationID();
+            NiPSParticleSystem* pkTarget = NiDynamicCast(NiPSParticleSystem, *(NiObject**)((char*)this + 0x3C));
+            if (pkTarget) {
+                pkTarget->SyncEmitterTransform();
+            }
+        }
+        m_fScaledTime = ((NiEvalTimeHolder*)pkSequence)->m_fScaledTime;
+        UpdateParticleSystemEval(fUpdateTime);
+        m_fLastUpdateValueTimeEval = -NI_INFINITY;
+        NiPSParticleSystem* pkPS = NiDynamicCast(NiPSParticleSystem, *(NiObject**)((char*)this + 0x3C));
+        if (pkPS) {
+            pkPS->SyncEmitterTransform();
+        }
+    } else {
+        m_fLastUpdateValueTimeEval = fUpdateTime;
+        m_usLastUpdateValueIndexEval = usIndex;
+    }
+
+    return true;
+}
 
 void NiPSEmitParticlesCtlr::UpdateParticleSystemEval(float)
 {
