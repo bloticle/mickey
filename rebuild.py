@@ -298,7 +298,12 @@ def link(split):
                              *sdk_defs,
                              alignment=16)
             elif name.startswith('Code/ThirdParty/Gamebryo/'):
-                gb_extra=['-fp','fmadd','-Cpp_exceptions','off','-RTTI','off',
+                gb_extra=['-gccinc','-i',str(Path('.').resolve()),
+                          '-i',str(Path(name).parent.resolve()),
+                          '-i',str(Path('build/gb_shim').resolve()),
+                          '-prefix',str(Path('build/gb_shim/NiWiiShim.h').resolve()),
+                          '-i',str(Path('build/gb_inc').resolve()),
+                          '-fp','fmadd','-Cpp_exceptions','off','-RTTI','off',
                           '-use_lmw_stmw','on','-inline','on,noauto','-str','pool,readonly',
                           '-enum','int','-sdata','0','-sdata2','0']
                 if name in ('Code/ThirdParty/Gamebryo/NiMain/NiDevImageConverterCanConvert.cpp',
