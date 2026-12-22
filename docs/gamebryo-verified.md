@@ -1,0 +1,43 @@
+# Independently checked Gamebryo source
+
+These 21 source files compile to 50,204 bytes of retail DOL text with zero
+word differences after accounting for compiler relocations. The full retail
+link is also checked separately by `python -m tools.compare` and
+`python retail.py verify`.
+
+The largest readable units cover pixel conversion, animation interpolation,
+pose storage, texture decoding, and mesh data.
+
+| Source | Retail address range | Text bytes |
+| --- | ---: | ---: |
+| `Code/ThirdParty/Gamebryo/NiMain/NiDevImageConverter.cpp` | `80463D5C–80468988` | 19,500 |
+| `Code/ThirdParty/Gamebryo/NiAnimation/NiInterpolatorConverter.cpp` | `803EFA38–803F1558` | 6,944 |
+| `Code/ThirdParty/Gamebryo/NiMain/NiPixelData.cpp` | `80485150–80485B6C` | 2,588 |
+| `Code/ThirdParty/Gamebryo/NiAnimation/NiEulerRotKey.cpp` | `803E4F50–803E5980` | 2,608 |
+| `Code/ThirdParty/Gamebryo/NiAnimation/NiPoseBuffer.cpp` | `8040F474–8040FDD0` | 2,396 |
+| `Code/ThirdParty/Gamebryo/NiMain/NiTextureCodec.cpp` | `804B9408–804B9D00` | 2,296 |
+| `Code/ThirdParty/Gamebryo/NiAnimation/NiRotKey.cpp` | `80413164–80413950` | 2,028 |
+| `Code/ThirdParty/Gamebryo/NiMain/NiDDSReader.cpp` | `80450A48–80451124` | 1,756 |
+| `Code/ThirdParty/Gamebryo/NiMain/NiTriShapeData.cpp` | `804C0C54–804C12B8` | 1,636 |
+| `Code/ThirdParty/Gamebryo/NiMain/NiTriStripsData.cpp` | `804C17DC–804C1D18` | 1,340 |
+| `Code/ThirdParty/Gamebryo/NiAnimation/NiPosKey.cpp` | `8040A9FC–8040AE18` | 1,052 |
+| `Code/ThirdParty/Gamebryo/NiMain/NiSingleShaderMaterialLibrary.cpp` | `804A350C–804A3928` | 1,052 |
+| `Code/ThirdParty/Gamebryo/NiMain/NiStringsExtraData.cpp` | `804B5534–804B5948` | 1,044 |
+| `Code/ThirdParty/Gamebryo/NiMain/NiTextureTransform.cpp` | `804BB040–804BB3C0` | 896 |
+| `Code/ThirdParty/Gamebryo/NiMain/NiDynamicEffectState.cpp` | `8046A5D0–8046A8E0` | 784 |
+| `Code/ThirdParty/Gamebryo/NiAnimation/NiLinRotKey.cpp` | `803F907C–803F933C` | 704 |
+| `Code/ThirdParty/Gamebryo/NiMain/NiCompUtility.cpp` | `8044F488–8044F650` | 456 |
+| `Code/ThirdParty/Gamebryo/NiMain/NiScreenTexture.cpp` | `80492414–80492578` | 356 |
+| `Code/ThirdParty/Gamebryo/NiMain/NiTransform.cpp` | `804C026C–804C0384` | 280 |
+| `Code/ThirdParty/Gamebryo/NiMain/NiSyncArgs.cpp` | `804B6264–804B6374` | 272 |
+| `Code/ThirdParty/Gamebryo/NiMain/NiRTTI.cpp` | `8048A274–8048A34C` | 216 |
+
+The focused checker compiles one translation unit and compares its `.text`
+against the stated retail range. For example:
+
+```powershell
+python tools/check_tu.py Code/ThirdParty/Gamebryo/NiMain/NiDevImageConverter.cpp gamebryo 0x80463D5C 0x80468988
+```
+
+These files were already linked as source in the current build, so this
+verification index does not change the project-wide source percentage.
