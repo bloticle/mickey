@@ -1,0 +1,850 @@
+{
+ "Code/Engine/Containers/ElementLoops.cpp": {
+  "module": "rel",
+  "units": {
+   "DeleteNamePairs_2B6EF0": {
+    "start": "0x2b6ef0",
+    "end": "0x2b6f8c",
+    "defines": {
+     "DELETE_NAME_PAIRS": "1",
+     "DeletePairs": "fn_1_2B6EF0",
+     "DestroyName": "fn_1_714"
+    }
+   },
+   "AddGrowing_2549B8": {
+    "start": "0x2549b8",
+    "end": "0x254a24",
+    "defines": {
+     "ADD_GROWING": "1",
+     "AddGrowing": "fn_1_2549B8",
+     "SetCapacity": "fn_1_254B7C",
+     "SetAt": "fn_1_254A24"
+    }
+   },
+   "AddGrowing_254FE8": {
+    "start": "0x254fe8",
+    "end": "0x255054",
+    "defines": {
+     "ADD_GROWING": "1",
+     "AddGrowing": "fn_1_254FE8",
+     "SetCapacity": "fn_1_2551AC",
+     "SetAt": "fn_1_255054"
+    }
+   },
+   "TakeNextInRange_1256C0": {
+    "start": "0x1256c0",
+    "end": "0x1256e8",
+    "defines": {
+     "NEXT_IN_RANGE": "1",
+     "TakeNext": "fn_1_1256C0"
+    }
+   },
+   "TakeNextInRange_1256E8": {
+    "start": "0x1256e8",
+    "end": "0x125710",
+    "defines": {
+     "NEXT_IN_RANGE": "1",
+     "TakeNext": "fn_1_1256E8"
+    }
+   },
+   "TakeNextInRange_125710": {
+    "start": "0x125710",
+    "end": "0x125738",
+    "defines": {
+     "NEXT_IN_RANGE": "1",
+     "TakeNext": "fn_1_125710"
+    }
+   },
+   "TakeNextInRange_125738": {
+    "start": "0x125738",
+    "end": "0x125760",
+    "defines": {
+     "NEXT_IN_RANGE": "1",
+     "TakeNext": "fn_1_125738"
+    }
+   },
+   "TakeNextInRange_2B4564": {
+    "start": "0x2b4564",
+    "end": "0x2b458c",
+    "defines": {
+     "NEXT_IN_RANGE": "1",
+     "TakeNext": "fn_1_2B4564"
+    }
+   },
+   "TakeNextInRange_33123C": {
+    "start": "0x33123c",
+    "end": "0x331264",
+    "defines": {
+     "NEXT_IN_RANGE": "1",
+     "TakeNext": "fn_1_33123C"
+    }
+   },
+   "TakeNextInRange_3E2EA8": {
+    "start": "0x3e2ea8",
+    "end": "0x3e2ed0",
+    "defines": {
+     "NEXT_IN_RANGE": "1",
+     "TakeNext": "fn_1_3E2EA8"
+    }
+   },
+   "TakeNextInRange_3E2ED0": {
+    "start": "0x3e2ed0",
+    "end": "0x3e2ef8",
+    "defines": {
+     "NEXT_IN_RANGE": "1",
+     "TakeNext": "fn_1_3E2ED0"
+    }
+   }
+  }
+ },
+ "Code/Engine/Objects/MemberTeardown.cpp": {
+  "module": "rel",
+  "units": {
+   "DeleteNineMembers_202D58": {
+    "start": "0x202d58",
+    "end": "0x202e1c",
+    "defines": {
+     "DELETE_NINE_MEMBERS": "1",
+     "DeleteObject": "fn_1_202D58",
+     "DestroyMember64": "fn_1_1DBB4",
+     "DestroyMember5C": "fn_1_2031F8",
+     "DestroyMember58": "fn_1_20314C",
+     "DestroyMember4C": "fn_1_203108",
+     "DestroyMember44": "fn_1_2030C4",
+     "DestroyMember3C": "fn_1_203080",
+     "DestroyMember34": "fn_1_203020",
+     "DestroyMember2C": "fn_1_1F4B98",
+     "DestroyBase": "fn_1_143AC0"
+    }
+   },
+   "DeleteNineMembers_3DF224": {
+    "start": "0x3df224",
+    "end": "0x3df2e8",
+    "defines": {
+     "DELETE_NINE_MEMBERS": "1",
+     "DeleteObject": "fn_1_3DF224",
+     "DestroyMember64": "fn_1_1DBB4",
+     "DestroyMember5C": "fn_1_2031F8",
+     "DestroyMember58": "fn_1_20314C",
+     "DestroyMember4C": "fn_1_203108",
+     "DestroyMember44": "fn_1_2030C4",
+     "DestroyMember3C": "fn_1_203080",
+     "DestroyMember34": "fn_1_203020",
+     "DestroyMember2C": "fn_1_1F4B98",
+     "DestroyBase": "fn_1_143AC0"
+    }
+   },
+   "DeleteInterfaceOwner_265C4": {
+    "start": "0x265c4",
+    "end": "0x26634",
+    "defines": {
+     "DELETE_INTERFACE_OWNER": "1",
+     "DeleteOwner": "fn_1_265C4"
+    }
+   },
+   "DeleteInterfaceOwner_2CA18": {
+    "start": "0x2ca18",
+    "end": "0x2ca88",
+    "defines": {
+     "DELETE_INTERFACE_OWNER": "1",
+     "DeleteOwner": "fn_1_2CA18"
+    }
+   },
+   "DeleteInterfaceOwner_1EC050": {
+    "start": "0x1ec050",
+    "end": "0x1ec0c0",
+    "defines": {
+     "DELETE_INTERFACE_OWNER": "1",
+     "DeleteOwner": "fn_1_1EC050"
+    }
+   }
+  }
+ },
+ "Code/Engine/MixedHelpers.cpp": {
+  "module": "rel",
+  "units": {
+   "CycleTime_152928": {
+    "start": "0x152928",
+    "end": "0x152a38",
+    "defines": {
+     "CYCLE_TIME": "1",
+     "CycleTime": "fn_1_152928",
+     "Zero": "lbl_1_rodata_F294",
+     "fmod": "fn_800249E4",
+     "DefaultTime": "lbl_1_rodata_F268"
+    }
+   },
+   "MatchesEitherOwner_2988EC": {
+    "start": "0x2988ec",
+    "end": "0x2989b4",
+    "defines": {
+     "MATCHES_EITHER_OWNER": "1",
+     "MatchesOwner": "fn_1_2988EC",
+     "GetFirstOwner": "fn_1_54E38",
+     "GetSecondOwner": "fn_1_2989B4",
+     "FirstMatches": "fn_1_324B04",
+     "SecondMatches": "IsAlive__28PaintThinnerCounterComponentCFv"
+    }
+   },
+   "MatchesEitherOwner_2989B8": {
+    "start": "0x2989b8",
+    "end": "0x298a80",
+    "defines": {
+     "MATCHES_EITHER_OWNER": "1",
+     "MatchesOwner": "fn_1_2989B8",
+     "GetFirstOwner": "fn_1_54E38",
+     "GetSecondOwner": "fn_1_2989B4",
+     "FirstMatches": "fn_1_324B64",
+     "SecondMatches": "WasAliveLastUpdate__28PaintThinnerCounterComponentCFv"
+    }
+   },
+   "ConstructNamed_2F6C18": {
+    "start": "0x2f6c18",
+    "end": "0x2f6ccc",
+    "defines": {
+     "CONSTRUCT_NAMED": "1",
+     "ConstructNamed": "fn_1_2F6C18",
+     "baseDispatch": "lbl_1_data_9768",
+     "liveObjects": "lbl_807671A8",
+     "emptyName": "lbl_80696390",
+     "derivedDispatch": "lbl_1_data_1F2D0",
+     "RetainName": "fn_1_1128",
+     "ReleaseName": "fn_1_ABC"
+    }
+   },
+   "ConstructDerivedAt0C_456660": {
+    "start": "0x456660",
+    "end": "0x45669c",
+    "flags": [
+     "-schedule",
+     "off"
+    ],
+    "defines": {
+     "CONSTRUCT_DERIVED_AT_0C": "1",
+     "ConstructDerived": "fn_1_456660",
+     "ConstructBase": "fn_1_45669C",
+     "derivedDispatch": "lbl_1_data_458CC"
+    }
+   },
+   "ConstructDerivedAt0C_4585F0": {
+    "start": "0x4585f0",
+    "end": "0x45862c",
+    "flags": [
+     "-schedule",
+     "off"
+    ],
+    "defines": {
+     "CONSTRUCT_DERIVED_AT_0C": "1",
+     "ConstructDerived": "fn_1_4585F0",
+     "ConstructBase": "fn_1_45862C",
+     "derivedDispatch": "lbl_1_data_45CD8"
+    }
+   },
+   "ConstructDerivedAt0C_459718": {
+    "start": "0x459718",
+    "end": "0x459754",
+    "flags": [
+     "-schedule",
+     "off"
+    ],
+    "defines": {
+     "CONSTRUCT_DERIVED_AT_0C": "1",
+     "ConstructDerived": "fn_1_459718",
+     "ConstructBase": "fn_1_459848",
+     "derivedDispatch": "lbl_1_data_45DA8"
+    }
+   },
+   "ConstructDerivedAt0C_465CFC": {
+    "start": "0x465cfc",
+    "end": "0x465d38",
+    "flags": [
+     "-schedule",
+     "off"
+    ],
+    "defines": {
+     "CONSTRUCT_DERIVED_AT_0C": "1",
+     "ConstructDerived": "fn_1_465CFC",
+     "ConstructBase": "fn_1_465D74",
+     "derivedDispatch": "lbl_1_data_46F20"
+    }
+   },
+   "ConstructDerivedAt0C_465D38": {
+    "start": "0x465d38",
+    "end": "0x465d74",
+    "flags": [
+     "-schedule",
+     "off"
+    ],
+    "defines": {
+     "CONSTRUCT_DERIVED_AT_0C": "1",
+     "ConstructDerived": "fn_1_465D38",
+     "ConstructBase": "fn_1_465E9C",
+     "derivedDispatch": "lbl_1_data_46E80"
+    }
+   }
+  }
+ },
+ "Code/Engine/Objects/ObjectSteps.cpp": {
+  "module": "rel",
+  "units": {
+   "DeleteTwoBases_349488": {
+    "start": "0x349488",
+    "end": "0x3494f4",
+    "defines": {
+     "DELETE_TWO_BASES": "1",
+     "DeleteTwoBases": "fn_1_349488",
+     "DestroySecondBase": "fn_1_143AC0",
+     "DestroyBase": "fn_1_2B4114"
+    }
+   },
+   "DeleteTwoBases_3C6E94": {
+    "start": "0x3c6e94",
+    "end": "0x3c6f00",
+    "defines": {
+     "DELETE_TWO_BASES": "1",
+     "DeleteTwoBases": "fn_1_3C6E94",
+     "DestroySecondBase": "fn_1_143AC0",
+     "DestroyBase": "fn_1_2B4464"
+    }
+   },
+   "DeleteNested80_1D6294": {
+    "start": "0x1d6294",
+    "end": "0x1d62f8",
+    "defines": {
+     "DELETE_NESTED": "1",
+     "OBJECT_SIZE": "0x80",
+     "DeleteNested": "fn_1_1D6294",
+     "DestroyBase": "fn_1_1CCDC0"
+    }
+   },
+   "DeleteNested80_1D63C8": {
+    "start": "0x1d63c8",
+    "end": "0x1d642c",
+    "defines": {
+     "DELETE_NESTED": "1",
+     "OBJECT_SIZE": "0x80",
+     "DeleteNested": "fn_1_1D63C8",
+     "DestroyBase": "fn_1_1CCDC0"
+    }
+   },
+   "CloneInterface44_A1780": {
+    "start": "0xa1780",
+    "end": "0xa17e4",
+    "defines": {
+     "CLONE_INTERFACE": "1",
+     "OBJECT_SIZE": "0x44",
+     "CloneInterface": "fn_1_A1780",
+     "ConstructCopy": "fn_1_A1670"
+    }
+   },
+   "CloneInterface44_3D468C": {
+    "start": "0x3d468c",
+    "end": "0x3d46f0",
+    "defines": {
+     "CLONE_INTERFACE": "1",
+     "OBJECT_SIZE": "0x44",
+     "CloneInterface": "fn_1_3D468C",
+     "ConstructCopy": "fn_1_3D43D0"
+    }
+   }
+  }
+ },
+ "Code/Engine/SmallHelpers.cpp": {
+  "module": "rel",
+  "units": {
+   "InsertAndCount_3F18F4": {
+    "start": "0x3f18f4",
+    "end": "0x3f193c",
+    "defines": {
+     "INSERT_AND_COUNT": "1",
+     "InsertAndCount": "fn_1_3F18F4",
+     "InsertNode": "fn_1_3F3144"
+    }
+   },
+   "InsertAndCount_3F193C": {
+    "start": "0x3f193c",
+    "end": "0x3f1984",
+    "defines": {
+     "INSERT_AND_COUNT": "1",
+     "InsertAndCount": "fn_1_3F193C",
+     "InsertNode": "fn_1_3F3144"
+    }
+   },
+   "InsertAndCount_3F1984": {
+    "start": "0x3f1984",
+    "end": "0x3f19cc",
+    "defines": {
+     "INSERT_AND_COUNT": "1",
+     "InsertAndCount": "fn_1_3F1984",
+     "InsertNode": "fn_1_3F3210"
+    }
+   },
+   "InsertAndCount_3F19CC": {
+    "start": "0x3f19cc",
+    "end": "0x3f1a14",
+    "defines": {
+     "INSERT_AND_COUNT": "1",
+     "InsertAndCount": "fn_1_3F19CC",
+     "InsertNode": "fn_1_3F3268"
+    }
+   },
+   "StoreLookup_2B7DE4": {
+    "start": "0x2b7de4",
+    "end": "0x2b7e1c",
+    "defines": {
+     "STORE_LOOKUP": "1",
+     "StoreLookup": "fn_1_2B7DE4",
+     "lookupName": "lbl_1_data_18484",
+     "Lookup": "fn_8046F6C0"
+    }
+   },
+   "StoreLookup_2B7E1C": {
+    "start": "0x2b7e1c",
+    "end": "0x2b7e54",
+    "defines": {
+     "STORE_LOOKUP": "1",
+     "StoreLookup": "fn_1_2B7E1C",
+     "lookupName": "lbl_1_data_1847C",
+     "Lookup": "fn_8046F6C0"
+    }
+   },
+   "StoreLookup_2B7E54": {
+    "start": "0x2b7e54",
+    "end": "0x2b7e8c",
+    "defines": {
+     "STORE_LOOKUP": "1",
+     "StoreLookup": "fn_1_2B7E54",
+     "lookupName": "lbl_1_data_18474",
+     "Lookup": "fn_8046F6C0"
+    }
+   },
+   "StoreLookup_2B7E8C": {
+    "start": "0x2b7e8c",
+    "end": "0x2b7ec4",
+    "defines": {
+     "STORE_LOOKUP": "1",
+     "StoreLookup": "fn_1_2B7E8C",
+     "lookupName": "lbl_1_data_18468",
+     "Lookup": "fn_8046F6C0"
+    }
+   },
+   "StoreLookup_2B7EC4": {
+    "start": "0x2b7ec4",
+    "end": "0x2b7efc",
+    "defines": {
+     "STORE_LOOKUP": "1",
+     "StoreLookup": "fn_1_2B7EC4",
+     "lookupName": "lbl_1_data_18460",
+     "Lookup": "fn_8046F6C0"
+    }
+   },
+   "SetNamedEntry_15B2F8": {
+    "start": "0x15b2f8",
+    "end": "0x15b380",
+    "defines": {
+     "SET_NAMED_ENTRY": "1",
+     "SetEntry": "fn_1_15B2F8",
+     "RetainName": "fn_1_1128",
+     "ReleaseName": "fn_1_ABC"
+    }
+   },
+   "AcceptsArgument_F4A74": {
+    "start": "0xf4a74",
+    "end": "0xf4ae8",
+    "defines": {
+     "ACCEPTS_ARGUMENT": "1",
+     "Accepts": "fn_1_F4A74",
+     "AcceptsBase": "fn_1_19ED90"
+    }
+   },
+   "AcceptsArgument_107B2C": {
+    "start": "0x107b2c",
+    "end": "0x107ba0",
+    "defines": {
+     "ACCEPTS_ARGUMENT": "1",
+     "Accepts": "fn_1_107B2C",
+     "AcceptsBase": "fn_1_19ED90"
+    }
+   },
+   "AssignNamedPair_28C06C": {
+    "start": "0x28c06c",
+    "end": "0x28c0e0",
+    "defines": {
+     "ASSIGN_NAMED_PAIR": "1",
+     "AssignNamedPair": "fn_1_28C06C",
+     "RetainName": "fn_1_1128",
+     "ReleaseName": "fn_1_ABC"
+    }
+   },
+   "AssignNamedPair_2A2B50": {
+    "start": "0x2a2b50",
+    "end": "0x2a2bc4",
+    "defines": {
+     "ASSIGN_NAMED_PAIR": "1",
+     "AssignNamedPair": "fn_1_2A2B50",
+     "RetainName": "fn_1_1128",
+     "ReleaseName": "fn_1_ABC"
+    }
+   },
+   "ReleaseChannels_1660D4": {
+    "start": "0x1660d4",
+    "end": "0x166144",
+    "defines": {
+     "RELEASE_CHANNELS": "1",
+     "ReleaseChannels": "fn_1_1660D4",
+     "ReleaseMain": "fn_1_165F1C",
+     "StopChannel": "fn_1_16508C",
+     "ReleaseChannel": "fn_1_165A50"
+    }
+   },
+   "ReleaseChannels_166144": {
+    "start": "0x166144",
+    "end": "0x1661b4",
+    "defines": {
+     "RELEASE_CHANNELS": "1",
+     "ReleaseChannels": "fn_1_166144",
+     "ReleaseMain": "fn_1_165F98",
+     "StopChannel": "fn_1_1650D8",
+     "ReleaseChannel": "fn_1_165ACC"
+    }
+   },
+   "FirstPresent_2DCAC": {
+    "start": "0x2dcac",
+    "end": "0x2dcf4",
+    "defines": {
+     "FIRST_PRESENT": "1",
+     "FirstPresent": "fn_1_2DCAC"
+    }
+   },
+   "FirstPresent_2B743C": {
+    "start": "0x2b743c",
+    "end": "0x2b7484",
+    "defines": {
+     "FIRST_PRESENT": "1",
+     "FirstPresent": "fn_1_2B743C"
+    }
+   },
+   "SetThreadValue_23AB74": {
+    "start": "0x23ab74",
+    "end": "0x23aba4",
+    "defines": {
+     "SET_THREAD_VALUE": "1",
+     "SetThreadValue": "fn_1_23AB74",
+     "GetThreadMemory": "fn_801567A8"
+    }
+   },
+   "SetThreadValue_23AC88": {
+    "start": "0x23ac88",
+    "end": "0x23acb8",
+    "defines": {
+     "SET_THREAD_VALUE": "1",
+     "SetThreadValue": "fn_1_23AC88",
+     "GetThreadMemory": "fn_801567A8"
+    }
+   },
+   "SetThreadValue_23AE70": {
+    "start": "0x23ae70",
+    "end": "0x23aea0",
+    "defines": {
+     "SET_THREAD_VALUE": "1",
+     "SetThreadValue": "fn_1_23AE70",
+     "GetThreadMemory": "fn_801567A8"
+    }
+   }
+  }
+ },
+ "Code/Engine/Objects/MemberSteps.cpp": {
+  "module": "rel",
+  "units": {
+   "DeleteBufferAt00_266DC": {
+    "start": "0x266dc",
+    "end": "0x26738",
+    "defines": {
+     "DELETE_BUFFER_AT_00": "1",
+     "DeleteBuffer": "fn_1_266DC",
+     "FreeStorage": "fn_805005C4"
+    }
+   },
+   "DeleteMemberAt04_166A68": {
+    "start": "0x166a68",
+    "end": "0x166ac4",
+    "defines": {
+     "DELETE_ONE_MEMBER": "1",
+     "MEMBER_OFFSET": "4",
+     "DeleteObject": "fn_1_166A68",
+     "DestroyMember": "fn_1_166790",
+     "FreeObject": "fn_8000B8A4"
+    }
+   },
+   "DeleteMemberAt04_29B624": {
+    "start": "0x29b624",
+    "end": "0x29b680",
+    "defines": {
+     "DELETE_ONE_MEMBER": "1",
+     "MEMBER_OFFSET": "4",
+     "DeleteObject": "fn_1_29B624",
+     "DestroyMember": "fn_1_260C10",
+     "FreeObject": "fn_8000B8A4"
+    }
+   },
+   "GetRetainedMember04_27B94": {
+    "start": "0x27b94",
+    "end": "0x27be8",
+    "defines": {
+     "GET_RETAINED_MEMBER": "1",
+     "MEMBER_OFFSET": "4",
+     "GetMember": "fn_1_27B94"
+    }
+   },
+   "GetRetainedMember04_1DAA60": {
+    "start": "0x1daa60",
+    "end": "0x1daab4",
+    "defines": {
+     "GET_RETAINED_MEMBER": "1",
+     "MEMBER_OFFSET": "4",
+     "GetMember": "fn_1_1DAA60"
+    }
+   },
+   "GetRetainedMember10_27BE8": {
+    "start": "0x27be8",
+    "end": "0x27c3c",
+    "defines": {
+     "GET_RETAINED_MEMBER": "1",
+     "MEMBER_OFFSET": "0x10",
+     "GetMember": "fn_1_27BE8"
+    }
+   },
+   "GetRetainedMemberB0_15F11C": {
+    "start": "0x15f11c",
+    "end": "0x15f170",
+    "defines": {
+     "GET_RETAINED_MEMBER": "1",
+     "MEMBER_OFFSET": "0xb0",
+     "GetMember": "fn_1_15F11C"
+    }
+   },
+   "ResetTimer_238E40": {
+    "start": "0x238e40",
+    "end": "0x238e6c",
+    "defines": {
+     "RESET_TIMER": "1",
+     "ResetObject": "fn_1_238E40",
+     "zero": "lbl_1_rodata_10BCC"
+    }
+   },
+   "ResetTimer_23C80C": {
+    "start": "0x23c80c",
+    "end": "0x23c838",
+    "defines": {
+     "RESET_TIMER": "1",
+     "ResetObject": "fn_1_23C80C",
+     "zero": "lbl_1_rodata_10BCC"
+    }
+   }
+  }
+ },
+ "Code/Engine/SmallQueries.cpp": {
+  "module": "rel",
+  "units": {
+   "QueryInterfaceAt08_40678": {
+    "start": "0x40678",
+    "end": "0x406b8",
+    "defines": {
+     "QUERY_INTERFACE_AT_08": "1",
+     "QueryInterface": "fn_1_40678",
+     "GetObject": "fn_1_311E18",
+     "Query": "fn_1_3B70C"
+    }
+   },
+   "QueryInterfaceAt08_406B8": {
+    "start": "0x406b8",
+    "end": "0x406f8",
+    "defines": {
+     "QUERY_INTERFACE_AT_08": "1",
+     "QueryInterface": "fn_1_406B8",
+     "GetObject": "fn_1_311E18",
+     "Query": "fn_1_406F8"
+    }
+   },
+   "QueryInterfaceAt08_407A0": {
+    "start": "0x407a0",
+    "end": "0x407e0",
+    "defines": {
+     "QUERY_INTERFACE_AT_08": "1",
+     "QueryInterface": "fn_1_407A0",
+     "GetObject": "fn_1_311E18",
+     "Query": "fn_1_1329C"
+    }
+   },
+   "DiffersFourWords_2289E4": {
+    "start": "0x2289e4",
+    "end": "0x228a34",
+    "defines": {
+     "DIFFERS_FOUR_WORDS": "1",
+     "Differs": "fn_1_2289E4"
+    }
+   },
+   "DiffersFourWords_2BA2D8": {
+    "start": "0x2ba2d8",
+    "end": "0x2ba328",
+    "defines": {
+     "DIFFERS_FOUR_WORDS": "1",
+     "Differs": "fn_1_2BA2D8"
+    }
+   },
+   "EqualsKey_129C7C": {
+    "start": "0x129c7c",
+    "end": "0x129cbc",
+    "defines": {
+     "EQUALS_KEY": "1",
+     "KeysEqual": "fn_1_129C7C"
+    }
+   },
+   "EqualsKey_133504": {
+    "start": "0x133504",
+    "end": "0x133544",
+    "defines": {
+     "EQUALS_KEY": "1",
+     "KeysEqual": "fn_1_133504"
+    }
+   },
+   "AddIfMissing_14F4E8": {
+    "start": "0x14f4e8",
+    "end": "0x14f534",
+    "defines": {
+     "ADD_IF_MISSING": "1",
+     "AddIfMissing": "fn_1_14F4E8",
+     "FindKey": "fn_1_14F634",
+     "AddKey": "fn_1_14F534"
+    }
+   },
+   "AllocateSized_22ABCC": {
+    "start": "0x22abcc",
+    "end": "0x22ac14",
+    "defines": {
+     "ALLOCATE_SIZED": "1",
+     "AllocateSized": "fn_1_22ABCC",
+     "GetMemoryRouter": "fn_801567A8"
+    }
+   },
+   "HasEntry_3F2E44": {
+    "start": "0x3f2e44",
+    "end": "0x3f2e84",
+    "defines": {
+     "HAS_ENTRY": "1",
+     "HasEntry": "fn_1_3F2E44",
+     "GetTable": "fn_1_3F2E3C",
+     "FindEntry": "fn_1_3F60F4"
+    }
+   },
+   "HasEntry_3F2EC4": {
+    "start": "0x3f2ec4",
+    "end": "0x3f2f04",
+    "defines": {
+     "HAS_ENTRY": "1",
+     "HasEntry": "fn_1_3F2EC4",
+     "GetTable": "fn_1_3F2E3C",
+     "FindEntry": "fn_1_3F60B8"
+    }
+   },
+   "TwoCallsOnMember_106BC8": {
+    "start": "0x106bc8",
+    "end": "0x106c04",
+    "defines": {
+     "TWO_CALLS_ON_MEMBER": "1",
+     "CallBoth": "fn_1_106BC8",
+     "FirstCall": "fn_1_F01D4",
+     "SecondCall": "fn_1_EFF2C"
+    }
+   },
+   "TwoCallsOnMember_108B4C": {
+    "start": "0x108b4c",
+    "end": "0x108b88",
+    "defines": {
+     "TWO_CALLS_ON_MEMBER": "1",
+     "CallBoth": "fn_1_108B4C",
+     "FirstCall": "fn_1_F01D4",
+     "SecondCall": "fn_1_EFF2C"
+    }
+   },
+   "ThreeCallsOnSelf_249820": {
+    "start": "0x249820",
+    "end": "0x24985c",
+    "defines": {
+     "THREE_CALLS_ON_SELF": "1",
+     "CallAll": "fn_1_249820",
+     "FirstCall": "fn_8047CD4C",
+     "SecondCall": "fn_1_24985C",
+     "ThirdCall": "fn_1_2498C4"
+    }
+   },
+   "ThreeCallsOnSelf_367D10": {
+    "start": "0x367d10",
+    "end": "0x367d4c",
+    "defines": {
+     "THREE_CALLS_ON_SELF": "1",
+     "CallAll": "fn_1_367D10",
+     "FirstCall": "fn_1_366EC8",
+     "SecondCall": "fn_1_143C04",
+     "ThirdCall": "fn_1_366E6C"
+    }
+   },
+   "UseMemberAt0C_16CFD0": {
+    "start": "0x16cfd0",
+    "end": "0x16d008",
+    "defines": {
+     "USE_MEMBER_AT_0C": "1",
+     "ResolveAndUse": "fn_1_16CFD0",
+     "Resolve": "fn_1_16F6BC",
+     "Use": "fn_1_16E5DC"
+    }
+   },
+   "UseMemberAt0C_16D0CC": {
+    "start": "0x16d0cc",
+    "end": "0x16d104",
+    "defines": {
+     "USE_MEMBER_AT_0C": "1",
+     "ResolveAndUse": "fn_1_16D0CC",
+     "Resolve": "fn_1_16F6BC",
+     "Use": "fn_1_16E704"
+    }
+   },
+   "TakeRestart08_C6458": {
+    "start": "0xc6458",
+    "end": "0xc648c",
+    "defines": {
+     "TAKE_RESTART": "1",
+     "FLAG_OFFSET": "8",
+     "TakeIndex": "fn_1_C6458"
+    }
+   },
+   "TakeRestart08_C7334": {
+    "start": "0xc7334",
+    "end": "0xc7368",
+    "defines": {
+     "TAKE_RESTART": "1",
+     "FLAG_OFFSET": "8",
+     "TakeIndex": "fn_1_C7334"
+    }
+   },
+   "TakeRestart0C_1FAF98": {
+    "start": "0x1faf98",
+    "end": "0x1fafcc",
+    "defines": {
+     "TAKE_RESTART": "1",
+     "FLAG_OFFSET": "0xc",
+     "TakeIndex": "fn_1_1FAF98"
+    }
+   },
+   "TakeRestart0C_1FE274": {
+    "start": "0x1fe274",
+    "end": "0x1fe2a8",
+    "defines": {
+     "TAKE_RESTART": "1",
+     "FLAG_OFFSET": "0xc",
+     "TakeIndex": "fn_1_1FE274"
+    }
+   }
+  }
+ }
+}

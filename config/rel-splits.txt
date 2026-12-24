@@ -18372,3 +18372,4956 @@ Code/AutoRecovered/AccessorREL_004A9EF4.cpp:
 
 Code/AutoRecovered/AccessorREL_004AB53C.cpp:
     .text start:0x004AB53C end:0x004AB548
+
+Code/Engine/Containers/DeleteObjectReference_5A4.cpp:
+    .text start:0x000005A4 end:0x00000650
+
+Code/Engine/Text/GetNameHash_828.cpp:
+    .text start:0x00000828 end:0x00000924
+
+Code/Engine/Containers/DestroyBuffer_9DC.cpp:
+    .text start:0x000009DC end:0x00000A60
+
+Code/Engine/Containers/ReleaseBuffer_A60.cpp:
+    .text start:0x00000A60 end:0x00000ABC
+
+Code/Engine/Containers/DeleteVector_29A4.cpp:
+    .text start:0x000029A4 end:0x00002A2C
+
+Code/Engine/Containers/ArrayReserve_3310.cpp:
+    .text start:0x00003310 end:0x000033E8
+
+Code/Engine/Containers/ArrayReset_3B5C.cpp:
+    .text start:0x00003B5C end:0x00003BCC
+
+Code/Engine/Containers/DeleteObjectReference_5114.cpp:
+    .text start:0x00005114 end:0x000051C0
+
+Code/Engine/Containers/DeleteObjectReference_51C0.cpp:
+    .text start:0x000051C0 end:0x0000526C
+
+Code/Engine/Objects/ObjectCreateEmptyList_526C.cpp:
+    .text start:0x0000526C end:0x000052B0
+
+Code/Engine/Entities/HandleDispatch_57B0.cpp:
+    .text start:0x000057B0 end:0x000057F8
+
+Code/Engine/Containers/RetainedListRemoveNode_5F88.cpp:
+    .text start:0x00005F88 end:0x000060EC
+
+Code/Engine/Containers/FreeRetainedNode_60EC.cpp:
+    .text start:0x000060EC end:0x000061B0
+
+Code/Engine/Containers/RetainedListRemoveTail_61B0.cpp:
+    .text start:0x000061B0 end:0x00006264
+
+Code/Engine/Containers/RetainedListRemoveHead_6264.cpp:
+    .text start:0x00006264 end:0x00006318
+
+Code/Engine/Containers/DeleteObjectReference_6714.cpp:
+    .text start:0x00006714 end:0x000067C0
+
+Code/Engine/Containers/RetainedListAddHead_67C0.cpp:
+    .text start:0x000067C0 end:0x000068BC
+
+Code/Engine/Objects/ObjectCreateEmptyList_68BC.cpp:
+    .text start:0x000068BC end:0x00006900
+
+Code/Engine/SetReferenceMember_9064.cpp:
+    .text start:0x00009064 end:0x00009124
+
+Code/Engine/Containers/SetArrayItem_9124.cpp:
+    .text start:0x00009124 end:0x000091BC
+
+Code/Engine/Objects/StartStream_9BB8.cpp:
+    .text start:0x00009BB8 end:0x00009D0C
+
+Code/Engine/Components/RemoveComponents_B5C8.cpp:
+    .text start:0x0000B5C8 end:0x0000B67C
+
+Code/Engine/Components/RemoveComponents_C144.cpp:
+    .text start:0x0000C144 end:0x0000C1F8
+
+Code/Engine/Components/RemoveComponents_C4E4.cpp:
+    .text start:0x0000C4E4 end:0x0000C598
+
+Code/Engine/Components/RemoveComponents_C7F0.cpp:
+    .text start:0x0000C7F0 end:0x0000C8A4
+
+Code/Engine/Components/RemoveComponents_CDD0.cpp:
+    .text start:0x0000CDD0 end:0x0000CE84
+
+Code/Engine/Components/RemoveComponents_CE84.cpp:
+    .text start:0x0000CE84 end:0x0000CF38
+
+Code/Engine/Entities/HandleDispatch_CF38.cpp:
+    .text start:0x0000CF38 end:0x0000CF80
+
+Code/Engine/Components/RemoveComponents_D510.cpp:
+    .text start:0x0000D510 end:0x0000D5C4
+
+Code/Engine/NameLength_14A74.cpp:
+    .text start:0x00014A74 end:0x00014B58
+
+Code/Engine/Containers/GrowableArrayDestroy_1522C.cpp:
+    .text start:0x0001522C end:0x000152AC
+
+Code/Engine/HashWord_18AFC.cpp:
+    .text start:0x00018AFC end:0x00018BF4
+
+Code/Engine/NiSystem/DestroyNamedObject_19C64.cpp:
+    .text start:0x00019C64 end:0x00019CC0
+
+Code/Engine/Containers/GrowableArrayDestroy_19DC0.cpp:
+    .text start:0x00019DC0 end:0x00019E40
+
+Code/Engine/Containers/DestroyBuffer_19E40.cpp:
+    .text start:0x00019E40 end:0x00019EC4
+
+Code/Engine/Containers/ReleaseBuffer_19EC4.cpp:
+    .text start:0x00019EC4 end:0x00019F20
+
+Code/Engine/Entities/HandleDispatch_1B2DC.cpp:
+    .text start:0x0001B2DC end:0x0001B324
+
+Code/Engine/Entities/HandleDispatch_1B3CC.cpp:
+    .text start:0x0001B3CC end:0x0001B414
+
+Code/Engine/Entities/HandleDispatch_1B6DC.cpp:
+    .text start:0x0001B6DC end:0x0001B724
+
+Code/Engine/Entities/HandleDispatch_1C3E8.cpp:
+    .text start:0x0001C3E8 end:0x0001C430
+
+Code/Engine/NiSystem/DestroyNamedObject_1CF48.cpp:
+    .text start:0x0001CF48 end:0x0001CFA4
+
+Code/Engine/Containers/DestroyDerivedArray_1DB34.cpp:
+    .text start:0x0001DB34 end:0x0001DBB4
+
+Code/Engine/Containers/DeleteObjectReference_1DBB4.cpp:
+    .text start:0x0001DBB4 end:0x0001DC60
+
+Code/Engine/Containers/DestroyPointerArray_1DC60.cpp:
+    .text start:0x0001DC60 end:0x0001DCDC
+
+Code/Engine/InitNullReference_1DCDC.cpp:
+    .text start:0x0001DCDC end:0x0001DD24
+
+Code/Engine/Containers/DestroyDerivedMap_1DD24.cpp:
+    .text start:0x0001DD24 end:0x0001DE88
+
+Code/Engine/Containers/DestroyMap_1DE88.cpp:
+    .text start:0x0001DE88 end:0x0001DF60
+
+Code/Engine/Containers/DeleteObjectReference_1E650.cpp:
+    .text start:0x0001E650 end:0x0001E6FC
+
+Code/Engine/Containers/DeleteObjectReference_1E844.cpp:
+    .text start:0x0001E844 end:0x0001E8F0
+
+Code/Engine/Containers/DeleteObjectReference_1E8F0.cpp:
+    .text start:0x0001E8F0 end:0x0001E99C
+
+Code/Engine/Objects/DestroyCounted_1E99C.cpp:
+    .text start:0x0001E99C end:0x0001EA20
+
+Code/Engine/Objects/SetFlagBit4_1EA20.cpp:
+    .text start:0x0001EA20 end:0x0001EA48
+
+Code/Engine/Objects/SetFlagBit2_1EA48.cpp:
+    .text start:0x0001EA48 end:0x0001EA70
+
+Code/Engine/Objects/SetFlagBit1_1EA70.cpp:
+    .text start:0x0001EA70 end:0x0001EA98
+
+Code/Engine/NameCopy_1EA98.cpp:
+    .text start:0x0001EA98 end:0x0001EBC4
+
+Code/Engine/Containers/DeleteObjectReference_22834.cpp:
+    .text start:0x00022834 end:0x000228E0
+
+Code/Engine/Containers/DeleteDerivedObjectArray_228E0.cpp:
+    .text start:0x000228E0 end:0x0002294C
+
+Code/Engine/Containers/DeleteObjectArray_2294C.cpp:
+    .text start:0x0002294C end:0x000229B4
+
+Code/Engine/Containers/ConstructObjectArray_229B4.cpp:
+    .text start:0x000229B4 end:0x00022AF0
+
+Code/Engine/InitNullReference_22AF0.cpp:
+    .text start:0x00022AF0 end:0x00022B38
+
+Code/Engine/Containers/DeleteObjectReference_24B20.cpp:
+    .text start:0x00024B20 end:0x00024BCC
+
+Code/Engine/Containers/DeleteObjectReference_24D74.cpp:
+    .text start:0x00024D74 end:0x00024E20
+
+Code/Engine/Containers/PointerListDestroy_26274.cpp:
+    .text start:0x00026274 end:0x00026318
+
+Code/Engine/Containers/DestroyBufferAndName_26318.cpp:
+    .text start:0x00026318 end:0x000263C0
+
+Code/Engine/Containers/DeleteObjectReference_263C0.cpp:
+    .text start:0x000263C0 end:0x0002646C
+
+Code/Engine/Containers/DeleteObjectReference_2646C.cpp:
+    .text start:0x0002646C end:0x00026518
+
+Code/Engine/Containers/DeleteObjectReference_26518.cpp:
+    .text start:0x00026518 end:0x000265C4
+
+Code/Engine/Objects/DeleteInterfaceOwner_265C4.cpp:
+    .text start:0x000265C4 end:0x00026634
+
+Code/Engine/Containers/PooledListDestroy_26634.cpp:
+    .text start:0x00026634 end:0x000266DC
+
+Code/Engine/Objects/DeleteBufferAt00_266DC.cpp:
+    .text start:0x000266DC end:0x00026738
+
+Code/Engine/Containers/DeleteObjectReference_26738.cpp:
+    .text start:0x00026738 end:0x000267E4
+
+Code/Engine/Containers/SharedLinkListAdd_267E4.cpp:
+    .text start:0x000267E4 end:0x000268E0
+
+Code/Engine/Objects/ObjectCreateEmptyList_268E0.cpp:
+    .text start:0x000268E0 end:0x00026924
+
+Code/Engine/Objects/InitGrowBy_26BC4.cpp:
+    .text start:0x00026BC4 end:0x00026C1C
+
+Code/Engine/Containers/RetainedListRemoveNode_26EBC.cpp:
+    .text start:0x00026EBC end:0x00027020
+
+Code/Engine/Containers/FreeRetainedNode_27020.cpp:
+    .text start:0x00027020 end:0x000270E4
+
+Code/Engine/Containers/RetainedListRemoveTail_270E4.cpp:
+    .text start:0x000270E4 end:0x00027198
+
+Code/Engine/Containers/RetainedListRemoveHead_27198.cpp:
+    .text start:0x00027198 end:0x0002724C
+
+Code/Engine/Containers/DeleteObjectReference_27600.cpp:
+    .text start:0x00027600 end:0x000276AC
+
+Code/Engine/Containers/PooledListDestroy_276AC.cpp:
+    .text start:0x000276AC end:0x00027754
+
+Code/Engine/Containers/PointerListDestroy_27798.cpp:
+    .text start:0x00027798 end:0x0002783C
+
+Code/Engine/Containers/RetainedListAddHead_27A00.cpp:
+    .text start:0x00027A00 end:0x00027AFC
+
+Code/Engine/Objects/ObjectCreateEmptyList_27AFC.cpp:
+    .text start:0x00027AFC end:0x00027B40
+
+Code/Engine/Objects/GetRetainedMember04_27B94.cpp:
+    .text start:0x00027B94 end:0x00027BE8
+
+Code/Engine/Objects/GetRetainedMember10_27BE8.cpp:
+    .text start:0x00027BE8 end:0x00027C3C
+
+Code/Engine/Containers/DeleteObjectReference_27C3C.cpp:
+    .text start:0x00027C3C end:0x00027CE8
+
+Code/Engine/Containers/SharedLinkListAdd_27CE8.cpp:
+    .text start:0x00027CE8 end:0x00027DE4
+
+Code/Engine/Objects/GetRetainedMember_27E48.cpp:
+    .text start:0x00027E48 end:0x00027E9C
+
+Code/Engine/Containers/DeleteObjectReference_2A480.cpp:
+    .text start:0x0002A480 end:0x0002A52C
+
+Code/Engine/Containers/RetainedListRemoveNode_2A880.cpp:
+    .text start:0x0002A880 end:0x0002A9E4
+
+Code/Engine/Containers/FreeRetainedNode_2A9E4.cpp:
+    .text start:0x0002A9E4 end:0x0002AAA8
+
+Code/Engine/Containers/RetainedListRemoveTail_2AAA8.cpp:
+    .text start:0x0002AAA8 end:0x0002AB5C
+
+Code/Engine/Containers/RetainedListRemoveHead_2AB5C.cpp:
+    .text start:0x0002AB5C end:0x0002AC10
+
+Code/Engine/Containers/SharedLinkListAdd_2AD48.cpp:
+    .text start:0x0002AD48 end:0x0002AE44
+
+Code/Engine/Objects/ObjectCreateEmptyList_2AE44.cpp:
+    .text start:0x0002AE44 end:0x0002AE88
+
+Code/Engine/Containers/SharedLinkSetDestroy_2C614.cpp:
+    .text start:0x0002C614 end:0x0002C72C
+
+Code/Engine/Containers/DeleteObjectReference_2C72C.cpp:
+    .text start:0x0002C72C end:0x0002C7D8
+
+Code/Engine/Containers/DestroyDerivedMap_2C7D8.cpp:
+    .text start:0x0002C7D8 end:0x0002C93C
+
+Code/Engine/Containers/DestroyMap_2C93C.cpp:
+    .text start:0x0002C93C end:0x0002CA14
+
+Code/Engine/Objects/DeleteInterfaceOwner_2CA18.cpp:
+    .text start:0x0002CA18 end:0x0002CA88
+
+Code/Engine/Containers/InitResourceArray_2CA88.cpp:
+    .text start:0x0002CA88 end:0x0002CB18
+
+Code/Engine/Containers/InitResourceArray_2CB18.cpp:
+    .text start:0x0002CB18 end:0x0002CBA8
+
+Code/Engine/InitNullReference_2CBA8.cpp:
+    .text start:0x0002CBA8 end:0x0002CBF0
+
+Code/Engine/Containers/ConstructMap_2CBF0.cpp:
+    .text start:0x0002CBF0 end:0x0002CC6C
+
+Code/Engine/Containers/InitResourceArray_2CC6C.cpp:
+    .text start:0x0002CC6C end:0x0002CCFC
+
+Code/Engine/Objects/ClearCallback_2CCFC.cpp:
+    .text start:0x0002CCFC end:0x0002CD28
+
+Code/Engine/Containers/DestroyElementArray8_2CD40.cpp:
+    .text start:0x0002CD40 end:0x0002CDA0
+
+Code/Engine/ReleaseDerived_2CDA0.cpp:
+    .text start:0x0002CDA0 end:0x0002CDF8
+
+Code/Engine/Containers/PooledListDestroy_2D720.cpp:
+    .text start:0x0002D720 end:0x0002D7C8
+
+Code/Engine/Containers/PointerListDestroy_2D7C8.cpp:
+    .text start:0x0002D7C8 end:0x0002D86C
+
+Code/Engine/Containers/SharedLinkListAdd_2D8B0.cpp:
+    .text start:0x0002D8B0 end:0x0002D9AC
+
+Code/Engine/Containers/RetainedAssign_2DA14.cpp:
+    .text start:0x0002DA14 end:0x0002DAD8
+
+Code/Engine/FirstPresent_2DCAC.cpp:
+    .text start:0x0002DCAC end:0x0002DCF4
+
+Code/Engine/Containers/PooledListDestroy_2E87C.cpp:
+    .text start:0x0002E87C end:0x0002E924
+
+Code/Engine/Containers/PointerListDestroy_2E968.cpp:
+    .text start:0x0002E968 end:0x0002EA0C
+
+Code/Engine/Containers/PooledListDestroy_2EA0C.cpp:
+    .text start:0x0002EA0C end:0x0002EAB4
+
+Code/Engine/Containers/PointerListDestroy_2EAB4.cpp:
+    .text start:0x0002EAB4 end:0x0002EB58
+
+Code/Engine/Containers/DeleteObjectReference_2EB9C.cpp:
+    .text start:0x0002EB9C end:0x0002EC48
+
+Code/Engine/Containers/SharedLinkListAdd_2EC48.cpp:
+    .text start:0x0002EC48 end:0x0002ED44
+
+Code/Engine/Objects/ObjectCreateEmptyList_2ED44.cpp:
+    .text start:0x0002ED44 end:0x0002ED88
+
+Code/Engine/NiSystem/DestroyNamedObject_30528.cpp:
+    .text start:0x00030528 end:0x00030584
+
+Code/Engine/NiSystem/DestroyNamedObject_306D4.cpp:
+    .text start:0x000306D4 end:0x00030730
+
+Code/Engine/NiSystem/DestroyNamedObject_307EC.cpp:
+    .text start:0x000307EC end:0x00030848
+
+Code/Engine/NiSystem/DestroyNamedObject_30904.cpp:
+    .text start:0x00030904 end:0x00030960
+
+Code/Engine/Containers/PooledListDestroy_31424.cpp:
+    .text start:0x00031424 end:0x000314CC
+
+Code/Engine/Containers/PointerListDestroy_31510.cpp:
+    .text start:0x00031510 end:0x000315B4
+
+Code/Engine/ReleaseGlobal_3E2C4.cpp:
+    .text start:0x0003E2C4 end:0x0003E314
+
+Code/Engine/ClearGlobalArray_3EC90.cpp:
+    .text start:0x0003EC90 end:0x0003ECFC
+
+Code/Engine/QueryInterfaceAt08_40678.cpp:
+    .text start:0x00040678 end:0x000406B8
+
+Code/Engine/QueryInterfaceAt08_406B8.cpp:
+    .text start:0x000406B8 end:0x000406F8
+
+Code/Engine/QueryInterfaceAt08_407A0.cpp:
+    .text start:0x000407A0 end:0x000407E0
+
+Code/Engine/Components/CollectNames_42810.cpp:
+    .text start:0x00042810 end:0x000429B4
+
+Code/Engine/Entities/HandleDispatch_45508.cpp:
+    .text start:0x00045508 end:0x00045550
+
+Code/Engine/ClearGlobalArray_485B4.cpp:
+    .text start:0x000485B4 end:0x00048620
+
+Code/Engine/Containers/AllocateHandles_4A704.cpp:
+    .text start:0x0004A704 end:0x0004A760
+
+Code/Engine/Containers/FindPointer_4A760.cpp:
+    .text start:0x0004A760 end:0x0004A7A8
+
+Code/Engine/Components/CollectNames_4BD4C.cpp:
+    .text start:0x0004BD4C end:0x0004BEF0
+
+Code/Engine/Containers/DestroyBuffer_4C204.cpp:
+    .text start:0x0004C204 end:0x0004C288
+
+Code/Engine/Entities/HandleDispatch_4D200.cpp:
+    .text start:0x0004D200 end:0x0004D248
+
+Code/Engine/Entities/HandleDispatch_4D794.cpp:
+    .text start:0x0004D794 end:0x0004D7DC
+
+Code/Engine/Entities/HandleDispatch_4D884.cpp:
+    .text start:0x0004D884 end:0x0004D8CC
+
+Code/Engine/ClearGlobalArray_4EC8C.cpp:
+    .text start:0x0004EC8C end:0x0004ECF8
+
+Code/Engine/Containers/ReleaseBuffer_4F5DC.cpp:
+    .text start:0x0004F5DC end:0x0004F638
+
+Code/Engine/Components/CollectNames_504A4.cpp:
+    .text start:0x000504A4 end:0x00050648
+
+Code/Engine/ClearGlobalArray_507B0.cpp:
+    .text start:0x000507B0 end:0x0005081C
+
+Code/Engine/Components/CollectNames_5236C.cpp:
+    .text start:0x0005236C end:0x00052510
+
+Code/Engine/SendTextEvent_539B4.cpp:
+    .text start:0x000539B4 end:0x00053A00
+
+Code/Engine/SendTextEvent_53A98.cpp:
+    .text start:0x00053A98 end:0x00053AE4
+
+Code/Engine/TwoCalls_5C6EC.cpp:
+    .text start:0x0005C6EC end:0x0005C740
+
+Code/Engine/Objects/ObjectDestroyRetainedOwner_60064.cpp:
+    .text start:0x00060064 end:0x00060124
+
+Code/Engine/NiSystem/DestroyElevenMembers_61A44.cpp:
+    .text start:0x00061A44 end:0x00061B2C
+
+Code/Engine/InitNullReference_61F1C.cpp:
+    .text start:0x00061F1C end:0x00061F64
+
+Code/Engine/Entities/HandleDispatch_65884.cpp:
+    .text start:0x00065884 end:0x000658CC
+
+Code/Engine/NiSystem/DestroyMemberThenBase_69188.cpp:
+    .text start:0x00069188 end:0x000691F4
+
+Code/Engine/Containers/DestroyNameItem_69D50.cpp:
+    .text start:0x00069D50 end:0x00069DAC
+
+Code/Engine/HandleEvent_6A764.cpp:
+    .text start:0x0006A764 end:0x0006A7F4
+
+Code/Engine/Containers/ReleaseBuffer_71414.cpp:
+    .text start:0x00071414 end:0x00071470
+
+Code/Engine/Containers/ArrayReserve12_72D3C.cpp:
+    .text start:0x00072D3C end:0x00072E14
+
+Code/Engine/Containers/ReleaseBuffer_7976C.cpp:
+    .text start:0x0007976C end:0x000797C8
+
+Code/Engine/Containers/FinishTwoParts_7FB64.cpp:
+    .text start:0x0007FB64 end:0x0007FB9C
+
+Code/Engine/Entities/HandleDispatch_802D0.cpp:
+    .text start:0x000802D0 end:0x00080318
+
+Code/Engine/Entities/HandleDispatch_80318.cpp:
+    .text start:0x00080318 end:0x00080360
+
+Code/Engine/HashWord_80D90.cpp:
+    .text start:0x00080D90 end:0x00080E88
+
+Code/Engine/Containers/ReserveArray_876AC.cpp:
+    .text start:0x000876AC end:0x0008777C
+
+Code/Engine/Memory/PooledDelete_8E7E4.cpp:
+    .text start:0x0008E7E4 end:0x0008E844
+
+Code/Engine/Memory/HeapArrayClear_8E844.cpp:
+    .text start:0x0008E844 end:0x0008E8B8
+
+Code/Engine/NiSystem/DestroyMemberThenBase_A07A0.cpp:
+    .text start:0x000A07A0 end:0x000A080C
+
+Code/Engine/HandleEvent_A1098.cpp:
+    .text start:0x000A1098 end:0x000A1128
+
+Code/Engine/Objects/CloneInterface44_A1780.cpp:
+    .text start:0x000A1780 end:0x000A17E4
+
+Code/Engine/Entities/HandleDispatch_A740C.cpp:
+    .text start:0x000A740C end:0x000A7454
+
+Code/Engine/Containers/DeleteVector_AEC54.cpp:
+    .text start:0x000AEC54 end:0x000AECDC
+
+Code/Engine/Containers/DeleteVector_AEDA4.cpp:
+    .text start:0x000AEDA4 end:0x000AEE2C
+
+Code/Engine/Objects/ReleaseElement_AEE94.cpp:
+    .text start:0x000AEE94 end:0x000AEF10
+
+Code/Engine/Containers/ArrayReset_AFF1C.cpp:
+    .text start:0x000AFF1C end:0x000AFF8C
+
+Code/Engine/Containers/DestroyElements_B0518.cpp:
+    .text start:0x000B0518 end:0x000B0578
+
+Code/Engine/Containers/InsertReference_B06A4.cpp:
+    .text start:0x000B06A4 end:0x000B0874
+
+Code/Engine/Containers/FillReferences_B0874.cpp:
+    .text start:0x000B0874 end:0x000B0908
+
+Code/Engine/Containers/ArrayReserve_B0908.cpp:
+    .text start:0x000B0908 end:0x000B09E0
+
+Code/Engine/Containers/DeleteVector_B8E38.cpp:
+    .text start:0x000B8E38 end:0x000B8EC0
+
+Code/Engine/Containers/DestroyElementArray8_B8F70.cpp:
+    .text start:0x000B8F70 end:0x000B8FD0
+
+Code/Engine/Containers/ArrayReset_B9038.cpp:
+    .text start:0x000B9038 end:0x000B90A8
+
+Code/Engine/TakeResult_B93AC.cpp:
+    .text start:0x000B93AC end:0x000B93E0
+
+Code/Engine/Containers/DeleteObjectReference_BB41C.cpp:
+    .text start:0x000BB41C end:0x000BB4C8
+
+Code/Engine/Objects/DestroySingleLink_BB4C8.cpp:
+    .text start:0x000BB4C8 end:0x000BB574
+
+Code/Engine/Objects/ConstructEmptyLink_BB574.cpp:
+    .text start:0x000BB574 end:0x000BB5C4
+
+Code/Engine/Containers/DestroyNameItem_BDD70.cpp:
+    .text start:0x000BDD70 end:0x000BDDCC
+
+Code/Engine/TakeResult_C4AE0.cpp:
+    .text start:0x000C4AE0 end:0x000C4B14
+
+Code/Engine/Entities/HandleDispatch_C5A54.cpp:
+    .text start:0x000C5A54 end:0x000C5A9C
+
+Code/Engine/Containers/GrowableArrayDestroy_C5FCC.cpp:
+    .text start:0x000C5FCC end:0x000C604C
+
+Code/Engine/TakeRestart08_C6458.cpp:
+    .text start:0x000C6458 end:0x000C648C
+
+Code/Engine/TakeRestart08_C7334.cpp:
+    .text start:0x000C7334 end:0x000C7368
+
+Code/Engine/Objects/CreateMultipleBases_C8424.cpp:
+    .text start:0x000C8424 end:0x000C84B4
+
+Code/Engine/Objects/CreateMultipleBases_C90DC.cpp:
+    .text start:0x000C90DC end:0x000C916C
+
+Code/Engine/SetNamedValue_C97F8.cpp:
+    .text start:0x000C97F8 end:0x000C985C
+
+Code/Engine/ResetCachedName_C9BA4.cpp:
+    .text start:0x000C9BA4 end:0x000C9BF0
+
+Code/Engine/ConstructFlagged_C9C34.cpp:
+    .text start:0x000C9C34 end:0x000C9C78
+
+Code/Engine/ResetCachedName_CA11C.cpp:
+    .text start:0x000CA11C end:0x000CA168
+
+Code/Engine/ResetCachedName_CB220.cpp:
+    .text start:0x000CB220 end:0x000CB26C
+
+Code/Engine/NotifyOwner_CB718.cpp:
+    .text start:0x000CB718 end:0x000CB758
+
+Code/Engine/ResetCachedName_CB9D0.cpp:
+    .text start:0x000CB9D0 end:0x000CBA1C
+
+Code/Engine/ResetCachedName_CBF9C.cpp:
+    .text start:0x000CBF9C end:0x000CBFE8
+
+Code/Engine/ResetCachedName_CD0C8.cpp:
+    .text start:0x000CD0C8 end:0x000CD114
+
+Code/Engine/ResetCachedName_CDB78.cpp:
+    .text start:0x000CDB78 end:0x000CDBC4
+
+Code/Engine/ResetCachedName_CF364.cpp:
+    .text start:0x000CF364 end:0x000CF3B0
+
+Code/Engine/Entities/HandleDispatch_CF8B4.cpp:
+    .text start:0x000CF8B4 end:0x000CF8FC
+
+Code/Engine/ResetCachedName_CF9DC.cpp:
+    .text start:0x000CF9DC end:0x000CFA28
+
+Code/Engine/Objects/ObjectRetainReference_D6A14.cpp:
+    .text start:0x000D6A14 end:0x000D6A5C
+
+Code/Engine/Objects/ObjectReleaseReference_D6A5C.cpp:
+    .text start:0x000D6A5C end:0x000D6AC8
+
+Code/Engine/Containers/ReleaseBuffer_D94B0.cpp:
+    .text start:0x000D94B0 end:0x000D950C
+
+Code/Engine/Entities/HandleDispatch_DCB1C.cpp:
+    .text start:0x000DCB1C end:0x000DCB64
+
+Code/Engine/Entities/HandleDispatch_DCB64.cpp:
+    .text start:0x000DCB64 end:0x000DCBAC
+
+Code/Engine/NiSystem/CallBoth_E4DEC.cpp:
+    .text start:0x000E4DEC end:0x000E4E20
+
+Code/Engine/Entities/HandleDispatch_EA2E4.cpp:
+    .text start:0x000EA2E4 end:0x000EA32C
+
+Code/Engine/Entities/HandleDispatch_EAE40.cpp:
+    .text start:0x000EAE40 end:0x000EAE88
+
+Code/Engine/Components/HandleStateRequest_EF108.cpp:
+    .text start:0x000EF108 end:0x000EF178
+
+Code/Engine/ResetCachedName_EF41C.cpp:
+    .text start:0x000EF41C end:0x000EF468
+
+Code/Engine/NameTextLength_F00C0.cpp:
+    .text start:0x000F00C0 end:0x000F019C
+
+Code/Engine/CallIfFound_F01A8.cpp:
+    .text start:0x000F01A8 end:0x000F01D4
+
+Code/Engine/AcceptsArgument_F4A74.cpp:
+    .text start:0x000F4A74 end:0x000F4AE8
+
+Code/Engine/Objects/CollectObjects_F612C.cpp:
+    .text start:0x000F612C end:0x000F6314
+
+Code/Engine/NiSystem/DestroyMemberAndBase_F9370.cpp:
+    .text start:0x000F9370 end:0x000F93D8
+
+Code/Engine/Components/HandleStateRequest_F9E38.cpp:
+    .text start:0x000F9E38 end:0x000F9EA8
+
+Code/Engine/ResetCachedName_F9F88.cpp:
+    .text start:0x000F9F88 end:0x000F9FD4
+
+Code/Engine/Entities/HandleDispatch_FA3E0.cpp:
+    .text start:0x000FA3E0 end:0x000FA428
+
+Code/Engine/ResetCachedName_FBB5C.cpp:
+    .text start:0x000FBB5C end:0x000FBBA8
+
+Code/Engine/Entities/HandleDispatch_FDE34.cpp:
+    .text start:0x000FDE34 end:0x000FDE7C
+
+Code/Engine/NiSystem/DestroyMemberAndBase_FDF74.cpp:
+    .text start:0x000FDF74 end:0x000FDFDC
+
+Code/Engine/Components/HandleStateRequest_FE0B4.cpp:
+    .text start:0x000FE0B4 end:0x000FE124
+
+Code/Engine/Objects/AdvanceState_FE124.cpp:
+    .text start:0x000FE124 end:0x000FE180
+
+Code/Engine/Containers/ReleaseBuffer_105570.cpp:
+    .text start:0x00105570 end:0x001055CC
+
+Code/Engine/NiSystem/DestroyMemberAndBase_105FB0.cpp:
+    .text start:0x00105FB0 end:0x00106018
+
+Code/Engine/Objects/AdvanceState_1060EC.cpp:
+    .text start:0x001060EC end:0x00106148
+
+Code/Engine/Components/HandleStateRequest_1066D8.cpp:
+    .text start:0x001066D8 end:0x00106748
+
+Code/Engine/Components/HandleStateRequest_10687C.cpp:
+    .text start:0x0010687C end:0x001068EC
+
+Code/Engine/Components/HandleStateRequest_106B58.cpp:
+    .text start:0x00106B58 end:0x00106BC8
+
+Code/Engine/TwoCallsOnMember_106BC8.cpp:
+    .text start:0x00106BC8 end:0x00106C04
+
+Code/Engine/AcceptsArgument_107B2C.cpp:
+    .text start:0x00107B2C end:0x00107BA0
+
+Code/Engine/Components/HandleStateRequest_108410.cpp:
+    .text start:0x00108410 end:0x00108480
+
+Code/Engine/TwoCallsOnMember_108B4C.cpp:
+    .text start:0x00108B4C end:0x00108B88
+
+Code/Engine/Entities/HandleDispatch_109358.cpp:
+    .text start:0x00109358 end:0x001093A0
+
+Code/Engine/Entities/HandleDispatch_1095A8.cpp:
+    .text start:0x001095A8 end:0x001095F0
+
+Code/Engine/NiSystem/DestroyMemberAndBase_1099E0.cpp:
+    .text start:0x001099E0 end:0x00109A48
+
+Code/Engine/HasTarget_10AC5C.cpp:
+    .text start:0x0010AC5C end:0x0010ACB8
+
+Code/Engine/Objects/ProcessTwice_10B664.cpp:
+    .text start:0x0010B664 end:0x0010B6A8
+
+Code/Engine/ResetCachedName_10DAF0.cpp:
+    .text start:0x0010DAF0 end:0x0010DB3C
+
+Code/Engine/HasTarget_10DF3C.cpp:
+    .text start:0x0010DF3C end:0x0010DF98
+
+Code/Engine/ResetCachedName_110434.cpp:
+    .text start:0x00110434 end:0x00110480
+
+Code/Engine/Objects/DestroyTripleInPlace_1108C8.cpp:
+    .text start:0x001108C8 end:0x0011091C
+
+Code/Engine/HashWord_110934.cpp:
+    .text start:0x00110934 end:0x00110A2C
+
+Code/Engine/Containers/ArrayReset_110B8C.cpp:
+    .text start:0x00110B8C end:0x00110BFC
+
+Code/Engine/Containers/DestroyElementRange_110BFC.cpp:
+    .text start:0x00110BFC end:0x00110C5C
+
+Code/Engine/Objects/DestroyHandleTriple_110C5C.cpp:
+    .text start:0x00110C5C end:0x00110CD4
+
+Code/Engine/Containers/ArrayReserve12_111574.cpp:
+    .text start:0x00111574 end:0x0011164C
+
+Code/Engine/AssignThreeNames_111764.cpp:
+    .text start:0x00111764 end:0x00111820
+
+Code/Engine/Containers/GrowableArraySetSize_1123E4.cpp:
+    .text start:0x001123E4 end:0x001124C4
+
+Code/Engine/Containers/GrowableArraySetSize_11376C.cpp:
+    .text start:0x0011376C end:0x0011384C
+
+Code/Engine/NiSystem/DestroyElevenMembers_117F48.cpp:
+    .text start:0x00117F48 end:0x00118030
+
+Code/Engine/NiSystem/DestroyElevenMembers_118030.cpp:
+    .text start:0x00118030 end:0x00118118
+
+Code/Engine/NiSystem/DestroyElevenMembers_118118.cpp:
+    .text start:0x00118118 end:0x00118200
+
+Code/Engine/NiSystem/DestroyElevenMembers_118200.cpp:
+    .text start:0x00118200 end:0x001182E8
+
+Code/Engine/DeleteComponent_11DBDC.cpp:
+    .text start:0x0011DBDC end:0x0011DC78
+
+Code/Engine/DeleteComponent_11DC78.cpp:
+    .text start:0x0011DC78 end:0x0011DD14
+
+Code/Engine/DeleteComponent_11DD14.cpp:
+    .text start:0x0011DD14 end:0x0011DDB0
+
+Code/Engine/Containers/DestroyCounted_11E044.cpp:
+    .text start:0x0011E044 end:0x0011E0CC
+
+Code/Engine/Containers/DeleteReferenceItem_11E1C8.cpp:
+    .text start:0x0011E1C8 end:0x0011E284
+
+Code/Engine/Containers/DestroyReferenceItem_11E284.cpp:
+    .text start:0x0011E284 end:0x0011E338
+
+Code/Engine/Objects/ObjectCreateEmptyList_11E350.cpp:
+    .text start:0x0011E350 end:0x0011E394
+
+Code/Engine/Containers/NewReferenceItem_11E3A8.cpp:
+    .text start:0x0011E3A8 end:0x0011E3E4
+
+Code/Engine/Containers/WordArrayGrow_11E4F0.cpp:
+    .text start:0x0011E4F0 end:0x0011E584
+
+Code/Engine/Containers/WordArrayGrow_11E5BC.cpp:
+    .text start:0x0011E5BC end:0x0011E650
+
+Code/Engine/Containers/ReallocateRetained_11ED8C.cpp:
+    .text start:0x0011ED8C end:0x0011EE74
+
+Code/Engine/Containers/ReallocateElements_11EEAC.cpp:
+    .text start:0x0011EEAC end:0x0011EF78
+
+Code/Engine/Containers/ShrinkToFit_11F174.cpp:
+    .text start:0x0011F174 end:0x0011F208
+
+Code/Engine/Containers/PairArrayGrow_11F3C8.cpp:
+    .text start:0x0011F3C8 end:0x0011F468
+
+Code/Engine/Objects/CopyThreeHandles_11F698.cpp:
+    .text start:0x0011F698 end:0x0011F700
+
+Code/Engine/Containers/ReallocateElements_11FADC.cpp:
+    .text start:0x0011FADC end:0x0011FB10
+
+Code/Engine/Containers/IteratorEnd_11FF2C.cpp:
+    .text start:0x0011FF2C end:0x0011FF70
+
+Code/Engine/Containers/IteratorBegin_11FF70.cpp:
+    .text start:0x0011FF70 end:0x0011FFA8
+
+Code/Engine/Containers/IteratorEnd_11FFA8.cpp:
+    .text start:0x0011FFA8 end:0x0011FFEC
+
+Code/Engine/Containers/IteratorBegin_11FFEC.cpp:
+    .text start:0x0011FFEC end:0x00120024
+
+Code/Engine/Containers/IteratorEnd_120024.cpp:
+    .text start:0x00120024 end:0x00120068
+
+Code/Engine/Containers/IteratorBegin_1200AC.cpp:
+    .text start:0x001200AC end:0x001200E4
+
+Code/Engine/Containers/AccessValue_1201A4.cpp:
+    .text start:0x001201A4 end:0x00120284
+
+Code/Engine/Containers/HashTableSubscript_1207C8.cpp:
+    .text start:0x001207C8 end:0x001208BC
+
+Code/Engine/Containers/DeleteVector_1208BC.cpp:
+    .text start:0x001208BC end:0x00120944
+
+Code/Engine/Containers/ArrayReset_1209AC.cpp:
+    .text start:0x001209AC end:0x00120A1C
+
+Code/Engine/Containers/LocatedMapAccess_120CCC.cpp:
+    .text start:0x00120CCC end:0x00120DB0
+
+Code/Engine/Containers/AccessValue_12114C.cpp:
+    .text start:0x0012114C end:0x0012122C
+
+Code/Engine/Containers/AccessValue_1216E4.cpp:
+    .text start:0x001216E4 end:0x001217C4
+
+Code/Engine/Containers/BeginIteration_121EE0.cpp:
+    .text start:0x00121EE0 end:0x00121F44
+
+Code/Engine/Containers/NamedTableInsert_122570.cpp:
+    .text start:0x00122570 end:0x00122688
+
+Code/Engine/Containers/HashTableSubscript_122688.cpp:
+    .text start:0x00122688 end:0x0012277C
+
+Code/Engine/Containers/NamedTableInsert_122F70.cpp:
+    .text start:0x00122F70 end:0x00123088
+
+Code/Engine/Containers/WordTableInsert_123424.cpp:
+    .text start:0x00123424 end:0x00123500
+
+Code/Engine/Containers/LocatedMapFindString_12378C.cpp:
+    .text start:0x0012378C end:0x001238C4
+
+Code/Engine/Objects/AssignHandle4_1242A4.cpp:
+    .text start:0x001242A4 end:0x001242F8
+
+Code/Engine/Containers/UnregisterObject_125430.cpp:
+    .text start:0x00125430 end:0x00125484
+
+Code/Engine/Containers/RegisterObject_125484.cpp:
+    .text start:0x00125484 end:0x001254C0
+
+Code/Engine/Containers/RegisteredObjectInit_1254C0.cpp:
+    .text start:0x001254C0 end:0x00125500
+
+Code/Engine/Containers/RegisteredObjectDestroy_125518.cpp:
+    .text start:0x00125518 end:0x00125578
+
+Code/Engine/Containers/UnregisterObject_125578.cpp:
+    .text start:0x00125578 end:0x001255CC
+
+Code/Engine/Containers/RegisterObject_1255CC.cpp:
+    .text start:0x001255CC end:0x00125608
+
+Code/Engine/Containers/RegisteredObjectInit_125608.cpp:
+    .text start:0x00125608 end:0x00125648
+
+Code/Engine/Containers/RegisteredObjectDestroy_125660.cpp:
+    .text start:0x00125660 end:0x001256C0
+
+Code/Engine/Containers/TakeNextInRange_1256C0.cpp:
+    .text start:0x001256C0 end:0x001256E8
+
+Code/Engine/Containers/TakeNextInRange_1256E8.cpp:
+    .text start:0x001256E8 end:0x00125710
+
+Code/Engine/Containers/TakeNextInRange_125710.cpp:
+    .text start:0x00125710 end:0x00125738
+
+Code/Engine/Containers/TakeNextInRange_125738.cpp:
+    .text start:0x00125738 end:0x00125760
+
+Code/Engine/Entities/ForEachAlive_125760.cpp:
+    .text start:0x00125760 end:0x001257DC
+
+Code/Engine/Entities/CountDead_1257DC.cpp:
+    .text start:0x001257DC end:0x00125858
+
+Code/Engine/Containers/OwnedObjectArrayContext_125CB0.cpp:
+    .text start:0x00125CB0 end:0x00125D24
+
+Code/Engine/Containers/OwnedObjectArrayDestroy_125D24.cpp:
+    .text start:0x00125D24 end:0x00125DF8
+
+Code/Engine/Entities/ForEachAlive_125E10.cpp:
+    .text start:0x00125E10 end:0x00125E8C
+
+Code/Engine/Entities/CountDead_125E8C.cpp:
+    .text start:0x00125E8C end:0x00125F08
+
+Code/Engine/Containers/OwnedObjectArrayContext_126360.cpp:
+    .text start:0x00126360 end:0x001263D4
+
+Code/Engine/Containers/OwnedObjectArrayDestroy_1263D4.cpp:
+    .text start:0x001263D4 end:0x001264A8
+
+Code/Engine/Entities/ForEachAlive_126644.cpp:
+    .text start:0x00126644 end:0x001266C0
+
+Code/Engine/Entities/CountDead_1266C0.cpp:
+    .text start:0x001266C0 end:0x0012673C
+
+Code/Engine/Containers/OwnedObjectArrayContext_126BB0.cpp:
+    .text start:0x00126BB0 end:0x00126C24
+
+Code/Engine/Containers/OwnedObjectArrayDestroy_126C24.cpp:
+    .text start:0x00126C24 end:0x00126CF8
+
+Code/Engine/Entities/ForEachAlive_126D6C.cpp:
+    .text start:0x00126D6C end:0x00126DE8
+
+Code/Engine/Entities/CountDead_126DE8.cpp:
+    .text start:0x00126DE8 end:0x00126E64
+
+Code/Engine/Containers/OwnedObjectArrayContext_1272BC.cpp:
+    .text start:0x001272BC end:0x00127330
+
+Code/Engine/Containers/OwnedObjectArrayDestroy_127330.cpp:
+    .text start:0x00127330 end:0x00127404
+
+Code/Engine/Entities/ForEachAlive_1274D8.cpp:
+    .text start:0x001274D8 end:0x00127554
+
+Code/Engine/Entities/CountDead_127554.cpp:
+    .text start:0x00127554 end:0x001275D0
+
+Code/Engine/Containers/OwnedObjectArrayContext_127B20.cpp:
+    .text start:0x00127B20 end:0x00127B94
+
+Code/Engine/Containers/OwnedObjectArrayDestroy_127B94.cpp:
+    .text start:0x00127B94 end:0x00127C68
+
+Code/Engine/Entities/ForEachAlive_127CF8.cpp:
+    .text start:0x00127CF8 end:0x00127D74
+
+Code/Engine/Entities/CountDead_127D74.cpp:
+    .text start:0x00127D74 end:0x00127DF0
+
+Code/Engine/Containers/OwnedObjectArrayContext_128248.cpp:
+    .text start:0x00128248 end:0x001282BC
+
+Code/Engine/Containers/OwnedObjectArrayDestroy_1282BC.cpp:
+    .text start:0x001282BC end:0x00128390
+
+Code/Engine/Entities/ForEachAlive_1283A8.cpp:
+    .text start:0x001283A8 end:0x00128424
+
+Code/Engine/Entities/CountDead_128424.cpp:
+    .text start:0x00128424 end:0x001284A0
+
+Code/Engine/Containers/OwnedObjectArrayContext_1288F8.cpp:
+    .text start:0x001288F8 end:0x0012896C
+
+Code/Engine/Containers/OwnedObjectArrayDestroy_12896C.cpp:
+    .text start:0x0012896C end:0x00128A40
+
+Code/Engine/Entities/ForEachAlive_128A58.cpp:
+    .text start:0x00128A58 end:0x00128AD4
+
+Code/Engine/Entities/CountDead_128AD4.cpp:
+    .text start:0x00128AD4 end:0x00128B50
+
+Code/Engine/Containers/OwnedObjectArrayContext_128FA8.cpp:
+    .text start:0x00128FA8 end:0x0012901C
+
+Code/Engine/Containers/OwnedObjectArrayDestroy_12901C.cpp:
+    .text start:0x0012901C end:0x001290F0
+
+Code/Engine/Entities/ForEachAlive_129108.cpp:
+    .text start:0x00129108 end:0x00129184
+
+Code/Engine/Entities/CountDead_129184.cpp:
+    .text start:0x00129184 end:0x00129200
+
+Code/Engine/Containers/OwnedObjectArrayContext_129658.cpp:
+    .text start:0x00129658 end:0x001296CC
+
+Code/Engine/Containers/OwnedObjectArrayDestroy_1296CC.cpp:
+    .text start:0x001296CC end:0x001297A0
+
+Code/Engine/Containers/FreeRetainedNode_12981C.cpp:
+    .text start:0x0012981C end:0x001298E0
+
+Code/Engine/Containers/FreeRetainedNode_1298E0.cpp:
+    .text start:0x001298E0 end:0x001299A4
+
+Code/Engine/EqualsKey_129C7C.cpp:
+    .text start:0x00129C7C end:0x00129CBC
+
+Code/Engine/Containers/IsSamePosition_12DC0C.cpp:
+    .text start:0x0012DC0C end:0x0012DC6C
+
+Code/Engine/Containers/IsSamePosition_12DCE4.cpp:
+    .text start:0x0012DCE4 end:0x0012DD44
+
+Code/Engine/Containers/IsSamePosition_12DDBC.cpp:
+    .text start:0x0012DDBC end:0x0012DE1C
+
+Code/Engine/Containers/IsSamePosition_12DE94.cpp:
+    .text start:0x0012DE94 end:0x0012DEF4
+
+Code/Engine/Containers/GrowableArrayDestroy_12E864.cpp:
+    .text start:0x0012E864 end:0x0012E8E4
+
+Code/Engine/NiSystem/UnregisterAndDelete_133338.cpp:
+    .text start:0x00133338 end:0x001333B0
+
+Code/Engine/NiSystem/UnregisterAndDelete_1333B0.cpp:
+    .text start:0x001333B0 end:0x00133428
+
+Code/Engine/Memory/SizedDelete_133428.cpp:
+    .text start:0x00133428 end:0x00133484
+
+Code/Engine/EqualsKey_133504.cpp:
+    .text start:0x00133504 end:0x00133544
+
+Code/Engine/Containers/ReallocateElements_136F0C.cpp:
+    .text start:0x00136F0C end:0x00136F40
+
+Code/Engine/Containers/NamedTableInsert_137954.cpp:
+    .text start:0x00137954 end:0x00137A6C
+
+Code/Engine/AssignReference_137E6C.cpp:
+    .text start:0x00137E6C end:0x00137F38
+
+Code/Engine/Containers/InitLinks_13D95C.cpp:
+    .text start:0x0013D95C end:0x0013D988
+
+Code/Engine/Containers/InitLinks_13D988.cpp:
+    .text start:0x0013D988 end:0x0013D9B4
+
+Code/Engine/Containers/GrowableArrayDestroy_142B44.cpp:
+    .text start:0x00142B44 end:0x00142BC4
+
+Code/Engine/Containers/DeleteVector_142BC4.cpp:
+    .text start:0x00142BC4 end:0x00142C4C
+
+Code/Engine/Objects/ObjectInitialize_142C4C.cpp:
+    .text start:0x00142C4C end:0x00142C88
+
+Code/Engine/Objects/ObjectInitialize_142C88.cpp:
+    .text start:0x00142C88 end:0x00142CC4
+
+Code/Engine/ReportNothing_1468E4.cpp:
+    .text start:0x001468E4 end:0x00146934
+
+Code/Engine/Objects/FormatText40_146D50.cpp:
+    .text start:0x00146D50 end:0x00146DB4
+
+Code/Engine/Objects/FormatText100_146DB4.cpp:
+    .text start:0x00146DB4 end:0x00146E18
+
+Code/Engine/Objects/FormatText400_146E18.cpp:
+    .text start:0x00146E18 end:0x00146E7C
+
+Code/Engine/Objects/FormatText40_1473DC.cpp:
+    .text start:0x001473DC end:0x00147440
+
+Code/Engine/Objects/FormatText100_147440.cpp:
+    .text start:0x00147440 end:0x001474A4
+
+Code/Engine/Objects/FormatText400_1474A4.cpp:
+    .text start:0x001474A4 end:0x00147508
+
+Code/Engine/Objects/FormatText40_147710.cpp:
+    .text start:0x00147710 end:0x00147774
+
+Code/Engine/Objects/FormatText100_147774.cpp:
+    .text start:0x00147774 end:0x001477D8
+
+Code/Engine/Objects/FormatText400_1477D8.cpp:
+    .text start:0x001477D8 end:0x0014783C
+
+Code/Engine/Containers/DeleteVector_1481A8.cpp:
+    .text start:0x001481A8 end:0x00148230
+
+Code/Engine/HashWord_148C64.cpp:
+    .text start:0x00148C64 end:0x00148D5C
+
+Code/Engine/Containers/LocatedMapAccess_14BFB4.cpp:
+    .text start:0x0014BFB4 end:0x0014C098
+
+Code/Engine/Containers/RemoveKey_14C098.cpp:
+    .text start:0x0014C098 end:0x0014C17C
+
+Code/Engine/Containers/WordTableInsert_14C30C.cpp:
+    .text start:0x0014C30C end:0x0014C3E8
+
+Code/Engine/Containers/NamedLinkMapInsert_14C7DC.cpp:
+    .text start:0x0014C7DC end:0x0014C99C
+
+Code/Engine/Containers/BeginIteration_14C9C4.cpp:
+    .text start:0x0014C9C4 end:0x0014CA28
+
+Code/Engine/Containers/LocatedMapFindString_14CD30.cpp:
+    .text start:0x0014CD30 end:0x0014CE68
+
+Code/Engine/Containers/DeleteObjectReference_14E194.cpp:
+    .text start:0x0014E194 end:0x0014E240
+
+Code/Engine/Containers/RetainedPushBack_14E240.cpp:
+    .text start:0x0014E240 end:0x0014E45C
+
+Code/Engine/InitNullReference_14E45C.cpp:
+    .text start:0x0014E45C end:0x0014E4A4
+
+Code/Engine/UpdateSequence_14E68C.cpp:
+    .text start:0x0014E68C end:0x0014E6CC
+
+Code/Engine/NiSystem/CallBoth_14E6CC.cpp:
+    .text start:0x0014E6CC end:0x0014E700
+
+Code/ThirdParty/Gamebryo/ReadElements_14EBE0.cpp:
+    .text start:0x0014EBE0 end:0x0014EC34
+
+Code/ThirdParty/Gamebryo/ReadElements_14EC40.cpp:
+    .text start:0x0014EC40 end:0x0014EC90
+
+Code/Engine/Streams/StreamReadWords_14EC9C.cpp:
+    .text start:0x0014EC9C end:0x0014ECF0
+
+Code/Engine/Objects/StreamWriteHalfwords_14EDEC.cpp:
+    .text start:0x0014EDEC end:0x0014EE40
+
+Code/Engine/Objects/StreamWriteWords_14EE4C.cpp:
+    .text start:0x0014EE4C end:0x0014EE9C
+
+Code/Engine/Streams/StreamWriteWords_14EEA8.cpp:
+    .text start:0x0014EEA8 end:0x0014EEFC
+
+Code/Engine/AddIfMissing_14F4E8.cpp:
+    .text start:0x0014F4E8 end:0x0014F534
+
+Code/Engine/Containers/FindShort_14F634.cpp:
+    .text start:0x0014F634 end:0x0014F67C
+
+Code/Engine/Containers/AddUniqueShort_14F67C.cpp:
+    .text start:0x0014F67C end:0x0014F6C8
+
+Code/Engine/Objects/FindWithFallback_14FAC0.cpp:
+    .text start:0x0014FAC0 end:0x0014FB68
+
+Code/Engine/Objects/FindMapped_14FB78.cpp:
+    .text start:0x0014FB78 end:0x0014FC34
+
+Code/Engine/IndexedPairLookup_14FC34.cpp:
+    .text start:0x0014FC34 end:0x0014FD48
+
+Code/Engine/IndexedPairLookup_15086C.cpp:
+    .text start:0x0015086C end:0x00150980
+
+Code/Engine/Containers/DeleteObjectReference_150CC8.cpp:
+    .text start:0x00150CC8 end:0x00150D74
+
+Code/Engine/Containers/RetainedPushBack_150D74.cpp:
+    .text start:0x00150D74 end:0x00150F90
+
+Code/Engine/InitNullReference_150F90.cpp:
+    .text start:0x00150F90 end:0x00150FD8
+
+Code/Engine/Containers/PointerArrayAddFirstEmpty_151060.cpp:
+    .text start:0x00151060 end:0x00151294
+
+Code/Engine/Containers/InitResourceArray_151294.cpp:
+    .text start:0x00151294 end:0x00151324
+
+Code/Engine/CycleTime_152928.cpp:
+    .text start:0x00152928 end:0x00152A38
+
+Code/Engine/InitNullReference_152AFC.cpp:
+    .text start:0x00152AFC end:0x00152B44
+
+Code/ThirdParty/Gamebryo/ReadElements_153154.cpp:
+    .text start:0x00153154 end:0x001531A4
+
+Code/Engine/Objects/StreamWriteWords_153250.cpp:
+    .text start:0x00153250 end:0x001532A0
+
+Code/Engine/Streams/StreamWriteWords_1541E8.cpp:
+    .text start:0x001541E8 end:0x0015423C
+
+Code/Engine/UpdateSequence_1547E4.cpp:
+    .text start:0x001547E4 end:0x00154824
+
+Code/Engine/NiSystem/CallBoth_154824.cpp:
+    .text start:0x00154824 end:0x00154858
+
+Code/Engine/Streams/StreamReadWords_154B48.cpp:
+    .text start:0x00154B48 end:0x00154B9C
+
+Code/Engine/Streams/StreamReadWords_154BA8.cpp:
+    .text start:0x00154BA8 end:0x00154BFC
+
+Code/Engine/Streams/StreamWriteWords_154C80.cpp:
+    .text start:0x00154C80 end:0x00154CD4
+
+Code/Engine/Streams/StreamWriteWords_154CE0.cpp:
+    .text start:0x00154CE0 end:0x00154D34
+
+Code/Engine/CloneObject_155B88.cpp:
+    .text start:0x00155B88 end:0x00155C00
+
+Code/Engine/CreateOrReuse_155C58.cpp:
+    .text start:0x00155C58 end:0x00155D44
+
+Code/Engine/Streams/StreamReadWords_155E28.cpp:
+    .text start:0x00155E28 end:0x00155E7C
+
+Code/ThirdParty/Gamebryo/ReadElements_155E88.cpp:
+    .text start:0x00155E88 end:0x00155EDC
+
+Code/Engine/Streams/StreamWriteWords_155F5C.cpp:
+    .text start:0x00155F5C end:0x00155FB0
+
+Code/Engine/Objects/StreamWriteHalfwords_155FBC.cpp:
+    .text start:0x00155FBC end:0x00156010
+
+Code/Engine/Objects/InitSelf_15A348.cpp:
+    .text start:0x0015A348 end:0x0015A37C
+
+Code/Engine/Objects/CollectObjects_15AB00.cpp:
+    .text start:0x0015AB00 end:0x0015ACE8
+
+Code/Engine/Scene/SceneVisitObjects_15ACEC.cpp:
+    .text start:0x0015ACEC end:0x0015AE94
+
+Code/Engine/SetNamedEntry_15B2F8.cpp:
+    .text start:0x0015B2F8 end:0x0015B380
+
+Code/Engine/Containers/ValuePushBack_15B380.cpp:
+    .text start:0x0015B380 end:0x0015B480
+
+Code/Engine/Objects/ConstructEmptyArrayOwner_15B480.cpp:
+    .text start:0x0015B480 end:0x0015B4DC
+
+Code/Engine/Objects/SumOverItems_15B7B4.cpp:
+    .text start:0x0015B7B4 end:0x0015B81C
+
+Code/Engine/Containers/RemoveIdUnordered_15B828.cpp:
+    .text start:0x0015B828 end:0x0015B890
+
+Code/Engine/Containers/RemoveSecondId_15B890.cpp:
+    .text start:0x0015B890 end:0x0015B8F8
+
+Code/Engine/Objects/GetRetainedMemberB0_15F11C.cpp:
+    .text start:0x0015F11C end:0x0015F170
+
+Code/Engine/Objects/ObjectCreateFrom_15F614.cpp:
+    .text start:0x0015F614 end:0x0015F68C
+
+Code/Engine/Objects/ObjectCreateFrom_15F6DC.cpp:
+    .text start:0x0015F6DC end:0x0015F754
+
+Code/Engine/Objects/ObjectForwardMember_15F830.cpp:
+    .text start:0x0015F830 end:0x0015F874
+
+Code/Engine/Objects/ObjectForwardMember_15F87C.cpp:
+    .text start:0x0015F87C end:0x0015F8C0
+
+Code/Engine/Containers/DeleteDerivedObjectArray_1607A8.cpp:
+    .text start:0x001607A8 end:0x00160814
+
+Code/Engine/Containers/DeleteObjectArray_160814.cpp:
+    .text start:0x00160814 end:0x0016087C
+
+Code/Engine/Containers/ConstructObjectArray_16087C.cpp:
+    .text start:0x0016087C end:0x001609B8
+
+Code/Engine/SetReferenceMember_160AD8.cpp:
+    .text start:0x00160AD8 end:0x00160B98
+
+Code/Engine/Containers/NamedEntrySort_161594.cpp:
+    .text start:0x00161594 end:0x001618CC
+
+Code/Engine/Containers/NamedEntrySelectionSort_1618CC.cpp:
+    .text start:0x001618CC end:0x00161974
+
+Code/Engine/Containers/NamedEntryPivot_161974.cpp:
+    .text start:0x00161974 end:0x00161AA4
+
+Code/Engine/Containers/NamedEntrySort_161AA4.cpp:
+    .text start:0x00161AA4 end:0x00161DDC
+
+Code/Engine/Containers/NamedEntrySort_161DDC.cpp:
+    .text start:0x00161DDC end:0x00162114
+
+Code/Engine/Containers/NamedEntrySelectionSort_162114.cpp:
+    .text start:0x00162114 end:0x001621BC
+
+Code/Engine/Containers/NamedEntryPivot_1621BC.cpp:
+    .text start:0x001621BC end:0x001622EC
+
+Code/Engine/Containers/NamedEntrySort_1622EC.cpp:
+    .text start:0x001622EC end:0x00162624
+
+Code/Engine/Containers/NamedEntrySort_162624.cpp:
+    .text start:0x00162624 end:0x0016295C
+
+Code/Engine/Containers/NamedEntrySelectionSort_16295C.cpp:
+    .text start:0x0016295C end:0x00162A04
+
+Code/Engine/Containers/NamedEntryPivot_162A04.cpp:
+    .text start:0x00162A04 end:0x00162B34
+
+Code/Engine/Containers/NamedEntrySort_162B34.cpp:
+    .text start:0x00162B34 end:0x00162E6C
+
+Code/Engine/Containers/NamedEntrySort_162E6C.cpp:
+    .text start:0x00162E6C end:0x001631A4
+
+Code/Engine/Containers/NamedEntrySelectionSort_1631A4.cpp:
+    .text start:0x001631A4 end:0x0016324C
+
+Code/Engine/Containers/NamedEntryPivot_16324C.cpp:
+    .text start:0x0016324C end:0x0016337C
+
+Code/Engine/Containers/NamedEntrySort_16337C.cpp:
+    .text start:0x0016337C end:0x001636B4
+
+Code/Engine/Containers/NamedEntrySort_1636B4.cpp:
+    .text start:0x001636B4 end:0x001639EC
+
+Code/Engine/Containers/NamedEntrySelectionSort_1639EC.cpp:
+    .text start:0x001639EC end:0x00163A94
+
+Code/Engine/Containers/NamedEntryPivot_163A94.cpp:
+    .text start:0x00163A94 end:0x00163BC4
+
+Code/Engine/Containers/NamedEntrySort_163BC4.cpp:
+    .text start:0x00163BC4 end:0x00163EFC
+
+Code/Engine/Containers/NamedEntrySort_163EFC.cpp:
+    .text start:0x00163EFC end:0x00164234
+
+Code/Engine/Containers/NamedEntrySelectionSort_164234.cpp:
+    .text start:0x00164234 end:0x001642DC
+
+Code/Engine/Containers/NamedEntryPivot_1642DC.cpp:
+    .text start:0x001642DC end:0x0016440C
+
+Code/Engine/Containers/NamedEntrySort_16440C.cpp:
+    .text start:0x0016440C end:0x00164744
+
+Code/Engine/CompareKeyBytes_1648C8.cpp:
+    .text start:0x001648C8 end:0x00164918
+
+Code/Engine/Containers/FindNode_164A14.cpp:
+    .text start:0x00164A14 end:0x00164AA8
+
+Code/Engine/Containers/LowerBound_164AA8.cpp:
+    .text start:0x00164AA8 end:0x00164B2C
+
+Code/Engine/CompareKeyBytes_164CA8.cpp:
+    .text start:0x00164CA8 end:0x00164CF8
+
+Code/Engine/Containers/FindNode_164DF4.cpp:
+    .text start:0x00164DF4 end:0x00164E88
+
+Code/Engine/Containers/LowerBound_164E88.cpp:
+    .text start:0x00164E88 end:0x00164F0C
+
+Code/Engine/Containers/FindNode_165920.cpp:
+    .text start:0x00165920 end:0x001659B4
+
+Code/Engine/Containers/LowerBound_1659B4.cpp:
+    .text start:0x001659B4 end:0x00165A38
+
+Code/Engine/Containers/FindNode_165DEC.cpp:
+    .text start:0x00165DEC end:0x00165E80
+
+Code/Engine/Containers/LowerBound_165E80.cpp:
+    .text start:0x00165E80 end:0x00165F04
+
+Code/Engine/ReleaseChannels_1660D4.cpp:
+    .text start:0x001660D4 end:0x00166144
+
+Code/Engine/ReleaseChannels_166144.cpp:
+    .text start:0x00166144 end:0x001661B4
+
+Code/Engine/Containers/FindNode_16636C.cpp:
+    .text start:0x0016636C end:0x00166400
+
+Code/Engine/Containers/LowerBound_166400.cpp:
+    .text start:0x00166400 end:0x00166484
+
+Code/Engine/ReleaseDerived_1666A8.cpp:
+    .text start:0x001666A8 end:0x00166700
+
+Code/Engine/Objects/StopAndRelease_166700.cpp:
+    .text start:0x00166700 end:0x00166740
+
+Code/Engine/Objects/StopAndRelease_166740.cpp:
+    .text start:0x00166740 end:0x00166780
+
+Code/Engine/Objects/DeleteMemberAt04_166A68.cpp:
+    .text start:0x00166A68 end:0x00166AC4
+
+Code/Engine/Objects/ForwardToMemberAndReturn_1672C8.cpp:
+    .text start:0x001672C8 end:0x001672FC
+
+Code/Engine/Containers/NameLowerBound_168D50.cpp:
+    .text start:0x00168D50 end:0x00168DD4
+
+Code/Engine/Containers/NameLowerBound_168F00.cpp:
+    .text start:0x00168F00 end:0x00168F84
+
+Code/Engine/Containers/NameLowerBound_16901C.cpp:
+    .text start:0x0016901C end:0x001690A0
+
+Code/Engine/Containers/NameLowerBound_169138.cpp:
+    .text start:0x00169138 end:0x001691BC
+
+Code/Engine/Containers/NameLowerBound_169254.cpp:
+    .text start:0x00169254 end:0x001692D8
+
+Code/Engine/Containers/NameLowerBound_169370.cpp:
+    .text start:0x00169370 end:0x001693F4
+
+Code/Engine/Containers/RetainedListRemoveNode_16B990.cpp:
+    .text start:0x0016B990 end:0x0016BAF4
+
+Code/Engine/Containers/FreeRetainedNode_16BAF4.cpp:
+    .text start:0x0016BAF4 end:0x0016BBB8
+
+Code/Engine/Containers/RetainedListRemoveTail_16BBB8.cpp:
+    .text start:0x0016BBB8 end:0x0016BC6C
+
+Code/Engine/Containers/RetainedListRemoveHead_16BC6C.cpp:
+    .text start:0x0016BC6C end:0x0016BD20
+
+Code/Engine/Objects/CollectObjects_16C02C.cpp:
+    .text start:0x0016C02C end:0x0016C214
+
+Code/Engine/ForwardActive_16CB6C.cpp:
+    .text start:0x0016CB6C end:0x0016CBB4
+
+Code/Engine/ForwardActive_16CC64.cpp:
+    .text start:0x0016CC64 end:0x0016CCAC
+
+Code/Engine/VisitWithByte_16CD50.cpp:
+    .text start:0x0016CD50 end:0x0016CD80
+
+Code/Engine/Objects/ForwardByteToMember_16CD80.cpp:
+    .text start:0x0016CD80 end:0x0016CDB8
+
+Code/Engine/VisitWithByte_16CE44.cpp:
+    .text start:0x0016CE44 end:0x0016CE74
+
+Code/Engine/VisitWithByte_16CEA4.cpp:
+    .text start:0x0016CEA4 end:0x0016CED4
+
+Code/Engine/Objects/ForwardByteToMember_16CED4.cpp:
+    .text start:0x0016CED4 end:0x0016CF0C
+
+Code/Engine/UseMemberAt0C_16CFD0.cpp:
+    .text start:0x0016CFD0 end:0x0016D008
+
+Code/Engine/UseMemberAt0C_16D0CC.cpp:
+    .text start:0x0016D0CC end:0x0016D104
+
+Code/Engine/CastArgument_16DE78.cpp:
+    .text start:0x0016DE78 end:0x0016DF04
+
+Code/Engine/CastArgument_16DF10.cpp:
+    .text start:0x0016DF10 end:0x0016DF9C
+
+Code/Engine/CastArgument_16DFA8.cpp:
+    .text start:0x0016DFA8 end:0x0016E034
+
+Code/Engine/CastArgument_16E070.cpp:
+    .text start:0x0016E070 end:0x0016E0FC
+
+Code/Engine/CastArgument_16E1D0.cpp:
+    .text start:0x0016E1D0 end:0x0016E25C
+
+Code/Engine/Streams/StreamReadWords_16E36C.cpp:
+    .text start:0x0016E36C end:0x0016E3C0
+
+Code/Engine/Objects/ObjectForwardMember_16F5E4.cpp:
+    .text start:0x0016F5E4 end:0x0016F628
+
+Code/Engine/Objects/ObjectForwardMember_16F630.cpp:
+    .text start:0x0016F630 end:0x0016F674
+
+Code/Engine/ConstructOwned_1706D8.cpp:
+    .text start:0x001706D8 end:0x00170734
+
+Code/Engine/ConstructOwned_171174.cpp:
+    .text start:0x00171174 end:0x001711D0
+
+Code/Engine/InitNullReference_17230C.cpp:
+    .text start:0x0017230C end:0x00172354
+
+Code/Engine/ConstructOwned_172FA4.cpp:
+    .text start:0x00172FA4 end:0x00173000
+
+Code/Engine/Containers/FindMapValue_17381C.cpp:
+    .text start:0x0017381C end:0x00173874
+
+Code/Engine/ActivateGlobal_173E1C.cpp:
+    .text start:0x00173E1C end:0x00173E8C
+
+Code/Engine/ConstructOwned_1750E8.cpp:
+    .text start:0x001750E8 end:0x00175144
+
+Code/Engine/Containers/TreeErase_17B1D0.cpp:
+    .text start:0x0017B1D0 end:0x0017B25C
+
+Code/Engine/Containers/TreeInsert_17B25C.cpp:
+    .text start:0x0017B25C end:0x0017B324
+
+Code/Engine/Containers/TreeFindInsertPoint_17B324.cpp:
+    .text start:0x0017B324 end:0x0017B3C0
+
+Code/Engine/Containers/TreeErase_17B3C0.cpp:
+    .text start:0x0017B3C0 end:0x0017B44C
+
+Code/Engine/Containers/TreeInsert_17B44C.cpp:
+    .text start:0x0017B44C end:0x0017B514
+
+Code/Engine/Containers/TreeFindInsertPoint_17B514.cpp:
+    .text start:0x0017B514 end:0x0017B5B0
+
+Code/Engine/Containers/TreeErase_17B5B0.cpp:
+    .text start:0x0017B5B0 end:0x0017B63C
+
+Code/Engine/Containers/TreeInsert_17B63C.cpp:
+    .text start:0x0017B63C end:0x0017B704
+
+Code/Engine/Containers/TreeFindInsertPoint_17B704.cpp:
+    .text start:0x0017B704 end:0x0017B7A0
+
+Code/Engine/Containers/TreeErase_17B7A0.cpp:
+    .text start:0x0017B7A0 end:0x0017B82C
+
+Code/Engine/Containers/TreeInsert_17B82C.cpp:
+    .text start:0x0017B82C end:0x0017B8F4
+
+Code/Engine/Containers/TreeFindInsertPoint_17B8F4.cpp:
+    .text start:0x0017B8F4 end:0x0017B990
+
+Code/Engine/Containers/TreeErase_17B990.cpp:
+    .text start:0x0017B990 end:0x0017BA1C
+
+Code/Engine/Containers/TreeInsert_17BA1C.cpp:
+    .text start:0x0017BA1C end:0x0017BAE4
+
+Code/Engine/Containers/TreeFindInsertPoint_17BAE4.cpp:
+    .text start:0x0017BAE4 end:0x0017BB80
+
+Code/Engine/SetLinkedObject_17BC74.cpp:
+    .text start:0x0017BC74 end:0x0017BD3C
+
+Code/Engine/NiSystem/DestroyEmptyLevels_17E06C.cpp:
+    .text start:0x0017E06C end:0x0017E0CC
+
+Code/Engine/NiSystem/ConstructFromBase_17E0CC.cpp:
+    .text start:0x0017E0CC end:0x0017E0FC
+
+Code/Engine/NiSystem/DestroyEmptyLevels_17E114.cpp:
+    .text start:0x0017E114 end:0x0017E174
+
+Code/Engine/NiSystem/ConstructFromBase_17E174.cpp:
+    .text start:0x0017E174 end:0x0017E1A4
+
+Code/Engine/NiSystem/DestroyEmptyLevels_17E1BC.cpp:
+    .text start:0x0017E1BC end:0x0017E21C
+
+Code/Engine/NiSystem/ConstructFromBase_17E21C.cpp:
+    .text start:0x0017E21C end:0x0017E24C
+
+Code/Engine/NiSystem/DestroyEmptyLevels_17E264.cpp:
+    .text start:0x0017E264 end:0x0017E2C4
+
+Code/Engine/NiSystem/ConstructFromBase_17E2C4.cpp:
+    .text start:0x0017E2C4 end:0x0017E2F4
+
+Code/Engine/NiSystem/DestroyEmptyLevels_17E30C.cpp:
+    .text start:0x0017E30C end:0x0017E36C
+
+Code/Engine/NiSystem/ConstructFromBase_17E36C.cpp:
+    .text start:0x0017E36C end:0x0017E39C
+
+Code/Engine/Containers/DestroyTree_17E41C.cpp:
+    .text start:0x0017E41C end:0x0017E47C
+
+Code/Engine/Containers/FreeSubtree_17E47C.cpp:
+    .text start:0x0017E47C end:0x0017E4E0
+
+Code/Engine/Containers/DestroyTree_17E4E0.cpp:
+    .text start:0x0017E4E0 end:0x0017E540
+
+Code/Engine/Containers/FreeSubtree_17E540.cpp:
+    .text start:0x0017E540 end:0x0017E5A4
+
+Code/Engine/Containers/DestroyTree_17E5A4.cpp:
+    .text start:0x0017E5A4 end:0x0017E604
+
+Code/Engine/Containers/FreeSubtree_17E604.cpp:
+    .text start:0x0017E604 end:0x0017E668
+
+Code/Engine/Containers/DestroyTree_17E668.cpp:
+    .text start:0x0017E668 end:0x0017E6C8
+
+Code/Engine/Containers/FreeSubtree_17E6C8.cpp:
+    .text start:0x0017E6C8 end:0x0017E72C
+
+Code/Engine/Containers/DestroyTree_17E72C.cpp:
+    .text start:0x0017E72C end:0x0017E78C
+
+Code/Engine/Containers/FreeSubtree_17E78C.cpp:
+    .text start:0x0017E78C end:0x0017E7F0
+
+Code/Engine/Containers/StringMapDestroy_17E89C.cpp:
+    .text start:0x0017E89C end:0x0017E954
+
+Code/Engine/Containers/DestroyDerivedMap_17E954.cpp:
+    .text start:0x0017E954 end:0x0017EAB8
+
+Code/Engine/Containers/DestroyMap_17EAB8.cpp:
+    .text start:0x0017EAB8 end:0x0017EB90
+
+Code/Engine/Containers/NameTableDestroy_17EB94.cpp:
+    .text start:0x0017EB94 end:0x0017ED5C
+
+Code/Engine/CountedObjectDestroy_17ED5C.cpp:
+    .text start:0x0017ED5C end:0x0017EDE4
+
+Code/Engine/Containers/StringMapDestroy_17F5D4.cpp:
+    .text start:0x0017F5D4 end:0x0017F68C
+
+Code/Engine/Containers/DestroyDerivedMap_17F68C.cpp:
+    .text start:0x0017F68C end:0x0017F7F0
+
+Code/Engine/Containers/DestroyMap_17F7F0.cpp:
+    .text start:0x0017F7F0 end:0x0017F8C8
+
+Code/Engine/Containers/NameTableDestroy_17F8CC.cpp:
+    .text start:0x0017F8CC end:0x0017FA94
+
+Code/Engine/Containers/InitResourceArray_17FAEC.cpp:
+    .text start:0x0017FAEC end:0x0017FB7C
+
+Code/Engine/Containers/InitResourceArray_17FB7C.cpp:
+    .text start:0x0017FB7C end:0x0017FC0C
+
+Code/Engine/Containers/BucketMapInit_17FC0C.cpp:
+    .text start:0x0017FC0C end:0x0017FC98
+
+Code/Engine/InitNullReference_17FD14.cpp:
+    .text start:0x0017FD14 end:0x0017FD5C
+
+Code/Engine/Containers/StringMapSet_180DA0.cpp:
+    .text start:0x00180DA0 end:0x00180FA4
+
+Code/Engine/Containers/RetainedMapSetEntry_180FA4.cpp:
+    .text start:0x00180FA4 end:0x00181070
+
+Code/Engine/Containers/RetainedPushBack_1821D8.cpp:
+    .text start:0x001821D8 end:0x001823F4
+
+Code/Engine/Containers/FindPointer_1823F4.cpp:
+    .text start:0x001823F4 end:0x0018243C
+
+Code/Engine/NiSystem/DestroyNamedObject_183604.cpp:
+    .text start:0x00183604 end:0x00183660
+
+Code/Engine/HashWord_183BD8.cpp:
+    .text start:0x00183BD8 end:0x00183CD0
+
+Code/Engine/Containers/ReleaseBuffer_183D54.cpp:
+    .text start:0x00183D54 end:0x00183DB0
+
+Code/Engine/IsPresent_187E8C.cpp:
+    .text start:0x00187E8C end:0x00187EB8
+
+Code/Engine/Entities/HandleDispatch_18B114.cpp:
+    .text start:0x0018B114 end:0x0018B15C
+
+Code/Engine/GetValueOrDefault_18C43C.cpp:
+    .text start:0x0018C43C end:0x0018C474
+
+Code/Engine/CallIfFound_18CB10.cpp:
+    .text start:0x0018CB10 end:0x0018CB3C
+
+Code/Engine/Containers/ReleaseBuffer_18D218.cpp:
+    .text start:0x0018D218 end:0x0018D274
+
+Code/Engine/Objects/ObjectDestroyBufferOwner_18D274.cpp:
+    .text start:0x0018D274 end:0x0018D2F4
+
+Code/ThirdParty/Kynapse/NamedObjectConstruct_18DA18.cpp:
+    .text start:0x0018DA18 end:0x0018DADC
+
+Code/ThirdParty/Kynapse/CreateInstance_1904D0.cpp:
+    .text start:0x001904D0 end:0x001905D0
+
+Code/ThirdParty/Kynapse/CreateInstance_190848.cpp:
+    .text start:0x00190848 end:0x00190948
+
+Code/ThirdParty/Kynapse/CreateInstance_190C00.cpp:
+    .text start:0x00190C00 end:0x00190D00
+
+Code/Engine/Objects/ObjectDestroyBufferOwner_193B90.cpp:
+    .text start:0x00193B90 end:0x00193C10
+
+Code/Engine/NiSystem/DestroyNamedObject_198F28.cpp:
+    .text start:0x00198F28 end:0x00198F84
+
+Code/Engine/Containers/StringMapDestroy_19CAC0.cpp:
+    .text start:0x0019CAC0 end:0x0019CB78
+
+Code/Engine/Containers/DestroyDerivedMap_19CB78.cpp:
+    .text start:0x0019CB78 end:0x0019CCDC
+
+Code/Engine/Containers/DestroyMap_19CCDC.cpp:
+    .text start:0x0019CCDC end:0x0019CDB4
+
+Code/Engine/Containers/NameTableDestroy_19CDB8.cpp:
+    .text start:0x0019CDB8 end:0x0019CF80
+
+Code/Engine/Containers/BucketMapInit_19CF80.cpp:
+    .text start:0x0019CF80 end:0x0019D00C
+
+Code/Engine/Entities/HandleDispatch_1A141C.cpp:
+    .text start:0x001A141C end:0x001A1464
+
+Code/Engine/IsPresent_1A573C.cpp:
+    .text start:0x001A573C end:0x001A5768
+
+Code/Engine/NotifyOwner_1A6D68.cpp:
+    .text start:0x001A6D68 end:0x001A6DA8
+
+Code/Engine/Objects/CallUnlessBusy_1AB2F8.cpp:
+    .text start:0x001AB2F8 end:0x001AB354
+
+Code/Engine/Objects/CallUnlessBusy_1AB354.cpp:
+    .text start:0x001AB354 end:0x001AB3B0
+
+Code/Engine/ConstructFlagged_1AB448.cpp:
+    .text start:0x001AB448 end:0x001AB48C
+
+Code/Engine/GetValueOrDefault_1AC820.cpp:
+    .text start:0x001AC820 end:0x001AC858
+
+Code/Engine/HasTarget_1ACEC0.cpp:
+    .text start:0x001ACEC0 end:0x001ACF1C
+
+Code/Engine/NotifyOwner_1B0F24.cpp:
+    .text start:0x001B0F24 end:0x001B0F68
+
+Code/Engine/Objects/CallTwice_1B44BC.cpp:
+    .text start:0x001B44BC end:0x001B44F4
+
+Code/Engine/Objects/CallTwice_1B44F4.cpp:
+    .text start:0x001B44F4 end:0x001B452C
+
+Code/Engine/ClearIfMissing_1B6CC4.cpp:
+    .text start:0x001B6CC4 end:0x001B6D00
+
+Code/Engine/ClearIfMissing_1B81AC.cpp:
+    .text start:0x001B81AC end:0x001B81E8
+
+Code/Engine/NotifyOwner_1B8268.cpp:
+    .text start:0x001B8268 end:0x001B82AC
+
+Code/Engine/ConstructFlagged_1B8654.cpp:
+    .text start:0x001B8654 end:0x001B8698
+
+Code/Engine/NotifyOwner_1B8714.cpp:
+    .text start:0x001B8714 end:0x001B8758
+
+Code/Engine/NotifyOwner_1B8990.cpp:
+    .text start:0x001B8990 end:0x001B89D4
+
+Code/Engine/ConstructFlagged_1B8B70.cpp:
+    .text start:0x001B8B70 end:0x001B8BB4
+
+Code/Engine/ReleaseDerived_1B9694.cpp:
+    .text start:0x001B9694 end:0x001B96EC
+
+Code/Engine/FourWordEqual_1B9704.cpp:
+    .text start:0x001B9704 end:0x001B9754
+
+Code/Engine/NiSystem/ConstructFromBase_1B9A50.cpp:
+    .text start:0x001B9A50 end:0x001B9A80
+
+Code/Engine/Containers/ReleaseBuffer_1BB4CC.cpp:
+    .text start:0x001BB4CC end:0x001BB528
+
+Code/Engine/Objects/ObjectDestroyBufferOwner_1C2E08.cpp:
+    .text start:0x001C2E08 end:0x001C2E88
+
+Code/ThirdParty/Kynapse/NamedObjectConstruct_1C2E88.cpp:
+    .text start:0x001C2E88 end:0x001C2F4C
+
+Code/Engine/TypedObjectCreate_1C5338.cpp:
+    .text start:0x001C5338 end:0x001C5454
+
+Code/Engine/Objects/ObjectDestroyBufferOwner_1C5698.cpp:
+    .text start:0x001C5698 end:0x001C5718
+
+Code/ThirdParty/Kynapse/NamedObjectConstruct_1C5718.cpp:
+    .text start:0x001C5718 end:0x001C57DC
+
+Code/Engine/Objects/RegisteredCreate_1C72DC.cpp:
+    .text start:0x001C72DC end:0x001C73F8
+
+Code/Engine/Objects/ObjectDestroyBufferOwner_1C73F8.cpp:
+    .text start:0x001C73F8 end:0x001C7478
+
+Code/ThirdParty/Kynapse/NamedObjectConstruct_1C7478.cpp:
+    .text start:0x001C7478 end:0x001C753C
+
+Code/Engine/Objects/RegisteredCreate_1C7830.cpp:
+    .text start:0x001C7830 end:0x001C794C
+
+Code/Engine/Objects/ObjectDestroyBufferOwner_1C794C.cpp:
+    .text start:0x001C794C end:0x001C79CC
+
+Code/ThirdParty/Kynapse/NamedObjectConstruct_1C79CC.cpp:
+    .text start:0x001C79CC end:0x001C7A90
+
+Code/Engine/TypedObjectCreate_1C7D54.cpp:
+    .text start:0x001C7D54 end:0x001C7E70
+
+Code/Engine/Objects/RegisteredCreate_1C7F98.cpp:
+    .text start:0x001C7F98 end:0x001C80B4
+
+Code/Engine/Objects/ObjectDestroyBufferOwner_1C80B4.cpp:
+    .text start:0x001C80B4 end:0x001C8134
+
+Code/ThirdParty/Kynapse/NamedObjectConstruct_1C8134.cpp:
+    .text start:0x001C8134 end:0x001C81F8
+
+Code/Engine/TypedObjectCreate_1C84D4.cpp:
+    .text start:0x001C84D4 end:0x001C85F0
+
+Code/Engine/Objects/RegisteredCreate_1C8780.cpp:
+    .text start:0x001C8780 end:0x001C889C
+
+Code/Engine/Objects/ObjectDestroyBufferOwner_1C889C.cpp:
+    .text start:0x001C889C end:0x001C891C
+
+Code/Engine/Objects/ObjectDestroyBufferOwner_1C9170.cpp:
+    .text start:0x001C9170 end:0x001C91F0
+
+Code/ThirdParty/Kynapse/NamedObjectConstruct_1C91F0.cpp:
+    .text start:0x001C91F0 end:0x001C92B4
+
+Code/Engine/TypedObjectCreate_1CA3AC.cpp:
+    .text start:0x001CA3AC end:0x001CA4C8
+
+Code/Engine/TypedObjectCreate_1CB090.cpp:
+    .text start:0x001CB090 end:0x001CB1AC
+
+Code/ThirdParty/Kynapse/NamedObjectConstruct_1CB1AC.cpp:
+    .text start:0x001CB1AC end:0x001CB270
+
+Code/Engine/Objects/ObjectDestroyBufferOwner_1CB600.cpp:
+    .text start:0x001CB600 end:0x001CB680
+
+Code/Engine/TypedObjectCreate_1CC184.cpp:
+    .text start:0x001CC184 end:0x001CC2A0
+
+Code/Engine/Objects/ObjectDestroyBufferOwner_1CC2A0.cpp:
+    .text start:0x001CC2A0 end:0x001CC320
+
+Code/ThirdParty/Kynapse/NamedObjectConstruct_1CC320.cpp:
+    .text start:0x001CC320 end:0x001CC3E4
+
+Code/Engine/Objects/CreateThenAttach_1CDF90.cpp:
+    .text start:0x001CDF90 end:0x001CE000
+
+Code/Engine/Objects/CreateThenAttach_1CE000.cpp:
+    .text start:0x001CE000 end:0x001CE070
+
+Code/Engine/Objects/CreateManager_1CF6F4.cpp:
+    .text start:0x001CF6F4 end:0x001CF808
+
+Code/Engine/ReleaseGlobal_1CF808.cpp:
+    .text start:0x001CF808 end:0x001CF858
+
+Code/Engine/ReleaseGlobal_1D073C.cpp:
+    .text start:0x001D073C end:0x001D078C
+
+Code/Engine/Objects/CreateManager_1D0E64.cpp:
+    .text start:0x001D0E64 end:0x001D0F78
+
+Code/Engine/ReleaseGlobal_1D0FD4.cpp:
+    .text start:0x001D0FD4 end:0x001D1024
+
+Code/Engine/Objects/CreateManager_1D1134.cpp:
+    .text start:0x001D1134 end:0x001D1248
+
+Code/Engine/ReleaseGlobal_1D1248.cpp:
+    .text start:0x001D1248 end:0x001D1298
+
+Code/Engine/Objects/CreateManager_1D13A8.cpp:
+    .text start:0x001D13A8 end:0x001D14BC
+
+Code/Engine/ReleaseGlobal_1D14BC.cpp:
+    .text start:0x001D14BC end:0x001D150C
+
+Code/Engine/ReleaseGlobal_1D1830.cpp:
+    .text start:0x001D1830 end:0x001D1880
+
+Code/Engine/Objects/DestroyNestedBase_1D1880.cpp:
+    .text start:0x001D1880 end:0x001D18E4
+
+Code/Engine/ReleaseGlobal_1D1958.cpp:
+    .text start:0x001D1958 end:0x001D19A8
+
+Code/Engine/Objects/DestroyNestedBase_1D19A8.cpp:
+    .text start:0x001D19A8 end:0x001D1A0C
+
+Code/Engine/ReleaseGlobal_1D1BDC.cpp:
+    .text start:0x001D1BDC end:0x001D1C2C
+
+Code/Engine/ReleaseGlobal_1D246C.cpp:
+    .text start:0x001D246C end:0x001D24BC
+
+Code/Engine/ReleaseGlobal_1D2F6C.cpp:
+    .text start:0x001D2F6C end:0x001D2FBC
+
+Code/Engine/Objects/CreateManager_1D3924.cpp:
+    .text start:0x001D3924 end:0x001D3A38
+
+Code/Engine/ReleaseGlobal_1D3A38.cpp:
+    .text start:0x001D3A38 end:0x001D3A88
+
+Code/Engine/Objects/CreateManager_1D3B28.cpp:
+    .text start:0x001D3B28 end:0x001D3C3C
+
+Code/Engine/ReleaseGlobal_1D3C3C.cpp:
+    .text start:0x001D3C3C end:0x001D3C8C
+
+Code/Engine/ReleaseGlobal_1D4230.cpp:
+    .text start:0x001D4230 end:0x001D4280
+
+Code/Engine/ReleaseGlobal_1D59D0.cpp:
+    .text start:0x001D59D0 end:0x001D5A20
+
+Code/Engine/ReleaseGlobal_1D5D0C.cpp:
+    .text start:0x001D5D0C end:0x001D5D5C
+
+Code/Engine/CreateGlobalInstance_1D608C.cpp:
+    .text start:0x001D608C end:0x001D60F0
+
+Code/Engine/ReleaseGlobal_1D6244.cpp:
+    .text start:0x001D6244 end:0x001D6294
+
+Code/Engine/Objects/DeleteNested80_1D6294.cpp:
+    .text start:0x001D6294 end:0x001D62F8
+
+Code/Engine/CreateGlobalInstance_1D6314.cpp:
+    .text start:0x001D6314 end:0x001D6378
+
+Code/Engine/ReleaseGlobal_1D6378.cpp:
+    .text start:0x001D6378 end:0x001D63C8
+
+Code/Engine/Objects/DeleteNested80_1D63C8.cpp:
+    .text start:0x001D63C8 end:0x001D642C
+
+Code/Engine/Objects/CreateManager_1D6448.cpp:
+    .text start:0x001D6448 end:0x001D655C
+
+Code/Engine/ReleaseGlobal_1D655C.cpp:
+    .text start:0x001D655C end:0x001D65AC
+
+Code/Engine/Objects/GetRetainedMember04_1DAA60.cpp:
+    .text start:0x001DAA60 end:0x001DAAB4
+
+Code/Engine/Entities/HandleDispatch_1DB5D0.cpp:
+    .text start:0x001DB5D0 end:0x001DB618
+
+Code/Engine/Entities/HandleDispatch_1DC074.cpp:
+    .text start:0x001DC074 end:0x001DC0BC
+
+Code/Engine/Objects/GetManagerThenSet_1DD544.cpp:
+    .text start:0x001DD544 end:0x001DD578
+
+Code/Engine/Memory/PooledDelete_1E01BC.cpp:
+    .text start:0x001E01BC end:0x001E021C
+
+Code/Engine/Containers/GrowableArraySetSize_1E0500.cpp:
+    .text start:0x001E0500 end:0x001E05E0
+
+Code/Engine/Objects/GetManagerThenSet_1E0F24.cpp:
+    .text start:0x001E0F24 end:0x001E0F58
+
+Code/Engine/DestroyPooled_1E2010.cpp:
+    .text start:0x001E2010 end:0x001E2070
+
+Code/Engine/Objects/GetManagerThenSet_1E3EF4.cpp:
+    .text start:0x001E3EF4 end:0x001E3F28
+
+Code/Engine/Scene/SceneVisitObjects_1E48FC.cpp:
+    .text start:0x001E48FC end:0x001E4AA4
+
+Code/Engine/Containers/DeleteObjectReference_1E68CC.cpp:
+    .text start:0x001E68CC end:0x001E6978
+
+Code/Engine/ReleaseDerived_1E7CFC.cpp:
+    .text start:0x001E7CFC end:0x001E7D54
+
+Code/Engine/FourWordEqual_1E7D6C.cpp:
+    .text start:0x001E7D6C end:0x001E7DBC
+
+Code/Engine/Containers/InitializeArray_1E85C0.cpp:
+    .text start:0x001E85C0 end:0x001E8630
+
+Code/Engine/InitNullReference_1E8800.cpp:
+    .text start:0x001E8800 end:0x001E8848
+
+Code/Engine/Containers/ReleaseBuffer_1E8F1C.cpp:
+    .text start:0x001E8F1C end:0x001E8F78
+
+Code/Engine/Containers/FindMapValue_1EA880.cpp:
+    .text start:0x001EA880 end:0x001EA8D8
+
+Code/Engine/Containers/GrowableArraySetSize_1EBCFC.cpp:
+    .text start:0x001EBCFC end:0x001EBDDC
+
+Code/Engine/Objects/DeleteInterfaceOwner_1EC050.cpp:
+    .text start:0x001EC050 end:0x001EC0C0
+
+Code/Engine/Objects/ClearCallback_1EC0C0.cpp:
+    .text start:0x001EC0C0 end:0x001EC0EC
+
+Code/Engine/Containers/InitResourceArray_1EC4C8.cpp:
+    .text start:0x001EC4C8 end:0x001EC558
+
+Code/Engine/Objects/ObjectRetainReference_1EDAB8.cpp:
+    .text start:0x001EDAB8 end:0x001EDB00
+
+Code/Engine/Objects/ObjectReleaseReference_1EDB00.cpp:
+    .text start:0x001EDB00 end:0x001EDB6C
+
+Code/Engine/ReleaseDerived_1F02F8.cpp:
+    .text start:0x001F02F8 end:0x001F0350
+
+Code/Engine/FourWordEqual_1F0368.cpp:
+    .text start:0x001F0368 end:0x001F03B8
+
+Code/Engine/Containers/DestroyList_1F0A14.cpp:
+    .text start:0x001F0A14 end:0x001F0A98
+
+Code/Engine/HashWord_1F0B08.cpp:
+    .text start:0x001F0B08 end:0x001F0C00
+
+Code/Engine/Containers/DestroyMap_1F20F8.cpp:
+    .text start:0x001F20F8 end:0x001F21D0
+
+Code/Engine/Objects/DestroyTrailingHandles_1F24BC.cpp:
+    .text start:0x001F24BC end:0x001F2530
+
+Code/Engine/Containers/DestroyDerivedMap_1F25BC.cpp:
+    .text start:0x001F25BC end:0x001F2720
+
+Code/Engine/Containers/DestroyBuffer_1F3118.cpp:
+    .text start:0x001F3118 end:0x001F319C
+
+Code/Engine/TakeRestart0C_1FAF98.cpp:
+    .text start:0x001FAF98 end:0x001FAFCC
+
+Code/Engine/Objects/DestroySingleLink_1FBDDC.cpp:
+    .text start:0x001FBDDC end:0x001FBE88
+
+Code/Engine/Objects/ConstructEmptyLink_1FBE88.cpp:
+    .text start:0x001FBE88 end:0x001FBED8
+
+Code/Engine/Containers/DestroyNameItem_1FE100.cpp:
+    .text start:0x001FE100 end:0x001FE15C
+
+Code/Engine/TakeRestart0C_1FE274.cpp:
+    .text start:0x001FE274 end:0x001FE2A8
+
+Code/Engine/Objects/DestroyCountedNested_201130.cpp:
+    .text start:0x00201130 end:0x002011BC
+
+Code/Engine/CountedObjectDestroy_2011BC.cpp:
+    .text start:0x002011BC end:0x00201244
+
+Code/Engine/SetNamedValue_201634.cpp:
+    .text start:0x00201634 end:0x00201698
+
+Code/Engine/Containers/GrowableArrayDestroy_202070.cpp:
+    .text start:0x00202070 end:0x002020F0
+
+Code/Engine/Objects/DeleteNineMembers_202D58.cpp:
+    .text start:0x00202D58 end:0x00202E1C
+
+Code/Engine/Containers/DeleteObjectReference_20314C.cpp:
+    .text start:0x0020314C end:0x002031F8
+
+Code/Engine/Containers/DeleteObjectReference_2031F8.cpp:
+    .text start:0x002031F8 end:0x002032A4
+
+Code/Engine/Objects/ReleaseElement_204060.cpp:
+    .text start:0x00204060 end:0x002040DC
+
+Code/Engine/Memory/PooledDelete_2066E8.cpp:
+    .text start:0x002066E8 end:0x00206748
+
+Code/Engine/Containers/DeleteObjectReference_20770C.cpp:
+    .text start:0x0020770C end:0x002077B8
+
+Code/Engine/Objects/DestroyTrailingHandles_209354.cpp:
+    .text start:0x00209354 end:0x002093C8
+
+Code/Engine/Objects/DestroyLayers_20A090.cpp:
+    .text start:0x0020A090 end:0x0020A0F4
+
+Code/Engine/Objects/ObjectDestroyDerived_20A14C.cpp:
+    .text start:0x0020A14C end:0x0020A1A8
+
+Code/Engine/NiSystem/DestroyEmptyLevels_20A1A8.cpp:
+    .text start:0x0020A1A8 end:0x0020A208
+
+Code/Engine/Objects/ObjectDestroyDerived_20A208.cpp:
+    .text start:0x0020A208 end:0x0020A264
+
+Code/Engine/Objects/ConstructPointer_20AE50.cpp:
+    .text start:0x0020AE50 end:0x0020AE9C
+
+Code/Engine/CreateCallback_20AE9C.cpp:
+    .text start:0x0020AE9C end:0x0020AF4C
+
+Code/Engine/Objects/ObjectDestroyDerived_20AF4C.cpp:
+    .text start:0x0020AF4C end:0x0020AFA8
+
+Code/Engine/Objects/ObjectDestroyDerived_20BC00.cpp:
+    .text start:0x0020BC00 end:0x0020BC5C
+
+Code/Engine/Containers/RetainedListRemoveNode_20BF80.cpp:
+    .text start:0x0020BF80 end:0x0020C0E4
+
+Code/Engine/Containers/RetainedListRemoveTail_20C0E4.cpp:
+    .text start:0x0020C0E4 end:0x0020C198
+
+Code/Engine/Containers/RetainedListRemoveHead_20C198.cpp:
+    .text start:0x0020C198 end:0x0020C24C
+
+Code/Engine/Objects/QueryValue_20D000.cpp:
+    .text start:0x0020D000 end:0x0020D044
+
+Code/Engine/NiSystem/ConstructFromBase_20D514.cpp:
+    .text start:0x0020D514 end:0x0020D544
+
+Code/Engine/ScriptValueOwner_20D544.cpp:
+    .text start:0x0020D544 end:0x0020D5C0
+
+Code/Engine/ScriptValueOwner_20D5C0.cpp:
+    .text start:0x0020D5C0 end:0x0020D63C
+
+Code/Engine/ScriptValueOwner_20D63C.cpp:
+    .text start:0x0020D63C end:0x0020D6B8
+
+Code/Engine/ScriptValueOwner_20D6B8.cpp:
+    .text start:0x0020D6B8 end:0x0020D734
+
+Code/Engine/ScriptValueOwner_20D734.cpp:
+    .text start:0x0020D734 end:0x0020D7B0
+
+Code/Engine/ScriptValueOwner_20D7B0.cpp:
+    .text start:0x0020D7B0 end:0x0020D82C
+
+Code/Engine/ScriptValueOwner_20D82C.cpp:
+    .text start:0x0020D82C end:0x0020D8A8
+
+Code/Engine/Containers/DestroyDerivedMap_20E008.cpp:
+    .text start:0x0020E008 end:0x0020E16C
+
+Code/Engine/Containers/DestroyMap_20E170.cpp:
+    .text start:0x0020E170 end:0x0020E248
+
+Code/Engine/Objects/AssignHandleC_2122F0.cpp:
+    .text start:0x002122F0 end:0x00212344
+
+Code/Engine/NiSystem/DestroyMemberOnly_212578.cpp:
+    .text start:0x00212578 end:0x002125D8
+
+Code/Engine/FindNamedIndex_213378.cpp:
+    .text start:0x00213378 end:0x002133E0
+
+Code/Engine/FindNamedIndex_213578.cpp:
+    .text start:0x00213578 end:0x002135E0
+
+Code/Engine/Objects/DestroyHandleTriple_215454.cpp:
+    .text start:0x00215454 end:0x002154CC
+
+Code/Engine/Containers/ShrinkToFit_2154CC.cpp:
+    .text start:0x002154CC end:0x00215560
+
+Code/Engine/Containers/DestroyElementArray60_215560.cpp:
+    .text start:0x00215560 end:0x002155C0
+
+Code/Engine/IsPresent_215D30.cpp:
+    .text start:0x00215D30 end:0x00215D5C
+
+Code/Engine/Objects/LookupByFlags_216538.cpp:
+    .text start:0x00216538 end:0x00216584
+
+Code/Engine/Objects/LookupByFlags_216584.cpp:
+    .text start:0x00216584 end:0x002165D0
+
+Code/Engine/ReadNamedValue_219460.cpp:
+    .text start:0x00219460 end:0x0021950C
+
+Code/Engine/ReadNamedValue_21950C.cpp:
+    .text start:0x0021950C end:0x002195B8
+
+Code/Engine/ReadNamedValue_2195B8.cpp:
+    .text start:0x002195B8 end:0x00219664
+
+Code/Engine/ReadNamedValue_219664.cpp:
+    .text start:0x00219664 end:0x00219710
+
+Code/Engine/ReadNamedValue_219710.cpp:
+    .text start:0x00219710 end:0x002197BC
+
+Code/Engine/Objects/ObjectDestroyDerived_21B3B8.cpp:
+    .text start:0x0021B3B8 end:0x0021B414
+
+Code/Engine/ActivateGlobal_21CBDC.cpp:
+    .text start:0x0021CBDC end:0x0021CC4C
+
+Code/Engine/Memory/SizedDelete_21E89C.cpp:
+    .text start:0x0021E89C end:0x0021E8F8
+
+Code/Engine/Containers/AssignName_21F628.cpp:
+    .text start:0x0021F628 end:0x0021F67C
+
+Code/Engine/AssignTwoNames_21F67C.cpp:
+    .text start:0x0021F67C end:0x0021F708
+
+Code/Engine/Containers/AssignNameFar_21F708.cpp:
+    .text start:0x0021F708 end:0x0021F75C
+
+Code/Engine/Containers/AssignName_2202E4.cpp:
+    .text start:0x002202E4 end:0x00220338
+
+Code/Engine/AssignTwoNames_220338.cpp:
+    .text start:0x00220338 end:0x002203C4
+
+Code/Engine/Containers/AssignNameFar_2203C4.cpp:
+    .text start:0x002203C4 end:0x00220418
+
+Code/Engine/Containers/ReleaseBuffer_226F94.cpp:
+    .text start:0x00226F94 end:0x00226FF0
+
+Code/Engine/AssignPointer_2278F4.cpp:
+    .text start:0x002278F4 end:0x0022794C
+
+Code/Engine/Objects/ObjectClearHandles_227B14.cpp:
+    .text start:0x00227B14 end:0x00227B88
+
+Code/Engine/FourWordEqual_2283F0.cpp:
+    .text start:0x002283F0 end:0x00228440
+
+Code/Engine/DiffersFourWords_2289E4.cpp:
+    .text start:0x002289E4 end:0x00228A34
+
+Code/Engine/AcceptsObject_228E8C.cpp:
+    .text start:0x00228E8C end:0x00228F18
+
+Code/Engine/Memory/PooledDelete_229040.cpp:
+    .text start:0x00229040 end:0x002290A0
+
+Code/Engine/Memory/PooledDelete_22A38C.cpp:
+    .text start:0x0022A38C end:0x0022A3EC
+
+Code/Engine/Containers/PushHeapItem_22A548.cpp:
+    .text start:0x0022A548 end:0x0022A5C4
+
+Code/Engine/Containers/GrowableArrayDestroy_22A648.cpp:
+    .text start:0x0022A648 end:0x0022A6C8
+
+Code/Engine/Containers/GrowableArraySetSize_22A794.cpp:
+    .text start:0x0022A794 end:0x0022A874
+
+Code/Engine/Containers/ReserveArray_22A880.cpp:
+    .text start:0x0022A880 end:0x0022A950
+
+Code/Engine/FourWordEqual_22A950.cpp:
+    .text start:0x0022A950 end:0x0022A9A0
+
+Code/Engine/Containers/GrowableArraySetSize_22AA80.cpp:
+    .text start:0x0022AA80 end:0x0022AB60
+
+Code/Engine/AllocateSized_22ABCC.cpp:
+    .text start:0x0022ABCC end:0x0022AC14
+
+Code/Engine/Objects/ObjectClearHandles_22B23C.cpp:
+    .text start:0x0022B23C end:0x0022B2B0
+
+Code/Engine/AssignPointer_22B2B0.cpp:
+    .text start:0x0022B2B0 end:0x0022B308
+
+Code/Engine/Containers/StringMapDestroy_22B444.cpp:
+    .text start:0x0022B444 end:0x0022B4FC
+
+Code/Engine/Containers/DestroyDerivedMap_22B4FC.cpp:
+    .text start:0x0022B4FC end:0x0022B660
+
+Code/Engine/Containers/DestroyMap_22B660.cpp:
+    .text start:0x0022B660 end:0x0022B738
+
+Code/Engine/Containers/NameTableDestroy_22B73C.cpp:
+    .text start:0x0022B73C end:0x0022B904
+
+Code/Engine/Containers/BucketMapInit_22B904.cpp:
+    .text start:0x0022B904 end:0x0022B990
+
+Code/Engine/AcceptsObject_22BA78.cpp:
+    .text start:0x0022BA78 end:0x0022BB04
+
+Code/Engine/Objects/ObjectClearHandles_22D0EC.cpp:
+    .text start:0x0022D0EC end:0x0022D160
+
+Code/Engine/Containers/DestroyDerivedArray_22DB90.cpp:
+    .text start:0x0022DB90 end:0x0022DC10
+
+Code/Engine/Containers/DestroyPointerArray_22DC10.cpp:
+    .text start:0x0022DC10 end:0x0022DC8C
+
+Code/Engine/Containers/DeleteObjectReference_22DC8C.cpp:
+    .text start:0x0022DC8C end:0x0022DD38
+
+Code/Engine/Containers/RetainedArrayInit_22DD38.cpp:
+    .text start:0x0022DD38 end:0x0022E104
+
+Code/Engine/InitNullReference_22E104.cpp:
+    .text start:0x0022E104 end:0x0022E14C
+
+Code/Engine/Containers/PooledListDestroy_22E1A4.cpp:
+    .text start:0x0022E1A4 end:0x0022E24C
+
+Code/Engine/Containers/PointerListDestroy_22E24C.cpp:
+    .text start:0x0022E24C end:0x0022E2F0
+
+Code/Engine/Containers/DestroyDerivedMap_22F72C.cpp:
+    .text start:0x0022F72C end:0x0022F890
+
+Code/Engine/Containers/DestroyMap_22F890.cpp:
+    .text start:0x0022F890 end:0x0022F968
+
+Code/Engine/Containers/DestroyDerivedMap_22F96C.cpp:
+    .text start:0x0022F96C end:0x0022FAD0
+
+Code/Engine/Containers/DestroyMap_22FAD0.cpp:
+    .text start:0x0022FAD0 end:0x0022FBA8
+
+Code/Engine/Containers/SharedLinkSetDestroy_22FBAC.cpp:
+    .text start:0x0022FBAC end:0x0022FCC4
+
+Code/Engine/Containers/InitResourceArray_22FCC4.cpp:
+    .text start:0x0022FCC4 end:0x0022FD54
+
+Code/Engine/Containers/StringMapSet_22FD54.cpp:
+    .text start:0x0022FD54 end:0x0022FF58
+
+Code/Engine/Objects/ConstructSizedRecord_22FF58.cpp:
+    .text start:0x0022FF58 end:0x0022FF88
+
+Code/Engine/Objects/DestroyArrayOwner_22FF88.cpp:
+    .text start:0x0022FF88 end:0x0022FFF8
+
+Code/Engine/Objects/DestroyBucketOwner_22FFF8.cpp:
+    .text start:0x0022FFF8 end:0x00230058
+
+Code/Engine/Containers/ConstructMap_230058.cpp:
+    .text start:0x00230058 end:0x002300D4
+
+Code/Engine/Containers/ConstructMap_2300D4.cpp:
+    .text start:0x002300D4 end:0x00230150
+
+Code/Engine/InitNullReference_230150.cpp:
+    .text start:0x00230150 end:0x00230198
+
+Code/Engine/Containers/AppendNode_230994.cpp:
+    .text start:0x00230994 end:0x002309D0
+
+Code/Engine/AssignReference_2309D0.cpp:
+    .text start:0x002309D0 end:0x00230A9C
+
+Code/Engine/Containers/RetainedAssign_230B04.cpp:
+    .text start:0x00230B04 end:0x00230BC8
+
+Code/Engine/Containers/RetainedListRemoveHead_230D0C.cpp:
+    .text start:0x00230D0C end:0x00230DC0
+
+Code/Engine/Containers/DeleteReferenceItem_230DC0.cpp:
+    .text start:0x00230DC0 end:0x00230E7C
+
+Code/Engine/Containers/DestroyReferenceItem_230E7C.cpp:
+    .text start:0x00230E7C end:0x00230F30
+
+Code/Engine/NiSystem/ConstructCounted_230F30.cpp:
+    .text start:0x00230F30 end:0x00230FA0
+
+Code/Engine/Objects/DestroyCountedNested_230FA0.cpp:
+    .text start:0x00230FA0 end:0x0023102C
+
+Code/Engine/ResetCachedName_2311CC.cpp:
+    .text start:0x002311CC end:0x00231218
+
+Code/Engine/Containers/StringMapSet_2319A8.cpp:
+    .text start:0x002319A8 end:0x00231BAC
+
+Code/Engine/Containers/InitResourceArray_231BAC.cpp:
+    .text start:0x00231BAC end:0x00231C3C
+
+Code/Engine/Containers/InitResourceArray_231C3C.cpp:
+    .text start:0x00231C3C end:0x00231CCC
+
+Code/Engine/NiSystem/IsWantedType_2323F4.cpp:
+    .text start:0x002323F4 end:0x00232488
+
+Code/Engine/ReleaseDerived_232A08.cpp:
+    .text start:0x00232A08 end:0x00232A60
+
+Code/Engine/FourWordEqual_232A78.cpp:
+    .text start:0x00232A78 end:0x00232AC8
+
+Code/Engine/Objects/ObjectClearHandles_232E44.cpp:
+    .text start:0x00232E44 end:0x00232EB8
+
+Code/Engine/Containers/ConstructWithVtable_232F38.cpp:
+    .text start:0x00232F38 end:0x00232F7C
+
+Code/Engine/Containers/ConstructWithVtable_233B48.cpp:
+    .text start:0x00233B48 end:0x00233B8C
+
+Code/Engine/Containers/DestroyBuffer_236790.cpp:
+    .text start:0x00236790 end:0x00236814
+
+Code/Engine/Objects/ResetTimer_238E40.cpp:
+    .text start:0x00238E40 end:0x00238E6C
+
+Code/Engine/SetThreadValue_23AB74.cpp:
+    .text start:0x0023AB74 end:0x0023ABA4
+
+Code/Engine/Containers/FlaggedArrayDestroy_23ABCC.cpp:
+    .text start:0x0023ABCC end:0x0023AC88
+
+Code/Engine/SetThreadValue_23AC88.cpp:
+    .text start:0x0023AC88 end:0x0023ACB8
+
+Code/Engine/Memory/PooledDelete_23ACE0.cpp:
+    .text start:0x0023ACE0 end:0x0023AD40
+
+Code/Engine/Containers/FlaggedArrayDestroy_23ADB4.cpp:
+    .text start:0x0023ADB4 end:0x0023AE70
+
+Code/Engine/SetThreadValue_23AE70.cpp:
+    .text start:0x0023AE70 end:0x0023AEA0
+
+Code/Engine/Containers/AppendBlank_23B00C.cpp:
+    .text start:0x0023B00C end:0x0023B070
+
+Code/Engine/Containers/AppendBlank_23B304.cpp:
+    .text start:0x0023B304 end:0x0023B368
+
+Code/Engine/Memory/SizedDelete_23BCF4.cpp:
+    .text start:0x0023BCF4 end:0x0023BD50
+
+Code/Engine/Containers/ForwardValue_23C1C4.cpp:
+    .text start:0x0023C1C4 end:0x0023C220
+
+Code/Engine/Objects/ResetTimer_23C80C.cpp:
+    .text start:0x0023C80C end:0x0023C838
+
+Code/Engine/Memory/PooledDelete_23CB24.cpp:
+    .text start:0x0023CB24 end:0x0023CB84
+
+Code/Engine/Objects/DestroyMemberAndBase_23CB84.cpp:
+    .text start:0x0023CB84 end:0x0023CBF0
+
+Code/Engine/Memory/PooledDelete_23CD30.cpp:
+    .text start:0x0023CD30 end:0x0023CD90
+
+Code/Engine/Memory/SizedDelete_23D628.cpp:
+    .text start:0x0023D628 end:0x0023D684
+
+Code/Engine/Memory/PooledDelete_23DD7C.cpp:
+    .text start:0x0023DD7C end:0x0023DDDC
+
+Code/Engine/Containers/FlaggedArrayDestroy_23DE50.cpp:
+    .text start:0x0023DE50 end:0x0023DF0C
+
+Code/Engine/Memory/PooledDelete_23EE8C.cpp:
+    .text start:0x0023EE8C end:0x0023EEEC
+
+Code/Engine/Memory/SizedDelete_23FE88.cpp:
+    .text start:0x0023FE88 end:0x0023FEE4
+
+Code/Engine/Objects/DestroyPooledString_23FEE4.cpp:
+    .text start:0x0023FEE4 end:0x0023FF78
+
+Code/Engine/Memory/PooledDelete_2413A4.cpp:
+    .text start:0x002413A4 end:0x00241404
+
+Code/Engine/Objects/DestroyInPlace_241404.cpp:
+    .text start:0x00241404 end:0x00241440
+
+Code/Engine/Memory/HeapArrayClear_241570.cpp:
+    .text start:0x00241570 end:0x002415E4
+
+Code/Engine/Memory/PooledDelete_241894.cpp:
+    .text start:0x00241894 end:0x002418F4
+
+Code/Engine/Containers/DeleteVector_2444C8.cpp:
+    .text start:0x002444C8 end:0x00244550
+
+Code/Engine/Containers/DeleteVector_244618.cpp:
+    .text start:0x00244618 end:0x002446A0
+
+Code/Engine/Objects/DestroyTripleInPlace_244708.cpp:
+    .text start:0x00244708 end:0x0024475C
+
+Code/Engine/Containers/DestroyElements_2447B4.cpp:
+    .text start:0x002447B4 end:0x00244814
+
+Code/Engine/Containers/ArrayReset_244894.cpp:
+    .text start:0x00244894 end:0x00244904
+
+Code/Engine/Containers/DestroyElements_244904.cpp:
+    .text start:0x00244904 end:0x00244964
+
+Code/Engine/Containers/ArrayReset_2449E4.cpp:
+    .text start:0x002449E4 end:0x00244A54
+
+Code/Engine/Containers/DestroyElementRange_244A54.cpp:
+    .text start:0x00244A54 end:0x00244AB4
+
+Code/Engine/Objects/DestroyHandleTriple_244AB4.cpp:
+    .text start:0x00244AB4 end:0x00244B2C
+
+Code/Engine/Containers/ShrinkToFit_245660.cpp:
+    .text start:0x00245660 end:0x002456F4
+
+Code/Engine/Containers/GrowLargeArray_245788.cpp:
+    .text start:0x00245788 end:0x0024582C
+
+Code/Engine/Containers/ShrinkToFit_24582C.cpp:
+    .text start:0x0024582C end:0x002458C0
+
+Code/Engine/Containers/ShrinkToFit_245998.cpp:
+    .text start:0x00245998 end:0x00245A2C
+
+Code/Engine/Containers/GrowLargeArray_245A8C.cpp:
+    .text start:0x00245A8C end:0x00245B30
+
+Code/Engine/Objects/GetManagerThenSet_247CB4.cpp:
+    .text start:0x00247CB4 end:0x00247CE8
+
+Code/Engine/LoadFromProvider_248F6C.cpp:
+    .text start:0x00248F6C end:0x00248FDC
+
+Code/Engine/LoadFromProvider_248FDC.cpp:
+    .text start:0x00248FDC end:0x0024904C
+
+Code/ThirdParty/Gamebryo/ReadElements_249054.cpp:
+    .text start:0x00249054 end:0x002490A4
+
+Code/Engine/LoadFromProvider_2490A4.cpp:
+    .text start:0x002490A4 end:0x00249114
+
+Code/Engine/Containers/GrowableArraySetSize_2491E4.cpp:
+    .text start:0x002491E4 end:0x002492C4
+
+Code/Engine/Objects/StreamWriteWords_2496F0.cpp:
+    .text start:0x002496F0 end:0x00249740
+
+Code/Engine/ThreeCallsOnSelf_249820.cpp:
+    .text start:0x00249820 end:0x0024985C
+
+Code/Engine/Containers/UpdateParts_24B074.cpp:
+    .text start:0x0024B074 end:0x0024B0D8
+
+Code/Engine/Containers/UpdateParts_24B0D8.cpp:
+    .text start:0x0024B0D8 end:0x0024B13C
+
+Code/Engine/Containers/RemoveOrderedInPlace_24EDAC.cpp:
+    .text start:0x0024EDAC end:0x0024EDE4
+
+Code/Engine/Objects/DestroyArrayOwner_24EDE4.cpp:
+    .text start:0x0024EDE4 end:0x0024EEBC
+
+Code/Engine/Objects/DestroyReleasedBase_24EEBC.cpp:
+    .text start:0x0024EEBC end:0x0024EF18
+
+Code/Engine/Containers/PairSetAdd_24EF28.cpp:
+    .text start:0x0024EF28 end:0x0024F070
+
+Code/Engine/Containers/PairSetAdd_24F080.cpp:
+    .text start:0x0024F080 end:0x0024F1C8
+
+Code/Engine/Containers/ConstructElementArray_24F1D8.cpp:
+    .text start:0x0024F1D8 end:0x0024F264
+
+Code/Engine/Containers/PointerListDestroy_24FA30.cpp:
+    .text start:0x0024FA30 end:0x0024FAD4
+
+Code/Engine/Containers/PointerListDestroy_24FB18.cpp:
+    .text start:0x0024FB18 end:0x0024FBBC
+
+Code/Engine/Containers/PooledListDestroy_24FBBC.cpp:
+    .text start:0x0024FBBC end:0x0024FC64
+
+Code/Engine/Containers/PooledListDestroy_24FC64.cpp:
+    .text start:0x0024FC64 end:0x0024FD0C
+
+Code/Engine/Objects/ObjectCreateEmptyList_24FDB0.cpp:
+    .text start:0x0024FDB0 end:0x0024FDF4
+
+Code/Engine/Objects/ObjectCreateFrom_250D34.cpp:
+    .text start:0x00250D34 end:0x00250DAC
+
+Code/Engine/Containers/DeleteDerivedObjectArray_2512DC.cpp:
+    .text start:0x002512DC end:0x00251348
+
+Code/Engine/Containers/DeleteObjectArray_251348.cpp:
+    .text start:0x00251348 end:0x002513B0
+
+Code/Engine/Containers/ConstructPointerArray_2515EC.cpp:
+    .text start:0x002515EC end:0x00251734
+
+Code/Engine/Objects/DestroyActiveRequest_252A54.cpp:
+    .text start:0x00252A54 end:0x00252B08
+
+Code/Engine/Containers/DestroyPointerArray_253B54.cpp:
+    .text start:0x00253B54 end:0x00253BD0
+
+Code/Engine/Containers/DestroyDerivedArray_253BD0.cpp:
+    .text start:0x00253BD0 end:0x00253C50
+
+Code/Engine/Containers/DeleteObjectReference_253C50.cpp:
+    .text start:0x00253C50 end:0x00253CFC
+
+Code/Engine/Containers/RetainedArrayInit_254138.cpp:
+    .text start:0x00254138 end:0x00254504
+
+Code/Engine/InitNullReference_254520.cpp:
+    .text start:0x00254520 end:0x00254568
+
+Code/Engine/Containers/AddGrowing_2549B8.cpp:
+    .text start:0x002549B8 end:0x00254A24
+
+Code/Engine/Containers/SharedLinkSetAt_254A24.cpp:
+    .text start:0x00254A24 end:0x00254B7C
+
+Code/Engine/Containers/SharedLinkArrayResize_254B7C.cpp:
+    .text start:0x00254B7C end:0x00254F28
+
+Code/Engine/Containers/AddGrowing_254FE8.cpp:
+    .text start:0x00254FE8 end:0x00255054
+
+Code/Engine/Containers/SharedLinkSetAt_255054.cpp:
+    .text start:0x00255054 end:0x002551AC
+
+Code/Engine/Containers/SharedLinkArrayResize_2551AC.cpp:
+    .text start:0x002551AC end:0x00255558
+
+Code/Engine/InitNullReference_255558.cpp:
+    .text start:0x00255558 end:0x002555A0
+
+Code/Engine/Scene/SceneVisitObjects_255DC0.cpp:
+    .text start:0x00255DC0 end:0x00255F68
+
+Code/Engine/Containers/DeleteDerivedObjectArray_255F68.cpp:
+    .text start:0x00255F68 end:0x00255FD4
+
+Code/Engine/Containers/DeleteObjectArray_255FD4.cpp:
+    .text start:0x00255FD4 end:0x0025603C
+
+Code/Engine/Memory/PooledDelete_25603C.cpp:
+    .text start:0x0025603C end:0x0025609C
+
+Code/Engine/Memory/HeapArrayClear_25609C.cpp:
+    .text start:0x0025609C end:0x00256110
+
+Code/Engine/Containers/ConstructObjectArray_25648C.cpp:
+    .text start:0x0025648C end:0x002565C8
+
+Code/Engine/Containers/ShrinkToFit_258160.cpp:
+    .text start:0x00258160 end:0x002581F4
+
+Code/Engine/Containers/DestroyElementArray60_2581F4.cpp:
+    .text start:0x002581F4 end:0x00258254
+
+Code/Engine/Objects/CollectObjects_25B5B4.cpp:
+    .text start:0x0025B5B4 end:0x0025B79C
+
+Code/Engine/Containers/DestroyDerivedArray_25C860.cpp:
+    .text start:0x0025C860 end:0x0025C8E0
+
+Code/Engine/Containers/DestroyPointerArray_25C8E0.cpp:
+    .text start:0x0025C8E0 end:0x0025C95C
+
+Code/Engine/Containers/RetainedArrayInit_25C95C.cpp:
+    .text start:0x0025C95C end:0x0025CD28
+
+Code/Engine/Objects/DestroyMemberAndBase_25F474.cpp:
+    .text start:0x0025F474 end:0x0025F4E0
+
+Code/Engine/Objects/DestroyMemberAndBase_261764.cpp:
+    .text start:0x00261764 end:0x002617D0
+
+Code/Engine/Containers/ArrayReset_26EB3C.cpp:
+    .text start:0x0026EB3C end:0x0026EBAC
+
+Code/Engine/Objects/DestroyKeyedHandle_27A144.cpp:
+    .text start:0x0027A144 end:0x0027A1A0
+
+Code/Engine/Objects/DestroyKeyedHandle_280164.cpp:
+    .text start:0x00280164 end:0x002801C0
+
+Code/Engine/Objects/DestroyKeyedHandle_2806D4.cpp:
+    .text start:0x002806D4 end:0x00280730
+
+Code/Engine/Containers/ArrayReset_280AFC.cpp:
+    .text start:0x00280AFC end:0x00280B6C
+
+Code/Engine/Containers/DestroyElementArray8_280B6C.cpp:
+    .text start:0x00280B6C end:0x00280BCC
+
+Code/Engine/Objects/DestroyKeyedHandle_280BCC.cpp:
+    .text start:0x00280BCC end:0x00280C28
+
+Code/Engine/Containers/DestroyBuffer_280F24.cpp:
+    .text start:0x00280F24 end:0x00280FA8
+
+Code/Engine/Containers/GrowableArrayDestroy_284D0C.cpp:
+    .text start:0x00284D0C end:0x00284D8C
+
+Code/Engine/ReleaseOwner_28B34C.cpp:
+    .text start:0x0028B34C end:0x0028B3A8
+
+Code/Engine/ReleaseDerived_28B3A8.cpp:
+    .text start:0x0028B3A8 end:0x0028B400
+
+Code/Engine/ReleaseDerived_28B86C.cpp:
+    .text start:0x0028B86C end:0x0028B8C4
+
+Code/Engine/Containers/ReleaseBuffer_28B9E0.cpp:
+    .text start:0x0028B9E0 end:0x0028BA3C
+
+Code/Engine/AssignNamedPair_28C06C.cpp:
+    .text start:0x0028C06C end:0x0028C0E0
+
+Code/Engine/IsPresent_28E59C.cpp:
+    .text start:0x0028E59C end:0x0028E5C8
+
+Code/Engine/Containers/GrowableArrayDestroy_291C60.cpp:
+    .text start:0x00291C60 end:0x00291CE0
+
+Code/Engine/ReleaseOwner_2942D8.cpp:
+    .text start:0x002942D8 end:0x00294334
+
+Code/Engine/Containers/DestroyElementRange_294334.cpp:
+    .text start:0x00294334 end:0x00294394
+
+Code/Engine/Containers/DeleteVector_294394.cpp:
+    .text start:0x00294394 end:0x0029441C
+
+Code/Engine/ReleaseOwner_29449C.cpp:
+    .text start:0x0029449C end:0x002944F8
+
+Code/Engine/Containers/ArrayReserve12_294998.cpp:
+    .text start:0x00294998 end:0x00294A70
+
+Code/Engine/MatchesEitherOwner_2988EC.cpp:
+    .text start:0x002988EC end:0x002989B4
+
+Code/Engine/MatchesEitherOwner_2989B8.cpp:
+    .text start:0x002989B8 end:0x00298A80
+
+Code/Engine/Objects/GetRetainedMember_29A8E4.cpp:
+    .text start:0x0029A8E4 end:0x0029A938
+
+Code/Engine/FourWordEqual_29AED0.cpp:
+    .text start:0x0029AED0 end:0x0029AF20
+
+Code/Engine/Objects/DestroyMemberAndBase_29B5B8.cpp:
+    .text start:0x0029B5B8 end:0x0029B624
+
+Code/Engine/Objects/DeleteMemberAt04_29B624.cpp:
+    .text start:0x0029B624 end:0x0029B680
+
+Code/Engine/Memory/SizedDelete_29B7C8.cpp:
+    .text start:0x0029B7C8 end:0x0029B824
+
+Code/Engine/Containers/NameTableDestroy_29B894.cpp:
+    .text start:0x0029B894 end:0x0029BA5C
+
+Code/Engine/Containers/DestroyMap_29BA5C.cpp:
+    .text start:0x0029BA5C end:0x0029BB34
+
+Code/Engine/Containers/DestroyDerivedMap_29BB34.cpp:
+    .text start:0x0029BB34 end:0x0029BC98
+
+Code/Engine/CountedObjectDestroy_29BC98.cpp:
+    .text start:0x0029BC98 end:0x0029BD20
+
+Code/Engine/Containers/StringMapDestroy_29BD20.cpp:
+    .text start:0x0029BD20 end:0x0029BDD8
+
+Code/Engine/DeletePooled_29BED8.cpp:
+    .text start:0x0029BED8 end:0x0029BF48
+
+Code/Engine/Memory/SizedDelete_29BF48.cpp:
+    .text start:0x0029BF48 end:0x0029BFA4
+
+Code/Engine/LinkedPairDestroy_29C058.cpp:
+    .text start:0x0029C058 end:0x0029C184
+
+Code/Engine/Memory/SizedDelete_29C184.cpp:
+    .text start:0x0029C184 end:0x0029C1E0
+
+Code/Engine/LinkedPairDestroy_29C1E0.cpp:
+    .text start:0x0029C1E0 end:0x0029C30C
+
+Code/Engine/Memory/SizedDelete_29C380.cpp:
+    .text start:0x0029C380 end:0x0029C3DC
+
+Code/Engine/Memory/SizedDelete_29C3DC.cpp:
+    .text start:0x0029C3DC end:0x0029C438
+
+Code/Engine/Objects/ObjectDestroyDerived_29C564.cpp:
+    .text start:0x0029C564 end:0x0029C5C0
+
+Code/Engine/Objects/DestroyLinkOwner_29CB84.cpp:
+    .text start:0x0029CB84 end:0x0029CC44
+
+Code/Engine/Objects/DestroyLinkOwner_29D4B4.cpp:
+    .text start:0x0029D4B4 end:0x0029D574
+
+Code/Engine/Objects/ObjectCreateEmptyList_29EF18.cpp:
+    .text start:0x0029EF18 end:0x0029EF5C
+
+Code/Engine/Containers/FreeRetainedNode_29EF5C.cpp:
+    .text start:0x0029EF5C end:0x0029F020
+
+Code/Engine/Objects/ObjectCreateEmptyList_29F020.cpp:
+    .text start:0x0029F020 end:0x0029F064
+
+Code/Engine/Objects/ObjectCreateEmptyList_29F07C.cpp:
+    .text start:0x0029F07C end:0x0029F0C0
+
+Code/Engine/Objects/ObjectCreateEmptyList_29F0D8.cpp:
+    .text start:0x0029F0D8 end:0x0029F11C
+
+Code/Engine/Objects/ObjectCreateEmptyList_29F134.cpp:
+    .text start:0x0029F134 end:0x0029F178
+
+Code/Engine/Containers/NewReferenceItem_29F1A4.cpp:
+    .text start:0x0029F1A4 end:0x0029F1E0
+
+Code/Engine/Containers/NewReferenceItem_29F1F4.cpp:
+    .text start:0x0029F1F4 end:0x0029F230
+
+Code/Engine/Containers/StringMapSetEntry_29F404.cpp:
+    .text start:0x0029F404 end:0x0029F528
+
+Code/Engine/Containers/WordArrayGrow_29F8F0.cpp:
+    .text start:0x0029F8F0 end:0x0029F984
+
+Code/Engine/Containers/PairArrayGrow_29FBA8.cpp:
+    .text start:0x0029FBA8 end:0x0029FC48
+
+Code/Engine/Containers/WordArrayGrow_2A0564.cpp:
+    .text start:0x002A0564 end:0x002A05F8
+
+Code/Engine/Containers/ReallocateElements_2A0630.cpp:
+    .text start:0x002A0630 end:0x002A06FC
+
+Code/Engine/Objects/CopyThreeHandles_2A0898.cpp:
+    .text start:0x002A0898 end:0x002A0900
+
+Code/Engine/Containers/ReallocateElements_2A0938.cpp:
+    .text start:0x002A0938 end:0x002A0A04
+
+Code/Engine/AssignThreeNames_2A0BA4.cpp:
+    .text start:0x002A0BA4 end:0x002A0C60
+
+Code/Engine/Containers/ReallocateElements_2A12F0.cpp:
+    .text start:0x002A12F0 end:0x002A1324
+
+Code/Engine/Containers/ReallocateElements_2A135C.cpp:
+    .text start:0x002A135C end:0x002A1390
+
+Code/Engine/Containers/ReallocateElements_2A13C8.cpp:
+    .text start:0x002A13C8 end:0x002A13FC
+
+Code/Engine/Containers/ReallocateItems12_2A150C.cpp:
+    .text start:0x002A150C end:0x002A1540
+
+Code/Engine/Containers/ReallocateItems12_2A1D9C.cpp:
+    .text start:0x002A1D9C end:0x002A1DD0
+
+Code/Engine/Containers/ReallocateElements_2A2678.cpp:
+    .text start:0x002A2678 end:0x002A26AC
+
+Code/Engine/Containers/IteratorBegin_2A2760.cpp:
+    .text start:0x002A2760 end:0x002A2798
+
+Code/Engine/Containers/IteratorEnd_2A2798.cpp:
+    .text start:0x002A2798 end:0x002A27DC
+
+Code/Engine/Containers/IteratorBegin_2A27DC.cpp:
+    .text start:0x002A27DC end:0x002A2814
+
+Code/Engine/AssignNamedPair_2A2B50.cpp:
+    .text start:0x002A2B50 end:0x002A2BC4
+
+Code/Engine/Containers/NodePoolGrow_2A30E8.cpp:
+    .text start:0x002A30E8 end:0x002A32DC
+
+Code/Engine/Containers/NodePoolGrow_2A3374.cpp:
+    .text start:0x002A3374 end:0x002A3568
+
+Code/Engine/Containers/RemoveKey_2A36C4.cpp:
+    .text start:0x002A36C4 end:0x002A37A8
+
+Code/Engine/Containers/NodePoolGrow_2A3A2C.cpp:
+    .text start:0x002A3A2C end:0x002A3C20
+
+Code/Engine/Containers/RemoveKey_2A402C.cpp:
+    .text start:0x002A402C end:0x002A4124
+
+Code/Engine/Containers/NamedTableInsert_2A42B4.cpp:
+    .text start:0x002A42B4 end:0x002A43CC
+
+Code/Engine/Containers/NodePoolGrow_2A43CC.cpp:
+    .text start:0x002A43CC end:0x002A45C0
+
+Code/Engine/Containers/HashTableSubscript_2A48F0.cpp:
+    .text start:0x002A48F0 end:0x002A49E4
+
+Code/Engine/Containers/ChainedMapRemove_2A4ACC.cpp:
+    .text start:0x002A4ACC end:0x002A4BD0
+
+Code/Engine/Containers/ChainedMapAllocate_2A4BD0.cpp:
+    .text start:0x002A4BD0 end:0x002A4DC4
+
+Code/Engine/Containers/AccessValue_2A5074.cpp:
+    .text start:0x002A5074 end:0x002A5154
+
+Code/Engine/Containers/LocatedMapAccess_2A539C.cpp:
+    .text start:0x002A539C end:0x002A5480
+
+Code/Engine/Containers/WordTableInsert_2A6020.cpp:
+    .text start:0x002A6020 end:0x002A60FC
+
+Code/Engine/Containers/LocatedMapAccess_2A63D4.cpp:
+    .text start:0x002A63D4 end:0x002A64B8
+
+Code/Engine/Containers/EraseAt_2A64B8.cpp:
+    .text start:0x002A64B8 end:0x002A65EC
+
+Code/Engine/Containers/ContainsKey_2A66B0.cpp:
+    .text start:0x002A66B0 end:0x002A6764
+
+Code/Engine/Containers/LocatedMapAccess_2A7AE4.cpp:
+    .text start:0x002A7AE4 end:0x002A7BC8
+
+Code/Engine/Containers/ContainsKey_2A7BC8.cpp:
+    .text start:0x002A7BC8 end:0x002A7C7C
+
+Code/Engine/Containers/LocatedMapAccess_2A7F2C.cpp:
+    .text start:0x002A7F2C end:0x002A8010
+
+Code/Engine/Containers/ContainsKey_2A8D90.cpp:
+    .text start:0x002A8D90 end:0x002A8E44
+
+Code/Engine/Containers/LocatedMapAccess_2A920C.cpp:
+    .text start:0x002A920C end:0x002A92F0
+
+Code/Engine/Containers/RemoveKey_2A92F0.cpp:
+    .text start:0x002A92F0 end:0x002A93E8
+
+Code/Engine/Containers/ContainsKey_2A93E8.cpp:
+    .text start:0x002A93E8 end:0x002A949C
+
+Code/Engine/Containers/NamedTableInsert_2A949C.cpp:
+    .text start:0x002A949C end:0x002A95B4
+
+Code/Engine/Containers/NodePoolGrow_2A9928.cpp:
+    .text start:0x002A9928 end:0x002A9B1C
+
+Code/Engine/Containers/RemoveKey_2A9CF8.cpp:
+    .text start:0x002A9CF8 end:0x002A9DDC
+
+Code/Engine/Containers/NodePoolGrow_2A9DDC.cpp:
+    .text start:0x002A9DDC end:0x002A9FD0
+
+Code/Engine/Containers/LocatedMapAccess_2AA068.cpp:
+    .text start:0x002AA068 end:0x002AA14C
+
+Code/Engine/Containers/ContainsKey_2AA2EC.cpp:
+    .text start:0x002AA2EC end:0x002AA3A0
+
+Code/Engine/Containers/NodePoolGrow_2AA3A0.cpp:
+    .text start:0x002AA3A0 end:0x002AA594
+
+Code/Engine/Containers/LocatedMapAccess_2AAC8C.cpp:
+    .text start:0x002AAC8C end:0x002AAD70
+
+Code/Engine/Containers/RemoveKey_2AAE4C.cpp:
+    .text start:0x002AAE4C end:0x002AAF44
+
+Code/Engine/Containers/ContainsKey_2AAF44.cpp:
+    .text start:0x002AAF44 end:0x002AAFF8
+
+Code/Engine/Containers/NamedTableInsert_2AAFF8.cpp:
+    .text start:0x002AAFF8 end:0x002AB110
+
+Code/Engine/Containers/NodePoolGrow_2AB110.cpp:
+    .text start:0x002AB110 end:0x002AB304
+
+Code/Engine/Containers/HashTableSubscript_2AB634.cpp:
+    .text start:0x002AB634 end:0x002AB728
+
+Code/Engine/Containers/RemoveKey_2AB728.cpp:
+    .text start:0x002AB728 end:0x002AB820
+
+Code/Engine/Containers/ContainsKey_2AB820.cpp:
+    .text start:0x002AB820 end:0x002AB8D4
+
+Code/Engine/Containers/ChainedMapAllocate_2AB8D4.cpp:
+    .text start:0x002AB8D4 end:0x002ABAC8
+
+Code/Engine/Containers/HashTableSubscript_2ABDF8.cpp:
+    .text start:0x002ABDF8 end:0x002ABEEC
+
+Code/Engine/Containers/ChainedMapRemove_2ABEEC.cpp:
+    .text start:0x002ABEEC end:0x002ABFF0
+
+Code/Engine/Containers/ContainsKey_2ABFF0.cpp:
+    .text start:0x002ABFF0 end:0x002AC0A4
+
+Code/Engine/Containers/ChainedMapAllocate_2AC0A4.cpp:
+    .text start:0x002AC0A4 end:0x002AC298
+
+Code/Engine/Containers/ContainsKey_2AC7A4.cpp:
+    .text start:0x002AC7A4 end:0x002AC858
+
+Code/Engine/Containers/NamedLinkMapInsert_2AC858.cpp:
+    .text start:0x002AC858 end:0x002ACA18
+
+Code/Engine/Containers/LocatedMapAccess_2ACFD4.cpp:
+    .text start:0x002ACFD4 end:0x002AD0B8
+
+Code/Engine/Containers/RemoveKey_2AD194.cpp:
+    .text start:0x002AD194 end:0x002AD28C
+
+Code/Engine/Containers/EraseAt_2AD688.cpp:
+    .text start:0x002AD688 end:0x002AD7BC
+
+Code/Engine/Containers/NodePoolGrow_2AD9B4.cpp:
+    .text start:0x002AD9B4 end:0x002ADBA8
+
+Code/Engine/Containers/LocatedMapAccess_2ADED8.cpp:
+    .text start:0x002ADED8 end:0x002ADFBC
+
+Code/Engine/Containers/EraseAt_2AE098.cpp:
+    .text start:0x002AE098 end:0x002AE1CC
+
+Code/Engine/Containers/NamedTableInsert_2AE290.cpp:
+    .text start:0x002AE290 end:0x002AE3A8
+
+Code/Engine/Containers/AccessValue_2AE6E0.cpp:
+    .text start:0x002AE6E0 end:0x002AE7C0
+
+Code/Engine/Containers/ContainsKey_2AECD0.cpp:
+    .text start:0x002AECD0 end:0x002AED84
+
+Code/Engine/Containers/ContainsKey_2B06A8.cpp:
+    .text start:0x002B06A8 end:0x002B075C
+
+Code/Engine/Containers/NamedTableInsert_2B075C.cpp:
+    .text start:0x002B075C end:0x002B0874
+
+Code/Engine/Containers/NamedTableInsert_2B0C3C.cpp:
+    .text start:0x002B0C3C end:0x002B0D54
+
+Code/Engine/Containers/LocatedMapFindString_2B1B28.cpp:
+    .text start:0x002B1B28 end:0x002B1C60
+
+Code/Engine/Containers/LocatedMapFindString_2B1C60.cpp:
+    .text start:0x002B1C60 end:0x002B1D98
+
+Code/Engine/Containers/EraseKey_2B1E30.cpp:
+    .text start:0x002B1E30 end:0x002B1FFC
+
+Code/Engine/Containers/PoolAdvance_2B1FFC.cpp:
+    .text start:0x002B1FFC end:0x002B2068
+
+Code/Engine/Containers/EraseKey_2B20F0.cpp:
+    .text start:0x002B20F0 end:0x002B22BC
+
+Code/Engine/Containers/PoolAdvance_2B22BC.cpp:
+    .text start:0x002B22BC end:0x002B2328
+
+Code/Engine/Containers/ConstructList_2B24F4.cpp:
+    .text start:0x002B24F4 end:0x002B2568
+
+Code/Engine/Containers/ConstructList_2B25E0.cpp:
+    .text start:0x002B25E0 end:0x002B2654
+
+Code/Engine/Containers/ConstructList_2B2654.cpp:
+    .text start:0x002B2654 end:0x002B26C8
+
+Code/Engine/Objects/ObjectResetBuffer_2B2A50.cpp:
+    .text start:0x002B2A50 end:0x002B2AA0
+
+Code/Engine/Objects/ObjectResetBuffer_2B2C54.cpp:
+    .text start:0x002B2C54 end:0x002B2CA4
+
+Code/Engine/Containers/PoolReleaseNode_2B2CA4.cpp:
+    .text start:0x002B2CA4 end:0x002B2D58
+
+Code/Engine/Containers/PoolAcquireNode_2B2D58.cpp:
+    .text start:0x002B2D58 end:0x002B2DE4
+
+Code/Engine/Containers/PoolAllocate_2B2DE4.cpp:
+    .text start:0x002B2DE4 end:0x002B2E58
+
+Code/Engine/Objects/ObjectResetBuffer_2B2E58.cpp:
+    .text start:0x002B2E58 end:0x002B2EA8
+
+Code/Engine/Objects/ObjectResetBuffer_2B305C.cpp:
+    .text start:0x002B305C end:0x002B30AC
+
+Code/Engine/Objects/ObjectResetBuffer_2B328C.cpp:
+    .text start:0x002B328C end:0x002B32DC
+
+Code/Engine/Containers/PoolAcquireNode_2B33E0.cpp:
+    .text start:0x002B33E0 end:0x002B346C
+
+Code/Engine/Containers/PoolAllocate_2B346C.cpp:
+    .text start:0x002B346C end:0x002B34E0
+
+Code/Engine/Containers/RegisteredObjectInit_2B40D4.cpp:
+    .text start:0x002B40D4 end:0x002B4114
+
+Code/Engine/Containers/RegisteredObjectDestroy_2B4114.cpp:
+    .text start:0x002B4114 end:0x002B4174
+
+Code/Engine/Containers/RegisteredObjectInit_2B4174.cpp:
+    .text start:0x002B4174 end:0x002B41B4
+
+Code/Engine/Containers/RegisteredObjectDestroy_2B41CC.cpp:
+    .text start:0x002B41CC end:0x002B422C
+
+Code/Engine/Containers/RegisteredObjectInit_2B422C.cpp:
+    .text start:0x002B422C end:0x002B426C
+
+Code/Engine/Containers/RegisteredObjectDestroy_2B426C.cpp:
+    .text start:0x002B426C end:0x002B42CC
+
+Code/Engine/Containers/RegisteredObjectInit_2B42CC.cpp:
+    .text start:0x002B42CC end:0x002B430C
+
+Code/Engine/Containers/RegisteredObjectDestroy_2B430C.cpp:
+    .text start:0x002B430C end:0x002B436C
+
+Code/Engine/Containers/RegisteredObjectInit_2B436C.cpp:
+    .text start:0x002B436C end:0x002B43AC
+
+Code/Engine/Containers/RegisteredObjectDestroy_2B43C4.cpp:
+    .text start:0x002B43C4 end:0x002B4424
+
+Code/Engine/Containers/RegisteredObjectInit_2B4424.cpp:
+    .text start:0x002B4424 end:0x002B4464
+
+Code/Engine/Containers/RegisteredObjectDestroy_2B4464.cpp:
+    .text start:0x002B4464 end:0x002B44C4
+
+Code/Engine/Containers/RegisteredObjectInit_2B44C4.cpp:
+    .text start:0x002B44C4 end:0x002B4504
+
+Code/Engine/Containers/RegisteredObjectDestroy_2B4504.cpp:
+    .text start:0x002B4504 end:0x002B4564
+
+Code/Engine/Containers/TakeNextInRange_2B4564.cpp:
+    .text start:0x002B4564 end:0x002B458C
+
+Code/Engine/DestroyWordArray_2B65A0.cpp:
+    .text start:0x002B65A0 end:0x002B6684
+
+Code/Engine/ConstructTable_2B6684.cpp:
+    .text start:0x002B6684 end:0x002B66E4
+
+Code/Engine/InvokeMember_2B6704.cpp:
+    .text start:0x002B6704 end:0x002B674C
+
+Code/Engine/InvokeMember_2B67E0.cpp:
+    .text start:0x002B67E0 end:0x002B6828
+
+Code/Engine/InvokeMember_2B6894.cpp:
+    .text start:0x002B6894 end:0x002B68DC
+
+Code/Engine/Containers/DeleteNamePairs_2B6EF0.cpp:
+    .text start:0x002B6EF0 end:0x002B6F8C
+
+Code/Engine/Objects/DestroyArrayOwner_2B6F8C.cpp:
+    .text start:0x002B6F8C end:0x002B6FFC
+
+Code/Engine/Containers/DestroyDerivedMap_2B6FFC.cpp:
+    .text start:0x002B6FFC end:0x002B7160
+
+Code/Engine/Containers/DestroyMap_2B7160.cpp:
+    .text start:0x002B7160 end:0x002B7238
+
+Code/Engine/NiSystem/DestroyTwoMembers_2B7320.cpp:
+    .text start:0x002B7320 end:0x002B7390
+
+Code/Engine/Containers/NextInMap_2B73BC.cpp:
+    .text start:0x002B73BC end:0x002B743C
+
+Code/Engine/FirstPresent_2B743C.cpp:
+    .text start:0x002B743C end:0x002B7484
+
+Code/Engine/HasReservedPrefix_2B764C.cpp:
+    .text start:0x002B764C end:0x002B76AC
+
+Code/Engine/HasReservedPrefix_2B7B64.cpp:
+    .text start:0x002B7B64 end:0x002B7BC4
+
+Code/Engine/StoreLookup_2B7DE4.cpp:
+    .text start:0x002B7DE4 end:0x002B7E1C
+
+Code/Engine/StoreLookup_2B7E1C.cpp:
+    .text start:0x002B7E1C end:0x002B7E54
+
+Code/Engine/StoreLookup_2B7E54.cpp:
+    .text start:0x002B7E54 end:0x002B7E8C
+
+Code/Engine/StoreLookup_2B7E8C.cpp:
+    .text start:0x002B7E8C end:0x002B7EC4
+
+Code/Engine/StoreLookup_2B7EC4.cpp:
+    .text start:0x002B7EC4 end:0x002B7EFC
+
+Code/Engine/Memory/SizedDelete_2B8410.cpp:
+    .text start:0x002B8410 end:0x002B846C
+
+Code/Engine/NiSystem/IsWantedType_2B8880.cpp:
+    .text start:0x002B8880 end:0x002B8914
+
+Code/Engine/Containers/StringMapSet_2B9008.cpp:
+    .text start:0x002B9008 end:0x002B920C
+
+Code/Engine/Containers/RetainedMapSetEntry_2B920C.cpp:
+    .text start:0x002B920C end:0x002B92D8
+
+Code/Engine/DetachFromWorld_2B94E0.cpp:
+    .text start:0x002B94E0 end:0x002B9574
+
+Code/Engine/DetachFromWorld_2B97B8.cpp:
+    .text start:0x002B97B8 end:0x002B984C
+
+Code/Engine/Memory/SizedDelete_2B984C.cpp:
+    .text start:0x002B984C end:0x002B98A8
+
+Code/Engine/DiffersFourWords_2BA2D8.cpp:
+    .text start:0x002BA2D8 end:0x002BA328
+
+Code/Engine/Containers/FreeRetainedNode_2BADD8.cpp:
+    .text start:0x002BADD8 end:0x002BAE9C
+
+Code/Engine/Objects/ObjectCreateEmptyList_2BAE9C.cpp:
+    .text start:0x002BAE9C end:0x002BAEE0
+
+Code/Engine/Objects/ObjectCreateEmptyList_2BAEF8.cpp:
+    .text start:0x002BAEF8 end:0x002BAF3C
+
+Code/Engine/Containers/StringMapSetEntry_2BAF60.cpp:
+    .text start:0x002BAF60 end:0x002BB084
+
+Code/Engine/Containers/RemoveKey_2BC8B0.cpp:
+    .text start:0x002BC8B0 end:0x002BC994
+
+Code/Engine/Containers/WordTableInsert_2BC994.cpp:
+    .text start:0x002BC994 end:0x002BCA70
+
+Code/Engine/Containers/WordTableInsert_2BCE10.cpp:
+    .text start:0x002BCE10 end:0x002BCEEC
+
+Code/Engine/Containers/NamedTableInsert_2BE244.cpp:
+    .text start:0x002BE244 end:0x002BE35C
+
+Code/Engine/Containers/NamedTableInsert_2BECC0.cpp:
+    .text start:0x002BECC0 end:0x002BEDD8
+
+Code/Engine/Containers/NamedTableInsert_2BF8FC.cpp:
+    .text start:0x002BF8FC end:0x002BFA14
+
+Code/Engine/Containers/NamedTableInsert_2BFA3C.cpp:
+    .text start:0x002BFA3C end:0x002BFB54
+
+Code/Engine/Containers/RemoveKey_2C149C.cpp:
+    .text start:0x002C149C end:0x002C1580
+
+Code/Engine/Containers/WordTableInsert_2C164C.cpp:
+    .text start:0x002C164C end:0x002C1728
+
+Code/Engine/Containers/WordTableInsert_2C1AD0.cpp:
+    .text start:0x002C1AD0 end:0x002C1BAC
+
+Code/Engine/Containers/NamedTableInsert_2C1BD4.cpp:
+    .text start:0x002C1BD4 end:0x002C1CEC
+
+Code/Engine/Containers/NamedTableInsert_2C4240.cpp:
+    .text start:0x002C4240 end:0x002C4358
+
+Code/Engine/Containers/PoolReleaseNode_2C7974.cpp:
+    .text start:0x002C7974 end:0x002C7A28
+
+Code/Engine/Containers/InitLinks_2C7B0C.cpp:
+    .text start:0x002C7B0C end:0x002C7B38
+
+Code/Engine/Containers/UnregisterObject_2C7B38.cpp:
+    .text start:0x002C7B38 end:0x002C7B8C
+
+Code/Engine/Containers/InitLinks_2C7B8C.cpp:
+    .text start:0x002C7B8C end:0x002C7BB8
+
+Code/Engine/Containers/UnregisterObject_2C7BB8.cpp:
+    .text start:0x002C7BB8 end:0x002C7C0C
+
+Code/Engine/Containers/InitLinks_2C7C0C.cpp:
+    .text start:0x002C7C0C end:0x002C7C38
+
+Code/Engine/Containers/UnregisterObject_2C7C38.cpp:
+    .text start:0x002C7C38 end:0x002C7C8C
+
+Code/Engine/Containers/InitLinks_2C7C8C.cpp:
+    .text start:0x002C7C8C end:0x002C7CB8
+
+Code/Engine/Containers/UnregisterObject_2C7CB8.cpp:
+    .text start:0x002C7CB8 end:0x002C7D0C
+
+Code/Engine/Containers/InitLinks_2C7D0C.cpp:
+    .text start:0x002C7D0C end:0x002C7D38
+
+Code/Engine/Containers/UnregisterObject_2C7D38.cpp:
+    .text start:0x002C7D38 end:0x002C7D8C
+
+Code/Engine/Containers/InitLinks_2C7D8C.cpp:
+    .text start:0x002C7D8C end:0x002C7DB8
+
+Code/Engine/Containers/UnregisterObject_2C7DB8.cpp:
+    .text start:0x002C7DB8 end:0x002C7E0C
+
+Code/Engine/Containers/InitLinks_2C7E0C.cpp:
+    .text start:0x002C7E0C end:0x002C7E38
+
+Code/Engine/Containers/UnregisterObject_2C7E38.cpp:
+    .text start:0x002C7E38 end:0x002C7E8C
+
+Code/Engine/Containers/DestroyPlain_2D2F9C.cpp:
+    .text start:0x002D2F9C end:0x002D2FF0
+
+Code/Engine/Objects/DestroyMemberAndBase_2D2FF0.cpp:
+    .text start:0x002D2FF0 end:0x002D305C
+
+Code/Engine/Containers/GrowableArrayDestroy_2D310C.cpp:
+    .text start:0x002D310C end:0x002D318C
+
+Code/Engine/Containers/DestroyPlain_2D318C.cpp:
+    .text start:0x002D318C end:0x002D31E0
+
+Code/Engine/DestroyWordArray_2D3F08.cpp:
+    .text start:0x002D3F08 end:0x002D3FEC
+
+Code/Engine/ConstructTable_2D3FEC.cpp:
+    .text start:0x002D3FEC end:0x002D404C
+
+Code/Engine/ConstructTable_2D4120.cpp:
+    .text start:0x002D4120 end:0x002D4180
+
+Code/Engine/Entities/HandleDispatch_2E14C8.cpp:
+    .text start:0x002E14C8 end:0x002E1510
+
+Code/Engine/MatchesName_2EEB48.cpp:
+    .text start:0x002EEB48 end:0x002EEBD8
+
+Code/Engine/MatchesName_2EF7C4.cpp:
+    .text start:0x002EF7C4 end:0x002EF854
+
+Code/Engine/MatchesName_2F009C.cpp:
+    .text start:0x002F009C end:0x002F012C
+
+Code/Engine/Containers/ReleaseBuffer_2F18D4.cpp:
+    .text start:0x002F18D4 end:0x002F1930
+
+Code/Engine/Objects/FindThenRead_2F2C18.cpp:
+    .text start:0x002F2C18 end:0x002F2C80
+
+Code/Engine/Objects/FindThenRead_2F2FCC.cpp:
+    .text start:0x002F2FCC end:0x002F3034
+
+Code/Engine/Objects/FindThenRead_2F3034.cpp:
+    .text start:0x002F3034 end:0x002F309C
+
+Code/Engine/Scene/SceneVisitObjects_2F51B8.cpp:
+    .text start:0x002F51B8 end:0x002F5360
+
+Code/Engine/FindReference_2F5360.cpp:
+    .text start:0x002F5360 end:0x002F5468
+
+Code/Engine/Containers/RetainedAssign_2F6530.cpp:
+    .text start:0x002F6530 end:0x002F65F4
+
+Code/Engine/ConstructNamed_2F6C18.cpp:
+    .text start:0x002F6C18 end:0x002F6CCC
+
+Code/Engine/Containers/ReleaseBuffer_2F79A8.cpp:
+    .text start:0x002F79A8 end:0x002F7A04
+
+Code/Engine/NiSystem/DestroyNamedObject_2F7C90.cpp:
+    .text start:0x002F7C90 end:0x002F7CEC
+
+Code/Engine/NiSystem/DestroyMemberThenBase_2F8EA4.cpp:
+    .text start:0x002F8EA4 end:0x002F8F10
+
+Code/Engine/Objects/DestroyMemberAndBase_2F96F0.cpp:
+    .text start:0x002F96F0 end:0x002F975C
+
+Code/Engine/Containers/FinishTwoParts_2FC248.cpp:
+    .text start:0x002FC248 end:0x002FC280
+
+Code/Engine/NiSystem/CallBoth_2FFC30.cpp:
+    .text start:0x002FFC30 end:0x002FFC64
+
+Code/Engine/QueryFlag_3005C8.cpp:
+    .text start:0x003005C8 end:0x00300618
+
+Code/Engine/Containers/ReleaseBuffer_304498.cpp:
+    .text start:0x00304498 end:0x003044F4
+
+Code/Engine/Containers/ArrayReset_3115BC.cpp:
+    .text start:0x003115BC end:0x0031162C
+
+Code/Engine/Containers/InsertReference_312360.cpp:
+    .text start:0x00312360 end:0x00312530
+
+Code/Engine/Containers/FillReferences_312530.cpp:
+    .text start:0x00312530 end:0x003125C4
+
+Code/Engine/Containers/ArrayReserve_3125C4.cpp:
+    .text start:0x003125C4 end:0x0031269C
+
+Code/Engine/QueryFlag_314760.cpp:
+    .text start:0x00314760 end:0x003147B0
+
+Code/Engine/Objects/ReleaseElement_315C50.cpp:
+    .text start:0x00315C50 end:0x00315CCC
+
+Code/Engine/Containers/ArrayReset_315DE8.cpp:
+    .text start:0x00315DE8 end:0x00315E58
+
+Code/Engine/Containers/InsertReference_31675C.cpp:
+    .text start:0x0031675C end:0x0031692C
+
+Code/Engine/Containers/FillReferences_31692C.cpp:
+    .text start:0x0031692C end:0x003169C0
+
+Code/Engine/Containers/ArrayReserve_3169C0.cpp:
+    .text start:0x003169C0 end:0x00316A98
+
+Code/Engine/Objects/DestroyMemberAndBase_3171EC.cpp:
+    .text start:0x003171EC end:0x00317258
+
+Code/Engine/Containers/FinishTwoParts_317258.cpp:
+    .text start:0x00317258 end:0x00317290
+
+Code/Engine/Containers/FinishTwoParts_317294.cpp:
+    .text start:0x00317294 end:0x003172CC
+
+Code/Engine/ForwardToFound_31B6D4.cpp:
+    .text start:0x0031B6D4 end:0x0031B728
+
+Code/Engine/ForwardToFound_31BB54.cpp:
+    .text start:0x0031BB54 end:0x0031BBA8
+
+Code/Engine/Objects/CollectObjects_3212A4.cpp:
+    .text start:0x003212A4 end:0x0032148C
+
+Code/Engine/NiSystem/CallBoth_32796C.cpp:
+    .text start:0x0032796C end:0x003279A0
+
+Code/Engine/Containers/ArrayReset_3282B4.cpp:
+    .text start:0x003282B4 end:0x00328324
+
+Code/Engine/Containers/ReallocateRetained_32E9B4.cpp:
+    .text start:0x0032E9B4 end:0x0032EA9C
+
+Code/Engine/Containers/ReallocateRetained_32EACC.cpp:
+    .text start:0x0032EACC end:0x0032EBB4
+
+Code/Engine/Containers/PairArrayGrow_32EF7C.cpp:
+    .text start:0x0032EF7C end:0x0032F01C
+
+Code/Engine/Containers/ReallocateItems12_32F0B0.cpp:
+    .text start:0x0032F0B0 end:0x0032F0E4
+
+Code/Engine/Containers/ReallocateItems12_32F114.cpp:
+    .text start:0x0032F114 end:0x0032F148
+
+Code/Engine/Containers/ContainsKey_32F1DC.cpp:
+    .text start:0x0032F1DC end:0x0032F290
+
+Code/Engine/Containers/RemoveKey_32F530.cpp:
+    .text start:0x0032F530 end:0x0032F614
+
+Code/Engine/Containers/ContainsKey_32F6D8.cpp:
+    .text start:0x0032F6D8 end:0x0032F78C
+
+Code/Engine/Containers/RemoveKey_32FEFC.cpp:
+    .text start:0x0032FEFC end:0x0032FFF4
+
+Code/Engine/Containers/ContainsKey_3300B8.cpp:
+    .text start:0x003300B8 end:0x0033016C
+
+Code/Engine/Containers/NamedTableInsert_33016C.cpp:
+    .text start:0x0033016C end:0x00330284
+
+Code/Engine/Containers/RemoveKey_330918.cpp:
+    .text start:0x00330918 end:0x00330A10
+
+Code/Engine/Containers/NodePoolGrow_330BF4.cpp:
+    .text start:0x00330BF4 end:0x00330DE8
+
+Code/Engine/Containers/RegisterObject_331170.cpp:
+    .text start:0x00331170 end:0x003311AC
+
+Code/Engine/Containers/RegisterObject_3311AC.cpp:
+    .text start:0x003311AC end:0x003311E8
+
+Code/Engine/Containers/RegisterObject_331200.cpp:
+    .text start:0x00331200 end:0x0033123C
+
+Code/Engine/Containers/TakeNextInRange_33123C.cpp:
+    .text start:0x0033123C end:0x00331264
+
+Code/Engine/AssignIfSameOwner_3331AC.cpp:
+    .text start:0x003331AC end:0x003331EC
+
+Code/Engine/Containers/AssignName_335C78.cpp:
+    .text start:0x00335C78 end:0x00335CCC
+
+Code/Engine/Objects/ObjectInitialize_340C80.cpp:
+    .text start:0x00340C80 end:0x00340CBC
+
+Code/Engine/Objects/ObjectInitialize_340CBC.cpp:
+    .text start:0x00340CBC end:0x00340CF8
+
+Code/Engine/Objects/ObjectInitialize_340CF8.cpp:
+    .text start:0x00340CF8 end:0x00340D34
+
+Code/Engine/NiSystem/DestroyMemberThenBase_343048.cpp:
+    .text start:0x00343048 end:0x003430B4
+
+Code/Engine/NiSystem/DestroyNamedObject_34423C.cpp:
+    .text start:0x0034423C end:0x00344298
+
+Code/Engine/Containers/DestroyMap_34754C.cpp:
+    .text start:0x0034754C end:0x00347624
+
+Code/Engine/Containers/DestroyMap_347628.cpp:
+    .text start:0x00347628 end:0x00347700
+
+Code/Engine/Containers/DestroyDerivedMap_347704.cpp:
+    .text start:0x00347704 end:0x00347868
+
+Code/Engine/Containers/DestroyDerivedMap_347868.cpp:
+    .text start:0x00347868 end:0x003479CC
+
+Code/Engine/ForwardByReference_3484C4.cpp:
+    .text start:0x003484C4 end:0x003484EC
+
+Code/Engine/Objects/DeleteTwoBases_349488.cpp:
+    .text start:0x00349488 end:0x003494F4
+
+Code/Engine/Containers/FinishTwoParts_3494F4.cpp:
+    .text start:0x003494F4 end:0x0034952C
+
+Code/Engine/Containers/FinishTwoParts_349548.cpp:
+    .text start:0x00349548 end:0x00349580
+
+Code/Engine/Objects/ObjectRetainReference_34ACF0.cpp:
+    .text start:0x0034ACF0 end:0x0034AD38
+
+Code/Engine/Objects/ObjectReleaseReference_34AD38.cpp:
+    .text start:0x0034AD38 end:0x0034ADA4
+
+Code/Engine/NiSystem/CallBoth_34B790.cpp:
+    .text start:0x0034B790 end:0x0034B7C4
+
+Code/Engine/NiSystem/CallBoth_34DA3C.cpp:
+    .text start:0x0034DA3C end:0x0034DA70
+
+Code/Engine/Containers/DerivedMapDestroy_34E380.cpp:
+    .text start:0x0034E380 end:0x0034E4C4
+
+Code/Engine/Containers/PointerMapDestroy_34E4C4.cpp:
+    .text start:0x0034E4C4 end:0x0034E598
+
+Code/Engine/Scene/SceneVisitObjects_350640.cpp:
+    .text start:0x00350640 end:0x003507E8
+
+Code/Engine/Containers/StopIfActive_351A80.cpp:
+    .text start:0x00351A80 end:0x00351ACC
+
+Code/Engine/Containers/StopIfActive_351B98.cpp:
+    .text start:0x00351B98 end:0x00351BE4
+
+Code/Engine/Containers/StopIfActive_351C80.cpp:
+    .text start:0x00351C80 end:0x00351CCC
+
+Code/Engine/Containers/StopIfActive_351D60.cpp:
+    .text start:0x00351D60 end:0x00351DAC
+
+Code/Engine/DispatchBaseSlot_3532F8.cpp:
+    .text start:0x003532F8 end:0x00353340
+
+Code/Engine/Objects/DestroyMemberAndBase_35A958.cpp:
+    .text start:0x0035A958 end:0x0035A9C4
+
+Code/Engine/DispatchBaseSlot_366A7C.cpp:
+    .text start:0x00366A7C end:0x00366AC4
+
+Code/Engine/ThreeCallsOnSelf_367D10.cpp:
+    .text start:0x00367D10 end:0x00367D4C
+
+Code/Engine/Containers/DeleteObjectReference_369624.cpp:
+    .text start:0x00369624 end:0x003696D0
+
+Code/Engine/Containers/RetainedPushBack_3696D0.cpp:
+    .text start:0x003696D0 end:0x003698EC
+
+Code/Engine/InitNullReference_3698EC.cpp:
+    .text start:0x003698EC end:0x00369934
+
+Code/Engine/Scene/SceneVisitObjects_36A874.cpp:
+    .text start:0x0036A874 end:0x0036AA1C
+
+Code/Engine/NiSystem/CallBoth_36CC00.cpp:
+    .text start:0x0036CC00 end:0x0036CC34
+
+Code/Engine/Objects/ObjectClearHandles_36DAA0.cpp:
+    .text start:0x0036DAA0 end:0x0036DB14
+
+Code/Engine/NiSystem/CallBoth_36E680.cpp:
+    .text start:0x0036E680 end:0x0036E6B4
+
+Code/Engine/Entities/HandleDispatch_371490.cpp:
+    .text start:0x00371490 end:0x003714D8
+
+Code/Engine/Containers/ReleaseBuffer_373934.cpp:
+    .text start:0x00373934 end:0x00373990
+
+Code/Engine/Containers/ReleaseBuffer_373990.cpp:
+    .text start:0x00373990 end:0x003739EC
+
+Code/Engine/Objects/ReleaseItems_374170.cpp:
+    .text start:0x00374170 end:0x003741F0
+
+Code/Engine/DestroyPooled_375530.cpp:
+    .text start:0x00375530 end:0x00375590
+
+Code/Engine/SetClampedValue_375D4C.cpp:
+    .text start:0x00375D4C end:0x00375DA8
+
+Code/Engine/Containers/ShrinkToFit_376510.cpp:
+    .text start:0x00376510 end:0x003765A4
+
+Code/Engine/Containers/GrowLargeArray_3765AC.cpp:
+    .text start:0x003765AC end:0x00376650
+
+Code/Engine/Memory/PooledDelete_37AFC4.cpp:
+    .text start:0x0037AFC4 end:0x0037B024
+
+Code/Engine/Containers/FlaggedArrayDestroy_37B098.cpp:
+    .text start:0x0037B098 end:0x0037B154
+
+Code/Engine/Containers/FlaggedArrayDestroy_37B154.cpp:
+    .text start:0x0037B154 end:0x0037B210
+
+Code/Engine/Memory/PooledDelete_37E768.cpp:
+    .text start:0x0037E768 end:0x0037E7C8
+
+Code/Engine/Memory/HeapArrayClear_37E7C8.cpp:
+    .text start:0x0037E7C8 end:0x0037E83C
+
+Code/Engine/Objects/ReleaseItems_381150.cpp:
+    .text start:0x00381150 end:0x003811D0
+
+Code/Engine/NiSystem/CallBoth_383AC8.cpp:
+    .text start:0x00383AC8 end:0x00383AFC
+
+Code/Engine/Objects/ObjectClearHandles_3851AC.cpp:
+    .text start:0x003851AC end:0x00385220
+
+Code/Engine/NiSystem/CallBoth_385650.cpp:
+    .text start:0x00385650 end:0x00385684
+
+Code/Engine/NiSystem/CallBoth_385EC4.cpp:
+    .text start:0x00385EC4 end:0x00385EF8
+
+Code/Engine/SetClampedValue_3865C0.cpp:
+    .text start:0x003865C0 end:0x0038661C
+
+Code/Engine/Memory/PooledDelete_386734.cpp:
+    .text start:0x00386734 end:0x00386794
+
+Code/Engine/Memory/PooledDelete_386794.cpp:
+    .text start:0x00386794 end:0x003867F4
+
+Code/Engine/Memory/PooledDelete_3867F4.cpp:
+    .text start:0x003867F4 end:0x00386854
+
+Code/Engine/Memory/SizedDelete_386B30.cpp:
+    .text start:0x00386B30 end:0x00386B8C
+
+Code/Engine/Memory/HeapArrayClear_386CBC.cpp:
+    .text start:0x00386CBC end:0x00386D30
+
+Code/Engine/Memory/HeapArrayClear_386D30.cpp:
+    .text start:0x00386D30 end:0x00386DA4
+
+Code/Engine/TwoCalls_38E794.cpp:
+    .text start:0x0038E794 end:0x0038E7E4
+
+Code/Engine/TwoCalls_38E7E4.cpp:
+    .text start:0x0038E7E4 end:0x0038E834
+
+Code/Engine/Objects/ObjectCreateEmptyList_3994AC.cpp:
+    .text start:0x003994AC end:0x003994F0
+
+Code/Engine/Objects/ObjectCreateEmptyList_399508.cpp:
+    .text start:0x00399508 end:0x0039954C
+
+Code/Engine/Containers/PairArrayGrow_39966C.cpp:
+    .text start:0x0039966C end:0x0039970C
+
+Code/Engine/Containers/ReallocateElements_3997A8.cpp:
+    .text start:0x003997A8 end:0x003997DC
+
+Code/Engine/Containers/RegisterObject_399D00.cpp:
+    .text start:0x00399D00 end:0x00399D3C
+
+Code/Engine/Containers/RegisterObject_399D3C.cpp:
+    .text start:0x00399D3C end:0x00399D78
+
+Code/Engine/Memory/SizedDelete_39A8C8.cpp:
+    .text start:0x0039A8C8 end:0x0039A924
+
+Code/Engine/Containers/IsSamePosition_39ACA8.cpp:
+    .text start:0x0039ACA8 end:0x0039AD08
+
+Code/Engine/Objects/DetachAndDelete_3A0AA0.cpp:
+    .text start:0x003A0AA0 end:0x003A0B18
+
+Code/Engine/Objects/DetachAndDelete_3A0B18.cpp:
+    .text start:0x003A0B18 end:0x003A0B90
+
+Code/Engine/Memory/SizedDelete_3A0B90.cpp:
+    .text start:0x003A0B90 end:0x003A0BEC
+
+Code/Engine/NiSystem/UnregisterAndDelete_3A1C40.cpp:
+    .text start:0x003A1C40 end:0x003A1CB8
+
+Code/Engine/Memory/SizedDelete_3A1CBC.cpp:
+    .text start:0x003A1CBC end:0x003A1D18
+
+Code/Engine/NiSystem/UnregisterAndDelete_3A2494.cpp:
+    .text start:0x003A2494 end:0x003A250C
+
+Code/Engine/NiSystem/UnregisterAndDelete_3A250C.cpp:
+    .text start:0x003A250C end:0x003A2584
+
+Code/Engine/Memory/SizedDelete_3A2584.cpp:
+    .text start:0x003A2584 end:0x003A25E0
+
+Code/Engine/Objects/ObjectInitialize_3A9030.cpp:
+    .text start:0x003A9030 end:0x003A906C
+
+Code/Engine/Containers/RegisteredObjectDestroy_3A906C.cpp:
+    .text start:0x003A906C end:0x003A90CC
+
+Code/Engine/Objects/ObjectInitialize_3A90CC.cpp:
+    .text start:0x003A90CC end:0x003A9108
+
+Code/Engine/Containers/UnregisterObject_3A9108.cpp:
+    .text start:0x003A9108 end:0x003A915C
+
+Code/Engine/Containers/InitLinks_3A915C.cpp:
+    .text start:0x003A915C end:0x003A9188
+
+Code/Engine/Objects/ObjectInitialize_3A9188.cpp:
+    .text start:0x003A9188 end:0x003A91C4
+
+Code/Engine/VisitWithByte_3AC748.cpp:
+    .text start:0x003AC748 end:0x003AC778
+
+Code/Engine/Objects/CollectObjects_3ACA24.cpp:
+    .text start:0x003ACA24 end:0x003ACC0C
+
+Code/Engine/Objects/ObjectClearHandles_3B9F14.cpp:
+    .text start:0x003B9F14 end:0x003B9F88
+
+Code/Engine/Objects/DeleteTwoBases_3C6E94.cpp:
+    .text start:0x003C6E94 end:0x003C6F00
+
+Code/Engine/Containers/FinishTwoParts_3C7130.cpp:
+    .text start:0x003C7130 end:0x003C7168
+
+Code/Engine/RemoveListed_3C7DDC.cpp:
+    .text start:0x003C7DDC end:0x003C7EAC
+
+Code/Engine/Objects/DestroyMemberAndBase_3C8B44.cpp:
+    .text start:0x003C8B44 end:0x003C8BB0
+
+Code/Engine/Containers/FinishTwoParts_3C918C.cpp:
+    .text start:0x003C918C end:0x003C91C4
+
+Code/Engine/Containers/FinishTwoParts_3C97A0.cpp:
+    .text start:0x003C97A0 end:0x003C97D8
+
+Code/Engine/RemoveListed_3CD554.cpp:
+    .text start:0x003CD554 end:0x003CD624
+
+Code/Engine/Containers/ReleaseBuffer_3D0198.cpp:
+    .text start:0x003D0198 end:0x003D01F4
+
+Code/Engine/Memory/HeapArrayClear_3D01F4.cpp:
+    .text start:0x003D01F4 end:0x003D0268
+
+Code/Engine/Objects/CloneInterface44_3D468C.cpp:
+    .text start:0x003D468C end:0x003D46F0
+
+Code/Engine/Objects/DeleteNineMembers_3DF224.cpp:
+    .text start:0x003DF224 end:0x003DF2E8
+
+Code/Engine/Containers/AccessValue_3E1EE8.cpp:
+    .text start:0x003E1EE8 end:0x003E1FC8
+
+Code/Engine/Containers/RemoveKey_3E1FC8.cpp:
+    .text start:0x003E1FC8 end:0x003E20AC
+
+Code/Engine/Containers/HashTableSubscript_3E2450.cpp:
+    .text start:0x003E2450 end:0x003E2544
+
+Code/Engine/Containers/RemoveKey_3E2544.cpp:
+    .text start:0x003E2544 end:0x003E263C
+
+Code/Engine/Containers/HashTableSubscript_3E26BC.cpp:
+    .text start:0x003E26BC end:0x003E27B0
+
+Code/Engine/Containers/ChainedMapRemove_3E27B0.cpp:
+    .text start:0x003E27B0 end:0x003E28B4
+
+Code/Engine/Containers/ContainsKey_3E2980.cpp:
+    .text start:0x003E2980 end:0x003E2A34
+
+Code/Engine/Containers/ConstructList_3E2A90.cpp:
+    .text start:0x003E2A90 end:0x003E2B04
+
+Code/Engine/Containers/ConstructList_3E2B04.cpp:
+    .text start:0x003E2B04 end:0x003E2B78
+
+Code/Engine/Containers/RegisterObject_3E2CD0.cpp:
+    .text start:0x003E2CD0 end:0x003E2D0C
+
+Code/Engine/Containers/UnregisterObject_3E2D0C.cpp:
+    .text start:0x003E2D0C end:0x003E2D60
+
+Code/Engine/Containers/RegisterObject_3E2D60.cpp:
+    .text start:0x003E2D60 end:0x003E2D9C
+
+Code/Engine/Containers/RegisteredObjectInit_3E2D9C.cpp:
+    .text start:0x003E2D9C end:0x003E2DDC
+
+Code/Engine/Containers/RegisteredObjectDestroy_3E2DF4.cpp:
+    .text start:0x003E2DF4 end:0x003E2E54
+
+Code/Engine/Containers/RegisterObject_3E2E54.cpp:
+    .text start:0x003E2E54 end:0x003E2E90
+
+Code/Engine/Containers/TakeNextInRange_3E2EA8.cpp:
+    .text start:0x003E2EA8 end:0x003E2ED0
+
+Code/Engine/Containers/TakeNextInRange_3E2ED0.cpp:
+    .text start:0x003E2ED0 end:0x003E2EF8
+
+Code/Engine/Objects/DetachAndDelete_3E5DB4.cpp:
+    .text start:0x003E5DB4 end:0x003E5E2C
+
+Code/Engine/Objects/DetachAndDelete_3E5E2C.cpp:
+    .text start:0x003E5E2C end:0x003E5EA4
+
+Code/Engine/Memory/SizedDelete_3E5EA4.cpp:
+    .text start:0x003E5EA4 end:0x003E5F00
+
+Code/Engine/Memory/SizedDelete_3E7398.cpp:
+    .text start:0x003E7398 end:0x003E73F4
+
+Code/Engine/Containers/InitLinks_3ECAC0.cpp:
+    .text start:0x003ECAC0 end:0x003ECAEC
+
+Code/Engine/Containers/DestroyList_3EF948.cpp:
+    .text start:0x003EF948 end:0x003EF9CC
+
+Code/Engine/Containers/DestroyList_3EF9CC.cpp:
+    .text start:0x003EF9CC end:0x003EFA50
+
+Code/Engine/Containers/DestroyBuffer_3EFA50.cpp:
+    .text start:0x003EFA50 end:0x003EFAD4
+
+Code/Engine/Objects/ObjectInitialize_3EFAD4.cpp:
+    .text start:0x003EFAD4 end:0x003EFB10
+
+Code/Engine/Objects/ObjectInitialize_3EFB10.cpp:
+    .text start:0x003EFB10 end:0x003EFB4C
+
+Code/Engine/Objects/ObjectInitialize_3EFB4C.cpp:
+    .text start:0x003EFB4C end:0x003EFB88
+
+Code/Engine/InsertAndCount_3F18F4.cpp:
+    .text start:0x003F18F4 end:0x003F193C
+
+Code/Engine/InsertAndCount_3F193C.cpp:
+    .text start:0x003F193C end:0x003F1984
+
+Code/Engine/InsertAndCount_3F1984.cpp:
+    .text start:0x003F1984 end:0x003F19CC
+
+Code/Engine/InsertAndCount_3F19CC.cpp:
+    .text start:0x003F19CC end:0x003F1A14
+
+Code/Engine/Objects/ConstructAndClear_3F1B14.cpp:
+    .text start:0x003F1B14 end:0x003F1B4C
+
+Code/Engine/Containers/DestroyPlain_3F1CC0.cpp:
+    .text start:0x003F1CC0 end:0x003F1D14
+
+Code/Engine/HasEntry_3F2E44.cpp:
+    .text start:0x003F2E44 end:0x003F2E84
+
+Code/Engine/HasEntry_3F2EC4.cpp:
+    .text start:0x003F2EC4 end:0x003F2F04
+
+Code/Engine/NiSystem/ConstructFromBase_3F54CC.cpp:
+    .text start:0x003F54CC end:0x003F54FC
+
+Code/Engine/NiSystem/ConstructFromBase_3F5500.cpp:
+    .text start:0x003F5500 end:0x003F5530
+
+Code/ThirdParty/Kynapse/CreateAction_416348.cpp:
+    .text start:0x00416348 end:0x00416438
+
+Code/ThirdParty/Kynapse/CopyClampedValue_416438.cpp:
+    .text start:0x00416438 end:0x00416520
+
+Code/ThirdParty/Kynapse/ClassRegistration_41657C.cpp:
+    .text start:0x0041657C end:0x004165D8
+
+Code/ThirdParty/Kynapse/CreateAction_416688.cpp:
+    .text start:0x00416688 end:0x00416778
+
+Code/ThirdParty/Kynapse/ClassRegistration_416850.cpp:
+    .text start:0x00416850 end:0x004168AC
+
+Code/ThirdParty/Kynapse/CreateAction_4168AC.cpp:
+    .text start:0x004168AC end:0x0041699C
+
+Code/ThirdParty/Kynapse/ClassRegistration_416A74.cpp:
+    .text start:0x00416A74 end:0x00416AD0
+
+Code/ThirdParty/Kynapse/CreateAction_416AD0.cpp:
+    .text start:0x00416AD0 end:0x00416BC0
+
+Code/ThirdParty/Kynapse/CopyClampedValue_416BC0.cpp:
+    .text start:0x00416BC0 end:0x00416CA8
+
+Code/ThirdParty/Kynapse/ClassRegistration_416D00.cpp:
+    .text start:0x00416D00 end:0x00416D5C
+
+Code/ThirdParty/Kynapse/ClassRegistration_416F30.cpp:
+    .text start:0x00416F30 end:0x00416F8C
+
+Code/ThirdParty/Kynapse/CreateAction_416F8C.cpp:
+    .text start:0x00416F8C end:0x0041707C
+
+Code/ThirdParty/Kynapse/ClassRegistration_417154.cpp:
+    .text start:0x00417154 end:0x004171B0
+
+Code/ThirdParty/Kynapse/ClassRegistration_4174A4.cpp:
+    .text start:0x004174A4 end:0x00417500
+
+Code/ThirdParty/Kynapse/CreateVectorAction_4175B0.cpp:
+    .text start:0x004175B0 end:0x004176AC
+
+Code/ThirdParty/Kynapse/CopyVectorValue_4176AC.cpp:
+    .text start:0x004176AC end:0x00417734
+
+Code/ThirdParty/Kynapse/ClassRegistration_41778C.cpp:
+    .text start:0x0041778C end:0x004177E8
+
+Code/ThirdParty/Kynapse/CreateVectorAction_4177E8.cpp:
+    .text start:0x004177E8 end:0x004178E4
+
+Code/ThirdParty/Kynapse/CopyVectorValue_4178E4.cpp:
+    .text start:0x004178E4 end:0x0041796C
+
+Code/ThirdParty/Kynapse/ClassRegistration_4179C4.cpp:
+    .text start:0x004179C4 end:0x00417A20
+
+Code/Engine/Objects/RegisteredCreateScaled_417A20.cpp:
+    .text start:0x00417A20 end:0x00417B38
+
+Code/Engine/Objects/ObjectCopySameClass_417B38.cpp:
+    .text start:0x00417B38 end:0x00417BB0
+
+Code/ThirdParty/Kynapse/ClassRegistration_417C08.cpp:
+    .text start:0x00417C08 end:0x00417C64
+
+Code/Engine/Objects/RegisteredCreateScaled_417C64.cpp:
+    .text start:0x00417C64 end:0x00417D7C
+
+Code/Engine/Objects/ObjectCopySameClass_417D7C.cpp:
+    .text start:0x00417D7C end:0x00417DF4
+
+Code/ThirdParty/Kynapse/ClassRegistration_417E4C.cpp:
+    .text start:0x00417E4C end:0x00417EA8
+
+Code/Engine/Objects/RegisteredCreateScaled_417EA8.cpp:
+    .text start:0x00417EA8 end:0x00417FC0
+
+Code/Engine/Objects/ObjectCopySameClass_417FC0.cpp:
+    .text start:0x00417FC0 end:0x00418038
+
+Code/ThirdParty/Kynapse/ClassRegistration_418090.cpp:
+    .text start:0x00418090 end:0x004180EC
+
+Code/ThirdParty/Kynapse/ClassRegistration_418D90.cpp:
+    .text start:0x00418D90 end:0x00418DEC
+
+Code/Engine/ConstructDerived_418ECC.cpp:
+    .text start:0x00418ECC end:0x00418F08
+
+Code/Engine/ConstructStaticObject_4191E0.cpp:
+    .text start:0x004191E0 end:0x00419240
+
+Code/ThirdParty/Kynapse/CreateVectorAction_419240.cpp:
+    .text start:0x00419240 end:0x0041933C
+
+Code/ThirdParty/Kynapse/CopyVectorValue_41933C.cpp:
+    .text start:0x0041933C end:0x004193C4
+
+Code/ThirdParty/Kynapse/ClassRegistration_41941C.cpp:
+    .text start:0x0041941C end:0x00419478
+
+Code/ThirdParty/Kynapse/ClassRegistration_4196F8.cpp:
+    .text start:0x004196F8 end:0x00419754
+
+Code/Engine/Objects/RegisteredCreateScaled_419754.cpp:
+    .text start:0x00419754 end:0x0041986C
+
+Code/Engine/Objects/ObjectCopySameClass_41986C.cpp:
+    .text start:0x0041986C end:0x004198E4
+
+Code/ThirdParty/Kynapse/ClassRegistration_41993C.cpp:
+    .text start:0x0041993C end:0x00419998
+
+Code/Engine/Objects/RegisteredCreateCleared_41B3F4.cpp:
+    .text start:0x0041B3F4 end:0x0041B4E4
+
+Code/Engine/Objects/RegisteredCreateSized_41B610.cpp:
+    .text start:0x0041B610 end:0x0041B6F0
+
+Code/Engine/Objects/RegisteredCreateSized_41C77C.cpp:
+    .text start:0x0041C77C end:0x0041C85C
+
+Code/Engine/Objects/RegisteredCreateCleared_41D26C.cpp:
+    .text start:0x0041D26C end:0x0041D35C
+
+Code/Engine/Objects/RegisteredCreateCleared_41D3F4.cpp:
+    .text start:0x0041D3F4 end:0x0041D4E4
+
+Code/Engine/Objects/DestroySlotTable_41D870.cpp:
+    .text start:0x0041D870 end:0x0041D8E4
+
+Code/Engine/Objects/DestroySlotTable_41D958.cpp:
+    .text start:0x0041D958 end:0x0041D9CC
+
+Code/Engine/Objects/CreateManaged_41DDB0.cpp:
+    .text start:0x0041DDB0 end:0x0041DEA0
+
+Code/Engine/DeleteElementOwner_41E33C.cpp:
+    .text start:0x0041E33C end:0x0041E3CC
+
+Code/Engine/Containers/DestroyNodePool_41FBD0.cpp:
+    .text start:0x0041FBD0 end:0x0041FC68
+
+Code/Engine/Containers/DestroyNodePool_4204D4.cpp:
+    .text start:0x004204D4 end:0x0042056C
+
+Code/Engine/NamedObjectLookup_42056C.cpp:
+    .text start:0x0042056C end:0x00420660
+
+Code/Engine/NamedObjectLookup_420660.cpp:
+    .text start:0x00420660 end:0x00420754
+
+Code/ThirdParty/Kynapse/KaimInternalName_4207A8.cpp:
+    .text start:0x004207A8 end:0x00420808
+
+Code/ThirdParty/Kynapse/KaimClassGlobalCreate_420820.cpp:
+    .text start:0x00420820 end:0x00420884
+
+Code/Engine/Objects/InitWithZeros_420934.cpp:
+    .text start:0x00420934 end:0x0042097C
+
+Code/ThirdParty/Kynapse/KaimClassConstruct_420A2C.cpp:
+    .text start:0x00420A2C end:0x00420B54
+
+Code/ThirdParty/Kynapse/KaimClassRegister_420B54.cpp:
+    .text start:0x00420B54 end:0x00420C68
+
+Code/ThirdParty/Kynapse/KaimClassGlobal_421854.cpp:
+    .text start:0x00421854 end:0x004218AC
+
+Code/Engine/Containers/DestroyNodePool_421B24.cpp:
+    .text start:0x00421B24 end:0x00421BBC
+
+Code/ThirdParty/Kynapse/KaimClassGlobalCreate_422474.cpp:
+    .text start:0x00422474 end:0x004224D8
+
+Code/Engine/DeleteElementOwner_428FAC.cpp:
+    .text start:0x00428FAC end:0x0042903C
+
+Code/Engine/DeleteElementOwner_42903C.cpp:
+    .text start:0x0042903C end:0x004290CC
+
+Code/ThirdParty/Kynapse/KaimClassDerived_42BB08.cpp:
+    .text start:0x0042BB08 end:0x0042BB4C
+
+Code/ThirdParty/Kynapse/KaimInternalName_42BD44.cpp:
+    .text start:0x0042BD44 end:0x0042BDA4
+
+Code/ThirdParty/Kynapse/KaimClassConstruct_42BEBC.cpp:
+    .text start:0x0042BEBC end:0x0042BFE4
+
+Code/ThirdParty/Kynapse/KaimClassRegister_42C154.cpp:
+    .text start:0x0042C154 end:0x0042C268
+
+Code/Engine/NamedObjectLookup_430D28.cpp:
+    .text start:0x00430D28 end:0x00430E1C
+
+Code/ThirdParty/Kynapse/KaimClassGlobalCreate_430E28.cpp:
+    .text start:0x00430E28 end:0x00430E8C
+
+Code/ThirdParty/Kynapse/DestroyTracked_430EE8.cpp:
+    .text start:0x00430EE8 end:0x00430F54
+
+Code/ThirdParty/Kynapse/KaimClassGlobal_431C48.cpp:
+    .text start:0x00431C48 end:0x00431CA0
+
+Code/Engine/Containers/DestroyNodePool_432148.cpp:
+    .text start:0x00432148 end:0x004321E0
+
+Code/ThirdParty/Kynapse/KaimClassDerived_432620.cpp:
+    .text start:0x00432620 end:0x00432664
+
+Code/Engine/Objects/InitWithZeros_43276C.cpp:
+    .text start:0x0043276C end:0x004327B4
+
+Code/Engine/Containers/DestroyNodePool_432D30.cpp:
+    .text start:0x00432D30 end:0x00432DC8
+
+Code/Engine/Containers/DestroyNodePool_432E14.cpp:
+    .text start:0x00432E14 end:0x00432EAC
+
+Code/Engine/Containers/DestroyNodePool_432F44.cpp:
+    .text start:0x00432F44 end:0x00432FDC
+
+Code/Engine/Containers/DestroyNodePool_433074.cpp:
+    .text start:0x00433074 end:0x0043310C
+
+Code/Engine/Containers/DestroyNodePool_433158.cpp:
+    .text start:0x00433158 end:0x004331F0
+
+Code/Engine/Containers/DestroyNodePool_433298.cpp:
+    .text start:0x00433298 end:0x00433330
+
+Code/Engine/Containers/DestroyNodePool_43337C.cpp:
+    .text start:0x0043337C end:0x00433414
+
+Code/Engine/Containers/DestroyNodePool_433460.cpp:
+    .text start:0x00433460 end:0x004334F8
+
+Code/Engine/Containers/DestroyNodePool_433544.cpp:
+    .text start:0x00433544 end:0x004335DC
+
+Code/Engine/Objects/InitTwoDispatches_434984.cpp:
+    .text start:0x00434984 end:0x004349B0
+
+Code/Engine/Objects/InitTwoDispatches_4349B0.cpp:
+    .text start:0x004349B0 end:0x004349DC
+
+Code/ThirdParty/Kynapse/KaimClassConstruct_438D6C.cpp:
+    .text start:0x00438D6C end:0x00438E94
+
+Code/Engine/NamedObjectLookup_438E94.cpp:
+    .text start:0x00438E94 end:0x00438F88
+
+Code/ThirdParty/Kynapse/KaimClassConstruct_438F88.cpp:
+    .text start:0x00438F88 end:0x004390B0
+
+Code/Engine/NamedObjectLookup_4390B0.cpp:
+    .text start:0x004390B0 end:0x004391A4
+
+Code/ThirdParty/Kynapse/KaimClassRegister_4391B0.cpp:
+    .text start:0x004391B0 end:0x004392C4
+
+Code/ThirdParty/Kynapse/KaimClassRegister_4392C4.cpp:
+    .text start:0x004392C4 end:0x004393D8
+
+Code/ThirdParty/Kynapse/ClassRegistration_4393D8.cpp:
+    .text start:0x004393D8 end:0x00439434
+
+Code/ThirdParty/Kynapse/DestroyTracked_439498.cpp:
+    .text start:0x00439498 end:0x00439504
+
+Code/Engine/Containers/DestroyNodePool_43EF20.cpp:
+    .text start:0x0043EF20 end:0x0043EFB8
+
+Code/ThirdParty/Kynapse/KaimClassGlobalCreate_4406C0.cpp:
+    .text start:0x004406C0 end:0x00440724
+
+Code/Engine/Objects/ObjectDestroyNodeList_440870.cpp:
+    .text start:0x00440870 end:0x0044090C
+
+Code/Engine/Objects/ObjectDestroyNodeList_440C6C.cpp:
+    .text start:0x00440C6C end:0x00440D08
+
+Code/Engine/Objects/ObjectDestroyNodeList_440D08.cpp:
+    .text start:0x00440D08 end:0x00440DA4
+
+Code/Engine/Objects/CreateWorkers_440E94.cpp:
+    .text start:0x00440E94 end:0x00440FD0
+
+Code/Engine/Objects/CreateWorkers_441A54.cpp:
+    .text start:0x00441A54 end:0x00441B90
+
+Code/Engine/Objects/CreateManaged_444774.cpp:
+    .text start:0x00444774 end:0x00444864
+
+Code/Engine/Objects/CreateManaged_4448E8.cpp:
+    .text start:0x004448E8 end:0x004449C8
+
+Code/Engine/Containers/DestroyNodePool_444B2C.cpp:
+    .text start:0x00444B2C end:0x00444BC4
+
+Code/Engine/CopyViewValue_4456A4.cpp:
+    .text start:0x004456A4 end:0x004456E0
+
+Code/Engine/CopyViewValue_4456E0.cpp:
+    .text start:0x004456E0 end:0x0044571C
+
+Code/Engine/Containers/DestroyNodePool_445F28.cpp:
+    .text start:0x00445F28 end:0x00445FC0
+
+Code/Engine/Containers/DestroyNodePool_44600C.cpp:
+    .text start:0x0044600C end:0x004460A4
+
+Code/Engine/Containers/DestroyNodePool_4460F0.cpp:
+    .text start:0x004460F0 end:0x00446188
+
+Code/Engine/Containers/DestroyNodePool_446328.cpp:
+    .text start:0x00446328 end:0x004463C0
+
+Code/ThirdParty/Kynapse/KaimClassDerived_44FFC4.cpp:
+    .text start:0x0044FFC4 end:0x00450008
+
+Code/Engine/DeleteElementOwner_450174.cpp:
+    .text start:0x00450174 end:0x00450204
+
+Code/ThirdParty/Kynapse/LinkedPoolConstruct_450250.cpp:
+    .text start:0x00450250 end:0x0045038C
+
+Code/Engine/DeleteElementOwner_4503A8.cpp:
+    .text start:0x004503A8 end:0x00450438
+
+Code/ThirdParty/Kynapse/LinkedPoolConstruct_450484.cpp:
+    .text start:0x00450484 end:0x004505C0
+
+Code/Engine/DeleteElementOwner_4505DC.cpp:
+    .text start:0x004505DC end:0x0045066C
+
+Code/ThirdParty/Kynapse/LinkedPoolConstruct_4506B8.cpp:
+    .text start:0x004506B8 end:0x004507F4
+
+Code/Engine/DeleteElementOwner_450810.cpp:
+    .text start:0x00450810 end:0x004508A0
+
+Code/Engine/DeleteElementOwner_450AA0.cpp:
+    .text start:0x00450AA0 end:0x00450B30
+
+Code/ThirdParty/Kynapse/LinkedPoolConstruct_450B7C.cpp:
+    .text start:0x00450B7C end:0x00450CB8
+
+Code/ThirdParty/Kynapse/KaimClassConstruct_450D20.cpp:
+    .text start:0x00450D20 end:0x00450E48
+
+Code/Engine/NamedObjectLookup_450E48.cpp:
+    .text start:0x00450E48 end:0x00450F3C
+
+Code/Engine/Containers/AllocateElements_450F50.cpp:
+    .text start:0x00450F50 end:0x00450FC8
+
+Code/ThirdParty/Kynapse/KaimInternalName_4516BC.cpp:
+    .text start:0x004516BC end:0x0045171C
+
+Code/ThirdParty/Kynapse/KaimClassRegister_45172C.cpp:
+    .text start:0x0045172C end:0x00451840
+
+Code/Engine/Containers/DestroyNodePool_451B2C.cpp:
+    .text start:0x00451B2C end:0x00451BC4
+
+Code/ThirdParty/Kynapse/ClassRegistration_453EC4.cpp:
+    .text start:0x00453EC4 end:0x00453F20
+
+Code/ThirdParty/Kynapse/KaimClassGlobalCreate_45582C.cpp:
+    .text start:0x0045582C end:0x00455890
+
+Code/ThirdParty/Kynapse/KaimClassDerived_455C2C.cpp:
+    .text start:0x00455C2C end:0x00455C70
+
+Code/ThirdParty/Kynapse/KaimClassDerived_455DEC.cpp:
+    .text start:0x00455DEC end:0x00455E30
+
+Code/ThirdParty/Kynapse/KaimClassConstruct_455E30.cpp:
+    .text start:0x00455E30 end:0x00455F58
+
+Code/ThirdParty/Kynapse/KaimClassConstruct_455FAC.cpp:
+    .text start:0x00455FAC end:0x004560D4
+
+Code/ThirdParty/Kynapse/KaimClassRegister_4560D4.cpp:
+    .text start:0x004560D4 end:0x004561E8
+
+Code/ThirdParty/Kynapse/KaimClassRegister_4561E8.cpp:
+    .text start:0x004561E8 end:0x004562FC
+
+Code/Engine/ConstructDerivedAt0C_456660.cpp:
+    .text start:0x00456660 end:0x0045669C
+
+Code/ThirdParty/Kynapse/KaimClassConstruct_45669C.cpp:
+    .text start:0x0045669C end:0x004567C4
+
+Code/ThirdParty/Kynapse/KaimClassRegister_456820.cpp:
+    .text start:0x00456820 end:0x00456934
+
+Code/Engine/Objects/SelectAllocator_456934.cpp:
+    .text start:0x00456934 end:0x00456970
+
+Code/Engine/Objects/SelectAllocator_456970.cpp:
+    .text start:0x00456970 end:0x004569AC
+
+Code/Engine/Objects/SelectAllocator_4569AC.cpp:
+    .text start:0x004569AC end:0x004569E8
+
+Code/Engine/Objects/SelectAllocator_4569E8.cpp:
+    .text start:0x004569E8 end:0x00456A24
+
+Code/Engine/NamedObjectLookup_457EF8.cpp:
+    .text start:0x00457EF8 end:0x00457FEC
+
+Code/Engine/NamedObjectLookup_457FEC.cpp:
+    .text start:0x00457FEC end:0x004580E0
+
+Code/Engine/NamedObjectLookup_4580E0.cpp:
+    .text start:0x004580E0 end:0x004581D4
+
+Code/Engine/NamedObjectLookup_4581D4.cpp:
+    .text start:0x004581D4 end:0x004582C8
+
+Code/Engine/InitializeGlobalClass_4584D8.cpp:
+    .text start:0x004584D8 end:0x00458538
+
+Code/Engine/ConstructDerivedAt0C_4585F0.cpp:
+    .text start:0x004585F0 end:0x0045862C
+
+Code/ThirdParty/Kynapse/KaimClassConstruct_45862C.cpp:
+    .text start:0x0045862C end:0x00458754
+
+Code/ThirdParty/Kynapse/KaimClassRegister_458754.cpp:
+    .text start:0x00458754 end:0x00458868
+
+Code/Engine/ConstructDerivedAt0C_459718.cpp:
+    .text start:0x00459718 end:0x00459754
+
+Code/Engine/NamedObjectLookup_459754.cpp:
+    .text start:0x00459754 end:0x00459848
+
+Code/ThirdParty/Kynapse/KaimClassConstruct_459848.cpp:
+    .text start:0x00459848 end:0x00459970
+
+Code/Engine/NamedObjectLookup_459970.cpp:
+    .text start:0x00459970 end:0x00459A64
+
+Code/ThirdParty/Kynapse/KaimClassRegister_459A64.cpp:
+    .text start:0x00459A64 end:0x00459B78
+
+Code/Engine/Containers/AppendText_45AAB8.cpp:
+    .text start:0x0045AAB8 end:0x0045AB14
+
+Code/Engine/Containers/AppendText_45AB14.cpp:
+    .text start:0x0045AB14 end:0x0045AB70
+
+Code/Engine/Containers/AppendText_45AB70.cpp:
+    .text start:0x0045AB70 end:0x0045ABCC
+
+Code/Engine/Containers/DestroyNodePool_45E9F0.cpp:
+    .text start:0x0045E9F0 end:0x0045EA88
+
+Code/Engine/Containers/DestroyNodePool_45EA88.cpp:
+    .text start:0x0045EA88 end:0x0045EB20
+
+Code/Engine/Containers/DestroyNodePool_45F4F8.cpp:
+    .text start:0x0045F4F8 end:0x0045F590
+
+Code/ThirdParty/Kynapse/KaimClassDerived_45FEAC.cpp:
+    .text start:0x0045FEAC end:0x0045FEF0
+
+Code/ThirdParty/Kynapse/KaimClassDerived_45FEF0.cpp:
+    .text start:0x0045FEF0 end:0x0045FF34
+
+Code/ThirdParty/Kynapse/KaimClassConstruct_45FFA0.cpp:
+    .text start:0x0045FFA0 end:0x004600C8
+
+Code/ThirdParty/Kynapse/KaimClassConstruct_4600C8.cpp:
+    .text start:0x004600C8 end:0x004601F0
+
+Code/ThirdParty/Kynapse/KaimClassRegister_4601F0.cpp:
+    .text start:0x004601F0 end:0x00460304
+
+Code/ThirdParty/Kynapse/KaimClassRegister_460304.cpp:
+    .text start:0x00460304 end:0x00460418
+
+Code/ThirdParty/Kynapse/KaimClassDerived_4605B0.cpp:
+    .text start:0x004605B0 end:0x004605F4
+
+Code/ThirdParty/Kynapse/KaimClassConstruct_4606A4.cpp:
+    .text start:0x004606A4 end:0x004607CC
+
+Code/Engine/Containers/AllocateElements_460834.cpp:
+    .text start:0x00460834 end:0x004608AC
+
+Code/ThirdParty/Kynapse/KaimClassRegister_4608AC.cpp:
+    .text start:0x004608AC end:0x004609C0
+
+Code/Engine/NamedObjectLookup_4636D8.cpp:
+    .text start:0x004636D8 end:0x004637CC
+
+Code/Engine/NamedObjectLookup_4637CC.cpp:
+    .text start:0x004637CC end:0x004638C0
+
+Code/Engine/Containers/AllocateElements_4638D4.cpp:
+    .text start:0x004638D4 end:0x0046394C
+
+Code/Engine/Containers/AllocateElements_463960.cpp:
+    .text start:0x00463960 end:0x004639D8
+
+Code/ThirdParty/Kynapse/KaimClassGlobalCreate_4639E4.cpp:
+    .text start:0x004639E4 end:0x00463A48
+
+Code/ThirdParty/Kynapse/KaimClassDerived_463B8C.cpp:
+    .text start:0x00463B8C end:0x00463BD0
+
+Code/ThirdParty/Kynapse/KaimClassDerived_463BD0.cpp:
+    .text start:0x00463BD0 end:0x00463C14
+
+Code/ThirdParty/Kynapse/KaimClassConstruct_463EFC.cpp:
+    .text start:0x00463EFC end:0x00464024
+
+Code/ThirdParty/Kynapse/KaimClassConstruct_464078.cpp:
+    .text start:0x00464078 end:0x004641A0
+
+Code/ThirdParty/Kynapse/KaimClassRegister_464208.cpp:
+    .text start:0x00464208 end:0x0046431C
+
+Code/ThirdParty/Kynapse/KaimClassRegister_46431C.cpp:
+    .text start:0x0046431C end:0x00464430
+
+Code/Engine/InitializeGlobalClass_464430.cpp:
+    .text start:0x00464430 end:0x00464490
+
+Code/Engine/Containers/DestroyNodePool_4648EC.cpp:
+    .text start:0x004648EC end:0x00464984
+
+Code/ThirdParty/Kynapse/KaimClassDerived_465594.cpp:
+    .text start:0x00465594 end:0x004655D8
+
+Code/ThirdParty/Kynapse/KaimClassDerived_4655D8.cpp:
+    .text start:0x004655D8 end:0x0046561C
+
+Code/ThirdParty/Kynapse/KaimClassConstruct_46561C.cpp:
+    .text start:0x0046561C end:0x00465744
+
+Code/ThirdParty/Kynapse/KaimClassConstruct_465798.cpp:
+    .text start:0x00465798 end:0x004658C0
+
+Code/ThirdParty/Kynapse/KaimClassRegister_465914.cpp:
+    .text start:0x00465914 end:0x00465A28
+
+Code/ThirdParty/Kynapse/KaimClassRegister_465A28.cpp:
+    .text start:0x00465A28 end:0x00465B3C
+
+Code/ThirdParty/Kynapse/KaimClassGlobal_465B3C.cpp:
+    .text start:0x00465B3C end:0x00465B94
+
+Code/Engine/ConstructDerivedAt0C_465CFC.cpp:
+    .text start:0x00465CFC end:0x00465D38
+
+Code/Engine/ConstructDerivedAt0C_465D38.cpp:
+    .text start:0x00465D38 end:0x00465D74
+
+Code/ThirdParty/Kynapse/KaimClassConstruct_465D74.cpp:
+    .text start:0x00465D74 end:0x00465E9C
+
+Code/ThirdParty/Kynapse/KaimClassConstruct_465E9C.cpp:
+    .text start:0x00465E9C end:0x00465FC4
+
+Code/ThirdParty/Kynapse/KaimClassRegister_466018.cpp:
+    .text start:0x00466018 end:0x0046612C
+
+Code/ThirdParty/Kynapse/KaimClassRegister_46612C.cpp:
+    .text start:0x0046612C end:0x00466240
+
+Code/ThirdParty/Kynapse/KaimInternalName_466A50.cpp:
+    .text start:0x00466A50 end:0x00466AB0
+
+Code/ThirdParty/Kynapse/KaimClassDerived_466AEC.cpp:
+    .text start:0x00466AEC end:0x00466B30
+
+Code/ThirdParty/Kynapse/KaimClassConstruct_466BE0.cpp:
+    .text start:0x00466BE0 end:0x00466D08
+
+Code/ThirdParty/Kynapse/KaimClassRegister_466D14.cpp:
+    .text start:0x00466D14 end:0x00466E28
+
+Code/ThirdParty/Kynapse/ClassRegistration_466E28.cpp:
+    .text start:0x00466E28 end:0x00466E84
+
+Code/Engine/Objects/ScaledFunction_46A48C.cpp:
+    .text start:0x0046A48C end:0x0046A4BC
+
+Code/Engine/Objects/ScaledFunction_46A4BC.cpp:
+    .text start:0x0046A4BC end:0x0046A4EC
+
+Code/Engine/StartIfSet_46B778.cpp:
+    .text start:0x0046B778 end:0x0046B7A8
+
+Code/Engine/StartIfSet_46B7A8.cpp:
+    .text start:0x0046B7A8 end:0x0046B7D8
+
+Code/Engine/Containers/DestroyNodePool_46C1EC.cpp:
+    .text start:0x0046C1EC end:0x0046C284
+
+Code/Engine/Containers/DestroyNodePool_46C2D0.cpp:
+    .text start:0x0046C2D0 end:0x0046C368
+
+Code/ThirdParty/Kynapse/KaimClassDerived_46D464.cpp:
+    .text start:0x0046D464 end:0x0046D4A8
+
+Code/ThirdParty/Kynapse/KaimClassConstruct_46D558.cpp:
+    .text start:0x0046D558 end:0x0046D680
+
+Code/Engine/NamedObjectLookup_46D680.cpp:
+    .text start:0x0046D680 end:0x0046D774
+
+Code/ThirdParty/Kynapse/KaimClassRegister_46D780.cpp:
+    .text start:0x0046D780 end:0x0046D894
+
+Code/ThirdParty/Kynapse/ClassRegistration_46D894.cpp:
+    .text start:0x0046D894 end:0x0046D8F0
+
+Code/Engine/AddPair_4709B4.cpp:
+    .text start:0x004709B4 end:0x00470A14
+
+Code/Engine/AddPair_470A14.cpp:
+    .text start:0x00470A14 end:0x00470A74
+
+Code/Engine/AddPair_470A74.cpp:
+    .text start:0x00470A74 end:0x00470AD4
+
+Code/Engine/Containers/DestroyNodePool_470DEC.cpp:
+    .text start:0x00470DEC end:0x00470E84
+
+Code/ThirdParty/Kynapse/ClassRegistration_471490.cpp:
+    .text start:0x00471490 end:0x004714EC
+
+Code/Engine/Containers/DestroyNodePool_473840.cpp:
+    .text start:0x00473840 end:0x004738D8
+
+Code/ThirdParty/Kynapse/KaimClassDerived_473E60.cpp:
+    .text start:0x00473E60 end:0x00473EA4
+
+Code/ThirdParty/Kynapse/KaimClassConstruct_473EF0.cpp:
+    .text start:0x00473EF0 end:0x00474018
+
+Code/ThirdParty/Kynapse/KaimClassRegister_474098.cpp:
+    .text start:0x00474098 end:0x004741AC
+
+Code/Engine/Detach_4744C8.cpp:
+    .text start:0x004744C8 end:0x0047450C
+
+Code/ThirdParty/Kynapse/KaimClassConstruct_474660.cpp:
+    .text start:0x00474660 end:0x00474788
+
+Code/ThirdParty/Kynapse/KaimClassRegister_4747DC.cpp:
+    .text start:0x004747DC end:0x004748F0
+
+Code/Engine/Detach_474AF0.cpp:
+    .text start:0x00474AF0 end:0x00474B34
+
+Code/Engine/ResolveItems_477304.cpp:
+    .text start:0x00477304 end:0x004773A0
+
+Code/Engine/ResolveItems_4773A0.cpp:
+    .text start:0x004773A0 end:0x0047743C
+
+Code/Engine/DeleteElementOwner_47C0A8.cpp:
+    .text start:0x0047C0A8 end:0x0047C138
+
+Code/Engine/Containers/DestroyNodePool_47C4E4.cpp:
+    .text start:0x0047C4E4 end:0x0047C57C
+
+Code/Engine/NamedObjectLookup_47CA98.cpp:
+    .text start:0x0047CA98 end:0x0047CB8C
+
+Code/ThirdParty/Kynapse/KaimClassGlobalCreate_47CBC0.cpp:
+    .text start:0x0047CBC0 end:0x0047CC24
+
+Code/Engine/ConstructDerived_482C70.cpp:
+    .text start:0x00482C70 end:0x00482CAC
+
+Code/ThirdParty/Kynapse/KaimClassDerived_484668.cpp:
+    .text start:0x00484668 end:0x004846AC
+
+Code/ThirdParty/Kynapse/KaimClassConstruct_4846AC.cpp:
+    .text start:0x004846AC end:0x004847D4
+
+Code/Engine/NamedObjectLookup_4847D4.cpp:
+    .text start:0x004847D4 end:0x004848C8
+
+Code/ThirdParty/Kynapse/KaimClassRegister_4848C8.cpp:
+    .text start:0x004848C8 end:0x004849DC
+
+Code/ThirdParty/Kynapse/KaimClassGlobal_4849DC.cpp:
+    .text start:0x004849DC end:0x00484A34
+
+Code/ThirdParty/Kynapse/DestroyTracked_488784.cpp:
+    .text start:0x00488784 end:0x004887F0
+
+Code/ThirdParty/Kynapse/KaimClassGlobalCreate_48903C.cpp:
+    .text start:0x0048903C end:0x004890A0
+
+Code/Engine/Containers/DestroyNodePool_48FC1C.cpp:
+    .text start:0x0048FC1C end:0x0048FCB4
+
+Code/Engine/NamedObjectLookup_496B04.cpp:
+    .text start:0x00496B04 end:0x00496BF8
+
+Code/Engine/NamedObjectLookup_496BF8.cpp:
+    .text start:0x00496BF8 end:0x00496CEC
+
+Code/Engine/NamedObjectLookup_496CEC.cpp:
+    .text start:0x00496CEC end:0x00496DE0
+
+Code/Engine/NamedObjectLookup_496DE0.cpp:
+    .text start:0x00496DE0 end:0x00496ED4
+
+Code/Engine/NamedObjectLookup_496ED4.cpp:
+    .text start:0x00496ED4 end:0x00496FC8
+
+Code/Engine/NamedObjectLookup_496FC8.cpp:
+    .text start:0x00496FC8 end:0x004970BC
+
+Code/Engine/NamedObjectLookup_4970BC.cpp:
+    .text start:0x004970BC end:0x004971B0
+
+Code/Engine/NamedObjectLookup_4971B0.cpp:
+    .text start:0x004971B0 end:0x004972A4
+
+Code/Engine/NamedObjectLookup_4972A4.cpp:
+    .text start:0x004972A4 end:0x00497398
+
+Code/Engine/NamedObjectLookup_497398.cpp:
+    .text start:0x00497398 end:0x0049748C
+
+Code/Engine/NamedObjectLookup_49748C.cpp:
+    .text start:0x0049748C end:0x00497580
+
+Code/Engine/NamedObjectLookup_497580.cpp:
+    .text start:0x00497580 end:0x00497674
+
+Code/Engine/NamedObjectLookup_497674.cpp:
+    .text start:0x00497674 end:0x00497768
+
+Code/Engine/Containers/AllocateElements_49777C.cpp:
+    .text start:0x0049777C end:0x004977F4
+
+Code/Engine/Containers/AllocateElements_497808.cpp:
+    .text start:0x00497808 end:0x00497880
+
+Code/Engine/Containers/AllocateElements_497894.cpp:
+    .text start:0x00497894 end:0x0049790C
+
+Code/Engine/Containers/AllocateElements_497920.cpp:
+    .text start:0x00497920 end:0x00497998
+
+Code/Engine/Containers/AllocateElements_4979AC.cpp:
+    .text start:0x004979AC end:0x00497A24
+
+Code/Engine/Containers/AllocateElements_497A38.cpp:
+    .text start:0x00497A38 end:0x00497AB0
+
+Code/Engine/Containers/AllocateElements_497AC4.cpp:
+    .text start:0x00497AC4 end:0x00497B3C
+
+Code/Engine/Containers/AllocateElements_497B50.cpp:
+    .text start:0x00497B50 end:0x00497BC8
+
+Code/Engine/Containers/AllocateElements_497BDC.cpp:
+    .text start:0x00497BDC end:0x00497C54
+
+Code/Engine/Containers/AllocateElements_497C68.cpp:
+    .text start:0x00497C68 end:0x00497CE0
+
+Code/Engine/Containers/AllocateElements_497CF4.cpp:
+    .text start:0x00497CF4 end:0x00497D6C
+
+Code/Engine/Containers/AllocateElements_497D80.cpp:
+    .text start:0x00497D80 end:0x00497DF8
+
+Code/Engine/Containers/AllocateElements_497E0C.cpp:
+    .text start:0x00497E0C end:0x00497E84
+
+Code/Engine/Containers/DestroyNodePool_49B2E0.cpp:
+    .text start:0x0049B2E0 end:0x0049B378
+
+Code/Engine/Objects/CreateManaged_49FD9C.cpp:
+    .text start:0x0049FD9C end:0x0049FE7C
+
+Code/Engine/ConstructDerived_49FE7C.cpp:
+    .text start:0x0049FE7C end:0x0049FEB8
+
+Code/ThirdParty/Kynapse/KaimClassDerived_4A0190.cpp:
+    .text start:0x004A0190 end:0x004A01D4
+
+Code/ThirdParty/Kynapse/KaimClassConstruct_4A01D4.cpp:
+    .text start:0x004A01D4 end:0x004A02FC
+
+Code/ThirdParty/Kynapse/KaimClassRegister_4A02FC.cpp:
+    .text start:0x004A02FC end:0x004A0410
+
+Code/ThirdParty/Kynapse/KaimClassDerived_4A0410.cpp:
+    .text start:0x004A0410 end:0x004A0454
+
+Code/ThirdParty/Kynapse/KaimClassConstruct_4A0454.cpp:
+    .text start:0x004A0454 end:0x004A057C
+
+Code/ThirdParty/Kynapse/KaimClassRegister_4A057C.cpp:
+    .text start:0x004A057C end:0x004A0690
+
+Code/ThirdParty/Kynapse/KaimClassDerived_4A0690.cpp:
+    .text start:0x004A0690 end:0x004A06D4
+
+Code/ThirdParty/Kynapse/KaimClassConstruct_4A06D4.cpp:
+    .text start:0x004A06D4 end:0x004A07FC
+
+Code/ThirdParty/Kynapse/KaimClassRegister_4A07FC.cpp:
+    .text start:0x004A07FC end:0x004A0910
+
+Code/ThirdParty/Kynapse/KaimClassDerived_4A0910.cpp:
+    .text start:0x004A0910 end:0x004A0954
+
+Code/ThirdParty/Kynapse/KaimClassConstruct_4A0954.cpp:
+    .text start:0x004A0954 end:0x004A0A7C
+
+Code/ThirdParty/Kynapse/KaimClassRegister_4A0A7C.cpp:
+    .text start:0x004A0A7C end:0x004A0B90
+
+Code/ThirdParty/Kynapse/KaimClassDerived_4A0B90.cpp:
+    .text start:0x004A0B90 end:0x004A0BD4
+
+Code/ThirdParty/Kynapse/KaimClassConstruct_4A0BD4.cpp:
+    .text start:0x004A0BD4 end:0x004A0CFC
+
+Code/ThirdParty/Kynapse/KaimClassRegister_4A0CFC.cpp:
+    .text start:0x004A0CFC end:0x004A0E10
+
+Code/ThirdParty/Kynapse/KaimClassDerived_4A0E10.cpp:
+    .text start:0x004A0E10 end:0x004A0E54
+
+Code/ThirdParty/Kynapse/KaimClassConstruct_4A0E54.cpp:
+    .text start:0x004A0E54 end:0x004A0F7C
+
+Code/ThirdParty/Kynapse/KaimClassRegister_4A0F7C.cpp:
+    .text start:0x004A0F7C end:0x004A1090
+
+Code/ThirdParty/Kynapse/KaimClassDerived_4A1090.cpp:
+    .text start:0x004A1090 end:0x004A10D4
+
+Code/ThirdParty/Kynapse/KaimClassConstruct_4A1184.cpp:
+    .text start:0x004A1184 end:0x004A12AC
+
+Code/ThirdParty/Kynapse/KaimClassRegister_4A12AC.cpp:
+    .text start:0x004A12AC end:0x004A13C0
+
+Code/ThirdParty/Kynapse/KaimClassDerived_4A13C0.cpp:
+    .text start:0x004A13C0 end:0x004A1404
+
+Code/ThirdParty/Kynapse/KaimClassConstruct_4A1404.cpp:
+    .text start:0x004A1404 end:0x004A152C
+
+Code/ThirdParty/Kynapse/KaimClassRegister_4A152C.cpp:
+    .text start:0x004A152C end:0x004A1640
+
+Code/ThirdParty/Kynapse/KaimClassDerived_4A1640.cpp:
+    .text start:0x004A1640 end:0x004A1684
+
+Code/ThirdParty/Kynapse/KaimClassConstruct_4A1868.cpp:
+    .text start:0x004A1868 end:0x004A1990
+
+Code/ThirdParty/Kynapse/KaimClassRegister_4A1990.cpp:
+    .text start:0x004A1990 end:0x004A1AA4
+
+Code/ThirdParty/Kynapse/KaimClassDerived_4A1AA4.cpp:
+    .text start:0x004A1AA4 end:0x004A1AE8
+
+Code/ThirdParty/Kynapse/KaimClassConstruct_4A1AE8.cpp:
+    .text start:0x004A1AE8 end:0x004A1C10
+
+Code/ThirdParty/Kynapse/KaimClassRegister_4A1C10.cpp:
+    .text start:0x004A1C10 end:0x004A1D24
+
+Code/ThirdParty/Kynapse/KaimClassDerived_4A1D24.cpp:
+    .text start:0x004A1D24 end:0x004A1D68
+
+Code/ThirdParty/Kynapse/KaimClassConstruct_4A1D68.cpp:
+    .text start:0x004A1D68 end:0x004A1E90
+
+Code/ThirdParty/Kynapse/KaimClassRegister_4A1E90.cpp:
+    .text start:0x004A1E90 end:0x004A1FA4
+
+Code/ThirdParty/Kynapse/KaimClassDerived_4A1FA4.cpp:
+    .text start:0x004A1FA4 end:0x004A1FE8
+
+Code/ThirdParty/Kynapse/KaimClassConstruct_4A1FE8.cpp:
+    .text start:0x004A1FE8 end:0x004A2110
+
+Code/ThirdParty/Kynapse/KaimClassRegister_4A2110.cpp:
+    .text start:0x004A2110 end:0x004A2224
+
+Code/Engine/ConstructStaticObject_4A2BB8.cpp:
+    .text start:0x004A2BB8 end:0x004A2C18
+
+Code/Engine/InitializeGlobalClass_4A2C18.cpp:
+    .text start:0x004A2C18 end:0x004A2C78
+
+Code/Engine/Containers/DestroyNodePool_4A85A4.cpp:
+    .text start:0x004A85A4 end:0x004A863C
+
+Code/Engine/Containers/DestroyNodePool_4A8688.cpp:
+    .text start:0x004A8688 end:0x004A8720
+
+Code/ThirdParty/Kynapse/ClassRegistration_4A9F00.cpp:
+    .text start:0x004A9F00 end:0x004A9F5C
+
+Code/ThirdParty/Kynapse/ClassRegistration_4AB548.cpp:
+    .text start:0x004AB548 end:0x004AB5A4
+
+Code/Engine/Objects/ObjectCreateEmptyList_4ABFD4.cpp:
+    .text start:0x004ABFD4 end:0x004AC018
+
+Code/Engine/Containers/PointerListDestroy_4AC138.cpp:
+    .text start:0x004AC138 end:0x004AC1DC
+
+Code/Engine/Containers/PooledListDestroy_4AC1DC.cpp:
+    .text start:0x004AC1DC end:0x004AC284

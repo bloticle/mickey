@@ -64,11 +64,11 @@ def registered_type_source(name, base):
     return str(target)
 
 
-def prepare():
+def prepare(sources=None):
     registry = json.loads(Path('config/script_registry.json').read_text())
     pools = {label: pool_offsets(path) for label, path in CONFIG['pools'].items()}
     staged = {}
-    for filename, pool in CONFIG['sources'].items():
+    for filename, pool in (sources or CONFIG['sources']).items():
         path = Path(filename)
         source = path.read_text()
         selected = pool

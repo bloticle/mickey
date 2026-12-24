@@ -1,10 +1,16 @@
 from tools.gameplay_bindings import gameplay_bindings
 from tools.source_groups import lifecycle, lifecycle_flags, descriptor_flags, property_bindings, owners, source_for, property_readers, property_writers
+from tools.recovered import registered as recovered, staged_source, startup_job
+import rebuild
 from rebuild import Path, json, sys, compile_unit, run, mw, manifest, sha
+# rebuild.py runs as __main__, so this import is a separate copy whose queue nothing drains.
+rebuild._compile_jobs = None
+
 def module(split):
     m=json.loads((split/'config.json').read_text())['modules'][0]
     objects=[]
     jobs=[]
+    startup_names=[]
     float_factories=json.loads(Path('config/float_factories.json').read_text())
     hash_tables=json.loads(Path('config/hash_tables.json').read_text())
     array_calls=json.loads(Path('config/array_insert.json').read_text())
@@ -63,6 +69,16 @@ def module(split):
                 source='src/unidentified/RegisteredFactories.cpp'
                 aliases=['-D'+Path(u['name']).stem,'-sdata','0','-sdata2','0']
             key=Path(u['name']).stem
+            if key in recovered():
+                row=recovered()[key]
+                jobs.append((staged_source(row),out,*row['flags']))
+                objects.append(out)
+                entry=startup_job(u,out)
+                if entry:
+                    jobs.append(entry)
+                    startup_names.append(entry[-1].split('=')[1])
+                    objects.append(entry[1])
+                continue
             if key.startswith('TrivialREL_'):
                 source=source_for(source)
                 aliases=['-DTRIVIAL_START=0x'+key.split('_')[-1],'-sdata','0','-sdata2','0']
@@ -321,9 +337,14 @@ def module(split):
     ld=mw/'mwldeppc.exe'
     run(ld,'-nodefaults','-fp','hardware','-r','-o',name+'.preplf','@build/rel.rsp')
     lcf=Path(m['ldscript']).read_text().replace('.data ALIGN(0x8):{ *(.data) *(extabindex) *(extab) }','extab :{}\n        extabindex :{ *(.reserved) *(extabindex) }\n        .sdata2 ALIGN(0x8):{ *(.sdata2) }\n        .data ALIGN(0x8):{}').replace('fn_1_84\n','__init_cpp_exceptions\n').replace('fn_1_D4\n','__fini_cpp_exceptions\n')
+    # Nothing refers to the start-up entries, so the linker would drop them.
+    header='FORCEACTIVE\n{\n'
+    if header not in lcf:
+        raise ValueError('No FORCEACTIVE block in the module linker script')
+    lcf=lcf.replace(header,header+''.join(f'    {name}\n' for name in startup_names))
     Path('build/rel.lcf').write_text(lcf)
     run(ld,'-nodefaults','-fp','hardware','-r1','-lcf','build/rel.lcf','-o',name+'.plf',name+'.preplf')
-    run('local/dtk.exe','rel','make','-c','config/config.yml','build/main.elf',name+'.plf')
+    run(Path('local/dtk.exe'),'rel','make','-c','config/config.yml','build/main.elf',name+'.plf')
     target=next(key for key in manifest if key.endswith('.rel'))
     built=Path(name+'.rel')
     if '--mod' not in sys.argv and sha(built)!=manifest[target]['sha256']:
