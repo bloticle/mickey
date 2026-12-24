@@ -23,6 +23,7 @@ from __future__ import annotations
 import argparse
 import concurrent.futures
 import hashlib
+import itertools
 import json
 import os
 import subprocess
@@ -38,6 +39,7 @@ import match_gamebryo_bulk as gb  # noqa: E402
 import match_gamebryo_funcs as matcher  # noqa: E402
 
 CACHE_ROOT = ROOT / ".cache" / "recovery-factory"
+EXTRA_INCLUDE_DIRS: list[Path] = []
 
 
 @dataclass(frozen=True)
@@ -57,7 +59,7 @@ def replace_flag(flags: Iterable[str], key: str, value: str) -> tuple[str, ...]:
     return tuple(out)
 
 
-def profile_pool() -> list[Profile]:
+def profile_pool(exhaustive: bool = False) -> list[Profile]:
     """Return deliberately small, high-value compiler variants.
 
     These switches are the ones that have changed matched output in this
@@ -73,6 +75,40 @@ def profile_pool() -> list[Profile]:
         ("sdata8", replace_flag(replace_flag(base, "-sdata", "8"), "-sdata2", "8")),
         ("align16", replace_flag(base, "-func_align", "16")),
     ]
+    if exhaustive:
+        # Test all interactions between the five switches that have produced
+        # differing output in earlier tournaments.  This stays small enough
+        # for a full-source batch while catching interactions missed by the
+        # one-switch-at-a-time pilot.
+        modes = (
+            ("lmw", ("on", "off")),
+            ("inline", ("noauto", "auto")),
+            ("align", ("4", "16")),
+            ("str", ("pool,readonly", "reuse")),
+            ("sdata", ("0", "8")),
+        )
+        for values in itertools.product(*(choices for _, choices in modes)):
+            flags = tuple(base)
+            name_parts = []
+            for (key, _), value in zip(modes, values):
+                option = {
+                    "lmw": "-use_lmw_stmw",
+                    "inline": "-inline",
+                    "align": "-func_align",
+                    "str": "-str",
+                    "sdata": "-sdata",
+                }[key]
+                flags = replace_flag(flags, option, value)
+                if key == "sdata":
+                    flags = replace_flag(flags, "-sdata2", value)
+                name_parts.append({
+                    "lmw": "lmw" if value == "on" else "nolmw",
+                    "inline": value,
+                    "align": "a" + value,
+                    "str": "pool" if value == "pool,readonly" else "reuse",
+                    "sdata": "sd" + value,
+                }[key])
+            variants.append(("_".join(name_parts), flags))
     # Keep first occurrence only in case a future base profile already has a
     # switch duplicated by the local toolchain setup.
     seen: set[tuple[str, ...]] = set()
@@ -84,7 +120,19 @@ def profile_pool() -> list[Profile]:
     return result
 
 
-def source_files(root: Path, cores: list[str]) -> list[tuple[str, Path]]:
+def source_files(root: Path, cores: list[str], recursive: bool = False) -> list[tuple[str, Path]]:
+    if recursive:
+        files = sorted(root.rglob("*.cpp"))
+        selected: list[tuple[str, Path]] = []
+        wanted = set(cores)
+        for source in files:
+            relative = source.relative_to(root)
+            groups = relative.parts[:-1]
+            core = "_".join(groups)
+            if cores != ["ALL"] and core not in wanted and (groups[0] if groups else "") not in wanted:
+                continue
+            selected.append((core or root.name, source))
+        return selected
     if cores == ["ALL"]:
         cores = sorted(p.name for p in root.iterdir() if p.is_dir())
     files: list[tuple[str, Path]] = []
@@ -107,6 +155,7 @@ def cache_key(core: str, source: Path, profile: Profile) -> str:
     h.update(source.as_posix().encode())
     h.update(source.read_bytes())
     h.update("\0".join(profile.flags).encode())
+    h.update("\0".join(str(path) for path in EXTRA_INCLUDE_DIRS).encode())
     h.update(compiler_digest().encode())
     return h.hexdigest()
 
@@ -182,7 +231,8 @@ def compile_one(
         return old
     with tempfile.TemporaryDirectory(prefix="mickey-recovery-") as temporary:
         output = Path(temporary) / f"{source.stem}.o"
-        command = [str(gb.MW), *profile.flags, "-c", str(source), "-o", str(output)]
+        includes = [arg for path in EXTRA_INCLUDE_DIRS for arg in ("-i", str(path))]
+        command = [str(gb.MW), *profile.flags, *includes, "-c", str(source), "-o", str(output)]
         completed = subprocess.run(command, capture_output=True)
         result: dict[str, Any] = {
             "core": core,
@@ -230,16 +280,22 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--pilot", type=int, default=12, help="files used for profile tournament")
     parser.add_argument("--keep-profiles", type=int, default=2, help="profiles retained after pilot")
     parser.add_argument("--full", action="store_true", help="run every profile for every file")
+    parser.add_argument("--profile-grid", action="store_true", help="test all 32 combinations of the known compiler switches")
+    parser.add_argument("--recursive", action="store_true", help="scan nested source directories and add the root include paths")
     parser.add_argument("--workers", type=int, default=max(2, min(12, (os.cpu_count() or 4))))
     parser.add_argument("--output", type=Path, default=ROOT / "build/recovery-factory.json")
     args = parser.parse_args(argv)
 
-    files = source_files(args.root, args.cores)
+    global EXTRA_INCLUDE_DIRS
+    if args.recursive:
+        EXTRA_INCLUDE_DIRS = [args.root.resolve()]
+        EXTRA_INCLUDE_DIRS.extend(path.resolve() for path in args.root.iterdir() if path.is_dir())
+    files = source_files(args.root, args.cores, args.recursive)
     if not files:
         parser.error(f"no .cpp files found below {args.root}")
     print(f"Indexing retail functions for {len(files):,} candidate source files...")
     exact_idx, masked_idx, indexed = matcher.build_retail_index()
-    profiles = profile_pool()
+    profiles = profile_pool(exhaustive=args.profile_grid)
     pilot_files = files[: max(0, args.pilot)]
     pilot_items = [(core, source, profile) for core, source in pilot_files for profile in profiles]
     print(f"Pilot tournament {len(pilot_files):,} files x {len(profiles):,} profiles")
@@ -271,7 +327,7 @@ def main(argv: list[str] | None = None) -> int:
             best[key] = record
     selected_records = list(best.values())
     payload = {
-        "version": 1,
+        "version": 2 if args.profile_grid else 1,
         "source_root": str(args.root),
         "retail_index_functions": indexed,
         "profiles_tested": [profile.name for profile in profiles],
