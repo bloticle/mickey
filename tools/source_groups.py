@@ -1,6 +1,7 @@
 """Map independent retail link ranges to the source file that owns each one."""
 import json
 from pathlib import Path
+from tools.recovered import registered as recovered
 
 property_readers = json.loads(Path('config/property_readers.json').read_text())
 property_writers = json.loads(Path('config/property_writers.json').read_text())
@@ -58,6 +59,8 @@ def source_for(name):
     if key.startswith(('TrivialDOL_', 'TrivialREL_')):
         target = 'DOL' if key.startswith('TrivialDOL_') else 'REL'
         return f'Code/AutoRecovered/LinkedTrivial_{target}.cpp'
+    if key in recovered():
+        return recovered()[key]['source']
     if key.startswith('Forward_'):
         return 'Code/Engine/Components/InterfaceForwarding.cpp'
     if key.startswith('Dispatch_'):

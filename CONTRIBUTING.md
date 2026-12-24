@@ -19,6 +19,16 @@ After changing the catalogs, regenerate their implementations with `python tools
 
 Run `python tests/trivial_integration.py` to check overlap handling, source ownership, repeatable generation, and build invalidation for both targets.
 
+## Recovered range registry
+
+Repeated functions are easiest to recover as one source that covers every instance. `python -m tools.clusters` groups unrecovered functions whose code differs only in relocated fields, and `python -m tools.asm fn_1_57B0` prints retail assembly for any symbol.
+
+Register the ranges in a JSON file under [config/recovered](config/recovered). It records the source, compiler flags and symbol bindings for each range, as described in [tools/recovered.py](tools/recovered.py). [HandleDispatch.cpp](Code/Engine/Entities/HandleDispatch.cpp) with [handles.json](config/recovered/handles.json) is a small example.
+
+1. `python -m tools.recovered check config/recovered/handles.json` compiles each range and compares code and relocations with retail.
+2. `python -m tools.asm --diff HandleDispatch_57B0` shows the remaining instruction differences for one range.
+3. `python -m tools.recovered integrate` adds passing ranges to the split files. Follow with `python rebuild.py`.
+
 ## Engine interfaces
 
 Gameplay sources can include headers relative to [Code/Engine](Code/Engine). Use [ScriptArgs.h](Code/Engine/Scripting/ScriptArgs.h) for script callbacks, [EntityLookup.h](Code/Engine/Entities/EntityLookup.h) for entity resolution and [Name.h](Code/Engine/Name.h) for interned names. Extend the shared declaration when another caller confirms its signature.

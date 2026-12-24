@@ -1,0 +1,251 @@
+{
+ "Code/Engine/Entities/HandleDispatch.cpp": {
+  "module": "rel",
+  "defines": {
+   "entityHandleManager": "lbl_1_bss_111C0",
+   "ResolveHandle": "fn_1_1238F4"
+  },
+  "units": {
+   "HandleDispatch_57B0": {
+    "start": "0x57b0",
+    "end": "0x57f8",
+    "defines": {
+     "DispatchHandle": "fn_1_57B0",
+     "FromEntity": "fn_1_57F8"
+    }
+   },
+   "HandleDispatch_CF38": {
+    "start": "0xcf38",
+    "end": "0xcf80",
+    "defines": {
+     "DispatchHandle": "fn_1_CF38",
+     "FromEntity": "fn_1_B27C"
+    }
+   },
+   "HandleDispatch_1B2DC": {
+    "start": "0x1b2dc",
+    "end": "0x1b324",
+    "defines": {
+     "DispatchHandle": "fn_1_1B2DC",
+     "FromEntity": "fn_1_1B324"
+    }
+   },
+   "HandleDispatch_1B3CC": {
+    "start": "0x1b3cc",
+    "end": "0x1b414",
+    "defines": {
+     "DispatchHandle": "fn_1_1B3CC",
+     "FromEntity": "fn_1_1E80"
+    }
+   },
+   "HandleDispatch_1B6DC": {
+    "start": "0x1b6dc",
+    "end": "0x1b724",
+    "defines": {
+     "DispatchHandle": "fn_1_1B6DC",
+     "FromEntity": "fn_1_1B724"
+    }
+   },
+   "HandleDispatch_1C3E8": {
+    "start": "0x1c3e8",
+    "end": "0x1c430",
+    "defines": {
+     "DispatchHandle": "fn_1_1C3E8",
+     "FromEntity": "fn_1_B858"
+    }
+   },
+   "HandleDispatch_45508": {
+    "start": "0x45508",
+    "end": "0x45550",
+    "defines": {
+     "DispatchHandle": "fn_1_45508",
+     "FromEntity": "fn_1_406F8"
+    }
+   },
+   "HandleDispatch_4D200": {
+    "start": "0x4d200",
+    "end": "0x4d248",
+    "defines": {
+     "DispatchHandle": "fn_1_4D200",
+     "FromEntity": "fn_1_1329C"
+    }
+   },
+   "HandleDispatch_4D794": {
+    "start": "0x4d794",
+    "end": "0x4d7dc",
+    "defines": {
+     "DispatchHandle": "fn_1_4D794",
+     "FromEntity": "fn_1_4D7DC"
+    }
+   },
+   "HandleDispatch_4D884": {
+    "start": "0x4d884",
+    "end": "0x4d8cc",
+    "defines": {
+     "DispatchHandle": "fn_1_4D884",
+     "FromEntity": "fn_1_41654"
+    }
+   },
+   "HandleDispatch_65884": {
+    "start": "0x65884",
+    "end": "0x658cc",
+    "defines": {
+     "DispatchHandle": "fn_1_65884",
+     "FromEntity": "fn_1_658CC"
+    }
+   },
+   "HandleDispatch_802D0": {
+    "start": "0x802d0",
+    "end": "0x80318",
+    "defines": {
+     "DispatchHandle": "fn_1_802D0",
+     "FromEntity": "fn_1_7D5C0"
+    }
+   },
+   "HandleDispatch_80318": {
+    "start": "0x80318",
+    "end": "0x80360",
+    "defines": {
+     "DispatchHandle": "fn_1_80318",
+     "FromEntity": "fn_1_13D64"
+    }
+   },
+   "HandleDispatch_A740C": {
+    "start": "0xa740c",
+    "end": "0xa7454",
+    "defines": {
+     "DispatchHandle": "fn_1_A740C",
+     "FromEntity": "fn_1_54988"
+    }
+   },
+   "HandleDispatch_C5A54": {
+    "start": "0xc5a54",
+    "end": "0xc5a9c",
+    "defines": {
+     "DispatchHandle": "fn_1_C5A54",
+     "FromEntity": "fn_1_C5A9C"
+    }
+   },
+   "HandleDispatch_CF8B4": {
+    "start": "0xcf8b4",
+    "end": "0xcf8fc",
+    "defines": {
+     "DispatchHandle": "fn_1_CF8B4",
+     "FromEntity": "fn_1_CD0"
+    }
+   },
+   "HandleDispatch_DCB1C": {
+    "start": "0xdcb1c",
+    "end": "0xdcb64",
+    "defines": {
+     "DispatchHandle": "fn_1_DCB1C",
+     "FromEntity": "fn_1_7352C"
+    }
+   },
+   "HandleDispatch_DCB64": {
+    "start": "0xdcb64",
+    "end": "0xdcbac",
+    "defines": {
+     "DispatchHandle": "fn_1_DCB64",
+     "FromEntity": "fn_1_5F5A4"
+    }
+   },
+   "HandleDispatch_EA2E4": {
+    "start": "0xea2e4",
+    "end": "0xea32c",
+    "defines": {
+     "DispatchHandle": "fn_1_EA2E4",
+     "FromEntity": "fn_1_8BDFC"
+    }
+   },
+   "HandleDispatch_EAE40": {
+    "start": "0xeae40",
+    "end": "0xeae88",
+    "defines": {
+     "DispatchHandle": "fn_1_EAE40",
+     "FromEntity": "fn_1_EAE88"
+    }
+   },
+   "HandleDispatch_FA3E0": {
+    "start": "0xfa3e0",
+    "end": "0xfa428",
+    "defines": {
+     "DispatchHandle": "fn_1_FA3E0",
+     "FromEntity": "fn_1_4D8CC"
+    }
+   },
+   "HandleDispatch_FDE34": {
+    "start": "0xfde34",
+    "end": "0xfde7c",
+    "defines": {
+     "DispatchHandle": "fn_1_FDE34",
+     "FromEntity": "fn_1_40FFC"
+    }
+   },
+   "HandleDispatch_109358": {
+    "start": "0x109358",
+    "end": "0x1093a0",
+    "defines": {
+     "DispatchHandle": "fn_1_109358",
+     "FromEntity": "fn_1_3620"
+    }
+   },
+   "HandleDispatch_1095A8": {
+    "start": "0x1095a8",
+    "end": "0x1095f0",
+    "defines": {
+     "DispatchHandle": "fn_1_1095A8",
+     "FromEntity": "fn_1_61170"
+    }
+   },
+   "HandleDispatch_18B114": {
+    "start": "0x18b114",
+    "end": "0x18b15c",
+    "defines": {
+     "DispatchHandle": "fn_1_18B114",
+     "FromEntity": "fn_1_18B070"
+    }
+   },
+   "HandleDispatch_1A141C": {
+    "start": "0x1a141c",
+    "end": "0x1a1464",
+    "defines": {
+     "DispatchHandle": "fn_1_1A141C",
+     "FromEntity": "fn_1_40F54"
+    }
+   },
+   "HandleDispatch_1DB5D0": {
+    "start": "0x1db5d0",
+    "end": "0x1db618",
+    "defines": {
+     "DispatchHandle": "fn_1_1DB5D0",
+     "FromEntity": "fn_1_68E98"
+    }
+   },
+   "HandleDispatch_1DC074": {
+    "start": "0x1dc074",
+    "end": "0x1dc0bc",
+    "defines": {
+     "DispatchHandle": "fn_1_1DC074",
+     "FromEntity": "fn_1_1DC0BC"
+    }
+   },
+   "HandleDispatch_2E14C8": {
+    "start": "0x2e14c8",
+    "end": "0x2e1510",
+    "defines": {
+     "DispatchHandle": "fn_1_2E14C8",
+     "FromEntity": "fn_1_4403C"
+    }
+   },
+   "HandleDispatch_371490": {
+    "start": "0x371490",
+    "end": "0x3714d8",
+    "defines": {
+     "DispatchHandle": "fn_1_371490",
+     "FromEntity": "fn_1_8E73C"
+    }
+   }
+  }
+ }
+}
