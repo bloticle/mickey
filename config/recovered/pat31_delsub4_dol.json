@@ -1,0 +1,39 @@
+{
+ "Code/Engine/Common/DeleteSub4IfNonNull.cpp": {
+  "module": "dol",
+  "units": {
+   "dels4_DOL_80199DAC": {
+    "start": "0x80199DAC",
+    "end": "0x80199DC4",
+    "defines": {
+     "DeleteSub4IfNonNull": "fn_80199DAC",
+     "DtorTarget": "fn_80145F68"
+    }
+   },
+   "dels4_DOL_8019AD18": {
+    "start": "0x8019AD18",
+    "end": "0x8019AD30",
+    "defines": {
+     "DeleteSub4IfNonNull": "fn_8019AD18",
+     "DtorTarget": "fn_80145F68"
+    }
+   },
+   "dels4_DOL_801E208C": {
+    "start": "0x801E208C",
+    "end": "0x801E20A4",
+    "defines": {
+     "DeleteSub4IfNonNull": "fn_801E208C",
+     "DtorTarget": "fn_80145F68"
+    }
+   },
+   "dels4_DOL_80273188": {
+    "start": "0x80273188",
+    "end": "0x802731A0",
+    "defines": {
+     "DeleteSub4IfNonNull": "fn_80273188",
+     "DtorTarget": "fn_80145F68"
+    }
+   }
+  }
+ }
+}

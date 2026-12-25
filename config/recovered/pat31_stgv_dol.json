@@ -1,0 +1,39 @@
+{
+ "Code/Engine/Common/StoreGlobalValToOut.cpp": {
+  "module": "dol",
+  "units": {
+   "stgv_DOL_80145CC4": {
+    "start": "0x80145CC4",
+    "end": "0x80145CD4",
+    "defines": {
+     "StoreGlobalValToOut": "fn_80145CC4",
+     "GlobalVal": "lbl_8070AE80"
+    }
+   },
+   "stgv_DOL_801D503C": {
+    "start": "0x801D503C",
+    "end": "0x801D504C",
+    "defines": {
+     "StoreGlobalValToOut": "fn_801D503C",
+     "GlobalVal": "lbl_806ADAA8"
+    }
+   },
+   "stgv_DOL_803B3E04": {
+    "start": "0x803B3E04",
+    "end": "0x803B3E14",
+    "defines": {
+     "StoreGlobalValToOut": "fn_803B3E04",
+     "GlobalVal": "lbl_80696390"
+    }
+   },
+   "stgv_DOL_804992E8": {
+    "start": "0x804992E8",
+    "end": "0x804992F8",
+    "defines": {
+     "StoreGlobalValToOut": "fn_804992E8",
+     "GlobalVal": "lbl_80696390"
+    }
+   }
+  }
+ }
+}

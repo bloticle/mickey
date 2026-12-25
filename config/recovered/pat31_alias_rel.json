@@ -1,0 +1,79 @@
+{
+ "Code/Engine/Common/TailAlias.cpp": {
+  "module": "rel",
+  "units": {
+   "alias_REL_00362B24": {
+    "start": "0x00362B24",
+    "end": "0x00362B28",
+    "defines": {
+     "TailAlias": "fn_1_362B24",
+     "AliasTarget": "GetPaintThinnerEffect__28PaintThinnerCounterComponentCFv"
+    }
+   },
+   "alias_REL_00362B30": {
+    "start": "0x00362B30",
+    "end": "0x00362B34",
+    "defines": {
+     "TailAlias": "fn_1_362B30",
+     "AliasTarget": "GetPreserveStatus__28PaintThinnerCounterComponentCFv"
+    }
+   },
+   "alias_REL_00362B3C": {
+    "start": "0x00362B3C",
+    "end": "0x00362B40",
+    "defines": {
+     "TailAlias": "fn_1_362B3C",
+     "AliasTarget": "GetThinnerThreshold__28PaintThinnerCounterComponentCFv"
+    }
+   },
+   "alias_REL_00362B48": {
+    "start": "0x00362B48",
+    "end": "0x00362B4C",
+    "defines": {
+     "TailAlias": "fn_1_362B48",
+     "AliasTarget": "GetPaintThreshold__28PaintThinnerCounterComponentCFv"
+    }
+   },
+   "alias_REL_00362B54": {
+    "start": "0x00362B54",
+    "end": "0x00362B58",
+    "defines": {
+     "TailAlias": "fn_1_362B54",
+     "AliasTarget": "GetCounter__28PaintThinnerCounterComponentCFv"
+    }
+   },
+   "alias_REL_00388DF0": {
+    "start": "0x00388DF0",
+    "end": "0x00388DF4",
+    "defines": {
+     "TailAlias": "fn_1_388DF0",
+     "AliasTarget": "GetShouldBob__21PlayerPickupComponentCFv"
+    }
+   },
+   "alias_REL_00388DFC": {
+    "start": "0x00388DFC",
+    "end": "0x00388E00",
+    "defines": {
+     "TailAlias": "fn_1_388DFC",
+     "AliasTarget": "GetAutoAttractSpeed__21PlayerPickupComponentCFv"
+    }
+   },
+   "alias_REL_00388E08": {
+    "start": "0x00388E08",
+    "end": "0x00388E0C",
+    "defines": {
+     "TailAlias": "fn_1_388E08",
+     "AliasTarget": "GetAutoAttractRadius__21PlayerPickupComponentCFv"
+    }
+   },
+   "alias_REL_00388E14": {
+    "start": "0x00388E14",
+    "end": "0x00388E18",
+    "defines": {
+     "TailAlias": "fn_1_388E14",
+     "AliasTarget": "GetAutoAttracts__21PlayerPickupComponentCFv"
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,39 @@
+{
+ "Code/Engine/Common/RotateArgsForward3.cpp": {
+  "module": "dol",
+  "units": {
+   "rot3_DOL_8044C47C": {
+    "start": "0x8044C47C",
+    "end": "0x8044C490",
+    "defines": {
+     "RotateArgsForward3": "fn_8044C47C",
+     "ForwardTarget": "fn_805AE930"
+    }
+   },
+   "rot3_DOL_804C6128": {
+    "start": "0x804C6128",
+    "end": "0x804C613C",
+    "defines": {
+     "RotateArgsForward3": "fn_804C6128",
+     "ForwardTarget": "fn_804C613C"
+    }
+   },
+   "rot3_DOL_804F0098": {
+    "start": "0x804F0098",
+    "end": "0x804F00AC",
+    "defines": {
+     "RotateArgsForward3": "fn_804F0098",
+     "ForwardTarget": "fn_805AEA90"
+    }
+   },
+   "rot3_DOL_804FBE54": {
+    "start": "0x804FBE54",
+    "end": "0x804FBE68",
+    "defines": {
+     "RotateArgsForward3": "fn_804FBE54",
+     "ForwardTarget": "fn_805AE960"
+    }
+   }
+  }
+ }
+}

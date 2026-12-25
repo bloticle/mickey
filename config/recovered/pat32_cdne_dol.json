@@ -1,0 +1,31 @@
+{
+ "Code/Engine/Common/CallIfDerefNotEqual.cpp": {
+  "module": "dol",
+  "units": {
+   "cdne_DOL_801EBE50": {
+    "start": "0x801EBE50",
+    "end": "0x801EBE68",
+    "defines": {
+     "CallIfDerefNotEqual": "fn_801EBE50",
+     "ForwardTarget": "fn_80203C94"
+    }
+   },
+   "cdne_DOL_801F513C": {
+    "start": "0x801F513C",
+    "end": "0x801F5154",
+    "defines": {
+     "CallIfDerefNotEqual": "fn_801F513C",
+     "ForwardTarget": "fn_80203C94"
+    }
+   },
+   "cdne_DOL_801FE448": {
+    "start": "0x801FE448",
+    "end": "0x801FE460",
+    "defines": {
+     "CallIfDerefNotEqual": "fn_801FE448",
+     "ForwardTarget": "fn_80203C94"
+    }
+   }
+  }
+ }
+}

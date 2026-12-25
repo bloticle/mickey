@@ -1,0 +1,34 @@
+{
+ "Code/Engine/Common/ZeroTwoGlobals.cpp": {
+  "module": "dol",
+  "units": {
+   "z2g_DOL_80646E70": {
+    "start": "0x80646E70",
+    "end": "0x80646E88",
+    "defines": {
+     "ZeroTwoGlobals": "fn_80646E70",
+     "Global0": "lbl_807D1334",
+     "Global1": "lbl_807D1978"
+    }
+   },
+   "z2g_DOL_806486B0": {
+    "start": "0x806486B0",
+    "end": "0x806486C8",
+    "defines": {
+     "ZeroTwoGlobals": "fn_806486B0",
+     "Global0": "lbl_807D1984",
+     "Global1": "lbl_807D1E48"
+    }
+   },
+   "z2g_DOL_80649E30": {
+    "start": "0x80649E30",
+    "end": "0x80649E48",
+    "defines": {
+     "ZeroTwoGlobals": "fn_80649E30",
+     "Global0": "lbl_807D1E50",
+     "Global1": "lbl_807D1E54"
+    }
+   }
+  }
+ }
+}

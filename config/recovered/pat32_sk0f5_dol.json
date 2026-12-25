@@ -1,0 +1,31 @@
+{
+ "Code/Engine/Common/SkipArg0Forward5.cpp": {
+  "module": "dol",
+  "units": {
+   "sk0f5_DOL_8022C630": {
+    "start": "0x8022C630",
+    "end": "0x8022C648",
+    "defines": {
+     "SkipArg0Forward5": "fn_8022C630",
+     "ForwardTarget": "fn_8022C648"
+    }
+   },
+   "sk0f5_DOL_8022E9A0": {
+    "start": "0x8022E9A0",
+    "end": "0x8022E9B8",
+    "defines": {
+     "SkipArg0Forward5": "fn_8022E9A0",
+     "ForwardTarget": "fn_8022C648"
+    }
+   },
+   "sk0f5_DOL_8023EA54": {
+    "start": "0x8023EA54",
+    "end": "0x8023EA6C",
+    "defines": {
+     "SkipArg0Forward5": "fn_8023EA54",
+     "ForwardTarget": "fn_8023E6B4"
+    }
+   }
+  }
+ }
+}

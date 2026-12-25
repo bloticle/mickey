@@ -1,0 +1,111 @@
+{
+ "Code/Engine/Common/TailAlias.cpp": {
+  "module": "dol",
+  "units": {
+   "alias_DOL_80144258": {
+    "start": "0x80144258",
+    "end": "0x8014425C",
+    "defines": {
+     "TailAlias": "fn_80144258",
+     "AliasTarget": "strcmp"
+    }
+   },
+   "alias_DOL_80144370": {
+    "start": "0x80144370",
+    "end": "0x80144374",
+    "defines": {
+     "TailAlias": "fn_80144370",
+     "AliasTarget": "strcpy"
+    }
+   },
+   "alias_DOL_80144384": {
+    "start": "0x80144384",
+    "end": "0x80144388",
+    "defines": {
+     "TailAlias": "fn_80144384",
+     "AliasTarget": "strlen"
+    }
+   },
+   "alias_DOL_801443C0": {
+    "start": "0x801443C0",
+    "end": "0x801443C4",
+    "defines": {
+     "TailAlias": "fn_801443C0",
+     "AliasTarget": "strchr"
+    }
+   },
+   "alias_DOL_801444CC": {
+    "start": "0x801444CC",
+    "end": "0x801444D0",
+    "defines": {
+     "TailAlias": "fn_801444CC",
+     "AliasTarget": "memcpy"
+    }
+   },
+   "alias_DOL_801444D0": {
+    "start": "0x801444D0",
+    "end": "0x801444D4",
+    "defines": {
+     "TailAlias": "fn_801444D0",
+     "AliasTarget": "memmove"
+    }
+   },
+   "alias_DOL_801444D4": {
+    "start": "0x801444D4",
+    "end": "0x801444D8",
+    "defines": {
+     "TailAlias": "fn_801444D4",
+     "AliasTarget": "memset"
+    }
+   },
+   "alias_DOL_80159400": {
+    "start": "0x80159400",
+    "end": "0x80159404",
+    "defines": {
+     "TailAlias": "fn_80159400",
+     "AliasTarget": "memcpy"
+    }
+   },
+   "alias_DOL_80159404": {
+    "start": "0x80159404",
+    "end": "0x80159408",
+    "defines": {
+     "TailAlias": "fn_80159404",
+     "AliasTarget": "memset"
+    }
+   },
+   "alias_DOL_80163E9C": {
+    "start": "0x80163E9C",
+    "end": "0x80163EA0",
+    "defines": {
+     "TailAlias": "fn_80163E9C",
+     "AliasTarget": "OSGetTime"
+    }
+   },
+   "alias_DOL_80503888": {
+    "start": "0x80503888",
+    "end": "0x8050388C",
+    "defines": {
+     "TailAlias": "fn_80503888",
+     "AliasTarget": "OSGetTick"
+    }
+   },
+   "alias_DOL_80642FD0": {
+    "start": "0x80642FD0",
+    "end": "0x80642FD4",
+    "defines": {
+     "TailAlias": "fn_80642FD0",
+     "AliasTarget": "vsnprintf"
+    }
+   },
+   "alias_DOL_80642FE0": {
+    "start": "0x80642FE0",
+    "end": "0x80642FE4",
+    "defines": {
+     "TailAlias": "fn_80642FE0",
+     "AliasTarget": "strlen"
+    }
+   }
+  }
+ }
+}

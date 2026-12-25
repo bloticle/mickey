@@ -1,0 +1,28 @@
+{
+ "Code/Engine/Common/InitHeader12.cpp": {
+  "module": "dol",
+  "units": {
+   "inih12_DOL_800F7C7C": {
+    "start": "0x800F7C7C",
+    "end": "0x800F7C94",
+    "defines": {
+     "InitHeader12": "fn_800F7C7C"
+    }
+   },
+   "inih12_DOL_805CABA0": {
+    "start": "0x805CABA0",
+    "end": "0x805CABB8",
+    "defines": {
+     "InitHeader12": "fn_805CABA0"
+    }
+   },
+   "inih12_DOL_806401E0": {
+    "start": "0x806401E0",
+    "end": "0x806401F8",
+    "defines": {
+     "InitHeader12": "fn_806401E0"
+    }
+   }
+  }
+ }
+}

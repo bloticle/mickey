@@ -1,0 +1,39 @@
+{
+ "Code/Engine/Common/InitOneAndGlobalPtr.cpp": {
+  "module": "dol",
+  "units": {
+   "i1gp_DOL_8003AF84": {
+    "start": "0x8003AF84",
+    "end": "0x8003AF9C",
+    "defines": {
+     "InitOneAndGlobalPtr": "fn_8003AF84",
+     "GlobalSym": "lbl_806A0A64"
+    }
+   },
+   "i1gp_DOL_80056C58": {
+    "start": "0x80056C58",
+    "end": "0x80056C70",
+    "defines": {
+     "InitOneAndGlobalPtr": "fn_80056C58",
+     "GlobalSym": "lbl_806A361C"
+    }
+   },
+   "i1gp_DOL_80526414": {
+    "start": "0x80526414",
+    "end": "0x8052642C",
+    "defines": {
+     "InitOneAndGlobalPtr": "fn_80526414",
+     "GlobalSym": "lbl_806D7904"
+    }
+   },
+   "i1gp_DOL_8052F204": {
+    "start": "0x8052F204",
+    "end": "0x8052F21C",
+    "defines": {
+     "InitOneAndGlobalPtr": "fn_8052F204",
+     "GlobalSym": "lbl_806D8030"
+    }
+   }
+  }
+ }
+}

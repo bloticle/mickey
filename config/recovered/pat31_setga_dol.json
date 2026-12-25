@@ -1,0 +1,43 @@
+{
+ "Code/Engine/Common/SetGlobalToAddr.cpp": {
+  "module": "dol",
+  "units": {
+   "setga_DOL_80633EB0": {
+    "start": "0x80633EB0",
+    "end": "0x80633EC4",
+    "defines": {
+     "SetGlobalToAddr": "fn_80633EB0",
+     "GlobalSrc": "lbl_807D1258",
+     "GlobalDst": "lbl_807D1220"
+    }
+   },
+   "setga_DOL_8063A700": {
+    "start": "0x8063A700",
+    "end": "0x8063A714",
+    "defines": {
+     "SetGlobalToAddr": "fn_8063A700",
+     "GlobalSrc": "lbl_807D1258",
+     "GlobalDst": "lbl_807D1260"
+    }
+   },
+   "setga_DOL_8063BB80": {
+    "start": "0x8063BB80",
+    "end": "0x8063BB94",
+    "defines": {
+     "SetGlobalToAddr": "fn_8063BB80",
+     "GlobalSrc": "lbl_807D1258",
+     "GlobalDst": "lbl_807D1268"
+    }
+   },
+   "setga_DOL_8063E1B0": {
+    "start": "0x8063E1B0",
+    "end": "0x8063E1C4",
+    "defines": {
+     "SetGlobalToAddr": "fn_8063E1B0",
+     "GlobalSrc": "lbl_807D1258",
+     "GlobalDst": "lbl_807D1270"
+    }
+   }
+  }
+ }
+}

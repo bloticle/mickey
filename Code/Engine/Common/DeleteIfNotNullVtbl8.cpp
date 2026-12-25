@@ -1,9 +1,6 @@
 // Null-checked deleting destructor call via vtable slot +8.
 
 struct VirtDtorObj {
-    virtual void Slot0();
-    virtual void Slot4();
-    virtual void Slot8();
     virtual void Delete(int flags);
 };
 

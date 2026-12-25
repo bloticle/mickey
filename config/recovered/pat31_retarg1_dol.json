@@ -1,0 +1,35 @@
+{
+ "Code/Engine/Common/ReturnArg1.cpp": {
+  "module": "dol",
+  "units": {
+   "reta1_DOL_8000B7EC": {
+    "start": "0x8000B7EC",
+    "end": "0x8000B7F4",
+    "defines": {
+     "ReturnArg1": "fn_8000B7EC"
+    }
+   },
+   "reta1_DOL_8000B7F4": {
+    "start": "0x8000B7F4",
+    "end": "0x8000B7FC",
+    "defines": {
+     "ReturnArg1": "fn_8000B7F4"
+    }
+   },
+   "reta1_DOL_801A164C": {
+    "start": "0x801A164C",
+    "end": "0x801A1654",
+    "defines": {
+     "ReturnArg1": "fn_801A164C"
+    }
+   },
+   "reta1_DOL_802B19EC": {
+    "start": "0x802B19EC",
+    "end": "0x802B19F4",
+    "defines": {
+     "ReturnArg1": "fn_802B19EC"
+    }
+   }
+  }
+ }
+}

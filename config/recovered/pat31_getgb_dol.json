@@ -1,0 +1,43 @@
+{
+ "Code/Engine/Common/GetGlobalByte.cpp": {
+  "module": "dol",
+  "units": {
+   "getgb_DOL_80029F68": {
+    "start": "0x80029F68",
+    "end": "0x80029F70",
+    "defines": {
+     "GetGlobalByte": "fn_80029F68",
+     "GlobalByte": "lbl_806FD268"
+    }
+   },
+   "getgb_DOL_80300150": {
+    "start": "0x80300150",
+    "end": "0x80300158",
+    "defines": {
+     "GetGlobalByte": "fn_80300150",
+     "GlobalByte": "lbl_806FD2D4"
+    }
+   },
+   "getgb_DOL_80366E90": {
+    "start": "0x80366E90",
+    "end": "0x80366E98",
+    "defines": {
+     "GetGlobalByte": "fn_80366E90",
+     "GlobalByte": "lbl_806FD33C"
+    }
+   },
+   "getgb_DOL_805B04C0": {
+    "start": "0x805B04C0",
+    "end": "0x805B04C8",
+    "defines": {
+     "GetGlobalByte": "fn_805B04C0",
+     "GlobalByte": "lbl_806FD631"
+    }
+   }
+  },
+  "flags": [
+   "-sdata",
+   "8"
+  ]
+ }
+}

@@ -1,0 +1,39 @@
+{
+ "Code/Engine/Common/SwapWithPlus10Forward.cpp": {
+  "module": "dol",
+  "units": {
+   "swp10_DOL_802BBFFC": {
+    "start": "0x802BBFFC",
+    "end": "0x802BC00C",
+    "defines": {
+     "SwapWithPlus10Forward": "fn_802BBFFC",
+     "ForwardTarget": "fn_8014EAA8"
+    }
+   },
+   "swp10_DOL_802BC00C": {
+    "start": "0x802BC00C",
+    "end": "0x802BC01C",
+    "defines": {
+     "SwapWithPlus10Forward": "fn_802BC00C",
+     "ForwardTarget": "fn_8014E8A8"
+    }
+   },
+   "swp10_DOL_802BC01C": {
+    "start": "0x802BC01C",
+    "end": "0x802BC02C",
+    "defines": {
+     "SwapWithPlus10Forward": "fn_802BC01C",
+     "ForwardTarget": "fn_8014E980"
+    }
+   },
+   "swp10_DOL_802BC040": {
+    "start": "0x802BC040",
+    "end": "0x802BC050",
+    "defines": {
+     "SwapWithPlus10Forward": "fn_802BC040",
+     "ForwardTarget": "fn_8014E750"
+    }
+   }
+  }
+ }
+}

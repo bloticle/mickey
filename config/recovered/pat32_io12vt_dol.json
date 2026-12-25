@@ -1,0 +1,31 @@
+{
+ "Code/Engine/Common/InitObj12Vtbl.cpp": {
+  "module": "dol",
+  "units": {
+   "io12vt_DOL_8003BCB4": {
+    "start": "0x8003BCB4",
+    "end": "0x8003BCCC",
+    "defines": {
+     "InitObj12Vtbl": "fn_8003BCB4",
+     "VtblSym": "lbl_806A0A70"
+    }
+   },
+   "io12vt_DOL_80093EC4": {
+    "start": "0x80093EC4",
+    "end": "0x80093EDC",
+    "defines": {
+     "InitObj12Vtbl": "fn_80093EC4",
+     "VtblSym": "lbl_806A5A60"
+    }
+   },
+   "io12vt_DOL_80103540": {
+    "start": "0x80103540",
+    "end": "0x80103558",
+    "defines": {
+     "InitObj12Vtbl": "fn_80103540",
+     "VtblSym": "lbl_806A81B0"
+    }
+   }
+  }
+ }
+}

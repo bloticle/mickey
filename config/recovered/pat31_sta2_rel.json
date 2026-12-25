@@ -1,0 +1,42 @@
+{
+ "Code/Engine/Common/StoreArg2ToOut.cpp": {
+  "module": "rel",
+  "units": {
+   "sta2_REL_0017C3B0": {
+    "start": "0x0017C3B0",
+    "end": "0x0017C3B8",
+    "defines": {
+     "StoreArg2ToOut": "fn_1_17C3B0"
+    }
+   },
+   "sta2_REL_0017C518": {
+    "start": "0x0017C518",
+    "end": "0x0017C520",
+    "defines": {
+     "StoreArg2ToOut": "fn_1_17C518"
+    }
+   },
+   "sta2_REL_0017C680": {
+    "start": "0x0017C680",
+    "end": "0x0017C688",
+    "defines": {
+     "StoreArg2ToOut": "fn_1_17C680"
+    }
+   },
+   "sta2_REL_0017C7E8": {
+    "start": "0x0017C7E8",
+    "end": "0x0017C7F0",
+    "defines": {
+     "StoreArg2ToOut": "fn_1_17C7E8"
+    }
+   },
+   "sta2_REL_0017C950": {
+    "start": "0x0017C950",
+    "end": "0x0017C958",
+    "defines": {
+     "StoreArg2ToOut": "fn_1_17C950"
+    }
+   }
+  }
+ }
+}

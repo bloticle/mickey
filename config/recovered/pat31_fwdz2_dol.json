@@ -1,0 +1,39 @@
+{
+ "Code/Engine/Common/ForwardInsertZeroArg2.cpp": {
+  "module": "dol",
+  "units": {
+   "fwdz2_DOL_801759BC": {
+    "start": "0x801759BC",
+    "end": "0x801759C8",
+    "defines": {
+     "ForwardInsertZeroArg2": "fn_801759BC",
+     "ForwardTarget": "fn_8017404C"
+    }
+   },
+   "fwdz2_DOL_80178F68": {
+    "start": "0x80178F68",
+    "end": "0x80178F74",
+    "defines": {
+     "ForwardInsertZeroArg2": "fn_80178F68",
+     "ForwardTarget": "fn_80177318"
+    }
+   },
+   "fwdz2_DOL_8017C614": {
+    "start": "0x8017C614",
+    "end": "0x8017C620",
+    "defines": {
+     "ForwardInsertZeroArg2": "fn_8017C614",
+     "ForwardTarget": "fn_8017ACB0"
+    }
+   },
+   "fwdz2_DOL_8017FAF0": {
+    "start": "0x8017FAF0",
+    "end": "0x8017FAFC",
+    "defines": {
+     "ForwardInsertZeroArg2": "fn_8017FAF0",
+     "ForwardTarget": "fn_8017DF1C"
+    }
+   }
+  }
+ }
+}

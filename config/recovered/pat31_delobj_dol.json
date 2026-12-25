@@ -1,0 +1,39 @@
+{
+ "Code/Engine/Common/DeleteObjIfNonNull.cpp": {
+  "module": "dol",
+  "units": {
+   "delo_DOL_801D39D4": {
+    "start": "0x801D39D4",
+    "end": "0x801D39E8",
+    "defines": {
+     "DeleteObjIfNonNull": "fn_801D39D4",
+     "DtorTarget": "fn_801D3684"
+    }
+   },
+   "delo_DOL_801E69DC": {
+    "start": "0x801E69DC",
+    "end": "0x801E69F0",
+    "defines": {
+     "DeleteObjIfNonNull": "fn_801E69DC",
+     "DtorTarget": "fn_80145F68"
+    }
+   },
+   "delo_DOL_802098D0": {
+    "start": "0x802098D0",
+    "end": "0x802098E4",
+    "defines": {
+     "DeleteObjIfNonNull": "fn_802098D0",
+     "DtorTarget": "fn_80145F68"
+    }
+   },
+   "delo_DOL_80226494": {
+    "start": "0x80226494",
+    "end": "0x802264A8",
+    "defines": {
+     "DeleteObjIfNonNull": "fn_80226494",
+     "DtorTarget": "fn_80145F68"
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,28 @@
+{
+ "Code/Engine/Common/DeleteIfNotNullVtbl8.cpp": {
+  "module": "dol",
+  "units": {
+   "delv8_DOL_80236608": {
+    "start": "0x80236608",
+    "end": "0x80236628",
+    "defines": {
+     "DeleteIfNotNullVtbl8": "fn_80236608"
+    }
+   },
+   "delv8_DOL_802A2BA4": {
+    "start": "0x802A2BA4",
+    "end": "0x802A2BC4",
+    "defines": {
+     "DeleteIfNotNullVtbl8": "fn_802A2BA4"
+    }
+   },
+   "delv8_DOL_8048AAF0": {
+    "start": "0x8048AAF0",
+    "end": "0x8048AB10",
+    "defines": {
+     "DeleteIfNotNullVtbl8": "fn_8048AAF0"
+    }
+   }
+  }
+ }
+}
