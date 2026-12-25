@@ -549,6 +549,10 @@ Code/ThirdParty/MSL/s_tanh.c:
 Code/ThirdParty/MSL/w_math.c:
     .text start:0x800249D0 end:0x800249F8
 
+Code/ThirdParty/Gamebryo/NiAnimation/NiEvaluatorSPData.cpp:
+    .text start:0x803E6534 end:0x803E658C
+    .data start:0x806CD708 end:0x806CD718
+
 Code/ThirdParty/Gamebryo/NiAnimation/NiInterpolatorConverter.cpp:
     .text start:0x803EFA38 end:0x803F1558
     .rodata start:0x80691E30 end:0x80691E3C
@@ -628,6 +632,10 @@ Code/ThirdParty/Gamebryo/NiMain/NiPoint3.cpp:
     .text start:0x80488A4C end:0x80488CB8
     .rodata start:0x80696C30 end:0x80696C48
     .bss start:0x80767140 end:0x8076717C
+
+Code/ThirdParty/Gamebryo/NiMain/NiPrimitiveType.cpp:
+    .text start:0x80488FF4 end:0x80489064
+    .rodata start:0x80696C80 end:0x80696CF0
 
 Code/ThirdParty/Gamebryo/NiMain/NiObjectGroup.cpp:
     .text start:0x8047B700 end:0x8047B7C8
