@@ -1,0 +1,56 @@
+{
+ "Code/Engine/Common/CopyAllocKeyArray20.cpp": {
+  "module": "dol",
+  "flags": [
+   "-O4,s",
+   "-use_lmw_stmw",
+   "on"
+  ],
+  "units": {
+   "keyarr20_DOL_803F7F94": {
+    "start": "0x803F7F94",
+    "end": "0x803F8024",
+    "defines": {
+     "CopyAllocKeyArray20": "fn_803F7F94",
+     "__construct_new_array": "fn_8000D334",
+     "ElemCtor": "fn_803D7B8C",
+     "ElemDtor": "fn_803D7B48",
+     "ElemCopy": "fn_803F8024"
+    }
+   },
+   "keyarr20_DOL_803F933C": {
+    "start": "0x803F933C",
+    "end": "0x803F93CC",
+    "defines": {
+     "CopyAllocKeyArray20": "fn_803F933C",
+     "__construct_new_array": "fn_8000D334",
+     "ElemCtor": "fn_803F9010",
+     "ElemDtor": "fn_803F900C",
+     "ElemCopy": "fn_803F93CC"
+    }
+   },
+   "keyarr20_DOL_8041BB90": {
+    "start": "0x8041BB90",
+    "end": "0x8041BC20",
+    "defines": {
+     "CopyAllocKeyArray20": "fn_8041BB90",
+     "__construct_new_array": "fn_8000D334",
+     "ElemCtor": "fn_8041B830",
+     "ElemDtor": "fn_8041B82C",
+     "ElemCopy": "fn_8041BC20"
+    }
+   },
+   "keyarr20_DOL_8041CEA0": {
+    "start": "0x8041CEA0",
+    "end": "0x8041CF30",
+    "defines": {
+     "CopyAllocKeyArray20": "fn_8041CEA0",
+     "__construct_new_array": "fn_8000D334",
+     "ElemCtor": "fn_8041CB44",
+     "ElemDtor": "fn_8041CB40",
+     "ElemCopy": "fn_8041CF30"
+    }
+   }
+  }
+ }
+}

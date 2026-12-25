@@ -1,0 +1,47 @@
+{
+ "Code/Engine/Common/SkipToNeedle.cpp": {
+  "module": "rel",
+  "units": {
+   "skipneedle_REL_46F30C": {
+    "start": "0x46F30C",
+    "end": "0x46F3D4",
+    "defines": {
+     "SkipToNeedle": "fn_1_46F30C",
+     "Needle": "lbl_1_data_47754",
+     "strncmp": "fn_80024AF0"
+    }
+   },
+   "skipneedle_REL_46F428": {
+    "start": "0x46F428",
+    "end": "0x46F4F0",
+    "defines": {
+     "SkipToNeedle": "fn_1_46F428",
+     "Needle": "lbl_1_data_47758",
+     "strncmp": "fn_80024AF0"
+    }
+   },
+   "skipneedle_REL_46FE88": {
+    "start": "0x46FE88",
+    "end": "0x46FF50",
+    "defines": {
+     "SkipToNeedle": "fn_1_46FE88",
+     "Needle": "lbl_1_data_4774C",
+     "strncmp": "fn_80024AF0"
+    }
+   },
+   "skipneedle_REL_46FFA4": {
+    "start": "0x46FFA4",
+    "end": "0x47006C",
+    "defines": {
+     "SkipToNeedle": "fn_1_46FFA4",
+     "Needle": "lbl_1_data_47750",
+     "strncmp": "fn_80024AF0"
+    }
+   }
+  },
+  "flags": [
+   "-schedule",
+   "off"
+  ]
+ }
+}
