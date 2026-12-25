@@ -1,0 +1,47 @@
+{
+ "Code/Engine/Common/LookupAndCall.cpp": {
+  "module": "rel",
+  "units": {
+   "lkpcall_REL_16B804": {
+    "start": "0x16B804",
+    "end": "0x16B880",
+    "defines": {
+     "LookupAndCall": "fn_1_16B804",
+     "GetObj": "fn_8047C14C",
+     "FindSub": "fn_1_16DF10",
+     "CallSub": "fn_1_16DF04"
+    }
+   },
+   "lkpcall_REL_1704C0": {
+    "start": "0x1704C0",
+    "end": "0x17053C",
+    "defines": {
+     "LookupAndCall": "fn_1_1704C0",
+     "GetObj": "fn_8047C14C",
+     "FindSub": "fn_1_16DFA8",
+     "CallSub": "fn_1_16DF9C"
+    }
+   },
+   "lkpcall_REL_17053C": {
+    "start": "0x17053C",
+    "end": "0x1705B8",
+    "defines": {
+     "LookupAndCall": "fn_1_17053C",
+     "GetObj": "fn_8047C14C",
+     "FindSub": "fn_1_16DE78",
+     "CallSub": "fn_1_16DE6C"
+    }
+   },
+   "lkpcall_REL_1799B0": {
+    "start": "0x1799B0",
+    "end": "0x179A2C",
+    "defines": {
+     "LookupAndCall": "fn_1_1799B0",
+     "GetObj": "fn_8047C14C",
+     "FindSub": "fn_1_16E070",
+     "CallSub": "fn_1_16E034"
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,97 @@
+{
+ "Code/Engine/Common/RBTreeInsert.cpp": {
+  "module": "rel",
+  "flags": [
+   "-O4,s",
+   "-use_lmw_stmw",
+   "on"
+  ],
+  "units": {
+   "rbinsert_REL_17C250": {
+    "start": "0x17C250",
+    "end": "0x17C3A0",
+    "defines": {
+     "RBTreeInsert": "fn_1_17C250",
+     "MsgFmt": "lbl_8069F2E8",
+     "ErrMaxSize": "lbl_1_rodata_FA20",
+     "ErrAllocFail": "lbl_1_data_FB74",
+     "LogError": "fn_800173B8",
+     "Abort": "fn_800200FC",
+     "AllocMem": "fn_8000B7FC",
+     "FreeMem": "fn_8000B8A4",
+     "WrapNode": "fn_1_17C3B0",
+     "MakeGuard": "fn_1_17C3A0",
+     "Rebalance": "fn_1_17C958"
+    }
+   },
+   "rbinsert_REL_17C3B8": {
+    "start": "0x17C3B8",
+    "end": "0x17C508",
+    "defines": {
+     "RBTreeInsert": "fn_1_17C3B8",
+     "MsgFmt": "lbl_8069F2E8",
+     "ErrMaxSize": "lbl_1_rodata_FA20",
+     "ErrAllocFail": "lbl_1_data_FB58",
+     "LogError": "fn_800173B8",
+     "Abort": "fn_800200FC",
+     "AllocMem": "fn_8000B7FC",
+     "FreeMem": "fn_8000B8A4",
+     "WrapNode": "fn_1_17C518",
+     "MakeGuard": "fn_1_17C508",
+     "Rebalance": "fn_1_17C958"
+    }
+   },
+   "rbinsert_REL_17C520": {
+    "start": "0x17C520",
+    "end": "0x17C670",
+    "defines": {
+     "RBTreeInsert": "fn_1_17C520",
+     "MsgFmt": "lbl_8069F2E8",
+     "ErrMaxSize": "lbl_1_rodata_FA20",
+     "ErrAllocFail": "lbl_1_data_FB3C",
+     "LogError": "fn_800173B8",
+     "Abort": "fn_800200FC",
+     "AllocMem": "fn_8000B7FC",
+     "FreeMem": "fn_8000B8A4",
+     "WrapNode": "fn_1_17C680",
+     "MakeGuard": "fn_1_17C670",
+     "Rebalance": "fn_1_17C958"
+    }
+   },
+   "rbinsert_REL_17C688": {
+    "start": "0x17C688",
+    "end": "0x17C7D8",
+    "defines": {
+     "RBTreeInsert": "fn_1_17C688",
+     "MsgFmt": "lbl_8069F2E8",
+     "ErrMaxSize": "lbl_1_rodata_FA20",
+     "ErrAllocFail": "lbl_1_data_FB20",
+     "LogError": "fn_800173B8",
+     "Abort": "fn_800200FC",
+     "AllocMem": "fn_8000B7FC",
+     "FreeMem": "fn_8000B8A4",
+     "WrapNode": "fn_1_17C7E8",
+     "MakeGuard": "fn_1_17C7D8",
+     "Rebalance": "fn_1_17C958"
+    }
+   },
+   "rbinsert_REL_17C7F0": {
+    "start": "0x17C7F0",
+    "end": "0x17C940",
+    "defines": {
+     "RBTreeInsert": "fn_1_17C7F0",
+     "MsgFmt": "lbl_8069F2E8",
+     "ErrMaxSize": "lbl_1_rodata_FA20",
+     "ErrAllocFail": "lbl_1_data_FB04",
+     "LogError": "fn_800173B8",
+     "Abort": "fn_800200FC",
+     "AllocMem": "fn_8000B7FC",
+     "FreeMem": "fn_8000B8A4",
+     "WrapNode": "fn_1_17C950",
+     "MakeGuard": "fn_1_17C940",
+     "Rebalance": "fn_1_17C958"
+    }
+   }
+  }
+ }
+}
