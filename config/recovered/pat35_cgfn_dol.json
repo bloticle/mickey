@@ -1,0 +1,23 @@
+{
+ "Code/Engine/Common/CallGlobalFnIfNonNull.cpp": {
+  "module": "dol",
+  "units": {
+   "cgfn_DOL_802FFAB8": {
+    "start": "0x802FFAB8",
+    "end": "0x802FFAD4",
+    "defines": {
+     "CallGlobalFnIfNonNull": "fn_802FFAB8",
+     "GlobalFn": "lbl_80715E68"
+    }
+   },
+   "cgfn_DOL_802FFAD4": {
+    "start": "0x802FFAD4",
+    "end": "0x802FFAF0",
+    "defines": {
+     "CallGlobalFnIfNonNull": "fn_802FFAD4",
+     "GlobalFn": "lbl_80715E6C"
+    }
+   }
+  }
+ }
+}

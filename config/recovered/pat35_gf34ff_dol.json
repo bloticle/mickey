@@ -1,0 +1,21 @@
+{
+ "Code/Engine/Common/GetField34OrFFFF.cpp": {
+  "module": "dol",
+  "units": {
+   "gf34ff_DOL_803C5048": {
+    "start": "0x803C5048",
+    "end": "0x803C5064",
+    "defines": {
+     "GetField34OrFFFF": "fn_803C5048"
+    }
+   },
+   "gf34ff_DOL_803C6A94": {
+    "start": "0x803C6A94",
+    "end": "0x803C6AB0",
+    "defines": {
+     "GetField34OrFFFF": "fn_803C6A94"
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "Code/Engine/Common/GetNestedByte14.cpp": {
+  "module": "dol",
+  "units": {
+   "gnb14_DOL_804087DC": {
+    "start": "0x804087DC",
+    "end": "0x804087F8",
+    "defines": {
+     "GetNestedByte14": "fn_804087DC"
+    }
+   },
+   "gnb14_DOL_80410BC4": {
+    "start": "0x80410BC4",
+    "end": "0x80410BE0",
+    "defines": {
+     "GetNestedByte14": "fn_80410BC4"
+    }
+   }
+  }
+ }
+}

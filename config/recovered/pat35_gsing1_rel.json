@@ -1,0 +1,38 @@
+{
+ "Code/Engine/Common/CallGlobalSingletonArg1.cpp": {
+  "module": "rel",
+  "units": {
+   "gsing1_REL_0021D8F0": {
+    "start": "0x0021D8F0",
+    "end": "0x0021D900",
+    "defines": {
+     "CallGlobalSingletonArg1": "fn_1_21D8F0",
+     "GlobalSingleton": "lbl_1_bss_1D244",
+     "ForwardTarget": "fn_1_21DBE8"
+    }
+   },
+   "gsing1_REL_0021D900": {
+    "start": "0x0021D900",
+    "end": "0x0021D910",
+    "defines": {
+     "CallGlobalSingletonArg1": "fn_1_21D900",
+     "GlobalSingleton": "lbl_1_bss_1D244",
+     "ForwardTarget": "fn_1_21DCA8"
+    }
+   },
+   "gsing1_REL_0021D910": {
+    "start": "0x0021D910",
+    "end": "0x0021D920",
+    "defines": {
+     "CallGlobalSingletonArg1": "fn_1_21D910",
+     "GlobalSingleton": "lbl_1_bss_1D244",
+     "ForwardTarget": "fn_1_21DD8C"
+    }
+   }
+  },
+  "flags": [
+   "-sdata",
+   "0"
+  ]
+ }
+}

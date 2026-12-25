@@ -1,0 +1,28 @@
+{
+ "Code/Engine/Common/IsDerefZero.cpp": {
+  "module": "rel",
+  "units": {
+   "idz_REL_002B3530": {
+    "start": "0x002B3530",
+    "end": "0x002B3540",
+    "defines": {
+     "IsDerefZero": "fn_1_2B3530"
+    }
+   },
+   "idz_REL_002B35F8": {
+    "start": "0x002B35F8",
+    "end": "0x002B3608",
+    "defines": {
+     "IsDerefZero": "fn_1_2B35F8"
+    }
+   },
+   "idz_REL_002B36B8": {
+    "start": "0x002B36B8",
+    "end": "0x002B36C8",
+    "defines": {
+     "IsDerefZero": "fn_1_2B36B8"
+    }
+   }
+  }
+ }
+}

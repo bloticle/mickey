@@ -1,0 +1,23 @@
+{
+ "Code/Engine/Common/CallWithField8IfBothNonNull.cpp": {
+  "module": "dol",
+  "units": {
+   "cf8bn_DOL_802A530C": {
+    "start": "0x802A530C",
+    "end": "0x802A5328",
+    "defines": {
+     "CallWithField8IfBothNonNull": "fn_802A530C",
+     "ForwardTarget": "fn_802A49B8"
+    }
+   },
+   "cf8bn_DOL_802A532C": {
+    "start": "0x802A532C",
+    "end": "0x802A5348",
+    "defines": {
+     "CallWithField8IfBothNonNull": "fn_802A532C",
+     "ForwardTarget": "fn_802A49B8"
+    }
+   }
+  }
+ }
+}

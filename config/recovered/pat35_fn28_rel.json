@@ -1,0 +1,31 @@
+{
+ "Code/Engine/Common/ForwardWithNested28.cpp": {
+  "module": "rel",
+  "units": {
+   "fn28_REL_00052FA8": {
+    "start": "0x00052FA8",
+    "end": "0x00052FB4",
+    "defines": {
+     "ForwardWithNested28": "fn_1_52FA8",
+     "ForwardTarget": "fn_1_53188"
+    }
+   },
+   "fn28_REL_000687B0": {
+    "start": "0x000687B0",
+    "end": "0x000687BC",
+    "defines": {
+     "ForwardWithNested28": "fn_1_687B0",
+     "ForwardTarget": "fn_1_68A7C"
+    }
+   },
+   "fn28_REL_000687BC": {
+    "start": "0x000687BC",
+    "end": "0x000687C8",
+    "defines": {
+     "ForwardWithNested28": "fn_1_687BC",
+     "ForwardTarget": "fn_1_68A7C"
+    }
+   }
+  }
+ }
+}

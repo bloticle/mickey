@@ -1,0 +1,23 @@
+{
+ "Code/Engine/Common/Fill4FloatsFromGlobal.cpp": {
+  "module": "dol",
+  "units": {
+   "f4fg_DOL_800D4B78": {
+    "start": "0x800D4B78",
+    "end": "0x800D4B94",
+    "defines": {
+     "Fill4FloatsFromGlobal": "fn_800D4B78",
+     "GlobalFloat": "lbl_80654BC0"
+    }
+   },
+   "f4fg_DOL_80439E94": {
+    "start": "0x80439E94",
+    "end": "0x80439EB0",
+    "defines": {
+     "Fill4FloatsFromGlobal": "fn_80439E94",
+     "GlobalFloat": "lbl_80694568"
+    }
+   }
+  }
+ }
+}

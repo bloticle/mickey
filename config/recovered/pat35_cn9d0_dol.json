@@ -1,0 +1,23 @@
+{
+ "Code/Engine/Common/CallNested9D0IfNonNull.cpp": {
+  "module": "dol",
+  "units": {
+   "cn9d0_DOL_80040EBC": {
+    "start": "0x80040EBC",
+    "end": "0x80040ED8",
+    "defines": {
+     "CallNested9D0IfNonNull": "fn_80040EBC",
+     "ForwardTarget": "fn_800B0C60"
+    }
+   },
+   "cn9d0_DOL_80040ED8": {
+    "start": "0x80040ED8",
+    "end": "0x80040EF4",
+    "defines": {
+     "CallNested9D0IfNonNull": "fn_80040ED8",
+     "ForwardTarget": "fn_800B0C9C"
+    }
+   }
+  }
+ }
+}

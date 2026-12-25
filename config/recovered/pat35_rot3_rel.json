@@ -1,0 +1,23 @@
+{
+ "Code/Engine/Common/RotateArgsForward3.cpp": {
+  "module": "rel",
+  "units": {
+   "rot3_REL_0015A304": {
+    "start": "0x0015A304",
+    "end": "0x0015A318",
+    "defines": {
+     "RotateArgsForward3": "fn_1_15A304",
+     "ForwardTarget": "fn_805AE930"
+    }
+   },
+   "rot3_REL_0015A334": {
+    "start": "0x0015A334",
+    "end": "0x0015A348",
+    "defines": {
+     "RotateArgsForward3": "fn_1_15A334",
+     "ForwardTarget": "fn_805AE960"
+    }
+   }
+  }
+ }
+}

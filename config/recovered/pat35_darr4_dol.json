@@ -1,0 +1,29 @@
+{
+ "Code/Engine/Common/DestroyGlobalArr4.cpp": {
+  "module": "dol",
+  "units": {
+   "darr4_DOL_8048CE14": {
+    "start": "0x8048CE14",
+    "end": "0x8048CE30",
+    "defines": {
+     "DestroyGlobalArr4": "fn_8048CE14",
+     "GlobalArr": "lbl_80767208",
+     "ElemDtor": "fn_800086B8",
+     "ARR_COUNT": "4",
+     "__destroy_arr": "fn_8000D5EC"
+    }
+   },
+   "darr4_DOL_804BB024": {
+    "start": "0x804BB024",
+    "end": "0x804BB040",
+    "defines": {
+     "DestroyGlobalArr4": "fn_804BB024",
+     "GlobalArr": "lbl_80767978",
+     "ElemDtor": "fn_800086B8",
+     "ARR_COUNT": "4",
+     "__destroy_arr": "fn_8000D5EC"
+    }
+   }
+  }
+ }
+}

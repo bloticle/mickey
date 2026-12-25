@@ -1,0 +1,31 @@
+{
+ "Code/Engine/Common/SwapArgsForward2.cpp": {
+  "module": "rel",
+  "units": {
+   "swap2_REL_00449C90": {
+    "start": "0x00449C90",
+    "end": "0x00449CA0",
+    "defines": {
+     "SwapArgsForward2": "fn_1_449C90",
+     "ForwardTarget": "fn_1_449CB0"
+    }
+   },
+   "swap2_REL_00449CA0": {
+    "start": "0x00449CA0",
+    "end": "0x00449CB0",
+    "defines": {
+     "SwapArgsForward2": "fn_1_449CA0",
+     "ForwardTarget": "fn_1_449CB0"
+    }
+   },
+   "swap2_REL_00454734": {
+    "start": "0x00454734",
+    "end": "0x00454744",
+    "defines": {
+     "SwapArgsForward2": "fn_1_454734",
+     "ForwardTarget": "fn_1_454F30"
+    }
+   }
+  }
+ }
+}

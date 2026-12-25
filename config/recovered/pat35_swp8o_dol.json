@@ -1,0 +1,23 @@
+{
+ "Code/Engine/Common/SwapWithPlus8OptForward.cpp": {
+  "module": "dol",
+  "units": {
+   "swp8o_DOL_802A124C": {
+    "start": "0x802A124C",
+    "end": "0x802A1268",
+    "defines": {
+     "SwapWithPlus8OptForward": "fn_802A124C",
+     "ForwardTarget": "fn_802DDF00"
+    }
+   },
+   "swp8o_DOL_802A1268": {
+    "start": "0x802A1268",
+    "end": "0x802A1284",
+    "defines": {
+     "SwapWithPlus8OptForward": "fn_802A1268",
+     "ForwardTarget": "fn_802DDF78"
+    }
+   }
+  }
+ }
+}

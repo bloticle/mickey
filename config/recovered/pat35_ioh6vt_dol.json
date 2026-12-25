@@ -1,0 +1,23 @@
+{
+ "Code/Engine/Common/InitObjH6OneVtbl.cpp": {
+  "module": "dol",
+  "units": {
+   "ioh6vt_DOL_802A2AB4": {
+    "start": "0x802A2AB4",
+    "end": "0x802A2AD0",
+    "defines": {
+     "InitObjH6OneVtbl": "fn_802A2AB4",
+     "VtblSym": "lbl_806B9560"
+    }
+   },
+   "ioh6vt_DOL_802A45C4": {
+    "start": "0x802A45C4",
+    "end": "0x802A45E0",
+    "defines": {
+     "InitObjH6OneVtbl": "fn_802A45C4",
+     "VtblSym": "lbl_806B95E8"
+    }
+   }
+  }
+ }
+}

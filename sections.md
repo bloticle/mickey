@@ -2,14 +2,14 @@
 
 Counts cover linked source ranges in the mixed build. Eight bytes of DOL zero-initialized arena state are excluded from file totals. The REL exception index remains unrecovered. Offsets and addresses are hexadecimal. BSS occupies no file bytes.
 
-**2,536,448 of 14,124,120 file bytes** are attributed to linked source (17.9583%). Both binaries still depend on retail objects.
+**2,537,404 of 14,124,120 file bytes** are attributed to linked source (17.9650%). Both binaries still depend on retail objects.
 
 | Target | Recovered | Remaining |
 |---|---:|---:|
-| sys/main.dol | 744,996 | 6,573,500 |
-| files/MickeyF213923.213924.rel | 1,791,452 | 5,014,172 |
+| sys/main.dol | 745,676 | 6,572,820 |
+| files/MickeyF213923.213924.rel | 1,791,728 | 5,013,896 |
 
-Named source files account for 1,155,456 REL code bytes. Another 290,384 bytes come from shared implementations whose class identities are unresolved.
+Named source files account for 1,155,732 REL code bytes. Another 290,384 bytes come from shared implementations whose class identities are unresolved.
 
 ## Unidentified REL classes
 
@@ -375,9 +375,15 @@ Named source files account for 1,155,456 REL code bytes. Another 290,384 bytes c
 | [SkipArg0Forward2.cpp](Code/Engine/Common/SkipArg0Forward2.cpp) | 60 |
 | [CallWithGlobalByte.cpp](Code/Engine/Common/CallWithGlobalByte.cpp) | 60 |
 | [GetNestedWordOrNull.cpp](Code/Engine/Objects/GetNestedWordOrNull.cpp) | 56 |
+| [DestroyGlobalArr4.cpp](Code/Engine/Common/DestroyGlobalArr4.cpp) | 56 |
 | [ForwardWithConstArg1.cpp](Code/Engine/Objects/ForwardWithConstArg1.cpp) | 48 |
+| [CallGlobalSingletonArg1.cpp](Code/Engine/Common/CallGlobalSingletonArg1.cpp) | 48 |
 | [ForwardWithGlobalAddr1.cpp](Code/Engine/Common/ForwardWithGlobalAddr1.cpp) | 48 |
+| [IsDerefZero.cpp](Code/Engine/Common/IsDerefZero.cpp) | 48 |
+| [SwapArgsForward2.cpp](Code/Engine/Common/SwapArgsForward2.cpp) | 48 |
+| [RotateArgsForward3.cpp](Code/Engine/Common/RotateArgsForward3.cpp) | 40 |
 | [StoreArg2ToOut.cpp](Code/Engine/Common/StoreArg2ToOut.cpp) | 40 |
+| [ForwardWithNested28.cpp](Code/Engine/Common/ForwardWithNested28.cpp) | 36 |
 | [GetMaskedWord.cpp](Code/Engine/Objects/GetMaskedWord.cpp) | 36 |
 | [CallTwo.cpp](Code/Engine/Common/CallTwo.cpp) | 36 |
 | [GetMaskedHalf.cpp](Code/Engine/Objects/GetMaskedHalf.cpp) | 36 |
@@ -445,7 +451,7 @@ Named source files account for 1,155,456 REL code bytes. Another 290,384 bytes c
 | Region | File offset | Address | Bytes | Recovered |
 |---|---:|---:|---:|---:|
 | header + table | 00000000 |  | 324 | 0 |
-| section 1 (code) | 00000144 |  | 4899484 | 1447300 |
+| section 1 (code) | 00000144 |  | 4899484 | 1447576 |
 | section 2 | 004AC3E0 |  | 170712 | 153752 |
 | section 3 | 004D5EB8 |  | 276 | 4 |
 | section 4 | 004D5FCC |  | 12 | 8 |
@@ -460,7 +466,7 @@ Named source files account for 1,155,456 REL code bytes. Another 290,384 bytes c
 |---|---:|---:|---:|---:|
 | header | 00000000 |  | 256 | 0 |
 | slot 0 | 00000100 | 80004000 | 10048 | 228 |
-| slot 1 | 00002840 | 80006AE0 | 6568640 | 744400 |
+| slot 1 | 00002840 | 80006AE0 | 6568640 | 745080 |
 | slot 7 | 00646300 | 80006740 | 384 | 0 |
 | slot 8 | 00646480 | 800068C0 | 544 | 0 |
 | slot 9 | 006466A0 | 8064A5A0 | 3424 | 4 |

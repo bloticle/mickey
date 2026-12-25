@@ -1,0 +1,29 @@
+{
+ "Code/Engine/Common/DestroyGlobalArr4.cpp": {
+  "module": "rel",
+  "units": {
+   "darr4_REL_0017E034": {
+    "start": "0x0017E034",
+    "end": "0x0017E050",
+    "defines": {
+     "DestroyGlobalArr4": "fn_1_17E034",
+     "GlobalArr": "lbl_1_bss_10CC0",
+     "ElemDtor": "fn_1_714",
+     "ARR_COUNT": "4",
+     "__destroy_arr": "fn_8000D5EC"
+    }
+   },
+   "darr4_REL_003A9014": {
+    "start": "0x003A9014",
+    "end": "0x003A9030",
+    "defines": {
+     "DestroyGlobalArr4": "fn_1_3A9014",
+     "GlobalArr": "lbl_1_bss_2C1C0",
+     "ElemDtor": "fn_1_714",
+     "ARR_COUNT": "4",
+     "__destroy_arr": "fn_8000D5EC"
+    }
+   }
+  }
+ }
+}
