@@ -1,0 +1,73 @@
+{
+ "Code/Engine/Common/RegisterTypeWithZeroed8.cpp": {
+  "module": "dol",
+  "units": {
+   "regz8_DOL_801E5270": {
+    "start": "0x801e5270",
+    "end": "0x801e52d8",
+    "defines": {
+     "Arg0": "lbl_80710440",
+     "Arg1": "lbl_80663EB0",
+     "Arg2": "lbl_8070E2C0",
+     "Register": "fn_8015B1A4",
+     "RegisterTypeWithZeroed8": "fn_801E5270"
+    }
+   },
+   "regz8_DOL_801F2234": {
+    "start": "0x801f2234",
+    "end": "0x801f229c",
+    "defines": {
+     "Arg0": "lbl_807107D8",
+     "Arg1": "lbl_806657D8",
+     "Arg2": "lbl_8070E2C0",
+     "Register": "fn_8015B1A4",
+     "RegisterTypeWithZeroed8": "fn_801F2234"
+    }
+   },
+   "regz8_DOL_801F3828": {
+    "start": "0x801f3828",
+    "end": "0x801f3890",
+    "defines": {
+     "Arg0": "lbl_80710998",
+     "Arg1": "lbl_80665F48",
+     "Arg2": "lbl_8070E2C0",
+     "Register": "fn_8015B1A4",
+     "RegisterTypeWithZeroed8": "fn_801F3828"
+    }
+   },
+   "regz8_DOL_80201C2C": {
+    "start": "0x80201c2c",
+    "end": "0x80201c94",
+    "defines": {
+     "Arg0": "lbl_80711060",
+     "Arg1": "lbl_80668828",
+     "Arg2": "lbl_8070E2C0",
+     "Register": "fn_8015B1A4",
+     "RegisterTypeWithZeroed8": "fn_80201C2C"
+    }
+   },
+   "regz8_DOL_8021553C": {
+    "start": "0x8021553c",
+    "end": "0x802155a4",
+    "defines": {
+     "Arg0": "lbl_80712098",
+     "Arg1": "lbl_8066DF00",
+     "Arg2": "lbl_8070E2C0",
+     "Register": "fn_8015B1A4",
+     "RegisterTypeWithZeroed8": "fn_8021553C"
+    }
+   },
+   "regz8_DOL_802B48EC": {
+    "start": "0x802b48ec",
+    "end": "0x802b4954",
+    "defines": {
+     "Arg0": "lbl_80715140",
+     "Arg1": "lbl_80678C38",
+     "Arg2": "lbl_8070E2C0",
+     "Register": "fn_8015B1A4",
+     "RegisterTypeWithZeroed8": "fn_802B48EC"
+    }
+   }
+  }
+ }
+}

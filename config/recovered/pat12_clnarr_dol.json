@@ -1,0 +1,52 @@
+{
+ "Code/Engine/Common/CleanupWithArray.cpp": {
+  "module": "dol",
+  "units": {
+   "clnarr_DOL_80046980": {
+    "start": "0x80046980",
+    "end": "0x80046a00",
+    "defines": {
+     "CleanupBase": "fn_80047D68",
+     "CleanupSub": "fn_800891E4",
+     "CleanupElem": "fn_8003DA74",
+     "CleanupWithArray": "fn_80046980"
+    }
+   },
+   "clnarr_DOL_80046A00": {
+    "start": "0x80046a00",
+    "end": "0x80046a80",
+    "defines": {
+     "CleanupBase": "fn_80047C24",
+     "CleanupSub": "fn_80089198",
+     "CleanupElem": "fn_8003DAFC",
+     "CleanupWithArray": "fn_80046A00"
+    }
+   },
+   "clnarr_DOL_80046A80": {
+    "start": "0x80046a80",
+    "end": "0x80046b00",
+    "defines": {
+     "CleanupBase": "fn_80047AE0",
+     "CleanupSub": "fn_8008914C",
+     "CleanupElem": "fn_8003D488",
+     "CleanupWithArray": "fn_80046A80"
+    }
+   },
+   "clnarr_DOL_80046B8C": {
+    "start": "0x80046b8c",
+    "end": "0x80046c0c",
+    "defines": {
+     "CleanupBase": "fn_80047580",
+     "CleanupSub": "fn_8008909C",
+     "CleanupElem": "fn_8003D5B0",
+     "CleanupWithArray": "fn_80046B8C"
+    }
+   }
+  },
+  "flags": [
+   "-O4,s",
+   "-use_lmw_stmw",
+   "on"
+  ]
+ }
+}

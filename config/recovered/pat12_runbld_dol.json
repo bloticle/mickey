@@ -1,0 +1,64 @@
+{
+ "Code/Engine/Common/RunStackBuilder.cpp": {
+  "module": "dol",
+  "units": {
+   "runbld_DOL_80059168": {
+    "start": "0x80059168",
+    "end": "0x800591e4",
+    "defines": {
+     "InitBuilder": "fn_801118C0",
+     "Set1": "fn_80111CF4",
+     "Set2": "fn_80058D04",
+     "Set3": "fn_800591E4",
+     "Finish": "fn_80112D50",
+     "Destroy": "fn_801119D4",
+     "RunStackBuilder": "fn_80059168"
+    }
+   },
+   "runbld_DOL_8008DBC0": {
+    "start": "0x8008dbc0",
+    "end": "0x8008dc3c",
+    "defines": {
+     "InitBuilder": "fn_801118C0",
+     "Set1": "fn_80111CF4",
+     "Set2": "fn_8008DCBC",
+     "Set3": "fn_8008DC3C",
+     "Finish": "fn_80112D50",
+     "Destroy": "fn_801119D4",
+     "RunStackBuilder": "fn_8008DBC0"
+    }
+   },
+   "runbld_DOL_800BBC68": {
+    "start": "0x800bbc68",
+    "end": "0x800bbce4",
+    "defines": {
+     "InitBuilder": "fn_801118C0",
+     "Set1": "fn_80111CF4",
+     "Set2": "fn_8008DC3C",
+     "Set3": "fn_8008DC3C",
+     "Finish": "fn_80112D50",
+     "Destroy": "fn_801119D4",
+     "RunStackBuilder": "fn_800BBC68"
+    }
+   },
+   "runbld_DOL_800C0DA8": {
+    "start": "0x800c0da8",
+    "end": "0x800c0e24",
+    "defines": {
+     "InitBuilder": "fn_801118C0",
+     "Set1": "fn_80111CF4",
+     "Set2": "fn_800C0E24",
+     "Set3": "fn_800C0E24",
+     "Finish": "fn_80112D50",
+     "Destroy": "fn_801119D4",
+     "RunStackBuilder": "fn_800C0DA8"
+    }
+   }
+  },
+  "flags": [
+   "-O4,s",
+   "-use_lmw_stmw",
+   "on"
+  ]
+ }
+}

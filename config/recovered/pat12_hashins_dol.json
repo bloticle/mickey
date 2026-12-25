@@ -1,0 +1,52 @@
+{
+ "Code/Engine/Common/HashAndInsert.cpp": {
+  "module": "dol",
+  "units": {
+   "hashins_DOL_80044AEC": {
+    "start": "0x80044aec",
+    "end": "0x80044b5c",
+    "defines": {
+     "GetInfo": "fn_80041398",
+     "HashBytes": "fn_80114140",
+     "Insert": "fn_80044B5C",
+     "HashAndInsert": "fn_80044AEC"
+    }
+   },
+   "hashins_DOL_800DA4F0": {
+    "start": "0x800da4f0",
+    "end": "0x800da560",
+    "defines": {
+     "GetInfo": "fn_80041398",
+     "HashBytes": "fn_80114140",
+     "Insert": "fn_800DA560",
+     "HashAndInsert": "fn_800DA4F0"
+    }
+   },
+   "hashins_DOL_800DB81C": {
+    "start": "0x800db81c",
+    "end": "0x800db88c",
+    "defines": {
+     "GetInfo": "fn_80041398",
+     "HashBytes": "fn_80114140",
+     "Insert": "fn_800DB88C",
+     "HashAndInsert": "fn_800DB81C"
+    }
+   },
+   "hashins_DOL_800DF124": {
+    "start": "0x800df124",
+    "end": "0x800df194",
+    "defines": {
+     "GetInfo": "fn_80041398",
+     "HashBytes": "fn_80114140",
+     "Insert": "fn_800DF194",
+     "HashAndInsert": "fn_800DF124"
+    }
+   }
+  },
+  "flags": [
+   "-O4,s",
+   "-use_lmw_stmw",
+   "on"
+  ]
+ }
+}
