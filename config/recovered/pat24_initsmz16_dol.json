@@ -1,0 +1,39 @@
+{
+ "Code/Engine/Common/InitSmallZero16.cpp": {
+  "module": "dol",
+  "units": {
+   "initsmz16_DOL_80008C50": {
+    "start": "0x80008C50",
+    "end": "0x80008C70",
+    "defines": {
+     "InitSmallZero16": "fn_80008C50",
+     "ObjVtbl": "lbl_8069EBB8"
+    }
+   },
+   "initsmz16_DOL_80008D34": {
+    "start": "0x80008D34",
+    "end": "0x80008D54",
+    "defines": {
+     "InitSmallZero16": "fn_80008D34",
+     "ObjVtbl": "lbl_8069EBE0"
+    }
+   },
+   "initsmz16_DOL_80008FA8": {
+    "start": "0x80008FA8",
+    "end": "0x80008FC8",
+    "defines": {
+     "InitSmallZero16": "fn_80008FA8",
+     "ObjVtbl": "lbl_8069EC54"
+    }
+   },
+   "initsmz16_DOL_8000C4D0": {
+    "start": "0x8000C4D0",
+    "end": "0x8000C4F0",
+    "defines": {
+     "InitSmallZero16": "fn_8000C4D0",
+     "ObjVtbl": "lbl_8069F2C0"
+    }
+   }
+  }
+ }
+}

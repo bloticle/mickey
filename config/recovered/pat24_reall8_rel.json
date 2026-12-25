@@ -1,0 +1,31 @@
+{
+ "Code/Engine/Common/ReallocArray8.cpp": {
+  "module": "rel",
+  "units": {
+   "reall8_REL_2A14A8": {
+    "start": "0x2A14A8",
+    "end": "0x2A14DC",
+    "defines": {
+     "ReallocArray8": "fn_1_2A14A8",
+     "ReallocMem": "fn_805003CC"
+    }
+   },
+   "reall8_REL_2A18D0": {
+    "start": "0x2A18D0",
+    "end": "0x2A1904",
+    "defines": {
+     "ReallocArray8": "fn_1_2A18D0",
+     "ReallocMem": "fn_805003CC"
+    }
+   },
+   "reall8_REL_2A1E00": {
+    "start": "0x2A1E00",
+    "end": "0x2A1E34",
+    "defines": {
+     "ReallocArray8": "fn_1_2A1E00",
+     "ReallocMem": "fn_805003CC"
+    }
+   }
+  }
+ }
+}

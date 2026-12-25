@@ -1,0 +1,39 @@
+{
+ "Code/Engine/Common/NullCheckCall5.cpp": {
+  "module": "dol",
+  "units": {
+   "nccall5_DOL_8016BC08": {
+    "start": "0x8016BC08",
+    "end": "0x8016BC28",
+    "defines": {
+     "NullCheckCall5": "fn_8016BC08",
+     "Target": "fn_8016A10C"
+    }
+   },
+   "nccall5_DOL_8016E1B8": {
+    "start": "0x8016E1B8",
+    "end": "0x8016E1D8",
+    "defines": {
+     "NullCheckCall5": "fn_8016E1B8",
+     "Target": "fn_8016C400"
+    }
+   },
+   "nccall5_DOL_80170658": {
+    "start": "0x80170658",
+    "end": "0x80170678",
+    "defines": {
+     "NullCheckCall5": "fn_80170658",
+     "Target": "fn_8016EBEC"
+    }
+   },
+   "nccall5_DOL_80172C08": {
+    "start": "0x80172C08",
+    "end": "0x80172C28",
+    "defines": {
+     "NullCheckCall5": "fn_80172C08",
+     "Target": "fn_80170E44"
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,51 @@
+{
+ "Code/Engine/Common/RegisterNamedOffset14.cpp": {
+  "module": "dol",
+  "units": {
+   "regnam14_DOL_803CCBB8": {
+    "start": "0x803CCBB8",
+    "end": "0x803CCBD8",
+    "defines": {
+     "RegisterNamedOffset14": "fn_803CCBB8",
+     "Slot": "lbl_80717C18",
+     "Name": "lbl_806915A8",
+     "Mgr": "lbl_80717C28",
+     "Register": "fn_8048A274"
+    }
+   },
+   "regnam14_DOL_803CD1B4": {
+    "start": "0x803CD1B4",
+    "end": "0x803CD1D4",
+    "defines": {
+     "RegisterNamedOffset14": "fn_803CD1B4",
+     "Slot": "lbl_80717C20",
+     "Name": "lbl_806915D8",
+     "Mgr": "lbl_80717C28",
+     "Register": "fn_8048A274"
+    }
+   },
+   "regnam14_DOL_80472304": {
+    "start": "0x80472304",
+    "end": "0x80472324",
+    "defines": {
+     "RegisterNamedOffset14": "fn_80472304",
+     "Slot": "lbl_807655F8",
+     "Name": "lbl_80696418",
+     "Mgr": "lbl_80767888",
+     "Register": "fn_8048A274"
+    }
+   },
+   "regnam14_DOL_804F241C": {
+    "start": "0x804F241C",
+    "end": "0x804F243C",
+    "defines": {
+     "RegisterNamedOffset14": "fn_804F241C",
+     "Slot": "lbl_807680C8",
+     "Name": "lbl_8069A308",
+     "Mgr": "lbl_80768100",
+     "Register": "fn_8048A274"
+    }
+   }
+  }
+ }
+}

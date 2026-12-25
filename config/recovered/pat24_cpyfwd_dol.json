@@ -1,0 +1,47 @@
+{
+ "Code/Engine/Common/CopyFirstAndForward.cpp": {
+  "module": "dol",
+  "units": {
+   "cpyfwd_DOL_8003C40C": {
+    "start": "0x8003C40C",
+    "end": "0x8003C424",
+    "defines": {
+     "CopyFirstAndForward": "fn_8003C40C",
+     "Target": "fn_8003C424"
+    }
+   },
+   "cpyfwd_DOL_80064194": {
+    "start": "0x80064194",
+    "end": "0x800641AC",
+    "defines": {
+     "CopyFirstAndForward": "fn_80064194",
+     "Target": "fn_80055678"
+    }
+   },
+   "cpyfwd_DOL_800BE018": {
+    "start": "0x800BE018",
+    "end": "0x800BE030",
+    "defines": {
+     "CopyFirstAndForward": "fn_800BE018",
+     "Target": "fn_800726D8"
+    }
+   },
+   "cpyfwd_DOL_800DB4DC": {
+    "start": "0x800DB4DC",
+    "end": "0x800DB4F4",
+    "defines": {
+     "CopyFirstAndForward": "fn_800DB4DC",
+     "Target": "fn_80113AA0"
+    }
+   },
+   "cpyfwd_DOL_8010F2E4": {
+    "start": "0x8010F2E4",
+    "end": "0x8010F2FC",
+    "defines": {
+     "CopyFirstAndForward": "fn_8010F2E4",
+     "Target": "fn_80044C98"
+    }
+   }
+  }
+ }
+}

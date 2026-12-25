@@ -1,0 +1,97 @@
+{
+ "Code/Engine/Common/ForwardWithArg3.cpp": {
+  "module": "dol",
+  "units": {
+   "fwdarg3_DOL_8024B9D4": {
+    "start": "0x8024B9D4",
+    "end": "0x8024B9E0",
+    "defines": {
+     "ForwardWithArg3": "fn_8024B9D4",
+     "Arg3": "fn_8024B7F4",
+     "Target": "fn_8024B36C"
+    }
+   },
+   "fwdarg3_DOL_8024BC20": {
+    "start": "0x8024BC20",
+    "end": "0x8024BC2C",
+    "defines": {
+     "ForwardWithArg3": "fn_8024BC20",
+     "Arg3": "fn_8024B9E0",
+     "Target": "fn_8024B36C"
+    }
+   },
+   "fwdarg3_DOL_8026DE00": {
+    "start": "0x8026DE00",
+    "end": "0x8026DE0C",
+    "defines": {
+     "ForwardWithArg3": "fn_8026DE00",
+     "Arg3": "lbl_80713230",
+     "Target": "fn_802762B0"
+    }
+   },
+   "fwdarg3_DOL_802762B0": {
+    "start": "0x802762B0",
+    "end": "0x802762BC",
+    "defines": {
+     "ForwardWithArg3": "fn_802762B0",
+     "Arg3": "lbl_807138B0",
+     "Target": "fn_80159AD4"
+    }
+   },
+   "fwdarg3_DOL_80277254": {
+    "start": "0x80277254",
+    "end": "0x80277260",
+    "defines": {
+     "ForwardWithArg3": "fn_80277254",
+     "Arg3": "lbl_80713608",
+     "Target": "fn_80159AD4"
+    }
+   },
+   "fwdarg3_DOL_80278BB4": {
+    "start": "0x80278BB4",
+    "end": "0x80278BC0",
+    "defines": {
+     "ForwardWithArg3": "fn_80278BB4",
+     "Arg3": "lbl_80713608",
+     "Target": "fn_80159AD4"
+    }
+   },
+   "fwdarg3_DOL_8027DC24": {
+    "start": "0x8027DC24",
+    "end": "0x8027DC30",
+    "defines": {
+     "ForwardWithArg3": "fn_8027DC24",
+     "Arg3": "lbl_80713608",
+     "Target": "fn_80159AD4"
+    }
+   },
+   "fwdarg3_DOL_8027DD84": {
+    "start": "0x8027DD84",
+    "end": "0x8027DD90",
+    "defines": {
+     "ForwardWithArg3": "fn_8027DD84",
+     "Arg3": "lbl_80713608",
+     "Target": "fn_80159AD4"
+    }
+   },
+   "fwdarg3_DOL_8027EA68": {
+    "start": "0x8027EA68",
+    "end": "0x8027EA74",
+    "defines": {
+     "ForwardWithArg3": "fn_8027EA68",
+     "Arg3": "lbl_80713608",
+     "Target": "fn_80159AD4"
+    }
+   },
+   "fwdarg3_DOL_80284C04": {
+    "start": "0x80284C04",
+    "end": "0x80284C10",
+    "defines": {
+     "ForwardWithArg3": "fn_80284C04",
+     "Arg3": "lbl_807138B0",
+     "Target": "fn_80159AD4"
+    }
+   }
+  }
+ }
+}

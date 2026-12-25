@@ -1,0 +1,39 @@
+{
+ "Code/Engine/Common/NullCheckCallZero2.cpp": {
+  "module": "dol",
+  "units": {
+   "nccallz2_DOL_8016BC28": {
+    "start": "0x8016BC28",
+    "end": "0x8016BC44",
+    "defines": {
+     "NullCheckCallZero2": "fn_8016BC28",
+     "Target": "fn_8016A10C"
+    }
+   },
+   "nccallz2_DOL_8016E1D8": {
+    "start": "0x8016E1D8",
+    "end": "0x8016E1F4",
+    "defines": {
+     "NullCheckCallZero2": "fn_8016E1D8",
+     "Target": "fn_8016C400"
+    }
+   },
+   "nccallz2_DOL_80170678": {
+    "start": "0x80170678",
+    "end": "0x80170694",
+    "defines": {
+     "NullCheckCallZero2": "fn_80170678",
+     "Target": "fn_8016EBEC"
+    }
+   },
+   "nccallz2_DOL_80172C28": {
+    "start": "0x80172C28",
+    "end": "0x80172C44",
+    "defines": {
+     "NullCheckCallZero2": "fn_80172C28",
+     "Target": "fn_80170E44"
+    }
+   }
+  }
+ }
+}

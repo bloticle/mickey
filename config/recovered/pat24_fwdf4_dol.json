@@ -1,0 +1,55 @@
+{
+ "Code/Engine/Common/ForwardWithField4.cpp": {
+  "module": "dol",
+  "units": {
+   "fwdf4_DOL_80057B78": {
+    "start": "0x80057B78",
+    "end": "0x80057B8C",
+    "defines": {
+     "ForwardWithField4": "fn_80057B78",
+     "Target": "fn_80057B8C"
+    }
+   },
+   "fwdf4_DOL_8006EBAC": {
+    "start": "0x8006EBAC",
+    "end": "0x8006EBC0",
+    "defines": {
+     "ForwardWithField4": "fn_8006EBAC",
+     "Target": "fn_80057B8C"
+    }
+   },
+   "fwdf4_DOL_8006EDA8": {
+    "start": "0x8006EDA8",
+    "end": "0x8006EDBC",
+    "defines": {
+     "ForwardWithField4": "fn_8006EDA8",
+     "Target": "fn_8006EDBC"
+    }
+   },
+   "fwdf4_DOL_800ABD98": {
+    "start": "0x800ABD98",
+    "end": "0x800ABDAC",
+    "defines": {
+     "ForwardWithField4": "fn_800ABD98",
+     "Target": "fn_800ABDAC"
+    }
+   },
+   "fwdf4_DOL_80101308": {
+    "start": "0x80101308",
+    "end": "0x8010131C",
+    "defines": {
+     "ForwardWithField4": "fn_80101308",
+     "Target": "fn_8010131C"
+    }
+   },
+   "fwdf4_DOL_8012F45C": {
+    "start": "0x8012F45C",
+    "end": "0x8012F470",
+    "defines": {
+     "ForwardWithField4": "fn_8012F45C",
+     "Target": "fn_8010131C"
+    }
+   }
+  }
+ }
+}
