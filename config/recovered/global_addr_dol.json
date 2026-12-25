@@ -1,0 +1,2879 @@
+{
+ "Code/Engine/Objects/GlobalAddressGetter.cpp": {
+  "module": "dol",
+  "units": {
+   "GlobalAddressGetter_80007480": {
+    "start": "0x80007480",
+    "end": "0x8000748c",
+    "defines": {
+     "GetGlobalAddress": "fn_80007480",
+     "targetObject": "lbl_80765AF8"
+    }
+   },
+   "GlobalAddressGetter_80009AB4": {
+    "start": "0x80009ab4",
+    "end": "0x80009ac0",
+    "defines": {
+     "GetGlobalAddress": "fn_80009AB4",
+     "targetObject": "lbl_8069EE28"
+    }
+   },
+   "GlobalAddressGetter_8000A7CC": {
+    "start": "0x8000a7cc",
+    "end": "0x8000a7d8",
+    "defines": {
+     "GetGlobalAddress": "fn_8000A7CC",
+     "targetObject": "lbl_80767238"
+    }
+   },
+   "GlobalAddressGetter_8000A89C": {
+    "start": "0x8000a89c",
+    "end": "0x8000a8a8",
+    "defines": {
+     "GetGlobalAddress": "fn_8000A89C",
+     "targetObject": "lbl_807671B0"
+    }
+   },
+   "GlobalAddressGetter_8000D1A0": {
+    "start": "0x8000d1a0",
+    "end": "0x8000d1ac",
+    "defines": {
+     "GetGlobalAddress": "fn_8000D1A0",
+     "targetObject": "lbl_807192C0"
+    }
+   },
+   "GlobalAddressGetter_8008444C": {
+    "start": "0x8008444c",
+    "end": "0x80084458",
+    "defines": {
+     "GetGlobalAddress": "fn_8008444C",
+     "targetObject": "lbl_806A4C84"
+    }
+   },
+   "GlobalAddressGetter_801496A8": {
+    "start": "0x801496a8",
+    "end": "0x801496b4",
+    "defines": {
+     "GetGlobalAddress": "fn_801496A8",
+     "targetObject": "lbl_8070AFB0"
+    }
+   },
+   "GlobalAddressGetter_80160AEC": {
+    "start": "0x80160aec",
+    "end": "0x80160af8",
+    "defines": {
+     "GetGlobalAddress": "fn_80160AEC",
+     "targetObject": "lbl_8070E9A0"
+    }
+   },
+   "GlobalAddressGetter_801621A4": {
+    "start": "0x801621a4",
+    "end": "0x801621b0",
+    "defines": {
+     "GetGlobalAddress": "fn_801621A4",
+     "targetObject": "lbl_8070EA18"
+    }
+   },
+   "GlobalAddressGetter_80162964": {
+    "start": "0x80162964",
+    "end": "0x80162970",
+    "defines": {
+     "GetGlobalAddress": "fn_80162964",
+     "targetObject": "lbl_8070EA48"
+    }
+   },
+   "GlobalAddressGetter_80168434": {
+    "start": "0x80168434",
+    "end": "0x80168440",
+    "defines": {
+     "GetGlobalAddress": "fn_80168434",
+     "targetObject": "lbl_8070B0A0"
+    }
+   },
+   "GlobalAddressGetter_80168778": {
+    "start": "0x80168778",
+    "end": "0x80168784",
+    "defines": {
+     "GetGlobalAddress": "fn_80168778",
+     "targetObject": "lbl_8070B040"
+    }
+   },
+   "GlobalAddressGetter_80168784": {
+    "start": "0x80168784",
+    "end": "0x80168790",
+    "defines": {
+     "GetGlobalAddress": "fn_80168784",
+     "targetObject": "lbl_8070AFB0"
+    }
+   },
+   "GlobalAddressGetter_801694E0": {
+    "start": "0x801694e0",
+    "end": "0x801694ec",
+    "defines": {
+     "GetGlobalAddress": "fn_801694E0",
+     "targetObject": "lbl_8070EE50"
+    }
+   },
+   "GlobalAddressGetter_801F3F9C": {
+    "start": "0x801f3f9c",
+    "end": "0x801f3fa8",
+    "defines": {
+     "GetGlobalAddress": "fn_801F3F9C",
+     "targetObject": "lbl_80710B10"
+    }
+   },
+   "GlobalAddressGetter_801F3FD8": {
+    "start": "0x801f3fd8",
+    "end": "0x801f3fe4",
+    "defines": {
+     "GetGlobalAddress": "fn_801F3FD8",
+     "targetObject": "lbl_80710B50"
+    }
+   },
+   "GlobalAddressGetter_801F403C": {
+    "start": "0x801f403c",
+    "end": "0x801f4048",
+    "defines": {
+     "GetGlobalAddress": "fn_801F403C",
+     "targetObject": "lbl_80710B90"
+    }
+   },
+   "GlobalAddressGetter_801F4184": {
+    "start": "0x801f4184",
+    "end": "0x801f4190",
+    "defines": {
+     "GetGlobalAddress": "fn_801F4184",
+     "targetObject": "lbl_80710C10"
+    }
+   },
+   "GlobalAddressGetter_801F4200": {
+    "start": "0x801f4200",
+    "end": "0x801f420c",
+    "defines": {
+     "GetGlobalAddress": "fn_801F4200",
+     "targetObject": "lbl_80710C50"
+    }
+   },
+   "GlobalAddressGetter_801F431C": {
+    "start": "0x801f431c",
+    "end": "0x801f4328",
+    "defines": {
+     "GetGlobalAddress": "fn_801F431C",
+     "targetObject": "lbl_80710C90"
+    }
+   },
+   "GlobalAddressGetter_801F4354": {
+    "start": "0x801f4354",
+    "end": "0x801f4360",
+    "defines": {
+     "GetGlobalAddress": "fn_801F4354",
+     "targetObject": "lbl_80710CD0"
+    }
+   },
+   "GlobalAddressGetter_801F8324": {
+    "start": "0x801f8324",
+    "end": "0x801f8330",
+    "defines": {
+     "GetGlobalAddress": "fn_801F8324",
+     "targetObject": "lbl_8070B000"
+    }
+   },
+   "GlobalAddressGetter_80244B0C": {
+    "start": "0x80244b0c",
+    "end": "0x80244b18",
+    "defines": {
+     "GetGlobalAddress": "fn_80244B0C",
+     "targetObject": "lbl_807127E0"
+    }
+   },
+   "GlobalAddressGetter_80244B18": {
+    "start": "0x80244b18",
+    "end": "0x80244b24",
+    "defines": {
+     "GetGlobalAddress": "fn_80244B18",
+     "targetObject": "lbl_807127E0"
+    }
+   },
+   "GlobalAddressGetter_80272F48": {
+    "start": "0x80272f48",
+    "end": "0x80272f54",
+    "defines": {
+     "GetGlobalAddress": "fn_80272F48",
+     "targetObject": "lbl_80712FE0"
+    }
+   },
+   "GlobalAddressGetter_80276F00": {
+    "start": "0x80276f00",
+    "end": "0x80276f0c",
+    "defines": {
+     "GetGlobalAddress": "fn_80276F00",
+     "targetObject": "lbl_80713290"
+    }
+   },
+   "GlobalAddressGetter_802A4738": {
+    "start": "0x802a4738",
+    "end": "0x802a4744",
+    "defines": {
+     "GetGlobalAddress": "fn_802A4738",
+     "targetObject": "lbl_80713E08"
+    }
+   },
+   "GlobalAddressGetter_802D96EC": {
+    "start": "0x802d96ec",
+    "end": "0x802d96f8",
+    "defines": {
+     "GetGlobalAddress": "fn_802D96EC",
+     "targetObject": "lbl_80715710"
+    }
+   },
+   "GlobalAddressGetter_802EDC84": {
+    "start": "0x802edc84",
+    "end": "0x802edc90",
+    "defines": {
+     "GetGlobalAddress": "fn_802EDC84",
+     "targetObject": "lbl_80715950"
+    }
+   },
+   "GlobalAddressGetter_802F55F4": {
+    "start": "0x802f55f4",
+    "end": "0x802f5600",
+    "defines": {
+     "GetGlobalAddress": "fn_802F55F4",
+     "targetObject": "lbl_807159B0"
+    }
+   },
+   "GlobalAddressGetter_802F8664": {
+    "start": "0x802f8664",
+    "end": "0x802f8670",
+    "defines": {
+     "GetGlobalAddress": "fn_802F8664",
+     "targetObject": "lbl_807159E0"
+    }
+   },
+   "GlobalAddressGetter_803BC184": {
+    "start": "0x803bc184",
+    "end": "0x803bc190",
+    "defines": {
+     "GetGlobalAddress": "fn_803BC184",
+     "targetObject": "lbl_807170F0"
+    }
+   },
+   "GlobalAddressGetter_803BDC54": {
+    "start": "0x803bdc54",
+    "end": "0x803bdc60",
+    "defines": {
+     "GetGlobalAddress": "fn_803BDC54",
+     "targetObject": "lbl_80717A40"
+    }
+   },
+   "GlobalAddressGetter_803BEC18": {
+    "start": "0x803bec18",
+    "end": "0x803bec24",
+    "defines": {
+     "GetGlobalAddress": "fn_803BEC18",
+     "targetObject": "lbl_80717A60"
+    }
+   },
+   "GlobalAddressGetter_803BF184": {
+    "start": "0x803bf184",
+    "end": "0x803bf190",
+    "defines": {
+     "GetGlobalAddress": "fn_803BF184",
+     "targetObject": "lbl_80717A70"
+    }
+   },
+   "GlobalAddressGetter_803BFBE4": {
+    "start": "0x803bfbe4",
+    "end": "0x803bfbf0",
+    "defines": {
+     "GetGlobalAddress": "fn_803BFBE4",
+     "targetObject": "lbl_80717A90"
+    }
+   },
+   "GlobalAddressGetter_803C00AC": {
+    "start": "0x803c00ac",
+    "end": "0x803c00b8",
+    "defines": {
+     "GetGlobalAddress": "fn_803C00AC",
+     "targetObject": "lbl_80717AA0"
+    }
+   },
+   "GlobalAddressGetter_803C0AF8": {
+    "start": "0x803c0af8",
+    "end": "0x803c0b04",
+    "defines": {
+     "GetGlobalAddress": "fn_803C0AF8",
+     "targetObject": "lbl_80717AC0"
+    }
+   },
+   "GlobalAddressGetter_803C0FBC": {
+    "start": "0x803c0fbc",
+    "end": "0x803c0fc8",
+    "defines": {
+     "GetGlobalAddress": "fn_803C0FBC",
+     "targetObject": "lbl_80717AD0"
+    }
+   },
+   "GlobalAddressGetter_803C19B0": {
+    "start": "0x803c19b0",
+    "end": "0x803c19bc",
+    "defines": {
+     "GetGlobalAddress": "fn_803C19B0",
+     "targetObject": "lbl_80717AF0"
+    }
+   },
+   "GlobalAddressGetter_803C1EB8": {
+    "start": "0x803c1eb8",
+    "end": "0x803c1ec4",
+    "defines": {
+     "GetGlobalAddress": "fn_803C1EB8",
+     "targetObject": "lbl_80717B00"
+    }
+   },
+   "GlobalAddressGetter_803C29B4": {
+    "start": "0x803c29b4",
+    "end": "0x803c29c0",
+    "defines": {
+     "GetGlobalAddress": "fn_803C29B4",
+     "targetObject": "lbl_80717B20"
+    }
+   },
+   "GlobalAddressGetter_803C3140": {
+    "start": "0x803c3140",
+    "end": "0x803c314c",
+    "defines": {
+     "GetGlobalAddress": "fn_803C3140",
+     "targetObject": "lbl_80717B30"
+    }
+   },
+   "GlobalAddressGetter_803C45D0": {
+    "start": "0x803c45d0",
+    "end": "0x803c45dc",
+    "defines": {
+     "GetGlobalAddress": "fn_803C45D0",
+     "targetObject": "lbl_80717B38"
+    }
+   },
+   "GlobalAddressGetter_803C4EFC": {
+    "start": "0x803c4efc",
+    "end": "0x803c4f08",
+    "defines": {
+     "GetGlobalAddress": "fn_803C4EFC",
+     "targetObject": "lbl_80717B40"
+    }
+   },
+   "GlobalAddressGetter_803C5DB0": {
+    "start": "0x803c5db0",
+    "end": "0x803c5dbc",
+    "defines": {
+     "GetGlobalAddress": "fn_803C5DB0",
+     "targetObject": "lbl_80717B60"
+    }
+   },
+   "GlobalAddressGetter_803C6228": {
+    "start": "0x803c6228",
+    "end": "0x803c6234",
+    "defines": {
+     "GetGlobalAddress": "fn_803C6228",
+     "targetObject": "lbl_80717B70"
+    }
+   },
+   "GlobalAddressGetter_803C69E8": {
+    "start": "0x803c69e8",
+    "end": "0x803c69f4",
+    "defines": {
+     "GetGlobalAddress": "fn_803C69E8",
+     "targetObject": "lbl_80717B78"
+    }
+   },
+   "GlobalAddressGetter_803C7914": {
+    "start": "0x803c7914",
+    "end": "0x803c7920",
+    "defines": {
+     "GetGlobalAddress": "fn_803C7914",
+     "targetObject": "lbl_80717B98"
+    }
+   },
+   "GlobalAddressGetter_803C7DE8": {
+    "start": "0x803c7de8",
+    "end": "0x803c7df4",
+    "defines": {
+     "GetGlobalAddress": "fn_803C7DE8",
+     "targetObject": "lbl_80717BA8"
+    }
+   },
+   "GlobalAddressGetter_803C93A0": {
+    "start": "0x803c93a0",
+    "end": "0x803c93ac",
+    "defines": {
+     "GetGlobalAddress": "fn_803C93A0",
+     "targetObject": "lbl_80717BC8"
+    }
+   },
+   "GlobalAddressGetter_803C9C90": {
+    "start": "0x803c9c90",
+    "end": "0x803c9c9c",
+    "defines": {
+     "GetGlobalAddress": "fn_803C9C90",
+     "targetObject": "lbl_80717BD8"
+    }
+   },
+   "GlobalAddressGetter_803CC340": {
+    "start": "0x803cc340",
+    "end": "0x803cc34c",
+    "defines": {
+     "GetGlobalAddress": "fn_803CC340",
+     "targetObject": "lbl_80717C10"
+    }
+   },
+   "GlobalAddressGetter_803CCBAC": {
+    "start": "0x803ccbac",
+    "end": "0x803ccbb8",
+    "defines": {
+     "GetGlobalAddress": "fn_803CCBAC",
+     "targetObject": "lbl_80717C18"
+    }
+   },
+   "GlobalAddressGetter_803CD1A8": {
+    "start": "0x803cd1a8",
+    "end": "0x803cd1b4",
+    "defines": {
+     "GetGlobalAddress": "fn_803CD1A8",
+     "targetObject": "lbl_80717C20"
+    }
+   },
+   "GlobalAddressGetter_803CEAB8": {
+    "start": "0x803ceab8",
+    "end": "0x803ceac4",
+    "defines": {
+     "GetGlobalAddress": "fn_803CEAB8",
+     "targetObject": "lbl_80717C28"
+    }
+   },
+   "GlobalAddressGetter_803CF258": {
+    "start": "0x803cf258",
+    "end": "0x803cf264",
+    "defines": {
+     "GetGlobalAddress": "fn_803CF258",
+     "targetObject": "lbl_80717C30"
+    }
+   },
+   "GlobalAddressGetter_803CF9FC": {
+    "start": "0x803cf9fc",
+    "end": "0x803cfa08",
+    "defines": {
+     "GetGlobalAddress": "fn_803CF9FC",
+     "targetObject": "lbl_80717C38"
+    }
+   },
+   "GlobalAddressGetter_803D02B4": {
+    "start": "0x803d02b4",
+    "end": "0x803d02c0",
+    "defines": {
+     "GetGlobalAddress": "fn_803D02B4",
+     "targetObject": "lbl_80717C40"
+    }
+   },
+   "GlobalAddressGetter_803D3F88": {
+    "start": "0x803d3f88",
+    "end": "0x803d3f94",
+    "defines": {
+     "GetGlobalAddress": "fn_803D3F88",
+     "targetObject": "lbl_80717C50"
+    }
+   },
+   "GlobalAddressGetter_803D46E0": {
+    "start": "0x803d46e0",
+    "end": "0x803d46ec",
+    "defines": {
+     "GetGlobalAddress": "fn_803D46E0",
+     "targetObject": "lbl_80717C60"
+    }
+   },
+   "GlobalAddressGetter_803D52D8": {
+    "start": "0x803d52d8",
+    "end": "0x803d52e4",
+    "defines": {
+     "GetGlobalAddress": "fn_803D52D8",
+     "targetObject": "lbl_80717C80"
+    }
+   },
+   "GlobalAddressGetter_803D55C0": {
+    "start": "0x803d55c0",
+    "end": "0x803d55cc",
+    "defines": {
+     "GetGlobalAddress": "fn_803D55C0",
+     "targetObject": "lbl_80717C98"
+    }
+   },
+   "GlobalAddressGetter_803D6150": {
+    "start": "0x803d6150",
+    "end": "0x803d615c",
+    "defines": {
+     "GetGlobalAddress": "fn_803D6150",
+     "targetObject": "lbl_80717CA8"
+    }
+   },
+   "GlobalAddressGetter_803D6D70": {
+    "start": "0x803d6d70",
+    "end": "0x803d6d7c",
+    "defines": {
+     "GetGlobalAddress": "fn_803D6D70",
+     "targetObject": "lbl_80717CD0"
+    }
+   },
+   "GlobalAddressGetter_803D7294": {
+    "start": "0x803d7294",
+    "end": "0x803d72a0",
+    "defines": {
+     "GetGlobalAddress": "fn_803D7294",
+     "targetObject": "lbl_80717CE8"
+    }
+   },
+   "GlobalAddressGetter_803D7814": {
+    "start": "0x803d7814",
+    "end": "0x803d7820",
+    "defines": {
+     "GetGlobalAddress": "fn_803D7814",
+     "targetObject": "lbl_80717CF8"
+    }
+   },
+   "GlobalAddressGetter_803D8504": {
+    "start": "0x803d8504",
+    "end": "0x803d8510",
+    "defines": {
+     "GetGlobalAddress": "fn_803D8504",
+     "targetObject": "lbl_80717D18"
+    }
+   },
+   "GlobalAddressGetter_803D8B64": {
+    "start": "0x803d8b64",
+    "end": "0x803d8b70",
+    "defines": {
+     "GetGlobalAddress": "fn_803D8B64",
+     "targetObject": "lbl_80717D30"
+    }
+   },
+   "GlobalAddressGetter_803D9868": {
+    "start": "0x803d9868",
+    "end": "0x803d9874",
+    "defines": {
+     "GetGlobalAddress": "fn_803D9868",
+     "targetObject": "lbl_80717D40"
+    }
+   },
+   "GlobalAddressGetter_803DA4D4": {
+    "start": "0x803da4d4",
+    "end": "0x803da4e0",
+    "defines": {
+     "GetGlobalAddress": "fn_803DA4D4",
+     "targetObject": "lbl_80717D78"
+    }
+   },
+   "GlobalAddressGetter_803DAAB4": {
+    "start": "0x803daab4",
+    "end": "0x803daac0",
+    "defines": {
+     "GetGlobalAddress": "fn_803DAAB4",
+     "targetObject": "lbl_80717DA0"
+    }
+   },
+   "GlobalAddressGetter_803DAF44": {
+    "start": "0x803daf44",
+    "end": "0x803daf50",
+    "defines": {
+     "GetGlobalAddress": "fn_803DAF44",
+     "targetObject": "lbl_80717DC8"
+    }
+   },
+   "GlobalAddressGetter_803DB50C": {
+    "start": "0x803db50c",
+    "end": "0x803db518",
+    "defines": {
+     "GetGlobalAddress": "fn_803DB50C",
+     "targetObject": "lbl_80717DF0"
+    }
+   },
+   "GlobalAddressGetter_803DBA7C": {
+    "start": "0x803dba7c",
+    "end": "0x803dba88",
+    "defines": {
+     "GetGlobalAddress": "fn_803DBA7C",
+     "targetObject": "lbl_80717E18"
+    }
+   },
+   "GlobalAddressGetter_803DC2B8": {
+    "start": "0x803dc2b8",
+    "end": "0x803dc2c4",
+    "defines": {
+     "GetGlobalAddress": "fn_803DC2B8",
+     "targetObject": "lbl_80717E40"
+    }
+   },
+   "GlobalAddressGetter_803E1998": {
+    "start": "0x803e1998",
+    "end": "0x803e19a4",
+    "defines": {
+     "GetGlobalAddress": "fn_803E1998",
+     "targetObject": "lbl_80717E68"
+    }
+   },
+   "GlobalAddressGetter_803E4E00": {
+    "start": "0x803e4e00",
+    "end": "0x803e4e0c",
+    "defines": {
+     "GetGlobalAddress": "fn_803E4E00",
+     "targetObject": "lbl_80717E90"
+    }
+   },
+   "GlobalAddressGetter_803E6494": {
+    "start": "0x803e6494",
+    "end": "0x803e64a0",
+    "defines": {
+     "GetGlobalAddress": "fn_803E6494",
+     "targetObject": "lbl_80717EB0"
+    }
+   },
+   "GlobalAddressGetter_803E6D20": {
+    "start": "0x803e6d20",
+    "end": "0x803e6d2c",
+    "defines": {
+     "GetGlobalAddress": "fn_803E6D20",
+     "targetObject": "lbl_80717EE8"
+    }
+   },
+   "GlobalAddressGetter_803E8A18": {
+    "start": "0x803e8a18",
+    "end": "0x803e8a24",
+    "defines": {
+     "GetGlobalAddress": "fn_803E8A18",
+     "targetObject": "lbl_80717F08"
+    }
+   },
+   "GlobalAddressGetter_803E9070": {
+    "start": "0x803e9070",
+    "end": "0x803e907c",
+    "defines": {
+     "GetGlobalAddress": "fn_803E9070",
+     "targetObject": "lbl_80717F20"
+    }
+   },
+   "GlobalAddressGetter_803E9C14": {
+    "start": "0x803e9c14",
+    "end": "0x803e9c20",
+    "defines": {
+     "GetGlobalAddress": "fn_803E9C14",
+     "targetObject": "lbl_80717F40"
+    }
+   },
+   "GlobalAddressGetter_803EA148": {
+    "start": "0x803ea148",
+    "end": "0x803ea154",
+    "defines": {
+     "GetGlobalAddress": "fn_803EA148",
+     "targetObject": "lbl_80717F58"
+    }
+   },
+   "GlobalAddressGetter_803EA3C8": {
+    "start": "0x803ea3c8",
+    "end": "0x803ea3d4",
+    "defines": {
+     "GetGlobalAddress": "fn_803EA3C8",
+     "targetObject": "lbl_80717F68"
+    }
+   },
+   "GlobalAddressGetter_803EAE64": {
+    "start": "0x803eae64",
+    "end": "0x803eae70",
+    "defines": {
+     "GetGlobalAddress": "fn_803EAE64",
+     "targetObject": "lbl_80717F78"
+    }
+   },
+   "GlobalAddressGetter_803EBBA8": {
+    "start": "0x803ebba8",
+    "end": "0x803ebbb4",
+    "defines": {
+     "GetGlobalAddress": "fn_803EBBA8",
+     "targetObject": "lbl_80717F98"
+    }
+   },
+   "GlobalAddressGetter_803EC488": {
+    "start": "0x803ec488",
+    "end": "0x803ec494",
+    "defines": {
+     "GetGlobalAddress": "fn_803EC488",
+     "targetObject": "lbl_80717FA8"
+    }
+   },
+   "GlobalAddressGetter_803ED184": {
+    "start": "0x803ed184",
+    "end": "0x803ed190",
+    "defines": {
+     "GetGlobalAddress": "fn_803ED184",
+     "targetObject": "lbl_80717FB8"
+    }
+   },
+   "GlobalAddressGetter_803EF0FC": {
+    "start": "0x803ef0fc",
+    "end": "0x803ef108",
+    "defines": {
+     "GetGlobalAddress": "fn_803EF0FC",
+     "targetObject": "lbl_80718020"
+    }
+   },
+   "GlobalAddressGetter_803EF3F8": {
+    "start": "0x803ef3f8",
+    "end": "0x803ef404",
+    "defines": {
+     "GetGlobalAddress": "fn_803EF3F8",
+     "targetObject": "lbl_80718028"
+    }
+   },
+   "GlobalAddressGetter_803F69E8": {
+    "start": "0x803f69e8",
+    "end": "0x803f69f4",
+    "defines": {
+     "GetGlobalAddress": "fn_803F69E8",
+     "targetObject": "lbl_807180A8"
+    }
+   },
+   "GlobalAddressGetter_803F6CA0": {
+    "start": "0x803f6ca0",
+    "end": "0x803f6cac",
+    "defines": {
+     "GetGlobalAddress": "fn_803F6CA0",
+     "targetObject": "lbl_807180C0"
+    }
+   },
+   "GlobalAddressGetter_803F744C": {
+    "start": "0x803f744c",
+    "end": "0x803f7458",
+    "defines": {
+     "GetGlobalAddress": "fn_803F744C",
+     "targetObject": "lbl_807180D8"
+    }
+   },
+   "GlobalAddressGetter_803F7968": {
+    "start": "0x803f7968",
+    "end": "0x803f7974",
+    "defines": {
+     "GetGlobalAddress": "fn_803F7968",
+     "targetObject": "lbl_807180E8"
+    }
+   },
+   "GlobalAddressGetter_803FB374": {
+    "start": "0x803fb374",
+    "end": "0x803fb380",
+    "defines": {
+     "GetGlobalAddress": "fn_803FB374",
+     "targetObject": "lbl_80718148"
+    }
+   },
+   "GlobalAddressGetter_803FCA40": {
+    "start": "0x803fca40",
+    "end": "0x803fca4c",
+    "defines": {
+     "GetGlobalAddress": "fn_803FCA40",
+     "targetObject": "lbl_80718158"
+    }
+   },
+   "GlobalAddressGetter_803FD1A8": {
+    "start": "0x803fd1a8",
+    "end": "0x803fd1b4",
+    "defines": {
+     "GetGlobalAddress": "fn_803FD1A8",
+     "targetObject": "lbl_80718168"
+    }
+   },
+   "GlobalAddressGetter_803FDACC": {
+    "start": "0x803fdacc",
+    "end": "0x803fdad8",
+    "defines": {
+     "GetGlobalAddress": "fn_803FDACC",
+     "targetObject": "lbl_80718178"
+    }
+   },
+   "GlobalAddressGetter_80401740": {
+    "start": "0x80401740",
+    "end": "0x8040174c",
+    "defines": {
+     "GetGlobalAddress": "fn_80401740",
+     "targetObject": "lbl_80718188"
+    }
+   },
+   "GlobalAddressGetter_804036F4": {
+    "start": "0x804036f4",
+    "end": "0x80403700",
+    "defines": {
+     "GetGlobalAddress": "fn_804036F4",
+     "targetObject": "lbl_80767A28"
+    }
+   },
+   "GlobalAddressGetter_804037B8": {
+    "start": "0x804037b8",
+    "end": "0x804037c4",
+    "defines": {
+     "GetGlobalAddress": "fn_804037B8",
+     "targetObject": "lbl_807181B0"
+    }
+   },
+   "GlobalAddressGetter_80403B6C": {
+    "start": "0x80403b6c",
+    "end": "0x80403b78",
+    "defines": {
+     "GetGlobalAddress": "fn_80403B6C",
+     "targetObject": "lbl_807181C0"
+    }
+   },
+   "GlobalAddressGetter_80406418": {
+    "start": "0x80406418",
+    "end": "0x80406424",
+    "defines": {
+     "GetGlobalAddress": "fn_80406418",
+     "targetObject": "lbl_80718240"
+    }
+   },
+   "GlobalAddressGetter_80408634": {
+    "start": "0x80408634",
+    "end": "0x80408640",
+    "defines": {
+     "GetGlobalAddress": "fn_80408634",
+     "targetObject": "lbl_80718258"
+    }
+   },
+   "GlobalAddressGetter_804092B8": {
+    "start": "0x804092b8",
+    "end": "0x804092c4",
+    "defines": {
+     "GetGlobalAddress": "fn_804092B8",
+     "targetObject": "lbl_80718280"
+    }
+   },
+   "GlobalAddressGetter_8040956C": {
+    "start": "0x8040956c",
+    "end": "0x80409578",
+    "defines": {
+     "GetGlobalAddress": "fn_8040956C",
+     "targetObject": "lbl_80718298"
+    }
+   },
+   "GlobalAddressGetter_8040A1F8": {
+    "start": "0x8040a1f8",
+    "end": "0x8040a204",
+    "defines": {
+     "GetGlobalAddress": "fn_8040A1F8",
+     "targetObject": "lbl_807182A8"
+    }
+   },
+   "GlobalAddressGetter_8040A7C8": {
+    "start": "0x8040a7c8",
+    "end": "0x8040a7d4",
+    "defines": {
+     "GetGlobalAddress": "fn_8040A7C8",
+     "targetObject": "lbl_807182B8"
+    }
+   },
+   "GlobalAddressGetter_8040D84C": {
+    "start": "0x8040d84c",
+    "end": "0x8040d858",
+    "defines": {
+     "GetGlobalAddress": "fn_8040D84C",
+     "targetObject": "lbl_807182F0"
+    }
+   },
+   "GlobalAddressGetter_8040F24C": {
+    "start": "0x8040f24c",
+    "end": "0x8040f258",
+    "defines": {
+     "GetGlobalAddress": "fn_8040F24C",
+     "targetObject": "lbl_80718318"
+    }
+   },
+   "GlobalAddressGetter_804105CC": {
+    "start": "0x804105cc",
+    "end": "0x804105d8",
+    "defines": {
+     "GetGlobalAddress": "fn_804105CC",
+     "targetObject": "lbl_80718328"
+    }
+   },
+   "GlobalAddressGetter_80411CEC": {
+    "start": "0x80411cec",
+    "end": "0x80411cf8",
+    "defines": {
+     "GetGlobalAddress": "fn_80411CEC",
+     "targetObject": "lbl_80718370"
+    }
+   },
+   "GlobalAddressGetter_80412978": {
+    "start": "0x80412978",
+    "end": "0x80412984",
+    "defines": {
+     "GetGlobalAddress": "fn_80412978",
+     "targetObject": "lbl_80718390"
+    }
+   },
+   "GlobalAddressGetter_80412F74": {
+    "start": "0x80412f74",
+    "end": "0x80412f80",
+    "defines": {
+     "GetGlobalAddress": "fn_80412F74",
+     "targetObject": "lbl_807183A8"
+    }
+   },
+   "GlobalAddressGetter_804160FC": {
+    "start": "0x804160fc",
+    "end": "0x80416108",
+    "defines": {
+     "GetGlobalAddress": "fn_804160FC",
+     "targetObject": "lbl_807183E0"
+    }
+   },
+   "GlobalAddressGetter_804189AC": {
+    "start": "0x804189ac",
+    "end": "0x804189b8",
+    "defines": {
+     "GetGlobalAddress": "fn_804189AC",
+     "targetObject": "lbl_80718408"
+    }
+   },
+   "GlobalAddressGetter_80418ED0": {
+    "start": "0x80418ed0",
+    "end": "0x80418edc",
+    "defines": {
+     "GetGlobalAddress": "fn_80418ED0",
+     "targetObject": "lbl_80718418"
+    }
+   },
+   "GlobalAddressGetter_8041B044": {
+    "start": "0x8041b044",
+    "end": "0x8041b050",
+    "defines": {
+     "GetGlobalAddress": "fn_8041B044",
+     "targetObject": "lbl_80718428"
+    }
+   },
+   "GlobalAddressGetter_8041D274": {
+    "start": "0x8041d274",
+    "end": "0x8041d280",
+    "defines": {
+     "GetGlobalAddress": "fn_8041D274",
+     "targetObject": "lbl_80718480"
+    }
+   },
+   "GlobalAddressGetter_8041FEC4": {
+    "start": "0x8041fec4",
+    "end": "0x8041fed0",
+    "defines": {
+     "GetGlobalAddress": "fn_8041FEC4",
+     "targetObject": "lbl_807184B8"
+    }
+   },
+   "GlobalAddressGetter_80420CD8": {
+    "start": "0x80420cd8",
+    "end": "0x80420ce4",
+    "defines": {
+     "GetGlobalAddress": "fn_80420CD8",
+     "targetObject": "lbl_807184C8"
+    }
+   },
+   "GlobalAddressGetter_804215E4": {
+    "start": "0x804215e4",
+    "end": "0x804215f0",
+    "defines": {
+     "GetGlobalAddress": "fn_804215E4",
+     "targetObject": "lbl_807184E0"
+    }
+   },
+   "GlobalAddressGetter_8042211C": {
+    "start": "0x8042211c",
+    "end": "0x80422128",
+    "defines": {
+     "GetGlobalAddress": "fn_8042211C",
+     "targetObject": "lbl_80718500"
+    }
+   },
+   "GlobalAddressGetter_804239B4": {
+    "start": "0x804239b4",
+    "end": "0x804239c0",
+    "defines": {
+     "GetGlobalAddress": "fn_804239B4",
+     "targetObject": "lbl_80718520"
+    }
+   },
+   "GlobalAddressGetter_80424ED4": {
+    "start": "0x80424ed4",
+    "end": "0x80424ee0",
+    "defines": {
+     "GetGlobalAddress": "fn_80424ED4",
+     "targetObject": "lbl_80718540"
+    }
+   },
+   "GlobalAddressGetter_80425378": {
+    "start": "0x80425378",
+    "end": "0x80425384",
+    "defines": {
+     "GetGlobalAddress": "fn_80425378",
+     "targetObject": "lbl_80718558"
+    }
+   },
+   "GlobalAddressGetter_80429FBC": {
+    "start": "0x80429fbc",
+    "end": "0x80429fc8",
+    "defines": {
+     "GetGlobalAddress": "fn_80429FBC",
+     "targetObject": "lbl_80718A00"
+    }
+   },
+   "GlobalAddressGetter_8042C308": {
+    "start": "0x8042c308",
+    "end": "0x8042c314",
+    "defines": {
+     "GetGlobalAddress": "fn_8042C308",
+     "targetObject": "lbl_80718948"
+    }
+   },
+   "GlobalAddressGetter_80430B10": {
+    "start": "0x80430b10",
+    "end": "0x80430b1c",
+    "defines": {
+     "GetGlobalAddress": "fn_80430B10",
+     "targetObject": "lbl_807189A0"
+    }
+   },
+   "GlobalAddressGetter_80431C8C": {
+    "start": "0x80431c8c",
+    "end": "0x80431c98",
+    "defines": {
+     "GetGlobalAddress": "fn_80431C8C",
+     "targetObject": "lbl_807189B0"
+    }
+   },
+   "GlobalAddressGetter_80435C00": {
+    "start": "0x80435c00",
+    "end": "0x80435c0c",
+    "defines": {
+     "GetGlobalAddress": "fn_80435C00",
+     "targetObject": "lbl_807189F0"
+    }
+   },
+   "GlobalAddressGetter_804395AC": {
+    "start": "0x804395ac",
+    "end": "0x804395b8",
+    "defines": {
+     "GetGlobalAddress": "fn_804395AC",
+     "targetObject": "lbl_80718CF0"
+    }
+   },
+   "GlobalAddressGetter_804397EC": {
+    "start": "0x804397ec",
+    "end": "0x804397f8",
+    "defines": {
+     "GetGlobalAddress": "fn_804397EC",
+     "targetObject": "lbl_80718D10"
+    }
+   },
+   "GlobalAddressGetter_80439B78": {
+    "start": "0x80439b78",
+    "end": "0x80439b84",
+    "defines": {
+     "GetGlobalAddress": "fn_80439B78",
+     "targetObject": "lbl_80718D20"
+    }
+   },
+   "GlobalAddressGetter_8043AAE8": {
+    "start": "0x8043aae8",
+    "end": "0x8043aaf4",
+    "defines": {
+     "GetGlobalAddress": "fn_8043AAE8",
+     "targetObject": "lbl_80718EA0"
+    }
+   },
+   "GlobalAddressGetter_8043D1B0": {
+    "start": "0x8043d1b0",
+    "end": "0x8043d1bc",
+    "defines": {
+     "GetGlobalAddress": "fn_8043D1B0",
+     "targetObject": "lbl_80719270"
+    }
+   },
+   "GlobalAddressGetter_8043E07C": {
+    "start": "0x8043e07c",
+    "end": "0x8043e088",
+    "defines": {
+     "GetGlobalAddress": "fn_8043E07C",
+     "targetObject": "lbl_80719278"
+    }
+   },
+   "GlobalAddressGetter_80440658": {
+    "start": "0x80440658",
+    "end": "0x80440664",
+    "defines": {
+     "GetGlobalAddress": "fn_80440658",
+     "targetObject": "lbl_80719280"
+    }
+   },
+   "GlobalAddressGetter_80441094": {
+    "start": "0x80441094",
+    "end": "0x804410a0",
+    "defines": {
+     "GetGlobalAddress": "fn_80441094",
+     "targetObject": "lbl_80719298"
+    }
+   },
+   "GlobalAddressGetter_80442464": {
+    "start": "0x80442464",
+    "end": "0x80442470",
+    "defines": {
+     "GetGlobalAddress": "fn_80442464",
+     "targetObject": "lbl_807192B8"
+    }
+   },
+   "GlobalAddressGetter_80442920": {
+    "start": "0x80442920",
+    "end": "0x8044292c",
+    "defines": {
+     "GetGlobalAddress": "fn_80442920",
+     "targetObject": "lbl_807192D0"
+    }
+   },
+   "GlobalAddressGetter_80442E98": {
+    "start": "0x80442e98",
+    "end": "0x80442ea4",
+    "defines": {
+     "GetGlobalAddress": "fn_80442E98",
+     "targetObject": "lbl_807192D8"
+    }
+   },
+   "GlobalAddressGetter_804448EC": {
+    "start": "0x804448ec",
+    "end": "0x804448f8",
+    "defines": {
+     "GetGlobalAddress": "fn_804448EC",
+     "targetObject": "lbl_807192E0"
+    }
+   },
+   "GlobalAddressGetter_8044586C": {
+    "start": "0x8044586c",
+    "end": "0x80445878",
+    "defines": {
+     "GetGlobalAddress": "fn_8044586C",
+     "targetObject": "lbl_80719300"
+    }
+   },
+   "GlobalAddressGetter_8044591C": {
+    "start": "0x8044591c",
+    "end": "0x80445928",
+    "defines": {
+     "GetGlobalAddress": "fn_8044591C",
+     "targetObject": "lbl_80719308"
+    }
+   },
+   "GlobalAddressGetter_80445C14": {
+    "start": "0x80445c14",
+    "end": "0x80445c20",
+    "defines": {
+     "GetGlobalAddress": "fn_80445C14",
+     "targetObject": "lbl_80719310"
+    }
+   },
+   "GlobalAddressGetter_80446FF0": {
+    "start": "0x80446ff0",
+    "end": "0x80446ffc",
+    "defines": {
+     "GetGlobalAddress": "fn_80446FF0",
+     "targetObject": "lbl_80719318"
+    }
+   },
+   "GlobalAddressGetter_8044764C": {
+    "start": "0x8044764c",
+    "end": "0x80447658",
+    "defines": {
+     "GetGlobalAddress": "fn_8044764C",
+     "targetObject": "lbl_80719320"
+    }
+   },
+   "GlobalAddressGetter_80447B28": {
+    "start": "0x80447b28",
+    "end": "0x80447b34",
+    "defines": {
+     "GetGlobalAddress": "fn_80447B28",
+     "targetObject": "lbl_80719328"
+    }
+   },
+   "GlobalAddressGetter_80447DDC": {
+    "start": "0x80447ddc",
+    "end": "0x80447de8",
+    "defines": {
+     "GetGlobalAddress": "fn_80447DDC",
+     "targetObject": "lbl_80719340"
+    }
+   },
+   "GlobalAddressGetter_80449E48": {
+    "start": "0x80449e48",
+    "end": "0x80449e54",
+    "defines": {
+     "GetGlobalAddress": "fn_80449E48",
+     "targetObject": "lbl_80719348"
+    }
+   },
+   "GlobalAddressGetter_8044A648": {
+    "start": "0x8044a648",
+    "end": "0x8044a654",
+    "defines": {
+     "GetGlobalAddress": "fn_8044A648",
+     "targetObject": "lbl_80719350"
+    }
+   },
+   "GlobalAddressGetter_8044B86C": {
+    "start": "0x8044b86c",
+    "end": "0x8044b878",
+    "defines": {
+     "GetGlobalAddress": "fn_8044B86C",
+     "targetObject": "lbl_80719358"
+    }
+   },
+   "GlobalAddressGetter_8044BC10": {
+    "start": "0x8044bc10",
+    "end": "0x8044bc1c",
+    "defines": {
+     "GetGlobalAddress": "fn_8044BC10",
+     "targetObject": "lbl_80719360"
+    }
+   },
+   "GlobalAddressGetter_8044BF20": {
+    "start": "0x8044bf20",
+    "end": "0x8044bf2c",
+    "defines": {
+     "GetGlobalAddress": "fn_8044BF20",
+     "targetObject": "lbl_80719368"
+    }
+   },
+   "GlobalAddressGetter_8044DB70": {
+    "start": "0x8044db70",
+    "end": "0x8044db7c",
+    "defines": {
+     "GetGlobalAddress": "fn_8044DB70",
+     "targetObject": "lbl_80719370"
+    }
+   },
+   "GlobalAddressGetter_8044DF24": {
+    "start": "0x8044df24",
+    "end": "0x8044df30",
+    "defines": {
+     "GetGlobalAddress": "fn_8044DF24",
+     "targetObject": "lbl_80767218"
+    }
+   },
+   "GlobalAddressGetter_8044DF30": {
+    "start": "0x8044df30",
+    "end": "0x8044df3c",
+    "defines": {
+     "GetGlobalAddress": "fn_8044DF30",
+     "targetObject": "lbl_80719380"
+    }
+   },
+   "GlobalAddressGetter_8044E87C": {
+    "start": "0x8044e87c",
+    "end": "0x8044e888",
+    "defines": {
+     "GetGlobalAddress": "fn_8044E87C",
+     "targetObject": "lbl_807193D0"
+    }
+   },
+   "GlobalAddressGetter_8044FBE4": {
+    "start": "0x8044fbe4",
+    "end": "0x8044fbf0",
+    "defines": {
+     "GetGlobalAddress": "fn_8044FBE4",
+     "targetObject": "lbl_80719460"
+    }
+   },
+   "GlobalAddressGetter_80453684": {
+    "start": "0x80453684",
+    "end": "0x80453690",
+    "defines": {
+     "GetGlobalAddress": "fn_80453684",
+     "targetObject": "lbl_80719468"
+    }
+   },
+   "GlobalAddressGetter_80453788": {
+    "start": "0x80453788",
+    "end": "0x80453794",
+    "defines": {
+     "GetGlobalAddress": "fn_80453788",
+     "targetObject": "lbl_80719470"
+    }
+   },
+   "GlobalAddressGetter_8045475C": {
+    "start": "0x8045475c",
+    "end": "0x80454768",
+    "defines": {
+     "GetGlobalAddress": "fn_8045475C",
+     "targetObject": "lbl_80767728"
+    }
+   },
+   "GlobalAddressGetter_804566C8": {
+    "start": "0x804566c8",
+    "end": "0x804566d4",
+    "defines": {
+     "GetGlobalAddress": "fn_804566C8",
+     "targetObject": "lbl_80719478"
+    }
+   },
+   "GlobalAddressGetter_804568F8": {
+    "start": "0x804568f8",
+    "end": "0x80456904",
+    "defines": {
+     "GetGlobalAddress": "fn_804568F8",
+     "targetObject": "lbl_80719480"
+    }
+   },
+   "GlobalAddressGetter_80468988": {
+    "start": "0x80468988",
+    "end": "0x80468994",
+    "defines": {
+     "GetGlobalAddress": "fn_80468988",
+     "targetObject": "lbl_80719488"
+    }
+   },
+   "GlobalAddressGetter_80468C94": {
+    "start": "0x80468c94",
+    "end": "0x80468ca0",
+    "defines": {
+     "GetGlobalAddress": "fn_80468C94",
+     "targetObject": "lbl_80719490"
+    }
+   },
+   "GlobalAddressGetter_804690E4": {
+    "start": "0x804690e4",
+    "end": "0x804690f0",
+    "defines": {
+     "GetGlobalAddress": "fn_804690E4",
+     "targetObject": "lbl_807194A0"
+    }
+   },
+   "GlobalAddressGetter_8046A230": {
+    "start": "0x8046a230",
+    "end": "0x8046a23c",
+    "defines": {
+     "GetGlobalAddress": "fn_8046A230",
+     "targetObject": "lbl_807194B8"
+    }
+   },
+   "GlobalAddressGetter_8046AD98": {
+    "start": "0x8046ad98",
+    "end": "0x8046ada4",
+    "defines": {
+     "GetGlobalAddress": "fn_8046AD98",
+     "targetObject": "lbl_807194F0"
+    }
+   },
+   "GlobalAddressGetter_8046B2D4": {
+    "start": "0x8046b2d4",
+    "end": "0x8046b2e0",
+    "defines": {
+     "GetGlobalAddress": "fn_8046B2D4",
+     "targetObject": "lbl_80719508"
+    }
+   },
+   "GlobalAddressGetter_8046B57C": {
+    "start": "0x8046b57c",
+    "end": "0x8046b588",
+    "defines": {
+     "GetGlobalAddress": "fn_8046B57C",
+     "targetObject": "lbl_80719510"
+    }
+   },
+   "GlobalAddressGetter_8046B9AC": {
+    "start": "0x8046b9ac",
+    "end": "0x8046b9b8",
+    "defines": {
+     "GetGlobalAddress": "fn_8046B9AC",
+     "targetObject": "lbl_80719518"
+    }
+   },
+   "GlobalAddressGetter_8046BFD4": {
+    "start": "0x8046bfd4",
+    "end": "0x8046bfe0",
+    "defines": {
+     "GetGlobalAddress": "fn_8046BFD4",
+     "targetObject": "lbl_80719520"
+    }
+   },
+   "GlobalAddressGetter_8046C0A0": {
+    "start": "0x8046c0a0",
+    "end": "0x8046c0ac",
+    "defines": {
+     "GetGlobalAddress": "fn_8046C0A0",
+     "targetObject": "lbl_80765A28"
+    }
+   },
+   "GlobalAddressGetter_8046E7FC": {
+    "start": "0x8046e7fc",
+    "end": "0x8046e808",
+    "defines": {
+     "GetGlobalAddress": "fn_8046E7FC",
+     "targetObject": "lbl_80719548"
+    }
+   },
+   "GlobalAddressGetter_8046F408": {
+    "start": "0x8046f408",
+    "end": "0x8046f414",
+    "defines": {
+     "GetGlobalAddress": "fn_8046F408",
+     "targetObject": "lbl_80719550"
+    }
+   },
+   "GlobalAddressGetter_804713AC": {
+    "start": "0x804713ac",
+    "end": "0x804713b8",
+    "defines": {
+     "GetGlobalAddress": "fn_804713AC",
+     "targetObject": "lbl_807655C0"
+    }
+   },
+   "GlobalAddressGetter_804716B0": {
+    "start": "0x804716b0",
+    "end": "0x804716bc",
+    "defines": {
+     "GetGlobalAddress": "fn_804716B0",
+     "targetObject": "lbl_807655E0"
+    }
+   },
+   "GlobalAddressGetter_80471AA0": {
+    "start": "0x80471aa0",
+    "end": "0x80471aac",
+    "defines": {
+     "GetGlobalAddress": "fn_80471AA0",
+     "targetObject": "lbl_807655E8"
+    }
+   },
+   "GlobalAddressGetter_80471B74": {
+    "start": "0x80471b74",
+    "end": "0x80471b80",
+    "defines": {
+     "GetGlobalAddress": "fn_80471B74",
+     "targetObject": "lbl_807655F0"
+    }
+   },
+   "GlobalAddressGetter_804722F8": {
+    "start": "0x804722f8",
+    "end": "0x80472304",
+    "defines": {
+     "GetGlobalAddress": "fn_804722F8",
+     "targetObject": "lbl_807655F8"
+    }
+   },
+   "GlobalAddressGetter_80472568": {
+    "start": "0x80472568",
+    "end": "0x80472574",
+    "defines": {
+     "GetGlobalAddress": "fn_80472568",
+     "targetObject": "lbl_80765600"
+    }
+   },
+   "GlobalAddressGetter_804727A4": {
+    "start": "0x804727a4",
+    "end": "0x804727b0",
+    "defines": {
+     "GetGlobalAddress": "fn_804727A4",
+     "targetObject": "lbl_80765608"
+    }
+   },
+   "GlobalAddressGetter_80472A30": {
+    "start": "0x80472a30",
+    "end": "0x80472a3c",
+    "defines": {
+     "GetGlobalAddress": "fn_80472A30",
+     "targetObject": "lbl_80765610"
+    }
+   },
+   "GlobalAddressGetter_80474F88": {
+    "start": "0x80474f88",
+    "end": "0x80474f94",
+    "defines": {
+     "GetGlobalAddress": "fn_80474F88",
+     "targetObject": "lbl_80765A48"
+    }
+   },
+   "GlobalAddressGetter_80475274": {
+    "start": "0x80475274",
+    "end": "0x80475280",
+    "defines": {
+     "GetGlobalAddress": "fn_80475274",
+     "targetObject": "lbl_80765A90"
+    }
+   },
+   "GlobalAddressGetter_8047AE80": {
+    "start": "0x8047ae80",
+    "end": "0x8047ae8c",
+    "defines": {
+     "GetGlobalAddress": "fn_8047AE80",
+     "targetObject": "lbl_80765AE0"
+    }
+   },
+   "GlobalAddressGetter_8047D654": {
+    "start": "0x8047d654",
+    "end": "0x8047d660",
+    "defines": {
+     "GetGlobalAddress": "fn_8047D654",
+     "targetObject": "lbl_80765B00"
+    }
+   },
+   "GlobalAddressGetter_80482108": {
+    "start": "0x80482108",
+    "end": "0x80482114",
+    "defines": {
+     "GetGlobalAddress": "fn_80482108",
+     "targetObject": "lbl_80765B10"
+    }
+   },
+   "GlobalAddressGetter_80482124": {
+    "start": "0x80482124",
+    "end": "0x80482130",
+    "defines": {
+     "GetGlobalAddress": "fn_80482124",
+     "targetObject": "lbl_80765B18"
+    }
+   },
+   "GlobalAddressGetter_80482130": {
+    "start": "0x80482130",
+    "end": "0x8048213c",
+    "defines": {
+     "GetGlobalAddress": "fn_80482130",
+     "targetObject": "lbl_80765B20"
+    }
+   },
+   "GlobalAddressGetter_8048213C": {
+    "start": "0x8048213c",
+    "end": "0x80482148",
+    "defines": {
+     "GetGlobalAddress": "fn_8048213C",
+     "targetObject": "lbl_80765B28"
+    }
+   },
+   "GlobalAddressGetter_80483448": {
+    "start": "0x80483448",
+    "end": "0x80483454",
+    "defines": {
+     "GetGlobalAddress": "fn_80483448",
+     "targetObject": "lbl_80765B38"
+    }
+   },
+   "GlobalAddressGetter_804836F0": {
+    "start": "0x804836f0",
+    "end": "0x804836fc",
+    "defines": {
+     "GetGlobalAddress": "fn_804836F0",
+     "targetObject": "lbl_80765B78"
+    }
+   },
+   "GlobalAddressGetter_80483FB8": {
+    "start": "0x80483fb8",
+    "end": "0x80483fc4",
+    "defines": {
+     "GetGlobalAddress": "fn_80483FB8",
+     "targetObject": "lbl_80765B80"
+    }
+   },
+   "GlobalAddressGetter_80484900": {
+    "start": "0x80484900",
+    "end": "0x8048490c",
+    "defines": {
+     "GetGlobalAddress": "fn_80484900",
+     "targetObject": "lbl_80765B88"
+    }
+   },
+   "GlobalAddressGetter_80485B6C": {
+    "start": "0x80485b6c",
+    "end": "0x80485b78",
+    "defines": {
+     "GetGlobalAddress": "fn_80485B6C",
+     "targetObject": "lbl_80765B98"
+    }
+   },
+   "GlobalAddressGetter_80488FC8": {
+    "start": "0x80488fc8",
+    "end": "0x80488fd4",
+    "defines": {
+     "GetGlobalAddress": "fn_80488FC8",
+     "targetObject": "lbl_80767180"
+    }
+   },
+   "GlobalAddressGetter_8048AAC4": {
+    "start": "0x8048aac4",
+    "end": "0x8048aad0",
+    "defines": {
+     "GetGlobalAddress": "fn_8048AAC4",
+     "targetObject": "lbl_807671A0"
+    }
+   },
+   "GlobalAddressGetter_8048B49C": {
+    "start": "0x8048b49c",
+    "end": "0x8048b4a8",
+    "defines": {
+     "GetGlobalAddress": "fn_8048B49C",
+     "targetObject": "lbl_807671E8"
+    }
+   },
+   "GlobalAddressGetter_8048C5D0": {
+    "start": "0x8048c5d0",
+    "end": "0x8048c5dc",
+    "defines": {
+     "GetGlobalAddress": "fn_8048C5D0",
+     "targetObject": "lbl_807671F0"
+    }
+   },
+   "GlobalAddressGetter_8048D6A8": {
+    "start": "0x8048d6a8",
+    "end": "0x8048d6b4",
+    "defines": {
+     "GetGlobalAddress": "fn_8048D6A8",
+     "targetObject": "lbl_80767230"
+    }
+   },
+   "GlobalAddressGetter_8048D908": {
+    "start": "0x8048d908",
+    "end": "0x8048d914",
+    "defines": {
+     "GetGlobalAddress": "fn_8048D908",
+     "targetObject": "lbl_80767258"
+    }
+   },
+   "GlobalAddressGetter_8048FB28": {
+    "start": "0x8048fb28",
+    "end": "0x8048fb34",
+    "defines": {
+     "GetGlobalAddress": "fn_8048FB28",
+     "targetObject": "lbl_80767270"
+    }
+   },
+   "GlobalAddressGetter_8048FFAC": {
+    "start": "0x8048ffac",
+    "end": "0x8048ffb8",
+    "defines": {
+     "GetGlobalAddress": "fn_8048FFAC",
+     "targetObject": "lbl_80767380"
+    }
+   },
+   "GlobalAddressGetter_80490EBC": {
+    "start": "0x80490ebc",
+    "end": "0x80490ec8",
+    "defines": {
+     "GetGlobalAddress": "fn_80490EBC",
+     "targetObject": "lbl_80767398"
+    }
+   },
+   "GlobalAddressGetter_804912C4": {
+    "start": "0x804912c4",
+    "end": "0x804912d0",
+    "defines": {
+     "GetGlobalAddress": "fn_804912C4",
+     "targetObject": "lbl_807673A0"
+    }
+   },
+   "GlobalAddressGetter_8049155C": {
+    "start": "0x8049155c",
+    "end": "0x80491568",
+    "defines": {
+     "GetGlobalAddress": "fn_8049155C",
+     "targetObject": "lbl_807673A8"
+    }
+   },
+   "GlobalAddressGetter_80491E98": {
+    "start": "0x80491e98",
+    "end": "0x80491ea4",
+    "defines": {
+     "GetGlobalAddress": "fn_80491E98",
+     "targetObject": "lbl_807673B8"
+    }
+   },
+   "GlobalAddressGetter_80492578": {
+    "start": "0x80492578",
+    "end": "0x80492584",
+    "defines": {
+     "GetGlobalAddress": "fn_80492578",
+     "targetObject": "lbl_807673C0"
+    }
+   },
+   "GlobalAddressGetter_80493C68": {
+    "start": "0x80493c68",
+    "end": "0x80493c74",
+    "defines": {
+     "GetGlobalAddress": "fn_80493C68",
+     "targetObject": "lbl_807673C8"
+    }
+   },
+   "GlobalAddressGetter_804945E0": {
+    "start": "0x804945e0",
+    "end": "0x804945ec",
+    "defines": {
+     "GetGlobalAddress": "fn_804945E0",
+     "targetObject": "lbl_807673E0"
+    }
+   },
+   "GlobalAddressGetter_80498BE8": {
+    "start": "0x80498be8",
+    "end": "0x80498bf4",
+    "defines": {
+     "GetGlobalAddress": "fn_80498BE8",
+     "targetObject": "lbl_80767660"
+    }
+   },
+   "GlobalAddressGetter_8049B918": {
+    "start": "0x8049b918",
+    "end": "0x8049b924",
+    "defines": {
+     "GetGlobalAddress": "fn_8049B918",
+     "targetObject": "lbl_80767678"
+    }
+   },
+   "GlobalAddressGetter_8049BC50": {
+    "start": "0x8049bc50",
+    "end": "0x8049bc5c",
+    "defines": {
+     "GetGlobalAddress": "fn_8049BC50",
+     "targetObject": "lbl_80767680"
+    }
+   },
+   "GlobalAddressGetter_8049C1E0": {
+    "start": "0x8049c1e0",
+    "end": "0x8049c1ec",
+    "defines": {
+     "GetGlobalAddress": "fn_8049C1E0",
+     "targetObject": "lbl_80767750"
+    }
+   },
+   "GlobalAddressGetter_8049E22C": {
+    "start": "0x8049e22c",
+    "end": "0x8049e238",
+    "defines": {
+     "GetGlobalAddress": "fn_8049E22C",
+     "targetObject": "lbl_807676A8"
+    }
+   },
+   "GlobalAddressGetter_804A212C": {
+    "start": "0x804a212c",
+    "end": "0x804a2138",
+    "defines": {
+     "GetGlobalAddress": "fn_804A212C",
+     "targetObject": "lbl_80767688"
+    }
+   },
+   "GlobalAddressGetter_804A2B4C": {
+    "start": "0x804a2b4c",
+    "end": "0x804a2b58",
+    "defines": {
+     "GetGlobalAddress": "fn_804A2B4C",
+     "targetObject": "lbl_80767758"
+    }
+   },
+   "GlobalAddressGetter_804A347C": {
+    "start": "0x804a347c",
+    "end": "0x804a3488",
+    "defines": {
+     "GetGlobalAddress": "fn_804A347C",
+     "targetObject": "lbl_80767760"
+    }
+   },
+   "GlobalAddressGetter_804A4030": {
+    "start": "0x804a4030",
+    "end": "0x804a403c",
+    "defines": {
+     "GetGlobalAddress": "fn_804A4030",
+     "targetObject": "lbl_80767770"
+    }
+   },
+   "GlobalAddressGetter_804A50A8": {
+    "start": "0x804a50a8",
+    "end": "0x804a50b4",
+    "defines": {
+     "GetGlobalAddress": "fn_804A50A8",
+     "targetObject": "lbl_80767778"
+    }
+   },
+   "GlobalAddressGetter_804A591C": {
+    "start": "0x804a591c",
+    "end": "0x804a5928",
+    "defines": {
+     "GetGlobalAddress": "fn_804A591C",
+     "targetObject": "lbl_80767780"
+    }
+   },
+   "GlobalAddressGetter_804A5D6C": {
+    "start": "0x804a5d6c",
+    "end": "0x804a5d78",
+    "defines": {
+     "GetGlobalAddress": "fn_804A5D6C",
+     "targetObject": "lbl_80767788"
+    }
+   },
+   "GlobalAddressGetter_804A772C": {
+    "start": "0x804a772c",
+    "end": "0x804a7738",
+    "defines": {
+     "GetGlobalAddress": "fn_804A772C",
+     "targetObject": "lbl_80767790"
+    }
+   },
+   "GlobalAddressGetter_804A7B8C": {
+    "start": "0x804a7b8c",
+    "end": "0x804a7b98",
+    "defines": {
+     "GetGlobalAddress": "fn_804A7B8C",
+     "targetObject": "lbl_80767798"
+    }
+   },
+   "GlobalAddressGetter_804A8EE8": {
+    "start": "0x804a8ee8",
+    "end": "0x804a8ef4",
+    "defines": {
+     "GetGlobalAddress": "fn_804A8EE8",
+     "targetObject": "lbl_807677A0"
+    }
+   },
+   "GlobalAddressGetter_804A9354": {
+    "start": "0x804a9354",
+    "end": "0x804a9360",
+    "defines": {
+     "GetGlobalAddress": "fn_804A9354",
+     "targetObject": "lbl_807677B8"
+    }
+   },
+   "GlobalAddressGetter_804A9838": {
+    "start": "0x804a9838",
+    "end": "0x804a9844",
+    "defines": {
+     "GetGlobalAddress": "fn_804A9838",
+     "targetObject": "lbl_807677D0"
+    }
+   },
+   "GlobalAddressGetter_804A9E74": {
+    "start": "0x804a9e74",
+    "end": "0x804a9e80",
+    "defines": {
+     "GetGlobalAddress": "fn_804A9E74",
+     "targetObject": "lbl_807677D8"
+    }
+   },
+   "GlobalAddressGetter_804B268C": {
+    "start": "0x804b268c",
+    "end": "0x804b2698",
+    "defines": {
+     "GetGlobalAddress": "fn_804B268C",
+     "targetObject": "lbl_807677F0"
+    }
+   },
+   "GlobalAddressGetter_804B269C": {
+    "start": "0x804b269c",
+    "end": "0x804b26a8",
+    "defines": {
+     "GetGlobalAddress": "fn_804B269C",
+     "targetObject": "lbl_807677F8"
+    }
+   },
+   "GlobalAddressGetter_804B5478": {
+    "start": "0x804b5478",
+    "end": "0x804b5484",
+    "defines": {
+     "GetGlobalAddress": "fn_804B5478",
+     "targetObject": "lbl_80767878"
+    }
+   },
+   "GlobalAddressGetter_804B5948": {
+    "start": "0x804b5948",
+    "end": "0x804b5954",
+    "defines": {
+     "GetGlobalAddress": "fn_804B5948",
+     "targetObject": "lbl_80767880"
+    }
+   },
+   "GlobalAddressGetter_804B5D00": {
+    "start": "0x804b5d00",
+    "end": "0x804b5d0c",
+    "defines": {
+     "GetGlobalAddress": "fn_804B5D00",
+     "targetObject": "lbl_80767888"
+    }
+   },
+   "GlobalAddressGetter_804B6238": {
+    "start": "0x804b6238",
+    "end": "0x804b6244",
+    "defines": {
+     "GetGlobalAddress": "fn_804B6238",
+     "targetObject": "lbl_80767890"
+    }
+   },
+   "GlobalAddressGetter_804B8FD0": {
+    "start": "0x804b8fd0",
+    "end": "0x804b8fdc",
+    "defines": {
+     "GetGlobalAddress": "fn_804B8FD0",
+     "targetObject": "lbl_80767898"
+    }
+   },
+   "GlobalAddressGetter_804BAF9C": {
+    "start": "0x804baf9c",
+    "end": "0x804bafa8",
+    "defines": {
+     "GetGlobalAddress": "fn_804BAF9C",
+     "targetObject": "lbl_80767960"
+    }
+   },
+   "GlobalAddressGetter_804BEF20": {
+    "start": "0x804bef20",
+    "end": "0x804bef2c",
+    "defines": {
+     "GetGlobalAddress": "fn_804BEF20",
+     "targetObject": "lbl_807679D8"
+    }
+   },
+   "GlobalAddressGetter_804C088C": {
+    "start": "0x804c088c",
+    "end": "0x804c0898",
+    "defines": {
+     "GetGlobalAddress": "fn_804C088C",
+     "targetObject": "lbl_80767A70"
+    }
+   },
+   "GlobalAddressGetter_804C09F4": {
+    "start": "0x804c09f4",
+    "end": "0x804c0a00",
+    "defines": {
+     "GetGlobalAddress": "fn_804C09F4",
+     "targetObject": "lbl_80767A78"
+    }
+   },
+   "GlobalAddressGetter_804C0C2C": {
+    "start": "0x804c0c2c",
+    "end": "0x804c0c38",
+    "defines": {
+     "GetGlobalAddress": "fn_804C0C2C",
+     "targetObject": "lbl_80767A80"
+    }
+   },
+   "GlobalAddressGetter_804C12B8": {
+    "start": "0x804c12b8",
+    "end": "0x804c12c4",
+    "defines": {
+     "GetGlobalAddress": "fn_804C12B8",
+     "targetObject": "lbl_80767A88"
+    }
+   },
+   "GlobalAddressGetter_804C1518": {
+    "start": "0x804c1518",
+    "end": "0x804c1524",
+    "defines": {
+     "GetGlobalAddress": "fn_804C1518",
+     "targetObject": "lbl_80767A90"
+    }
+   },
+   "GlobalAddressGetter_804C17B4": {
+    "start": "0x804c17b4",
+    "end": "0x804c17c0",
+    "defines": {
+     "GetGlobalAddress": "fn_804C17B4",
+     "targetObject": "lbl_80767A98"
+    }
+   },
+   "GlobalAddressGetter_804C1D18": {
+    "start": "0x804c1d18",
+    "end": "0x804c1d24",
+    "defines": {
+     "GetGlobalAddress": "fn_804C1D18",
+     "targetObject": "lbl_80767AA0"
+    }
+   },
+   "GlobalAddressGetter_804C1DC8": {
+    "start": "0x804c1dc8",
+    "end": "0x804c1dd4",
+    "defines": {
+     "GetGlobalAddress": "fn_804C1DC8",
+     "targetObject": "lbl_80767AA8"
+    }
+   },
+   "GlobalAddressGetter_804C216C": {
+    "start": "0x804c216c",
+    "end": "0x804c2178",
+    "defines": {
+     "GetGlobalAddress": "fn_804C216C",
+     "targetObject": "lbl_80767AB0"
+    }
+   },
+   "GlobalAddressGetter_804C238C": {
+    "start": "0x804c238c",
+    "end": "0x804c2398",
+    "defines": {
+     "GetGlobalAddress": "fn_804C238C",
+     "targetObject": "lbl_80767AB8"
+    }
+   },
+   "GlobalAddressGetter_804C298C": {
+    "start": "0x804c298c",
+    "end": "0x804c2998",
+    "defines": {
+     "GetGlobalAddress": "fn_804C298C",
+     "targetObject": "lbl_80767AC0"
+    }
+   },
+   "GlobalAddressGetter_804C2C34": {
+    "start": "0x804c2c34",
+    "end": "0x804c2c40",
+    "defines": {
+     "GetGlobalAddress": "fn_804C2C34",
+     "targetObject": "lbl_80767AE8"
+    }
+   },
+   "GlobalAddressGetter_804C3AC0": {
+    "start": "0x804c3ac0",
+    "end": "0x804c3acc",
+    "defines": {
+     "GetGlobalAddress": "fn_804C3AC0",
+     "targetObject": "lbl_80767B08"
+    }
+   },
+   "GlobalAddressGetter_804C3EF0": {
+    "start": "0x804c3ef0",
+    "end": "0x804c3efc",
+    "defines": {
+     "GetGlobalAddress": "fn_804C3EF0",
+     "targetObject": "lbl_80767B10"
+    }
+   },
+   "GlobalAddressGetter_804C43E4": {
+    "start": "0x804c43e4",
+    "end": "0x804c43f0",
+    "defines": {
+     "GetGlobalAddress": "fn_804C43E4",
+     "targetObject": "lbl_80767B28"
+    }
+   },
+   "GlobalAddressGetter_804C67F4": {
+    "start": "0x804c67f4",
+    "end": "0x804c6800",
+    "defines": {
+     "GetGlobalAddress": "fn_804C67F4",
+     "targetObject": "lbl_80767B98"
+    }
+   },
+   "GlobalAddressGetter_804C75A4": {
+    "start": "0x804c75a4",
+    "end": "0x804c75b0",
+    "defines": {
+     "GetGlobalAddress": "fn_804C75A4",
+     "targetObject": "lbl_80767BA0"
+    }
+   },
+   "GlobalAddressGetter_804C7ADC": {
+    "start": "0x804c7adc",
+    "end": "0x804c7ae8",
+    "defines": {
+     "GetGlobalAddress": "fn_804C7ADC",
+     "targetObject": "lbl_80767BB0"
+    }
+   },
+   "GlobalAddressGetter_804C8934": {
+    "start": "0x804c8934",
+    "end": "0x804c8940",
+    "defines": {
+     "GetGlobalAddress": "fn_804C8934",
+     "targetObject": "lbl_80767BC0"
+    }
+   },
+   "GlobalAddressGetter_804C8D0C": {
+    "start": "0x804c8d0c",
+    "end": "0x804c8d18",
+    "defines": {
+     "GetGlobalAddress": "fn_804C8D0C",
+     "targetObject": "lbl_80767BE0"
+    }
+   },
+   "GlobalAddressGetter_804C90C0": {
+    "start": "0x804c90c0",
+    "end": "0x804c90cc",
+    "defines": {
+     "GetGlobalAddress": "fn_804C90C0",
+     "targetObject": "lbl_80767BF0"
+    }
+   },
+   "GlobalAddressGetter_804CB868": {
+    "start": "0x804cb868",
+    "end": "0x804cb874",
+    "defines": {
+     "GetGlobalAddress": "fn_804CB868",
+     "targetObject": "lbl_80767C00"
+    }
+   },
+   "GlobalAddressGetter_804CC2E0": {
+    "start": "0x804cc2e0",
+    "end": "0x804cc2ec",
+    "defines": {
+     "GetGlobalAddress": "fn_804CC2E0",
+     "targetObject": "lbl_80767C10"
+    }
+   },
+   "GlobalAddressGetter_804CCE70": {
+    "start": "0x804cce70",
+    "end": "0x804cce7c",
+    "defines": {
+     "GetGlobalAddress": "fn_804CCE70",
+     "targetObject": "lbl_80767C20"
+    }
+   },
+   "GlobalAddressGetter_804CD52C": {
+    "start": "0x804cd52c",
+    "end": "0x804cd538",
+    "defines": {
+     "GetGlobalAddress": "fn_804CD52C",
+     "targetObject": "lbl_80767C28"
+    }
+   },
+   "GlobalAddressGetter_804CDA48": {
+    "start": "0x804cda48",
+    "end": "0x804cda54",
+    "defines": {
+     "GetGlobalAddress": "fn_804CDA48",
+     "targetObject": "lbl_80767C30"
+    }
+   },
+   "GlobalAddressGetter_804CF398": {
+    "start": "0x804cf398",
+    "end": "0x804cf3a4",
+    "defines": {
+     "GetGlobalAddress": "fn_804CF398",
+     "targetObject": "lbl_80767C98"
+    }
+   },
+   "GlobalAddressGetter_804CF954": {
+    "start": "0x804cf954",
+    "end": "0x804cf960",
+    "defines": {
+     "GetGlobalAddress": "fn_804CF954",
+     "targetObject": "lbl_80767CA0"
+    }
+   },
+   "GlobalAddressGetter_804D01C0": {
+    "start": "0x804d01c0",
+    "end": "0x804d01cc",
+    "defines": {
+     "GetGlobalAddress": "fn_804D01C0",
+     "targetObject": "lbl_80767CB0"
+    }
+   },
+   "GlobalAddressGetter_804D0B1C": {
+    "start": "0x804d0b1c",
+    "end": "0x804d0b28",
+    "defines": {
+     "GetGlobalAddress": "fn_804D0B1C",
+     "targetObject": "lbl_80767CC0"
+    }
+   },
+   "GlobalAddressGetter_804D3694": {
+    "start": "0x804d3694",
+    "end": "0x804d36a0",
+    "defines": {
+     "GetGlobalAddress": "fn_804D3694",
+     "targetObject": "lbl_80767CE0"
+    }
+   },
+   "GlobalAddressGetter_804D4528": {
+    "start": "0x804d4528",
+    "end": "0x804d4534",
+    "defines": {
+     "GetGlobalAddress": "fn_804D4528",
+     "targetObject": "lbl_80767CF8"
+    }
+   },
+   "GlobalAddressGetter_804D4950": {
+    "start": "0x804d4950",
+    "end": "0x804d495c",
+    "defines": {
+     "GetGlobalAddress": "fn_804D4950",
+     "targetObject": "lbl_80767D08"
+    }
+   },
+   "GlobalAddressGetter_804D4BD8": {
+    "start": "0x804d4bd8",
+    "end": "0x804d4be4",
+    "defines": {
+     "GetGlobalAddress": "fn_804D4BD8",
+     "targetObject": "lbl_80767D18"
+    }
+   },
+   "GlobalAddressGetter_804D4DFC": {
+    "start": "0x804d4dfc",
+    "end": "0x804d4e08",
+    "defines": {
+     "GetGlobalAddress": "fn_804D4DFC",
+     "targetObject": "lbl_80767D28"
+    }
+   },
+   "GlobalAddressGetter_804D51D0": {
+    "start": "0x804d51d0",
+    "end": "0x804d51dc",
+    "defines": {
+     "GetGlobalAddress": "fn_804D51D0",
+     "targetObject": "lbl_80767D38"
+    }
+   },
+   "GlobalAddressGetter_804D5404": {
+    "start": "0x804d5404",
+    "end": "0x804d5410",
+    "defines": {
+     "GetGlobalAddress": "fn_804D5404",
+     "targetObject": "lbl_80767D50"
+    }
+   },
+   "GlobalAddressGetter_804D5628": {
+    "start": "0x804d5628",
+    "end": "0x804d5634",
+    "defines": {
+     "GetGlobalAddress": "fn_804D5628",
+     "targetObject": "lbl_80767D60"
+    }
+   },
+   "GlobalAddressGetter_804D584C": {
+    "start": "0x804d584c",
+    "end": "0x804d5858",
+    "defines": {
+     "GetGlobalAddress": "fn_804D584C",
+     "targetObject": "lbl_80767D70"
+    }
+   },
+   "GlobalAddressGetter_804D5A70": {
+    "start": "0x804d5a70",
+    "end": "0x804d5a7c",
+    "defines": {
+     "GetGlobalAddress": "fn_804D5A70",
+     "targetObject": "lbl_80767D80"
+    }
+   },
+   "GlobalAddressGetter_804D5C94": {
+    "start": "0x804d5c94",
+    "end": "0x804d5ca0",
+    "defines": {
+     "GetGlobalAddress": "fn_804D5C94",
+     "targetObject": "lbl_80767D90"
+    }
+   },
+   "GlobalAddressGetter_804D5EB8": {
+    "start": "0x804d5eb8",
+    "end": "0x804d5ec4",
+    "defines": {
+     "GetGlobalAddress": "fn_804D5EB8",
+     "targetObject": "lbl_80767DA0"
+    }
+   },
+   "GlobalAddressGetter_804D60DC": {
+    "start": "0x804d60dc",
+    "end": "0x804d60e8",
+    "defines": {
+     "GetGlobalAddress": "fn_804D60DC",
+     "targetObject": "lbl_80767DB0"
+    }
+   },
+   "GlobalAddressGetter_804D6300": {
+    "start": "0x804d6300",
+    "end": "0x804d630c",
+    "defines": {
+     "GetGlobalAddress": "fn_804D6300",
+     "targetObject": "lbl_80767DC0"
+    }
+   },
+   "GlobalAddressGetter_804D6524": {
+    "start": "0x804d6524",
+    "end": "0x804d6530",
+    "defines": {
+     "GetGlobalAddress": "fn_804D6524",
+     "targetObject": "lbl_80767DD0"
+    }
+   },
+   "GlobalAddressGetter_804D6748": {
+    "start": "0x804d6748",
+    "end": "0x804d6754",
+    "defines": {
+     "GetGlobalAddress": "fn_804D6748",
+     "targetObject": "lbl_80767DE0"
+    }
+   },
+   "GlobalAddressGetter_804D696C": {
+    "start": "0x804d696c",
+    "end": "0x804d6978",
+    "defines": {
+     "GetGlobalAddress": "fn_804D696C",
+     "targetObject": "lbl_80767DF0"
+    }
+   },
+   "GlobalAddressGetter_804D6B90": {
+    "start": "0x804d6b90",
+    "end": "0x804d6b9c",
+    "defines": {
+     "GetGlobalAddress": "fn_804D6B90",
+     "targetObject": "lbl_80767E00"
+    }
+   },
+   "GlobalAddressGetter_804D6DB4": {
+    "start": "0x804d6db4",
+    "end": "0x804d6dc0",
+    "defines": {
+     "GetGlobalAddress": "fn_804D6DB4",
+     "targetObject": "lbl_80767E10"
+    }
+   },
+   "GlobalAddressGetter_804D824C": {
+    "start": "0x804d824c",
+    "end": "0x804d8258",
+    "defines": {
+     "GetGlobalAddress": "fn_804D824C",
+     "targetObject": "lbl_80767E20"
+    }
+   },
+   "GlobalAddressGetter_804D85D8": {
+    "start": "0x804d85d8",
+    "end": "0x804d85e4",
+    "defines": {
+     "GetGlobalAddress": "fn_804D85D8",
+     "targetObject": "lbl_80767E30"
+    }
+   },
+   "GlobalAddressGetter_804D89E0": {
+    "start": "0x804d89e0",
+    "end": "0x804d89ec",
+    "defines": {
+     "GetGlobalAddress": "fn_804D89E0",
+     "targetObject": "lbl_80767E38"
+    }
+   },
+   "GlobalAddressGetter_804D8D48": {
+    "start": "0x804d8d48",
+    "end": "0x804d8d54",
+    "defines": {
+     "GetGlobalAddress": "fn_804D8D48",
+     "targetObject": "lbl_80767E48"
+    }
+   },
+   "GlobalAddressGetter_804D9108": {
+    "start": "0x804d9108",
+    "end": "0x804d9114",
+    "defines": {
+     "GetGlobalAddress": "fn_804D9108",
+     "targetObject": "lbl_80767E58"
+    }
+   },
+   "GlobalAddressGetter_804D9370": {
+    "start": "0x804d9370",
+    "end": "0x804d937c",
+    "defines": {
+     "GetGlobalAddress": "fn_804D9370",
+     "targetObject": "lbl_80767E60"
+    }
+   },
+   "GlobalAddressGetter_804D9580": {
+    "start": "0x804d9580",
+    "end": "0x804d958c",
+    "defines": {
+     "GetGlobalAddress": "fn_804D9580",
+     "targetObject": "lbl_80767E70"
+    }
+   },
+   "GlobalAddressGetter_804D9980": {
+    "start": "0x804d9980",
+    "end": "0x804d998c",
+    "defines": {
+     "GetGlobalAddress": "fn_804D9980",
+     "targetObject": "lbl_80767E80"
+    }
+   },
+   "GlobalAddressGetter_804D9F80": {
+    "start": "0x804d9f80",
+    "end": "0x804d9f8c",
+    "defines": {
+     "GetGlobalAddress": "fn_804D9F80",
+     "targetObject": "lbl_80767E90"
+    }
+   },
+   "GlobalAddressGetter_804DA358": {
+    "start": "0x804da358",
+    "end": "0x804da364",
+    "defines": {
+     "GetGlobalAddress": "fn_804DA358",
+     "targetObject": "lbl_80767EA0"
+    }
+   },
+   "GlobalAddressGetter_804DAE70": {
+    "start": "0x804dae70",
+    "end": "0x804dae7c",
+    "defines": {
+     "GetGlobalAddress": "fn_804DAE70",
+     "targetObject": "lbl_80767EB0"
+    }
+   },
+   "GlobalAddressGetter_804DB820": {
+    "start": "0x804db820",
+    "end": "0x804db82c",
+    "defines": {
+     "GetGlobalAddress": "fn_804DB820",
+     "targetObject": "lbl_80767EC0"
+    }
+   },
+   "GlobalAddressGetter_804DBBA8": {
+    "start": "0x804dbba8",
+    "end": "0x804dbbb4",
+    "defines": {
+     "GetGlobalAddress": "fn_804DBBA8",
+     "targetObject": "lbl_80767ED0"
+    }
+   },
+   "GlobalAddressGetter_804E04B8": {
+    "start": "0x804e04b8",
+    "end": "0x804e04c4",
+    "defines": {
+     "GetGlobalAddress": "fn_804E04B8",
+     "targetObject": "lbl_80767EE0"
+    }
+   },
+   "GlobalAddressGetter_804E41C8": {
+    "start": "0x804e41c8",
+    "end": "0x804e41d4",
+    "defines": {
+     "GetGlobalAddress": "fn_804E41C8",
+     "targetObject": "lbl_80767EF0"
+    }
+   },
+   "GlobalAddressGetter_804E84F0": {
+    "start": "0x804e84f0",
+    "end": "0x804e84fc",
+    "defines": {
+     "GetGlobalAddress": "fn_804E84F0",
+     "targetObject": "lbl_80767F00"
+    }
+   },
+   "GlobalAddressGetter_804E9408": {
+    "start": "0x804e9408",
+    "end": "0x804e9414",
+    "defines": {
+     "GetGlobalAddress": "fn_804E9408",
+     "targetObject": "lbl_80768020"
+    }
+   },
+   "GlobalAddressGetter_804E9BE0": {
+    "start": "0x804e9be0",
+    "end": "0x804e9bec",
+    "defines": {
+     "GetGlobalAddress": "fn_804E9BE0",
+     "targetObject": "lbl_80768030"
+    }
+   },
+   "GlobalAddressGetter_804E9FC8": {
+    "start": "0x804e9fc8",
+    "end": "0x804e9fd4",
+    "defines": {
+     "GetGlobalAddress": "fn_804E9FC8",
+     "targetObject": "lbl_80768040"
+    }
+   },
+   "GlobalAddressGetter_804EAA00": {
+    "start": "0x804eaa00",
+    "end": "0x804eaa0c",
+    "defines": {
+     "GetGlobalAddress": "fn_804EAA00",
+     "targetObject": "lbl_80768050"
+    }
+   },
+   "GlobalAddressGetter_804EBBA0": {
+    "start": "0x804ebba0",
+    "end": "0x804ebbac",
+    "defines": {
+     "GetGlobalAddress": "fn_804EBBA0",
+     "targetObject": "lbl_80768060"
+    }
+   },
+   "GlobalAddressGetter_804EBFA4": {
+    "start": "0x804ebfa4",
+    "end": "0x804ebfb0",
+    "defines": {
+     "GetGlobalAddress": "fn_804EBFA4",
+     "targetObject": "lbl_80768070"
+    }
+   },
+   "GlobalAddressGetter_804ECC98": {
+    "start": "0x804ecc98",
+    "end": "0x804ecca4",
+    "defines": {
+     "GetGlobalAddress": "fn_804ECC98",
+     "targetObject": "lbl_80768080"
+    }
+   },
+   "GlobalAddressGetter_804EE2EC": {
+    "start": "0x804ee2ec",
+    "end": "0x804ee2f8",
+    "defines": {
+     "GetGlobalAddress": "fn_804EE2EC",
+     "targetObject": "lbl_80768090"
+    }
+   },
+   "GlobalAddressGetter_804F052C": {
+    "start": "0x804f052c",
+    "end": "0x804f0538",
+    "defines": {
+     "GetGlobalAddress": "fn_804F052C",
+     "targetObject": "lbl_807680A0"
+    }
+   },
+   "GlobalAddressGetter_804F0600": {
+    "start": "0x804f0600",
+    "end": "0x804f060c",
+    "defines": {
+     "GetGlobalAddress": "fn_804F0600",
+     "targetObject": "lbl_807680B0"
+    }
+   },
+   "GlobalAddressGetter_804F1E3C": {
+    "start": "0x804f1e3c",
+    "end": "0x804f1e48",
+    "defines": {
+     "GetGlobalAddress": "fn_804F1E3C",
+     "targetObject": "lbl_807680C0"
+    }
+   },
+   "GlobalAddressGetter_804F2410": {
+    "start": "0x804f2410",
+    "end": "0x804f241c",
+    "defines": {
+     "GetGlobalAddress": "fn_804F2410",
+     "targetObject": "lbl_807680C8"
+    }
+   },
+   "GlobalAddressGetter_804F319C": {
+    "start": "0x804f319c",
+    "end": "0x804f31a8",
+    "defines": {
+     "GetGlobalAddress": "fn_804F319C",
+     "targetObject": "lbl_807680D8"
+    }
+   },
+   "GlobalAddressGetter_804F373C": {
+    "start": "0x804f373c",
+    "end": "0x804f3748",
+    "defines": {
+     "GetGlobalAddress": "fn_804F373C",
+     "targetObject": "lbl_807680E0"
+    }
+   },
+   "GlobalAddressGetter_804F3E94": {
+    "start": "0x804f3e94",
+    "end": "0x804f3ea0",
+    "defines": {
+     "GetGlobalAddress": "fn_804F3E94",
+     "targetObject": "lbl_807680F0"
+    }
+   },
+   "GlobalAddressGetter_804F4668": {
+    "start": "0x804f4668",
+    "end": "0x804f4674",
+    "defines": {
+     "GetGlobalAddress": "fn_804F4668",
+     "targetObject": "lbl_80768100"
+    }
+   },
+   "GlobalAddressGetter_804F4E88": {
+    "start": "0x804f4e88",
+    "end": "0x804f4e94",
+    "defines": {
+     "GetGlobalAddress": "fn_804F4E88",
+     "targetObject": "lbl_80768110"
+    }
+   },
+   "GlobalAddressGetter_80504874": {
+    "start": "0x80504874",
+    "end": "0x80504880",
+    "defines": {
+     "GetGlobalAddress": "fn_80504874",
+     "targetObject": "lbl_80768DA0"
+    }
+   },
+   "GlobalAddressGetter_80506710": {
+    "start": "0x80506710",
+    "end": "0x8050671c",
+    "defines": {
+     "GetGlobalAddress": "fn_80506710",
+     "targetObject": "lbl_8076ADC0"
+    }
+   },
+   "GlobalAddressGetter_80506DF8": {
+    "start": "0x80506df8",
+    "end": "0x80506e04",
+    "defines": {
+     "GetGlobalAddress": "fn_80506DF8",
+     "targetObject": "lbl_8076ADC8"
+    }
+   },
+   "GlobalAddressGetter_8050704C": {
+    "start": "0x8050704c",
+    "end": "0x80507058",
+    "defines": {
+     "GetGlobalAddress": "fn_8050704C",
+     "targetObject": "lbl_8076ADD8"
+    }
+   },
+   "GlobalAddressGetter_80507300": {
+    "start": "0x80507300",
+    "end": "0x8050730c",
+    "defines": {
+     "GetGlobalAddress": "fn_80507300",
+     "targetObject": "lbl_8076ADE0"
+    }
+   },
+   "GlobalAddressGetter_80509F40": {
+    "start": "0x80509f40",
+    "end": "0x80509f4c",
+    "defines": {
+     "GetGlobalAddress": "fn_80509F40",
+     "targetObject": "lbl_8076ADF0"
+    }
+   },
+   "GlobalAddressGetter_8050A510": {
+    "start": "0x8050a510",
+    "end": "0x8050a51c",
+    "defines": {
+     "GetGlobalAddress": "fn_8050A510",
+     "targetObject": "lbl_8076ADF8"
+    }
+   },
+   "GlobalAddressGetter_80510B8C": {
+    "start": "0x80510b8c",
+    "end": "0x80510b98",
+    "defines": {
+     "GetGlobalAddress": "fn_80510B8C",
+     "targetObject": "lbl_8076AE30"
+    }
+   },
+   "GlobalAddressGetter_80519A64": {
+    "start": "0x80519a64",
+    "end": "0x80519a70",
+    "defines": {
+     "GetGlobalAddress": "fn_80519A64",
+     "targetObject": "lbl_8076AE40"
+    }
+   },
+   "GlobalAddressGetter_8051AAB0": {
+    "start": "0x8051aab0",
+    "end": "0x8051aabc",
+    "defines": {
+     "GetGlobalAddress": "fn_8051AAB0",
+     "targetObject": "lbl_8076AEF8"
+    }
+   },
+   "GlobalAddressGetter_8051D224": {
+    "start": "0x8051d224",
+    "end": "0x8051d230",
+    "defines": {
+     "GetGlobalAddress": "fn_8051D224",
+     "targetObject": "lbl_8076AF10"
+    }
+   },
+   "GlobalAddressGetter_8051D7F0": {
+    "start": "0x8051d7f0",
+    "end": "0x8051d7fc",
+    "defines": {
+     "GetGlobalAddress": "fn_8051D7F0",
+     "targetObject": "lbl_8076AF30"
+    }
+   },
+   "GlobalAddressGetter_8051EDD0": {
+    "start": "0x8051edd0",
+    "end": "0x8051eddc",
+    "defines": {
+     "GetGlobalAddress": "fn_8051EDD0",
+     "targetObject": "lbl_8076AF48"
+    }
+   },
+   "GlobalAddressGetter_8051F560": {
+    "start": "0x8051f560",
+    "end": "0x8051f56c",
+    "defines": {
+     "GetGlobalAddress": "fn_8051F560",
+     "targetObject": "lbl_8076AF50"
+    }
+   },
+   "GlobalAddressGetter_8052B564": {
+    "start": "0x8052b564",
+    "end": "0x8052b570",
+    "defines": {
+     "GetGlobalAddress": "fn_8052B564",
+     "targetObject": "lbl_8076B120"
+    }
+   },
+   "GlobalAddressGetter_805356B8": {
+    "start": "0x805356b8",
+    "end": "0x805356c4",
+    "defines": {
+     "GetGlobalAddress": "fn_805356B8",
+     "targetObject": "lbl_8076B148"
+    }
+   },
+   "GlobalAddressGetter_805422D4": {
+    "start": "0x805422d4",
+    "end": "0x805422e0",
+    "defines": {
+     "GetGlobalAddress": "fn_805422D4",
+     "targetObject": "lbl_8076B4A0"
+    }
+   },
+   "GlobalAddressGetter_80546C8C": {
+    "start": "0x80546c8c",
+    "end": "0x80546c98",
+    "defines": {
+     "GetGlobalAddress": "fn_80546C8C",
+     "targetObject": "lbl_8076B4B8"
+    }
+   },
+   "GlobalAddressGetter_80548BB4": {
+    "start": "0x80548bb4",
+    "end": "0x80548bc0",
+    "defines": {
+     "GetGlobalAddress": "fn_80548BB4",
+     "targetObject": "lbl_8076B4D0"
+    }
+   },
+   "GlobalAddressGetter_80548DBC": {
+    "start": "0x80548dbc",
+    "end": "0x80548dc8",
+    "defines": {
+     "GetGlobalAddress": "fn_80548DBC",
+     "targetObject": "lbl_8076B4E0"
+    }
+   },
+   "GlobalAddressGetter_805492EC": {
+    "start": "0x805492ec",
+    "end": "0x805492f8",
+    "defines": {
+     "GetGlobalAddress": "fn_805492EC",
+     "targetObject": "lbl_8076B4F0"
+    }
+   },
+   "GlobalAddressGetter_80549F60": {
+    "start": "0x80549f60",
+    "end": "0x80549f6c",
+    "defines": {
+     "GetGlobalAddress": "fn_80549F60",
+     "targetObject": "lbl_8076B510"
+    }
+   },
+   "GlobalAddressGetter_8054DA50": {
+    "start": "0x8054da50",
+    "end": "0x8054da5c",
+    "defines": {
+     "GetGlobalAddress": "fn_8054DA50",
+     "targetObject": "lbl_8076B530"
+    }
+   },
+   "GlobalAddressGetter_8054DB30": {
+    "start": "0x8054db30",
+    "end": "0x8054db3c",
+    "defines": {
+     "GetGlobalAddress": "fn_8054DB30",
+     "targetObject": "lbl_8076B540"
+    }
+   },
+   "GlobalAddressGetter_80561DF4": {
+    "start": "0x80561df4",
+    "end": "0x80561e00",
+    "defines": {
+     "GetGlobalAddress": "fn_80561DF4",
+     "targetObject": "lbl_8076B570"
+    }
+   },
+   "GlobalAddressGetter_80562374": {
+    "start": "0x80562374",
+    "end": "0x80562380",
+    "defines": {
+     "GetGlobalAddress": "fn_80562374",
+     "targetObject": "lbl_8076B580"
+    }
+   },
+   "GlobalAddressGetter_80575C70": {
+    "start": "0x80575c70",
+    "end": "0x80575c7c",
+    "defines": {
+     "GetGlobalAddress": "fn_80575C70",
+     "targetObject": "lbl_8076B590"
+    }
+   },
+   "GlobalAddressGetter_80575FC0": {
+    "start": "0x80575fc0",
+    "end": "0x80575fcc",
+    "defines": {
+     "GetGlobalAddress": "fn_80575FC0",
+     "targetObject": "lbl_8076B598"
+    }
+   },
+   "GlobalAddressGetter_805C2660": {
+    "start": "0x805c2660",
+    "end": "0x805c266c",
+    "defines": {
+     "GetGlobalAddress": "fn_805C2660",
+     "targetObject": "lbl_80776DE0"
+    }
+   },
+   "GlobalAddressGetter_805C98F0": {
+    "start": "0x805c98f0",
+    "end": "0x805c98fc",
+    "defines": {
+     "GetGlobalAddress": "fn_805C98F0",
+     "targetObject": "lbl_806ED980"
+    }
+   },
+   "GlobalAddressGetter_805EE7D0": {
+    "start": "0x805ee7d0",
+    "end": "0x805ee7dc",
+    "defines": {
+     "GetGlobalAddress": "fn_805EE7D0",
+     "targetObject": "lbl_80799038"
+    }
+   },
+   "GlobalAddressGetter_806278F0": {
+    "start": "0x806278f0",
+    "end": "0x806278fc",
+    "defines": {
+     "GetGlobalAddress": "fn_806278F0",
+     "targetObject": "lbl_807D1258"
+    }
+   },
+   "GlobalAddressGetter_80633EA0": {
+    "start": "0x80633ea0",
+    "end": "0x80633eac",
+    "defines": {
+     "GetGlobalAddress": "fn_80633EA0",
+     "targetObject": "lbl_807D1220"
+    }
+   },
+   "GlobalAddressGetter_8063A6F0": {
+    "start": "0x8063a6f0",
+    "end": "0x8063a6fc",
+    "defines": {
+     "GetGlobalAddress": "fn_8063A6F0",
+     "targetObject": "lbl_807D1260"
+    }
+   },
+   "GlobalAddressGetter_8063BB70": {
+    "start": "0x8063bb70",
+    "end": "0x8063bb7c",
+    "defines": {
+     "GetGlobalAddress": "fn_8063BB70",
+     "targetObject": "lbl_807D1268"
+    }
+   },
+   "GlobalAddressGetter_8063E1A0": {
+    "start": "0x8063e1a0",
+    "end": "0x8063e1ac",
+    "defines": {
+     "GetGlobalAddress": "fn_8063E1A0",
+     "targetObject": "lbl_807D1270"
+    }
+   }
+  }
+ }
+}

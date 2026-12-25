@@ -70,7 +70,7 @@ def _fix_abs_sym_sections(elf_path):
     if changed:
         elf_path.write_bytes(data)
 
-def _defined_elf_symbols(objects):
+def _defined_elf_symbols(objects, small_data_only=False):
     """Return symbols provided by input objects.
 
     LCF aliases are useful for recovered references whose defining object is
@@ -89,6 +89,8 @@ def _defined_elf_symbols(objects):
             shentsize,shnum,shstrndx=struct.unpack_from('>HHH',data,46)
             sections=[struct.unpack_from('>IIIIIIIIII',data,shoff+i*shentsize)
                       for i in range(shnum)]
+            shstr=sections[shstrndx] if 0 <= shstrndx < shnum else None
+            shnames=data[shstr[4]:shstr[4]+shstr[5]] if shstr else b''
             for sec in sections:
                 if sec[1] != 2:  # SHT_SYMTAB
                     continue
@@ -106,6 +108,12 @@ def _defined_elf_symbols(objects):
                     shndx=struct.unpack_from('>H',data,off+14)[0]
                     if binding not in (1,2) or shndx == 0 or name_off >= len(strings):
                         continue
+                    if small_data_only:
+                        if not 0 <= shndx < shnum:
+                            continue
+                        sname=shnames[sections[shndx][0]:].split(b'\0',1)[0]
+                        if sname not in (b'.sdata',b'.sbss',b'.sdata2',b'.sbss2'):
+                            continue
                     name=strings[name_off:].split(b'\0',1)[0].decode('utf-8','replace')
                     if name:
                         defined.add(name)
@@ -191,11 +199,11 @@ def split_config():
     """Return the DTK config for this checkout.
 
     The writable tables of the two stream lock units sit among data linked before
-    their own library, which DTK 1.9.1 rejects as a cyclic link order. When those
-    units come from original objects anyway, leave the tables unassigned.
+    their own library, which DTK 1.9.1 rejects as a cyclic link order. The LCF
+    aliases already pin those vtables, so leave the tables unassigned in every
+    configuration; assigning them reintroduces the cycle whenever the units are
+    split from source (with or without Gamebryo headers).
     """
-    if have_gamebryo():
-        return Path('config/config.yml')
     text=Path('config/splits.txt').read_text()
     for span in ('0x806CDDFC end:0x806CDE08','0x806D56C0 end:0x806D56D0'):
         text=text.replace(f'    .data start:{span}\n','')
@@ -519,7 +527,7 @@ def link(split):
             # Do not let an absolute alias shadow a real .sdata/.sbss/.text
             # definition.  The latter carries the relocation class required
             # by MWLinker, while the alias would be treated as large data.
-            defined=_defined_elf_symbols(objects)
+            defined=_defined_elf_symbols(objects, small_data_only=True)
             alias_lines='\n'.join(f'    {_fmt_sym(k)} = {v};'
                                   for k,v in gb_aliases.items()
                                   if k not in defined)

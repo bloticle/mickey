@@ -1,0 +1,520 @@
+{
+ "Code/Engine/Objects/CallWithByteFlag.cpp": {
+  "module": "rel",
+  "units": {
+   "CallWithByteFlag_6E778": {
+    "start": "0x6e778",
+    "end": "0x6e788",
+    "defines": {
+     "Forward": "fn_1_6E778",
+     "flagGlobal": "lbl_1_bss_5F8",
+     "Target": "fn_1_14551C"
+    }
+   },
+   "CallWithByteFlag_71DF8": {
+    "start": "0x71df8",
+    "end": "0x71e08",
+    "defines": {
+     "Forward": "fn_1_71DF8",
+     "flagGlobal": "lbl_1_bss_770",
+     "Target": "fn_1_145628"
+    }
+   },
+   "CallWithByteFlag_7B2E8": {
+    "start": "0x7b2e8",
+    "end": "0x7b2f8",
+    "defines": {
+     "Forward": "fn_1_7B2E8",
+     "flagGlobal": "lbl_1_bss_918",
+     "Target": "fn_1_14551C"
+    }
+   },
+   "CallWithByteFlag_7FB9C": {
+    "start": "0x7fb9c",
+    "end": "0x7fbac",
+    "defines": {
+     "Forward": "fn_1_7FB9C",
+     "flagGlobal": "lbl_1_bss_9A0",
+     "Target": "fn_1_14551C"
+    }
+   },
+   "CallWithByteFlag_818BC": {
+    "start": "0x818bc",
+    "end": "0x818cc",
+    "defines": {
+     "Forward": "fn_1_818BC",
+     "flagGlobal": "lbl_1_bss_A00",
+     "Target": "fn_1_14551C"
+    }
+   },
+   "CallWithByteFlag_8B460": {
+    "start": "0x8b460",
+    "end": "0x8b470",
+    "defines": {
+     "Forward": "fn_1_8B460",
+     "flagGlobal": "lbl_1_bss_A80",
+     "Target": "fn_1_14551C"
+    }
+   },
+   "CallWithByteFlag_97668": {
+    "start": "0x97668",
+    "end": "0x97678",
+    "defines": {
+     "Forward": "fn_1_97668",
+     "flagGlobal": "lbl_1_bss_BA0",
+     "Target": "fn_1_14551C"
+    }
+   },
+   "CallWithByteFlag_9EC80": {
+    "start": "0x9ec80",
+    "end": "0x9ec90",
+    "defines": {
+     "Forward": "fn_1_9EC80",
+     "flagGlobal": "lbl_1_bss_C70",
+     "Target": "fn_1_145628"
+    }
+   },
+   "CallWithByteFlag_A0744": {
+    "start": "0xa0744",
+    "end": "0xa0754",
+    "defines": {
+     "Forward": "fn_1_A0744",
+     "flagGlobal": "lbl_1_bss_DD0",
+     "Target": "fn_1_14551C"
+    }
+   },
+   "CallWithByteFlag_2E4134": {
+    "start": "0x2e4134",
+    "end": "0x2e4144",
+    "defines": {
+     "Forward": "fn_1_2E4134",
+     "flagGlobal": "lbl_1_bss_26F00",
+     "Target": "fn_1_14551C"
+    }
+   },
+   "CallWithByteFlag_2F5B7C": {
+    "start": "0x2f5b7c",
+    "end": "0x2f5b8c",
+    "defines": {
+     "Forward": "fn_1_2F5B7C",
+     "flagGlobal": "lbl_1_bss_27928",
+     "Target": "fn_1_14551C"
+    }
+   },
+   "CallWithByteFlag_2FE588": {
+    "start": "0x2fe588",
+    "end": "0x2fe598",
+    "defines": {
+     "Forward": "fn_1_2FE588",
+     "flagGlobal": "lbl_1_bss_27AA0",
+     "Target": "fn_1_145628"
+    }
+   },
+   "CallWithByteFlag_300978": {
+    "start": "0x300978",
+    "end": "0x300988",
+    "defines": {
+     "Forward": "fn_1_300978",
+     "flagGlobal": "lbl_1_bss_27B30",
+     "Target": "fn_1_14551C"
+    }
+   },
+   "CallWithByteFlag_306454": {
+    "start": "0x306454",
+    "end": "0x306464",
+    "defines": {
+     "Forward": "fn_1_306454",
+     "flagGlobal": "lbl_1_bss_27C50",
+     "Target": "fn_1_145628"
+    }
+   },
+   "CallWithByteFlag_30D7E4": {
+    "start": "0x30d7e4",
+    "end": "0x30d7f4",
+    "defines": {
+     "Forward": "fn_1_30D7E4",
+     "flagGlobal": "lbl_1_bss_27E28",
+     "Target": "fn_1_14551C"
+    }
+   },
+   "CallWithByteFlag_30F158": {
+    "start": "0x30f158",
+    "end": "0x30f168",
+    "defines": {
+     "Forward": "fn_1_30F158",
+     "flagGlobal": "lbl_1_bss_27E80",
+     "Target": "fn_1_14551C"
+    }
+   },
+   "CallWithByteFlag_31060C": {
+    "start": "0x31060c",
+    "end": "0x31061c",
+    "defines": {
+     "Forward": "fn_1_31060C",
+     "flagGlobal": "lbl_1_bss_27EE0",
+     "Target": "fn_1_14551C"
+    }
+   },
+   "CallWithByteFlag_314BC0": {
+    "start": "0x314bc0",
+    "end": "0x314bd0",
+    "defines": {
+     "Forward": "fn_1_314BC0",
+     "flagGlobal": "lbl_1_bss_27F98",
+     "Target": "fn_1_14551C"
+    }
+   },
+   "CallWithByteFlag_318D9C": {
+    "start": "0x318d9c",
+    "end": "0x318dac",
+    "defines": {
+     "Forward": "fn_1_318D9C",
+     "flagGlobal": "lbl_1_bss_280E8",
+     "Target": "fn_1_14551C"
+    }
+   },
+   "CallWithByteFlag_31A808": {
+    "start": "0x31a808",
+    "end": "0x31a818",
+    "defines": {
+     "Forward": "fn_1_31A808",
+     "flagGlobal": "lbl_1_bss_28160",
+     "Target": "fn_1_14551C"
+    }
+   },
+   "CallWithByteFlag_31E4C4": {
+    "start": "0x31e4c4",
+    "end": "0x31e4d4",
+    "defines": {
+     "Forward": "fn_1_31E4C4",
+     "flagGlobal": "lbl_1_bss_28230",
+     "Target": "fn_1_145628"
+    }
+   },
+   "CallWithByteFlag_324120": {
+    "start": "0x324120",
+    "end": "0x324130",
+    "defines": {
+     "Forward": "fn_1_324120",
+     "flagGlobal": "lbl_1_bss_282E0",
+     "Target": "fn_1_145628"
+    }
+   },
+   "CallWithByteFlag_347E80": {
+    "start": "0x347e80",
+    "end": "0x347e90",
+    "defines": {
+     "Forward": "fn_1_347E80",
+     "flagGlobal": "lbl_1_bss_2C278",
+     "Target": "fn_1_14551C"
+    }
+   },
+   "CallWithByteFlag_351260": {
+    "start": "0x351260",
+    "end": "0x351270",
+    "defines": {
+     "Forward": "fn_1_351260",
+     "flagGlobal": "lbl_1_bss_2C7A0",
+     "Target": "fn_1_14551C"
+    }
+   },
+   "CallWithByteFlag_357E54": {
+    "start": "0x357e54",
+    "end": "0x357e64",
+    "defines": {
+     "Forward": "fn_1_357E54",
+     "flagGlobal": "lbl_1_bss_2C8C0",
+     "Target": "fn_1_145628"
+    }
+   },
+   "CallWithByteFlag_359030": {
+    "start": "0x359030",
+    "end": "0x359040",
+    "defines": {
+     "Forward": "fn_1_359030",
+     "flagGlobal": "lbl_1_bss_2C918",
+     "Target": "fn_1_14551C"
+    }
+   },
+   "CallWithByteFlag_360B78": {
+    "start": "0x360b78",
+    "end": "0x360b88",
+    "defines": {
+     "Forward": "fn_1_360B78",
+     "flagGlobal": "lbl_1_bss_2CAE8",
+     "Target": "fn_1_14551C"
+    }
+   },
+   "CallWithByteFlag_363630": {
+    "start": "0x363630",
+    "end": "0x363640",
+    "defines": {
+     "Forward": "fn_1_363630",
+     "flagGlobal": "lbl_1_bss_2CB60",
+     "Target": "fn_1_14551C"
+    }
+   },
+   "CallWithByteFlag_366AC4": {
+    "start": "0x366ac4",
+    "end": "0x366ad4",
+    "defines": {
+     "Forward": "fn_1_366AC4",
+     "flagGlobal": "lbl_1_bss_2CCC8",
+     "Target": "fn_1_145628"
+    }
+   },
+   "CallWithByteFlag_369DD8": {
+    "start": "0x369dd8",
+    "end": "0x369de8",
+    "defines": {
+     "Forward": "fn_1_369DD8",
+     "flagGlobal": "lbl_1_bss_2CD30",
+     "Target": "fn_1_14551C"
+    }
+   },
+   "CallWithByteFlag_36DD88": {
+    "start": "0x36dd88",
+    "end": "0x36dd98",
+    "defines": {
+     "Forward": "fn_1_36DD88",
+     "flagGlobal": "lbl_1_bss_2CEB0",
+     "Target": "fn_1_14551C"
+    }
+   },
+   "CallWithByteFlag_36F854": {
+    "start": "0x36f854",
+    "end": "0x36f864",
+    "defines": {
+     "Forward": "fn_1_36F854",
+     "flagGlobal": "lbl_1_bss_2CF58",
+     "Target": "fn_1_14551C"
+    }
+   },
+   "CallWithByteFlag_370B14": {
+    "start": "0x370b14",
+    "end": "0x370b24",
+    "defines": {
+     "Forward": "fn_1_370B14",
+     "flagGlobal": "lbl_1_bss_2CFB0",
+     "Target": "fn_1_14551C"
+    }
+   },
+   "CallWithByteFlag_371A6C": {
+    "start": "0x371a6c",
+    "end": "0x371a7c",
+    "defines": {
+     "Forward": "fn_1_371A6C",
+     "flagGlobal": "lbl_1_bss_2D028",
+     "Target": "fn_1_14551C"
+    }
+   },
+   "CallWithByteFlag_377A38": {
+    "start": "0x377a38",
+    "end": "0x377a48",
+    "defines": {
+     "Forward": "fn_1_377A38",
+     "flagGlobal": "lbl_1_bss_2D098",
+     "Target": "fn_1_14551C"
+    }
+   },
+   "CallWithByteFlag_37A0BC": {
+    "start": "0x37a0bc",
+    "end": "0x37a0cc",
+    "defines": {
+     "Forward": "fn_1_37A0BC",
+     "flagGlobal": "lbl_1_bss_2D120",
+     "Target": "fn_1_14551C"
+    }
+   },
+   "CallWithByteFlag_382108": {
+    "start": "0x382108",
+    "end": "0x382118",
+    "defines": {
+     "Forward": "fn_1_382108",
+     "flagGlobal": "lbl_1_bss_2D2B0",
+     "Target": "fn_1_14551C"
+    }
+   },
+   "CallWithByteFlag_383E14": {
+    "start": "0x383e14",
+    "end": "0x383e24",
+    "defines": {
+     "Forward": "fn_1_383E14",
+     "flagGlobal": "lbl_1_bss_2D360",
+     "Target": "fn_1_14551C"
+    }
+   },
+   "CallWithByteFlag_385EF8": {
+    "start": "0x385ef8",
+    "end": "0x385f08",
+    "defines": {
+     "Forward": "fn_1_385EF8",
+     "flagGlobal": "lbl_1_bss_2D3A8",
+     "Target": "fn_1_14551C"
+    }
+   },
+   "CallWithByteFlag_3876F0": {
+    "start": "0x3876f0",
+    "end": "0x387700",
+    "defines": {
+     "Forward": "fn_1_3876F0",
+     "flagGlobal": "lbl_1_bss_2D400",
+     "Target": "fn_1_14551C"
+    }
+   },
+   "CallWithByteFlag_389684": {
+    "start": "0x389684",
+    "end": "0x389694",
+    "defines": {
+     "Forward": "fn_1_389684",
+     "flagGlobal": "lbl_1_bss_2D498",
+     "Target": "fn_1_14551C"
+    }
+   },
+   "CallWithByteFlag_38BD10": {
+    "start": "0x38bd10",
+    "end": "0x38bd20",
+    "defines": {
+     "Forward": "fn_1_38BD10",
+     "flagGlobal": "lbl_1_bss_2D538",
+     "Target": "fn_1_14551C"
+    }
+   },
+   "CallWithByteFlag_38E164": {
+    "start": "0x38e164",
+    "end": "0x38e174",
+    "defines": {
+     "Forward": "fn_1_38E164",
+     "flagGlobal": "lbl_1_bss_2D5C0",
+     "Target": "fn_1_14551C"
+    }
+   },
+   "CallWithByteFlag_3AA89C": {
+    "start": "0x3aa89c",
+    "end": "0x3aa8ac",
+    "defines": {
+     "Forward": "fn_1_3AA89C",
+     "flagGlobal": "lbl_1_bss_31300",
+     "Target": "fn_1_14551C"
+    }
+   },
+   "CallWithByteFlag_3AE5E0": {
+    "start": "0x3ae5e0",
+    "end": "0x3ae5f0",
+    "defines": {
+     "Forward": "fn_1_3AE5E0",
+     "flagGlobal": "lbl_1_bss_31420",
+     "Target": "fn_1_14551C"
+    }
+   },
+   "CallWithByteFlag_3B2B04": {
+    "start": "0x3b2b04",
+    "end": "0x3b2b14",
+    "defines": {
+     "Forward": "fn_1_3B2B04",
+     "flagGlobal": "lbl_1_bss_31600",
+     "Target": "fn_1_145628"
+    }
+   },
+   "CallWithByteFlag_3B7130": {
+    "start": "0x3b7130",
+    "end": "0x3b7140",
+    "defines": {
+     "Forward": "fn_1_3B7130",
+     "flagGlobal": "lbl_1_bss_31790",
+     "Target": "fn_1_14551C"
+    }
+   },
+   "CallWithByteFlag_3BBEB4": {
+    "start": "0x3bbeb4",
+    "end": "0x3bbec4",
+    "defines": {
+     "Forward": "fn_1_3BBEB4",
+     "flagGlobal": "lbl_1_bss_31858",
+     "Target": "fn_1_14551C"
+    }
+   },
+   "CallWithByteFlag_3C2760": {
+    "start": "0x3c2760",
+    "end": "0x3c2770",
+    "defines": {
+     "Forward": "fn_1_3C2760",
+     "flagGlobal": "lbl_1_bss_31990",
+     "Target": "fn_1_14551C"
+    }
+   },
+   "CallWithByteFlag_3C63B0": {
+    "start": "0x3c63b0",
+    "end": "0x3c63c0",
+    "defines": {
+     "Forward": "fn_1_3C63B0",
+     "flagGlobal": "lbl_1_bss_31A60",
+     "Target": "fn_1_14551C"
+    }
+   },
+   "CallWithByteFlag_3C91C4": {
+    "start": "0x3c91c4",
+    "end": "0x3c91d4",
+    "defines": {
+     "Forward": "fn_1_3C91C4",
+     "flagGlobal": "lbl_1_bss_31BD8",
+     "Target": "fn_1_14551C"
+    }
+   },
+   "CallWithByteFlag_3CB2B0": {
+    "start": "0x3cb2b0",
+    "end": "0x3cb2c0",
+    "defines": {
+     "Forward": "fn_1_3CB2B0",
+     "flagGlobal": "lbl_1_bss_31C80",
+     "Target": "fn_1_14551C"
+    }
+   },
+   "CallWithByteFlag_3CCF48": {
+    "start": "0x3ccf48",
+    "end": "0x3ccf58",
+    "defines": {
+     "Forward": "fn_1_3CCF48",
+     "flagGlobal": "lbl_1_bss_31D10",
+     "Target": "fn_1_14551C"
+    }
+   },
+   "CallWithByteFlag_3CEA00": {
+    "start": "0x3cea00",
+    "end": "0x3cea10",
+    "defines": {
+     "Forward": "fn_1_3CEA00",
+     "flagGlobal": "lbl_1_bss_31D78",
+     "Target": "fn_1_14551C"
+    }
+   },
+   "CallWithByteFlag_3D0850": {
+    "start": "0x3d0850",
+    "end": "0x3d0860",
+    "defines": {
+     "Forward": "fn_1_3D0850",
+     "flagGlobal": "lbl_1_bss_31E40",
+     "Target": "fn_1_14551C"
+    }
+   },
+   "CallWithByteFlag_3D2F10": {
+    "start": "0x3d2f10",
+    "end": "0x3d2f20",
+    "defines": {
+     "Forward": "fn_1_3D2F10",
+     "flagGlobal": "lbl_1_bss_31F10",
+     "Target": "fn_1_14551C"
+    }
+   },
+   "CallWithByteFlag_3D9FC4": {
+    "start": "0x3d9fc4",
+    "end": "0x3d9fd4",
+    "defines": {
+     "Forward": "fn_1_3D9FC4",
+     "flagGlobal": "lbl_1_bss_32210",
+     "Target": "fn_1_14551C"
+    }
+   }
+  }
+ }
+}

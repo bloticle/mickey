@@ -2,14 +2,14 @@
 
 Counts cover linked source ranges in the mixed build. Eight bytes of DOL zero-initialized arena state are excluded from file totals. The REL exception index remains unrecovered. Offsets and addresses are hexadecimal. BSS occupies no file bytes.
 
-**1,772,848 of 14,124,120 file bytes** are attributed to linked source (12.5519%). Both binaries still depend on retail objects.
+**2,485,312 of 14,124,120 file bytes** are attributed to linked source (17.5962%). Both binaries still depend on retail objects.
 
 | Target | Recovered | Remaining |
 |---|---:|---:|
-| sys/main.dol | 278,296 | 7,040,200 |
-| files/MickeyF213923.213924.rel | 1,494,552 | 5,311,072 |
+| sys/main.dol | 713,420 | 6,605,076 |
+| files/MickeyF213923.213924.rel | 1,771,892 | 5,033,732 |
 
-Named source files account for 858,556 REL code bytes. Another 290,384 bytes come from shared implementations whose class identities are unresolved.
+Named source files account for 1,135,896 REL code bytes. Another 290,384 bytes come from shared implementations whose class identities are unresolved.
 
 ## Unidentified REL classes
 
@@ -30,6 +30,7 @@ Named source files account for 858,556 REL code bytes. Another 290,384 bytes com
 | [ScriptRegistry.cpp](Code/Engine/Scripting/ScriptRegistry.cpp) | 67,340 |
 | [PropertyNames.cpp](Code/Engine/Components/PropertyNames.cpp) | 37,228 |
 | [ComponentIdentity.cpp](Code/Engine/Components/ComponentIdentity.cpp) | 30,704 |
+| [Kaim_ClassRegistration.cpp](Code/ThirdParty/Kynapse/Kaim_ClassRegistration.cpp) | 24,032 |
 | [RegisteredTypeName.cpp](Code/Engine/RegisteredTypeName.cpp) | 22,792 |
 | [ArrayProperty.cpp](Code/Engine/Components/ArrayProperty.cpp) | 21,064 |
 | [CameraController.cpp](Code/Game/SceneApp/CameraController.cpp) | 18,240 |
@@ -37,6 +38,7 @@ Named source files account for 858,556 REL code bytes. Another 290,384 bytes com
 | [BrainScripts.cpp](Code/Game/AI/BrainScripts.cpp) | 14,524 |
 | [LogicScripts.cpp](Code/Engine/Scripting/LogicScripts.cpp) | 13,684 |
 | [lparser.c](Code/Engine/Scripting/Lua/lparser.c) | 12,968 |
+| [NamedEntrySort.cpp](Code/Engine/Containers/NamedEntrySort.cpp) | 12,720 |
 | [FloatFactories.cpp](Code/Engine/Components/FloatFactories.cpp) | 12,204 |
 | [PropertyBindings.cpp](Code/Engine/Components/PropertyBindings.cpp) | 10,920 |
 | [AnimationComponent.cpp](Code/Engine/Animation/AnimationComponent.cpp) | 10,312 |
@@ -46,23 +48,35 @@ Named source files account for 858,556 REL code bytes. Another 290,384 bytes com
 | [SceneScripts.cpp](Code/Game/SceneApp/SceneScripts.cpp) | 9,976 |
 | [lvm_full.cpp](Code/Engine/Scripting/Lua/lvm_full.cpp) | 9,652 |
 | [LinkedTrivial_REL.cpp](Code/AutoRecovered/LinkedTrivial_REL.cpp) | 9,392 |
+| [ClassRegistration.cpp](Code/ThirdParty/Kynapse/ClassRegistration.cpp) | 9,064 |
+| [PointerMap.cpp](Code/Engine/Containers/PointerMap.cpp) | 8,380 |
 | [lapi.cpp](Code/Engine/Scripting/Lua/lapi.cpp) | 8,180 |
 | [lcode.c](Code/Engine/Scripting/Lua/lcode.c) | 8,004 |
 | [lstr_rest.cpp](Code/Engine/Scripting/Lua/lstr_rest.cpp) | 7,828 |
 | [JPSGeneralEntity.cpp](Code/Engine/Entities/JPSGeneralEntity.cpp) | 7,496 |
 | [llex.c](Code/Engine/Scripting/Lua/llex.c) | 7,496 |
 | [ScalarProperty.cpp](Code/Engine/Components/ScalarProperty.cpp) | 7,404 |
+| [NamedObjectLookup.cpp](Code/Engine/NamedObjectLookup.cpp) | 7,320 |
+| [HashQuery.cpp](Code/Engine/Containers/HashQuery.cpp) | 7,204 |
 | [PropertyDefaults.cpp](Code/Engine/Components/PropertyDefaults.cpp) | 7,088 |
 | [PropertyScripts.cpp](Code/Engine/Scripting/PropertyScripts.cpp) | 7,016 |
+| [ObjectLifetime.cpp](Code/Engine/Objects/ObjectLifetime.cpp) | 7,008 |
+| [ObjectArray.cpp](Code/Engine/Containers/ObjectArray.cpp) | 6,956 |
 | [ComponentConstruction.cpp](Code/Engine/Components/ComponentConstruction.cpp) | 6,872 |
+| [RelAccessors.cpp](Code/AutoRecovered/RelAccessors.cpp) | 6,364 |
+| [AdjusterThunk.cpp](Code/Engine/Objects/AdjusterThunk.cpp) | 6,296 |
 | [WeaponComponent.cpp](Code/Engine/Components/WeaponComponent.cpp) | 6,140 |
 | [MickeyPlayerControllerComponent.cpp](Code/Engine/Components/MickeyPlayerControllerComponent.cpp) | 6,112 |
+| [HashTableInsert.cpp](Code/Engine/Containers/HashTableInsert.cpp) | 6,020 |
 | [liolib.cpp](Code/Engine/Scripting/Lua/liolib.cpp) | 5,892 |
 | [lbaselib.cpp](Code/Engine/Scripting/Lua/lbaselib.cpp) | 5,668 |
 | [PropertyConstruction.cpp](Code/Engine/Components/PropertyConstruction.cpp) | 5,476 |
 | [ltable.c](Code/Engine/Scripting/Lua/ltable.c) | 5,440 |
 | [ComponentFactories.cpp](Code/Engine/Components/ComponentFactories.cpp) | 5,396 |
+| [RetainedList.cpp](Code/Engine/Containers/RetainedList.cpp) | 5,328 |
 | [RobotArmGeneralBehavior.cpp](Code/Game/AI/RobotArmGeneralBehavior.cpp) | 5,044 |
+| [NodePoolDestructor.cpp](Code/Engine/Containers/NodePoolDestructor.cpp) | 5,016 |
+| [NodePoolGrow.cpp](Code/Engine/Containers/NodePoolGrow.cpp) | 5,000 |
 | [lauxlib.cpp](Code/Engine/Scripting/Lua/lauxlib.cpp) | 4,964 |
 | [PlayerScore.cpp](Code/Game/SceneApp/PlayerScore.cpp) | 4,916 |
 | [loadlib.c](Code/Engine/Scripting/Lua/loadlib.c) | 4,600 |
@@ -76,86 +90,210 @@ Named source files account for 858,556 REL code bytes. Another 290,384 bytes com
 | [Brush.cpp](Code/Game/SceneApp/Brush.cpp) | 3,984 |
 | [InterfaceForwarding.cpp](Code/Engine/Components/InterfaceForwarding.cpp) | 3,896 |
 | [GameplayEvents.cpp](Code/Engine/Scripting/GameplayEvents.cpp) | 3,824 |
+| [LocatedMapAccess.cpp](Code/Engine/Containers/LocatedMapAccess.cpp) | 3,756 |
 | [ComponentMetadata.cpp](Code/Engine/Components/ComponentMetadata.cpp) | 3,716 |
 | [EventScripts.cpp](Code/Engine/Scripting/EventScripts.cpp) | 3,600 |
 | [JPSComponentTemplate.cpp](Code/Engine/Components/JPSComponentTemplate.cpp) | 3,524 |
 | [InventoryScripts.cpp](Code/Engine/Scripting/InventoryScripts.cpp) | 3,496 |
+| [PooledObjectDelete.cpp](Code/Engine/Memory/PooledObjectDelete.cpp) | 3,476 |
 | [ldo_rest.c](Code/Engine/Scripting/Lua/ldo_rest.c) | 3,464 |
 | [Hud.cpp](Code/Game/SceneApp/Hud.cpp) | 3,460 |
 | [lgc_rest.cpp](Code/Engine/Scripting/Lua/lgc_rest.cpp) | 3,448 |
+| [RegisteredFactories.cpp](Code/Engine/Objects/RegisteredFactories.cpp) | 3,424 |
 | [LogicComponents.cpp](Code/Engine/Components/LogicComponents.cpp) | 3,416 |
+| [ObjectLifetime.cpp](Code/Engine/ObjectLifetime.cpp) | 3,396 |
 | [lstr_pat.cpp](Code/Engine/Scripting/Lua/lstr_pat.cpp) | 3,336 |
 | [DescriptorMethods.cpp](Code/Engine/Components/DescriptorMethods.cpp) | 3,308 |
 | [ShooterComponent.cpp](Code/Engine/Components/ShooterComponent.cpp) | 3,276 |
+| [RepeatedHelpers.cpp](Code/Engine/RepeatedHelpers.cpp) | 3,232 |
+| [RegisteredObjectList.cpp](Code/Engine/Containers/RegisteredObjectList.cpp) | 3,220 |
 | [InventoryComponent.cpp](Code/Engine/Components/InventoryComponent.cpp) | 3,120 |
+| [ContainerDestructors.cpp](Code/Engine/Containers/ContainerDestructors.cpp) | 3,096 |
 | [ComponentInitialization.cpp](Code/Engine/Components/ComponentInitialization.cpp) | 2,972 |
+| [OwnedObjectArray.cpp](Code/Engine/Containers/OwnedObjectArray.cpp) | 2,952 |
+| [CollectByType.cpp](Code/Engine/Objects/CollectByType.cpp) | 2,928 |
+| [RetainedArray.cpp](Code/Engine/Containers/RetainedArray.cpp) | 2,916 |
+| [GrowableArray.cpp](Code/Engine/Containers/GrowableArray.cpp) | 2,848 |
 | [HealthScripts.cpp](Code/Engine/Scripting/HealthScripts.cpp) | 2,832 |
+| [SmallQueries.cpp](Code/Engine/Objects/SmallQueries.cpp) | 2,828 |
 | [BeetleworxCrawlerSpin.cpp](Code/Game/AI/BeetleworxCrawlerSpin.cpp) | 2,796 |
 | [CountdownTimer.cpp](Code/Game/SceneApp/CountdownTimer.cpp) | 2,772 |
+| [TreeLookup.cpp](Code/Engine/Containers/TreeLookup.cpp) | 2,744 |
 | [ArsenalComponent.cpp](Code/Engine/Components/ArsenalComponent.cpp) | 2,732 |
 | [GameClock.cpp](Code/Engine/GameClock.cpp) | 2,680 |
+| [BufferRelease.cpp](Code/Engine/Containers/BufferRelease.cpp) | 2,672 |
 | [SketchScripts.cpp](Code/Engine/Scripting/SketchScripts.cpp) | 2,596 |
+| [DeletingDestructors.cpp](Code/Engine/Objects/DeletingDestructors.cpp) | 2,588 |
+| [SceneTraversal.cpp](Code/Engine/Scene/SceneTraversal.cpp) | 2,544 |
+| [MemberDestructors.cpp](Code/Engine/NiSystem/MemberDestructors.cpp) | 2,496 |
+| [OrderedTree.cpp](Code/Engine/Containers/OrderedTree.cpp) | 2,480 |
 | [Objectives.cpp](Code/Game/SceneApp/Objectives.cpp) | 2,472 |
+| [SharedLinkArray.cpp](Code/Engine/Containers/SharedLinkArray.cpp) | 2,440 |
+| [WrapperFunctions.cpp](Code/Engine/Containers/WrapperFunctions.cpp) | 2,440 |
 | [ReferenceCount.cpp](Code/Engine/ReferenceCount.cpp) | 2,400 |
+| [VectorStorage.cpp](Code/Engine/Containers/VectorStorage.cpp) | 2,396 |
+| [NameTableDestructor.cpp](Code/Engine/Containers/NameTableDestructor.cpp) | 2,280 |
+| [ChainedMap.cpp](Code/Engine/Containers/ChainedMap.cpp) | 2,280 |
 | [loslib.c](Code/Engine/Scripting/Lua/loslib.c) | 2,276 |
 | [ScriptArgs.cpp](Code/Engine/Scripting/ScriptArgs.cpp) | 2,244 |
 | [ltablib.cpp](Code/Engine/Scripting/Lua/ltablib.cpp) | 2,240 |
 | [EnvironmentScripts.cpp](Code/Engine/Scripting/EnvironmentScripts.cpp) | 2,236 |
+| [HandleArray.cpp](Code/Engine/Entities/HandleArray.cpp) | 2,232 |
+| [DestructorShapes.cpp](Code/Engine/NiSystem/DestructorShapes.cpp) | 2,224 |
+| [HandleDispatch.cpp](Code/Engine/Entities/HandleDispatch.cpp) | 2,160 |
+| [RetainedPushBack.cpp](Code/Engine/Containers/RetainedPushBack.cpp) | 2,160 |
 | [AnimationPose.cpp](Code/Engine/Animation/AnimationPose.cpp) | 2,104 |
+| [StringMapSet.cpp](Code/Engine/Containers/StringMapSet.cpp) | 2,064 |
 | [ldo.cpp](Code/Engine/Scripting/Lua/ldo.cpp) | 2,044 |
+| [EngineAllocation.cpp](Code/Engine/Containers/EngineAllocation.cpp) | 2,040 |
 | [lgc.cpp](Code/Engine/Scripting/Lua/lgc.cpp) | 1,988 |
+| [SmallHelpers.cpp](Code/Engine/Containers/SmallHelpers.cpp) | 1,976 |
 | [PropertyValue.cpp](Code/Engine/Components/PropertyValue.cpp) | 1,968 |
 | [lmathlib.cpp](Code/Engine/Scripting/Lua/lmathlib.cpp) | 1,944 |
+| [CreateManager.cpp](Code/Engine/Objects/CreateManager.cpp) | 1,932 |
+| [ReferenceVector.cpp](Code/Engine/Containers/ReferenceVector.cpp) | 1,836 |
 | [lstrlib.cpp](Code/Engine/Scripting/Lua/lstrlib.cpp) | 1,800 |
+| [SmallMethods.cpp](Code/Engine/SmallMethods.cpp) | 1,776 |
 | [PaintThinnerCounterComponent.cpp](Code/Engine/Components/PaintThinnerCounterComponent.cpp) | 1,764 |
 | [GuardianManagerComponent.cpp](Code/Engine/Components/GuardianManagerComponent.cpp) | 1,732 |
 | [Collectibles.cpp](Code/Game/SceneApp/Collectibles.cpp) | 1,732 |
 | [BrainMovement.cpp](Code/Game/AI/BrainMovement.cpp) | 1,724 |
+| [HashTableLookup.cpp](Code/Engine/Containers/HashTableLookup.cpp) | 1,708 |
+| [TypedObjectCreate.cpp](Code/Engine/TypedObjectCreate.cpp) | 1,704 |
 | [PropertyStorage.cpp](Code/Engine/Components/PropertyStorage.cpp) | 1,692 |
+| [PooledListDestructor.cpp](Code/Engine/Containers/PooledListDestructor.cpp) | 1,680 |
+| [SmallHelpers.cpp](Code/Engine/SmallHelpers.cpp) | 1,680 |
+| [NumberedNameList.cpp](Code/Engine/Components/NumberedNameList.cpp) | 1,680 |
+| [ArrayHelpers.cpp](Code/Engine/Containers/ArrayHelpers.cpp) | 1,640 |
 | [BehaviorLookup.cpp](Code/Game/AI/BehaviorLookup.cpp) | 1,628 |
+| [RepeatedMethods.cpp](Code/Engine/RepeatedMethods.cpp) | 1,544 |
+| [HashBytes.cpp](Code/Engine/HashBytes.cpp) | 1,488 |
 | [Name.cpp](Code/Engine/Name.cpp) | 1,440 |
+| [ResourceArray.cpp](Code/Engine/Containers/ResourceArray.cpp) | 1,440 |
+| [ForwardThunk.cpp](Code/Engine/Objects/ForwardThunk.cpp) | 1,372 |
+| [ArrayReset.cpp](Code/Engine/Containers/ArrayReset.cpp) | 1,344 |
+| [SizedDestructors.cpp](Code/Engine/Objects/SizedDestructors.cpp) | 1,344 |
+| [PointerArray.cpp](Code/Engine/Containers/PointerArray.cpp) | 1,336 |
+| [SmallQueries.cpp](Code/Engine/SmallQueries.cpp) | 1,316 |
+| [ArrayReallocate.cpp](Code/Engine/Containers/ArrayReallocate.cpp) | 1,308 |
+| [TableOperations.cpp](Code/Engine/Containers/TableOperations.cpp) | 1,300 |
+| [CallHelpers.cpp](Code/Engine/CallHelpers.cpp) | 1,276 |
+| [ObjectOperations.cpp](Code/Engine/ObjectOperations.cpp) | 1,276 |
+| [ComponentTeardown.cpp](Code/Engine/Components/ComponentTeardown.cpp) | 1,260 |
+| [SharedLinkList.cpp](Code/Engine/Containers/SharedLinkList.cpp) | 1,260 |
+| [ObjectRelease.cpp](Code/Engine/ObjectRelease.cpp) | 1,252 |
+| [SmallArrayMethods.cpp](Code/Engine/Containers/SmallArrayMethods.cpp) | 1,240 |
+| [PairArrayGrow.cpp](Code/Engine/Containers/PairArrayGrow.cpp) | 1,232 |
 | [ComponentUpdate.cpp](Code/Engine/Components/ComponentUpdate.cpp) | 1,220 |
+| [ReferenceItems.cpp](Code/Engine/Containers/ReferenceItems.cpp) | 1,192 |
 | [EntityCollision.cpp](Code/Engine/Entities/EntityCollision.cpp) | 1,164 |
 | [lauxlib_loadfile.c](Code/Engine/Scripting/Lua/lauxlib_loadfile.c) | 1,156 |
+| [DerivedInitialization.cpp](Code/Engine/Objects/DerivedInitialization.cpp) | 1,152 |
+| [MixedHelpers.cpp](Code/Engine/MixedHelpers.cpp) | 1,152 |
+| [GlobalNameReset.cpp](Code/Engine/GlobalNameReset.cpp) | 1,140 |
 | [JPSEntityTemplate.cpp](Code/Engine/Components/JPSEntityTemplate.cpp) | 1,140 |
 | [lobject_part2.c](Code/Engine/Scripting/Lua/lobject_part2.c) | 1,140 |
+| [AdjusterArg2Thunk.cpp](Code/Engine/Objects/AdjusterArg2Thunk.cpp) | 1,096 |
 | [PropertyAccess.cpp](Code/Engine/Components/PropertyAccess.cpp) | 1,096 |
+| [SharedNodePool.cpp](Code/Engine/Containers/SharedNodePool.cpp) | 1,088 |
+| [HandleHelpers.cpp](Code/Engine/HandleHelpers.cpp) | 1,084 |
+| [ReferenceInit.cpp](Code/Engine/ReferenceInit.cpp) | 1,080 |
+| [ForwardingCalls.cpp](Code/Engine/NiSystem/ForwardingCalls.cpp) | 1,056 |
+| [LargerHelpers.cpp](Code/Engine/Objects/LargerHelpers.cpp) | 1,052 |
 | [lfunc.cpp](Code/Engine/Scripting/Lua/lfunc.cpp) | 1,024 |
 | [lstate.cpp](Code/Engine/Scripting/Lua/lstate.cpp) | 1,016 |
+| [TreeRelease.cpp](Code/Engine/Containers/TreeRelease.cpp) | 980 |
+| [LifetimeVariants.cpp](Code/Engine/Objects/LifetimeVariants.cpp) | 956 |
+| [FlaggedArrayDestructor.cpp](Code/Engine/Containers/FlaggedArrayDestructor.cpp) | 940 |
+| [ManagedFactories.cpp](Code/Engine/Objects/ManagedFactories.cpp) | 928 |
+| [HashErase.cpp](Code/Engine/Containers/HashErase.cpp) | 920 |
+| [CallWithByteFlag.cpp](Code/Engine/Objects/CallWithByteFlag.cpp) | 912 |
 | [EntityTransform.cpp](Code/Engine/Entities/EntityTransform.cpp) | 900 |
+| [NamedLinkMapInsert.cpp](Code/Engine/Containers/NamedLinkMapInsert.cpp) | 896 |
+| [ScriptValueOwner.cpp](Code/Engine/ScriptValueOwner.cpp) | 868 |
+| [ArrayReserve.cpp](Code/Engine/Containers/ArrayReserve.cpp) | 864 |
 | [lstring.cpp](Code/Engine/Scripting/Lua/lstring.cpp) | 852 |
+| [StreamArrays.cpp](Code/Engine/Streams/StreamArrays.cpp) | 840 |
 | [HealthComponent.cpp](Code/Engine/Components/HealthComponent.cpp) | 824 |
 | [lstrlib_match.c](Code/Engine/Scripting/Lua/lstrlib_match.c) | 816 |
+| [HeapBackedArray.cpp](Code/Engine/Memory/HeapBackedArray.cpp) | 812 |
+| [NameLowerBound.cpp](Code/Engine/Containers/NameLowerBound.cpp) | 792 |
+| [StateRequestEvent.cpp](Code/Engine/Components/StateRequestEvent.cpp) | 784 |
 | [Archive.cpp](Code/Engine/Archive.cpp) | 784 |
 | [lstrlib_match_class.c](Code/Engine/Scripting/Lua/lstrlib_match_class.c) | 772 |
+| [MemberTeardown.cpp](Code/Engine/Objects/MemberTeardown.cpp) | 728 |
+| [MemberSteps.cpp](Code/Engine/Objects/MemberSteps.cpp) | 700 |
+| [TypeQueries.cpp](Code/Engine/TypeQueries.cpp) | 700 |
+| [ElementLoops.cpp](Code/Engine/Containers/ElementLoops.cpp) | 692 |
+| [SharedLinkSetAt.cpp](Code/Engine/Containers/SharedLinkSetAt.cpp) | 688 |
+| [PairSet.cpp](Code/Engine/Containers/PairSet.cpp) | 656 |
+| [ReferenceSetters.cpp](Code/Engine/ReferenceSetters.cpp) | 648 |
+| [ArrayReserve12.cpp](Code/Engine/Containers/ArrayReserve12.cpp) | 648 |
 | [ComponentHeader.cpp](Code/Engine/Components/ComponentHeader.cpp) | 644 |
 | [ldebug.cpp](Code/Engine/Scripting/Lua/ldebug.cpp) | 632 |
+| [PooledPair.cpp](Code/Engine/Objects/PooledPair.cpp) | 632 |
+| [ObjectSteps.cpp](Code/Engine/Objects/ObjectSteps.cpp) | 616 |
+| [LinkedPairDestructor.cpp](Code/Engine/LinkedPairDestructor.cpp) | 600 |
+| [RetainedAssign.cpp](Code/Engine/Containers/RetainedAssign.cpp) | 588 |
 | [ltablib_iter.c](Code/Engine/Scripting/Lua/ltablib_iter.c) | 588 |
+| [StringMapSetEntry.cpp](Code/Engine/Containers/StringMapSetEntry.cpp) | 584 |
+| [PointerArrayAddFirstEmpty.cpp](Code/Engine/Containers/PointerArrayAddFirstEmpty.cpp) | 564 |
+| [FourWordEqual.cpp](Code/Engine/FourWordEqual.cpp) | 560 |
+| [IndexedPairLookup.cpp](Code/Engine/IndexedPairLookup.cpp) | 552 |
 | [JigsawEvents.cpp](Code/Engine/Scripting/JigsawEvents.cpp) | 528 |
 | [PlayerPickupComponent.cpp](Code/Engine/Components/PlayerPickupComponent.cpp) | 520 |
+| [RetainedListAddHead.cpp](Code/Engine/Containers/RetainedListAddHead.cpp) | 504 |
+| [GlobalRegistration.cpp](Code/Engine/Objects/GlobalRegistration.cpp) | 496 |
+| [StartupGlobals.cpp](Code/Engine/StartupGlobals.cpp) | 488 |
 | [AnimationComponentGB.cpp](Code/Engine/Components/AnimationComponentGB.cpp) | 476 |
 | [lfunc_gaps.c](Code/Engine/Scripting/Lua/lfunc_gaps.c) | 468 |
+| [NameLength.cpp](Code/Engine/NameLength.cpp) | 448 |
 | [lstrlib_case.c](Code/Engine/Scripting/Lua/lstrlib_case.c) | 448 |
+| [BucketMapInit.cpp](Code/Engine/Containers/BucketMapInit.cpp) | 420 |
 | [lzio.cpp](Code/Engine/Scripting/Lua/lzio.cpp) | 420 |
+| [PointerArrayReserve.cpp](Code/Engine/Containers/PointerArrayReserve.cpp) | 416 |
+| [ReferenceAssign.cpp](Code/Engine/ReferenceAssign.cpp) | 408 |
+| [ObjectStreaming.cpp](Code/ThirdParty/Gamebryo/ObjectStreaming.cpp) | 408 |
+| [CountedObjectDestructor.cpp](Code/Engine/CountedObjectDestructor.cpp) | 408 |
+| [RetainedMapSetEntry.cpp](Code/Engine/Containers/RetainedMapSetEntry.cpp) | 408 |
+| [MemberConstructors.cpp](Code/Engine/Objects/MemberConstructors.cpp) | 376 |
+| [ConditionalLinks.cpp](Code/Engine/Objects/ConditionalLinks.cpp) | 372 |
 | [lbaselib_open.c](Code/Engine/Scripting/Lua/lbaselib_open.c) | 372 |
 | [ldebug_gaps.c](Code/Engine/Scripting/Lua/ldebug_gaps.c) | 364 |
 | [lmem.cpp](Code/Engine/Scripting/Lua/lmem.cpp) | 364 |
+| [ObjectFactories.cpp](Code/Engine/Objects/ObjectFactories.cpp) | 360 |
+| [ObjectReuse.cpp](Code/Engine/ObjectReuse.cpp) | 356 |
+| [LoadGate.cpp](Code/Engine/Objects/LoadGate.cpp) | 340 |
+| [StreamedLoad.cpp](Code/Engine/StreamedLoad.cpp) | 336 |
 | [DamageReaction.cpp](Code/Game/AI/DamageReaction.cpp) | 328 |
 | [lobject.cpp](Code/Engine/Scripting/Lua/lobject.cpp) | 308 |
+| [ObjectDestructors.cpp](Code/Engine/Containers/ObjectDestructors.cpp) | 304 |
 | [Kaim_4171B0.cpp](Code/ThirdParty/Kynapse/Kaim_4171B0.cpp) | 304 |
+| [NameCopy.cpp](Code/Engine/NameCopy.cpp) | 300 |
 | [EntityLookup.cpp](Code/Engine/Entities/EntityLookup.cpp) | 292 |
+| [DerivedForwarding.cpp](Code/Engine/Objects/DerivedForwarding.cpp) | 288 |
+| [RuntimeType.cpp](Code/Engine/RuntimeType.cpp) | 280 |
 | [lobject_str2d.c](Code/Engine/Scripting/Lua/lobject_str2d.c) | 276 |
+| [ForwardMemberThunk.cpp](Code/Engine/Objects/ForwardMemberThunk.cpp) | 272 |
 | [ProjectileEvent.cpp](Code/Engine/Components/ProjectileEvent.cpp) | 272 |
+| [PointerPushBack.cpp](Code/Engine/Containers/PointerPushBack.cpp) | 256 |
+| [NameStorage.cpp](Code/Engine/Text/NameStorage.cpp) | 252 |
 | [ltm.cpp](Code/Engine/Scripting/Lua/ltm.cpp) | 208 |
+| [StaticInitialization.cpp](Code/Engine/StaticInitialization.cpp) | 192 |
 | [ComponentLookup.cpp](Code/Engine/Components/ComponentLookup.cpp) | 180 |
+| [DerivedConstruction.cpp](Code/Engine/DerivedConstruction.cpp) | 180 |
+| [PooledCallback.cpp](Code/Engine/PooledCallback.cpp) | 176 |
 | [Kaim_41F028.cpp](Code/ThirdParty/Kynapse/Kaim_41F028.cpp) | 152 |
 | [lobject_part1.c](Code/Engine/Scripting/Lua/lobject_part1.c) | 144 |
+| [OwnedArrayConstructor.cpp](Code/Engine/Containers/OwnedArrayConstructor.cpp) | 140 |
 | [Kaim_422004.cpp](Code/ThirdParty/Kynapse/Kaim_422004.cpp) | 140 |
 | [PropertyDescriptor.cpp](Code/Engine/Components/PropertyDescriptor.cpp) | 132 |
+| [MemberCleanup.cpp](Code/Engine/Objects/MemberCleanup.cpp) | 128 |
 | [Brain.cpp](Code/Game/AI/Brain.cpp) | 124 |
 | [linit.c](Code/Engine/Scripting/Lua/linit.c) | 124 |
 | [Kaim_41F8A0.cpp](Code/ThirdParty/Kynapse/Kaim_41F8A0.cpp) | 100 |
 | [CameraOverrideComponent.cpp](Code/Engine/Components/CameraOverrideComponent.cpp) | 72 |
+| [MemberSerialization.cpp](Code/Engine/Objects/MemberSerialization.cpp) | 68 |
 | [Kaim_41F860.cpp](Code/ThirdParty/Kynapse/Kaim_41F860.cpp) | 64 |
 | [JPSLightComponent.cpp](Code/Engine/Components/JPSLightComponent.cpp) | 32 |
 | [Kaim_421EE0.cpp](Code/ThirdParty/Kynapse/Kaim_421EE0.cpp) | 32 |
@@ -216,7 +354,7 @@ Named source files account for 858,556 REL code bytes. Another 290,384 bytes com
 | Region | File offset | Address | Bytes | Recovered |
 |---|---:|---:|---:|---:|
 | header + table | 00000000 |  | 324 | 0 |
-| section 1 (code) | 00000144 |  | 4899484 | 1150400 |
+| section 1 (code) | 00000144 |  | 4899484 | 1427740 |
 | section 2 | 004AC3E0 |  | 170712 | 153752 |
 | section 3 | 004D5EB8 |  | 276 | 4 |
 | section 4 | 004D5FCC |  | 12 | 8 |
@@ -231,7 +369,7 @@ Named source files account for 858,556 REL code bytes. Another 290,384 bytes com
 |---|---:|---:|---:|---:|
 | header | 00000000 |  | 256 | 0 |
 | slot 0 | 00000100 | 80004000 | 10048 | 228 |
-| slot 1 | 00002840 | 80006AE0 | 6568640 | 277700 |
+| slot 1 | 00002840 | 80006AE0 | 6568640 | 712824 |
 | slot 7 | 00646300 | 80006740 | 384 | 0 |
 | slot 8 | 00646480 | 800068C0 | 544 | 0 |
 | slot 9 | 006466A0 | 8064A5A0 | 3424 | 4 |
