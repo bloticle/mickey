@@ -1,0 +1,21 @@
+{
+  "Code/Engine/Events/EventManagerHelpers.cpp": {
+    "module": "rel",
+    "flags": [
+      "-opt",
+      "space"
+    ],
+    "units": {
+      "HasQueuedEvent": {
+        "start": "0x001F42B0",
+        "end": "0x001F42F4",
+        "flags": [
+          "-DRANGE_HasQueuedEvent"
+        ],
+        "defines": {
+          "HasQueuedEvent": "fn_1_1F42B0"
+        }
+      }
+    }
+  }
+}

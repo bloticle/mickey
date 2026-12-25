@@ -2,14 +2,14 @@
 
 Counts cover linked source ranges in the mixed build. Eight bytes of DOL zero-initialized arena state are excluded from file totals. The REL exception index remains unrecovered. Offsets and addresses are hexadecimal. BSS occupies no file bytes.
 
-**2,546,960 of 14,124,120 file bytes** are attributed to linked source (18.0327%). Both binaries still depend on retail objects.
+**2,547,996 of 14,124,120 file bytes** are attributed to linked source (18.0400%). Both binaries still depend on retail objects.
 
 | Target | Recovered | Remaining |
 |---|---:|---:|
 | sys/main.dol | 749,756 | 6,568,740 |
-| files/MickeyF213923.213924.rel | 1,797,204 | 5,008,420 |
+| files/MickeyF213923.213924.rel | 1,798,240 | 5,007,384 |
 
-Named source files account for 1,161,208 REL code bytes. Another 290,384 bytes come from shared implementations whose class identities are unresolved.
+Named source files account for 1,162,244 REL code bytes. Another 290,384 bytes come from shared implementations whose class identities are unresolved.
 
 ## Unidentified REL classes
 
@@ -206,6 +206,7 @@ Named source files account for 1,161,208 REL code bytes. Another 290,384 bytes c
 | [lfunc.cpp](Code/Engine/Scripting/Lua/lfunc.cpp) | 1,024 |
 | [lstate.cpp](Code/Engine/Scripting/Lua/lstate.cpp) | 1,016 |
 | [TreeRelease.cpp](Code/Engine/Containers/TreeRelease.cpp) | 980 |
+| [DropdownCounter.cpp](Code/Game/SceneApp/DropdownCounter.cpp) | 968 |
 | [LifetimeVariants.cpp](Code/Engine/Objects/LifetimeVariants.cpp) | 956 |
 | [FlaggedArrayDestructor.cpp](Code/Engine/Containers/FlaggedArrayDestructor.cpp) | 940 |
 | [ManagedFactories.cpp](Code/Engine/Objects/ManagedFactories.cpp) | 928 |
@@ -260,6 +261,7 @@ Named source files account for 1,161,208 REL code bytes. Another 290,384 bytes c
 | [CheckAllNamedChildren.cpp](Code/Engine/Common/CheckAllNamedChildren.cpp) | 480 |
 | [AnimationComponentGB.cpp](Code/Engine/Components/AnimationComponentGB.cpp) | 476 |
 | [lfunc_gaps.c](Code/Engine/Scripting/Lua/lfunc_gaps.c) | 468 |
+| [EventManagerHelpers.cpp](Code/Engine/Events/EventManagerHelpers.cpp) | 464 |
 | [ThunkSub8Forward.cpp](Code/Engine/Common/ThunkSub8Forward.cpp) | 456 |
 | [NameLength.cpp](Code/Engine/NameLength.cpp) | 448 |
 | [lstrlib_case.c](Code/Engine/Scripting/Lua/lstrlib_case.c) | 448 |
@@ -273,7 +275,6 @@ Named source files account for 1,161,208 REL code bytes. Another 290,384 bytes c
 | [ObjectStreaming.cpp](Code/ThirdParty/Gamebryo/ObjectStreaming.cpp) | 408 |
 | [CountedObjectDestructor.cpp](Code/Engine/CountedObjectDestructor.cpp) | 408 |
 | [RetainedMapSetEntry.cpp](Code/Engine/Containers/RetainedMapSetEntry.cpp) | 408 |
-| [EventManagerHelpers.cpp](Code/Engine/Events/EventManagerHelpers.cpp) | 396 |
 | [GlobalWordGetter.cpp](Code/Engine/Objects/GlobalWordGetter.cpp) | 384 |
 | [RaiseDeathEvent.cpp](Code/Game/SceneApp/RaiseDeathEvent.cpp) | 380 |
 | [CallIndirectArg1.cpp](Code/Engine/Common/CallIndirectArg1.cpp) | 380 |
@@ -473,7 +474,7 @@ Named source files account for 1,161,208 REL code bytes. Another 290,384 bytes c
 | Region | File offset | Address | Bytes | Recovered |
 |---|---:|---:|---:|---:|
 | header + table | 00000000 |  | 324 | 0 |
-| section 1 (code) | 00000144 |  | 4899484 | 1453052 |
+| section 1 (code) | 00000144 |  | 4899484 | 1454088 |
 | section 2 | 004AC3E0 |  | 170712 | 153752 |
 | section 3 | 004D5EB8 |  | 276 | 4 |
 | section 4 | 004D5FCC |  | 12 | 8 |

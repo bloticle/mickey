@@ -8840,5 +8840,31 @@
     "BoneScale_SetBoneScaleAll": "fn_1_6A244",
     "expectedArgs": "lbl_1_data_47C",
     "$engine": "world Resolve Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopHandle PopFloat"
+  },
+  "DropdownCounter_Hide": {
+    "DropdownCounter_Hide": "fn_1_EE374",
+    "ui": "lbl_1_bss_1CFDC",
+    "CallMovie": "fn_1_20B7F4"
+  },
+  "Script_QueueDropdownCounter": {
+    "Script_QueueDropdownCounter": "fn_1_EE398",
+    "dropdownCounter": "lbl_1_bss_F7C",
+    "DropdownCounter_Queue": "fn_1_EE29C",
+    "expectedArgs": "lbl_1_data_518",
+    "$engine": "Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopInt PopName RetainName ReleaseName emptyName"
+  },
+  "Script_ShowDropdownCounter": {
+    "Script_ShowDropdownCounter": "fn_1_EE4EC",
+    "dropdownCounter": "lbl_1_bss_F7C",
+    "DropdownCounter_Queue": "fn_1_EE29C",
+    "expectedArgs": "lbl_1_data_51C",
+    "$engine": "Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopInt PopName RetainName ReleaseName emptyName"
+  },
+  "Script_HideDropdownCounter": {
+    "Script_HideDropdownCounter": "fn_1_EE640",
+    "dropdownCounter": "lbl_1_bss_F7C",
+    "DropdownCounter_Hide": "fn_1_EE374",
+    "expectedArgs": "lbl_1_data_520",
+    "$engine": "Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs"
   }
 }
