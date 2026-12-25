@@ -2,14 +2,14 @@
 
 Counts cover linked source ranges in the mixed build. Eight bytes of DOL zero-initialized arena state are excluded from file totals. The REL exception index remains unrecovered. Offsets and addresses are hexadecimal. BSS occupies no file bytes.
 
-**2,549,632 of 14,124,120 file bytes** are attributed to linked source (18.0516%). Both binaries still depend on retail objects.
+**2,549,788 of 14,124,120 file bytes** are attributed to linked source (18.0527%). Both binaries still depend on retail objects.
 
 | Target | Recovered | Remaining |
 |---|---:|---:|
 | sys/main.dol | 749,756 | 6,568,740 |
-| files/MickeyF213923.213924.rel | 1,799,876 | 5,005,748 |
+| files/MickeyF213923.213924.rel | 1,800,032 | 5,005,592 |
 
-Named source files account for 1,163,880 REL code bytes. Another 290,384 bytes come from shared implementations whose class identities are unresolved.
+Named source files account for 1,164,036 REL code bytes. Another 290,384 bytes come from shared implementations whose class identities are unresolved.
 
 ## Unidentified REL classes
 
@@ -338,6 +338,7 @@ Named source files account for 1,163,880 REL code bytes. Another 290,384 bytes c
 | [FreeLinkNode12.cpp](Code/Engine/Common/FreeLinkNode12.cpp) | 168 |
 | [GetGlobalSubobject.cpp](Code/Engine/Objects/GetGlobalSubobject.cpp) | 160 |
 | [ForwardDerefArg1Consts.cpp](Code/Engine/Objects/ForwardDerefArg1Consts.cpp) | 160 |
+| [EventObjectHelpers.cpp](Code/Engine/Events/EventObjectHelpers.cpp) | 156 |
 | [ReallocArray8.cpp](Code/Engine/Common/ReallocArray8.cpp) | 156 |
 | [Kaim_41F028.cpp](Code/ThirdParty/Kynapse/Kaim_41F028.cpp) | 152 |
 | [IndexU32ArrayU16.cpp](Code/Engine/Common/IndexU32ArrayU16.cpp) | 144 |
@@ -478,7 +479,7 @@ Named source files account for 1,163,880 REL code bytes. Another 290,384 bytes c
 | Region | File offset | Address | Bytes | Recovered |
 |---|---:|---:|---:|---:|
 | header + table | 00000000 |  | 324 | 0 |
-| section 1 (code) | 00000144 |  | 4899484 | 1455724 |
+| section 1 (code) | 00000144 |  | 4899484 | 1455880 |
 | section 2 | 004AC3E0 |  | 170712 | 153752 |
 | section 3 | 004D5EB8 |  | 276 | 4 |
 | section 4 | 004D5FCC |  | 12 | 8 |

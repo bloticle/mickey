@@ -1,0 +1,41 @@
+{
+  "Code/Engine/Events/EventObjectHelpers.cpp": {
+    "module": "rel",
+    "units": {
+      "InitScoreName": {
+        "start": "0x0001A558",
+        "end": "0x0001A568",
+        "flags": [
+          "-DRANGE_InitScoreName"
+        ],
+        "defines": {
+          "InitScoreName": "fn_1_1A558",
+          "emptyName": "lbl_80696390"
+        }
+      },
+      "InitScoreEventBase": {
+        "start": "0x0001A568",
+        "end": "0x0001A58C",
+        "flags": [
+          "-DRANGE_InitScoreEventBase"
+        ],
+        "defines": {
+          "InitScoreEventBase": "fn_1_1A568",
+          "eventBaseTable": "lbl_1_data_9510"
+        }
+      },
+      "EventManager_Dtor": {
+        "start": "0x001F4B98",
+        "end": "0x001F4C00",
+        "flags": [
+          "-DRANGE_EventManager_Dtor"
+        ],
+        "defines": {
+          "EventManager_Dtor": "fn_1_1F4B98",
+          "eventManagerVtbl": "lbl_1_data_16894",
+          "FreeMemory": "fn_8000B8A4"
+        }
+      }
+    }
+  }
+}
