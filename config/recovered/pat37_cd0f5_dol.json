@@ -1,0 +1,23 @@
+{
+ "Code/Engine/Common/ClearD0AndForward5.cpp": {
+  "module": "dol",
+  "units": {
+   "cd0f5_DOL_80394C50": {
+    "start": "0x80394C50",
+    "end": "0x80394C60",
+    "defines": {
+     "ClearD0AndForward5": "fn_80394C50",
+     "ForwardTarget": "fn_80391130"
+    }
+   },
+   "cd0f5_DOL_80394C60": {
+    "start": "0x80394C60",
+    "end": "0x80394C70",
+    "defines": {
+     "ClearD0AndForward5": "fn_80394C60",
+     "ForwardTarget": "fn_80391160"
+    }
+   }
+  }
+ }
+}

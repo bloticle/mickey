@@ -1,0 +1,27 @@
+{
+ "Code/Engine/Common/SwapGlobalPtrSDA.cpp": {
+  "module": "dol",
+  "units": {
+   "swgps_DOL_8000D324": {
+    "start": "0x8000D324",
+    "end": "0x8000D334",
+    "defines": {
+     "SwapGlobalPtrSDA": "fn_8000D324",
+     "GlobalPtr": "lbl_806FD1E8"
+    }
+   },
+   "swgps_DOL_805BBA60": {
+    "start": "0x805BBA60",
+    "end": "0x805BBA70",
+    "defines": {
+     "SwapGlobalPtrSDA": "fn_805BBA60",
+     "GlobalPtr": "lbl_806FCE44"
+    }
+   }
+  },
+  "flags": [
+   "-sdata",
+   "8"
+  ]
+ }
+}

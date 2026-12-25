@@ -1,0 +1,23 @@
+{
+ "Code/Engine/Common/SetGlobalU16Entry.cpp": {
+  "module": "dol",
+  "units": {
+   "sgu16_DOL_805EE950": {
+    "start": "0x805EE950",
+    "end": "0x805EE964",
+    "defines": {
+     "SetGlobalU16Entry": "fn_805EE950",
+     "GlobalU16Table": "lbl_8079A948"
+    }
+   },
+   "sgu16_DOL_805EE970": {
+    "start": "0x805EE970",
+    "end": "0x805EE984",
+    "defines": {
+     "SetGlobalU16Entry": "fn_805EE970",
+     "GlobalU16Table": "lbl_8079A968"
+    }
+   }
+  }
+ }
+}

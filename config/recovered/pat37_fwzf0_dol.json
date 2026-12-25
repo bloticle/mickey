@@ -1,0 +1,23 @@
+{
+ "Code/Engine/Common/ForwardWithZeroAndField0.cpp": {
+  "module": "dol",
+  "units": {
+   "fwzf0_DOL_80127A74": {
+    "start": "0x80127A74",
+    "end": "0x80127A84",
+    "defines": {
+     "ForwardWithZeroAndField0": "fn_80127A74",
+     "ForwardTarget": "fn_80127A84"
+    }
+   },
+   "fwzf0_DOL_8012F470": {
+    "start": "0x8012F470",
+    "end": "0x8012F480",
+    "defines": {
+     "ForwardWithZeroAndField0": "fn_8012F470",
+     "ForwardTarget": "fn_8012F480"
+    }
+   }
+  }
+ }
+}

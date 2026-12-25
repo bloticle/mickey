@@ -1,0 +1,29 @@
+{
+ "Code/Engine/Common/GetTwoGlobalsSDA.cpp": {
+  "module": "dol",
+  "units": {
+   "g2gs_DOL_805C12D0": {
+    "start": "0x805C12D0",
+    "end": "0x805C12E4",
+    "defines": {
+     "GetTwoGlobalsSDA": "fn_805C12D0",
+     "Global0": "lbl_806FD808",
+     "Global1": "lbl_806FD7FC"
+    }
+   },
+   "g2gs_DOL_805C9950": {
+    "start": "0x805C9950",
+    "end": "0x805C9964",
+    "defines": {
+     "GetTwoGlobalsSDA": "fn_805C9950",
+     "Global0": "lbl_806FCE90",
+     "Global1": "lbl_806FCE94"
+    }
+   }
+  },
+  "flags": [
+   "-sdata",
+   "8"
+  ]
+ }
+}

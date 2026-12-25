@@ -1,0 +1,21 @@
+{
+ "Code/Engine/Common/IsField38NonZero.cpp": {
+  "module": "rel",
+  "units": {
+   "if38nz_REL_00061640": {
+    "start": "0x00061640",
+    "end": "0x00061654",
+    "defines": {
+     "IsField38NonZero": "fn_1_61640"
+    }
+   },
+   "if38nz_REL_001B92D8": {
+    "start": "0x001B92D8",
+    "end": "0x001B92EC",
+    "defines": {
+     "IsField38NonZero": "fn_1_1B92D8"
+    }
+   }
+  }
+ }
+}
