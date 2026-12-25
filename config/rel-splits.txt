@@ -30288,3 +30288,15 @@ Code/Engine/Events/IsListenerFiltered.cpp:
 
 Code/Engine/Events/FindListenerFilter.cpp:
 	.text       start:0x001F4AB4 end:0x001F4B98
+
+Code/Engine/Components/Script_SetBoneScale.cpp:
+	.text       start:0x0006A378 end:0x0006A544
+
+Code/Engine/Components/Script_SetBoneScaleAll.cpp:
+	.text       start:0x0006A5EC end:0x0006A764
+
+Code/Engine/Components/BoneScale_SetBoneScale.cpp:
+    .text start:0x0006A0F0 end:0x0006A244
+
+Code/Engine/Components/BoneScale_SetBoneScaleAll.cpp:
+    .text start:0x0006A244 end:0x0006A378

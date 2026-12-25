@@ -1972,5 +1972,9 @@
   "Code/Engine/Events/EventManagerHelpers.cpp": [
     "IsListenerFiltered",
     "FindListenerFilter"
+  ],
+  "Code/Engine/Components/BoneScaleComponent.cpp": [
+    "Script_SetBoneScale",
+    "Script_SetBoneScaleAll"
   ]
 }

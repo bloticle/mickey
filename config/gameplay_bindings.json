@@ -8826,5 +8826,19 @@
   },
   "FindListenerFilter": {
     "FindListenerFilter": "fn_1_1F4AB4"
+  },
+  "Script_SetBoneScale": {
+    "Script_SetBoneScale": "fn_1_6A378",
+    "GetBoneScaleComponent": "fn_1_6A544",
+    "BoneScale_SetBoneScale": "fn_1_6A0F0",
+    "expectedArgs": "lbl_1_data_478",
+    "$engine": "world Resolve Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopHandle PopFloat PopName RetainName ReleaseName emptyName"
+  },
+  "Script_SetBoneScaleAll": {
+    "Script_SetBoneScaleAll": "fn_1_6A5EC",
+    "GetBoneScaleComponent": "fn_1_6A544",
+    "BoneScale_SetBoneScaleAll": "fn_1_6A244",
+    "expectedArgs": "lbl_1_data_47C",
+    "$engine": "world Resolve Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopHandle PopFloat"
   }
 }

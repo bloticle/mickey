@@ -1,0 +1,37 @@
+{
+  "Code/Engine/Components/BoneScaleComponent.cpp": {
+    "module": "rel",
+    "flags": [
+      "-use_lmw_stmw",
+      "on"
+    ],
+    "units": {
+      "BoneScale_SetBoneScale": {
+        "start": "0x0006A0F0",
+        "end": "0x0006A244",
+        "flags": [
+          "-DRANGE_BoneScale_SetBoneScale"
+        ],
+        "defines": {
+          "BoneScale_SetBoneScale": "fn_1_6A0F0",
+          "boneScaleProps": "lbl_1_bss_470",
+          "emptyName": "lbl_80696390",
+          "ReleaseName": "fn_1_ABC"
+        }
+      },
+      "BoneScale_SetBoneScaleAll": {
+        "start": "0x0006A244",
+        "end": "0x0006A378",
+        "flags": [
+          "-DRANGE_BoneScale_SetBoneScaleAll"
+        ],
+        "defines": {
+          "BoneScale_SetBoneScaleAll": "fn_1_6A244",
+          "boneScaleProps": "lbl_1_bss_470",
+          "emptyName": "lbl_80696390",
+          "ReleaseName": "fn_1_ABC"
+        }
+      }
+    }
+  }
+}
