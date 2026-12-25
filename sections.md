@@ -2,14 +2,14 @@
 
 Counts cover linked source ranges in the mixed build. Eight bytes of DOL zero-initialized arena state are excluded from file totals. The REL exception index remains unrecovered. Offsets and addresses are hexadecimal. BSS occupies no file bytes.
 
-**2,540,436 of 14,124,120 file bytes** are attributed to linked source (17.9865%). Both binaries still depend on retail objects.
+**2,541,236 of 14,124,120 file bytes** are attributed to linked source (17.9922%). Both binaries still depend on retail objects.
 
 | Target | Recovered | Remaining |
 |---|---:|---:|
 | sys/main.dol | 748,292 | 6,570,204 |
-| files/MickeyF213923.213924.rel | 1,792,144 | 5,013,480 |
+| files/MickeyF213923.213924.rel | 1,792,944 | 5,012,680 |
 
-Named source files account for 1,156,148 REL code bytes. Another 290,384 bytes come from shared implementations whose class identities are unresolved.
+Named source files account for 1,156,948 REL code bytes. Another 290,384 bytes come from shared implementations whose class identities are unresolved.
 
 ## Unidentified REL classes
 
@@ -307,9 +307,13 @@ Named source files account for 1,156,148 REL code bytes. Another 290,384 bytes c
 | [NullCheckedAdjusterArg2To1.cpp](Code/Engine/Common/NullCheckedAdjusterArg2To1.cpp) | 220 |
 | [CopyWordField.cpp](Code/Engine/Objects/CopyWordField.cpp) | 216 |
 | [ForwardMemberWithConstArg2.cpp](Code/Engine/Objects/ForwardMemberWithConstArg2.cpp) | 216 |
+| [CreateAndInitObjC.cpp](Code/Engine/Common/CreateAndInitObjC.cpp) | 208 |
+| [DeleteWithSub8.cpp](Code/Engine/Common/DeleteWithSub8.cpp) | 208 |
 | [ltm.cpp](Code/Engine/Scripting/Lua/ltm.cpp) | 208 |
 | [SetBitAndForward.cpp](Code/Engine/Common/SetBitAndForward.cpp) | 196 |
 | [InitNodeToGlobalList.cpp](Code/Engine/Common/InitNodeToGlobalList.cpp) | 192 |
+| [KeyRec14Equal.cpp](Code/Engine/Common/KeyRec14Equal.cpp) | 192 |
+| [DeleteWithSub10.cpp](Code/Engine/Common/DeleteWithSub10.cpp) | 192 |
 | [StaticInitialization.cpp](Code/Engine/StaticInitialization.cpp) | 192 |
 | [ComponentLookup.cpp](Code/Engine/Components/ComponentLookup.cpp) | 180 |
 | [ForwardMemberVirtual.cpp](Code/Engine/Objects/ForwardMemberVirtual.cpp) | 180 |
@@ -460,7 +464,7 @@ Named source files account for 1,156,148 REL code bytes. Another 290,384 bytes c
 | Region | File offset | Address | Bytes | Recovered |
 |---|---:|---:|---:|---:|
 | header + table | 00000000 |  | 324 | 0 |
-| section 1 (code) | 00000144 |  | 4899484 | 1447992 |
+| section 1 (code) | 00000144 |  | 4899484 | 1448792 |
 | section 2 | 004AC3E0 |  | 170712 | 153752 |
 | section 3 | 004D5EB8 |  | 276 | 4 |
 | section 4 | 004D5FCC |  | 12 | 8 |

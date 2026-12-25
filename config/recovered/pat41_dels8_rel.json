@@ -1,0 +1,27 @@
+{
+ "Code/Engine/Common/DeleteWithSub8.cpp": {
+  "module": "rel",
+  "units": {
+   "dels8_REL_0029B258": {
+    "start": "0x0029B258",
+    "end": "0x0029B2C0",
+    "defines": {
+     "DeleteWithSub8": "fn_1_29B258",
+     "Dtor8": "fn_1_ABC",
+     "DtorBase": "fn_1_27A144",
+     "FreeMem": "fn_8000B8A4"
+    }
+   },
+   "dels8_REL_0029B484": {
+    "start": "0x0029B484",
+    "end": "0x0029B4EC",
+    "defines": {
+     "DeleteWithSub8": "fn_1_29B484",
+     "Dtor8": "fn_1_ABC",
+     "DtorBase": "fn_1_27A144",
+     "FreeMem": "fn_8000B8A4"
+    }
+   }
+  }
+ }
+}

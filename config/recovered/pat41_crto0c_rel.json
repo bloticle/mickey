@@ -1,0 +1,27 @@
+{
+ "Code/Engine/Common/CreateAndInitObjC.cpp": {
+  "module": "rel",
+  "units": {
+   "crto0c_REL_0002D9AC": {
+    "start": "0x0002D9AC",
+    "end": "0x0002DA14",
+    "defines": {
+     "CreateAndInitObjC": "fn_1_2D9AC",
+     "GetTag": "fn_1_91BC",
+     "CtorObj": "fn_1_2DAD8",
+     "Init8": "fn_1_2DA14"
+    }
+   },
+   "crto0c_REL_00230A9C": {
+    "start": "0x00230A9C",
+    "end": "0x00230B04",
+    "defines": {
+     "CreateAndInitObjC": "fn_1_230A9C",
+     "GetTag": "fn_1_91BC",
+     "CtorObj": "fn_1_230BC8",
+     "Init8": "fn_1_230B04"
+    }
+   }
+  }
+ }
+}

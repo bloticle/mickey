@@ -1,0 +1,28 @@
+{
+ "Code/Engine/Common/QueryFloatVtbl270.cpp": {
+  "module": "rel",
+  "flags": ["-O4,s"],
+  "units": {
+   "qf270b_REL_0009F368": {
+    "start": "0x0009F368",
+    "end": "0x0009F3C8",
+    "defines": {
+     "QueryFloatVtbl270": "fn_1_9F368",
+     "GlobalZero": "lbl_1_rodata_8",
+     "GetKey": "fn_1_9E418",
+     "KEY_ID": "2"
+    }
+   },
+   "qf270b_REL_0036CD50": {
+    "start": "0x0036CD50",
+    "end": "0x0036CDB0",
+    "defines": {
+     "QueryFloatVtbl270": "fn_1_36CD50",
+     "GlobalZero": "lbl_1_rodata_21348",
+     "GetKey": "fn_1_36CA40",
+     "KEY_ID": "2"
+    }
+   }
+  }
+ }
+}

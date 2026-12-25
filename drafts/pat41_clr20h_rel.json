@@ -1,0 +1,28 @@
+{
+ "Code/Engine/Common/ClearArray20H4.cpp": {
+  "module": "rel",
+  "units": {
+   "clr20h_REL_000AECDC": {
+    "start": "0x000AECDC",
+    "end": "0x000AED44",
+    "defines": {
+     "ClearArray20H4": "fn_1_AECDC",
+     "ProcessEntry": "fn_1_AED44"
+    }
+   },
+   "clr20h_REL_00244550": {
+    "start": "0x00244550",
+    "end": "0x002445B8",
+    "defines": {
+     "ClearArray20H4": "fn_1_244550",
+     "ProcessEntry": "fn_1_2445B8"
+    }
+   }
+  },
+  "flags": [
+   "-O4,s",
+   "-use_lmw_stmw",
+   "on"
+  ]
+ }
+}

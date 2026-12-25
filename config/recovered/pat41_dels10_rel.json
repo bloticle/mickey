@@ -1,0 +1,25 @@
+{
+ "Code/Engine/Common/DeleteWithSub10.cpp": {
+  "module": "rel",
+  "units": {
+   "dels10_REL_0023CE04": {
+    "start": "0x0023CE04",
+    "end": "0x0023CE64",
+    "defines": {
+     "DeleteWithSub10": "fn_1_23CE04",
+     "Dtor10": "fn_1_23CC74",
+     "FreeMem": "fn_8000B8A4"
+    }
+   },
+   "dels10_REL_0025F414": {
+    "start": "0x0025F414",
+    "end": "0x0025F474",
+    "defines": {
+     "DeleteWithSub10": "fn_1_25F414",
+     "Dtor10": "fn_1_2153C4",
+     "FreeMem": "fn_8000B8A4"
+    }
+   }
+  }
+ }
+}
