@@ -1,0 +1,35 @@
+{
+ "Code/Engine/Common/InitObj8Zero.cpp": {
+  "module": "rel",
+  "flags": [
+   "-schedule",
+   "off"
+  ],
+  "units": {
+   "inobj8z_REL_420330": {
+    "start": "0x420330",
+    "end": "0x420348",
+    "defines": {
+     "InitObj8Zero": "fn_1_420330",
+     "ObjVtbl": "lbl_1_data_41030"
+    }
+   },
+   "inobj8z_REL_4306E8": {
+    "start": "0x4306E8",
+    "end": "0x430700",
+    "defines": {
+     "InitObj8Zero": "fn_1_4306E8",
+     "ObjVtbl": "lbl_1_data_42508"
+    }
+   },
+   "inobj8z_REL_43EE7C": {
+    "start": "0x43EE7C",
+    "end": "0x43EE94",
+    "defines": {
+     "InitObj8Zero": "fn_1_43EE7C",
+     "ObjVtbl": "lbl_1_data_43A60"
+    }
+   }
+  }
+ }
+}

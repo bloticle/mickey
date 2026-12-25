@@ -1,0 +1,39 @@
+{
+ "Code/Engine/Common/InitObj8Val.cpp": {
+  "module": "rel",
+  "units": {
+   "inobj8v_REL_239274": {
+    "start": "0x239274",
+    "end": "0x239288",
+    "defines": {
+     "InitObj8Val": "fn_1_239274",
+     "ObjVtbl": "lbl_1_data_12F08"
+    }
+   },
+   "inobj8v_REL_2401EC": {
+    "start": "0x2401EC",
+    "end": "0x240200",
+    "defines": {
+     "InitObj8Val": "fn_1_2401EC",
+     "ObjVtbl": "lbl_1_data_10C48"
+    }
+   },
+   "inobj8v_REL_240338": {
+    "start": "0x240338",
+    "end": "0x24034C",
+    "defines": {
+     "InitObj8Val": "fn_1_240338",
+     "ObjVtbl": "lbl_1_data_10C34"
+    }
+   },
+   "inobj8v_REL_2E12E8": {
+    "start": "0x2E12E8",
+    "end": "0x2E12FC",
+    "defines": {
+     "InitObj8Val": "fn_1_2E12E8",
+     "ObjVtbl": "lbl_1_data_1DD0C"
+    }
+   }
+  }
+ }
+}

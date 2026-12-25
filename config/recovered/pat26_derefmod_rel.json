@@ -1,0 +1,28 @@
+{
+ "Code/Engine/Common/DerefModulo.cpp": {
+  "module": "rel",
+  "units": {
+   "derefmod_REL_C9878": {
+    "start": "0xC9878",
+    "end": "0xC9890",
+    "defines": {
+     "DerefModulo": "fn_1_C9878"
+    }
+   },
+   "derefmod_REL_2016B4": {
+    "start": "0x2016B4",
+    "end": "0x2016CC",
+    "defines": {
+     "DerefModulo": "fn_1_2016B4"
+    }
+   },
+   "derefmod_REL_34E740": {
+    "start": "0x34E740",
+    "end": "0x34E758",
+    "defines": {
+     "DerefModulo": "fn_1_34E740"
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,100 @@
+{
+ "Code/Engine/Common/ReverseDestroyArray4.cpp": {
+  "module": "dol",
+  "flags": [
+   "-O4,s",
+   "-use_lmw_stmw",
+   "on"
+  ],
+  "units": {
+   "rdest4_DOL_8004B41C": {
+    "start": "0x8004B41C",
+    "end": "0x8004B474",
+    "defines": {
+     "ReverseDestroyArray4": "fn_8004B41C",
+     "ElemDtor": "fn_8003B8EC"
+    }
+   },
+   "rdest4_DOL_80056A64": {
+    "start": "0x80056A64",
+    "end": "0x80056ABC",
+    "defines": {
+     "ReverseDestroyArray4": "fn_80056A64",
+     "ElemDtor": "fn_80056ABC"
+    }
+   },
+   "rdest4_DOL_8007726C": {
+    "start": "0x8007726C",
+    "end": "0x800772C4",
+    "defines": {
+     "ReverseDestroyArray4": "fn_8007726C",
+     "ElemDtor": "fn_8003BF20"
+    }
+   },
+   "rdest4_DOL_80088798": {
+    "start": "0x80088798",
+    "end": "0x800887F0",
+    "defines": {
+     "ReverseDestroyArray4": "fn_80088798",
+     "ElemDtor": "fn_8003B8EC"
+    }
+   },
+   "rdest4_DOL_800A2094": {
+    "start": "0x800A2094",
+    "end": "0x800A20EC",
+    "defines": {
+     "ReverseDestroyArray4": "fn_800A2094",
+     "ElemDtor": "fn_8003BF20"
+    }
+   },
+   "rdest4_DOL_800AC1E0": {
+    "start": "0x800AC1E0",
+    "end": "0x800AC238",
+    "defines": {
+     "ReverseDestroyArray4": "fn_800AC1E0",
+     "ElemDtor": "fn_8003BF20"
+    }
+   },
+   "rdest4_DOL_800B9408": {
+    "start": "0x800B9408",
+    "end": "0x800B9460",
+    "defines": {
+     "ReverseDestroyArray4": "fn_800B9408",
+     "ElemDtor": "fn_80055544"
+    }
+   },
+   "rdest4_DOL_800BE314": {
+    "start": "0x800BE314",
+    "end": "0x800BE36C",
+    "defines": {
+     "ReverseDestroyArray4": "fn_800BE314",
+     "ElemDtor": "fn_8005BA90"
+    }
+   },
+   "rdest4_DOL_800CE1F8": {
+    "start": "0x800CE1F8",
+    "end": "0x800CE250",
+    "defines": {
+     "ReverseDestroyArray4": "fn_800CE1F8",
+     "ElemDtor": "fn_80055544"
+    }
+   },
+   "rdest4_DOL_800E2860": {
+    "start": "0x800E2860",
+    "end": "0x800E28B8",
+    "defines": {
+     "ReverseDestroyArray4": "fn_800E2860",
+     "ElemDtor": "fn_8003BF20"
+    }
+   },
+   "rdest4_DOL_800E2914": {
+    "start": "0x800E2914",
+    "end": "0x800E296C",
+    "defines": {
+     "ReverseDestroyArray4": "fn_800E2914",
+     "ElemDtor": "fn_8003BF20"
+    }
+   }
+  }
+ }
+}

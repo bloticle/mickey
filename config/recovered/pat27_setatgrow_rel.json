@@ -1,0 +1,43 @@
+{
+ "Code/Engine/Common/NiTArraySetAtGrow.cpp": {
+  "module": "rel",
+  "units": {
+   "niarrgrow_REL_0002819C": {
+    "start": "0x2819C",
+    "end": "0x2837C",
+    "defines": {
+     "NiTArraySetAtGrow": "fn_1_2819C",
+     "NiAlloc": "fn_80500264",
+     "NiFree": "fn_805005C4"
+    }
+   },
+   "niarrgrow_REL_00160F8C": {
+    "start": "0x160F8C",
+    "end": "0x16116C",
+    "defines": {
+     "NiTArraySetAtGrow": "fn_1_160F8C",
+     "NiAlloc": "fn_80500264",
+     "NiFree": "fn_805005C4"
+    }
+   },
+   "niarrgrow_REL_002519B0": {
+    "start": "0x2519B0",
+    "end": "0x251B90",
+    "defines": {
+     "NiTArraySetAtGrow": "fn_1_2519B0",
+     "NiAlloc": "fn_80500264",
+     "NiFree": "fn_805005C4"
+    }
+   },
+   "niarrgrow_REL_00256110": {
+    "start": "0x256110",
+    "end": "0x2562F0",
+    "defines": {
+     "NiTArraySetAtGrow": "fn_1_256110",
+     "NiAlloc": "fn_80500264",
+     "NiFree": "fn_805005C4"
+    }
+   }
+  }
+ }
+}

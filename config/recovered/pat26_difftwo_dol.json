@@ -1,0 +1,39 @@
+{
+ "Code/Engine/Common/DiffTwoCalls.cpp": {
+  "module": "dol",
+  "units": {
+   "difftwo_DOL_800F01FC": {
+    "start": "0x800F01FC",
+    "end": "0x800F0238",
+    "defines": {
+     "DiffTwoCalls": "fn_800F01FC",
+     "CallA": "fn_800741C0",
+     "CallB": "fn_8010E1F8"
+    }
+   },
+   "difftwo_DOL_800F0678": {
+    "start": "0x800F0678",
+    "end": "0x800F06B4",
+    "defines": {
+     "DiffTwoCalls": "fn_800F0678",
+     "CallA": "fn_800741C0",
+     "CallB": "fn_8010E1F8"
+    }
+   },
+   "difftwo_DOL_800F1034": {
+    "start": "0x800F1034",
+    "end": "0x800F1070",
+    "defines": {
+     "DiffTwoCalls": "fn_800F1034",
+     "CallA": "fn_800741C0",
+     "CallB": "fn_8010E1F8"
+    }
+   }
+  },
+  "flags": [
+   "-O4,s",
+   "-use_lmw_stmw",
+   "on"
+  ]
+ }
+}

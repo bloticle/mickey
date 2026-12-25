@@ -1,0 +1,28 @@
+{
+ "Code/Engine/Common/DerefEqual.cpp": {
+  "module": "rel",
+  "units": {
+   "derefeq_REL_C9860": {
+    "start": "0xC9860",
+    "end": "0xC9878",
+    "defines": {
+     "DerefEqual": "fn_1_C9860"
+    }
+   },
+   "derefeq_REL_20169C": {
+    "start": "0x20169C",
+    "end": "0x2016B4",
+    "defines": {
+     "DerefEqual": "fn_1_20169C"
+    }
+   },
+   "derefeq_REL_34E728": {
+    "start": "0x34E728",
+    "end": "0x34E740",
+    "defines": {
+     "DerefEqual": "fn_1_34E728"
+    }
+   }
+  }
+ }
+}

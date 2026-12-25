@@ -1,0 +1,28 @@
+{
+ "Code/Engine/Common/GetField8OrNeg1.cpp": {
+  "module": "rel",
+  "units": {
+   "getf8n1_REL_BEA40": {
+    "start": "0xBEA40",
+    "end": "0xBEA58",
+    "defines": {
+     "GetField8OrNeg1": "fn_1_BEA40"
+    }
+   },
+   "getf8n1_REL_1FB4F8": {
+    "start": "0x1FB4F8",
+    "end": "0x1FB510",
+    "defines": {
+     "GetField8OrNeg1": "fn_1_1FB4F8"
+    }
+   },
+   "getf8n1_REL_1FB810": {
+    "start": "0x1FB810",
+    "end": "0x1FB828",
+    "defines": {
+     "GetField8OrNeg1": "fn_1_1FB810"
+    }
+   }
+  }
+ }
+}

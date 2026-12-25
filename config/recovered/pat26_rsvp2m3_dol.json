@@ -1,0 +1,31 @@
+{
+ "Code/Engine/Common/ReservePow2Mul3Min4.cpp": {
+  "module": "dol",
+  "units": {
+   "rsvp2m3_DOL_80141B54": {
+    "start": "0x80141B54",
+    "end": "0x80141B74",
+    "defines": {
+     "ReservePow2Mul3Min4": "fn_80141B54",
+     "Target": "fn_80141B90"
+    }
+   },
+   "rsvp2m3_DOL_80142B68": {
+    "start": "0x80142B68",
+    "end": "0x80142B88",
+    "defines": {
+     "ReservePow2Mul3Min4": "fn_80142B68",
+     "Target": "fn_80142BA4"
+    }
+   },
+   "rsvp2m3_DOL_80143E1C": {
+    "start": "0x80143E1C",
+    "end": "0x80143E3C",
+    "defines": {
+     "ReservePow2Mul3Min4": "fn_80143E1C",
+     "Target": "fn_80143E58"
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "Code/Engine/Common/CopyGlobalVec3.cpp": {
+  "module": "dol",
+  "flags": ["-schedule", "off"],
+  "units": {
+   "cpygv3_DOL_803F89A4": {
+    "start": "0x803F89A4",
+    "end": "0x803F89C8",
+    "defines": {
+     "CopyGlobalVec3": "fn_803F89A4",
+     "GlobalVec3": "lbl_80767140"
+    }
+   },
+   "cpygv3_DOL_8040A9C4": {
+    "start": "0x8040A9C4",
+    "end": "0x8040A9E8",
+    "defines": {
+     "CopyGlobalVec3": "fn_8040A9C4",
+     "GlobalVec3": "lbl_80767140"
+    }
+   },
+   "cpygv3_DOL_8041C530": {
+    "start": "0x8041C530",
+    "end": "0x8041C554",
+    "defines": {
+     "CopyGlobalVec3": "fn_8041C530",
+     "GlobalVec3": "lbl_80767140"
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,31 @@
+{
+ "Code/Engine/Common/ForwardHolderUpcast8.cpp": {
+  "module": "rel",
+  "units": {
+   "fwdhup8_REL_197A3C": {
+    "start": "0x197A3C",
+    "end": "0x197A54",
+    "defines": {
+     "ForwardHolderUpcast8": "fn_1_197A3C",
+     "Target": "fn_1_18CB10"
+    }
+   },
+   "fwdhup8_REL_1AE92C": {
+    "start": "0x1AE92C",
+    "end": "0x1AE944",
+    "defines": {
+     "ForwardHolderUpcast8": "fn_1_1AE92C",
+     "Target": "fn_1_18C7C4"
+    }
+   },
+   "fwdhup8_REL_1B3E74": {
+    "start": "0x1B3E74",
+    "end": "0x1B3E8C",
+    "defines": {
+     "ForwardHolderUpcast8": "fn_1_1B3E74",
+     "Target": "fn_1_18AFEC"
+    }
+   }
+  }
+ }
+}
