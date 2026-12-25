@@ -2,14 +2,14 @@
 
 Counts cover linked source ranges in the mixed build. Eight bytes of DOL zero-initialized arena state are excluded from file totals. The REL exception index remains unrecovered. Offsets and addresses are hexadecimal. BSS occupies no file bytes.
 
-**2,501,956 of 14,124,120 file bytes** are attributed to linked source (17.7141%). Both binaries still depend on retail objects.
+**2,502,560 of 14,124,120 file bytes** are attributed to linked source (17.7183%). Both binaries still depend on retail objects.
 
 | Target | Recovered | Remaining |
 |---|---:|---:|
-| sys/main.dol | 724,316 | 6,594,180 |
-| files/MickeyF213923.213924.rel | 1,777,640 | 5,027,984 |
+| sys/main.dol | 724,584 | 6,593,912 |
+| files/MickeyF213923.213924.rel | 1,777,976 | 5,027,648 |
 
-Named source files account for 1,141,644 REL code bytes. Another 290,384 bytes come from shared implementations whose class identities are unresolved.
+Named source files account for 1,141,980 REL code bytes. Another 290,384 bytes come from shared implementations whose class identities are unresolved.
 
 ## Unidentified REL classes
 
@@ -302,12 +302,15 @@ Named source files account for 1,141,644 REL code bytes. Another 290,384 bytes c
 | [OwnedArrayConstructor.cpp](Code/Engine/Containers/OwnedArrayConstructor.cpp) | 140 |
 | [Kaim_422004.cpp](Code/ThirdParty/Kynapse/Kaim_422004.cpp) | 140 |
 | [PropertyDescriptor.cpp](Code/Engine/Components/PropertyDescriptor.cpp) | 132 |
+| [SetFieldGlobalFloat.cpp](Code/Engine/Objects/SetFieldGlobalFloat.cpp) | 128 |
 | [MemberCleanup.cpp](Code/Engine/Objects/MemberCleanup.cpp) | 128 |
 | [Brain.cpp](Code/Game/AI/Brain.cpp) | 124 |
 | [linit.c](Code/Engine/Scripting/Lua/linit.c) | 124 |
 | [ForwardGlobalPtr.cpp](Code/Engine/Objects/ForwardGlobalPtr.cpp) | 120 |
 | [GetMemberArrayElem.cpp](Code/Engine/Objects/GetMemberArrayElem.cpp) | 112 |
 | [Kaim_41F8A0.cpp](Code/ThirdParty/Kynapse/Kaim_41F8A0.cpp) | 100 |
+| [CopyWordArg2ToArg1.cpp](Code/Engine/Objects/CopyWordArg2ToArg1.cpp) | 96 |
+| [SetTwoArgWords.cpp](Code/Engine/Objects/SetTwoArgWords.cpp) | 96 |
 | [CameraOverrideComponent.cpp](Code/Engine/Components/CameraOverrideComponent.cpp) | 72 |
 | [ChainedWordGetter.cpp](Code/Engine/Objects/ChainedWordGetter.cpp) | 72 |
 | [MemberSerialization.cpp](Code/Engine/Objects/MemberSerialization.cpp) | 68 |
@@ -320,6 +323,7 @@ Named source files account for 1,141,644 REL code bytes. Another 290,384 bytes c
 | [ForwardWithConstArg2.cpp](Code/Engine/Objects/ForwardWithConstArg2.cpp) | 32 |
 | [JPSLightComponent.cpp](Code/Engine/Components/JPSLightComponent.cpp) | 32 |
 | [Kaim_421EE0.cpp](Code/ThirdParty/Kynapse/Kaim_421EE0.cpp) | 32 |
+| [SetGlobalByteConst.cpp](Code/Engine/Objects/SetGlobalByteConst.cpp) | 16 |
 | [Kaim_41ACC8.cpp](Code/ThirdParty/Kynapse/Kaim_41ACC8.cpp) | 12 |
 | [Kaim_41DF30.cpp](Code/ThirdParty/Kynapse/Kaim_41DF30.cpp) | 12 |
 | [ReturnConstHi.cpp](Code/Engine/Objects/ReturnConstHi.cpp) | 8 |
@@ -378,7 +382,7 @@ Named source files account for 1,141,644 REL code bytes. Another 290,384 bytes c
 | Region | File offset | Address | Bytes | Recovered |
 |---|---:|---:|---:|---:|
 | header + table | 00000000 |  | 324 | 0 |
-| section 1 (code) | 00000144 |  | 4899484 | 1433488 |
+| section 1 (code) | 00000144 |  | 4899484 | 1433824 |
 | section 2 | 004AC3E0 |  | 170712 | 153752 |
 | section 3 | 004D5EB8 |  | 276 | 4 |
 | section 4 | 004D5FCC |  | 12 | 8 |
@@ -393,7 +397,7 @@ Named source files account for 1,141,644 REL code bytes. Another 290,384 bytes c
 |---|---:|---:|---:|---:|
 | header | 00000000 |  | 256 | 0 |
 | slot 0 | 00000100 | 80004000 | 10048 | 228 |
-| slot 1 | 00002840 | 80006AE0 | 6568640 | 723720 |
+| slot 1 | 00002840 | 80006AE0 | 6568640 | 723988 |
 | slot 7 | 00646300 | 80006740 | 384 | 0 |
 | slot 8 | 00646480 | 800068C0 | 544 | 0 |
 | slot 9 | 006466A0 | 8064A5A0 | 3424 | 4 |

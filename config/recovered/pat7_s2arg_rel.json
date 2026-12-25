@@ -1,0 +1,79 @@
+{
+ "Code/Engine/Objects/SetTwoArgWords.cpp": {
+  "module": "rel",
+  "units": {
+   "SetTwoArgWords_REL_1DF64": {
+    "start": "0x1df64",
+    "end": "0x1df70",
+    "defines": {
+     "SetTwoArgWords": "fn_1_1DF64",
+     "OFFSET_A": "4",
+     "OFFSET_B": "8"
+    }
+   },
+   "SetTwoArgWords_REL_39648": {
+    "start": "0x39648",
+    "end": "0x39654",
+    "defines": {
+     "SetTwoArgWords": "fn_1_39648",
+     "OFFSET_A": "4",
+     "OFFSET_B": "8"
+    }
+   },
+   "SetTwoArgWords_REL_1F319C": {
+    "start": "0x1f319c",
+    "end": "0x1f31a8",
+    "defines": {
+     "SetTwoArgWords": "fn_1_1F319C",
+     "OFFSET_A": "4",
+     "OFFSET_B": "8"
+    }
+   },
+   "SetTwoArgWords_REL_20FD18": {
+    "start": "0x20fd18",
+    "end": "0x20fd24",
+    "defines": {
+     "SetTwoArgWords": "fn_1_20FD18",
+     "OFFSET_A": "4",
+     "OFFSET_B": "8"
+    }
+   },
+   "SetTwoArgWords_REL_29F178": {
+    "start": "0x29f178",
+    "end": "0x29f184",
+    "defines": {
+     "SetTwoArgWords": "fn_1_29F178",
+     "OFFSET_A": "4",
+     "OFFSET_B": "8"
+    }
+   },
+   "SetTwoArgWords_REL_29F184": {
+    "start": "0x29f184",
+    "end": "0x29f190",
+    "defines": {
+     "SetTwoArgWords": "fn_1_29F184",
+     "OFFSET_A": "4",
+     "OFFSET_B": "8"
+    }
+   },
+   "SetTwoArgWords_REL_2BAF3C": {
+    "start": "0x2baf3c",
+    "end": "0x2baf48",
+    "defines": {
+     "SetTwoArgWords": "fn_1_2BAF3C",
+     "OFFSET_A": "4",
+     "OFFSET_B": "8"
+    }
+   },
+   "SetTwoArgWords_REL_39954C": {
+    "start": "0x39954c",
+    "end": "0x399558",
+    "defines": {
+     "SetTwoArgWords": "fn_1_39954C",
+     "OFFSET_A": "4",
+     "OFFSET_B": "8"
+    }
+   }
+  }
+ }
+}

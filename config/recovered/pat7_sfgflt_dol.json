@@ -1,0 +1,43 @@
+{
+ "Code/Engine/Objects/SetFieldGlobalFloat.cpp": {
+  "module": "dol",
+  "units": {
+   "SetFieldGFloat_DOL_8020D79C": {
+    "start": "0x8020d79c",
+    "end": "0x8020d7ac",
+    "defines": {
+     "SetFieldGlobalFloat": "fn_8020D79C",
+     "globalFloat": "lbl_8066B3C0",
+     "FIELD_OFFSET": "4"
+    }
+   },
+   "SetFieldGFloat_DOL_80210544": {
+    "start": "0x80210544",
+    "end": "0x80210554",
+    "defines": {
+     "SetFieldGlobalFloat": "fn_80210544",
+     "globalFloat": "lbl_8066C4F0",
+     "FIELD_OFFSET": "40"
+    }
+   },
+   "SetFieldGFloat_DOL_8021DE60": {
+    "start": "0x8021de60",
+    "end": "0x8021de70",
+    "defines": {
+     "SetFieldGlobalFloat": "fn_8021DE60",
+     "globalFloat": "lbl_8066EE38",
+     "FIELD_OFFSET": "48"
+    }
+   },
+   "SetFieldGFloat_DOL_802E3EE4": {
+    "start": "0x802e3ee4",
+    "end": "0x802e3ef4",
+    "defines": {
+     "SetFieldGlobalFloat": "fn_802E3EE4",
+     "globalFloat": "lbl_8067C80C",
+     "FIELD_OFFSET": "0"
+    }
+   }
+  }
+ }
+}

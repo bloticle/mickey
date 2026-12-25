@@ -1,0 +1,16 @@
+{
+ "Code/Engine/Objects/SetGlobalByteConst.cpp": {
+  "module": "rel",
+  "units": {
+   "SetGlobalByte_REL_1760D0": {
+    "start": "0x1760d0",
+    "end": "0x1760e0",
+    "defines": {
+     "SetGlobalByteConst": "fn_1_1760D0",
+     "globalByte": "lbl_1_bss_10E78",
+     "CONST_VALUE": "1"
+    }
+   }
+  }
+ }
+}

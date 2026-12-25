@@ -1,0 +1,79 @@
+{
+ "Code/Engine/Objects/SetFieldGlobalFloat.cpp": {
+  "module": "rel",
+  "units": {
+   "SetFieldGFloat_REL_4B4": {
+    "start": "0x4b4",
+    "end": "0x4c4",
+    "defines": {
+     "SetFieldGlobalFloat": "fn_1_4B4",
+     "globalFloat": "lbl_1_rodata_8",
+     "FIELD_OFFSET": "16"
+    }
+   },
+   "SetFieldGFloat_REL_64AB4": {
+    "start": "0x64ab4",
+    "end": "0x64ac4",
+    "defines": {
+     "SetFieldGlobalFloat": "fn_1_64AB4",
+     "globalFloat": "lbl_1_rodata_8",
+     "FIELD_OFFSET": "164"
+    }
+   },
+   "SetFieldGFloat_REL_CE928": {
+    "start": "0xce928",
+    "end": "0xce938",
+    "defines": {
+     "SetFieldGlobalFloat": "fn_1_CE928",
+     "globalFloat": "lbl_1_rodata_0",
+     "FIELD_OFFSET": "56"
+    }
+   },
+   "SetFieldGFloat_REL_F22A0": {
+    "start": "0xf22a0",
+    "end": "0xf22b0",
+    "defines": {
+     "SetFieldGlobalFloat": "fn_1_F22A0",
+     "globalFloat": "lbl_1_rodata_8",
+     "FIELD_OFFSET": "76"
+    }
+   },
+   "SetFieldGFloat_REL_FC34C": {
+    "start": "0xfc34c",
+    "end": "0xfc35c",
+    "defines": {
+     "SetFieldGlobalFloat": "fn_1_FC34C",
+     "globalFloat": "lbl_1_rodata_8",
+     "FIELD_OFFSET": "256"
+    }
+   },
+   "SetFieldGFloat_REL_1C7820": {
+    "start": "0x1c7820",
+    "end": "0x1c7830",
+    "defines": {
+     "SetFieldGlobalFloat": "fn_1_1C7820",
+     "globalFloat": "lbl_1_rodata_10B90",
+     "FIELD_OFFSET": "16"
+    }
+   },
+   "SetFieldGFloat_REL_1E208C": {
+    "start": "0x1e208c",
+    "end": "0x1e209c",
+    "defines": {
+     "SetFieldGlobalFloat": "fn_1_1E208C",
+     "globalFloat": "lbl_1_rodata_10D58",
+     "FIELD_OFFSET": "4"
+    }
+   },
+   "SetFieldGFloat_REL_3582D0": {
+    "start": "0x3582d0",
+    "end": "0x3582e0",
+    "defines": {
+     "SetFieldGlobalFloat": "fn_1_3582D0",
+     "globalFloat": "lbl_1_rodata_21348",
+     "FIELD_OFFSET": "68"
+    }
+   }
+  }
+ }
+}

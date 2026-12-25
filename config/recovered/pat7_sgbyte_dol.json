@@ -1,0 +1,115 @@
+{
+ "Code/Engine/Objects/SetGlobalByteConst.cpp": {
+  "module": "dol",
+  "units": {
+   "SetGlobalByte_DOL_80006DD0": {
+    "start": "0x80006dd0",
+    "end": "0x80006de0",
+    "defines": {
+     "SetGlobalByteConst": "fn_80006DD0",
+     "globalByte": "lbl_806FF548",
+     "CONST_VALUE": "1"
+    }
+   },
+   "SetGlobalByte_DOL_80006DE0": {
+    "start": "0x80006de0",
+    "end": "0x80006df0",
+    "defines": {
+     "SetGlobalByteConst": "fn_80006DE0",
+     "globalByte": "lbl_806FF549",
+     "CONST_VALUE": "1"
+    }
+   },
+   "SetGlobalByte_DOL_80161DBC": {
+    "start": "0x80161dbc",
+    "end": "0x80161dcc",
+    "defines": {
+     "SetGlobalByteConst": "fn_80161DBC",
+     "globalByte": "lbl_8070EA14",
+     "CONST_VALUE": "0"
+    }
+   },
+   "SetGlobalByte_DOL_801EA420": {
+    "start": "0x801ea420",
+    "end": "0x801ea430",
+    "defines": {
+     "SetGlobalByteConst": "fn_801EA420",
+     "globalByte": "lbl_807105C0",
+     "CONST_VALUE": "0"
+    }
+   },
+   "SetGlobalByte_DOL_8021F540": {
+    "start": "0x8021f540",
+    "end": "0x8021f550",
+    "defines": {
+     "SetGlobalByteConst": "fn_8021F540",
+     "globalByte": "lbl_80712360",
+     "CONST_VALUE": "2"
+    }
+   },
+   "SetGlobalByte_DOL_802275C0": {
+    "start": "0x802275c0",
+    "end": "0x802275d0",
+    "defines": {
+     "SetGlobalByteConst": "fn_802275C0",
+     "globalByte": "lbl_80712660",
+     "CONST_VALUE": "0"
+    }
+   },
+   "SetGlobalByte_DOL_80232DE0": {
+    "start": "0x80232de0",
+    "end": "0x80232df0",
+    "defines": {
+     "SetGlobalByteConst": "fn_80232DE0",
+     "globalByte": "lbl_80712730",
+     "CONST_VALUE": "0"
+    }
+   },
+   "SetGlobalByte_DOL_802A52F4": {
+    "start": "0x802a52f4",
+    "end": "0x802a5304",
+    "defines": {
+     "SetGlobalByteConst": "fn_802A52F4",
+     "globalByte": "lbl_80713F40",
+     "CONST_VALUE": "0"
+    }
+   },
+   "SetGlobalByte_DOL_802EF23C": {
+    "start": "0x802ef23c",
+    "end": "0x802ef24c",
+    "defines": {
+     "SetGlobalByteConst": "fn_802EF23C",
+     "globalByte": "lbl_80715990",
+     "CONST_VALUE": "0"
+    }
+   },
+   "SetGlobalByte_DOL_802F0590": {
+    "start": "0x802f0590",
+    "end": "0x802f05a0",
+    "defines": {
+     "SetGlobalByteConst": "fn_802F0590",
+     "globalByte": "lbl_80715998",
+     "CONST_VALUE": "0"
+    }
+   },
+   "SetGlobalByte_DOL_802F150C": {
+    "start": "0x802f150c",
+    "end": "0x802f151c",
+    "defines": {
+     "SetGlobalByteConst": "fn_802F150C",
+     "globalByte": "lbl_807159A0",
+     "CONST_VALUE": "0"
+    }
+   },
+   "SetGlobalByte_DOL_802F53FC": {
+    "start": "0x802f53fc",
+    "end": "0x802f540c",
+    "defines": {
+     "SetGlobalByteConst": "fn_802F53FC",
+     "globalByte": "lbl_807159A8",
+     "CONST_VALUE": "0"
+    }
+   }
+  }
+ }
+}
