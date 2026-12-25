@@ -1,0 +1,23 @@
+{
+ "Code/Engine/Common/InitAndNotify106.cpp": {
+  "module": "dol",
+  "units": {
+   "in106_DOL_80062CC4": {
+    "start": "0x80062CC4",
+    "end": "0x80062D0C",
+    "defines": {
+     "InitAndNotify106": "fn_80062CC4",
+     "InitTarget": "fn_80057A00"
+    }
+   },
+   "in106_DOL_80062D0C": {
+    "start": "0x80062D0C",
+    "end": "0x80062D54",
+    "defines": {
+     "InitAndNotify106": "fn_80062D0C",
+     "InitTarget": "fn_80057A48"
+    }
+   }
+  }
+ }
+}

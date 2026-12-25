@@ -1,0 +1,25 @@
+{
+ "Code/Engine/Common/SetRefPtr8.cpp": {
+  "module": "rel",
+  "units": {
+   "srp8_REL_00232FF0": {
+    "start": "0x00232FF0",
+    "end": "0x00233048",
+    "defines": {
+     "SetRefPtr8": "fn_1_232FF0",
+     "IncRef": "fn_80159C74",
+     "DecRef": "fn_80159CF4"
+    }
+   },
+   "srp8_REL_00233C00": {
+    "start": "0x00233C00",
+    "end": "0x00233C58",
+    "defines": {
+     "SetRefPtr8": "fn_1_233C00",
+     "IncRef": "fn_80159C74",
+     "DecRef": "fn_80159CF4"
+    }
+   }
+  }
+ }
+}

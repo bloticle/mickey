@@ -1,0 +1,33 @@
+{
+ "Code/Engine/Common/InitObjAndRegisterD.cpp": {
+  "module": "dol",
+  "units": {
+   "iorgd_DOL_804D495C": {
+    "start": "0x804D495C",
+    "end": "0x804D49A4",
+    "defines": {
+     "InitObjAndRegisterD": "fn_804D495C",
+     "GlobalObj": "lbl_80767D00",
+     "InitObj": "fn_8058D6C4",
+     "GlobalName": "lbl_80699758",
+     "GlobalSlot": "lbl_80767D08",
+     "GlobalMgr": "lbl_80718418",
+     "RegisterTarget": "fn_8048A274"
+    }
+   },
+   "iorgd_DOL_804EBBAC": {
+    "start": "0x804EBBAC",
+    "end": "0x804EBBF4",
+    "defines": {
+     "InitObjAndRegisterD": "fn_804EBBAC",
+     "GlobalObj": "lbl_80768058",
+     "InitObj": "fn_8058D6C4",
+     "GlobalName": "lbl_80699FB8",
+     "GlobalSlot": "lbl_80768060",
+     "GlobalMgr": "lbl_807680B0",
+     "RegisterTarget": "fn_8048A274"
+    }
+   }
+  }
+ }
+}

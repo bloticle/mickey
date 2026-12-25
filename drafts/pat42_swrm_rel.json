@@ -1,0 +1,21 @@
+{
+ "Code/Engine/Common/SwapRemoveIterU16.cpp": {
+  "module": "rel",
+  "units": {
+   "swrm_REL_002A2814": {
+    "start": "0x002A2814",
+    "end": "0x002A2864",
+    "defines": {
+     "SwapRemoveIterU16": "fn_1_2A2814"
+    }
+   },
+   "swrm_REL_002A2864": {
+    "start": "0x002A2864",
+    "end": "0x002A28B4",
+    "defines": {
+     "SwapRemoveIterU16": "fn_1_2A2864"
+    }
+   }
+  }
+ }
+}

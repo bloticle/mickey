@@ -1,0 +1,25 @@
+{
+ "Code/Engine/Common/CallTwoWithNested28Sub8.cpp": {
+  "module": "rel",
+  "units": {
+   "c2n28_REL_000613C8": {
+    "start": "0x000613C8",
+    "end": "0x00061424",
+    "defines": {
+     "CallTwoWithNested28Sub8": "fn_1_613C8",
+     "ActionA": "fn_1_3D8AE0",
+     "ActionB": "fn_1_1A9C40"
+    }
+   },
+   "c2n28_REL_00061424": {
+    "start": "0x00061424",
+    "end": "0x00061480",
+    "defines": {
+     "CallTwoWithNested28Sub8": "fn_1_61424",
+     "ActionA": "fn_1_3D8B24",
+     "ActionB": "fn_1_1AA27C"
+    }
+   }
+  }
+ }
+}

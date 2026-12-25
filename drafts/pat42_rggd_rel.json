@@ -1,0 +1,34 @@
+{
+ "Code/Engine/Common/RegisterGlobalWithDtor.cpp": {
+  "module": "rel",
+  "flags": ["-O4,s", "-use_lmw_stmw", "on"],
+  "units": {
+   "rggd_REL_004217FC": {
+    "start": "0x004217FC",
+    "end": "0x00421854",
+    "defines": {
+     "RegisterGlobalWithDtor": "fn_1_4217FC",
+     "GlobalSlot": "lbl_1_bss_41B94",
+     "GlobalData": "lbl_1_data_41EA8",
+     "CallbackFn": "fn_1_420C68",
+     "InitFn": "fn_1_420934",
+     "DtorFn": "fn_1_42097C",
+     "GlobalReg": "lbl_1_bss_41B88"
+    }
+   },
+   "rggd_REL_004325C8": {
+    "start": "0x004325C8",
+    "end": "0x00432620",
+    "defines": {
+     "RegisterGlobalWithDtor": "fn_1_4325C8",
+     "GlobalSlot": "lbl_1_bss_41D8C",
+     "GlobalData": "lbl_1_data_42810",
+     "CallbackFn": "fn_1_431CA0",
+     "InitFn": "fn_1_43276C",
+     "DtorFn": "fn_1_2D3758",
+     "GlobalReg": "lbl_1_bss_41D80"
+    }
+   }
+  }
+ }
+}

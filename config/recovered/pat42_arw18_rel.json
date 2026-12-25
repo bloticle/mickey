@@ -1,0 +1,25 @@
+{
+ "Code/Engine/Common/AssignRefWrap18.cpp": {
+  "module": "rel",
+  "units": {
+   "arw18_REL_0021F75C": {
+    "start": "0x0021F75C",
+    "end": "0x0021F7B0",
+    "defines": {
+     "AssignRefWrap18": "fn_1_21F75C",
+     "IncRefWrap": "fn_1_1128",
+     "DecRefWrap": "fn_1_ABC"
+    }
+   },
+   "arw18_REL_00220418": {
+    "start": "0x00220418",
+    "end": "0x0022046C",
+    "defines": {
+     "AssignRefWrap18": "fn_1_220418",
+     "IncRefWrap": "fn_1_1128",
+     "DecRefWrap": "fn_1_ABC"
+    }
+   }
+  }
+ }
+}

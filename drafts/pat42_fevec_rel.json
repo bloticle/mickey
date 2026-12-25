@@ -1,0 +1,28 @@
+{
+ "Code/Engine/Common/ForEachPtrVec.cpp": {
+  "module": "rel",
+  "units": {
+   "fevec_REL_0015C63C": {
+    "start": "0x0015C63C",
+    "end": "0x0015C698",
+    "defines": {
+     "ForEachPtrVec": "fn_1_15C63C",
+     "ActionFn": "fn_1_15C088"
+    }
+   },
+   "fevec_REL_0015E9E8": {
+    "start": "0x0015E9E8",
+    "end": "0x0015EA44",
+    "defines": {
+     "ForEachPtrVec": "fn_1_15E9E8",
+     "ActionFn": "fn_1_15E9C0"
+    }
+   }
+  },
+  "flags": [
+   "-O4,s",
+   "-use_lmw_stmw",
+   "on"
+  ]
+ }
+}

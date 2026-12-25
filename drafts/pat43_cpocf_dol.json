@@ -1,0 +1,24 @@
+{
+ "Code/Engine/Common/CopyObjCAndFields.cpp": {
+  "module": "dol",
+  "flags": ["-O4,s"],
+  "units": {
+   "cpocf_DOL_800BCE54": {
+    "start": "0x800BCE54",
+    "end": "0x800BCEA0",
+    "defines": {
+     "CopyObjCAndFields": "fn_800BCE54",
+     "CopyBase": "fn_80113250"
+    }
+   },
+   "cpocf_DOL_800BD308": {
+    "start": "0x800BD308",
+    "end": "0x800BD354",
+    "defines": {
+     "CopyObjCAndFields": "fn_800BD308",
+     "CopyBase": "fn_80113AA0"
+    }
+   }
+  }
+ }
+}

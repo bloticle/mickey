@@ -1,0 +1,26 @@
+{
+ "Code/Engine/Common/QueryPairFromVtbl1C.cpp": {
+  "module": "dol",
+  "units": {
+   "qp1c_DOL_80110E48": {
+    "start": "0x80110E48",
+    "end": "0x80110E94",
+    "defines": {
+     "QueryPairFromVtbl1C": "fn_80110E48"
+    }
+   },
+   "qp1c_DOL_80111584": {
+    "start": "0x80111584",
+    "end": "0x801115D0",
+    "defines": {
+     "QueryPairFromVtbl1C": "fn_80111584"
+    }
+   }
+  },
+  "flags": [
+   "-O4,s",
+   "-use_lmw_stmw",
+   "on"
+  ]
+ }
+}

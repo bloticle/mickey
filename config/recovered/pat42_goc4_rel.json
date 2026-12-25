@@ -1,0 +1,27 @@
+{
+ "Code/Engine/Common/GetOrCreateSingleton4.cpp": {
+  "module": "rel",
+  "units": {
+   "goc4_REL_004ABD1C": {
+    "start": "0x004ABD1C",
+    "end": "0x004ABD74",
+    "defines": {
+     "GetOrCreateSingleton4": "fn_1_4ABD1C",
+     "GlobalInst": "lbl_1_bss_6FB9C",
+     "NiAlloc": "fn_80500264",
+     "CtorInst": "fn_803967D0"
+    }
+   },
+   "goc4_REL_004ABEC4": {
+    "start": "0x004ABEC4",
+    "end": "0x004ABF1C",
+    "defines": {
+     "GetOrCreateSingleton4": "fn_1_4ABEC4",
+     "GlobalInst": "lbl_1_bss_6FBB0",
+     "NiAlloc": "fn_80500264",
+     "CtorInst": "fn_8031B0E0"
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "Code/Engine/Common/CopyHandleWrap4.cpp": {
+  "module": "dol",
+  "units": {
+   "cphw4_DOL_80070918": {
+    "start": "0x80070918",
+    "end": "0x80070964",
+    "defines": {
+     "CopyHandleWrap4": "fn_80070918",
+     "CopySub4": "fn_80070964"
+    }
+   },
+   "cphw4_DOL_800EC634": {
+    "start": "0x800EC634",
+    "end": "0x800EC680",
+    "defines": {
+     "CopyHandleWrap4": "fn_800EC634",
+     "CopySub4": "fn_800EC680"
+    }
+   }
+  }
+ }
+}

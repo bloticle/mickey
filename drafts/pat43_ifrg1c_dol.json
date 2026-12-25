@@ -1,0 +1,34 @@
+{
+ "Code/Engine/Common/InitFactoryAndRegister1C.cpp": {
+  "module": "dol",
+  "flags": ["-O4,s"],
+  "units": {
+   "ifrg1c_DOL_803D9874": {
+    "start": "0x803D9874",
+    "end": "0x803D98BC",
+    "defines": {
+     "InitFactoryAndRegister1C": "fn_803D9874",
+     "MakeFn": "fn_803D98BC",
+     "GlobalFn": "lbl_80717D38",
+     "GlobalName": "lbl_806918D0",
+     "GlobalMgr": "lbl_807180C0",
+     "GlobalSlot": "lbl_80717D40",
+     "RegisterTarget": "fn_8048A274"
+    }
+   },
+   "ifrg1c_DOL_803EAE70": {
+    "start": "0x803EAE70",
+    "end": "0x803EAEB8",
+    "defines": {
+     "InitFactoryAndRegister1C": "fn_803EAE70",
+     "MakeFn": "fn_803EAEB8",
+     "GlobalFn": "lbl_80717F70",
+     "GlobalName": "lbl_80691C58",
+     "GlobalMgr": "lbl_807180C0",
+     "GlobalSlot": "lbl_80717F78",
+     "RegisterTarget": "fn_8048A274"
+    }
+   }
+  }
+ }
+}
