@@ -8866,5 +8866,14 @@
     "DropdownCounter_Hide": "fn_1_EE374",
     "expectedArgs": "lbl_1_data_520",
     "$engine": "Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs"
+  },
+  "Script_SetGroundPlaneActive": {
+    "Script_SetGroundPlaneActive": "fn_1_116FC",
+    "expectedArgs": "lbl_1_data_120",
+    "cameraManager": "lbl_1_bss_78",
+    "cameraProps": "lbl_1_bss_28090",
+    "GetActiveCameraHandle": "fn_1_C8A4",
+    "ResolveCamera": "fn_1_10910",
+    "$engine": "Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopBool"
   }
 }

@@ -2,14 +2,14 @@
 
 Counts cover linked source ranges in the mixed build. Eight bytes of DOL zero-initialized arena state are excluded from file totals. The REL exception index remains unrecovered. Offsets and addresses are hexadecimal. BSS occupies no file bytes.
 
-**2,547,996 of 14,124,120 file bytes** are attributed to linked source (18.0400%). Both binaries still depend on retail objects.
+**2,548,320 of 14,124,120 file bytes** are attributed to linked source (18.0423%). Both binaries still depend on retail objects.
 
 | Target | Recovered | Remaining |
 |---|---:|---:|
 | sys/main.dol | 749,756 | 6,568,740 |
-| files/MickeyF213923.213924.rel | 1,798,240 | 5,007,384 |
+| files/MickeyF213923.213924.rel | 1,798,564 | 5,007,060 |
 
-Named source files account for 1,162,244 REL code bytes. Another 290,384 bytes come from shared implementations whose class identities are unresolved.
+Named source files account for 1,162,568 REL code bytes. Another 290,384 bytes come from shared implementations whose class identities are unresolved.
 
 ## Unidentified REL classes
 
@@ -290,6 +290,7 @@ Named source files account for 1,162,244 REL code bytes. Another 290,384 bytes c
 | [LoadGate.cpp](Code/Engine/Objects/LoadGate.cpp) | 340 |
 | [StreamedLoad.cpp](Code/Engine/StreamedLoad.cpp) | 336 |
 | [DamageReaction.cpp](Code/Game/AI/DamageReaction.cpp) | 328 |
+| [CameraGroundPlane.cpp](Code/Game/SceneApp/CameraGroundPlane.cpp) | 324 |
 | [lobject.cpp](Code/Engine/Scripting/Lua/lobject.cpp) | 308 |
 | [ObjectDestructors.cpp](Code/Engine/Containers/ObjectDestructors.cpp) | 304 |
 | [Kaim_4171B0.cpp](Code/ThirdParty/Kynapse/Kaim_4171B0.cpp) | 304 |
@@ -474,7 +475,7 @@ Named source files account for 1,162,244 REL code bytes. Another 290,384 bytes c
 | Region | File offset | Address | Bytes | Recovered |
 |---|---:|---:|---:|---:|
 | header + table | 00000000 |  | 324 | 0 |
-| section 1 (code) | 00000144 |  | 4899484 | 1454088 |
+| section 1 (code) | 00000144 |  | 4899484 | 1454412 |
 | section 2 | 004AC3E0 |  | 170712 | 153752 |
 | section 3 | 004D5EB8 |  | 276 | 4 |
 | section 4 | 004D5FCC |  | 12 | 8 |
