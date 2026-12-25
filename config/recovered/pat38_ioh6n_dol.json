@@ -1,0 +1,23 @@
+{
+ "Code/Engine/Common/InitObjH6IfNonNull.cpp": {
+  "module": "dol",
+  "units": {
+   "ioh6n_DOL_801494A0": {
+    "start": "0x801494A0",
+    "end": "0x801494C0",
+    "defines": {
+     "InitObjH6IfNonNull": "fn_801494A0",
+     "VtblSym": "lbl_806A9568"
+    }
+   },
+   "ioh6n_DOL_80160B60": {
+    "start": "0x80160B60",
+    "end": "0x80160B80",
+    "defines": {
+     "InitObjH6IfNonNull": "fn_80160B60",
+     "VtblSym": "lbl_806AA358"
+    }
+   }
+  }
+ }
+}

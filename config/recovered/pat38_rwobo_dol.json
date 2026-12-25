@@ -1,0 +1,21 @@
+{
+ "Code/Engine/Common/ReadWithOptBaseOffset.cpp": {
+  "module": "dol",
+  "units": {
+   "rwobo_DOL_805CACA0": {
+    "start": "0x805CACA0",
+    "end": "0x805CACC0",
+    "defines": {
+     "ReadWithOptBaseOffset": "fn_805CACA0"
+    }
+   },
+   "rwobo_DOL_806402E0": {
+    "start": "0x806402E0",
+    "end": "0x80640300",
+    "defines": {
+     "ReadWithOptBaseOffset": "fn_806402E0"
+    }
+   }
+  }
+ }
+}

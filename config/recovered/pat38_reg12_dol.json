@@ -1,0 +1,31 @@
+{
+ "Code/Engine/Common/RegisterNamedOffset.cpp": {
+  "module": "dol",
+  "units": {
+   "reg12_DOL_803BF190": {
+    "start": "0x803BF190",
+    "end": "0x803BF1B0",
+    "defines": {
+     "RegisterNamedOffset": "fn_803BF190",
+     "GlobalName": "lbl_8069105C",
+     "GlobalSlot": "lbl_80717A70",
+     "GlobalMgr": "lbl_80717B78",
+     "RegisterTarget": "fn_8048A274",
+     "NAME_OFF": "0x12"
+    }
+   },
+   "reg12_DOL_803C7DF4": {
+    "start": "0x803C7DF4",
+    "end": "0x803C7E14",
+    "defines": {
+     "RegisterNamedOffset": "fn_803C7DF4",
+     "GlobalName": "lbl_80691428",
+     "GlobalSlot": "lbl_80717BA8",
+     "GlobalMgr": "lbl_80717B78",
+     "RegisterTarget": "fn_8048A274",
+     "NAME_OFF": "0x12"
+    }
+   }
+  }
+ }
+}

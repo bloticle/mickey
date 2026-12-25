@@ -1,0 +1,21 @@
+{
+ "Code/Engine/Common/MemcpyIfFlag8.cpp": {
+  "module": "dol",
+  "units": {
+   "mcpf8_DOL_80110EA4": {
+    "start": "0x80110EA4",
+    "end": "0x80110EC4",
+    "defines": {
+     "MemcpyIfFlag8": "fn_80110EA4"
+    }
+   },
+   "mcpf8_DOL_801115D8": {
+    "start": "0x801115D8",
+    "end": "0x801115F8",
+    "defines": {
+     "MemcpyIfFlag8": "fn_801115D8"
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "Code/Engine/Common/InitObj16VtblZero.cpp": {
+  "module": "dol",
+  "units": {
+   "io16vz_DOL_803291F0": {
+    "start": "0x803291F0",
+    "end": "0x80329210",
+    "defines": {
+     "InitObj16VtblZero": "fn_803291F0",
+     "VtblSym": "lbl_806BECE8"
+    }
+   },
+   "io16vz_DOL_80329820": {
+    "start": "0x80329820",
+    "end": "0x80329840",
+    "defines": {
+     "InitObj16VtblZero": "fn_80329820",
+     "VtblSym": "lbl_806BEC88"
+    }
+   }
+  }
+ }
+}

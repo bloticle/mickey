@@ -1,0 +1,23 @@
+{
+ "Code/Engine/Common/ReservePow2Min8Shift.cpp": {
+  "module": "dol",
+  "units": {
+   "rp2s3_DOL_8013FC64": {
+    "start": "0x8013FC64",
+    "end": "0x8013FC84",
+    "defines": {
+     "ReservePow2Min8Shift": "fn_8013FC64",
+     "SHIFT_AMT": "3"
+    }
+   },
+   "rp2s3_DOL_8015565C": {
+    "start": "0x8015565C",
+    "end": "0x8015567C",
+    "defines": {
+     "ReservePow2Min8Shift": "fn_8015565C",
+     "SHIFT_AMT": "3"
+    }
+   }
+  }
+ }
+}

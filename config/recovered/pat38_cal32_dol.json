@@ -1,0 +1,23 @@
+{
+ "Code/Engine/Common/CheckAlign32AndForward.cpp": {
+  "module": "dol",
+  "units": {
+   "cal32_DOL_805D6360": {
+    "start": "0x805D6360",
+    "end": "0x805D6380",
+    "defines": {
+     "CheckAlign32AndForward": "fn_805D6360",
+     "ForwardTarget": "fn_805D3870"
+    }
+   },
+   "cal32_DOL_805D6430": {
+    "start": "0x805D6430",
+    "end": "0x805D6450",
+    "defines": {
+     "CheckAlign32AndForward": "fn_805D6430",
+     "ForwardTarget": "fn_805D3A80"
+    }
+   }
+  }
+ }
+}
