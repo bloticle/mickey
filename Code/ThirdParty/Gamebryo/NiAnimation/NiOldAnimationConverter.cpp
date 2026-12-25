@@ -7,7 +7,11 @@ void NiOldAnimationConverter::Convert(NiStream& kStream,
     NiTLargeObjectArray<NiObjectPtr>& kTopObjects)
 {
     // If this file is new enough, then it is already correct.
-    if (kStream.GetFileVersion() >= NiAnimationConstants::GetPoseVersion())
+    // On Wii retail, NiStream::m_uiNifFileVersion sits at +0x18 (+4 vs stock 2.6 headers).
+    unsigned int uiFileVersion =
+        *reinterpret_cast<const unsigned int*>(
+            reinterpret_cast<const unsigned char*>(&kStream) + 0x18);
+    if (uiFileVersion >= NiAnimationConstants::GetPoseVersion())
     {
         return;
     }
