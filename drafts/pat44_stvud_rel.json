@@ -1,0 +1,31 @@
+{
+ "Code/Engine/Common/SetTaggedValU32AsDouble.cpp": {
+  "module": "rel",
+  "units": {
+   "stvud_REL_0020DB58": {
+    "start": "0x0020DB58",
+    "end": "0x0020DBD8",
+    "defines": {
+     "SetTaggedValU32AsDouble": "fn_1_20DB58",
+     "FreeVal": "fn_8008625C"
+    }
+   },
+   "stvud_REL_0020DC5C": {
+    "start": "0x0020DC5C",
+    "end": "0x0020DCDC",
+    "defines": {
+     "SetTaggedValU32AsDouble": "fn_1_20DC5C",
+     "FreeVal": "fn_8008625C"
+    }
+   },
+   "stvud_REL_0020DD60": {
+    "start": "0x0020DD60",
+    "end": "0x0020DDE0",
+    "defines": {
+     "SetTaggedValU32AsDouble": "fn_1_20DD60",
+     "FreeVal": "fn_8008625C"
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,28 @@
+{
+ "Code/Engine/Common/CopyObjAAndFields.cpp": {
+  "module": "dol",
+  "units": {
+   "cpoaf_DOL_80059D84": {
+    "start": "0x80059D84",
+    "end": "0x80059DC8",
+    "defines": {
+     "CopyObjAAndFields": "fn_80059D84",
+     "CopyBase": "fn_80054DF0"
+    }
+   },
+   "cpoaf_DOL_80064F2C": {
+    "start": "0x80064F2C",
+    "end": "0x80064F70",
+    "defines": {
+     "CopyObjAAndFields": "fn_80064F2C",
+     "CopyBase": "fn_80054EDC"
+    }
+   }
+  },
+  "flags": [
+   "-O4,s",
+   "-use_lmw_stmw",
+   "on"
+  ]
+ }
+}

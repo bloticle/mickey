@@ -1,0 +1,25 @@
+{
+ "Code/Engine/Common/AllocAndSetVptr.cpp": {
+  "module": "dol",
+  "units": {
+   "avt14_DOL_8031E710": {
+    "start": "0x8031E710",
+    "end": "0x8031E754",
+    "defines": {
+     "AllocAndSetVptr": "fn_8031E710",
+     "VtblSym": "lbl_806BE068",
+     "ALLOC_SZ": "0x14"
+    }
+   },
+   "avt14_DOL_803A51B0": {
+    "start": "0x803A51B0",
+    "end": "0x803A51F4",
+    "defines": {
+     "AllocAndSetVptr": "fn_803A51B0",
+     "VtblSym": "lbl_806CB538",
+     "ALLOC_SZ": "0x14"
+    }
+   }
+  }
+ }
+}

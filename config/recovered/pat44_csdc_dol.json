@@ -1,0 +1,25 @@
+{
+ "Code/Engine/Common/CallSelfAndSubDC.cpp": {
+  "module": "dol",
+  "units": {
+   "csdc_DOL_80449DB8": {
+    "start": "0x80449DB8",
+    "end": "0x80449DFC",
+    "defines": {
+     "CallSelfAndSubDC": "fn_80449DB8",
+     "TargetA": "fn_8047A46C",
+     "TargetB": "fn_804888EC"
+    }
+   },
+   "csdc_DOL_80449E04": {
+    "start": "0x80449E04",
+    "end": "0x80449E48",
+    "defines": {
+     "CallSelfAndSubDC": "fn_80449E04",
+     "TargetA": "fn_8047AA9C",
+     "TargetB": "fn_80488930"
+    }
+   }
+  }
+ }
+}

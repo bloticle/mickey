@@ -1,0 +1,30 @@
+{
+ "Code/Engine/Common/CallTwoWithOne.cpp": {
+  "module": "dol",
+  "units": {
+   "c2w1_DOL_80057A00": {
+    "start": "0x80057A00",
+    "end": "0x80057A48",
+    "defines": {
+     "CallTwoWithOne": "fn_80057A00",
+     "TargetA": "fn_80059E18",
+     "TargetB": "fn_8005744C"
+    }
+   },
+   "c2w1_DOL_80057A48": {
+    "start": "0x80057A48",
+    "end": "0x80057A90",
+    "defines": {
+     "CallTwoWithOne": "fn_80057A48",
+     "TargetA": "fn_80059E18",
+     "TargetB": "fn_80057740"
+    }
+   }
+  },
+  "flags": [
+   "-O4,s",
+   "-use_lmw_stmw",
+   "on"
+  ]
+ }
+}
