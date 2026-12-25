@@ -1,0 +1,39 @@
+{
+ "Code/Engine/Common/DeleteSized72.cpp": {
+  "module": "dol",
+  "units": {
+   "delsz72_DOL_803C2A88": {
+    "start": "0x803C2A88",
+    "end": "0x803C2AE4",
+    "defines": {
+     "DeleteSized72": "fn_803C2A88",
+     "BaseDtor": "fn_803C6318"
+    }
+   },
+   "delsz72_DOL_80504818": {
+    "start": "0x80504818",
+    "end": "0x80504874",
+    "defines": {
+     "DeleteSized72": "fn_80504818",
+     "BaseDtor": "fn_80519C8C"
+    }
+   },
+   "delsz72_DOL_80506F98": {
+    "start": "0x80506F98",
+    "end": "0x80506FF4",
+    "defines": {
+     "DeleteSized72": "fn_80506F98",
+     "BaseDtor": "fn_80519C8C"
+    }
+   },
+   "delsz72_DOL_80509FF0": {
+    "start": "0x80509FF0",
+    "end": "0x8050A04C",
+    "defines": {
+     "DeleteSized72": "fn_80509FF0",
+     "BaseDtor": "fn_80519C8C"
+    }
+   }
+  }
+ }
+}

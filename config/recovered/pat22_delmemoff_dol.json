@@ -1,0 +1,92 @@
+{
+ "Code/Engine/Common/DeleteMemberOffset.cpp": {
+  "module": "dol",
+  "flags": [
+   "-O4,s",
+   "-use_lmw_stmw",
+   "on"
+  ],
+  "units": {
+   "delmem10_DOL_800B240C": {
+    "start": "0x800B240C",
+    "end": "0x800B2460",
+    "defines": {
+     "DeleteMemberOffset": "fn_800B240C",
+     "MEMBER_OFF": "0x10",
+     "MemberDtor": "fn_8005BA90",
+     "DeleteSelf": "fn_8000B8A4"
+    }
+   },
+   "delmem10_DOL_800D517C": {
+    "start": "0x800D517C",
+    "end": "0x800D51D0",
+    "defines": {
+     "DeleteMemberOffset": "fn_800D517C",
+     "MEMBER_OFF": "0x10",
+     "MemberDtor": "fn_800FD104",
+     "DeleteSelf": "fn_80122080"
+    }
+   },
+   "delmem10_DOL_800F0624": {
+    "start": "0x800F0624",
+    "end": "0x800F0678",
+    "defines": {
+     "DeleteMemberOffset": "fn_800F0624",
+     "MEMBER_OFF": "0x10",
+     "MemberDtor": "fn_800413F4",
+     "DeleteSelf": "fn_80122080"
+    }
+   },
+   "delmem10_DOL_800FE788": {
+    "start": "0x800FE788",
+    "end": "0x800FE7DC",
+    "defines": {
+     "DeleteMemberOffset": "fn_800FE788",
+     "MEMBER_OFF": "0x10",
+     "MemberDtor": "fn_800FCE0C",
+     "DeleteSelf": "fn_80122080"
+    }
+   },
+   "delmem0C_DOL_8003D720": {
+    "start": "0x8003D720",
+    "end": "0x8003D774",
+    "defines": {
+     "DeleteMemberOffset": "fn_8003D720",
+     "MEMBER_OFF": "0x0C",
+     "MemberDtor": "fn_8003B544",
+     "DeleteSelf": "fn_8000B8A4"
+    }
+   },
+   "delmem0C_DOL_800552FC": {
+    "start": "0x800552FC",
+    "end": "0x80055350",
+    "defines": {
+     "DeleteMemberOffset": "fn_800552FC",
+     "MEMBER_OFF": "0x0C",
+     "MemberDtor": "fn_800413F4",
+     "DeleteSelf": "fn_8000B8A4"
+    }
+   },
+   "delmem0C_DOL_800644DC": {
+    "start": "0x800644DC",
+    "end": "0x80064530",
+    "defines": {
+     "DeleteMemberOffset": "fn_800644DC",
+     "MEMBER_OFF": "0x0C",
+     "MemberDtor": "fn_80055444",
+     "DeleteSelf": "fn_8000B8A4"
+    }
+   },
+   "delmem0C_DOL_8009CD7C": {
+    "start": "0x8009CD7C",
+    "end": "0x8009CDD0",
+    "defines": {
+     "DeleteMemberOffset": "fn_8009CD7C",
+     "MEMBER_OFF": "0x0C",
+     "MemberDtor": "fn_8003B244",
+     "DeleteSelf": "fn_8000B8A4"
+    }
+   }
+  }
+ }
+}
