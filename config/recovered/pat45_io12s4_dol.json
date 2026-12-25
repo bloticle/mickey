@@ -1,0 +1,30 @@
+{
+ "Code/Engine/Common/InitObj12VtblAndSub4.cpp": {
+  "module": "dol",
+  "units": {
+   "io12s4_DOL_800903C0": {
+    "start": "0x800903C0",
+    "end": "0x8009040C",
+    "defines": {
+     "InitObj12VtblAndSub4": "fn_800903C0",
+     "VtblSym": "lbl_806A5AC0",
+     "Init4": "fn_8003BAA4"
+    }
+   },
+   "io12s4_DOL_8010B594": {
+    "start": "0x8010B594",
+    "end": "0x8010B5E0",
+    "defines": {
+     "InitObj12VtblAndSub4": "fn_8010B594",
+     "VtblSym": "lbl_806A81A0",
+     "Init4": "fn_8003BAA4"
+    }
+   }
+  },
+  "flags": [
+   "-O4,s",
+   "-use_lmw_stmw",
+   "on"
+  ]
+ }
+}

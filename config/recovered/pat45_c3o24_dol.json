@@ -1,0 +1,27 @@
+{
+ "Code/Engine/Common/CallThreeWithOffsets24_30.cpp": {
+  "module": "dol",
+  "units": {
+   "c3o24_DOL_804C073C": {
+    "start": "0x804C073C",
+    "end": "0x804C078C",
+    "defines": {
+     "CallThreeWithOffsets24_30": "fn_804C073C",
+     "CallA": "fn_804C5A58",
+     "CallB": "fn_80488A4C",
+     "CallC": "fn_803BC8A8"
+    }
+   },
+   "c3o24_DOL_804C078C": {
+    "start": "0x804C078C",
+    "end": "0x804C07DC",
+    "defines": {
+     "CallThreeWithOffsets24_30": "fn_804C078C",
+     "CallA": "fn_804C5ABC",
+     "CallB": "fn_80488AA4",
+     "CallC": "fn_803BC90C"
+    }
+   }
+  }
+ }
+}

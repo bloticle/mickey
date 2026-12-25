@@ -1,0 +1,23 @@
+{
+ "Code/Engine/Common/CopyHandleFromPair.cpp": {
+  "module": "dol",
+  "units": {
+   "cphpr_DOL_800709DC": {
+    "start": "0x800709DC",
+    "end": "0x80070A2C",
+    "defines": {
+     "CopyHandleFromPair": "fn_800709DC",
+     "CopySub4": "fn_80070964"
+    }
+   },
+   "cphpr_DOL_800EC708": {
+    "start": "0x800EC708",
+    "end": "0x800EC758",
+    "defines": {
+     "CopyHandleFromPair": "fn_800EC708",
+     "CopySub4": "fn_800EC680"
+    }
+   }
+  }
+ }
+}

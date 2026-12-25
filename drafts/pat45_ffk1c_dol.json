@@ -1,0 +1,21 @@
+{
+ "Code/Engine/Common/FindFirstKind1ClearC.cpp": {
+  "module": "dol",
+  "units": {
+   "ffk1c_DOL_80548060": {
+    "start": "0x80548060",
+    "end": "0x805480B0",
+    "defines": {
+     "FindFirstKind1ClearC": "fn_80548060"
+    }
+   },
+   "ffk1c_DOL_805480B0": {
+    "start": "0x805480B0",
+    "end": "0x80548100",
+    "defines": {
+     "FindFirstKind1ClearC": "fn_805480B0"
+    }
+   }
+  }
+ }
+}

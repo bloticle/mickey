@@ -1,0 +1,25 @@
+{
+ "Code/Engine/Common/InitObjCVtblAndTemp.cpp": {
+  "module": "dol",
+  "units": {
+   "iocvt_DOL_801C2988": {
+    "start": "0x801C2988",
+    "end": "0x801C29D4",
+    "defines": {
+     "InitObjCVtblAndTemp": "fn_801C2988",
+     "VtblSym": "lbl_806ACD60",
+     "InitC": "fn_80145F64"
+    }
+   },
+   "iocvt_DOL_801E22C4": {
+    "start": "0x801E22C4",
+    "end": "0x801E2310",
+    "defines": {
+     "InitObjCVtblAndTemp": "fn_801E22C4",
+     "VtblSym": "lbl_806AE178",
+     "InitC": "fn_80145F64"
+    }
+   }
+  }
+ }
+}

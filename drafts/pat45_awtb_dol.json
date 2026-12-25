@@ -1,0 +1,27 @@
+{
+ "Code/Engine/Common/ApplyWithTempBuf.cpp": {
+  "module": "dol",
+  "units": {
+   "awtb_DOL_8005213C": {
+    "start": "0x8005213C",
+    "end": "0x80052190",
+    "defines": {
+     "ApplyWithTempBuf": "fn_8005213C",
+     "CtorBuf": "fn_80050614",
+     "ApplyPairBuf": "fn_80052190",
+     "DtorBuf": "fn_800502F4"
+    }
+   },
+   "awtb_DOL_80052A6C": {
+    "start": "0x80052A6C",
+    "end": "0x80052AC0",
+    "defines": {
+     "ApplyWithTempBuf": "fn_80052A6C",
+     "CtorBuf": "fn_80052E70",
+     "ApplyPairBuf": "fn_80052AC0",
+     "DtorBuf": "fn_80052A0C"
+    }
+   }
+  }
+ }
+}

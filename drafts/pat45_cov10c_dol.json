@@ -1,0 +1,24 @@
+{
+ "Code/Engine/Common/CopyObjAndVec10C.cpp": {
+  "module": "dol",
+  "flags": ["-schedule", "off"],
+  "units": {
+   "cov10c_DOL_80468AEC": {
+    "start": "0x80468AEC",
+    "end": "0x80468B3C",
+    "defines": {
+     "CopyObjAndVec10C": "fn_80468AEC",
+     "CopyBase": "fn_80472408"
+    }
+   },
+   "cov10c_DOL_80488DC8": {
+    "start": "0x80488DC8",
+    "end": "0x80488E18",
+    "defines": {
+     "CopyObjAndVec10C": "fn_80488DC8",
+     "CopyBase": "fn_80472408"
+    }
+   }
+  }
+ }
+}

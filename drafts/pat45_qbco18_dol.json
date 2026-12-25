@@ -1,0 +1,23 @@
+{
+ "Code/Engine/Common/QueryByteAndCreateObj18.cpp": {
+  "module": "dol",
+  "units": {
+   "qbco18_DOL_803D541C": {
+    "start": "0x803D541C",
+    "end": "0x803D5470",
+    "defines": {
+     "QueryByteAndCreateObj18": "fn_803D541C",
+     "CtorObj18": "fn_803D568C"
+    }
+   },
+   "qbco18_DOL_804D9690": {
+    "start": "0x804D9690",
+    "end": "0x804D96E4",
+    "defines": {
+     "QueryByteAndCreateObj18": "fn_804D9690",
+     "CtorObj18": "fn_803D568C"
+    }
+   }
+  }
+ }
+}
