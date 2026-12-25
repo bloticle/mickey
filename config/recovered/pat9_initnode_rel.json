@@ -1,0 +1,71 @@
+{
+ "Code/Engine/Common/InitNodeToGlobalList.cpp": {
+  "module": "rel",
+  "units": {
+   "initnode_REL_125418": {
+    "start": "0x125418",
+    "end": "0x125430",
+    "defines": {
+     "Head": "lbl_1_bss_2D150",
+     "InitNodeToGlobalList": "fn_1_125418"
+    }
+   },
+   "initnode_REL_125500": {
+    "start": "0x125500",
+    "end": "0x125518",
+    "defines": {
+     "Head": "lbl_1_bss_E28",
+     "InitNodeToGlobalList": "fn_1_125500"
+    }
+   },
+   "initnode_REL_125648": {
+    "start": "0x125648",
+    "end": "0x125660",
+    "defines": {
+     "Head": "lbl_1_bss_980",
+     "InitNodeToGlobalList": "fn_1_125648"
+    }
+   },
+   "initnode_REL_2B41B4": {
+    "start": "0x2b41b4",
+    "end": "0x2b41cc",
+    "defines": {
+     "Head": "lbl_1_bss_26CF8",
+     "InitNodeToGlobalList": "fn_1_2B41B4"
+    }
+   },
+   "initnode_REL_2B43AC": {
+    "start": "0x2b43ac",
+    "end": "0x2b43c4",
+    "defines": {
+     "Head": "lbl_1_bss_31BB8",
+     "InitNodeToGlobalList": "fn_1_2B43AC"
+    }
+   },
+   "initnode_REL_3311E8": {
+    "start": "0x3311e8",
+    "end": "0x331200",
+    "defines": {
+     "Head": "lbl_1_bss_27A00",
+     "InitNodeToGlobalList": "fn_1_3311E8"
+    }
+   },
+   "initnode_REL_3E2DDC": {
+    "start": "0x3e2ddc",
+    "end": "0x3e2df4",
+    "defines": {
+     "Head": "lbl_1_bss_31F48",
+     "InitNodeToGlobalList": "fn_1_3E2DDC"
+    }
+   },
+   "initnode_REL_3E2E90": {
+    "start": "0x3e2e90",
+    "end": "0x3e2ea8",
+    "defines": {
+     "Head": "lbl_1_bss_31AE0",
+     "InitNodeToGlobalList": "fn_1_3E2E90"
+    }
+   }
+  }
+ }
+}

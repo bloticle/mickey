@@ -29052,3 +29052,237 @@ Code/Engine/Objects/IsByteZero_REL_2F55C4.cpp:
 
 Code/Engine/Objects/IsByteZero_REL_3F54BC.cpp:
     .text start:0x003F54BC end:0x003F54CC
+
+Code/Engine/Common/derefeq_REL_18AC4.cpp:
+    .text start:0x00018AC4 end:0x00018ADC
+
+Code/Engine/Common/derefeq_REL_18AE4.cpp:
+    .text start:0x00018AE4 end:0x00018AFC
+
+Code/Engine/Common/derefeq_REL_3E5A4.cpp:
+    .text start:0x0003E5A4 end:0x0003E5BC
+
+Code/Engine/Common/garr_REL_7F748.cpp:
+    .text start:0x0007F748 end:0x0007F75C
+
+Code/Engine/Common/derefeq_REL_80D78.cpp:
+    .text start:0x00080D78 end:0x00080D90
+
+Code/Engine/Common/garr_REL_A176C.cpp:
+    .text start:0x000A176C end:0x000A1780
+
+Code/Engine/Common/derefeq_REL_A5028.cpp:
+    .text start:0x000A5028 end:0x000A5040
+
+Code/Engine/Common/derefeq_REL_11091C.cpp:
+    .text start:0x0011091C end:0x00110934
+
+Code/Engine/Common/initnode_REL_125418.cpp:
+    .text start:0x00125418 end:0x00125430
+
+Code/Engine/Common/initnode_REL_125500.cpp:
+    .text start:0x00125500 end:0x00125518
+
+Code/Engine/Common/initnode_REL_125648.cpp:
+    .text start:0x00125648 end:0x00125660
+
+Code/Engine/Objects/gaddr_REL_129810.cpp:
+    .text start:0x00129810 end:0x0012981C
+
+Code/Engine/Objects/gaddr_REL_12A44C.cpp:
+    .text start:0x0012A44C end:0x0012A458
+
+Code/Engine/Objects/gaddr_REL_12E0C8.cpp:
+    .text start:0x0012E0C8 end:0x0012E0D4
+
+Code/Engine/Common/derefeq_REL_144090.cpp:
+    .text start:0x00144090 end:0x001440A8
+
+Code/Engine/Common/derefeq_REL_148C4C.cpp:
+    .text start:0x00148C4C end:0x00148C64
+
+Code/Engine/Common/derefeq_REL_183BC0.cpp:
+    .text start:0x00183BC0 end:0x00183BD8
+
+Code/Engine/Common/cind_REL_1C3154.cpp:
+    .text start:0x001C3154 end:0x001C3164
+
+Code/Engine/Common/derefeq_REL_1F0AF0.cpp:
+    .text start:0x001F0AF0 end:0x001F0B08
+
+Code/Engine/Common/derefeq_REL_1F222C.cpp:
+    .text start:0x001F222C end:0x001F2244
+
+Code/Engine/Objects/gaddr_REL_232730.cpp:
+    .text start:0x00232730 end:0x0023273C
+
+Code/Engine/Common/derefeq_REL_239C98.cpp:
+    .text start:0x00239C98 end:0x00239CB0
+
+Code/Engine/Common/derefeq_REL_27764C.cpp:
+    .text start:0x0027764C end:0x00277664
+
+Code/Engine/Common/derefeq_REL_2B24D4.cpp:
+    .text start:0x002B24D4 end:0x002B24EC
+
+Code/Engine/Common/initnode_REL_2B41B4.cpp:
+    .text start:0x002B41B4 end:0x002B41CC
+
+Code/Engine/Common/initnode_REL_2B43AC.cpp:
+    .text start:0x002B43AC end:0x002B43C4
+
+Code/Engine/Objects/gaddr_REL_2B6944.cpp:
+    .text start:0x002B6944 end:0x002B6950
+
+Code/Engine/Objects/gaddr_REL_2B8AE4.cpp:
+    .text start:0x002B8AE4 end:0x002B8AF0
+
+Code/Engine/Objects/gaddr_REL_2BAC40.cpp:
+    .text start:0x002BAC40 end:0x002BAC4C
+
+Code/Engine/Common/ncadj21_REL_2DDA08.cpp:
+    .text start:0x002DDA08 end:0x002DDA1C
+
+Code/Engine/Common/garr_REL_2DE07C.cpp:
+    .text start:0x002DE07C end:0x002DE090
+
+Code/Engine/Common/garr_REL_2FBEC4.cpp:
+    .text start:0x002FBEC4 end:0x002FBED8
+
+Code/Engine/Common/ncadj21_REL_316FD4.cpp:
+    .text start:0x00316FD4 end:0x00316FE8
+
+Code/Engine/Common/ncadj21_REL_316FF8.cpp:
+    .text start:0x00316FF8 end:0x0031700C
+
+Code/Engine/Common/garr_REL_31710C.cpp:
+    .text start:0x0031710C end:0x00317120
+
+Code/Engine/Common/initnode_REL_3311E8.cpp:
+    .text start:0x003311E8 end:0x00331200
+
+Code/Engine/Common/derefeq_REL_335CCC.cpp:
+    .text start:0x00335CCC end:0x00335CE4
+
+Code/Engine/Common/garr_REL_3493B8.cpp:
+    .text start:0x003493B8 end:0x003493CC
+
+Code/Engine/Common/ncadj21_REL_378E78.cpp:
+    .text start:0x00378E78 end:0x00378E8C
+
+Code/Engine/Common/ncadj21_REL_37C340.cpp:
+    .text start:0x0037C340 end:0x0037C354
+
+Code/Engine/Common/ncadj21_REL_37C364.cpp:
+    .text start:0x0037C364 end:0x0037C378
+
+Code/Engine/Common/ncadj21_REL_37C388.cpp:
+    .text start:0x0037C388 end:0x0037C39C
+
+Code/Engine/Common/garr_REL_37CA00.cpp:
+    .text start:0x0037CA00 end:0x0037CA14
+
+Code/Engine/Common/ncadj21_REL_380E9C.cpp:
+    .text start:0x00380E9C end:0x00380EB0
+
+Code/Engine/Common/ncadj21_REL_380EC0.cpp:
+    .text start:0x00380EC0 end:0x00380ED4
+
+Code/Engine/Common/ncadj21_REL_380EE4.cpp:
+    .text start:0x00380EE4 end:0x00380EF8
+
+Code/Engine/Common/garr_REL_3AA458.cpp:
+    .text start:0x003AA458 end:0x003AA46C
+
+Code/Engine/Common/garr_REL_3C6DC4.cpp:
+    .text start:0x003C6DC4 end:0x003C6DD8
+
+Code/Engine/Common/ncadj21_REL_3C8944.cpp:
+    .text start:0x003C8944 end:0x003C8958
+
+Code/Engine/Common/garr_REL_3C8A58.cpp:
+    .text start:0x003C8A58 end:0x003C8A6C
+
+Code/Engine/Common/garr_REL_3D4678.cpp:
+    .text start:0x003D4678 end:0x003D468C
+
+Code/Engine/Common/garr_REL_3D7964.cpp:
+    .text start:0x003D7964 end:0x003D7978
+
+Code/Engine/Common/initnode_REL_3E2DDC.cpp:
+    .text start:0x003E2DDC end:0x003E2DF4
+
+Code/Engine/Common/initnode_REL_3E2E90.cpp:
+    .text start:0x003E2E90 end:0x003E2EA8
+
+Code/Engine/Common/cind_REL_4185C0.cpp:
+    .text start:0x004185C0 end:0x004185D0
+
+Code/Engine/Common/cind1_REL_42C038.cpp:
+    .text start:0x0042C038 end:0x0042C04C
+
+Code/Engine/Common/cind1_REL_42C0C4.cpp:
+    .text start:0x0042C0C4 end:0x0042C0D8
+
+Code/Engine/Common/cind_REL_43323C.cpp:
+    .text start:0x0043323C end:0x0043324C
+
+Code/Engine/Common/cind1_REL_450F3C.cpp:
+    .text start:0x00450F3C end:0x00450F50
+
+Code/Engine/Common/cind1_REL_460820.cpp:
+    .text start:0x00460820 end:0x00460834
+
+Code/Engine/Common/cind1_REL_4638C0.cpp:
+    .text start:0x004638C0 end:0x004638D4
+
+Code/Engine/Common/cind1_REL_46394C.cpp:
+    .text start:0x0046394C end:0x00463960
+
+Code/Engine/Common/cind_REL_47C304.cpp:
+    .text start:0x0047C304 end:0x0047C314
+
+Code/Engine/Common/cind_REL_482A78.cpp:
+    .text start:0x00482A78 end:0x00482A88
+
+Code/Engine/Common/cind_REL_482D58.cpp:
+    .text start:0x00482D58 end:0x00482D68
+
+Code/Engine/Common/cind1_REL_497768.cpp:
+    .text start:0x00497768 end:0x0049777C
+
+Code/Engine/Common/cind1_REL_4977F4.cpp:
+    .text start:0x004977F4 end:0x00497808
+
+Code/Engine/Common/cind1_REL_497880.cpp:
+    .text start:0x00497880 end:0x00497894
+
+Code/Engine/Common/cind1_REL_49790C.cpp:
+    .text start:0x0049790C end:0x00497920
+
+Code/Engine/Common/cind1_REL_497998.cpp:
+    .text start:0x00497998 end:0x004979AC
+
+Code/Engine/Common/cind1_REL_497A24.cpp:
+    .text start:0x00497A24 end:0x00497A38
+
+Code/Engine/Common/cind1_REL_497AB0.cpp:
+    .text start:0x00497AB0 end:0x00497AC4
+
+Code/Engine/Common/cind1_REL_497B3C.cpp:
+    .text start:0x00497B3C end:0x00497B50
+
+Code/Engine/Common/cind1_REL_497BC8.cpp:
+    .text start:0x00497BC8 end:0x00497BDC
+
+Code/Engine/Common/cind1_REL_497C54.cpp:
+    .text start:0x00497C54 end:0x00497C68
+
+Code/Engine/Common/cind1_REL_497CE0.cpp:
+    .text start:0x00497CE0 end:0x00497CF4
+
+Code/Engine/Common/cind1_REL_497D6C.cpp:
+    .text start:0x00497D6C end:0x00497D80
+
+Code/Engine/Common/cind1_REL_497DF8.cpp:
+    .text start:0x00497DF8 end:0x00497E0C

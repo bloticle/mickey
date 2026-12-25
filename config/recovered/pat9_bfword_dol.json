@@ -1,0 +1,87 @@
+{
+ "Code/Engine/Common/SetBitfieldWord.cpp": {
+  "module": "dol",
+  "units": {
+   "bfword_DOL_8034D810": {
+    "start": "0x8034d810",
+    "end": "0x8034d820",
+    "defines": {
+     "OFFSET": "20",
+     "SetBitfieldWord": "fn_8034D810"
+    }
+   },
+   "bfword_DOL_8034DA40": {
+    "start": "0x8034da40",
+    "end": "0x8034da50",
+    "defines": {
+     "OFFSET": "20",
+     "SetBitfieldWord": "fn_8034DA40"
+    }
+   },
+   "bfword_DOL_8034DC70": {
+    "start": "0x8034dc70",
+    "end": "0x8034dc80",
+    "defines": {
+     "OFFSET": "20",
+     "SetBitfieldWord": "fn_8034DC70"
+    }
+   },
+   "bfword_DOL_80350060": {
+    "start": "0x80350060",
+    "end": "0x80350070",
+    "defines": {
+     "OFFSET": "20",
+     "SetBitfieldWord": "fn_80350060"
+    }
+   },
+   "bfword_DOL_803505C0": {
+    "start": "0x803505c0",
+    "end": "0x803505d0",
+    "defines": {
+     "OFFSET": "20",
+     "SetBitfieldWord": "fn_803505C0"
+    }
+   },
+   "bfword_DOL_80350BB0": {
+    "start": "0x80350bb0",
+    "end": "0x80350bc0",
+    "defines": {
+     "OFFSET": "20",
+     "SetBitfieldWord": "fn_80350BB0"
+    }
+   },
+   "bfword_DOL_803511A0": {
+    "start": "0x803511a0",
+    "end": "0x803511b0",
+    "defines": {
+     "OFFSET": "20",
+     "SetBitfieldWord": "fn_803511A0"
+    }
+   },
+   "bfword_DOL_80352500": {
+    "start": "0x80352500",
+    "end": "0x80352510",
+    "defines": {
+     "OFFSET": "20",
+     "SetBitfieldWord": "fn_80352500"
+    }
+   },
+   "bfword_DOL_80352B70": {
+    "start": "0x80352b70",
+    "end": "0x80352b80",
+    "defines": {
+     "OFFSET": "20",
+     "SetBitfieldWord": "fn_80352B70"
+    }
+   },
+   "bfword_DOL_80353050": {
+    "start": "0x80353050",
+    "end": "0x80353060",
+    "defines": {
+     "OFFSET": "20",
+     "SetBitfieldWord": "fn_80353050"
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,55 @@
+{
+ "Code/Engine/Common/CallIndirect.cpp": {
+  "module": "rel",
+  "units": {
+   "cind_REL_1C3154": {
+    "start": "0x1c3154",
+    "end": "0x1c3164",
+    "defines": {
+     "FuncPtr": "lbl_1_data_45F60",
+     "CallIndirect": "fn_1_1C3154"
+    }
+   },
+   "cind_REL_4185C0": {
+    "start": "0x4185c0",
+    "end": "0x4185d0",
+    "defines": {
+     "FuncPtr": "lbl_1_data_45F60",
+     "CallIndirect": "fn_1_4185C0"
+    }
+   },
+   "cind_REL_43323C": {
+    "start": "0x43323c",
+    "end": "0x43324c",
+    "defines": {
+     "FuncPtr": "lbl_1_data_45F60",
+     "CallIndirect": "fn_1_43323C"
+    }
+   },
+   "cind_REL_47C304": {
+    "start": "0x47c304",
+    "end": "0x47c314",
+    "defines": {
+     "FuncPtr": "lbl_1_data_45F60",
+     "CallIndirect": "fn_1_47C304"
+    }
+   },
+   "cind_REL_482A78": {
+    "start": "0x482a78",
+    "end": "0x482a88",
+    "defines": {
+     "FuncPtr": "lbl_1_data_45F60",
+     "CallIndirect": "fn_1_482A78"
+    }
+   },
+   "cind_REL_482D58": {
+    "start": "0x482d58",
+    "end": "0x482d68",
+    "defines": {
+     "FuncPtr": "lbl_1_data_45F60",
+     "CallIndirect": "fn_1_482D58"
+    }
+   }
+  }
+ }
+}

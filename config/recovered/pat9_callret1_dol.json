@@ -1,0 +1,87 @@
+{
+ "Code/Engine/Common/CallAndReturn1.cpp": {
+  "module": "dol",
+  "units": {
+   "callret1_DOL_80116710": {
+    "start": "0x80116710",
+    "end": "0x80116734",
+    "defines": {
+     "Target": "fn_801166A0",
+     "CallAndReturn1": "fn_80116710"
+    }
+   },
+   "callret1_DOL_803512E0": {
+    "start": "0x803512e0",
+    "end": "0x80351304",
+    "defines": {
+     "Target": "fn_80352E30",
+     "CallAndReturn1": "fn_803512E0"
+    }
+   },
+   "callret1_DOL_804EE730": {
+    "start": "0x804ee730",
+    "end": "0x804ee754",
+    "defines": {
+     "Target": "fn_804EE754",
+     "CallAndReturn1": "fn_804EE730"
+    }
+   },
+   "callret1_DOL_80514D48": {
+    "start": "0x80514d48",
+    "end": "0x80514d6c",
+    "defines": {
+     "Target": "fn_80504E98",
+     "CallAndReturn1": "fn_80514D48"
+    }
+   },
+   "callret1_DOL_805C4210": {
+    "start": "0x805c4210",
+    "end": "0x805c4234",
+    "defines": {
+     "Target": "fn_805C44E0",
+     "CallAndReturn1": "fn_805C4210"
+    }
+   },
+   "callret1_DOL_805C4300": {
+    "start": "0x805c4300",
+    "end": "0x805c4324",
+    "defines": {
+     "Target": "fn_805C5330",
+     "CallAndReturn1": "fn_805C4300"
+    }
+   },
+   "callret1_DOL_805C6C10": {
+    "start": "0x805c6c10",
+    "end": "0x805c6c34",
+    "defines": {
+     "Target": "fn_805C6EB0",
+     "CallAndReturn1": "fn_805C6C10"
+    }
+   },
+   "callret1_DOL_805C6CF0": {
+    "start": "0x805c6cf0",
+    "end": "0x805c6d14",
+    "defines": {
+     "Target": "fn_805C7A10",
+     "CallAndReturn1": "fn_805C6CF0"
+    }
+   },
+   "callret1_DOL_805C8490": {
+    "start": "0x805c8490",
+    "end": "0x805c84b4",
+    "defines": {
+     "Target": "fn_805C8830",
+     "CallAndReturn1": "fn_805C8490"
+    }
+   },
+   "callret1_DOL_805C8590": {
+    "start": "0x805c8590",
+    "end": "0x805c85b4",
+    "defines": {
+     "Target": "fn_805C91B0",
+     "CallAndReturn1": "fn_805C8590"
+    }
+   }
+  }
+ }
+}

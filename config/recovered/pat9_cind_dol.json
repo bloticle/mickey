@@ -1,0 +1,15 @@
+{
+ "Code/Engine/Common/CallIndirect.cpp": {
+  "module": "dol",
+  "units": {
+   "cind_DOL_802FFAA8": {
+    "start": "0x802ffaa8",
+    "end": "0x802ffab8",
+    "defines": {
+     "FuncPtr": "lbl_80715E64",
+     "CallIndirect": "fn_802FFAA8"
+    }
+   }
+  }
+ }
+}

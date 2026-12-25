@@ -1,0 +1,63 @@
+{
+ "Code/Engine/Objects/GlobalAddressGetter.cpp": {
+  "module": "rel",
+  "units": {
+   "gaddr_REL_129810": {
+    "start": "0x129810",
+    "end": "0x12981c",
+    "defines": {
+     "GetGlobalAddress": "fn_1_129810",
+     "targetObject": "lbl_80767238"
+    }
+   },
+   "gaddr_REL_12A44C": {
+    "start": "0x12a44c",
+    "end": "0x12a458",
+    "defines": {
+     "GetGlobalAddress": "fn_1_12A44C",
+     "targetObject": "lbl_807671B0"
+    }
+   },
+   "gaddr_REL_12E0C8": {
+    "start": "0x12e0c8",
+    "end": "0x12e0d4",
+    "defines": {
+     "GetGlobalAddress": "fn_1_12E0C8",
+     "targetObject": "lbl_80767AE8"
+    }
+   },
+   "gaddr_REL_232730": {
+    "start": "0x232730",
+    "end": "0x23273c",
+    "defines": {
+     "GetGlobalAddress": "fn_1_232730",
+     "targetObject": "lbl_80718908"
+    }
+   },
+   "gaddr_REL_2B6944": {
+    "start": "0x2b6944",
+    "end": "0x2b6950",
+    "defines": {
+     "GetGlobalAddress": "fn_1_2B6944",
+     "targetObject": "lbl_807189B0"
+    }
+   },
+   "gaddr_REL_2B8AE4": {
+    "start": "0x2b8ae4",
+    "end": "0x2b8af0",
+    "defines": {
+     "GetGlobalAddress": "fn_1_2B8AE4",
+     "targetObject": "lbl_8076B120"
+    }
+   },
+   "gaddr_REL_2BAC40": {
+    "start": "0x2bac40",
+    "end": "0x2bac4c",
+    "defines": {
+     "GetGlobalAddress": "fn_1_2BAC40",
+     "targetObject": "lbl_8076B4E0"
+    }
+   }
+  }
+ }
+}

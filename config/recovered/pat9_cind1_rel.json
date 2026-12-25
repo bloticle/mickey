@@ -1,0 +1,163 @@
+{
+ "Code/Engine/Common/CallIndirectArg1.cpp": {
+  "module": "rel",
+  "units": {
+   "cind1_REL_42C038": {
+    "start": "0x42c038",
+    "end": "0x42c04c",
+    "defines": {
+     "FuncPtr": "lbl_1_data_45F60",
+     "CallIndirectArg1": "fn_1_42C038"
+    }
+   },
+   "cind1_REL_42C0C4": {
+    "start": "0x42c0c4",
+    "end": "0x42c0d8",
+    "defines": {
+     "FuncPtr": "lbl_1_data_45F60",
+     "CallIndirectArg1": "fn_1_42C0C4"
+    }
+   },
+   "cind1_REL_450F3C": {
+    "start": "0x450f3c",
+    "end": "0x450f50",
+    "defines": {
+     "FuncPtr": "lbl_1_data_45F60",
+     "CallIndirectArg1": "fn_1_450F3C"
+    }
+   },
+   "cind1_REL_460820": {
+    "start": "0x460820",
+    "end": "0x460834",
+    "defines": {
+     "FuncPtr": "lbl_1_data_45F60",
+     "CallIndirectArg1": "fn_1_460820"
+    }
+   },
+   "cind1_REL_4638C0": {
+    "start": "0x4638c0",
+    "end": "0x4638d4",
+    "defines": {
+     "FuncPtr": "lbl_1_data_45F60",
+     "CallIndirectArg1": "fn_1_4638C0"
+    }
+   },
+   "cind1_REL_46394C": {
+    "start": "0x46394c",
+    "end": "0x463960",
+    "defines": {
+     "FuncPtr": "lbl_1_data_45F60",
+     "CallIndirectArg1": "fn_1_46394C"
+    }
+   },
+   "cind1_REL_497768": {
+    "start": "0x497768",
+    "end": "0x49777c",
+    "defines": {
+     "FuncPtr": "lbl_1_data_45F60",
+     "CallIndirectArg1": "fn_1_497768"
+    }
+   },
+   "cind1_REL_4977F4": {
+    "start": "0x4977f4",
+    "end": "0x497808",
+    "defines": {
+     "FuncPtr": "lbl_1_data_45F60",
+     "CallIndirectArg1": "fn_1_4977F4"
+    }
+   },
+   "cind1_REL_497880": {
+    "start": "0x497880",
+    "end": "0x497894",
+    "defines": {
+     "FuncPtr": "lbl_1_data_45F60",
+     "CallIndirectArg1": "fn_1_497880"
+    }
+   },
+   "cind1_REL_49790C": {
+    "start": "0x49790c",
+    "end": "0x497920",
+    "defines": {
+     "FuncPtr": "lbl_1_data_45F60",
+     "CallIndirectArg1": "fn_1_49790C"
+    }
+   },
+   "cind1_REL_497998": {
+    "start": "0x497998",
+    "end": "0x4979ac",
+    "defines": {
+     "FuncPtr": "lbl_1_data_45F60",
+     "CallIndirectArg1": "fn_1_497998"
+    }
+   },
+   "cind1_REL_497A24": {
+    "start": "0x497a24",
+    "end": "0x497a38",
+    "defines": {
+     "FuncPtr": "lbl_1_data_45F60",
+     "CallIndirectArg1": "fn_1_497A24"
+    }
+   },
+   "cind1_REL_497AB0": {
+    "start": "0x497ab0",
+    "end": "0x497ac4",
+    "defines": {
+     "FuncPtr": "lbl_1_data_45F60",
+     "CallIndirectArg1": "fn_1_497AB0"
+    }
+   },
+   "cind1_REL_497B3C": {
+    "start": "0x497b3c",
+    "end": "0x497b50",
+    "defines": {
+     "FuncPtr": "lbl_1_data_45F60",
+     "CallIndirectArg1": "fn_1_497B3C"
+    }
+   },
+   "cind1_REL_497BC8": {
+    "start": "0x497bc8",
+    "end": "0x497bdc",
+    "defines": {
+     "FuncPtr": "lbl_1_data_45F60",
+     "CallIndirectArg1": "fn_1_497BC8"
+    }
+   },
+   "cind1_REL_497C54": {
+    "start": "0x497c54",
+    "end": "0x497c68",
+    "defines": {
+     "FuncPtr": "lbl_1_data_45F60",
+     "CallIndirectArg1": "fn_1_497C54"
+    }
+   },
+   "cind1_REL_497CE0": {
+    "start": "0x497ce0",
+    "end": "0x497cf4",
+    "defines": {
+     "FuncPtr": "lbl_1_data_45F60",
+     "CallIndirectArg1": "fn_1_497CE0"
+    }
+   },
+   "cind1_REL_497D6C": {
+    "start": "0x497d6c",
+    "end": "0x497d80",
+    "defines": {
+     "FuncPtr": "lbl_1_data_45F60",
+     "CallIndirectArg1": "fn_1_497D6C"
+    }
+   },
+   "cind1_REL_497DF8": {
+    "start": "0x497df8",
+    "end": "0x497e0c",
+    "defines": {
+     "FuncPtr": "lbl_1_data_45F60",
+     "CallIndirectArg1": "fn_1_497DF8"
+    }
+   }
+  },
+  "flags": [
+   "-schedule",
+   "off"
+  ]
+ }
+}

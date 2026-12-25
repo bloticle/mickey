@@ -1,0 +1,21 @@
+{
+ "Code/Engine/Common/DerefWordsEqual.cpp": {
+  "module": "dol",
+  "units": {
+   "derefeq_DOL_8005FAD4": {
+    "start": "0x8005fad4",
+    "end": "0x8005faec",
+    "defines": {
+     "DerefWordsEqual": "fn_8005FAD4"
+    }
+   },
+   "derefeq_DOL_801AB0E4": {
+    "start": "0x801ab0e4",
+    "end": "0x801ab0fc",
+    "defines": {
+     "DerefWordsEqual": "fn_801AB0E4"
+    }
+   }
+  }
+ }
+}
