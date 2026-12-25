@@ -1,0 +1,223 @@
+{
+ "Code/Engine/Objects/ForwardGlobalAddr.cpp": {
+  "module": "dol",
+  "units": {
+   "FwdGlobalAddr_DOL_8000B4F4": {
+    "start": "0x8000b4f4",
+    "end": "0x8000b500",
+    "defines": {
+     "ForwardGlobalAddr": "fn_8000B4F4",
+     "globalSym": "lbl_806FF578",
+     "Target": "fn_8058D6C4"
+    }
+   },
+   "FwdGlobalAddr_DOL_800F28E4": {
+    "start": "0x800f28e4",
+    "end": "0x800f28f0",
+    "defines": {
+     "ForwardGlobalAddr": "fn_800F28E4",
+     "globalSym": "lbl_80702A30",
+     "Target": "fn_800F2984"
+    }
+   },
+   "FwdGlobalAddr_DOL_800F29FC": {
+    "start": "0x800f29fc",
+    "end": "0x800f2a08",
+    "defines": {
+     "ForwardGlobalAddr": "fn_800F29FC",
+     "globalSym": "lbl_80702A30",
+     "Target": "fn_800F28F0"
+    }
+   },
+   "FwdGlobalAddr_DOL_80121248": {
+    "start": "0x80121248",
+    "end": "0x80121254",
+    "defines": {
+     "ForwardGlobalAddr": "fn_80121248",
+     "globalSym": "lbl_8070AA78",
+     "Target": "fn_80121254"
+    }
+   },
+   "FwdGlobalAddr_DOL_8034A4A0": {
+    "start": "0x8034a4a0",
+    "end": "0x8034a4ac",
+    "defines": {
+     "ForwardGlobalAddr": "fn_8034A4A0",
+     "globalSym": "lbl_80716258",
+     "Target": "fn_805A05B0"
+    }
+   },
+   "FwdGlobalAddr_DOL_8034A4B0": {
+    "start": "0x8034a4b0",
+    "end": "0x8034a4bc",
+    "defines": {
+     "ForwardGlobalAddr": "fn_8034A4B0",
+     "globalSym": "lbl_80716258",
+     "Target": "fn_805A0690"
+    }
+   },
+   "FwdGlobalAddr_DOL_8034A810": {
+    "start": "0x8034a810",
+    "end": "0x8034a81c",
+    "defines": {
+     "ForwardGlobalAddr": "fn_8034A810",
+     "globalSym": "lbl_80716258",
+     "Target": "fn_805A0570"
+    }
+   },
+   "FwdGlobalAddr_DOL_8035B870": {
+    "start": "0x8035b870",
+    "end": "0x8035b87c",
+    "defines": {
+     "ForwardGlobalAddr": "fn_8035B870",
+     "globalSym": "lbl_80716270",
+     "Target": "fn_805A0570"
+    }
+   },
+   "FwdGlobalAddr_DOL_8037E690": {
+    "start": "0x8037e690",
+    "end": "0x8037e69c",
+    "defines": {
+     "ForwardGlobalAddr": "fn_8037E690",
+     "globalSym": "lbl_80716B80",
+     "Target": "fn_805A05B0"
+    }
+   },
+   "FwdGlobalAddr_DOL_8037E6A0": {
+    "start": "0x8037e6a0",
+    "end": "0x8037e6ac",
+    "defines": {
+     "ForwardGlobalAddr": "fn_8037E6A0",
+     "globalSym": "lbl_80716B80",
+     "Target": "fn_805A0690"
+    }
+   },
+   "FwdGlobalAddr_DOL_805105E4": {
+    "start": "0x805105e4",
+    "end": "0x805105f0",
+    "defines": {
+     "ForwardGlobalAddr": "fn_805105E4",
+     "globalSym": "lbl_8076AE28",
+     "Target": "fn_8058D6C4"
+    }
+   },
+   "FwdGlobalAddr_DOL_80522410": {
+    "start": "0x80522410",
+    "end": "0x8052241c",
+    "defines": {
+     "ForwardGlobalAddr": "fn_80522410",
+     "globalSym": "lbl_8076AF58",
+     "Target": "fn_8058D6C4"
+    }
+   },
+   "FwdGlobalAddr_DOL_80536E80": {
+    "start": "0x80536e80",
+    "end": "0x80536e8c",
+    "defines": {
+     "ForwardGlobalAddr": "fn_80536E80",
+     "globalSym": "lbl_8076B478",
+     "Target": "fn_8058D6C4"
+    }
+   },
+   "FwdGlobalAddr_DOL_805371CC": {
+    "start": "0x805371cc",
+    "end": "0x805371d8",
+    "defines": {
+     "ForwardGlobalAddr": "fn_805371CC",
+     "globalSym": "lbl_8076B480",
+     "Target": "fn_8058D6C4"
+    }
+   },
+   "FwdGlobalAddr_DOL_8053F278": {
+    "start": "0x8053f278",
+    "end": "0x8053f284",
+    "defines": {
+     "ForwardGlobalAddr": "fn_8053F278",
+     "globalSym": "lbl_8076B488",
+     "Target": "fn_8058D6C4"
+    }
+   },
+   "FwdGlobalAddr_DOL_8053F310": {
+    "start": "0x8053f310",
+    "end": "0x8053f31c",
+    "defines": {
+     "ForwardGlobalAddr": "fn_8053F310",
+     "globalSym": "lbl_8076B490",
+     "Target": "fn_8058D6C4"
+    }
+   },
+   "FwdGlobalAddr_DOL_805449A0": {
+    "start": "0x805449a0",
+    "end": "0x805449ac",
+    "defines": {
+     "ForwardGlobalAddr": "fn_805449A0",
+     "globalSym": "lbl_8076B4A8",
+     "Target": "fn_8058D6C4"
+    }
+   },
+   "FwdGlobalAddr_DOL_8055D178": {
+    "start": "0x8055d178",
+    "end": "0x8055d184",
+    "defines": {
+     "ForwardGlobalAddr": "fn_8055D178",
+     "globalSym": "lbl_8076B548",
+     "Target": "fn_8058D6C4"
+    }
+   },
+   "FwdGlobalAddr_DOL_8057B61C": {
+    "start": "0x8057b61c",
+    "end": "0x8057b628",
+    "defines": {
+     "ForwardGlobalAddr": "fn_8057B61C",
+     "globalSym": "lbl_8076B5C8",
+     "Target": "fn_8058D6C4"
+    }
+   },
+   "FwdGlobalAddr_DOL_8058D7BC": {
+    "start": "0x8058d7bc",
+    "end": "0x8058d7c8",
+    "defines": {
+     "ForwardGlobalAddr": "fn_8058D7BC",
+     "globalSym": "lbl_8076B5D0",
+     "Target": "fn_8058D6C4"
+    }
+   },
+   "FwdGlobalAddr_DOL_8059025C": {
+    "start": "0x8059025c",
+    "end": "0x80590268",
+    "defines": {
+     "ForwardGlobalAddr": "fn_8059025C",
+     "globalSym": "lbl_8076B630",
+     "Target": "fn_8058D6C4"
+    }
+   },
+   "FwdGlobalAddr_DOL_80590B2C": {
+    "start": "0x80590b2c",
+    "end": "0x80590b38",
+    "defines": {
+     "ForwardGlobalAddr": "fn_80590B2C",
+     "globalSym": "lbl_8076B638",
+     "Target": "fn_8058D6C4"
+    }
+   },
+   "FwdGlobalAddr_DOL_80592874": {
+    "start": "0x80592874",
+    "end": "0x80592880",
+    "defines": {
+     "ForwardGlobalAddr": "fn_80592874",
+     "globalSym": "lbl_8076B690",
+     "Target": "fn_8058D6C4"
+    }
+   },
+   "FwdGlobalAddr_DOL_80592FAC": {
+    "start": "0x80592fac",
+    "end": "0x80592fb8",
+    "defines": {
+     "ForwardGlobalAddr": "fn_80592FAC",
+     "globalSym": "lbl_8076B6C8",
+     "Target": "fn_8058D6C4"
+    }
+   }
+  }
+ }
+}

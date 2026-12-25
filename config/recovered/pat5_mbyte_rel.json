@@ -1,0 +1,62 @@
+{
+ "Code/Engine/Objects/GetMaskedByte.cpp": {
+  "module": "rel",
+  "units": {
+   "GetMaskedByte_REL_564E0": {
+    "start": "0x564e0",
+    "end": "0x564ec",
+    "defines": {
+     "GetMaskedByte": "fn_1_564E0",
+     "FIELD_OFFSET": "32",
+     "SHIFT_DIR": "1",
+     "SHIFT_AMT": "7",
+     "BIT_MASK": "0x1U"
+    }
+   },
+   "GetMaskedByte_REL_223844": {
+    "start": "0x223844",
+    "end": "0x223850",
+    "defines": {
+     "GetMaskedByte": "fn_1_223844",
+     "FIELD_OFFSET": "118",
+     "SHIFT_DIR": "2",
+     "SHIFT_AMT": "24",
+     "BIT_MASK": "0xff000000U"
+    }
+   },
+   "GetMaskedByte_REL_223868": {
+    "start": "0x223868",
+    "end": "0x223874",
+    "defines": {
+     "GetMaskedByte": "fn_1_223868",
+     "FIELD_OFFSET": "117",
+     "SHIFT_DIR": "2",
+     "SHIFT_AMT": "24",
+     "BIT_MASK": "0xff000000U"
+    }
+   },
+   "GetMaskedByte_REL_282FD8": {
+    "start": "0x282fd8",
+    "end": "0x282fe4",
+    "defines": {
+     "GetMaskedByte": "fn_1_282FD8",
+     "FIELD_OFFSET": "484",
+     "SHIFT_DIR": "0",
+     "SHIFT_AMT": "0",
+     "BIT_MASK": "0x1U"
+    }
+   },
+   "GetMaskedByte_REL_28300C": {
+    "start": "0x28300c",
+    "end": "0x283018",
+    "defines": {
+     "GetMaskedByte": "fn_1_28300C",
+     "FIELD_OFFSET": "484",
+     "SHIFT_DIR": "1",
+     "SHIFT_AMT": "1",
+     "BIT_MASK": "0x1U"
+    }
+   }
+  }
+ }
+}

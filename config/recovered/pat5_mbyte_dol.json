@@ -1,0 +1,150 @@
+{
+ "Code/Engine/Objects/GetMaskedByte.cpp": {
+  "module": "dol",
+  "units": {
+   "GetMaskedByte_DOL_8005F5B4": {
+    "start": "0x8005f5b4",
+    "end": "0x8005f5c0",
+    "defines": {
+     "GetMaskedByte": "fn_8005F5B4",
+     "FIELD_OFFSET": "40",
+     "SHIFT_DIR": "1",
+     "SHIFT_AMT": "3",
+     "BIT_MASK": "0x1U"
+    }
+   },
+   "GetMaskedByte_DOL_8005F5CC": {
+    "start": "0x8005f5cc",
+    "end": "0x8005f5d8",
+    "defines": {
+     "GetMaskedByte": "fn_8005F5CC",
+     "FIELD_OFFSET": "40",
+     "SHIFT_DIR": "1",
+     "SHIFT_AMT": "2",
+     "BIT_MASK": "0x1U"
+    }
+   },
+   "GetMaskedByte_DOL_8005F5E4": {
+    "start": "0x8005f5e4",
+    "end": "0x8005f5f0",
+    "defines": {
+     "GetMaskedByte": "fn_8005F5E4",
+     "FIELD_OFFSET": "40",
+     "SHIFT_DIR": "1",
+     "SHIFT_AMT": "1",
+     "BIT_MASK": "0x1U"
+    }
+   },
+   "GetMaskedByte_DOL_8005F5FC": {
+    "start": "0x8005f5fc",
+    "end": "0x8005f608",
+    "defines": {
+     "GetMaskedByte": "fn_8005F5FC",
+     "FIELD_OFFSET": "40",
+     "SHIFT_DIR": "0",
+     "SHIFT_AMT": "0",
+     "BIT_MASK": "0x1U"
+    }
+   },
+   "GetMaskedByte_DOL_800E93F4": {
+    "start": "0x800e93f4",
+    "end": "0x800e9400",
+    "defines": {
+     "GetMaskedByte": "fn_800E93F4",
+     "FIELD_OFFSET": "456",
+     "SHIFT_DIR": "1",
+     "SHIFT_AMT": "1",
+     "BIT_MASK": "0x1U"
+    }
+   },
+   "GetMaskedByte_DOL_800F2170": {
+    "start": "0x800f2170",
+    "end": "0x800f217c",
+    "defines": {
+     "GetMaskedByte": "fn_800F2170",
+     "FIELD_OFFSET": "79",
+     "SHIFT_DIR": "2",
+     "SHIFT_AMT": "24",
+     "BIT_MASK": "0xff000000U"
+    }
+   },
+   "GetMaskedByte_DOL_8025684C": {
+    "start": "0x8025684c",
+    "end": "0x80256858",
+    "defines": {
+     "GetMaskedByte": "fn_8025684C",
+     "FIELD_OFFSET": "34",
+     "SHIFT_DIR": "2",
+     "SHIFT_AMT": "24",
+     "BIT_MASK": "0xff000000U"
+    }
+   },
+   "GetMaskedByte_DOL_80269DAC": {
+    "start": "0x80269dac",
+    "end": "0x80269db8",
+    "defines": {
+     "GetMaskedByte": "fn_80269DAC",
+     "FIELD_OFFSET": "32",
+     "SHIFT_DIR": "2",
+     "SHIFT_AMT": "24",
+     "BIT_MASK": "0xff000000U"
+    }
+   },
+   "GetMaskedByte_DOL_8029BD68": {
+    "start": "0x8029bd68",
+    "end": "0x8029bd74",
+    "defines": {
+     "GetMaskedByte": "fn_8029BD68",
+     "FIELD_OFFSET": "3",
+     "SHIFT_DIR": "2",
+     "SHIFT_AMT": "24",
+     "BIT_MASK": "0xff000000U"
+    }
+   },
+   "GetMaskedByte_DOL_8032CA30": {
+    "start": "0x8032ca30",
+    "end": "0x8032ca3c",
+    "defines": {
+     "GetMaskedByte": "fn_8032CA30",
+     "FIELD_OFFSET": "286",
+     "SHIFT_DIR": "1",
+     "SHIFT_AMT": "4",
+     "BIT_MASK": "0xfU"
+    }
+   },
+   "GetMaskedByte_DOL_8037B210": {
+    "start": "0x8037b210",
+    "end": "0x8037b21c",
+    "defines": {
+     "GetMaskedByte": "fn_8037B210",
+     "FIELD_OFFSET": "7",
+     "SHIFT_DIR": "1",
+     "SHIFT_AMT": "5",
+     "BIT_MASK": "0x7U"
+    }
+   },
+   "GetMaskedByte_DOL_805B3D50": {
+    "start": "0x805b3d50",
+    "end": "0x805b3d5c",
+    "defines": {
+     "GetMaskedByte": "fn_805B3D50",
+     "FIELD_OFFSET": "31",
+     "SHIFT_DIR": "0",
+     "SHIFT_AMT": "0",
+     "BIT_MASK": "0x1U"
+    }
+   },
+   "GetMaskedByte_DOL_80627F60": {
+    "start": "0x80627f60",
+    "end": "0x80627f6c",
+    "defines": {
+     "GetMaskedByte": "fn_80627F60",
+     "FIELD_OFFSET": "207",
+     "SHIFT_DIR": "0",
+     "SHIFT_AMT": "0",
+     "BIT_MASK": "0x1U"
+    }
+   }
+  }
+ }
+}

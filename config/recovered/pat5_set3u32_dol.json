@@ -1,0 +1,128 @@
+{
+ "Code/Engine/Objects/SetThreeFieldsConstU32.cpp": {
+  "module": "dol",
+  "units": {
+   "SetThreeConstU32_DOL_800C6538": {
+    "start": "0x800c6538",
+    "end": "0x800c654c",
+    "defines": {
+     "SetThreeFieldsConstU32": "fn_800C6538",
+     "CONST_VALUE": "0",
+     "OFFSET_A": "8",
+     "OFFSET_B": "12",
+     "OFFSET_C": "16"
+    }
+   },
+   "SetThreeConstU32_DOL_800CF290": {
+    "start": "0x800cf290",
+    "end": "0x800cf2a4",
+    "defines": {
+     "SetThreeFieldsConstU32": "fn_800CF290",
+     "CONST_VALUE": "0",
+     "OFFSET_A": "0",
+     "OFFSET_B": "4",
+     "OFFSET_C": "12"
+    }
+   },
+   "SetThreeConstU32_DOL_800E5EA0": {
+    "start": "0x800e5ea0",
+    "end": "0x800e5eb4",
+    "defines": {
+     "SetThreeFieldsConstU32": "fn_800E5EA0",
+     "CONST_VALUE": "0",
+     "OFFSET_A": "4",
+     "OFFSET_B": "8",
+     "OFFSET_C": "0"
+    }
+   },
+   "SetThreeConstU32_DOL_800F1CA0": {
+    "start": "0x800f1ca0",
+    "end": "0x800f1cb4",
+    "defines": {
+     "SetThreeFieldsConstU32": "fn_800F1CA0",
+     "CONST_VALUE": "0",
+     "OFFSET_A": "2000",
+     "OFFSET_B": "2004",
+     "OFFSET_C": "2040"
+    }
+   },
+   "SetThreeConstU32_DOL_8011C13C": {
+    "start": "0x8011c13c",
+    "end": "0x8011c150",
+    "defines": {
+     "SetThreeFieldsConstU32": "fn_8011C13C",
+     "CONST_VALUE": "0",
+     "OFFSET_A": "28",
+     "OFFSET_B": "24",
+     "OFFSET_C": "20"
+    }
+   },
+   "SetThreeConstU32_DOL_8011C28C": {
+    "start": "0x8011c28c",
+    "end": "0x8011c2a0",
+    "defines": {
+     "SetThreeFieldsConstU32": "fn_8011C28C",
+     "CONST_VALUE": "0",
+     "OFFSET_A": "16",
+     "OFFSET_B": "12",
+     "OFFSET_C": "8"
+    }
+   },
+   "SetThreeConstU32_DOL_8011E398": {
+    "start": "0x8011e398",
+    "end": "0x8011e3ac",
+    "defines": {
+     "SetThreeFieldsConstU32": "fn_8011E398",
+     "CONST_VALUE": "0",
+     "OFFSET_A": "8",
+     "OFFSET_B": "4",
+     "OFFSET_C": "0"
+    }
+   },
+   "SetThreeConstU32_DOL_80319A50": {
+    "start": "0x80319a50",
+    "end": "0x80319a64",
+    "defines": {
+     "SetThreeFieldsConstU32": "fn_80319A50",
+     "CONST_VALUE": "0",
+     "OFFSET_A": "0",
+     "OFFSET_B": "4",
+     "OFFSET_C": "8"
+    }
+   },
+   "SetThreeConstU32_DOL_80378C90": {
+    "start": "0x80378c90",
+    "end": "0x80378ca4",
+    "defines": {
+     "SetThreeFieldsConstU32": "fn_80378C90",
+     "CONST_VALUE": "0",
+     "OFFSET_A": "0",
+     "OFFSET_B": "4",
+     "OFFSET_C": "8"
+    }
+   },
+   "SetThreeConstU32_DOL_805F98B0": {
+    "start": "0x805f98b0",
+    "end": "0x805f98c4",
+    "defines": {
+     "SetThreeFieldsConstU32": "fn_805F98B0",
+     "CONST_VALUE": "0",
+     "OFFSET_A": "0",
+     "OFFSET_B": "4",
+     "OFFSET_C": "8"
+    }
+   },
+   "SetThreeConstU32_DOL_806287B0": {
+    "start": "0x806287b0",
+    "end": "0x806287c4",
+    "defines": {
+     "SetThreeFieldsConstU32": "fn_806287B0",
+     "CONST_VALUE": "0",
+     "OFFSET_A": "16",
+     "OFFSET_B": "20",
+     "OFFSET_C": "24"
+    }
+   }
+  }
+ }
+}

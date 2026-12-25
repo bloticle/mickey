@@ -25969,3 +25969,204 @@ Code/Engine/Objects/GetGlobalSub_DOL_80604E14.cpp:
 
 Code/Engine/Objects/GetGlobalSub_DOL_80604E24.cpp:
     .text start:0x80604E24 end:0x80604E34
+
+Code/Engine/Objects/FwdGlobalAddr_DOL_8000B4F4.cpp:
+    .text start:0x8000B4F4 end:0x8000B500
+
+Code/Engine/Objects/GetMaskedByte_DOL_8005F5B4.cpp:
+    .text start:0x8005F5B4 end:0x8005F5C0
+
+Code/Engine/Objects/GetMaskedByte_DOL_8005F5CC.cpp:
+    .text start:0x8005F5CC end:0x8005F5D8
+
+Code/Engine/Objects/GetMaskedByte_DOL_8005F5E4.cpp:
+    .text start:0x8005F5E4 end:0x8005F5F0
+
+Code/Engine/Objects/GetMaskedByte_DOL_8005F5FC.cpp:
+    .text start:0x8005F5FC end:0x8005F608
+
+Code/Engine/Objects/SetThreeConstU32_DOL_800C6538.cpp:
+    .text start:0x800C6538 end:0x800C654C
+
+Code/Engine/Objects/SetThreeConstU32_DOL_800CF290.cpp:
+    .text start:0x800CF290 end:0x800CF2A4
+
+Code/Engine/Objects/SetThreeConstU32_DOL_800E5EA0.cpp:
+    .text start:0x800E5EA0 end:0x800E5EB4
+
+Code/Engine/Objects/GetMaskedByte_DOL_800E93F4.cpp:
+    .text start:0x800E93F4 end:0x800E9400
+
+Code/Engine/Objects/SetThreeConstU32_DOL_800F1CA0.cpp:
+    .text start:0x800F1CA0 end:0x800F1CB4
+
+Code/Engine/Objects/GetMaskedByte_DOL_800F2170.cpp:
+    .text start:0x800F2170 end:0x800F217C
+
+Code/Engine/Objects/FwdGlobalAddr_DOL_800F28E4.cpp:
+    .text start:0x800F28E4 end:0x800F28F0
+
+Code/Engine/Objects/FwdGlobalAddr_DOL_800F29FC.cpp:
+    .text start:0x800F29FC end:0x800F2A08
+
+Code/Engine/Objects/SetThreeConstU32_DOL_8011C13C.cpp:
+    .text start:0x8011C13C end:0x8011C150
+
+Code/Engine/Objects/SetThreeConstU32_DOL_8011C28C.cpp:
+    .text start:0x8011C28C end:0x8011C2A0
+
+Code/Engine/Objects/SetThreeConstU32_DOL_8011E398.cpp:
+    .text start:0x8011E398 end:0x8011E3AC
+
+Code/Engine/Objects/FwdGlobalAddr_DOL_80121248.cpp:
+    .text start:0x80121248 end:0x80121254
+
+Code/Engine/Objects/GetMaskedByte_DOL_8025684C.cpp:
+    .text start:0x8025684C end:0x80256858
+
+Code/Engine/Objects/GetMaskedByte_DOL_80269DAC.cpp:
+    .text start:0x80269DAC end:0x80269DB8
+
+Code/Engine/Objects/GetMaskedByte_DOL_8029BD68.cpp:
+    .text start:0x8029BD68 end:0x8029BD74
+
+Code/Engine/Objects/SetThreeConstU32_DOL_80319A50.cpp:
+    .text start:0x80319A50 end:0x80319A64
+
+Code/Engine/Objects/GetMaskedByte_DOL_8032CA30.cpp:
+    .text start:0x8032CA30 end:0x8032CA3C
+
+Code/Engine/Objects/FwdGlobalAddr_DOL_8034A4A0.cpp:
+    .text start:0x8034A4A0 end:0x8034A4AC
+
+Code/Engine/Objects/FwdGlobalAddr_DOL_8034A4B0.cpp:
+    .text start:0x8034A4B0 end:0x8034A4BC
+
+Code/Engine/Objects/FwdGlobalAddr_DOL_8034A810.cpp:
+    .text start:0x8034A810 end:0x8034A81C
+
+Code/Engine/Objects/FwdGlobalAddr_DOL_8035B870.cpp:
+    .text start:0x8035B870 end:0x8035B87C
+
+Code/Engine/Objects/SetThreeConstU32_DOL_80378C90.cpp:
+    .text start:0x80378C90 end:0x80378CA4
+
+Code/Engine/Objects/GetMaskedByte_DOL_8037B210.cpp:
+    .text start:0x8037B210 end:0x8037B21C
+
+Code/Engine/Objects/FwdGlobalAddr_DOL_8037E690.cpp:
+    .text start:0x8037E690 end:0x8037E69C
+
+Code/Engine/Objects/FwdGlobalAddr_DOL_8037E6A0.cpp:
+    .text start:0x8037E6A0 end:0x8037E6AC
+
+Code/Engine/Objects/FwdArg1Virt_DOL_803CBCA0.cpp:
+    .text start:0x803CBCA0 end:0x803CBCB4
+
+Code/Engine/Objects/FwdArg1Virt_DOL_803CC44C.cpp:
+    .text start:0x803CC44C end:0x803CC460
+
+Code/Engine/Objects/FwdArg1Virt_DOL_803CCC70.cpp:
+    .text start:0x803CCC70 end:0x803CCC84
+
+Code/Engine/Objects/FwdArg1Virt_DOL_803CEBB4.cpp:
+    .text start:0x803CEBB4 end:0x803CEBC8
+
+Code/Engine/Objects/FwdArg1Virt_DOL_803CF2F0.cpp:
+    .text start:0x803CF2F0 end:0x803CF304
+
+Code/Engine/Objects/FwdArg1Virt_DOL_803CFAA8.cpp:
+    .text start:0x803CFAA8 end:0x803CFABC
+
+Code/Engine/Objects/FwdArg1Virt_DOL_803D5594.cpp:
+    .text start:0x803D5594 end:0x803D55A8
+
+Code/Engine/Objects/FwdArg1Virt_DOL_803D897C.cpp:
+    .text start:0x803D897C end:0x803D8990
+
+Code/Engine/Objects/FwdArg1Virt_DOL_803E9FB8.cpp:
+    .text start:0x803E9FB8 end:0x803E9FCC
+
+Code/Engine/Objects/FwdArg1Virt_DOL_803EA3A0.cpp:
+    .text start:0x803EA3A0 end:0x803EA3B4
+
+Code/Engine/Objects/FwdArg1Virt_DOL_803EB960.cpp:
+    .text start:0x803EB960 end:0x803EB974
+
+Code/Engine/Objects/FwdArg1Virt_DOL_803EC240.cpp:
+    .text start:0x803EC240 end:0x803EC254
+
+Code/Engine/Objects/FwdArg1Virt_DOL_803ED170.cpp:
+    .text start:0x803ED170 end:0x803ED184
+
+Code/Engine/Objects/FwdArg1Virt_DOL_803FFBF8.cpp:
+    .text start:0x803FFBF8 end:0x803FFC0C
+
+Code/Engine/Objects/FwdArg1Virt_DOL_80409544.cpp:
+    .text start:0x80409544 end:0x80409558
+
+Code/Engine/Objects/FwdArg1Virt_DOL_8042144C.cpp:
+    .text start:0x8042144C end:0x80421460
+
+Code/Engine/Objects/FwdArg1Virt_DOL_804D51A8.cpp:
+    .text start:0x804D51A8 end:0x804D51BC
+
+Code/Engine/Objects/FwdArg1Virt_DOL_804D9958.cpp:
+    .text start:0x804D9958 end:0x804D996C
+
+Code/Engine/Objects/FwdArg1Virt_DOL_804DA330.cpp:
+    .text start:0x804DA330 end:0x804DA344
+
+Code/Engine/Objects/FwdGlobalAddr_DOL_805105E4.cpp:
+    .text start:0x805105E4 end:0x805105F0
+
+Code/Engine/Objects/FwdGlobalAddr_DOL_80522410.cpp:
+    .text start:0x80522410 end:0x8052241C
+
+Code/Engine/Objects/FwdGlobalAddr_DOL_80536E80.cpp:
+    .text start:0x80536E80 end:0x80536E8C
+
+Code/Engine/Objects/FwdGlobalAddr_DOL_805371CC.cpp:
+    .text start:0x805371CC end:0x805371D8
+
+Code/Engine/Objects/FwdGlobalAddr_DOL_8053F278.cpp:
+    .text start:0x8053F278 end:0x8053F284
+
+Code/Engine/Objects/FwdGlobalAddr_DOL_8053F310.cpp:
+    .text start:0x8053F310 end:0x8053F31C
+
+Code/Engine/Objects/FwdGlobalAddr_DOL_805449A0.cpp:
+    .text start:0x805449A0 end:0x805449AC
+
+Code/Engine/Objects/FwdGlobalAddr_DOL_8055D178.cpp:
+    .text start:0x8055D178 end:0x8055D184
+
+Code/Engine/Objects/FwdGlobalAddr_DOL_8057B61C.cpp:
+    .text start:0x8057B61C end:0x8057B628
+
+Code/Engine/Objects/FwdGlobalAddr_DOL_8058D7BC.cpp:
+    .text start:0x8058D7BC end:0x8058D7C8
+
+Code/Engine/Objects/FwdGlobalAddr_DOL_8059025C.cpp:
+    .text start:0x8059025C end:0x80590268
+
+Code/Engine/Objects/FwdGlobalAddr_DOL_80590B2C.cpp:
+    .text start:0x80590B2C end:0x80590B38
+
+Code/Engine/Objects/FwdGlobalAddr_DOL_80592874.cpp:
+    .text start:0x80592874 end:0x80592880
+
+Code/Engine/Objects/FwdGlobalAddr_DOL_80592FAC.cpp:
+    .text start:0x80592FAC end:0x80592FB8
+
+Code/Engine/Objects/GetMaskedByte_DOL_805B3D50.cpp:
+    .text start:0x805B3D50 end:0x805B3D5C
+
+Code/Engine/Objects/SetThreeConstU32_DOL_805F98B0.cpp:
+    .text start:0x805F98B0 end:0x805F98C4
+
+Code/Engine/Objects/GetMaskedByte_DOL_80627F60.cpp:
+    .text start:0x80627F60 end:0x80627F6C
+
+Code/Engine/Objects/SetThreeConstU32_DOL_806287B0.cpp:
+    .text start:0x806287B0 end:0x806287C4
