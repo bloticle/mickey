@@ -1,0 +1,47 @@
+{
+ "Code/Engine/Common/InitZeroRangeFromPair.cpp": {
+  "module": "dol",
+  "units": {
+   "initzr_DOL_80052F28": {
+    "start": "0x80052f28",
+    "end": "0x80052f74",
+    "defines": {
+     "Init": "fn_80052F74",
+     "InitZeroRangeFromPair": "fn_80052F28"
+    }
+   },
+   "initzr_DOL_80099248": {
+    "start": "0x80099248",
+    "end": "0x80099294",
+    "defines": {
+     "Init": "fn_80099294",
+     "InitZeroRangeFromPair": "fn_80099248"
+    }
+   },
+   "initzr_DOL_800A6AD4": {
+    "start": "0x800a6ad4",
+    "end": "0x800a6b20",
+    "defines": {
+     "Init": "fn_800A6B20",
+     "InitZeroRangeFromPair": "fn_800A6AD4"
+    }
+   },
+   "initzr_DOL_800D6FA4": {
+    "start": "0x800d6fa4",
+    "end": "0x800d6ff0",
+    "defines": {
+     "Init": "fn_800D6FF0",
+     "InitZeroRangeFromPair": "fn_800D6FA4"
+    }
+   },
+   "initzr_DOL_80115CF8": {
+    "start": "0x80115cf8",
+    "end": "0x80115d44",
+    "defines": {
+     "Init": "fn_80115D44",
+     "InitZeroRangeFromPair": "fn_80115CF8"
+    }
+   }
+  }
+ }
+}

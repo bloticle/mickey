@@ -1,0 +1,61 @@
+{
+ "Code/Engine/Common/ResetWithFreeAndConst.cpp": {
+  "module": "dol",
+  "units": {
+   "resetfc_DOL_800B24E0": {
+    "start": "0x800b24e0",
+    "end": "0x800b2524",
+    "defines": {
+     "Cleanup": "fn_800B1FEC",
+     "CONST_VAL": "127",
+     "ResetWithFreeAndConst": "fn_800B24E0"
+    }
+   },
+   "resetfc_DOL_800B259C": {
+    "start": "0x800b259c",
+    "end": "0x800b25e0",
+    "defines": {
+     "Cleanup": "fn_800B202C",
+     "CONST_VAL": "127",
+     "ResetWithFreeAndConst": "fn_800B259C"
+    }
+   },
+   "resetfc_DOL_800C4304": {
+    "start": "0x800c4304",
+    "end": "0x800c4348",
+    "defines": {
+     "Cleanup": "fn_800C41EC",
+     "CONST_VAL": "127",
+     "ResetWithFreeAndConst": "fn_800C4304"
+    }
+   },
+   "resetfc_DOL_800C4348": {
+    "start": "0x800c4348",
+    "end": "0x800c438c",
+    "defines": {
+     "Cleanup": "fn_800C422C",
+     "CONST_VAL": "127",
+     "ResetWithFreeAndConst": "fn_800C4348"
+    }
+   },
+   "resetfc_DOL_800D4530": {
+    "start": "0x800d4530",
+    "end": "0x800d4574",
+    "defines": {
+     "Cleanup": "fn_800C422C",
+     "CONST_VAL": "127",
+     "ResetWithFreeAndConst": "fn_800D4530"
+    }
+   },
+   "resetfc_DOL_800D4574": {
+    "start": "0x800d4574",
+    "end": "0x800d45b8",
+    "defines": {
+     "Cleanup": "fn_800D41C0",
+     "CONST_VAL": "127",
+     "ResetWithFreeAndConst": "fn_800D4574"
+    }
+   }
+  }
+ }
+}

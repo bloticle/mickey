@@ -2,14 +2,14 @@
 
 Counts cover linked source ranges in the mixed build. Eight bytes of DOL zero-initialized arena state are excluded from file totals. The REL exception index remains unrecovered. Offsets and addresses are hexadecimal. BSS occupies no file bytes.
 
-**2,509,084 of 14,124,120 file bytes** are attributed to linked source (17.7645%). Both binaries still depend on retail objects.
+**2,511,624 of 14,124,120 file bytes** are attributed to linked source (17.7825%). Both binaries still depend on retail objects.
 
 | Target | Recovered | Remaining |
 |---|---:|---:|
-| sys/main.dol | 728,092 | 6,590,404 |
-| files/MickeyF213923.213924.rel | 1,780,992 | 5,024,632 |
+| sys/main.dol | 730,032 | 6,588,464 |
+| files/MickeyF213923.213924.rel | 1,781,592 | 5,024,032 |
 
-Named source files account for 1,144,996 REL code bytes. Another 290,384 bytes come from shared implementations whose class identities are unresolved.
+Named source files account for 1,145,596 REL code bytes. Another 290,384 bytes come from shared implementations whose class identities are unresolved.
 
 ## Unidentified REL classes
 
@@ -248,6 +248,7 @@ Named source files account for 1,144,996 REL code bytes. Another 290,384 bytes c
 | [RetainedListAddHead.cpp](Code/Engine/Containers/RetainedListAddHead.cpp) | 504 |
 | [GlobalRegistration.cpp](Code/Engine/Objects/GlobalRegistration.cpp) | 496 |
 | [StartupGlobals.cpp](Code/Engine/StartupGlobals.cpp) | 488 |
+| [IsUnderscoreName.cpp](Code/Engine/Common/IsUnderscoreName.cpp) | 480 |
 | [AnimationComponentGB.cpp](Code/Engine/Components/AnimationComponentGB.cpp) | 476 |
 | [lfunc_gaps.c](Code/Engine/Scripting/Lua/lfunc_gaps.c) | 468 |
 | [NameLength.cpp](Code/Engine/NameLength.cpp) | 448 |
@@ -321,6 +322,7 @@ Named source files account for 1,144,996 REL code bytes. Another 290,384 bytes c
 | [ForwardGlobalPtr.cpp](Code/Engine/Objects/ForwardGlobalPtr.cpp) | 120 |
 | [PopLinkedPtr4.cpp](Code/Engine/Common/PopLinkedPtr4.cpp) | 120 |
 | [InitThreeFieldsSelf4.cpp](Code/Engine/Common/InitThreeFieldsSelf4.cpp) | 120 |
+| [CallIsZero.cpp](Code/Engine/Common/CallIsZero.cpp) | 120 |
 | [GetMemberArrayElem.cpp](Code/Engine/Objects/GetMemberArrayElem.cpp) | 112 |
 | [Kaim_41F8A0.cpp](Code/ThirdParty/Kynapse/Kaim_41F8A0.cpp) | 100 |
 | [CopyWordArg2ToArg1.cpp](Code/Engine/Objects/CopyWordArg2ToArg1.cpp) | 96 |
@@ -400,7 +402,7 @@ Named source files account for 1,144,996 REL code bytes. Another 290,384 bytes c
 | Region | File offset | Address | Bytes | Recovered |
 |---|---:|---:|---:|---:|
 | header + table | 00000000 |  | 324 | 0 |
-| section 1 (code) | 00000144 |  | 4899484 | 1436840 |
+| section 1 (code) | 00000144 |  | 4899484 | 1437440 |
 | section 2 | 004AC3E0 |  | 170712 | 153752 |
 | section 3 | 004D5EB8 |  | 276 | 4 |
 | section 4 | 004D5FCC |  | 12 | 8 |
@@ -415,7 +417,7 @@ Named source files account for 1,144,996 REL code bytes. Another 290,384 bytes c
 |---|---:|---:|---:|---:|
 | header | 00000000 |  | 256 | 0 |
 | slot 0 | 00000100 | 80004000 | 10048 | 228 |
-| slot 1 | 00002840 | 80006AE0 | 6568640 | 727496 |
+| slot 1 | 00002840 | 80006AE0 | 6568640 | 729436 |
 | slot 7 | 00646300 | 80006740 | 384 | 0 |
 | slot 8 | 00646480 | 800068C0 | 544 | 0 |
 | slot 9 | 006466A0 | 8064A5A0 | 3424 | 4 |

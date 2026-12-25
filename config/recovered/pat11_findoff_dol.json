@@ -1,0 +1,115 @@
+{
+ "Code/Engine/Common/FindAndOffsetEntry.cpp": {
+  "module": "dol",
+  "units": {
+   "findoff_DOL_80049790": {
+    "start": "0x80049790",
+    "end": "0x800497dc",
+    "defines": {
+     "Find": "fn_800484F4",
+     "STRIDE": "32",
+     "FindAndOffsetEntry": "fn_80049790"
+    }
+   },
+   "findoff_DOL_8004983C": {
+    "start": "0x8004983c",
+    "end": "0x80049888",
+    "defines": {
+     "Find": "fn_800486A0",
+     "STRIDE": "32",
+     "FindAndOffsetEntry": "fn_8004983C"
+    }
+   },
+   "findoff_DOL_80061074": {
+    "start": "0x80061074",
+    "end": "0x800610c0",
+    "defines": {
+     "Find": "fn_800610C0",
+     "STRIDE": "12",
+     "FindAndOffsetEntry": "fn_80061074"
+    }
+   },
+   "findoff_DOL_800619B4": {
+    "start": "0x800619b4",
+    "end": "0x80061a00",
+    "defines": {
+     "Find": "fn_80061A00",
+     "STRIDE": "12",
+     "FindAndOffsetEntry": "fn_800619B4"
+    }
+   },
+   "findoff_DOL_8009C1AC": {
+    "start": "0x8009c1ac",
+    "end": "0x8009c1f8",
+    "defines": {
+     "Find": "fn_8009BD9C",
+     "STRIDE": "32",
+     "FindAndOffsetEntry": "fn_8009C1AC"
+    }
+   },
+   "findoff_DOL_8009C22C": {
+    "start": "0x8009c22c",
+    "end": "0x8009c278",
+    "defines": {
+     "Find": "fn_8009BE2C",
+     "STRIDE": "32",
+     "FindAndOffsetEntry": "fn_8009C22C"
+    }
+   },
+   "findoff_DOL_800A9990": {
+    "start": "0x800a9990",
+    "end": "0x800a99dc",
+    "defines": {
+     "Find": "fn_800A99DC",
+     "STRIDE": "36",
+     "FindAndOffsetEntry": "fn_800A9990"
+    }
+   },
+   "findoff_DOL_800AE628": {
+    "start": "0x800ae628",
+    "end": "0x800ae674",
+    "defines": {
+     "Find": "fn_800AE674",
+     "STRIDE": "12",
+     "FindAndOffsetEntry": "fn_800AE628"
+    }
+   },
+   "findoff_DOL_800B2D9C": {
+    "start": "0x800b2d9c",
+    "end": "0x800b2de8",
+    "defines": {
+     "Find": "fn_800B2DE8",
+     "STRIDE": "12",
+     "FindAndOffsetEntry": "fn_800B2D9C"
+    }
+   },
+   "findoff_DOL_800B5698": {
+    "start": "0x800b5698",
+    "end": "0x800b56e4",
+    "defines": {
+     "Find": "fn_800B56E4",
+     "STRIDE": "32",
+     "FindAndOffsetEntry": "fn_800B5698"
+    }
+   },
+   "findoff_DOL_800BBDF4": {
+    "start": "0x800bbdf4",
+    "end": "0x800bbe40",
+    "defines": {
+     "Find": "fn_800BBE40",
+     "STRIDE": "12",
+     "FindAndOffsetEntry": "fn_800BBDF4"
+    }
+   },
+   "findoff_DOL_800DD38C": {
+    "start": "0x800dd38c",
+    "end": "0x800dd3d8",
+    "defines": {
+     "Find": "fn_800DD3D8",
+     "STRIDE": "12",
+     "FindAndOffsetEntry": "fn_800DD38C"
+    }
+   }
+  }
+ }
+}

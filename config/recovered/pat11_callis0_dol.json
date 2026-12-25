@@ -1,0 +1,55 @@
+{
+ "Code/Engine/Common/CallIsZero.cpp": {
+  "module": "dol",
+  "units": {
+   "callis0_DOL_801166D8": {
+    "start": "0x801166d8",
+    "end": "0x80116700",
+    "defines": {
+     "Target": "fn_801166AC",
+     "CallIsZero": "fn_801166D8"
+    }
+   },
+   "callis0_DOL_804822F0": {
+    "start": "0x804822f0",
+    "end": "0x80482318",
+    "defines": {
+     "Target": "fn_804822A0",
+     "CallIsZero": "fn_804822F0"
+    }
+   },
+   "callis0_DOL_8048293C": {
+    "start": "0x8048293c",
+    "end": "0x80482964",
+    "defines": {
+     "Target": "fn_80482884",
+     "CallIsZero": "fn_8048293C"
+    }
+   },
+   "callis0_DOL_80493828": {
+    "start": "0x80493828",
+    "end": "0x80493850",
+    "defines": {
+     "Target": "fn_804937B8",
+     "CallIsZero": "fn_80493828"
+    }
+   },
+   "callis0_DOL_804B37F4": {
+    "start": "0x804b37f4",
+    "end": "0x804b381c",
+    "defines": {
+     "Target": "fn_804B37EC",
+     "CallIsZero": "fn_804B37F4"
+    }
+   },
+   "callis0_DOL_804B4934": {
+    "start": "0x804b4934",
+    "end": "0x804b495c",
+    "defines": {
+     "Target": "fn_804B3824",
+     "CallIsZero": "fn_804B4934"
+    }
+   }
+  }
+ }
+}

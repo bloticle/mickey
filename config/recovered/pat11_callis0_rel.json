@@ -1,0 +1,31 @@
+{
+ "Code/Engine/Common/CallIsZero.cpp": {
+  "module": "rel",
+  "units": {
+   "callis0_REL_185D7C": {
+    "start": "0x185d7c",
+    "end": "0x185da4",
+    "defines": {
+     "Target": "fn_1_1874AC",
+     "CallIsZero": "fn_1_185D7C"
+    }
+   },
+   "callis0_REL_260A40": {
+    "start": "0x260a40",
+    "end": "0x260a68",
+    "defines": {
+     "Target": "fn_1_260958",
+     "CallIsZero": "fn_1_260A40"
+    }
+   },
+   "callis0_REL_277664": {
+    "start": "0x277664",
+    "end": "0x27768c",
+    "defines": {
+     "Target": "fn_1_27764C",
+     "CallIsZero": "fn_1_277664"
+    }
+   }
+  }
+ }
+}
