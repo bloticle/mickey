@@ -1,0 +1,81 @@
+{
+ "Code/Engine/Common/NullCheckedTearDown.cpp": {
+  "module": "rel",
+  "flags": [
+   "-schedule",
+   "off"
+  ],
+  "units": {
+   "teardn_REL_450FC8": {
+    "start": "0x450FC8",
+    "end": "0x450ff0",
+    "defines": {
+     "NullCheckedTearDown": "fn_1_450FC8",
+     "Callback1": "fn_1_450FF0",
+     "Callback2": "fn_1_1C3154",
+     "TearDown": "fn_8000D664"
+    }
+   },
+   "teardn_REL_451138": {
+    "start": "0x451138",
+    "end": "0x451160",
+    "defines": {
+     "NullCheckedTearDown": "fn_1_451138",
+     "Callback1": "fn_1_4407D8",
+     "Callback2": "fn_1_1C3154",
+     "TearDown": "fn_8000D664"
+    }
+   },
+   "teardn_REL_451204": {
+    "start": "0x451204",
+    "end": "0x45122c",
+    "defines": {
+     "NullCheckedTearDown": "fn_1_451204",
+     "Callback1": "fn_1_45122C",
+     "Callback2": "fn_1_1C3154",
+     "TearDown": "fn_8000D664"
+    }
+   },
+   "teardn_REL_451390": {
+    "start": "0x451390",
+    "end": "0x4513b8",
+    "defines": {
+     "NullCheckedTearDown": "fn_1_451390",
+     "Callback1": "fn_1_440BA4",
+     "Callback2": "fn_1_1C3154",
+     "TearDown": "fn_8000D664"
+    }
+   },
+   "teardn_REL_45145C": {
+    "start": "0x45145C",
+    "end": "0x451484",
+    "defines": {
+     "NullCheckedTearDown": "fn_1_45145C",
+     "Callback1": "fn_1_4418BC",
+     "Callback2": "fn_1_1C3154",
+     "TearDown": "fn_8000D664"
+    }
+   },
+   "teardn_REL_451598": {
+    "start": "0x451598",
+    "end": "0x4515c0",
+    "defines": {
+     "NullCheckedTearDown": "fn_1_451598",
+     "Callback1": "fn_1_445808",
+     "Callback2": "fn_1_1C3154",
+     "TearDown": "fn_8000D664"
+    }
+   },
+   "teardn_REL_45B788": {
+    "start": "0x45B788",
+    "end": "0x45b7b0",
+    "defines": {
+     "NullCheckedTearDown": "fn_1_45B788",
+     "Callback1": "fn_1_45B080",
+     "Callback2": "fn_1_1C3154",
+     "TearDown": "fn_8000D664"
+    }
+   }
+  }
+ }
+}

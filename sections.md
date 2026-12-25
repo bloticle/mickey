@@ -2,14 +2,14 @@
 
 Counts cover linked source ranges in the mixed build. Eight bytes of DOL zero-initialized arena state are excluded from file totals. The REL exception index remains unrecovered. Offsets and addresses are hexadecimal. BSS occupies no file bytes.
 
-**2,520,588 of 14,124,120 file bytes** are attributed to linked source (17.8460%). Both binaries still depend on retail objects.
+**2,521,092 of 14,124,120 file bytes** are attributed to linked source (17.8496%). Both binaries still depend on retail objects.
 
 | Target | Recovered | Remaining |
 |---|---:|---:|
 | sys/main.dol | 736,272 | 6,582,224 |
-| files/MickeyF213923.213924.rel | 1,784,316 | 5,021,308 |
+| files/MickeyF213923.213924.rel | 1,784,820 | 5,020,804 |
 
-Named source files account for 1,148,320 REL code bytes. Another 290,384 bytes come from shared implementations whose class identities are unresolved.
+Named source files account for 1,148,824 REL code bytes. Another 290,384 bytes come from shared implementations whose class identities are unresolved.
 
 ## Unidentified REL classes
 
@@ -311,9 +311,11 @@ Named source files account for 1,148,320 REL code bytes. Another 290,384 bytes c
 | [PooledCallback.cpp](Code/Engine/PooledCallback.cpp) | 176 |
 | [DerefWordsNotEqual.cpp](Code/Engine/Common/DerefWordsNotEqual.cpp) | 168 |
 | [GlobalArrayElemOffset4.cpp](Code/Engine/Common/GlobalArrayElemOffset4.cpp) | 168 |
+| [FreeLinkNode12.cpp](Code/Engine/Common/FreeLinkNode12.cpp) | 168 |
 | [GetGlobalSubobject.cpp](Code/Engine/Objects/GetGlobalSubobject.cpp) | 160 |
 | [ForwardDerefArg1Consts.cpp](Code/Engine/Objects/ForwardDerefArg1Consts.cpp) | 160 |
 | [Kaim_41F028.cpp](Code/ThirdParty/Kynapse/Kaim_41F028.cpp) | 152 |
+| [IndexU32ArrayU16.cpp](Code/Engine/Common/IndexU32ArrayU16.cpp) | 144 |
 | [InitThreeFieldsSign.cpp](Code/Engine/Common/InitThreeFieldsSign.cpp) | 144 |
 | [lobject_part1.c](Code/Engine/Scripting/Lua/lobject_part1.c) | 144 |
 | [OwnedArrayConstructor.cpp](Code/Engine/Containers/OwnedArrayConstructor.cpp) | 140 |
@@ -329,11 +331,13 @@ Named source files account for 1,148,320 REL code bytes. Another 290,384 bytes c
 | [InitThreeFieldsSelf4.cpp](Code/Engine/Common/InitThreeFieldsSelf4.cpp) | 120 |
 | [CallIsZero.cpp](Code/Engine/Common/CallIsZero.cpp) | 120 |
 | [GetMemberArrayElem.cpp](Code/Engine/Objects/GetMemberArrayElem.cpp) | 112 |
+| [InitSmallObj16.cpp](Code/Engine/Common/InitSmallObj16.cpp) | 112 |
 | [Kaim_41F8A0.cpp](Code/ThirdParty/Kynapse/Kaim_41F8A0.cpp) | 100 |
 | [CopyWordArg2ToArg1.cpp](Code/Engine/Objects/CopyWordArg2ToArg1.cpp) | 96 |
 | [SetTwoArgWords.cpp](Code/Engine/Objects/SetTwoArgWords.cpp) | 96 |
 | [CallIndirect.cpp](Code/Engine/Common/CallIndirect.cpp) | 96 |
 | [GlobalAddressGetter.cpp](Code/Engine/Objects/GlobalAddressGetter.cpp) | 84 |
+| [MakeOutPair.cpp](Code/Engine/Common/MakeOutPair.cpp) | 80 |
 | [CameraOverrideComponent.cpp](Code/Engine/Components/CameraOverrideComponent.cpp) | 72 |
 | [ChainedWordGetter.cpp](Code/Engine/Objects/ChainedWordGetter.cpp) | 72 |
 | [MemberSerialization.cpp](Code/Engine/Objects/MemberSerialization.cpp) | 68 |
@@ -407,7 +411,7 @@ Named source files account for 1,148,320 REL code bytes. Another 290,384 bytes c
 | Region | File offset | Address | Bytes | Recovered |
 |---|---:|---:|---:|---:|
 | header + table | 00000000 |  | 324 | 0 |
-| section 1 (code) | 00000144 |  | 4899484 | 1440164 |
+| section 1 (code) | 00000144 |  | 4899484 | 1440668 |
 | section 2 | 004AC3E0 |  | 170712 | 153752 |
 | section 3 | 004D5EB8 |  | 276 | 4 |
 | section 4 | 004D5FCC |  | 12 | 8 |

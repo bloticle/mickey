@@ -1,0 +1,50 @@
+{
+ "Code/Engine/Common/FreeIfFlag10.cpp": {
+  "module": "rel",
+  "flags": [
+   "-O4,p"
+  ],
+  "units": {
+   "frflg10_REL_29F310": {
+    "start": "0x29F310",
+    "end": "0x29f328",
+    "defines": {
+     "FreeIfFlag10": "fn_1_29F310",
+     "FreeFn": "fn_805005C4"
+    }
+   },
+   "frflg10_REL_29F3EC": {
+    "start": "0x29F3EC",
+    "end": "0x29f404",
+    "defines": {
+     "FreeIfFlag10": "fn_1_29F3EC",
+     "FreeFn": "fn_805005C4"
+    }
+   },
+   "frflg10_REL_29F528": {
+    "start": "0x29F528",
+    "end": "0x29f540",
+    "defines": {
+     "FreeIfFlag10": "fn_1_29F528",
+     "FreeFn": "fn_805005C4"
+    }
+   },
+   "frflg10_REL_29F5E4": {
+    "start": "0x29F5E4",
+    "end": "0x29f5fc",
+    "defines": {
+     "FreeIfFlag10": "fn_1_29F5E4",
+     "FreeFn": "fn_805005C4"
+    }
+   },
+   "frflg10_REL_2BAF48": {
+    "start": "0x2BAF48",
+    "end": "0x2baf60",
+    "defines": {
+     "FreeIfFlag10": "fn_1_2BAF48",
+     "FreeFn": "fn_805005C4"
+    }
+   }
+  }
+ }
+}

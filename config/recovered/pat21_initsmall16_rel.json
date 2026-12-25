@@ -1,0 +1,43 @@
+{
+ "Code/Engine/Common/InitSmallObj16.cpp": {
+  "module": "rel",
+  "flags": [
+   "-schedule",
+   "off"
+  ],
+  "units": {
+   "initsm16_REL_45038C": {
+    "start": "0x45038C",
+    "end": "0x4503A8",
+    "defines": {
+     "InitSmallObj16": "fn_1_45038C",
+     "ObjVtbl": "lbl_1_data_45020"
+    }
+   },
+   "initsm16_REL_4505C0": {
+    "start": "0x4505C0",
+    "end": "0x4505DC",
+    "defines": {
+     "InitSmallObj16": "fn_1_4505C0",
+     "ObjVtbl": "lbl_1_data_44F40"
+    }
+   },
+   "initsm16_REL_4507F4": {
+    "start": "0x4507F4",
+    "end": "0x450810",
+    "defines": {
+     "InitSmallObj16": "fn_1_4507F4",
+     "ObjVtbl": "lbl_1_data_45100"
+    }
+   },
+   "initsm16_REL_450CB8": {
+    "start": "0x450CB8",
+    "end": "0x450CD4",
+    "defines": {
+     "InitSmallObj16": "fn_1_450CB8",
+     "ObjVtbl": "lbl_1_data_44D48"
+    }
+   }
+  }
+ }
+}
