@@ -1,0 +1,97 @@
+{
+ "Code/Engine/Objects/SetFieldAndReturn.cpp": {
+  "module": "dol",
+  "units": {
+   "SetFieldAndRet_DOL_801195F4": {
+    "start": "0x801195f4",
+    "end": "0x80119604",
+    "defines": {
+     "SetFieldAndReturn": "fn_801195F4",
+     "FIELD_VALUE": "4099",
+     "FIELD_OFFSET": "84",
+     "RET_VALUE": "0"
+    }
+   },
+   "SetFieldAndRet_DOL_8011981C": {
+    "start": "0x8011981c",
+    "end": "0x8011982c",
+    "defines": {
+     "SetFieldAndReturn": "fn_8011981C",
+     "FIELD_VALUE": "4099",
+     "FIELD_OFFSET": "84",
+     "RET_VALUE": "0"
+    }
+   },
+   "SetFieldAndRet_DOL_8011982C": {
+    "start": "0x8011982c",
+    "end": "0x8011983c",
+    "defines": {
+     "SetFieldAndReturn": "fn_8011982C",
+     "FIELD_VALUE": "4099",
+     "FIELD_OFFSET": "84",
+     "RET_VALUE": "0"
+    }
+   },
+   "SetFieldAndRet_DOL_80302E60": {
+    "start": "0x80302e60",
+    "end": "0x80302e70",
+    "defines": {
+     "SetFieldAndReturn": "fn_80302E60",
+     "FIELD_VALUE": "1",
+     "FIELD_OFFSET": "24",
+     "RET_VALUE": "1"
+    }
+   },
+   "SetFieldAndRet_DOL_803A6BA0": {
+    "start": "0x803a6ba0",
+    "end": "0x803a6bb0",
+    "defines": {
+     "SetFieldAndReturn": "fn_803A6BA0",
+     "FIELD_VALUE": "1",
+     "FIELD_OFFSET": "24",
+     "RET_VALUE": "1"
+    }
+   },
+   "SetFieldAndRet_DOL_803AC610": {
+    "start": "0x803ac610",
+    "end": "0x803ac620",
+    "defines": {
+     "SetFieldAndReturn": "fn_803AC610",
+     "FIELD_VALUE": "1",
+     "FIELD_OFFSET": "40",
+     "RET_VALUE": "1"
+    }
+   },
+   "SetFieldAndRet_DOL_8043D428": {
+    "start": "0x8043d428",
+    "end": "0x8043d438",
+    "defines": {
+     "SetFieldAndReturn": "fn_8043D428",
+     "FIELD_VALUE": "0",
+     "FIELD_OFFSET": "40",
+     "RET_VALUE": "0"
+    }
+   },
+   "SetFieldAndRet_DOL_80526E88": {
+    "start": "0x80526e88",
+    "end": "0x80526e98",
+    "defines": {
+     "SetFieldAndReturn": "fn_80526E88",
+     "FIELD_VALUE": "4099",
+     "FIELD_OFFSET": "16",
+     "RET_VALUE": "0"
+    }
+   },
+   "SetFieldAndRet_DOL_80526E98": {
+    "start": "0x80526e98",
+    "end": "0x80526ea8",
+    "defines": {
+     "SetFieldAndReturn": "fn_80526E98",
+     "FIELD_VALUE": "4099",
+     "FIELD_OFFSET": "16",
+     "RET_VALUE": "0"
+    }
+   }
+  }
+ }
+}

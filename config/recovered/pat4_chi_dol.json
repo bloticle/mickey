@@ -1,0 +1,103 @@
+{
+ "Code/Engine/Objects/ReturnConstHi.cpp": {
+  "module": "dol",
+  "units": {
+   "ReturnConstHi_DOL_800E0724": {
+    "start": "0x800e0724",
+    "end": "0x800e072c",
+    "defines": {
+     "ReturnConstHi": "fn_800E0724",
+     "CONST_VALUE": "-2147483648"
+    }
+   },
+   "ReturnConstHi_DOL_80161C38": {
+    "start": "0x80161c38",
+    "end": "0x80161c40",
+    "defines": {
+     "ReturnConstHi": "fn_80161C38",
+     "CONST_VALUE": "16777216"
+    }
+   },
+   "ReturnConstHi_DOL_801621B4": {
+    "start": "0x801621b4",
+    "end": "0x801621bc",
+    "defines": {
+     "ReturnConstHi": "fn_801621B4",
+     "CONST_VALUE": "16777216"
+    }
+   },
+   "ReturnConstHi_DOL_8016345C": {
+    "start": "0x8016345c",
+    "end": "0x80163464",
+    "defines": {
+     "ReturnConstHi": "fn_8016345C",
+     "CONST_VALUE": "16777216"
+    }
+   },
+   "ReturnConstHi_DOL_802A68A8": {
+    "start": "0x802a68a8",
+    "end": "0x802a68b0",
+    "defines": {
+     "ReturnConstHi": "fn_802A68A8",
+     "CONST_VALUE": "16777216"
+    }
+   },
+   "ReturnConstHi_DOL_802AD930": {
+    "start": "0x802ad930",
+    "end": "0x802ad938",
+    "defines": {
+     "ReturnConstHi": "fn_802AD930",
+     "CONST_VALUE": "16777216"
+    }
+   },
+   "ReturnConstHi_DOL_802F5584": {
+    "start": "0x802f5584",
+    "end": "0x802f558c",
+    "defines": {
+     "ReturnConstHi": "fn_802F5584",
+     "CONST_VALUE": "16777216"
+    }
+   },
+   "ReturnConstHi_DOL_802F8D54": {
+    "start": "0x802f8d54",
+    "end": "0x802f8d5c",
+    "defines": {
+     "ReturnConstHi": "fn_802F8D54",
+     "CONST_VALUE": "16777216"
+    }
+   },
+   "ReturnConstHi_DOL_802F8D5C": {
+    "start": "0x802f8d5c",
+    "end": "0x802f8d64",
+    "defines": {
+     "ReturnConstHi": "fn_802F8D5C",
+     "CONST_VALUE": "16777216"
+    }
+   },
+   "ReturnConstHi_DOL_802F8D64": {
+    "start": "0x802f8d64",
+    "end": "0x802f8d6c",
+    "defines": {
+     "ReturnConstHi": "fn_802F8D64",
+     "CONST_VALUE": "16777216"
+    }
+   },
+   "ReturnConstHi_DOL_802F8D6C": {
+    "start": "0x802f8d6c",
+    "end": "0x802f8d74",
+    "defines": {
+     "ReturnConstHi": "fn_802F8D6C",
+     "CONST_VALUE": "16777216"
+    }
+   },
+   "ReturnConstHi_DOL_805041EC": {
+    "start": "0x805041ec",
+    "end": "0x805041f4",
+    "defines": {
+     "ReturnConstHi": "fn_805041EC",
+     "CONST_VALUE": "655360"
+    }
+   }
+  }
+ }
+}

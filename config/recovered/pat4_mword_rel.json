@@ -1,0 +1,40 @@
+{
+ "Code/Engine/Objects/GetMaskedWord.cpp": {
+  "module": "rel",
+  "units": {
+   "GetMaskedWord_REL_16E8F0": {
+    "start": "0x16e8f0",
+    "end": "0x16e8fc",
+    "defines": {
+     "GetMaskedWord": "fn_1_16E8F0",
+     "FIELD_OFFSET": "0",
+     "SHIFT_DIR": "1",
+     "SHIFT_AMT": "22",
+     "BIT_MASK": "0x1U"
+    }
+   },
+   "GetMaskedWord_REL_22AB84": {
+    "start": "0x22ab84",
+    "end": "0x22ab90",
+    "defines": {
+     "GetMaskedWord": "fn_1_22AB84",
+     "FIELD_OFFSET": "0",
+     "SHIFT_DIR": "0",
+     "SHIFT_AMT": "0",
+     "BIT_MASK": "0xfffffffeU"
+    }
+   },
+   "GetMaskedWord_REL_2EEB20": {
+    "start": "0x2eeb20",
+    "end": "0x2eeb2c",
+    "defines": {
+     "GetMaskedWord": "fn_1_2EEB20",
+     "FIELD_OFFSET": "0",
+     "SHIFT_DIR": "0",
+     "SHIFT_AMT": "0",
+     "BIT_MASK": "0xfffffffeU"
+    }
+   }
+  }
+ }
+}

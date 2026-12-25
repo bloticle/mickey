@@ -1,0 +1,70 @@
+{
+ "Code/Engine/Objects/GetMemberArrayElem.cpp": {
+  "module": "rel",
+  "units": {
+   "GetMemArrElem_REL_91C4": {
+    "start": "0x91c4",
+    "end": "0x91d4",
+    "defines": {
+     "GetMemberArrayElem": "fn_1_91C4",
+     "FIELD_OFFSET": "4",
+     "ELEM_SHIFT": "2"
+    }
+   },
+   "GetMemArrElem_REL_20BE60": {
+    "start": "0x20be60",
+    "end": "0x20be70",
+    "defines": {
+     "GetMemberArrayElem": "fn_1_20BE60",
+     "FIELD_OFFSET": "0",
+     "ELEM_SHIFT": "2"
+    }
+   },
+   "GetMemArrElem_REL_24EF18": {
+    "start": "0x24ef18",
+    "end": "0x24ef28",
+    "defines": {
+     "GetMemberArrayElem": "fn_1_24EF18",
+     "FIELD_OFFSET": "0",
+     "ELEM_SHIFT": "2"
+    }
+   },
+   "GetMemArrElem_REL_2B7390": {
+    "start": "0x2b7390",
+    "end": "0x2b73a0",
+    "defines": {
+     "GetMemberArrayElem": "fn_1_2B7390",
+     "FIELD_OFFSET": "0",
+     "ELEM_SHIFT": "2"
+    }
+   },
+   "GetMemArrElem_REL_2EB8EC": {
+    "start": "0x2eb8ec",
+    "end": "0x2eb8fc",
+    "defines": {
+     "GetMemberArrayElem": "fn_1_2EB8EC",
+     "FIELD_OFFSET": "0",
+     "ELEM_SHIFT": "2"
+    }
+   },
+   "GetMemArrElem_REL_2EEB38": {
+    "start": "0x2eeb38",
+    "end": "0x2eeb48",
+    "defines": {
+     "GetMemberArrayElem": "fn_1_2EEB38",
+     "FIELD_OFFSET": "0",
+     "ELEM_SHIFT": "2"
+    }
+   },
+   "GetMemArrElem_REL_47CC34": {
+    "start": "0x47cc34",
+    "end": "0x47cc44",
+    "defines": {
+     "GetMemberArrayElem": "fn_1_47CC34",
+     "FIELD_OFFSET": "20",
+     "ELEM_SHIFT": "6"
+    }
+   }
+  }
+ }
+}

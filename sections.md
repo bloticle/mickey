@@ -2,14 +2,14 @@
 
 Counts cover linked source ranges in the mixed build. Eight bytes of DOL zero-initialized arena state are excluded from file totals. The REL exception index remains unrecovered. Offsets and addresses are hexadecimal. BSS occupies no file bytes.
 
-**2,498,360 of 14,124,120 file bytes** are attributed to linked source (17.6886%). Both binaries still depend on retail objects.
+**2,500,012 of 14,124,120 file bytes** are attributed to linked source (17.7003%). Both binaries still depend on retail objects.
 
 | Target | Recovered | Remaining |
 |---|---:|---:|
-| sys/main.dol | 721,132 | 6,597,364 |
-| files/MickeyF213923.213924.rel | 1,777,228 | 5,028,396 |
+| sys/main.dol | 722,432 | 6,596,064 |
+| files/MickeyF213923.213924.rel | 1,777,580 | 5,028,044 |
 
-Named source files account for 1,141,232 REL code bytes. Another 290,384 bytes come from shared implementations whose class identities are unresolved.
+Named source files account for 1,141,584 REL code bytes. Another 290,384 bytes come from shared implementations whose class identities are unresolved.
 
 ## Unidentified REL classes
 
@@ -296,6 +296,7 @@ Named source files account for 1,141,232 REL code bytes. Another 290,384 bytes c
 | [ForwardMemberVirtual.cpp](Code/Engine/Objects/ForwardMemberVirtual.cpp) | 180 |
 | [DerivedConstruction.cpp](Code/Engine/DerivedConstruction.cpp) | 180 |
 | [PooledCallback.cpp](Code/Engine/PooledCallback.cpp) | 176 |
+| [GetGlobalSubobject.cpp](Code/Engine/Objects/GetGlobalSubobject.cpp) | 160 |
 | [Kaim_41F028.cpp](Code/ThirdParty/Kynapse/Kaim_41F028.cpp) | 152 |
 | [lobject_part1.c](Code/Engine/Scripting/Lua/lobject_part1.c) | 144 |
 | [OwnedArrayConstructor.cpp](Code/Engine/Containers/OwnedArrayConstructor.cpp) | 140 |
@@ -305,6 +306,7 @@ Named source files account for 1,141,232 REL code bytes. Another 290,384 bytes c
 | [Brain.cpp](Code/Game/AI/Brain.cpp) | 124 |
 | [linit.c](Code/Engine/Scripting/Lua/linit.c) | 124 |
 | [ForwardGlobalPtr.cpp](Code/Engine/Objects/ForwardGlobalPtr.cpp) | 120 |
+| [GetMemberArrayElem.cpp](Code/Engine/Objects/GetMemberArrayElem.cpp) | 112 |
 | [Kaim_41F8A0.cpp](Code/ThirdParty/Kynapse/Kaim_41F8A0.cpp) | 100 |
 | [CameraOverrideComponent.cpp](Code/Engine/Components/CameraOverrideComponent.cpp) | 72 |
 | [ChainedWordGetter.cpp](Code/Engine/Objects/ChainedWordGetter.cpp) | 72 |
@@ -312,11 +314,14 @@ Named source files account for 1,141,232 REL code bytes. Another 290,384 bytes c
 | [Kaim_41F860.cpp](Code/ThirdParty/Kynapse/Kaim_41F860.cpp) | 64 |
 | [GetNestedWordOrNull.cpp](Code/Engine/Objects/GetNestedWordOrNull.cpp) | 56 |
 | [ForwardWithConstArg1.cpp](Code/Engine/Objects/ForwardWithConstArg1.cpp) | 48 |
+| [GetMaskedWord.cpp](Code/Engine/Objects/GetMaskedWord.cpp) | 36 |
+| [GetMaskedHalf.cpp](Code/Engine/Objects/GetMaskedHalf.cpp) | 36 |
 | [ForwardWithConstArg2.cpp](Code/Engine/Objects/ForwardWithConstArg2.cpp) | 32 |
 | [JPSLightComponent.cpp](Code/Engine/Components/JPSLightComponent.cpp) | 32 |
 | [Kaim_421EE0.cpp](Code/ThirdParty/Kynapse/Kaim_421EE0.cpp) | 32 |
 | [Kaim_41ACC8.cpp](Code/ThirdParty/Kynapse/Kaim_41ACC8.cpp) | 12 |
 | [Kaim_41DF30.cpp](Code/ThirdParty/Kynapse/Kaim_41DF30.cpp) | 12 |
+| [ReturnConstHi.cpp](Code/Engine/Objects/ReturnConstHi.cpp) | 8 |
 | [Kaim_41E6CC.cpp](Code/ThirdParty/Kynapse/Kaim_41E6CC.cpp) | 8 |
 | [Kaim_41A858.cpp](Code/ThirdParty/Kynapse/Kaim_41A858.cpp) | 4 |
 
@@ -372,7 +377,7 @@ Named source files account for 1,141,232 REL code bytes. Another 290,384 bytes c
 | Region | File offset | Address | Bytes | Recovered |
 |---|---:|---:|---:|---:|
 | header + table | 00000000 |  | 324 | 0 |
-| section 1 (code) | 00000144 |  | 4899484 | 1433076 |
+| section 1 (code) | 00000144 |  | 4899484 | 1433428 |
 | section 2 | 004AC3E0 |  | 170712 | 153752 |
 | section 3 | 004D5EB8 |  | 276 | 4 |
 | section 4 | 004D5FCC |  | 12 | 8 |
@@ -387,7 +392,7 @@ Named source files account for 1,141,232 REL code bytes. Another 290,384 bytes c
 |---|---:|---:|---:|---:|
 | header | 00000000 |  | 256 | 0 |
 | slot 0 | 00000100 | 80004000 | 10048 | 228 |
-| slot 1 | 00002840 | 80006AE0 | 6568640 | 720536 |
+| slot 1 | 00002840 | 80006AE0 | 6568640 | 721836 |
 | slot 7 | 00646300 | 80006740 | 384 | 0 |
 | slot 8 | 00646480 | 800068C0 | 544 | 0 |
 | slot 9 | 006466A0 | 8064A5A0 | 3424 | 4 |

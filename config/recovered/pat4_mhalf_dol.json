@@ -1,0 +1,271 @@
+{
+ "Code/Engine/Objects/GetMaskedHalf.cpp": {
+  "module": "dol",
+  "units": {
+   "GetMaskedHalf_DOL_8005F3F0": {
+    "start": "0x8005f3f0",
+    "end": "0x8005f3fc",
+    "defines": {
+     "GetMaskedHalf": "fn_8005F3F0",
+     "FIELD_OFFSET": "42",
+     "SHIFT_DIR": "1",
+     "SHIFT_AMT": "9",
+     "BIT_MASK": "0x1U"
+    }
+   },
+   "GetMaskedHalf_DOL_8005F4F0": {
+    "start": "0x8005f4f0",
+    "end": "0x8005f4fc",
+    "defines": {
+     "GetMaskedHalf": "fn_8005F4F0",
+     "FIELD_OFFSET": "42",
+     "SHIFT_DIR": "1",
+     "SHIFT_AMT": "11",
+     "BIT_MASK": "0x1U"
+    }
+   },
+   "GetMaskedHalf_DOL_8005F4FC": {
+    "start": "0x8005f4fc",
+    "end": "0x8005f508",
+    "defines": {
+     "GetMaskedHalf": "fn_8005F4FC",
+     "FIELD_OFFSET": "42",
+     "SHIFT_DIR": "1",
+     "SHIFT_AMT": "2",
+     "BIT_MASK": "0x1U"
+    }
+   },
+   "GetMaskedHalf_DOL_8005F538": {
+    "start": "0x8005f538",
+    "end": "0x8005f544",
+    "defines": {
+     "GetMaskedHalf": "fn_8005F538",
+     "FIELD_OFFSET": "42",
+     "SHIFT_DIR": "1",
+     "SHIFT_AMT": "3",
+     "BIT_MASK": "0x1U"
+    }
+   },
+   "GetMaskedHalf_DOL_8005F560": {
+    "start": "0x8005f560",
+    "end": "0x8005f56c",
+    "defines": {
+     "GetMaskedHalf": "fn_8005F560",
+     "FIELD_OFFSET": "42",
+     "SHIFT_DIR": "1",
+     "SHIFT_AMT": "1",
+     "BIT_MASK": "0x1U"
+    }
+   },
+   "GetMaskedHalf_DOL_8005F578": {
+    "start": "0x8005f578",
+    "end": "0x8005f584",
+    "defines": {
+     "GetMaskedHalf": "fn_8005F578",
+     "FIELD_OFFSET": "42",
+     "SHIFT_DIR": "1",
+     "SHIFT_AMT": "10",
+     "BIT_MASK": "0x1U"
+    }
+   },
+   "GetMaskedHalf_DOL_8005F5A8": {
+    "start": "0x8005f5a8",
+    "end": "0x8005f5b4",
+    "defines": {
+     "GetMaskedHalf": "fn_8005F5A8",
+     "FIELD_OFFSET": "42",
+     "SHIFT_DIR": "0",
+     "SHIFT_AMT": "0",
+     "BIT_MASK": "0x1U"
+    }
+   },
+   "GetMaskedHalf_DOL_8005F5C0": {
+    "start": "0x8005f5c0",
+    "end": "0x8005f5cc",
+    "defines": {
+     "GetMaskedHalf": "fn_8005F5C0",
+     "FIELD_OFFSET": "42",
+     "SHIFT_DIR": "1",
+     "SHIFT_AMT": "7",
+     "BIT_MASK": "0x1U"
+    }
+   },
+   "GetMaskedHalf_DOL_8005F5D8": {
+    "start": "0x8005f5d8",
+    "end": "0x8005f5e4",
+    "defines": {
+     "GetMaskedHalf": "fn_8005F5D8",
+     "FIELD_OFFSET": "42",
+     "SHIFT_DIR": "1",
+     "SHIFT_AMT": "6",
+     "BIT_MASK": "0x1U"
+    }
+   },
+   "GetMaskedHalf_DOL_8005F5F0": {
+    "start": "0x8005f5f0",
+    "end": "0x8005f5fc",
+    "defines": {
+     "GetMaskedHalf": "fn_8005F5F0",
+     "FIELD_OFFSET": "42",
+     "SHIFT_DIR": "1",
+     "SHIFT_AMT": "5",
+     "BIT_MASK": "0x1U"
+    }
+   },
+   "GetMaskedHalf_DOL_8005F608": {
+    "start": "0x8005f608",
+    "end": "0x8005f614",
+    "defines": {
+     "GetMaskedHalf": "fn_8005F608",
+     "FIELD_OFFSET": "42",
+     "SHIFT_DIR": "1",
+     "SHIFT_AMT": "4",
+     "BIT_MASK": "0x1U"
+    }
+   },
+   "GetMaskedHalf_DOL_8005FEBC": {
+    "start": "0x8005febc",
+    "end": "0x8005fec8",
+    "defines": {
+     "GetMaskedHalf": "fn_8005FEBC",
+     "FIELD_OFFSET": "22",
+     "SHIFT_DIR": "1",
+     "SHIFT_AMT": "11",
+     "BIT_MASK": "0x3U"
+    }
+   },
+   "GetMaskedHalf_DOL_8005FEC8": {
+    "start": "0x8005fec8",
+    "end": "0x8005fed4",
+    "defines": {
+     "GetMaskedHalf": "fn_8005FEC8",
+     "FIELD_OFFSET": "22",
+     "SHIFT_DIR": "1",
+     "SHIFT_AMT": "8",
+     "BIT_MASK": "0x1U"
+    }
+   },
+   "GetMaskedHalf_DOL_8005FED4": {
+    "start": "0x8005fed4",
+    "end": "0x8005fee0",
+    "defines": {
+     "GetMaskedHalf": "fn_8005FED4",
+     "FIELD_OFFSET": "22",
+     "SHIFT_DIR": "1",
+     "SHIFT_AMT": "6",
+     "BIT_MASK": "0x1U"
+    }
+   },
+   "GetMaskedHalf_DOL_8005FEE8": {
+    "start": "0x8005fee8",
+    "end": "0x8005fef4",
+    "defines": {
+     "GetMaskedHalf": "fn_8005FEE8",
+     "FIELD_OFFSET": "22",
+     "SHIFT_DIR": "1",
+     "SHIFT_AMT": "5",
+     "BIT_MASK": "0x1U"
+    }
+   },
+   "GetMaskedHalf_DOL_8005FEFC": {
+    "start": "0x8005fefc",
+    "end": "0x8005ff08",
+    "defines": {
+     "GetMaskedHalf": "fn_8005FEFC",
+     "FIELD_OFFSET": "22",
+     "SHIFT_DIR": "1",
+     "SHIFT_AMT": "4",
+     "BIT_MASK": "0x1U"
+    }
+   },
+   "GetMaskedHalf_DOL_8005FF10": {
+    "start": "0x8005ff10",
+    "end": "0x8005ff1c",
+    "defines": {
+     "GetMaskedHalf": "fn_8005FF10",
+     "FIELD_OFFSET": "22",
+     "SHIFT_DIR": "1",
+     "SHIFT_AMT": "3",
+     "BIT_MASK": "0x1U"
+    }
+   },
+   "GetMaskedHalf_DOL_8005FF24": {
+    "start": "0x8005ff24",
+    "end": "0x8005ff30",
+    "defines": {
+     "GetMaskedHalf": "fn_8005FF24",
+     "FIELD_OFFSET": "22",
+     "SHIFT_DIR": "1",
+     "SHIFT_AMT": "2",
+     "BIT_MASK": "0x1U"
+    }
+   },
+   "GetMaskedHalf_DOL_8005FF38": {
+    "start": "0x8005ff38",
+    "end": "0x8005ff44",
+    "defines": {
+     "GetMaskedHalf": "fn_8005FF38",
+     "FIELD_OFFSET": "22",
+     "SHIFT_DIR": "1",
+     "SHIFT_AMT": "1",
+     "BIT_MASK": "0x1U"
+    }
+   },
+   "GetMaskedHalf_DOL_8005FF64": {
+    "start": "0x8005ff64",
+    "end": "0x8005ff70",
+    "defines": {
+     "GetMaskedHalf": "fn_8005FF64",
+     "FIELD_OFFSET": "22",
+     "SHIFT_DIR": "1",
+     "SHIFT_AMT": "7",
+     "BIT_MASK": "0x1U"
+    }
+   },
+   "GetMaskedHalf_DOL_8005FF70": {
+    "start": "0x8005ff70",
+    "end": "0x8005ff7c",
+    "defines": {
+     "GetMaskedHalf": "fn_8005FF70",
+     "FIELD_OFFSET": "22",
+     "SHIFT_DIR": "1",
+     "SHIFT_AMT": "9",
+     "BIT_MASK": "0x3U"
+    }
+   },
+   "GetMaskedHalf_DOL_8005FF7C": {
+    "start": "0x8005ff7c",
+    "end": "0x8005ff88",
+    "defines": {
+     "GetMaskedHalf": "fn_8005FF7C",
+     "FIELD_OFFSET": "22",
+     "SHIFT_DIR": "0",
+     "SHIFT_AMT": "0",
+     "BIT_MASK": "0x1U"
+    }
+   },
+   "GetMaskedHalf_DOL_8017B9B0": {
+    "start": "0x8017b9b0",
+    "end": "0x8017b9bc",
+    "defines": {
+     "GetMaskedHalf": "fn_8017B9B0",
+     "FIELD_OFFSET": "36",
+     "SHIFT_DIR": "0",
+     "SHIFT_AMT": "0",
+     "BIT_MASK": "0x8000U"
+    }
+   },
+   "GetMaskedHalf_DOL_8017ED54": {
+    "start": "0x8017ed54",
+    "end": "0x8017ed60",
+    "defines": {
+     "GetMaskedHalf": "fn_8017ED54",
+     "FIELD_OFFSET": "16",
+     "SHIFT_DIR": "0",
+     "SHIFT_AMT": "0",
+     "BIT_MASK": "0x8000U"
+    }
+   }
+  }
+ }
+}

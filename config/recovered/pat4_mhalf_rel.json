@@ -1,0 +1,40 @@
+{
+ "Code/Engine/Objects/GetMaskedHalf.cpp": {
+  "module": "rel",
+  "units": {
+   "GetMaskedHalf_REL_27AA00": {
+    "start": "0x27aa00",
+    "end": "0x27aa0c",
+    "defines": {
+     "GetMaskedHalf": "fn_1_27AA00",
+     "FIELD_OFFSET": "30",
+     "SHIFT_DIR": "0",
+     "SHIFT_AMT": "0",
+     "BIT_MASK": "0x1U"
+    }
+   },
+   "GetMaskedHalf_REL_27AA14": {
+    "start": "0x27aa14",
+    "end": "0x27aa20",
+    "defines": {
+     "GetMaskedHalf": "fn_1_27AA14",
+     "FIELD_OFFSET": "30",
+     "SHIFT_DIR": "1",
+     "SHIFT_AMT": "5",
+     "BIT_MASK": "0x1U"
+    }
+   },
+   "GetMaskedHalf_REL_27AA20": {
+    "start": "0x27aa20",
+    "end": "0x27aa2c",
+    "defines": {
+     "GetMaskedHalf": "fn_1_27AA20",
+     "FIELD_OFFSET": "30",
+     "SHIFT_DIR": "1",
+     "SHIFT_AMT": "2",
+     "BIT_MASK": "0x1U"
+    }
+   }
+  }
+ }
+}

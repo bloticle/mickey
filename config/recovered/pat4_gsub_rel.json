@@ -1,0 +1,97 @@
+{
+ "Code/Engine/Objects/GetGlobalSubobject.cpp": {
+  "module": "rel",
+  "units": {
+   "GetGlobalSub_REL_3AD20": {
+    "start": "0x3ad20",
+    "end": "0x3ad30",
+    "defines": {
+     "GetGlobalSubobject": "fn_1_3AD20",
+     "globalObj": "lbl_1_rodata_780",
+     "SUB_OFFSET": "15535"
+    }
+   },
+   "GetGlobalSub_REL_9FDA0": {
+    "start": "0x9fda0",
+    "end": "0x9fdb0",
+    "defines": {
+     "GetGlobalSubobject": "fn_1_9FDA0",
+     "globalObj": "lbl_1_rodata_780",
+     "SUB_OFFSET": "481"
+    }
+   },
+   "GetGlobalSub_REL_14FB68": {
+    "start": "0x14fb68",
+    "end": "0x14fb78",
+    "defines": {
+     "GetGlobalSubobject": "fn_1_14FB68",
+     "globalObj": "lbl_807193E8",
+     "SUB_OFFSET": "4"
+    }
+   },
+   "GetGlobalSub_REL_14FD48": {
+    "start": "0x14fd48",
+    "end": "0x14fd58",
+    "defines": {
+     "GetGlobalSubobject": "fn_1_14FD48",
+     "globalObj": "lbl_807193E8",
+     "SUB_OFFSET": "64"
+    }
+   },
+   "GetGlobalSub_REL_160544": {
+    "start": "0x160544",
+    "end": "0x160554",
+    "defines": {
+     "GetGlobalSubobject": "fn_1_160544",
+     "globalObj": "lbl_1_rodata_FA20",
+     "SUB_OFFSET": "315"
+    }
+   },
+   "GetGlobalSub_REL_1960A8": {
+    "start": "0x1960a8",
+    "end": "0x1960b8",
+    "defines": {
+     "GetGlobalSubobject": "fn_1_1960A8",
+     "globalObj": "lbl_1_rodata_115AC",
+     "SUB_OFFSET": "4025"
+    }
+   },
+   "GetGlobalSub_REL_197108": {
+    "start": "0x197108",
+    "end": "0x197118",
+    "defines": {
+     "GetGlobalSubobject": "fn_1_197108",
+     "globalObj": "lbl_1_rodata_115AC",
+     "SUB_OFFSET": "2397"
+    }
+   },
+   "GetGlobalSub_REL_1C1FE0": {
+    "start": "0x1c1fe0",
+    "end": "0x1c1ff0",
+    "defines": {
+     "GetGlobalSubobject": "fn_1_1C1FE0",
+     "globalObj": "lbl_1_rodata_115AC",
+     "SUB_OFFSET": "2580"
+    }
+   },
+   "GetGlobalSub_REL_1D62F8": {
+    "start": "0x1d62f8",
+    "end": "0x1d6308",
+    "defines": {
+     "GetGlobalSubobject": "fn_1_1D62F8",
+     "globalObj": "lbl_1_rodata_115AC",
+     "SUB_OFFSET": "9505"
+    }
+   },
+   "GetGlobalSub_REL_1D642C": {
+    "start": "0x1d642c",
+    "end": "0x1d643c",
+    "defines": {
+     "GetGlobalSubobject": "fn_1_1D642C",
+     "globalObj": "lbl_1_rodata_115AC",
+     "SUB_OFFSET": "9518"
+    }
+   }
+  }
+ }
+}

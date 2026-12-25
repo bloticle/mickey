@@ -1,0 +1,260 @@
+{
+ "Code/Engine/Objects/GetMaskedWord.cpp": {
+  "module": "dol",
+  "units": {
+   "GetMaskedWord_DOL_80041398": {
+    "start": "0x80041398",
+    "end": "0x800413a4",
+    "defines": {
+     "GetMaskedWord": "fn_80041398",
+     "FIELD_OFFSET": "0",
+     "SHIFT_DIR": "0",
+     "SHIFT_AMT": "0",
+     "BIT_MASK": "0xfffffffcU"
+    }
+   },
+   "GetMaskedWord_DOL_8005F56C": {
+    "start": "0x8005f56c",
+    "end": "0x8005f578",
+    "defines": {
+     "GetMaskedWord": "fn_8005F56C",
+     "FIELD_OFFSET": "32",
+     "SHIFT_DIR": "1",
+     "SHIFT_AMT": "24",
+     "BIT_MASK": "0xffU"
+    }
+   },
+   "GetMaskedWord_DOL_80080BA4": {
+    "start": "0x80080ba4",
+    "end": "0x80080bb0",
+    "defines": {
+     "GetMaskedWord": "fn_80080BA4",
+     "FIELD_OFFSET": "140",
+     "SHIFT_DIR": "1",
+     "SHIFT_AMT": "15",
+     "BIT_MASK": "0x1U"
+    }
+   },
+   "GetMaskedWord_DOL_80080BE8": {
+    "start": "0x80080be8",
+    "end": "0x80080bf4",
+    "defines": {
+     "GetMaskedWord": "fn_80080BE8",
+     "FIELD_OFFSET": "140",
+     "SHIFT_DIR": "0",
+     "SHIFT_AMT": "0",
+     "BIT_MASK": "0x1U"
+    }
+   },
+   "GetMaskedWord_DOL_80080BF4": {
+    "start": "0x80080bf4",
+    "end": "0x80080c00",
+    "defines": {
+     "GetMaskedWord": "fn_80080BF4",
+     "FIELD_OFFSET": "140",
+     "SHIFT_DIR": "1",
+     "SHIFT_AMT": "12",
+     "BIT_MASK": "0x1U"
+    }
+   },
+   "GetMaskedWord_DOL_80080CAC": {
+    "start": "0x80080cac",
+    "end": "0x80080cb8",
+    "defines": {
+     "GetMaskedWord": "fn_80080CAC",
+     "FIELD_OFFSET": "140",
+     "SHIFT_DIR": "1",
+     "SHIFT_AMT": "16",
+     "BIT_MASK": "0x3U"
+    }
+   },
+   "GetMaskedWord_DOL_800E8D78": {
+    "start": "0x800e8d78",
+    "end": "0x800e8d84",
+    "defines": {
+     "GetMaskedWord": "fn_800E8D78",
+     "FIELD_OFFSET": "2800",
+     "SHIFT_DIR": "1",
+     "SHIFT_AMT": "18",
+     "BIT_MASK": "0x1U"
+    }
+   },
+   "GetMaskedWord_DOL_8010E758": {
+    "start": "0x8010e758",
+    "end": "0x8010e764",
+    "defines": {
+     "GetMaskedWord": "fn_8010E758",
+     "FIELD_OFFSET": "12",
+     "SHIFT_DIR": "0",
+     "SHIFT_AMT": "0",
+     "BIT_MASK": "0x1U"
+    }
+   },
+   "GetMaskedWord_DOL_8010E764": {
+    "start": "0x8010e764",
+    "end": "0x8010e770",
+    "defines": {
+     "GetMaskedWord": "fn_8010E764",
+     "FIELD_OFFSET": "12",
+     "SHIFT_DIR": "1",
+     "SHIFT_AMT": "4",
+     "BIT_MASK": "0x1U"
+    }
+   },
+   "GetMaskedWord_DOL_80113E3C": {
+    "start": "0x80113e3c",
+    "end": "0x80113e48",
+    "defines": {
+     "GetMaskedWord": "fn_80113E3C",
+     "FIELD_OFFSET": "0",
+     "SHIFT_DIR": "1",
+     "SHIFT_AMT": "31",
+     "BIT_MASK": "0x1U"
+    }
+   },
+   "GetMaskedWord_DOL_801659A4": {
+    "start": "0x801659a4",
+    "end": "0x801659b0",
+    "defines": {
+     "GetMaskedWord": "fn_801659A4",
+     "FIELD_OFFSET": "100",
+     "SHIFT_DIR": "0",
+     "SHIFT_AMT": "0",
+     "BIT_MASK": "0xfffffffeU"
+    }
+   },
+   "GetMaskedWord_DOL_801694D4": {
+    "start": "0x801694d4",
+    "end": "0x801694e0",
+    "defines": {
+     "GetMaskedWord": "fn_801694D4",
+     "FIELD_OFFSET": "44",
+     "SHIFT_DIR": "0",
+     "SHIFT_AMT": "0",
+     "BIT_MASK": "0xfffffffeU"
+    }
+   },
+   "GetMaskedWord_DOL_80174D70": {
+    "start": "0x80174d70",
+    "end": "0x80174d7c",
+    "defines": {
+     "GetMaskedWord": "fn_80174D70",
+     "FIELD_OFFSET": "40",
+     "SHIFT_DIR": "0",
+     "SHIFT_AMT": "0",
+     "BIT_MASK": "0x80000000U"
+    }
+   },
+   "GetMaskedWord_DOL_801781DC": {
+    "start": "0x801781dc",
+    "end": "0x801781e8",
+    "defines": {
+     "GetMaskedWord": "fn_801781DC",
+     "FIELD_OFFSET": "20",
+     "SHIFT_DIR": "0",
+     "SHIFT_AMT": "0",
+     "BIT_MASK": "0x80000000U"
+    }
+   },
+   "GetMaskedWord_DOL_801A2FC8": {
+    "start": "0x801a2fc8",
+    "end": "0x801a2fd4",
+    "defines": {
+     "GetMaskedWord": "fn_801A2FC8",
+     "FIELD_OFFSET": "8",
+     "SHIFT_DIR": "0",
+     "SHIFT_AMT": "0",
+     "BIT_MASK": "0x3fffffffU"
+    }
+   },
+   "GetMaskedWord_DOL_801C435C": {
+    "start": "0x801c435c",
+    "end": "0x801c4368",
+    "defines": {
+     "GetMaskedWord": "fn_801C435C",
+     "FIELD_OFFSET": "8",
+     "SHIFT_DIR": "0",
+     "SHIFT_AMT": "0",
+     "BIT_MASK": "0xfffffffeU"
+    }
+   },
+   "GetMaskedWord_DOL_801CFD3C": {
+    "start": "0x801cfd3c",
+    "end": "0x801cfd48",
+    "defines": {
+     "GetMaskedWord": "fn_801CFD3C",
+     "FIELD_OFFSET": "16",
+     "SHIFT_DIR": "0",
+     "SHIFT_AMT": "0",
+     "BIT_MASK": "0x7fffffffU"
+    }
+   },
+   "GetMaskedWord_DOL_801D4464": {
+    "start": "0x801d4464",
+    "end": "0x801d4470",
+    "defines": {
+     "GetMaskedWord": "fn_801D4464",
+     "FIELD_OFFSET": "0",
+     "SHIFT_DIR": "0",
+     "SHIFT_AMT": "0",
+     "BIT_MASK": "0xfffffffeU"
+    }
+   },
+   "GetMaskedWord_DOL_8025805C": {
+    "start": "0x8025805c",
+    "end": "0x80258068",
+    "defines": {
+     "GetMaskedWord": "fn_8025805C",
+     "FIELD_OFFSET": "12",
+     "SHIFT_DIR": "0",
+     "SHIFT_AMT": "0",
+     "BIT_MASK": "0x1U"
+    }
+   },
+   "GetMaskedWord_DOL_803FF3B0": {
+    "start": "0x803ff3b0",
+    "end": "0x803ff3bc",
+    "defines": {
+     "GetMaskedWord": "fn_803FF3B0",
+     "FIELD_OFFSET": "92",
+     "SHIFT_DIR": "0",
+     "SHIFT_AMT": "0",
+     "BIT_MASK": "0xffffU"
+    }
+   },
+   "GetMaskedWord_DOL_8054BB84": {
+    "start": "0x8054bb84",
+    "end": "0x8054bb90",
+    "defines": {
+     "GetMaskedWord": "fn_8054BB84",
+     "FIELD_OFFSET": "500",
+     "SHIFT_DIR": "0",
+     "SHIFT_AMT": "0",
+     "BIT_MASK": "0xffffU"
+    }
+   },
+   "GetMaskedWord_DOL_805B3D30": {
+    "start": "0x805b3d30",
+    "end": "0x805b3d3c",
+    "defines": {
+     "GetMaskedWord": "fn_805B3D30",
+     "FIELD_OFFSET": "0",
+     "SHIFT_DIR": "0",
+     "SHIFT_AMT": "0",
+     "BIT_MASK": "0x3U"
+    }
+   },
+   "GetMaskedWord_DOL_805B3D40": {
+    "start": "0x805b3d40",
+    "end": "0x805b3d4c",
+    "defines": {
+     "GetMaskedWord": "fn_805B3D40",
+     "FIELD_OFFSET": "0",
+     "SHIFT_DIR": "1",
+     "SHIFT_AMT": "2",
+     "BIT_MASK": "0x3U"
+    }
+   }
+  }
+ }
+}
