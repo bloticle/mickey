@@ -1,0 +1,51 @@
+{
+ "Code/Engine/Common/GetSlot600Offset.cpp": {
+  "module": "dol",
+  "units": {
+   "gs600a_DOL_805C0C10": {
+    "start": "0x805C0C10",
+    "end": "0x805C0C30",
+    "defines": {
+     "GetSlot600Offset": "fn_805C0C10",
+     "GlobalIdx": "lbl_806FD7D8",
+     "GlobalBase": "lbl_80772D60",
+     "SLOT_OFF": "0x480"
+    }
+   },
+   "gs600a_DOL_805C0C70": {
+    "start": "0x805C0C70",
+    "end": "0x805C0C90",
+    "defines": {
+     "GetSlot600Offset": "fn_805C0C70",
+     "GlobalIdx": "lbl_806FD7D4",
+     "GlobalBase": "lbl_80772D60",
+     "SLOT_OFF": "0x480"
+    }
+   },
+   "gs600a_DOL_805C0CF0": {
+    "start": "0x805C0CF0",
+    "end": "0x805C0D10",
+    "defines": {
+     "GetSlot600Offset": "fn_805C0CF0",
+     "GlobalIdx": "lbl_806FD7D8",
+     "GlobalBase": "lbl_80773F60",
+     "SLOT_OFF": "0x480"
+    }
+   },
+   "gs600a_DOL_805C0D50": {
+    "start": "0x805C0D50",
+    "end": "0x805C0D70",
+    "defines": {
+     "GetSlot600Offset": "fn_805C0D50",
+     "GlobalIdx": "lbl_806FD7D4",
+     "GlobalBase": "lbl_80773F60",
+     "SLOT_OFF": "0x480"
+    }
+   }
+  },
+  "flags": [
+   "-sdata",
+   "8"
+  ]
+ }
+}

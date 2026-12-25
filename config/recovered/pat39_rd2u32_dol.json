@@ -1,0 +1,21 @@
+{
+ "Code/Engine/Common/ReadTwoU32To1C20.cpp": {
+  "module": "dol",
+  "units": {
+   "rd2u32_DOL_803526D0": {
+    "start": "0x803526D0",
+    "end": "0x80352700",
+    "defines": {
+     "ReadTwoU32To1C20": "fn_803526D0"
+    }
+   },
+   "rd2u32_DOL_80352830": {
+    "start": "0x80352830",
+    "end": "0x80352860",
+    "defines": {
+     "ReadTwoU32To1C20": "fn_80352830"
+    }
+   }
+  }
+ }
+}

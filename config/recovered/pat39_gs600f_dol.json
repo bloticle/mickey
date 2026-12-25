@@ -1,0 +1,31 @@
+{
+ "Code/Engine/Common/GetSlot600IfFlag.cpp": {
+  "module": "dol",
+  "units": {
+   "gs600f_DOL_805C0BB0": {
+    "start": "0x805C0BB0",
+    "end": "0x805C0BE4",
+    "defines": {
+     "GetSlot600IfFlag": "fn_805C0BB0",
+     "GlobalFlag": "lbl_806FD808",
+     "GlobalIdx": "lbl_806FD7D8",
+     "GlobalBase": "lbl_80772D60"
+    }
+   },
+   "gs600f_DOL_805C0C90": {
+    "start": "0x805C0C90",
+    "end": "0x805C0CC4",
+    "defines": {
+     "GetSlot600IfFlag": "fn_805C0C90",
+     "GlobalFlag": "lbl_806FD804",
+     "GlobalIdx": "lbl_806FD7D8",
+     "GlobalBase": "lbl_80773F60"
+    }
+   }
+  },
+  "flags": [
+   "-sdata",
+   "8"
+  ]
+ }
+}

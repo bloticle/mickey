@@ -1,0 +1,21 @@
+{
+ "Code/Engine/Common/Map01Else6.cpp": {
+  "module": "dol",
+  "units": {
+   "map016_DOL_80404C84": {
+    "start": "0x80404C84",
+    "end": "0x80404CA8",
+    "defines": {
+     "Map01Else6": "fn_80404C84"
+    }
+   },
+   "map016_DOL_8040688C": {
+    "start": "0x8040688C",
+    "end": "0x804068B0",
+    "defines": {
+     "Map01Else6": "fn_8040688C"
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,25 @@
+{
+ "Code/Engine/Common/CallWithArgOffRetF1C.cpp": {
+  "module": "dol",
+  "units": {
+   "cwa20_DOL_802698AC": {
+    "start": "0x802698AC",
+    "end": "0x802698E0",
+    "defines": {
+     "CallWithArgOffRetF1C": "fn_802698AC",
+     "ForwardTarget": "fn_8026997C",
+     "ARG_OFF": "0x20"
+    }
+   },
+   "cwa20_DOL_80269914": {
+    "start": "0x80269914",
+    "end": "0x80269948",
+    "defines": {
+     "CallWithArgOffRetF1C": "fn_80269914",
+     "ForwardTarget": "fn_8026997C",
+     "ARG_OFF": "0x20"
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "Code/Engine/Common/CountNullTerminatedPtrs.cpp": {
+  "module": "dol",
+  "units": {
+   "cntnp_DOL_801DADAC": {
+    "start": "0x801DADAC",
+    "end": "0x801DADD0",
+    "defines": {
+     "CountNullTerminatedPtrs": "fn_801DADAC"
+    }
+   },
+   "cntnp_DOL_801DBB68": {
+    "start": "0x801DBB68",
+    "end": "0x801DBB8C",
+    "defines": {
+     "CountNullTerminatedPtrs": "fn_801DBB68"
+    }
+   }
+  }
+ }
+}

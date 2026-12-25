@@ -1,0 +1,22 @@
+{
+ "Code/Engine/Common/HashBytesReverse.cpp": {
+  "module": "dol",
+  "flags": ["-O4,s"],
+  "units": {
+   "hashr_DOL_800F794C": {
+    "start": "0x800F794C",
+    "end": "0x800F7978",
+    "defines": {
+     "HashBytesReverse": "fn_800F794C"
+    }
+   },
+   "hashr_DOL_80114114": {
+    "start": "0x80114114",
+    "end": "0x80114140",
+    "defines": {
+     "HashBytesReverse": "fn_80114114"
+    }
+   }
+  }
+ }
+}

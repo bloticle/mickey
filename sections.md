@@ -2,11 +2,11 @@
 
 Counts cover linked source ranges in the mixed build. Eight bytes of DOL zero-initialized arena state are excluded from file totals. The REL exception index remains unrecovered. Offsets and addresses are hexadecimal. BSS occupies no file bytes.
 
-**2,539,244 of 14,124,120 file bytes** are attributed to linked source (17.9781%). Both binaries still depend on retail objects.
+**2,540,108 of 14,124,120 file bytes** are attributed to linked source (17.9842%). Both binaries still depend on retail objects.
 
 | Target | Recovered | Remaining |
 |---|---:|---:|
-| sys/main.dol | 747,100 | 6,571,396 |
+| sys/main.dol | 747,964 | 6,570,532 |
 | files/MickeyF213923.213924.rel | 1,792,144 | 5,013,480 |
 
 Named source files account for 1,156,148 REL code bytes. Another 290,384 bytes come from shared implementations whose class identities are unresolved.
@@ -475,7 +475,7 @@ Named source files account for 1,156,148 REL code bytes. Another 290,384 bytes c
 |---|---:|---:|---:|---:|
 | header | 00000000 |  | 256 | 0 |
 | slot 0 | 00000100 | 80004000 | 10048 | 228 |
-| slot 1 | 00002840 | 80006AE0 | 6568640 | 746504 |
+| slot 1 | 00002840 | 80006AE0 | 6568640 | 747368 |
 | slot 7 | 00646300 | 80006740 | 384 | 0 |
 | slot 8 | 00646480 | 800068C0 | 544 | 0 |
 | slot 9 | 006466A0 | 8064A5A0 | 3424 | 4 |

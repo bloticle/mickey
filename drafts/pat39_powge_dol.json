@@ -1,0 +1,29 @@
+{
+ "Code/Engine/Common/PowWithGlobalExp.cpp": {
+  "module": "dol",
+  "units": {
+   "powge_DOL_80376250": {
+    "start": "0x80376250",
+    "end": "0x80376278",
+    "defines": {
+     "PowWithGlobalExp": "fn_80376250",
+     "GlobalExp": "lbl_806FE7E8",
+     "pow": "pow"
+    }
+   },
+   "powge_DOL_803762D0": {
+    "start": "0x803762D0",
+    "end": "0x803762F8",
+    "defines": {
+     "PowWithGlobalExp": "fn_803762D0",
+     "GlobalExp": "lbl_806FE800",
+     "pow": "pow"
+    }
+   }
+  },
+  "flags": [
+   "-sdata",
+   "8"
+  ]
+ }
+}
