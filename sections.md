@@ -2,14 +2,14 @@
 
 Counts cover linked source ranges in the mixed build. Eight bytes of DOL zero-initialized arena state are excluded from file totals. The REL exception index remains unrecovered. Offsets and addresses are hexadecimal. BSS occupies no file bytes.
 
-**2,526,684 of 14,124,120 file bytes** are attributed to linked source (17.8891%). Both binaries still depend on retail objects.
+**2,535,816 of 14,124,120 file bytes** are attributed to linked source (17.9538%). Both binaries still depend on retail objects.
 
 | Target | Recovered | Remaining |
 |---|---:|---:|
-| sys/main.dol | 740,472 | 6,578,024 |
-| files/MickeyF213923.213924.rel | 1,786,212 | 5,019,412 |
+| sys/main.dol | 744,700 | 6,573,796 |
+| files/MickeyF213923.213924.rel | 1,791,116 | 5,014,508 |
 
-Named source files account for 1,150,216 REL code bytes. Another 290,384 bytes come from shared implementations whose class identities are unresolved.
+Named source files account for 1,155,120 REL code bytes. Another 290,384 bytes come from shared implementations whose class identities are unresolved.
 
 ## Unidentified REL classes
 
@@ -151,6 +151,7 @@ Named source files account for 1,150,216 REL code bytes. Another 290,384 bytes c
 | [PropertyValue.cpp](Code/Engine/Components/PropertyValue.cpp) | 1,968 |
 | [lmathlib.cpp](Code/Engine/Scripting/Lua/lmathlib.cpp) | 1,944 |
 | [CreateManager.cpp](Code/Engine/Objects/CreateManager.cpp) | 1,932 |
+| [NiTArraySetAtGrow.cpp](Code/Engine/Common/NiTArraySetAtGrow.cpp) | 1,920 |
 | [ReferenceVector.cpp](Code/Engine/Containers/ReferenceVector.cpp) | 1,836 |
 | [lstrlib.cpp](Code/Engine/Scripting/Lua/lstrlib.cpp) | 1,800 |
 | [SmallMethods.cpp](Code/Engine/SmallMethods.cpp) | 1,776 |
@@ -223,6 +224,7 @@ Named source files account for 1,150,216 REL code bytes. Another 290,384 bytes c
 | [StateRequestEvent.cpp](Code/Engine/Components/StateRequestEvent.cpp) | 784 |
 | [Archive.cpp](Code/Engine/Archive.cpp) | 784 |
 | [lstrlib_match_class.c](Code/Engine/Scripting/Lua/lstrlib_match_class.c) | 772 |
+| [ConstructNodeObj.cpp](Code/Engine/Common/ConstructNodeObj.cpp) | 732 |
 | [MemberTeardown.cpp](Code/Engine/Objects/MemberTeardown.cpp) | 728 |
 | [MemberSteps.cpp](Code/Engine/Objects/MemberSteps.cpp) | 700 |
 | [TypeQueries.cpp](Code/Engine/TypeQueries.cpp) | 700 |
@@ -256,6 +258,7 @@ Named source files account for 1,150,216 REL code bytes. Another 290,384 bytes c
 | [CheckAllNamedChildren.cpp](Code/Engine/Common/CheckAllNamedChildren.cpp) | 480 |
 | [AnimationComponentGB.cpp](Code/Engine/Components/AnimationComponentGB.cpp) | 476 |
 | [lfunc_gaps.c](Code/Engine/Scripting/Lua/lfunc_gaps.c) | 468 |
+| [ThunkSub8Forward.cpp](Code/Engine/Common/ThunkSub8Forward.cpp) | 456 |
 | [NameLength.cpp](Code/Engine/NameLength.cpp) | 448 |
 | [lstrlib_case.c](Code/Engine/Scripting/Lua/lstrlib_case.c) | 448 |
 | [ReleaseRetainedArray.cpp](Code/Engine/Common/ReleaseRetainedArray.cpp) | 444 |
@@ -277,6 +280,7 @@ Named source files account for 1,150,216 REL code bytes. Another 290,384 bytes c
 | [DerefWordsEqual.cpp](Code/Engine/Common/DerefWordsEqual.cpp) | 360 |
 | [ObjectFactories.cpp](Code/Engine/Objects/ObjectFactories.cpp) | 360 |
 | [ObjectReuse.cpp](Code/Engine/ObjectReuse.cpp) | 356 |
+| [ClearAndDeallocateHkArray8.cpp](Code/Engine/Common/ClearAndDeallocateHkArray8.cpp) | 348 |
 | [LoadGate.cpp](Code/Engine/Objects/LoadGate.cpp) | 340 |
 | [StreamedLoad.cpp](Code/Engine/StreamedLoad.cpp) | 336 |
 | [DamageReaction.cpp](Code/Game/AI/DamageReaction.cpp) | 328 |
@@ -342,17 +346,39 @@ Named source files account for 1,150,216 REL code bytes. Another 290,384 bytes c
 | [InitSmallZero16.cpp](Code/Engine/Common/InitSmallZero16.cpp) | 96 |
 | [CallIndirect.cpp](Code/Engine/Common/CallIndirect.cpp) | 96 |
 | [GlobalAddressGetter.cpp](Code/Engine/Objects/GlobalAddressGetter.cpp) | 84 |
+| [Copy3FloatsDstSrc.cpp](Code/Engine/Common/Copy3FloatsDstSrc.cpp) | 84 |
+| [Copy3FloatsSrcDst.cpp](Code/Engine/Common/Copy3FloatsSrcDst.cpp) | 84 |
+| [PairNotEqualHkBool.cpp](Code/Engine/Common/PairNotEqualHkBool.cpp) | 84 |
 | [MakeOutPair.cpp](Code/Engine/Common/MakeOutPair.cpp) | 80 |
+| [InitObj8Val.cpp](Code/Engine/Common/InitObj8Val.cpp) | 80 |
+| [GetField8OrNeg1.cpp](Code/Engine/Common/GetField8OrNeg1.cpp) | 72 |
 | [CameraOverrideComponent.cpp](Code/Engine/Components/CameraOverrideComponent.cpp) | 72 |
+| [DerefEqual.cpp](Code/Engine/Common/DerefEqual.cpp) | 72 |
+| [DerefModulo.cpp](Code/Engine/Common/DerefModulo.cpp) | 72 |
+| [ForwardUpcast8.cpp](Code/Engine/Common/ForwardUpcast8.cpp) | 72 |
+| [ForwardHolderUpcast8.cpp](Code/Engine/Common/ForwardHolderUpcast8.cpp) | 72 |
 | [ChainedWordGetter.cpp](Code/Engine/Objects/ChainedWordGetter.cpp) | 72 |
+| [SkipArg1Forward2.cpp](Code/Engine/Common/SkipArg1Forward2.cpp) | 72 |
+| [InitObj8Zero.cpp](Code/Engine/Common/InitObj8Zero.cpp) | 72 |
 | [MemberSerialization.cpp](Code/Engine/Objects/MemberSerialization.cpp) | 68 |
+| [AdvancePtrBy4.cpp](Code/Engine/Common/AdvancePtrBy4.cpp) | 64 |
+| [ForwardWithStride210Offset.cpp](Code/Engine/Common/ForwardWithStride210Offset.cpp) | 64 |
 | [Kaim_41F860.cpp](Code/ThirdParty/Kynapse/Kaim_41F860.cpp) | 64 |
 | [GetMaskedByte.cpp](Code/Engine/Objects/GetMaskedByte.cpp) | 60 |
+| [ClearAndDeleteObj12.cpp](Code/Engine/Common/ClearAndDeleteObj12.cpp) | 60 |
+| [StorePairSwapped.cpp](Code/Engine/Common/StorePairSwapped.cpp) | 60 |
+| [SetGlobalPtr.cpp](Code/Engine/Common/SetGlobalPtr.cpp) | 60 |
+| [StorePtrPlus4.cpp](Code/Engine/Common/StorePtrPlus4.cpp) | 60 |
+| [SkipArg0Forward2.cpp](Code/Engine/Common/SkipArg0Forward2.cpp) | 60 |
+| [CallWithGlobalByte.cpp](Code/Engine/Common/CallWithGlobalByte.cpp) | 60 |
 | [GetNestedWordOrNull.cpp](Code/Engine/Objects/GetNestedWordOrNull.cpp) | 56 |
 | [ForwardWithConstArg1.cpp](Code/Engine/Objects/ForwardWithConstArg1.cpp) | 48 |
+| [ForwardWithGlobalAddr1.cpp](Code/Engine/Common/ForwardWithGlobalAddr1.cpp) | 48 |
+| [StoreArg2ToOut.cpp](Code/Engine/Common/StoreArg2ToOut.cpp) | 40 |
 | [GetMaskedWord.cpp](Code/Engine/Objects/GetMaskedWord.cpp) | 36 |
 | [CallTwo.cpp](Code/Engine/Common/CallTwo.cpp) | 36 |
 | [GetMaskedHalf.cpp](Code/Engine/Objects/GetMaskedHalf.cpp) | 36 |
+| [TailAlias.cpp](Code/Engine/Common/TailAlias.cpp) | 36 |
 | [ForwardWithConstArg2.cpp](Code/Engine/Objects/ForwardWithConstArg2.cpp) | 32 |
 | [JPSLightComponent.cpp](Code/Engine/Components/JPSLightComponent.cpp) | 32 |
 | [Kaim_421EE0.cpp](Code/ThirdParty/Kynapse/Kaim_421EE0.cpp) | 32 |
@@ -416,7 +442,7 @@ Named source files account for 1,150,216 REL code bytes. Another 290,384 bytes c
 | Region | File offset | Address | Bytes | Recovered |
 |---|---:|---:|---:|---:|
 | header + table | 00000000 |  | 324 | 0 |
-| section 1 (code) | 00000144 |  | 4899484 | 1442060 |
+| section 1 (code) | 00000144 |  | 4899484 | 1446964 |
 | section 2 | 004AC3E0 |  | 170712 | 153752 |
 | section 3 | 004D5EB8 |  | 276 | 4 |
 | section 4 | 004D5FCC |  | 12 | 8 |
@@ -431,7 +457,7 @@ Named source files account for 1,150,216 REL code bytes. Another 290,384 bytes c
 |---|---:|---:|---:|---:|
 | header | 00000000 |  | 256 | 0 |
 | slot 0 | 00000100 | 80004000 | 10048 | 228 |
-| slot 1 | 00002840 | 80006AE0 | 6568640 | 739876 |
+| slot 1 | 00002840 | 80006AE0 | 6568640 | 744104 |
 | slot 7 | 00646300 | 80006740 | 384 | 0 |
 | slot 8 | 00646480 | 800068C0 | 544 | 0 |
 | slot 9 | 006466A0 | 8064A5A0 | 3424 | 4 |

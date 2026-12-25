@@ -1,0 +1,35 @@
+{
+ "Code/Engine/Common/DispatchEntityEvent.cpp": {
+  "module": "rel",
+  "units": {
+   "dispevt_REL_00108148": {
+    "start": "0x108148",
+    "end": "0x108208",
+    "defines": {
+     "DispatchEntityEvent": "fn_1_108148",
+     "GetEntityHandle": "fn_1_19F528",
+     "GetTarget": "fn_1_3DAE48",
+     "IsTargetValid": "fn_1_3DA8F0",
+     "GlobalMgr": "lbl_1_bss_111C0",
+     "LookupHandle": "fn_1_1238F4",
+     "GlobalEvent": "lbl_1_bss_31720",
+     "NotifyTarget": "fn_1_3B8F5C"
+    }
+   },
+   "dispevt_REL_001AD6B4": {
+    "start": "0x1AD6B4",
+    "end": "0x1AD774",
+    "defines": {
+     "DispatchEntityEvent": "fn_1_1AD6B4",
+     "GetEntityHandle": "fn_1_19F528",
+     "GetTarget": "fn_1_3DAE48",
+     "IsTargetValid": "fn_1_3DA8F0",
+     "GlobalMgr": "lbl_1_bss_111C0",
+     "LookupHandle": "fn_1_1238F4",
+     "GlobalEvent": "lbl_1_bss_31720",
+     "NotifyTarget": "fn_1_3B8F5C"
+    }
+   }
+  }
+ }
+}
