@@ -1,0 +1,46 @@
+{
+  "Code/Game/SceneApp/DisplayLevelScore.cpp": {
+    "module": "rel",
+    "flags": [
+      "-i",
+      "build/pooled/Code/Engine",
+      "-opt",
+      "noprop"
+    ],
+    "units": {
+      "Script_DisplayLevelScore": {
+        "start": "0x0001CD9C",
+        "end": "0x0001CF48",
+        "flags": [
+          "-DRANGE_Script_DisplayLevelScore"
+        ],
+        "defines": {
+          "Script_DisplayLevelScore": "fn_1_1CD9C",
+          "expectedArgs": "lbl_1_data_154",
+          "eventManager": "lbl_1_bss_1CFC8",
+          "levelScoreTable": "lbl_1_data_8970",
+          "InitScoreHandle": "fn_1_1A58C",
+          "InitScoreEventBase": "fn_1_1A568",
+          "InitScoreName": "fn_1_1A558",
+          "AssignScoreName": "fn_1_30F4",
+          "SendEvent": "fn_1_1F3FCC",
+          "DestroyScoreEvent": "fn_1_193C",
+          "Count": "fn_1_278298",
+          "ScriptError": "fn_1_2782A0",
+          "InitMessage": "fn_1_146020",
+          "AppendString": "fn_1_146B50",
+          "AppendInt": "fn_1_1471D4",
+          "GetMessage": "fn_1_146AAC",
+          "ReleaseMessage": "fn_1_146064",
+          "ReleaseArgs": "fn_1_277AEC",
+          "PopHandle": "fn_1_278AA8",
+          "PopName": "fn_1_278824",
+          "ReleaseName": "fn_1_ABC",
+          "DestroyName": "fn_1_714",
+          "emptyName": "lbl_80696390",
+          "scriptNames": "lbl_1_rodata_780"
+        }
+      }
+    }
+  }
+}
