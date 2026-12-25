@@ -1,0 +1,28 @@
+{
+ "Code/Engine/Common/GetField8Plus1Mul16.cpp": {
+  "module": "dol",
+  "units": {
+   "f8p1m16_DOL_801406D4": {
+    "start": "0x801406D4",
+    "end": "0x801406E4",
+    "defines": {
+     "GetField8Plus1Mul16": "fn_801406D4"
+    }
+   },
+   "f8p1m16_DOL_80143BB8": {
+    "start": "0x80143BB8",
+    "end": "0x80143BC8",
+    "defines": {
+     "GetField8Plus1Mul16": "fn_80143BB8"
+    }
+   },
+   "f8p1m16_DOL_801501AC": {
+    "start": "0x801501AC",
+    "end": "0x801501BC",
+    "defines": {
+     "GetField8Plus1Mul16": "fn_801501AC"
+    }
+   }
+  }
+ }
+}

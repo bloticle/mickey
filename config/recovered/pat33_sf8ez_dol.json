@@ -1,0 +1,28 @@
+{
+ "Code/Engine/Common/SetField8ErrorAndZero.cpp": {
+  "module": "dol",
+  "units": {
+   "sf8ez_DOL_8043ED98": {
+    "start": "0x8043ED98",
+    "end": "0x8043EDAC",
+    "defines": {
+     "SetField8ErrorAndZero": "fn_8043ED98"
+    }
+   },
+   "sf8ez_DOL_8043EDD8": {
+    "start": "0x8043EDD8",
+    "end": "0x8043EDEC",
+    "defines": {
+     "SetField8ErrorAndZero": "fn_8043EDD8"
+    }
+   },
+   "sf8ez_DOL_8043EDEC": {
+    "start": "0x8043EDEC",
+    "end": "0x8043EE00",
+    "defines": {
+     "SetField8ErrorAndZero": "fn_8043EDEC"
+    }
+   }
+  }
+ }
+}

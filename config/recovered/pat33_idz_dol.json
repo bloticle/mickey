@@ -1,0 +1,28 @@
+{
+ "Code/Engine/Common/IsDerefZero.cpp": {
+  "module": "dol",
+  "units": {
+   "idz_DOL_8008D190": {
+    "start": "0x8008D190",
+    "end": "0x8008D1A0",
+    "defines": {
+     "IsDerefZero": "fn_8008D190"
+    }
+   },
+   "idz_DOL_801B54B4": {
+    "start": "0x801B54B4",
+    "end": "0x801B54C4",
+    "defines": {
+     "IsDerefZero": "fn_801B54B4"
+    }
+   },
+   "idz_DOL_801B58E4": {
+    "start": "0x801B58E4",
+    "end": "0x801B58F4",
+    "defines": {
+     "IsDerefZero": "fn_801B58E4"
+    }
+   }
+  }
+ }
+}

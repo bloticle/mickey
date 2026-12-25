@@ -1,0 +1,31 @@
+{
+ "Code/Engine/Common/ForwardInsertZeroArg3.cpp": {
+  "module": "dol",
+  "units": {
+   "fiz3_DOL_801CC794": {
+    "start": "0x801CC794",
+    "end": "0x801CC7A4",
+    "defines": {
+     "ForwardInsertZeroArg3": "fn_801CC794",
+     "ForwardTarget": "fn_801CC7A4"
+    }
+   },
+   "fiz3_DOL_801D598C": {
+    "start": "0x801D598C",
+    "end": "0x801D599C",
+    "defines": {
+     "ForwardInsertZeroArg3": "fn_801D598C",
+     "ForwardTarget": "fn_801D5694"
+    }
+   },
+   "fiz3_DOL_801DA868": {
+    "start": "0x801DA868",
+    "end": "0x801DA878",
+    "defines": {
+     "ForwardInsertZeroArg3": "fn_801DA868",
+     "ForwardTarget": "fn_801DA878"
+    }
+   }
+  }
+ }
+}

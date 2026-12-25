@@ -1,0 +1,31 @@
+{
+ "Code/Engine/Common/SetFloatAtOffsetIfZero.cpp": {
+  "module": "dol",
+  "units": {
+   "sf38_DOL_803BF204": {
+    "start": "0x803BF204",
+    "end": "0x803BF214",
+    "defines": {
+     "SetFloatAtOffsetIfZero": "fn_803BF204",
+     "FIELD_OFF": "0x38"
+    }
+   },
+   "sf38_DOL_803C0184": {
+    "start": "0x803C0184",
+    "end": "0x803C0194",
+    "defines": {
+     "SetFloatAtOffsetIfZero": "fn_803C0184",
+     "FIELD_OFF": "0x38"
+    }
+   },
+   "sf38_DOL_803C103C": {
+    "start": "0x803C103C",
+    "end": "0x803C104C",
+    "defines": {
+     "SetFloatAtOffsetIfZero": "fn_803C103C",
+     "FIELD_OFF": "0x38"
+    }
+   }
+  }
+ }
+}

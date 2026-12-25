@@ -1,0 +1,31 @@
+{
+ "Code/Engine/Common/CallIfFlag0B20.cpp": {
+  "module": "dol",
+  "units": {
+   "cf0b2_DOL_80249810": {
+    "start": "0x80249810",
+    "end": "0x80249824",
+    "defines": {
+     "CallIfFlag0B20": "fn_80249810",
+     "ForwardTarget": "fn_802518A4"
+    }
+   },
+   "cf0b2_DOL_80249824": {
+    "start": "0x80249824",
+    "end": "0x80249838",
+    "defines": {
+     "CallIfFlag0B20": "fn_80249824",
+     "ForwardTarget": "fn_802518E0"
+    }
+   },
+   "cf0b2_DOL_80249838": {
+    "start": "0x80249838",
+    "end": "0x8024984C",
+    "defines": {
+     "CallIfFlag0B20": "fn_80249838",
+     "ForwardTarget": "fn_80251928"
+    }
+   }
+  }
+ }
+}

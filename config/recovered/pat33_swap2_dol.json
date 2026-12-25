@@ -1,0 +1,31 @@
+{
+ "Code/Engine/Common/SwapArgsForward2.cpp": {
+  "module": "dol",
+  "units": {
+   "swap2_DOL_8014441C": {
+    "start": "0x8014441C",
+    "end": "0x8014442C",
+    "defines": {
+     "SwapArgsForward2": "fn_8014441C",
+     "ForwardTarget": "fn_801568EC"
+    }
+   },
+   "swap2_DOL_803BC898": {
+    "start": "0x803BC898",
+    "end": "0x803BC8A8",
+    "defines": {
+     "SwapArgsForward2": "fn_803BC898",
+     "ForwardTarget": "fn_803BC8A8"
+    }
+   },
+   "swap2_DOL_8044C46C": {
+    "start": "0x8044C46C",
+    "end": "0x8044C47C",
+    "defines": {
+     "SwapArgsForward2": "fn_8044C46C",
+     "ForwardTarget": "fn_805AE990"
+    }
+   }
+  }
+ }
+}

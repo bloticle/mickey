@@ -1,0 +1,31 @@
+{
+ "Code/Engine/Common/CallIfS8Field78.cpp": {
+  "module": "dol",
+  "units": {
+   "cs878_DOL_8023E0FC": {
+    "start": "0x8023E0FC",
+    "end": "0x8023E110",
+    "defines": {
+     "CallIfS8Field78": "fn_8023E0FC",
+     "ForwardTarget": "fn_80237440"
+    }
+   },
+   "cs878_DOL_8023E110": {
+    "start": "0x8023E110",
+    "end": "0x8023E124",
+    "defines": {
+     "CallIfS8Field78": "fn_8023E110",
+     "ForwardTarget": "fn_80237480"
+    }
+   },
+   "cs878_DOL_8023E124": {
+    "start": "0x8023E124",
+    "end": "0x8023E138",
+    "defines": {
+     "CallIfS8Field78": "fn_8023E124",
+     "ForwardTarget": "fn_802374C4"
+    }
+   }
+  }
+ }
+}

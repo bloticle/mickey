@@ -1,0 +1,28 @@
+{
+ "Code/Engine/Common/ZeroOutAndReturn0.cpp": {
+  "module": "dol",
+  "units": {
+   "zo0_DOL_800F6FBC": {
+    "start": "0x800F6FBC",
+    "end": "0x800F6FCC",
+    "defines": {
+     "ZeroOutAndReturn0": "fn_800F6FBC"
+    }
+   },
+   "zo0_DOL_800F6FCC": {
+    "start": "0x800F6FCC",
+    "end": "0x800F6FDC",
+    "defines": {
+     "ZeroOutAndReturn0": "fn_800F6FCC"
+    }
+   },
+   "zo0_DOL_8010EFB4": {
+    "start": "0x8010EFB4",
+    "end": "0x8010EFC4",
+    "defines": {
+     "ZeroOutAndReturn0": "fn_8010EFB4"
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,31 @@
+{
+ "Code/Engine/Common/Store34IfZeroAndForward.cpp": {
+  "module": "dol",
+  "units": {
+   "s34f_DOL_803BDD18": {
+    "start": "0x803BDD18",
+    "end": "0x803BDD28",
+    "defines": {
+     "Store34IfZeroAndForward": "fn_803BDD18",
+     "ForwardTarget": "fn_803BE78C"
+    }
+   },
+   "s34f_DOL_803C5064": {
+    "start": "0x803C5064",
+    "end": "0x803C5074",
+    "defines": {
+     "Store34IfZeroAndForward": "fn_803C5064",
+     "ForwardTarget": "fn_803C5A28"
+    }
+   },
+   "s34f_DOL_803C6AB0": {
+    "start": "0x803C6AB0",
+    "end": "0x803C6AC0",
+    "defines": {
+     "Store34IfZeroAndForward": "fn_803C6AB0",
+     "ForwardTarget": "fn_803C7514"
+    }
+   }
+  }
+ }
+}

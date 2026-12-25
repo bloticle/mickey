@@ -1,0 +1,28 @@
+{
+ "Code/Engine/Common/AdjustPlus40IfNonNull.cpp": {
+  "module": "dol",
+  "units": {
+   "ap40_DOL_80305EB0": {
+    "start": "0x80305EB0",
+    "end": "0x80305EC0",
+    "defines": {
+     "AdjustPlus40IfNonNull": "fn_80305EB0"
+    }
+   },
+   "ap40_DOL_80306380": {
+    "start": "0x80306380",
+    "end": "0x80306390",
+    "defines": {
+     "AdjustPlus40IfNonNull": "fn_80306380"
+    }
+   },
+   "ap40_DOL_80306B40": {
+    "start": "0x80306B40",
+    "end": "0x80306B50",
+    "defines": {
+     "AdjustPlus40IfNonNull": "fn_80306B40"
+    }
+   }
+  }
+ }
+}

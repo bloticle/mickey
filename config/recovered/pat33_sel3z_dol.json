@@ -1,0 +1,28 @@
+{
+ "Code/Engine/Common/Select3IfZero.cpp": {
+  "module": "dol",
+  "units": {
+   "sel3z_DOL_803C5034": {
+    "start": "0x803C5034",
+    "end": "0x803C5048",
+    "defines": {
+     "Select3IfZero": "fn_803C5034"
+    }
+   },
+   "sel3z_DOL_803C6A6C": {
+    "start": "0x803C6A6C",
+    "end": "0x803C6A80",
+    "defines": {
+     "Select3IfZero": "fn_803C6A6C"
+    }
+   },
+   "sel3z_DOL_803C6A80": {
+    "start": "0x803C6A80",
+    "end": "0x803C6A94",
+    "defines": {
+     "Select3IfZero": "fn_803C6A80"
+    }
+   }
+  }
+ }
+}

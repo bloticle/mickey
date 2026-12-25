@@ -1,0 +1,28 @@
+{
+ "Code/Engine/Common/Copy2Floats.cpp": {
+  "module": "dol",
+  "units": {
+   "cpy2f_DOL_800B60A4": {
+    "start": "0x800B60A4",
+    "end": "0x800B60B8",
+    "defines": {
+     "Copy2Floats": "fn_800B60A4"
+    }
+   },
+   "cpy2f_DOL_803F82A4": {
+    "start": "0x803F82A4",
+    "end": "0x803F82B8",
+    "defines": {
+     "Copy2Floats": "fn_803F82A4"
+    }
+   },
+   "cpy2f_DOL_8041BE90": {
+    "start": "0x8041BE90",
+    "end": "0x8041BEA4",
+    "defines": {
+     "Copy2Floats": "fn_8041BE90"
+    }
+   }
+  }
+ }
+}
