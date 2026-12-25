@@ -1,0 +1,17 @@
+{
+  "Code/Engine/Components/SetLookAtTarget.cpp": {
+    "module": "rel",
+    "units": {
+      "SetLookAtTarget": {
+        "start": "0x00300FB0",
+        "end": "0x00301028",
+        "defines": {
+          "SetLookAtTarget": "fn_1_300FB0",
+          "lookAtProps": "lbl_1_bss_27AC8",
+          "world": "lbl_1_bss_111C0",
+          "Resolve": "fn_1_1238F4"
+        }
+      }
+    }
+  }
+}

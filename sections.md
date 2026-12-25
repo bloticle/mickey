@@ -2,14 +2,14 @@
 
 Counts cover linked source ranges in the mixed build. Eight bytes of DOL zero-initialized arena state are excluded from file totals. The REL exception index remains unrecovered. Offsets and addresses are hexadecimal. BSS occupies no file bytes.
 
-**2,549,084 of 14,124,120 file bytes** are attributed to linked source (18.0477%). Both binaries still depend on retail objects.
+**2,549,204 of 14,124,120 file bytes** are attributed to linked source (18.0486%). Both binaries still depend on retail objects.
 
 | Target | Recovered | Remaining |
 |---|---:|---:|
 | sys/main.dol | 749,756 | 6,568,740 |
-| files/MickeyF213923.213924.rel | 1,799,328 | 5,006,296 |
+| files/MickeyF213923.213924.rel | 1,799,448 | 5,006,176 |
 
-Named source files account for 1,163,332 REL code bytes. Another 290,384 bytes come from shared implementations whose class identities are unresolved.
+Named source files account for 1,163,452 REL code bytes. Another 290,384 bytes come from shared implementations whose class identities are unresolved.
 
 ## Unidentified REL classes
 
@@ -355,6 +355,7 @@ Named source files account for 1,163,332 REL code bytes. Another 290,384 bytes c
 | [PopLinkedPtr4.cpp](Code/Engine/Common/PopLinkedPtr4.cpp) | 120 |
 | [InitThreeFieldsSelf4.cpp](Code/Engine/Common/InitThreeFieldsSelf4.cpp) | 120 |
 | [CallIsZero.cpp](Code/Engine/Common/CallIsZero.cpp) | 120 |
+| [SetLookAtTarget.cpp](Code/Engine/Components/SetLookAtTarget.cpp) | 120 |
 | [GetMemberArrayElem.cpp](Code/Engine/Objects/GetMemberArrayElem.cpp) | 112 |
 | [InitSmallObj16.cpp](Code/Engine/Common/InitSmallObj16.cpp) | 112 |
 | [FillVec3WithGlobal.cpp](Code/Engine/Common/FillVec3WithGlobal.cpp) | 104 |
@@ -476,7 +477,7 @@ Named source files account for 1,163,332 REL code bytes. Another 290,384 bytes c
 | Region | File offset | Address | Bytes | Recovered |
 |---|---:|---:|---:|---:|
 | header + table | 00000000 |  | 324 | 0 |
-| section 1 (code) | 00000144 |  | 4899484 | 1455176 |
+| section 1 (code) | 00000144 |  | 4899484 | 1455296 |
 | section 2 | 004AC3E0 |  | 170712 | 153752 |
 | section 3 | 004D5EB8 |  | 276 | 4 |
 | section 4 | 004D5FCC |  | 12 | 8 |
