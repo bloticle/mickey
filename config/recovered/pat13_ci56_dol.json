@@ -1,0 +1,65 @@
+{
+ "Code/Engine/Common/CreateAndInit56.cpp": {
+  "module": "dol",
+  "flags": [
+   "-sdata",
+   "8",
+   "-sdata2",
+   "8"
+  ],
+  "units": {
+   "ci56_DOL_80350500": {
+    "start": "0x80350500",
+    "end": "0x803505B8",
+    "defines": {
+     "CreateAndInit56": "fn_80350500",
+     "Pool": "lbl_806FCA60",
+     "Alloc": "fn_80300220",
+     "Construct": "fn_80351240",
+     "Vtable": "lbl_806C0588",
+     "InitVal": "lbl_806FE628",
+     "Validate": "fn_803512E0"
+    }
+   },
+   "ci56_DOL_80350AF0": {
+    "start": "0x80350AF0",
+    "end": "0x80350BA8",
+    "defines": {
+     "CreateAndInit56": "fn_80350AF0",
+     "Pool": "lbl_806FCA60",
+     "Alloc": "fn_80300220",
+     "Construct": "fn_80351240",
+     "Vtable": "lbl_806C0628",
+     "InitVal": "lbl_806FE640",
+     "Validate": "fn_803512E0"
+    }
+   },
+   "ci56_DOL_803510E0": {
+    "start": "0x803510E0",
+    "end": "0x80351198",
+    "defines": {
+     "CreateAndInit56": "fn_803510E0",
+     "Pool": "lbl_806FCA60",
+     "Alloc": "fn_80300220",
+     "Construct": "fn_80351240",
+     "Vtable": "lbl_806C06C8",
+     "InitVal": "lbl_806FE658",
+     "Validate": "fn_803512E0"
+    }
+   },
+   "ci56_DOL_80352440": {
+    "start": "0x80352440",
+    "end": "0x803524F8",
+    "defines": {
+     "CreateAndInit56": "fn_80352440",
+     "Pool": "lbl_806FCA60",
+     "Alloc": "fn_80300220",
+     "Construct": "fn_80351240",
+     "Vtable": "lbl_806C07C0",
+     "InitVal": "lbl_806FE670",
+     "Validate": "fn_803512E0"
+    }
+   }
+  }
+ }
+}
