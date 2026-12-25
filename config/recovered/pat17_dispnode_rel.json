@@ -1,0 +1,46 @@
+{
+ "Code/Engine/Common/DispatchNodeEvent.cpp": {
+  "module": "rel",
+  "units": {
+   "dispnode_REL_69B38": {
+    "start": "0x69B38",
+    "end": "0x69BE0",
+    "defines": {
+     "DispatchNodeEvent": "fn_1_69B38",
+     "PreNotify": "fn_1_1440B0",
+     "EventTag": "lbl_1_data_9510",
+     "HandleManager": "lbl_1_bss_111C0",
+     "MakeHandle": "fn_1_12397C",
+     "EventDispatcher": "lbl_1_bss_1CFC8",
+     "SendEvent": "fn_1_1F2D74"
+    }
+   },
+   "dispnode_REL_A0CC0": {
+    "start": "0xA0CC0",
+    "end": "0xA0D68",
+    "defines": {
+     "DispatchNodeEvent": "fn_1_A0CC0",
+     "PreNotify": "fn_1_1440B0",
+     "EventTag": "lbl_1_data_9510",
+     "HandleManager": "lbl_1_bss_111C0",
+     "MakeHandle": "fn_1_12397C",
+     "EventDispatcher": "lbl_1_bss_1CFC8",
+     "SendEvent": "fn_1_1F2D74"
+    }
+   },
+   "dispnode_REL_3C6308": {
+    "start": "0x3C6308",
+    "end": "0x3C63B0",
+    "defines": {
+     "DispatchNodeEvent": "fn_1_3C6308",
+     "PreNotify": "fn_1_1440B0",
+     "EventTag": "lbl_1_data_9510",
+     "HandleManager": "lbl_1_bss_111C0",
+     "MakeHandle": "fn_1_12397C",
+     "EventDispatcher": "lbl_1_bss_1CFC8",
+     "SendEvent": "fn_1_1F2D74"
+    }
+   }
+  }
+ }
+}

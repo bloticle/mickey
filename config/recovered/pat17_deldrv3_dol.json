@@ -1,0 +1,45 @@
+{
+ "Code/Engine/Common/DeleteDerived3.cpp": {
+  "module": "dol",
+  "flags": [
+   "-O4,s",
+   "-use_lmw_stmw",
+   "on"
+  ],
+  "units": {
+   "deldrv3_DOL_8005BA10": {
+    "start": "0x8005BA10",
+    "end": "0x8005BA8C",
+    "defines": {
+     "DeleteDerived": "fn_8005BA10",
+     "MemberCDtor": "fn_8003BF20",
+     "Member8Dtor": "fn_8005BA90",
+     "BaseDtor": "fn_80112DF4",
+     "DeleteSelf": "fn_80122080"
+    }
+   },
+   "deldrv3_DOL_800C3258": {
+    "start": "0x800C3258",
+    "end": "0x800C32D4",
+    "defines": {
+     "DeleteDerived": "fn_800C3258",
+     "MemberCDtor": "fn_800412EC",
+     "Member8Dtor": "fn_800413F4",
+     "BaseDtor": "fn_80112DF4",
+     "DeleteSelf": "fn_80122080"
+    }
+   },
+   "deldrv3_DOL_800E0960": {
+    "start": "0x800E0960",
+    "end": "0x800E09DC",
+    "defines": {
+     "DeleteDerived": "fn_800E0960",
+     "MemberCDtor": "fn_800413F4",
+     "Member8Dtor": "fn_80055544",
+     "BaseDtor": "fn_80112DF4",
+     "DeleteSelf": "fn_80122080"
+    }
+   }
+  }
+ }
+}

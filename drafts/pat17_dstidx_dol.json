@@ -1,0 +1,60 @@
+{
+ "Code/Engine/Common/DestroyIndexedContainer.cpp": {
+  "module": "dol",
+  "flags": [
+   "-O4,s",
+   "-use_lmw_stmw",
+   "on"
+  ],
+  "units": {
+   "dstidx_DOL_8009DD88": {
+    "start": "0x8009DD88",
+    "end": "0x8009DE4C",
+    "defines": {
+     "DestroyIndexedContainer": "fn_8009DD88",
+     "Begin": "fn_80047928",
+     "ElemDtor": "fn_8008AB88",
+     "Advance": "fn_800478C8",
+     "AtEnd": "fn_8009BC34",
+     "FreeBuf": "fn_8003CBCC"
+    }
+   },
+   "dstidx_DOL_8009DF1C": {
+    "start": "0x8009DF1C",
+    "end": "0x8009DFE0",
+    "defines": {
+     "DestroyIndexedContainer": "fn_8009DF1C",
+     "Begin": "fn_80047928",
+     "ElemDtor": "fn_8008AC28",
+     "Advance": "fn_800478C8",
+     "AtEnd": "fn_8009BC34",
+     "FreeBuf": "fn_8003D488"
+    }
+   },
+   "dstidx_DOL_8009DFE0": {
+    "start": "0x8009DFE0",
+    "end": "0x8009E0A4",
+    "defines": {
+     "DestroyIndexedContainer": "fn_8009DFE0",
+     "Begin": "fn_80047928",
+     "ElemDtor": "fn_8008AC6C",
+     "Advance": "fn_800478C8",
+     "AtEnd": "fn_8009BC34",
+     "FreeBuf": "fn_8003DAFC"
+    }
+   },
+   "dstidx_DOL_8009E0A4": {
+    "start": "0x8009E0A4",
+    "end": "0x8009E168",
+    "defines": {
+     "DestroyIndexedContainer": "fn_8009E0A4",
+     "Begin": "fn_80047928",
+     "ElemDtor": "fn_8008ACB0",
+     "Advance": "fn_800478C8",
+     "AtEnd": "fn_8009BC34",
+     "FreeBuf": "fn_8003DA74"
+    }
+   }
+  }
+ }
+}

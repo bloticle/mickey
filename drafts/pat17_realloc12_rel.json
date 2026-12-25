@@ -1,0 +1,48 @@
+{
+ "Code/Engine/Common/ReallocArray12.cpp": {
+  "module": "rel",
+  "units": {
+   "realloc12_REL_11F5CC": {
+    "start": "0x11F5CC",
+    "end": "0x11F698",
+    "defines": {
+     "ReallocArray12": "fn_1_11F5CC",
+     "Alloc": "fn_1_11F708",
+     "PlacementNew": "fn_1_17FE0",
+     "CopyCtor": "fn_1_11F698",
+     "DestroyElem": "fn_1_1108C8",
+     "Free": "fn_1_11F700"
+    }
+   },
+   "realloc12_REL_2A07CC": {
+    "start": "0x2A07CC",
+    "end": "0x2A0898",
+    "defines": {
+     "ReallocArray12": "fn_1_2A07CC",
+     "Alloc": "fn_1_2A0908",
+     "PlacementNew": "fn_1_17FE0",
+     "CopyCtor": "fn_1_2A0898",
+     "DestroyElem": "fn_1_244708",
+     "Free": "fn_1_2A0900"
+    }
+   },
+   "realloc12_REL_2A1098": {
+    "start": "0x2A1098",
+    "end": "0x2A1164",
+    "defines": {
+     "ReallocArray12": "fn_1_2A1098",
+     "Alloc": "fn_1_2A11BC",
+     "PlacementNew": "fn_1_17FE0",
+     "CopyCtor": "fn_1_2A1164",
+     "DestroyElem": "fn_1_294484",
+     "Free": "fn_1_2A11B4"
+    }
+   }
+  },
+  "flags": [
+   "-O4,s",
+   "-use_lmw_stmw",
+   "on"
+  ]
+ }
+}

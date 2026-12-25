@@ -1,0 +1,44 @@
+{
+ "Code/Engine/Common/ReadTagAndVec3.cpp": {
+  "module": "dol",
+  "flags": [
+   "-O4,s",
+   "-use_lmw_stmw",
+   "on",
+   "-sdata",
+   "8",
+   "-sdata2",
+   "8"
+  ],
+  "units": {
+   "rdtagv3_DOL_803505D0": {
+    "start": "0x803505D0",
+    "end": "0x80350654",
+    "defines": {
+     "ReadTagAndVec3": "fn_803505D0"
+    }
+   },
+   "rdtagv3_DOL_80350BC0": {
+    "start": "0x80350BC0",
+    "end": "0x80350C44",
+    "defines": {
+     "ReadTagAndVec3": "fn_80350BC0"
+    }
+   },
+   "rdtagv3_DOL_803511B0": {
+    "start": "0x803511B0",
+    "end": "0x80351234",
+    "defines": {
+     "ReadTagAndVec3": "fn_803511B0"
+    }
+   },
+   "rdtagv3_DOL_80352510": {
+    "start": "0x80352510",
+    "end": "0x80352594",
+    "defines": {
+     "ReadTagAndVec3": "fn_80352510"
+    }
+   }
+  }
+ }
+}
