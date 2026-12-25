@@ -1,0 +1,203 @@
+{
+ "Code/Engine/Common/GetGlobalPtr.cpp": {
+  "module": "dol",
+  "flags": [
+   "-sdata",
+   "8"
+  ],
+  "units": {
+   "getgp_DOL_800273A0": {
+    "start": "0x800273A0",
+    "end": "0x800273A8",
+    "defines": {
+     "GetGlobalPtr": "fn_800273A0",
+     "GlobalPtr": "lbl_806FD25C"
+    }
+   },
+   "getgp_DOL_800350D8": {
+    "start": "0x800350D8",
+    "end": "0x800350E0",
+    "defines": {
+     "GetGlobalPtr": "fn_800350D8",
+     "GlobalPtr": "lbl_806FD2B8"
+    }
+   },
+   "getgp_DOL_80377F90": {
+    "start": "0x80377F90",
+    "end": "0x80377F98",
+    "defines": {
+     "GetGlobalPtr": "fn_80377F90",
+     "GlobalPtr": "lbl_806FCAC0"
+    }
+   },
+   "getgp_DOL_8037B3C0": {
+    "start": "0x8037B3C0",
+    "end": "0x8037B3C8",
+    "defines": {
+     "GetGlobalPtr": "fn_8037B3C0",
+     "GlobalPtr": "lbl_806FD360"
+    }
+   },
+   "getgp_DOL_8037E050": {
+    "start": "0x8037E050",
+    "end": "0x8037E058",
+    "defines": {
+     "GetGlobalPtr": "fn_8037E050",
+     "GlobalPtr": "lbl_806FD398"
+    }
+   },
+   "getgp_DOL_80396840": {
+    "start": "0x80396840",
+    "end": "0x80396848",
+    "defines": {
+     "GetGlobalPtr": "fn_80396840",
+     "GlobalPtr": "lbl_806FD3B4"
+    }
+   },
+   "getgp_DOL_805AB950": {
+    "start": "0x805AB950",
+    "end": "0x805AB958",
+    "defines": {
+     "GetGlobalPtr": "fn_805AB950",
+     "GlobalPtr": "lbl_806FD5A4"
+    }
+   },
+   "getgp_DOL_805AB9E0": {
+    "start": "0x805AB9E0",
+    "end": "0x805AB9E8",
+    "defines": {
+     "GetGlobalPtr": "fn_805AB9E0",
+     "GlobalPtr": "lbl_806FD5E4"
+    }
+   },
+   "getgp_DOL_805C04C0": {
+    "start": "0x805C04C0",
+    "end": "0x805C04C8",
+    "defines": {
+     "GetGlobalPtr": "fn_805C04C0",
+     "GlobalPtr": "lbl_806FD7C0"
+    }
+   },
+   "getgp_DOL_805C12F0": {
+    "start": "0x805C12F0",
+    "end": "0x805C12F8",
+    "defines": {
+     "GetGlobalPtr": "fn_805C12F0",
+     "GlobalPtr": "lbl_806FD82C"
+    }
+   },
+   "getgp_DOL_805C1D60": {
+    "start": "0x805C1D60",
+    "end": "0x805C1D68",
+    "defines": {
+     "GetGlobalPtr": "fn_805C1D60",
+     "GlobalPtr": "lbl_806FD830"
+    }
+   },
+   "getgp_DOL_805C2AA0": {
+    "start": "0x805C2AA0",
+    "end": "0x805C2AA8",
+    "defines": {
+     "GetGlobalPtr": "fn_805C2AA0",
+     "GlobalPtr": "lbl_806FD8E0"
+    }
+   },
+   "getgp_DOL_805C3310": {
+    "start": "0x805C3310",
+    "end": "0x805C3318",
+    "defines": {
+     "GetGlobalPtr": "fn_805C3310",
+     "GlobalPtr": "lbl_806FD8D0"
+    }
+   },
+   "getgp_DOL_805C3E70": {
+    "start": "0x805C3E70",
+    "end": "0x805C3E78",
+    "defines": {
+     "GetGlobalPtr": "fn_805C3E70",
+     "GlobalPtr": "lbl_806FD8E8"
+    }
+   },
+   "getgp_DOL_805C3E80": {
+    "start": "0x805C3E80",
+    "end": "0x805C3E88",
+    "defines": {
+     "GetGlobalPtr": "fn_805C3E80",
+     "GlobalPtr": "lbl_806FD8E4"
+    }
+   },
+   "getgp_DOL_805D7F30": {
+    "start": "0x805D7F30",
+    "end": "0x805D7F38",
+    "defines": {
+     "GetGlobalPtr": "fn_805D7F30",
+     "GlobalPtr": "lbl_806FDA0C"
+    }
+   },
+   "getgp_DOL_805D7F40": {
+    "start": "0x805D7F40",
+    "end": "0x805D7F48",
+    "defines": {
+     "GetGlobalPtr": "fn_805D7F40",
+     "GlobalPtr": "lbl_806FDA10"
+    }
+   },
+   "getgp_DOL_805D7F50": {
+    "start": "0x805D7F50",
+    "end": "0x805D7F58",
+    "defines": {
+     "GetGlobalPtr": "fn_805D7F50",
+     "GlobalPtr": "lbl_806FDA14"
+    }
+   },
+   "getgp_DOL_805D7F60": {
+    "start": "0x805D7F60",
+    "end": "0x805D7F68",
+    "defines": {
+     "GetGlobalPtr": "fn_805D7F60",
+     "GlobalPtr": "lbl_806FDA18"
+    }
+   },
+   "getgp_DOL_805D7F70": {
+    "start": "0x805D7F70",
+    "end": "0x805D7F78",
+    "defines": {
+     "GetGlobalPtr": "fn_805D7F70",
+     "GlobalPtr": "lbl_806FDA1C"
+    }
+   },
+   "getgp_DOL_805D7F80": {
+    "start": "0x805D7F80",
+    "end": "0x805D7F88",
+    "defines": {
+     "GetGlobalPtr": "fn_805D7F80",
+     "GlobalPtr": "lbl_806FDA20"
+    }
+   },
+   "getgp_DOL_805D7F90": {
+    "start": "0x805D7F90",
+    "end": "0x805D7F98",
+    "defines": {
+     "GetGlobalPtr": "fn_805D7F90",
+     "GlobalPtr": "lbl_806FDA24"
+    }
+   },
+   "getgp_DOL_805E12D0": {
+    "start": "0x805E12D0",
+    "end": "0x805E12D8",
+    "defines": {
+     "GetGlobalPtr": "fn_805E12D0",
+     "GlobalPtr": "lbl_806FDA28"
+    }
+   },
+   "getgp_DOL_805E92B0": {
+    "start": "0x805E92B0",
+    "end": "0x805E92B8",
+    "defines": {
+     "GetGlobalPtr": "fn_805E92B0",
+     "GlobalPtr": "lbl_806FDA80"
+    }
+   }
+  }
+ }
+}

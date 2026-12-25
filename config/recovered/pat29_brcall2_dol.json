@@ -1,0 +1,61 @@
+{
+ "Code/Engine/Common/BranchCall2.cpp": {
+  "module": "dol",
+  "units": {
+   "brc2_DOL_8004AC54": {
+    "start": "0x8004AC54",
+    "end": "0x8004AC64",
+    "defines": {
+     "BranchCall2": "fn_8004AC54",
+     "TargetTrue": "fn_8004AE0C",
+     "TargetFalse": "fn_8004AC64"
+    }
+   },
+   "brc2_DOL_8004AF5C": {
+    "start": "0x8004AF5C",
+    "end": "0x8004AF6C",
+    "defines": {
+     "BranchCall2": "fn_8004AF5C",
+     "TargetTrue": "fn_8004B02C",
+     "TargetFalse": "fn_8004AF6C"
+    }
+   },
+   "brc2_DOL_800914D0": {
+    "start": "0x800914D0",
+    "end": "0x800914E0",
+    "defines": {
+     "BranchCall2": "fn_800914D0",
+     "TargetTrue": "fn_80070EEC",
+     "TargetFalse": "fn_800914E0"
+    }
+   },
+   "brc2_DOL_800924A0": {
+    "start": "0x800924A0",
+    "end": "0x800924B0",
+    "defines": {
+     "BranchCall2": "fn_800924A0",
+     "TargetTrue": "fn_80092654",
+     "TargetFalse": "fn_800924B0"
+    }
+   },
+   "brc2_DOL_800927A0": {
+    "start": "0x800927A0",
+    "end": "0x800927B0",
+    "defines": {
+     "BranchCall2": "fn_800927A0",
+     "TargetTrue": "fn_80092870",
+     "TargetFalse": "fn_800927B0"
+    }
+   },
+   "brc2_DOL_8009C128": {
+    "start": "0x8009C128",
+    "end": "0x8009C138",
+    "defines": {
+     "BranchCall2": "fn_8009C128",
+     "TargetTrue": "fn_8009C1F8",
+     "TargetFalse": "fn_8009C138"
+    }
+   }
+  }
+ }
+}

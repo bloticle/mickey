@@ -1,0 +1,83 @@
+{
+ "Code/Engine/Common/SetGlobalPtr.cpp": {
+  "module": "dol",
+  "units": {
+   "setgph_DOL_80147EFC": {
+    "start": "0x80147EFC",
+    "end": "0x80147F08",
+    "defines": {
+     "SetGlobalPtr": "fn_80147EFC",
+     "GlobalPtr": "lbl_8070AE88"
+    }
+   },
+   "setgph_DOL_8015679C": {
+    "start": "0x8015679C",
+    "end": "0x801567A8",
+    "defines": {
+     "SetGlobalPtr": "fn_8015679C",
+     "GlobalPtr": "lbl_8070B190"
+    }
+   },
+   "setgph_DOL_80158E6C": {
+    "start": "0x80158E6C",
+    "end": "0x80158E78",
+    "defines": {
+     "SetGlobalPtr": "fn_80158E6C",
+     "GlobalPtr": "lbl_8070E258"
+    }
+   },
+   "setgph_DOL_8026AFB4": {
+    "start": "0x8026AFB4",
+    "end": "0x8026AFC0",
+    "defines": {
+     "SetGlobalPtr": "fn_8026AFB4",
+     "GlobalPtr": "lbl_80712BC0"
+    }
+   },
+   "setgph_DOL_804B035C": {
+    "start": "0x804B035C",
+    "end": "0x804B0368",
+    "defines": {
+     "SetGlobalPtr": "fn_804B035C",
+     "GlobalPtr": "lbl_8076783C"
+    }
+   },
+   "setgph_DOL_804B8FB4": {
+    "start": "0x804B8FB4",
+    "end": "0x804B8FC0",
+    "defines": {
+     "SetGlobalPtr": "fn_804B8FB4",
+     "GlobalPtr": "lbl_806D3198"
+    }
+   },
+   "setgph_DOL_80519C80": {
+    "start": "0x80519C80",
+    "end": "0x80519C8C",
+    "defines": {
+     "SetGlobalPtr": "fn_80519C80",
+     "GlobalPtr": "lbl_8076AEF4"
+    }
+   },
+   "setgph_DOL_805267AC": {
+    "start": "0x805267AC",
+    "end": "0x805267B8",
+    "defines": {
+     "SetGlobalPtr": "fn_805267AC",
+     "GlobalPtr": "lbl_8076AF90"
+    }
+   },
+   "setgph_DOL_80646E90": {
+    "start": "0x80646E90",
+    "end": "0x80646E9C",
+    "defines": {
+     "SetGlobalPtr": "fn_80646E90",
+     "GlobalPtr": "lbl_807D1330"
+    }
+   }
+  },
+  "flags": [
+   "-sdata",
+   "0"
+  ]
+ }
+}

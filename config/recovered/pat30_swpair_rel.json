@@ -1,0 +1,42 @@
+{
+ "Code/Engine/Common/StorePairSwapped.cpp": {
+  "module": "rel",
+  "units": {
+   "swpair_REL_0013778C": {
+    "start": "0x0013778C",
+    "end": "0x00137798",
+    "defines": {
+     "StorePairSwapped": "fn_1_13778C"
+    }
+   },
+   "swpair_REL_00137798": {
+    "start": "0x00137798",
+    "end": "0x001377A4",
+    "defines": {
+     "StorePairSwapped": "fn_1_137798"
+    }
+   },
+   "swpair_REL_001377A4": {
+    "start": "0x001377A4",
+    "end": "0x001377B0",
+    "defines": {
+     "StorePairSwapped": "fn_1_1377A4"
+    }
+   },
+   "swpair_REL_001377B0": {
+    "start": "0x001377B0",
+    "end": "0x001377BC",
+    "defines": {
+     "StorePairSwapped": "fn_1_1377B0"
+    }
+   },
+   "swpair_REL_002BBFF0": {
+    "start": "0x002BBFF0",
+    "end": "0x002BBFFC",
+    "defines": {
+     "StorePairSwapped": "fn_1_2BBFF0"
+    }
+   }
+  }
+ }
+}

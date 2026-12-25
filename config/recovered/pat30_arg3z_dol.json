@@ -1,0 +1,47 @@
+{
+ "Code/Engine/Common/ForwardWithArg3Zero.cpp": {
+  "module": "dol",
+  "units": {
+   "arg3z_DOL_801759B4": {
+    "start": "0x801759B4",
+    "end": "0x801759BC",
+    "defines": {
+     "ForwardWithArg3Zero": "fn_801759B4",
+     "ForwardTarget": "fn_8017404C"
+    }
+   },
+   "arg3z_DOL_80178F60": {
+    "start": "0x80178F60",
+    "end": "0x80178F68",
+    "defines": {
+     "ForwardWithArg3Zero": "fn_80178F60",
+     "ForwardTarget": "fn_80177318"
+    }
+   },
+   "arg3z_DOL_8017C60C": {
+    "start": "0x8017C60C",
+    "end": "0x8017C614",
+    "defines": {
+     "ForwardWithArg3Zero": "fn_8017C60C",
+     "ForwardTarget": "fn_8017ACB0"
+    }
+   },
+   "arg3z_DOL_8017FAE8": {
+    "start": "0x8017FAE8",
+    "end": "0x8017FAF0",
+    "defines": {
+     "ForwardWithArg3Zero": "fn_8017FAE8",
+     "ForwardTarget": "fn_8017DF1C"
+    }
+   },
+   "arg3z_DOL_80593F64": {
+    "start": "0x80593F64",
+    "end": "0x80593F6C",
+    "defines": {
+     "ForwardWithArg3Zero": "fn_80593F64",
+     "ForwardTarget": "fn_80594574"
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,99 @@
+{
+ "Code/Engine/Common/SetGlobalPtr.cpp": {
+  "module": "dol",
+  "flags": [
+   "-sdata",
+   "8"
+  ],
+  "units": {
+   "setgps_DOL_80017960": {
+    "start": "0x80017960",
+    "end": "0x80017968",
+    "defines": {
+     "SetGlobalPtr": "fn_80017960",
+     "GlobalPtr": "lbl_806FC530"
+    }
+   },
+   "setgps_DOL_8002B308": {
+    "start": "0x8002B308",
+    "end": "0x8002B310",
+    "defines": {
+     "SetGlobalPtr": "fn_8002B308",
+     "GlobalPtr": "lbl_806FC55C"
+    }
+   },
+   "setgps_DOL_8036A960": {
+    "start": "0x8036A960",
+    "end": "0x8036A968",
+    "defines": {
+     "SetGlobalPtr": "fn_8036A960",
+     "GlobalPtr": "lbl_806FD330"
+    }
+   },
+   "setgps_DOL_8036A970": {
+    "start": "0x8036A970",
+    "end": "0x8036A978",
+    "defines": {
+     "SetGlobalPtr": "fn_8036A970",
+     "GlobalPtr": "lbl_806FD334"
+    }
+   },
+   "setgps_DOL_8036A980": {
+    "start": "0x8036A980",
+    "end": "0x8036A988",
+    "defines": {
+     "SetGlobalPtr": "fn_8036A980",
+     "GlobalPtr": "lbl_806FD338"
+    }
+   },
+   "setgps_DOL_80396850": {
+    "start": "0x80396850",
+    "end": "0x80396858",
+    "defines": {
+     "SetGlobalPtr": "fn_80396850",
+     "GlobalPtr": "lbl_806FD3B4"
+    }
+   },
+   "setgps_DOL_8059BD50": {
+    "start": "0x8059BD50",
+    "end": "0x8059BD58",
+    "defines": {
+     "SetGlobalPtr": "fn_8059BD50",
+     "GlobalPtr": "lbl_806FD428"
+    }
+   },
+   "setgps_DOL_805BBF00": {
+    "start": "0x805BBF00",
+    "end": "0x805BBF08",
+    "defines": {
+     "SetGlobalPtr": "fn_805BBF00",
+     "GlobalPtr": "lbl_806FD6E0"
+    }
+   },
+   "setgps_DOL_805C1D50": {
+    "start": "0x805C1D50",
+    "end": "0x805C1D58",
+    "defines": {
+     "SetGlobalPtr": "fn_805C1D50",
+     "GlobalPtr": "lbl_806FD830"
+    }
+   },
+   "setgps_DOL_805C1D70": {
+    "start": "0x805C1D70",
+    "end": "0x805C1D78",
+    "defines": {
+     "SetGlobalPtr": "fn_805C1D70",
+     "GlobalPtr": "lbl_806FD828"
+    }
+   },
+   "setgps_DOL_805E12E0": {
+    "start": "0x805E12E0",
+    "end": "0x805E12E8",
+    "defines": {
+     "SetGlobalPtr": "fn_805E12E0",
+     "GlobalPtr": "lbl_806FDA28"
+    }
+   }
+  }
+ }
+}

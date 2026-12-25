@@ -27280,3 +27280,273 @@ Code/Engine/Common/crta0_DOL_804F34E4.cpp:
 
 Code/Engine/Common/vt4s64_DOL_80526E4C.cpp:
     .text start:0x80526E4C end:0x80526E88
+
+Code/Engine/Common/setgps_DOL_80017960.cpp:
+    .text start:0x80017960 end:0x80017968
+
+Code/Engine/Common/getgp_DOL_800273A0.cpp:
+    .text start:0x800273A0 end:0x800273A8
+
+Code/Engine/Common/setgps_DOL_8002B308.cpp:
+    .text start:0x8002B308 end:0x8002B310
+
+Code/Engine/Common/getgp_DOL_800350D8.cpp:
+    .text start:0x800350D8 end:0x800350E0
+
+Code/Engine/Common/f78p8_DOL_80044620.cpp:
+    .text start:0x80044620 end:0x8004462C
+
+Code/Engine/Common/f78p8_DOL_800460A0.cpp:
+    .text start:0x800460A0 end:0x800460AC
+
+Code/Engine/Common/brc2_DOL_8004AC54.cpp:
+    .text start:0x8004AC54 end:0x8004AC64
+
+Code/Engine/Common/brc2_DOL_8004AF5C.cpp:
+    .text start:0x8004AF5C end:0x8004AF6C
+
+Code/Engine/Common/f78p8_DOL_8004D760.cpp:
+    .text start:0x8004D760 end:0x8004D76C
+
+Code/Engine/Common/f78p8_DOL_80070414.cpp:
+    .text start:0x80070414 end:0x80070420
+
+Code/Engine/Common/f78p8_DOL_8008E49C.cpp:
+    .text start:0x8008E49C end:0x8008E4A8
+
+Code/Engine/Common/brc2_DOL_800914D0.cpp:
+    .text start:0x800914D0 end:0x800914E0
+
+Code/Engine/Common/brc2_DOL_800924A0.cpp:
+    .text start:0x800924A0 end:0x800924B0
+
+Code/Engine/Common/brc2_DOL_800927A0.cpp:
+    .text start:0x800927A0 end:0x800927B0
+
+Code/Engine/Common/brc2_DOL_8009C128.cpp:
+    .text start:0x8009C128 end:0x8009C138
+
+Code/Engine/Common/skip0_DOL_800F28D0.cpp:
+    .text start:0x800F28D0 end:0x800F28DC
+
+Code/Engine/Common/gete8_DOL_8013F76C.cpp:
+    .text start:0x8013F76C end:0x8013F780
+
+Code/Engine/Common/gete8_DOL_801416C8.cpp:
+    .text start:0x801416C8 end:0x801416DC
+
+Code/Engine/Common/gete8_DOL_801426EC.cpp:
+    .text start:0x801426EC end:0x80142700
+
+Code/Engine/Common/setgph_DOL_80147EFC.cpp:
+    .text start:0x80147EFC end:0x80147F08
+
+Code/Engine/Common/gete8_DOL_80155164.cpp:
+    .text start:0x80155164 end:0x80155178
+
+Code/Engine/Common/setgph_DOL_8015679C.cpp:
+    .text start:0x8015679C end:0x801567A8
+
+Code/Engine/Common/setgph_DOL_80158E6C.cpp:
+    .text start:0x80158E6C end:0x80158E78
+
+Code/Engine/Common/gete8_DOL_801A6B9C.cpp:
+    .text start:0x801A6B9C end:0x801A6BB0
+
+Code/Engine/Common/skip0_DOL_80245744.cpp:
+    .text start:0x80245744 end:0x80245750
+
+Code/Engine/Common/skip0_DOL_80245750.cpp:
+    .text start:0x80245750 end:0x8024575C
+
+Code/Engine/Common/skip0_DOL_802494F4.cpp:
+    .text start:0x802494F4 end:0x80249500
+
+Code/Engine/Common/skip0_DOL_80249500.cpp:
+    .text start:0x80249500 end:0x8024950C
+
+Code/Engine/Common/skip0_DOL_8024A5FC.cpp:
+    .text start:0x8024A5FC end:0x8024A608
+
+Code/Engine/Common/skip0_DOL_8024A608.cpp:
+    .text start:0x8024A608 end:0x8024A614
+
+Code/Engine/Common/setgph_DOL_8026AFB4.cpp:
+    .text start:0x8026AFB4 end:0x8026AFC0
+
+Code/Engine/Common/skip0_DOL_802CA400.cpp:
+    .text start:0x802CA400 end:0x802CA40C
+
+Code/Engine/Common/gsing1_DOL_80340400.cpp:
+    .text start:0x80340400 end:0x8034040C
+
+Code/Engine/Common/setgps_DOL_8036A960.cpp:
+    .text start:0x8036A960 end:0x8036A968
+
+Code/Engine/Common/setgps_DOL_8036A970.cpp:
+    .text start:0x8036A970 end:0x8036A978
+
+Code/Engine/Common/setgps_DOL_8036A980.cpp:
+    .text start:0x8036A980 end:0x8036A988
+
+Code/Engine/Common/getgp_DOL_80377F90.cpp:
+    .text start:0x80377F90 end:0x80377F98
+
+Code/Engine/Common/getgp_DOL_8037B3C0.cpp:
+    .text start:0x8037B3C0 end:0x8037B3C8
+
+Code/Engine/Common/gsing1_DOL_8037D810.cpp:
+    .text start:0x8037D810 end:0x8037D81C
+
+Code/Engine/Common/gsing1_DOL_8037D820.cpp:
+    .text start:0x8037D820 end:0x8037D82C
+
+Code/Engine/Common/getgp_DOL_8037E050.cpp:
+    .text start:0x8037E050 end:0x8037E058
+
+Code/Engine/Common/getgp_DOL_80396840.cpp:
+    .text start:0x80396840 end:0x80396848
+
+Code/Engine/Common/setgps_DOL_80396850.cpp:
+    .text start:0x80396850 end:0x80396858
+
+Code/Engine/Common/setgph_DOL_804B035C.cpp:
+    .text start:0x804B035C end:0x804B0368
+
+Code/Engine/Common/setgph_DOL_804B8FB4.cpp:
+    .text start:0x804B8FB4 end:0x804B8FC0
+
+Code/Engine/Common/setgph_DOL_80519C80.cpp:
+    .text start:0x80519C80 end:0x80519C8C
+
+Code/Engine/Common/setgph_DOL_805267AC.cpp:
+    .text start:0x805267AC end:0x805267B8
+
+Code/Engine/Common/setgps_DOL_8059BD50.cpp:
+    .text start:0x8059BD50 end:0x8059BD58
+
+Code/Engine/Common/getgp_DOL_805AB950.cpp:
+    .text start:0x805AB950 end:0x805AB958
+
+Code/Engine/Common/getgp_DOL_805AB9E0.cpp:
+    .text start:0x805AB9E0 end:0x805AB9E8
+
+Code/Engine/Common/setgps_DOL_805BBF00.cpp:
+    .text start:0x805BBF00 end:0x805BBF08
+
+Code/Engine/Common/getgp_DOL_805C04C0.cpp:
+    .text start:0x805C04C0 end:0x805C04C8
+
+Code/Engine/Common/getgp_DOL_805C12F0.cpp:
+    .text start:0x805C12F0 end:0x805C12F8
+
+Code/Engine/Common/setgps_DOL_805C1D50.cpp:
+    .text start:0x805C1D50 end:0x805C1D58
+
+Code/Engine/Common/getgp_DOL_805C1D60.cpp:
+    .text start:0x805C1D60 end:0x805C1D68
+
+Code/Engine/Common/setgps_DOL_805C1D70.cpp:
+    .text start:0x805C1D70 end:0x805C1D78
+
+Code/Engine/Common/getgp_DOL_805C2AA0.cpp:
+    .text start:0x805C2AA0 end:0x805C2AA8
+
+Code/Engine/Common/getgp_DOL_805C3310.cpp:
+    .text start:0x805C3310 end:0x805C3318
+
+Code/Engine/Common/getgp_DOL_805C3E70.cpp:
+    .text start:0x805C3E70 end:0x805C3E78
+
+Code/Engine/Common/getgp_DOL_805C3E80.cpp:
+    .text start:0x805C3E80 end:0x805C3E88
+
+Code/Engine/Common/gsing1_DOL_805C9920.cpp:
+    .text start:0x805C9920 end:0x805C992C
+
+Code/Engine/Common/gsing1_DOL_805C9930.cpp:
+    .text start:0x805C9930 end:0x805C993C
+
+Code/Engine/Common/getgp_DOL_805D7F30.cpp:
+    .text start:0x805D7F30 end:0x805D7F38
+
+Code/Engine/Common/getgp_DOL_805D7F40.cpp:
+    .text start:0x805D7F40 end:0x805D7F48
+
+Code/Engine/Common/getgp_DOL_805D7F50.cpp:
+    .text start:0x805D7F50 end:0x805D7F58
+
+Code/Engine/Common/getgp_DOL_805D7F60.cpp:
+    .text start:0x805D7F60 end:0x805D7F68
+
+Code/Engine/Common/getgp_DOL_805D7F70.cpp:
+    .text start:0x805D7F70 end:0x805D7F78
+
+Code/Engine/Common/getgp_DOL_805D7F80.cpp:
+    .text start:0x805D7F80 end:0x805D7F88
+
+Code/Engine/Common/getgp_DOL_805D7F90.cpp:
+    .text start:0x805D7F90 end:0x805D7F98
+
+Code/Engine/Common/getgp_DOL_805E12D0.cpp:
+    .text start:0x805E12D0 end:0x805E12D8
+
+Code/Engine/Common/setgps_DOL_805E12E0.cpp:
+    .text start:0x805E12E0 end:0x805E12E8
+
+Code/Engine/Common/getgp_DOL_805E92B0.cpp:
+    .text start:0x805E92B0 end:0x805E92B8
+
+Code/Engine/Common/setgph_DOL_80646E90.cpp:
+    .text start:0x80646E90 end:0x80646E9C
+
+Code/Engine/Common/f0p8_DOL_8003E8D0.cpp:
+    .text start:0x8003E8D0 end:0x8003E8DC
+
+Code/Engine/Common/f0p8_DOL_8004E098.cpp:
+    .text start:0x8004E098 end:0x8004E0A4
+
+Code/Engine/Common/f0p8_DOL_8004E2A8.cpp:
+    .text start:0x8004E2A8 end:0x8004E2B4
+
+Code/Engine/Common/f0p8_DOL_80070408.cpp:
+    .text start:0x80070408 end:0x80070414
+
+Code/Engine/Common/f0p8_DOL_80085C38.cpp:
+    .text start:0x80085C38 end:0x80085C44
+
+Code/Engine/Common/arg3z_DOL_801759B4.cpp:
+    .text start:0x801759B4 end:0x801759BC
+
+Code/Engine/Common/arg3z_DOL_80178F60.cpp:
+    .text start:0x80178F60 end:0x80178F68
+
+Code/Engine/Common/arg3z_DOL_8017C60C.cpp:
+    .text start:0x8017C60C end:0x8017C614
+
+Code/Engine/Common/arg3z_DOL_8017FAE8.cpp:
+    .text start:0x8017FAE8 end:0x8017FAF0
+
+Code/Engine/Common/arg3z_DOL_80593F64.cpp:
+    .text start:0x80593F64 end:0x80593F6C
+
+Code/Engine/Common/logfz_DOL_805FB390.cpp:
+    .text start:0x805FB390 end:0x805FB3A8
+
+Code/Engine/Common/logfz_DOL_805FB3B0.cpp:
+    .text start:0x805FB3B0 end:0x805FB3C8
+
+Code/Engine/Common/logfz_DOL_805FB3D0.cpp:
+    .text start:0x805FB3D0 end:0x805FB3E8
+
+Code/Engine/Common/logfz_DOL_805FB3F0.cpp:
+    .text start:0x805FB3F0 end:0x805FB408
+
+Code/Engine/Common/logfz_DOL_805FB410.cpp:
+    .text start:0x805FB410 end:0x805FB428
+
+Code/Engine/Common/logfz_DOL_805FB430.cpp:
+    .text start:0x805FB430 end:0x805FB448
+
+Code/Engine/Common/logfz_DOL_805FB450.cpp:
+    .text start:0x805FB450 end:0x805FB468

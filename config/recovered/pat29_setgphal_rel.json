@@ -1,0 +1,51 @@
+{
+ "Code/Engine/Common/SetGlobalPtr.cpp": {
+  "module": "rel",
+  "units": {
+   "setgph_REL_0015B150": {
+    "start": "0x0015B150",
+    "end": "0x0015B15C",
+    "defines": {
+     "SetGlobalPtr": "fn_1_15B150",
+     "GlobalPtr": "lbl_1_bss_10008"
+    }
+   },
+   "setgph_REL_001D9E7C": {
+    "start": "0x001D9E7C",
+    "end": "0x001D9E88",
+    "defines": {
+     "SetGlobalPtr": "fn_1_1D9E7C",
+     "GlobalPtr": "lbl_1_bss_18338"
+    }
+   },
+   "setgph_REL_0021A748": {
+    "start": "0x0021A748",
+    "end": "0x0021A754",
+    "defines": {
+     "SetGlobalPtr": "fn_1_21A748",
+     "GlobalPtr": "lbl_1_bss_1D030"
+    }
+   },
+   "setgph_REL_0023C45C": {
+    "start": "0x0023C45C",
+    "end": "0x0023C468",
+    "defines": {
+     "SetGlobalPtr": "fn_1_23C45C",
+     "GlobalPtr": "lbl_1_bss_1D394"
+    }
+   },
+   "setgph_REL_00275404": {
+    "start": "0x00275404",
+    "end": "0x00275410",
+    "defines": {
+     "SetGlobalPtr": "fn_1_275404",
+     "GlobalPtr": "lbl_1_bss_22A6C"
+    }
+   }
+  },
+  "flags": [
+   "-sdata",
+   "0"
+  ]
+ }
+}

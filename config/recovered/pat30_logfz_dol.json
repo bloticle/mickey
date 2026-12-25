@@ -1,0 +1,74 @@
+{
+ "Code/Engine/Common/LogIfFlagZero.cpp": {
+  "module": "dol",
+  "units": {
+   "logfz_DOL_805FB390": {
+    "start": "0x805FB390",
+    "end": "0x805FB3A8",
+    "defines": {
+     "LogIfFlagZero": "fn_805FB390",
+     "GlobalFlag": "lbl_806FDB38",
+     "LogFn": "fn_805FB2D0"
+    }
+   },
+   "logfz_DOL_805FB3B0": {
+    "start": "0x805FB3B0",
+    "end": "0x805FB3C8",
+    "defines": {
+     "LogIfFlagZero": "fn_805FB3B0",
+     "GlobalFlag": "lbl_806FDB38",
+     "LogFn": "fn_805FB2D0"
+    }
+   },
+   "logfz_DOL_805FB3D0": {
+    "start": "0x805FB3D0",
+    "end": "0x805FB3E8",
+    "defines": {
+     "LogIfFlagZero": "fn_805FB3D0",
+     "GlobalFlag": "lbl_806FDB38",
+     "LogFn": "fn_805FB2D0"
+    }
+   },
+   "logfz_DOL_805FB3F0": {
+    "start": "0x805FB3F0",
+    "end": "0x805FB408",
+    "defines": {
+     "LogIfFlagZero": "fn_805FB3F0",
+     "GlobalFlag": "lbl_806FDB38",
+     "LogFn": "fn_805FB2D0"
+    }
+   },
+   "logfz_DOL_805FB410": {
+    "start": "0x805FB410",
+    "end": "0x805FB428",
+    "defines": {
+     "LogIfFlagZero": "fn_805FB410",
+     "GlobalFlag": "lbl_806FDB38",
+     "LogFn": "fn_805FB2D0"
+    }
+   },
+   "logfz_DOL_805FB430": {
+    "start": "0x805FB430",
+    "end": "0x805FB448",
+    "defines": {
+     "LogIfFlagZero": "fn_805FB430",
+     "GlobalFlag": "lbl_806FDB38",
+     "LogFn": "fn_805FB2D0"
+    }
+   },
+   "logfz_DOL_805FB450": {
+    "start": "0x805FB450",
+    "end": "0x805FB468",
+    "defines": {
+     "LogIfFlagZero": "fn_805FB450",
+     "GlobalFlag": "lbl_806FDB38",
+     "LogFn": "fn_805FB2D0"
+    }
+   }
+  },
+  "flags": [
+   "-sdata",
+   "8"
+  ]
+ }
+}

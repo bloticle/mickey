@@ -1,0 +1,42 @@
+{
+ "Code/Engine/Common/GetEntry8Field4.cpp": {
+  "module": "dol",
+  "units": {
+   "gete8_DOL_8013F76C": {
+    "start": "0x8013F76C",
+    "end": "0x8013F780",
+    "defines": {
+     "GetEntry8Field4": "fn_8013F76C"
+    }
+   },
+   "gete8_DOL_801416C8": {
+    "start": "0x801416C8",
+    "end": "0x801416DC",
+    "defines": {
+     "GetEntry8Field4": "fn_801416C8"
+    }
+   },
+   "gete8_DOL_801426EC": {
+    "start": "0x801426EC",
+    "end": "0x80142700",
+    "defines": {
+     "GetEntry8Field4": "fn_801426EC"
+    }
+   },
+   "gete8_DOL_80155164": {
+    "start": "0x80155164",
+    "end": "0x80155178",
+    "defines": {
+     "GetEntry8Field4": "fn_80155164"
+    }
+   },
+   "gete8_DOL_801A6B9C": {
+    "start": "0x801A6B9C",
+    "end": "0x801A6BB0",
+    "defines": {
+     "GetEntry8Field4": "fn_801A6B9C"
+    }
+   }
+  }
+ }
+}

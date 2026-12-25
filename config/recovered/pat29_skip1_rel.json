@@ -1,0 +1,79 @@
+{
+ "Code/Engine/Common/SkipArg1Forward2.cpp": {
+  "module": "rel",
+  "units": {
+   "skip1_REL_00362B28": {
+    "start": "0x00362B28",
+    "end": "0x00362B30",
+    "defines": {
+     "SkipArg1Forward2": "fn_1_362B28",
+     "ForwardTarget": "SetPaintThinnerEffect__28PaintThinnerCounterComponentFRCi"
+    }
+   },
+   "skip1_REL_00362B34": {
+    "start": "0x00362B34",
+    "end": "0x00362B3C",
+    "defines": {
+     "SkipArg1Forward2": "fn_1_362B34",
+     "ForwardTarget": "SetPreserveStatus__28PaintThinnerCounterComponentFRCb"
+    }
+   },
+   "skip1_REL_00362B40": {
+    "start": "0x00362B40",
+    "end": "0x00362B48",
+    "defines": {
+     "SkipArg1Forward2": "fn_1_362B40",
+     "ForwardTarget": "SetThinnerThreshold__28PaintThinnerCounterComponentFRCf"
+    }
+   },
+   "skip1_REL_00362B4C": {
+    "start": "0x00362B4C",
+    "end": "0x00362B54",
+    "defines": {
+     "SkipArg1Forward2": "fn_1_362B4C",
+     "ForwardTarget": "SetPaintThreshold__28PaintThinnerCounterComponentFRCf"
+    }
+   },
+   "skip1_REL_00362B58": {
+    "start": "0x00362B58",
+    "end": "0x00362B60",
+    "defines": {
+     "SkipArg1Forward2": "fn_1_362B58",
+     "ForwardTarget": "SetCounter__28PaintThinnerCounterComponentFRCf"
+    }
+   },
+   "skip1_REL_00388DF4": {
+    "start": "0x00388DF4",
+    "end": "0x00388DFC",
+    "defines": {
+     "SkipArg1Forward2": "fn_1_388DF4",
+     "ForwardTarget": "SetShouldBob__21PlayerPickupComponentFRCb"
+    }
+   },
+   "skip1_REL_00388E00": {
+    "start": "0x00388E00",
+    "end": "0x00388E08",
+    "defines": {
+     "SkipArg1Forward2": "fn_1_388E00",
+     "ForwardTarget": "SetAutoAttractSpeed__21PlayerPickupComponentFRCf"
+    }
+   },
+   "skip1_REL_00388E0C": {
+    "start": "0x00388E0C",
+    "end": "0x00388E14",
+    "defines": {
+     "SkipArg1Forward2": "fn_1_388E0C",
+     "ForwardTarget": "SetAutoAttractRadius__21PlayerPickupComponentFRCf"
+    }
+   },
+   "skip1_REL_00388E18": {
+    "start": "0x00388E18",
+    "end": "0x00388E20",
+    "defines": {
+     "SkipArg1Forward2": "fn_1_388E18",
+     "ForwardTarget": "SetAutoAttracts__21PlayerPickupComponentFRCb"
+    }
+   }
+  }
+ }
+}

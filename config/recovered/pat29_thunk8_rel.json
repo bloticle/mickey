@@ -1,0 +1,463 @@
+{
+ "Code/Engine/Common/ThunkSub8Forward.cpp": {
+  "module": "rel",
+  "units": {
+   "thunk8_REL_002D4194": {
+    "start": "0x002D4194",
+    "end": "0x002D419C",
+    "defines": {
+     "ThunkSub8Forward": "fn_1_2D4194",
+     "ThunkTarget": "JPSGeneralEntity_SetSourceFilename"
+    }
+   },
+   "thunk8_REL_002D419C": {
+    "start": "0x002D419C",
+    "end": "0x002D41A4",
+    "defines": {
+     "ThunkSub8Forward": "fn_1_2D419C",
+     "ThunkTarget": "JPSGeneralEntity_SetPropertyData_Float"
+    }
+   },
+   "thunk8_REL_002D41A4": {
+    "start": "0x002D41A4",
+    "end": "0x002D41AC",
+    "defines": {
+     "ThunkSub8Forward": "fn_1_2D41A4",
+     "ThunkTarget": "JPSGeneralEntity_SetPropertyData_Bool"
+    }
+   },
+   "thunk8_REL_002D41AC": {
+    "start": "0x002D41AC",
+    "end": "0x002D41B4",
+    "defines": {
+     "ThunkSub8Forward": "fn_1_2D41AC",
+     "ThunkTarget": "JPSGeneralEntity_SetPropertyData_Int"
+    }
+   },
+   "thunk8_REL_002D41B4": {
+    "start": "0x002D41B4",
+    "end": "0x002D41BC",
+    "defines": {
+     "ThunkSub8Forward": "fn_1_2D41B4",
+     "ThunkTarget": "JPSGeneralEntity_SetPropertyData_Unsigned"
+    }
+   },
+   "thunk8_REL_002D41BC": {
+    "start": "0x002D41BC",
+    "end": "0x002D41C4",
+    "defines": {
+     "ThunkSub8Forward": "fn_1_2D41BC",
+     "ThunkTarget": "JPSGeneralEntity_SetPropertyData_Short"
+    }
+   },
+   "thunk8_REL_002D41C4": {
+    "start": "0x002D41C4",
+    "end": "0x002D41CC",
+    "defines": {
+     "ThunkSub8Forward": "fn_1_2D41C4",
+     "ThunkTarget": "JPSGeneralEntity_SetPropertyData_Unsigned_Short"
+    }
+   },
+   "thunk8_REL_002D41CC": {
+    "start": "0x002D41CC",
+    "end": "0x002D41D4",
+    "defines": {
+     "ThunkSub8Forward": "fn_1_2D41CC",
+     "ThunkTarget": "JPSGeneralEntity_SetPropertyData_NiFixedString"
+    }
+   },
+   "thunk8_REL_002D41D4": {
+    "start": "0x002D41D4",
+    "end": "0x002D41DC",
+    "defines": {
+     "ThunkSub8Forward": "fn_1_2D41D4",
+     "ThunkTarget": "JPSGeneralEntity_SetPropertyData_NiPoint2"
+    }
+   },
+   "thunk8_REL_002D41DC": {
+    "start": "0x002D41DC",
+    "end": "0x002D41E4",
+    "defines": {
+     "ThunkSub8Forward": "fn_1_2D41DC",
+     "ThunkTarget": "JPSGeneralEntity_SetPropertyData_NiPoint3"
+    }
+   },
+   "thunk8_REL_002D41E4": {
+    "start": "0x002D41E4",
+    "end": "0x002D41EC",
+    "defines": {
+     "ThunkSub8Forward": "fn_1_2D41E4",
+     "ThunkTarget": "JPSGeneralEntity_SetPropertyData_NiQuaternion"
+    }
+   },
+   "thunk8_REL_002D41EC": {
+    "start": "0x002D41EC",
+    "end": "0x002D41F4",
+    "defines": {
+     "ThunkSub8Forward": "fn_1_2D41EC",
+     "ThunkTarget": "JPSGeneralEntity_SetPropertyData_NiMatrix3"
+    }
+   },
+   "thunk8_REL_002D41F4": {
+    "start": "0x002D41F4",
+    "end": "0x002D41FC",
+    "defines": {
+     "ThunkSub8Forward": "fn_1_2D41F4",
+     "ThunkTarget": "JPSGeneralEntity_SetPropertyData_NiColor"
+    }
+   },
+   "thunk8_REL_002D41FC": {
+    "start": "0x002D41FC",
+    "end": "0x002D4204",
+    "defines": {
+     "ThunkSub8Forward": "fn_1_2D41FC",
+     "ThunkTarget": "JPSGeneralEntity_SetPropertyData_NiColorA"
+    }
+   },
+   "thunk8_REL_002D4204": {
+    "start": "0x002D4204",
+    "end": "0x002D420C",
+    "defines": {
+     "ThunkSub8Forward": "fn_1_2D4204",
+     "ThunkTarget": "JPSGeneralEntity_SetPropertyData_NiObject"
+    }
+   },
+   "thunk8_REL_002D420C": {
+    "start": "0x002D420C",
+    "end": "0x002D4214",
+    "defines": {
+     "ThunkSub8Forward": "fn_1_2D420C",
+     "ThunkTarget": "JPSGeneralEntity_SetPropertyData_NiEntityInterface"
+    }
+   },
+   "thunk8_REL_002D4214": {
+    "start": "0x002D4214",
+    "end": "0x002D421C",
+    "defines": {
+     "ThunkSub8Forward": "fn_1_2D4214",
+     "ThunkTarget": "JPSGeneralEntity_SetPropertyData_Buffer"
+    }
+   },
+   "thunk8_REL_002D421C": {
+    "start": "0x002D421C",
+    "end": "0x002D4224",
+    "defines": {
+     "ThunkSub8Forward": "fn_1_2D421C",
+     "ThunkTarget": "JPSGeneralEntity_GetPropertyData_Float"
+    }
+   },
+   "thunk8_REL_002D4224": {
+    "start": "0x002D4224",
+    "end": "0x002D422C",
+    "defines": {
+     "ThunkSub8Forward": "fn_1_2D4224",
+     "ThunkTarget": "JPSGeneralEntity_GetPropertyData_Bool"
+    }
+   },
+   "thunk8_REL_002D422C": {
+    "start": "0x002D422C",
+    "end": "0x002D4234",
+    "defines": {
+     "ThunkSub8Forward": "fn_1_2D422C",
+     "ThunkTarget": "JPSGeneralEntity_GetPropertyData_Int"
+    }
+   },
+   "thunk8_REL_002D4234": {
+    "start": "0x002D4234",
+    "end": "0x002D423C",
+    "defines": {
+     "ThunkSub8Forward": "fn_1_2D4234",
+     "ThunkTarget": "JPSGeneralEntity_GetPropertyData_Unsigned"
+    }
+   },
+   "thunk8_REL_002D423C": {
+    "start": "0x002D423C",
+    "end": "0x002D4244",
+    "defines": {
+     "ThunkSub8Forward": "fn_1_2D423C",
+     "ThunkTarget": "JPSGeneralEntity_GetPropertyData_Short"
+    }
+   },
+   "thunk8_REL_002D4244": {
+    "start": "0x002D4244",
+    "end": "0x002D424C",
+    "defines": {
+     "ThunkSub8Forward": "fn_1_2D4244",
+     "ThunkTarget": "JPSGeneralEntity_GetPropertyData_Unsigned_Short"
+    }
+   },
+   "thunk8_REL_002D424C": {
+    "start": "0x002D424C",
+    "end": "0x002D4254",
+    "defines": {
+     "ThunkSub8Forward": "fn_1_2D424C",
+     "ThunkTarget": "JPSGeneralEntity_GetPropertyData_NiFixedString"
+    }
+   },
+   "thunk8_REL_002D4254": {
+    "start": "0x002D4254",
+    "end": "0x002D425C",
+    "defines": {
+     "ThunkSub8Forward": "fn_1_2D4254",
+     "ThunkTarget": "JPSGeneralEntity_GetPropertyData_NiPoint2"
+    }
+   },
+   "thunk8_REL_002D425C": {
+    "start": "0x002D425C",
+    "end": "0x002D4264",
+    "defines": {
+     "ThunkSub8Forward": "fn_1_2D425C",
+     "ThunkTarget": "JPSGeneralEntity_GetPropertyData_NiPoint3"
+    }
+   },
+   "thunk8_REL_002D4264": {
+    "start": "0x002D4264",
+    "end": "0x002D426C",
+    "defines": {
+     "ThunkSub8Forward": "fn_1_2D4264",
+     "ThunkTarget": "JPSGeneralEntity_GetPropertyData_NiQuaternion"
+    }
+   },
+   "thunk8_REL_002D426C": {
+    "start": "0x002D426C",
+    "end": "0x002D4274",
+    "defines": {
+     "ThunkSub8Forward": "fn_1_2D426C",
+     "ThunkTarget": "JPSGeneralEntity_GetPropertyData_NiMatrix3"
+    }
+   },
+   "thunk8_REL_002D4274": {
+    "start": "0x002D4274",
+    "end": "0x002D427C",
+    "defines": {
+     "ThunkSub8Forward": "fn_1_2D4274",
+     "ThunkTarget": "JPSGeneralEntity_GetPropertyData_NiColor"
+    }
+   },
+   "thunk8_REL_002D427C": {
+    "start": "0x002D427C",
+    "end": "0x002D4284",
+    "defines": {
+     "ThunkSub8Forward": "fn_1_2D427C",
+     "ThunkTarget": "JPSGeneralEntity_GetPropertyData_NiColorA"
+    }
+   },
+   "thunk8_REL_002D4284": {
+    "start": "0x002D4284",
+    "end": "0x002D428C",
+    "defines": {
+     "ThunkSub8Forward": "fn_1_2D4284",
+     "ThunkTarget": "JPSGeneralEntity_GetPropertyData_NiObject"
+    }
+   },
+   "thunk8_REL_002D428C": {
+    "start": "0x002D428C",
+    "end": "0x002D4294",
+    "defines": {
+     "ThunkSub8Forward": "fn_1_2D428C",
+     "ThunkTarget": "JPSGeneralEntity_GetPropertyData_NiEntityInterface"
+    }
+   },
+   "thunk8_REL_002D4294": {
+    "start": "0x002D4294",
+    "end": "0x002D429C",
+    "defines": {
+     "ThunkSub8Forward": "fn_1_2D4294",
+     "ThunkTarget": "JPSGeneralEntity_GetPropertyData_Buffer"
+    }
+   },
+   "thunk8_REL_002D429C": {
+    "start": "0x002D429C",
+    "end": "0x002D42A4",
+    "defines": {
+     "ThunkSub8Forward": "fn_1_2D429C",
+     "ThunkTarget": "JPSGeneralEntity_IsCollection"
+    }
+   },
+   "thunk8_REL_002D42A4": {
+    "start": "0x002D42A4",
+    "end": "0x002D42AC",
+    "defines": {
+     "ThunkSub8Forward": "fn_1_2D42A4",
+     "ThunkTarget": "JPSGeneralEntity_SetElementCount"
+    }
+   },
+   "thunk8_REL_002D42AC": {
+    "start": "0x002D42AC",
+    "end": "0x002D42B4",
+    "defines": {
+     "ThunkSub8Forward": "fn_1_2D42AC",
+     "ThunkTarget": "JPSGeneralEntity_GetElementCount"
+    }
+   },
+   "thunk8_REL_002D42B4": {
+    "start": "0x002D42B4",
+    "end": "0x002D42BC",
+    "defines": {
+     "ThunkSub8Forward": "fn_1_2D42B4",
+     "ThunkTarget": "JPSGeneralEntity_IsExternalAssetPath"
+    }
+   },
+   "thunk8_REL_002D42BC": {
+    "start": "0x002D42BC",
+    "end": "0x002D42C4",
+    "defines": {
+     "ThunkSub8Forward": "fn_1_2D42BC",
+     "ThunkTarget": "JPSGeneralEntity_IsPropertyInheritable"
+    }
+   },
+   "thunk8_REL_002D42C4": {
+    "start": "0x002D42C4",
+    "end": "0x002D42CC",
+    "defines": {
+     "ThunkSub8Forward": "fn_1_2D42C4",
+     "ThunkTarget": "JPSGeneralEntity_IsPropertySerializable"
+    }
+   },
+   "thunk8_REL_002D42CC": {
+    "start": "0x002D42CC",
+    "end": "0x002D42D4",
+    "defines": {
+     "ThunkSub8Forward": "fn_1_2D42CC",
+     "ThunkTarget": "JPSGeneralEntity_IsPropertyUnique"
+    }
+   },
+   "thunk8_REL_002D42D4": {
+    "start": "0x002D42D4",
+    "end": "0x002D42DC",
+    "defines": {
+     "ThunkSub8Forward": "fn_1_2D42D4",
+     "ThunkTarget": "JPSGeneralEntity_IsPropertyReadOnly"
+    }
+   },
+   "thunk8_REL_002D42DC": {
+    "start": "0x002D42DC",
+    "end": "0x002D42E4",
+    "defines": {
+     "ThunkSub8Forward": "fn_1_2D42DC",
+     "ThunkTarget": "JPSGeneralEntity_GetCategory"
+    }
+   },
+   "thunk8_REL_002D42E4": {
+    "start": "0x002D42E4",
+    "end": "0x002D42EC",
+    "defines": {
+     "ThunkSub8Forward": "fn_1_2D42E4",
+     "ThunkTarget": "JPSGeneralEntity_SetDescription"
+    }
+   },
+   "thunk8_REL_002D42EC": {
+    "start": "0x002D42EC",
+    "end": "0x002D42F4",
+    "defines": {
+     "ThunkSub8Forward": "fn_1_2D42EC",
+     "ThunkTarget": "JPSGeneralEntity_GetDescription"
+    }
+   },
+   "thunk8_REL_002D42F4": {
+    "start": "0x002D42F4",
+    "end": "0x002D42FC",
+    "defines": {
+     "ThunkSub8Forward": "fn_1_2D42F4",
+     "ThunkTarget": "JPSGeneralEntity_SetSemanticType"
+    }
+   },
+   "thunk8_REL_002D42FC": {
+    "start": "0x002D42FC",
+    "end": "0x002D4304",
+    "defines": {
+     "ThunkSub8Forward": "fn_1_2D42FC",
+     "ThunkTarget": "JPSGeneralEntity_GetSemanticType"
+    }
+   },
+   "thunk8_REL_002D4304": {
+    "start": "0x002D4304",
+    "end": "0x002D430C",
+    "defines": {
+     "ThunkSub8Forward": "fn_1_2D4304",
+     "ThunkTarget": "JPSGeneralEntity_SetPrimitiveType"
+    }
+   },
+   "thunk8_REL_002D430C": {
+    "start": "0x002D430C",
+    "end": "0x002D4314",
+    "defines": {
+     "ThunkSub8Forward": "fn_1_2D430C",
+     "ThunkTarget": "JPSGeneralEntity_GetPrimitiveType"
+    }
+   },
+   "thunk8_REL_002D4314": {
+    "start": "0x002D4314",
+    "end": "0x002D431C",
+    "defines": {
+     "ThunkSub8Forward": "fn_1_2D4314",
+     "ThunkTarget": "JPSGeneralEntity_SetDisplayName"
+    }
+   },
+   "thunk8_REL_002D431C": {
+    "start": "0x002D431C",
+    "end": "0x002D4324",
+    "defines": {
+     "ThunkSub8Forward": "fn_1_2D431C",
+     "ThunkTarget": "JPSGeneralEntity_GetDisplayName"
+    }
+   },
+   "thunk8_REL_002D4324": {
+    "start": "0x002D4324",
+    "end": "0x002D432C",
+    "defines": {
+     "ThunkSub8Forward": "fn_1_2D4324",
+     "ThunkTarget": "JPSGeneralEntity_MakePropertyUnique"
+    }
+   },
+   "thunk8_REL_002D432C": {
+    "start": "0x002D432C",
+    "end": "0x002D4334",
+    "defines": {
+     "ThunkSub8Forward": "fn_1_2D432C",
+     "ThunkTarget": "JPSGeneralEntity_ResetProperty"
+    }
+   },
+   "thunk8_REL_002D4334": {
+    "start": "0x002D4334",
+    "end": "0x002D433C",
+    "defines": {
+     "ThunkSub8Forward": "fn_1_2D4334",
+     "ThunkTarget": "JPSGeneralEntity_CanResetProperty"
+    }
+   },
+   "thunk8_REL_002D433C": {
+    "start": "0x002D433C",
+    "end": "0x002D4344",
+    "defines": {
+     "ThunkSub8Forward": "fn_1_2D433C",
+     "ThunkTarget": "JPSGeneralEntity_GetPropertyNames"
+    }
+   },
+   "thunk8_REL_002D4344": {
+    "start": "0x002D4344",
+    "end": "0x002D434C",
+    "defines": {
+     "ThunkSub8Forward": "fn_1_2D4344",
+     "ThunkTarget": "JPSGeneralEntity_BuildVisibleSet"
+    }
+   },
+   "thunk8_REL_003A9264": {
+    "start": "0x003A9264",
+    "end": "0x003A926C",
+    "defines": {
+     "ThunkSub8Forward": "fn_1_3A9264",
+     "ThunkTarget": "Pickup_Stop"
+    }
+   },
+   "thunk8_REL_003A926C": {
+    "start": "0x003A926C",
+    "end": "0x003A9274",
+    "defines": {
+     "ThunkSub8Forward": "fn_1_3A926C",
+     "ThunkTarget": "Pickup_Start"
+    }
+   }
+  }
+ }
+}

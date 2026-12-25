@@ -1,0 +1,77 @@
+{
+ "Code/Engine/Common/RegisterIfNonNull2Fn.cpp": {
+  "module": "rel",
+  "units": {
+   "reg2fn_REL_00450FC8": {
+    "start": "0x00450FC8",
+    "end": "0x00450FF0",
+    "defines": {
+     "RegisterIfNonNull2Fn": "fn_1_450FC8",
+     "FnA": "fn_1_1C3154",
+     "FnB": "fn_1_450FF0",
+     "RegisterTarget": "fn_8000D664"
+    }
+   },
+   "reg2fn_REL_00451138": {
+    "start": "0x00451138",
+    "end": "0x00451160",
+    "defines": {
+     "RegisterIfNonNull2Fn": "fn_1_451138",
+     "FnA": "fn_1_1C3154",
+     "FnB": "fn_1_4407D8",
+     "RegisterTarget": "fn_8000D664"
+    }
+   },
+   "reg2fn_REL_00451204": {
+    "start": "0x00451204",
+    "end": "0x0045122C",
+    "defines": {
+     "RegisterIfNonNull2Fn": "fn_1_451204",
+     "FnA": "fn_1_1C3154",
+     "FnB": "fn_1_45122C",
+     "RegisterTarget": "fn_8000D664"
+    }
+   },
+   "reg2fn_REL_00451390": {
+    "start": "0x00451390",
+    "end": "0x004513B8",
+    "defines": {
+     "RegisterIfNonNull2Fn": "fn_1_451390",
+     "FnA": "fn_1_1C3154",
+     "FnB": "fn_1_440BA4",
+     "RegisterTarget": "fn_8000D664"
+    }
+   },
+   "reg2fn_REL_0045145C": {
+    "start": "0x0045145C",
+    "end": "0x00451484",
+    "defines": {
+     "RegisterIfNonNull2Fn": "fn_1_45145C",
+     "FnA": "fn_1_1C3154",
+     "FnB": "fn_1_4418BC",
+     "RegisterTarget": "fn_8000D664"
+    }
+   },
+   "reg2fn_REL_00451598": {
+    "start": "0x00451598",
+    "end": "0x004515C0",
+    "defines": {
+     "RegisterIfNonNull2Fn": "fn_1_451598",
+     "FnA": "fn_1_1C3154",
+     "FnB": "fn_1_445808",
+     "RegisterTarget": "fn_8000D664"
+    }
+   },
+   "reg2fn_REL_0045B788": {
+    "start": "0x0045B788",
+    "end": "0x0045B7B0",
+    "defines": {
+     "RegisterIfNonNull2Fn": "fn_1_45B788",
+     "FnA": "fn_1_1C3154",
+     "FnB": "fn_1_45B080",
+     "RegisterTarget": "fn_8000D664"
+    }
+   }
+  }
+ }
+}

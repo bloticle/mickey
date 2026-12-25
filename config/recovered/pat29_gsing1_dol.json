@@ -1,0 +1,56 @@
+{
+ "Code/Engine/Common/CallGlobalSingletonArg1.cpp": {
+  "module": "dol",
+  "flags": [
+   "-sdata",
+   "8"
+  ],
+  "units": {
+   "gsing1_DOL_80340400": {
+    "start": "0x80340400",
+    "end": "0x8034040C",
+    "defines": {
+     "CallGlobalSingletonArg1": "fn_80340400",
+     "GlobalSingleton": "lbl_806FCA60",
+     "ForwardTarget": "fn_80300410"
+    }
+   },
+   "gsing1_DOL_8037D810": {
+    "start": "0x8037D810",
+    "end": "0x8037D81C",
+    "defines": {
+     "CallGlobalSingletonArg1": "fn_8037D810",
+     "GlobalSingleton": "lbl_806FCB00",
+     "ForwardTarget": "fn_80300220"
+    }
+   },
+   "gsing1_DOL_8037D820": {
+    "start": "0x8037D820",
+    "end": "0x8037D82C",
+    "defines": {
+     "CallGlobalSingletonArg1": "fn_8037D820",
+     "GlobalSingleton": "lbl_806FCB00",
+     "ForwardTarget": "fn_80300410"
+    }
+   },
+   "gsing1_DOL_805C9920": {
+    "start": "0x805C9920",
+    "end": "0x805C992C",
+    "defines": {
+     "CallGlobalSingletonArg1": "fn_805C9920",
+     "GlobalSingleton": "lbl_806FCD28",
+     "ForwardTarget": "fn_80599BE0"
+    }
+   },
+   "gsing1_DOL_805C9930": {
+    "start": "0x805C9930",
+    "end": "0x805C993C",
+    "defines": {
+     "CallGlobalSingletonArg1": "fn_805C9930",
+     "GlobalSingleton": "lbl_806FCD28",
+     "ForwardTarget": "fn_80599CE0"
+    }
+   }
+  }
+ }
+}

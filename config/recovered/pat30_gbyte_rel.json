@@ -1,0 +1,52 @@
+{
+ "Code/Engine/Common/CallWithGlobalByte.cpp": {
+  "module": "rel",
+  "units": {
+   "gbyte_REL_002F5B8C": {
+    "start": "0x002F5B8C",
+    "end": "0x002F5B98",
+    "defines": {
+     "CallWithGlobalByte": "fn_1_2F5B8C",
+     "GlobalByte": "lbl_1_bss_27928",
+     "ForwardTarget": "fn_1_145CC4"
+    }
+   },
+   "gbyte_REL_0030F168": {
+    "start": "0x0030F168",
+    "end": "0x0030F174",
+    "defines": {
+     "CallWithGlobalByte": "fn_1_30F168",
+     "GlobalByte": "lbl_1_bss_27E80",
+     "ForwardTarget": "fn_1_145CC4"
+    }
+   },
+   "gbyte_REL_00351270": {
+    "start": "0x00351270",
+    "end": "0x0035127C",
+    "defines": {
+     "CallWithGlobalByte": "fn_1_351270",
+     "GlobalByte": "lbl_1_bss_2C7A0",
+     "ForwardTarget": "fn_1_145CC4"
+    }
+   },
+   "gbyte_REL_003B5708": {
+    "start": "0x003B5708",
+    "end": "0x003B5714",
+    "defines": {
+     "CallWithGlobalByte": "fn_1_3B5708",
+     "GlobalByte": "lbl_1_bss_31708",
+     "ForwardTarget": "fn_1_145CC4"
+    }
+   },
+   "gbyte_REL_003BA224": {
+    "start": "0x003BA224",
+    "end": "0x003BA230",
+    "defines": {
+     "CallWithGlobalByte": "fn_1_3BA224",
+     "GlobalByte": "lbl_1_bss_317F0",
+     "ForwardTarget": "fn_1_145CC4"
+    }
+   }
+  }
+ }
+}

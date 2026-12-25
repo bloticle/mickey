@@ -1,0 +1,43 @@
+{
+ "Code/Engine/Common/ForwardWithGlobalAddr1.cpp": {
+  "module": "rel",
+  "units": {
+   "gaddr1_REL_00233D10": {
+    "start": "0x00233D10",
+    "end": "0x00233D1C",
+    "defines": {
+     "ForwardWithGlobalAddr1": "fn_1_233D10",
+     "GlobalSym": "lbl_80710580",
+     "ForwardTarget": "fn_1_233C58"
+    }
+   },
+   "gaddr1_REL_00233D1C": {
+    "start": "0x00233D1C",
+    "end": "0x00233D28",
+    "defines": {
+     "ForwardWithGlobalAddr1": "fn_1_233D1C",
+     "GlobalSym": "lbl_80710690",
+     "ForwardTarget": "fn_1_233C58"
+    }
+   },
+   "gaddr1_REL_00233D28": {
+    "start": "0x00233D28",
+    "end": "0x00233D34",
+    "defines": {
+     "ForwardWithGlobalAddr1": "fn_1_233D28",
+     "GlobalSym": "lbl_80710808",
+     "ForwardTarget": "fn_1_233C58"
+    }
+   },
+   "gaddr1_REL_00233D34": {
+    "start": "0x00233D34",
+    "end": "0x00233D40",
+    "defines": {
+     "ForwardWithGlobalAddr1": "fn_1_233D34",
+     "GlobalSym": "lbl_8070FA90",
+     "ForwardTarget": "fn_1_233C58"
+    }
+   }
+  }
+ }
+}

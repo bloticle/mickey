@@ -1,0 +1,35 @@
+{
+ "Code/Engine/Common/AdvancePtrBy4.cpp": {
+  "module": "rel",
+  "units": {
+   "advp4_REL_00120108": {
+    "start": "0x00120108",
+    "end": "0x00120118",
+    "defines": {
+     "AdvancePtrBy4": "fn_1_120108"
+    }
+   },
+   "advp4_REL_0012013C": {
+    "start": "0x0012013C",
+    "end": "0x0012014C",
+    "defines": {
+     "AdvancePtrBy4": "fn_1_12013C"
+    }
+   },
+   "advp4_REL_002A28C8": {
+    "start": "0x002A28C8",
+    "end": "0x002A28D8",
+    "defines": {
+     "AdvancePtrBy4": "fn_1_2A28C8"
+    }
+   },
+   "advp4_REL_002A28FC": {
+    "start": "0x002A28FC",
+    "end": "0x002A290C",
+    "defines": {
+     "AdvancePtrBy4": "fn_1_2A28FC"
+    }
+   }
+  }
+ }
+}
