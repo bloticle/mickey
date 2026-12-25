@@ -2,14 +2,14 @@
 
 Counts cover linked source ranges in the mixed build. Eight bytes of DOL zero-initialized arena state are excluded from file totals. The REL exception index remains unrecovered. Offsets and addresses are hexadecimal. BSS occupies no file bytes.
 
-**2,548,320 of 14,124,120 file bytes** are attributed to linked source (18.0423%). Both binaries still depend on retail objects.
+**2,549,084 of 14,124,120 file bytes** are attributed to linked source (18.0477%). Both binaries still depend on retail objects.
 
 | Target | Recovered | Remaining |
 |---|---:|---:|
 | sys/main.dol | 749,756 | 6,568,740 |
-| files/MickeyF213923.213924.rel | 1,798,564 | 5,007,060 |
+| files/MickeyF213923.213924.rel | 1,799,328 | 5,006,296 |
 
-Named source files account for 1,162,568 REL code bytes. Another 290,384 bytes come from shared implementations whose class identities are unresolved.
+Named source files account for 1,163,332 REL code bytes. Another 290,384 bytes come from shared implementations whose class identities are unresolved.
 
 ## Unidentified REL classes
 
@@ -227,6 +227,7 @@ Named source files account for 1,162,568 REL code bytes. Another 290,384 bytes c
 | [StateRequestEvent.cpp](Code/Engine/Components/StateRequestEvent.cpp) | 784 |
 | [Archive.cpp](Code/Engine/Archive.cpp) | 784 |
 | [lstrlib_match_class.c](Code/Engine/Scripting/Lua/lstrlib_match_class.c) | 772 |
+| [AISystemScripts.cpp](Code/Game/AI/AISystemScripts.cpp) | 764 |
 | [ConstructNodeObj.cpp](Code/Engine/Common/ConstructNodeObj.cpp) | 732 |
 | [MemberTeardown.cpp](Code/Engine/Objects/MemberTeardown.cpp) | 728 |
 | [MemberSteps.cpp](Code/Engine/Objects/MemberSteps.cpp) | 700 |
@@ -475,7 +476,7 @@ Named source files account for 1,162,568 REL code bytes. Another 290,384 bytes c
 | Region | File offset | Address | Bytes | Recovered |
 |---|---:|---:|---:|---:|
 | header + table | 00000000 |  | 324 | 0 |
-| section 1 (code) | 00000144 |  | 4899484 | 1454412 |
+| section 1 (code) | 00000144 |  | 4899484 | 1455176 |
 | section 2 | 004AC3E0 |  | 170712 | 153752 |
 | section 3 | 004D5EB8 |  | 276 | 4 |
 | section 4 | 004D5FCC |  | 12 | 8 |

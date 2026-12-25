@@ -30318,3 +30318,9 @@ Code/Engine/Events/HasQueuedEvent.cpp:
 
 Code/Game/SceneApp/Script_SetGroundPlaneActive.cpp:
 	.text       start:0x000116FC end:0x00011840
+
+Code/Game/AI/Script_AI_SetDisabled.cpp:
+	.text       start:0x00184730 end:0x001848C4
+
+Code/Game/AI/Script_AI_SetLookAtTarget.cpp:
+	.text       start:0x0018518C end:0x001852F4

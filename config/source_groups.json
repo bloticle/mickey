@@ -1985,5 +1985,9 @@
   ],
   "Code/Game/SceneApp/CameraGroundPlane.cpp": [
     "Script_SetGroundPlaneActive"
+  ],
+  "Code/Game/AI/AISystemScripts.cpp": [
+    "Script_AI_SetDisabled",
+    "Script_AI_SetLookAtTarget"
   ]
 }

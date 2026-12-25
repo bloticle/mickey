@@ -8875,5 +8875,18 @@
     "GetActiveCameraHandle": "fn_1_C8A4",
     "ResolveCamera": "fn_1_10910",
     "$engine": "Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopBool"
+  },
+  "Script_AI_SetDisabled": {
+    "Script_AI_SetDisabled": "fn_1_184730",
+    "FindAICharacter": "fn_1_41654",
+    "expectedArgs": "lbl_1_data_FBB4",
+    "$engine": "world Resolve Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopHandle PopBool FindBrain"
+  },
+  "Script_AI_SetLookAtTarget": {
+    "Script_AI_SetLookAtTarget": "fn_1_18518C",
+    "FindAICharacter": "fn_1_41654",
+    "SetLookAtTarget": "fn_1_300FB0",
+    "expectedArgs": "lbl_1_data_FBD4",
+    "$engine": "world Resolve Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopHandle"
   }
 }
