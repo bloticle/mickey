@@ -1,0 +1,47 @@
+{
+ "Code/Engine/Common/FreeHolderIfFlag10.cpp": {
+  "module": "rel",
+  "units": {
+   "fhf10_REL_0029F310": {
+    "start": "0x0029F310",
+    "end": "0x0029F328",
+    "defines": {
+     "FreeHolderIfFlag10": "fn_1_29F310",
+     "FreeMem": "fn_805005C4"
+    }
+   },
+   "fhf10_REL_0029F3EC": {
+    "start": "0x0029F3EC",
+    "end": "0x0029F404",
+    "defines": {
+     "FreeHolderIfFlag10": "fn_1_29F3EC",
+     "FreeMem": "fn_805005C4"
+    }
+   },
+   "fhf10_REL_0029F528": {
+    "start": "0x0029F528",
+    "end": "0x0029F540",
+    "defines": {
+     "FreeHolderIfFlag10": "fn_1_29F528",
+     "FreeMem": "fn_805005C4"
+    }
+   },
+   "fhf10_REL_0029F5E4": {
+    "start": "0x0029F5E4",
+    "end": "0x0029F5FC",
+    "defines": {
+     "FreeHolderIfFlag10": "fn_1_29F5E4",
+     "FreeMem": "fn_805005C4"
+    }
+   },
+   "fhf10_REL_002BAF48": {
+    "start": "0x002BAF48",
+    "end": "0x002BAF60",
+    "defines": {
+     "FreeHolderIfFlag10": "fn_1_2BAF48",
+     "FreeMem": "fn_805005C4"
+    }
+   }
+  }
+ }
+}

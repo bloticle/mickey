@@ -1,0 +1,31 @@
+{
+ "Code/Engine/Common/EnsureShiftCapacity.cpp": {
+  "module": "rel",
+  "units": {
+   "enscap_REL_002B5CFC": {
+    "start": "0x002B5CFC",
+    "end": "0x002B5D24",
+    "defines": {
+     "EnsureShiftCapacity": "fn_1_2B5CFC",
+     "GrowShiftBuf": "fn_1_2C7E8C"
+    }
+   },
+   "enscap_REL_002B61D8": {
+    "start": "0x002B61D8",
+    "end": "0x002B6200",
+    "defines": {
+     "EnsureShiftCapacity": "fn_1_2B61D8",
+     "GrowShiftBuf": "fn_1_2C7FE8"
+    }
+   },
+   "enscap_REL_002C8134": {
+    "start": "0x002C8134",
+    "end": "0x002C815C",
+    "defines": {
+     "EnsureShiftCapacity": "fn_1_2C8134",
+     "GrowShiftBuf": "fn_1_2D0ADC"
+    }
+   }
+  }
+ }
+}

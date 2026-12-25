@@ -1,0 +1,34 @@
+{
+ "Code/Engine/Common/CreateAndInitObjA0.cpp": {
+  "module": "dol",
+  "units": {
+   "crta0_DOL_803E0D94": {
+    "start": "0x803E0D94",
+    "end": "0x803E0E0C",
+    "defines": {
+     "CreateAndInitObjA0": "fn_803E0D94",
+     "CtorObj": "fn_803DD760",
+     "InitObj": "fn_803E0E0C"
+    }
+   },
+   "crta0_DOL_804CF6A0": {
+    "start": "0x804CF6A0",
+    "end": "0x804CF718",
+    "defines": {
+     "CreateAndInitObjA0": "fn_804CF6A0",
+     "CtorObj": "fn_804CF3E8",
+     "InitObj": "fn_804CF718"
+    }
+   },
+   "crta0_DOL_804F34E4": {
+    "start": "0x804F34E4",
+    "end": "0x804F355C",
+    "defines": {
+     "CreateAndInitObjA0": "fn_804F34E4",
+     "CtorObj": "fn_804F31F0",
+     "InitObj": "fn_804F355C"
+    }
+   }
+  }
+ }
+}

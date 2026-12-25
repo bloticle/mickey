@@ -1,0 +1,28 @@
+{
+ "Code/Engine/Common/ShiftLeftU32Array.cpp": {
+  "module": "rel",
+  "units": {
+   "shlarr_REL_00154498": {
+    "start": "0x00154498",
+    "end": "0x001544BC",
+    "defines": {
+     "ShiftLeftU32Array": "fn_1_154498"
+    }
+   },
+   "shlarr_REL_001544C0": {
+    "start": "0x001544C0",
+    "end": "0x001544E4",
+    "defines": {
+     "ShiftLeftU32Array": "fn_1_1544C0"
+    }
+   },
+   "shlarr_REL_001544E8": {
+    "start": "0x001544E8",
+    "end": "0x0015450C",
+    "defines": {
+     "ShiftLeftU32Array": "fn_1_1544E8"
+    }
+   }
+  }
+ }
+}

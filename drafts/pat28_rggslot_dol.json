@@ -1,0 +1,44 @@
+{
+ "Code/Engine/Common/RegisterGlobalSlot.cpp": {
+  "module": "dol",
+  "flags": ["-O4,s", "-use_lmw_stmw", "on"],
+  "units": {
+   "rggslot_DOL_8048B1B0": {
+    "start": "0x8048B1B0",
+    "end": "0x8048B210",
+    "defines": {
+     "RegisterGlobalSlot": "fn_8048B1B0",
+     "GlobalName": "lbl_80696D94",
+     "GlobalBlock": "lbl_807671B0",
+     "RegisterSlot": "fn_8048A274",
+     "GlobalVal": "lbl_80696390",
+     "DtorObj": "fn_800086B8"
+    }
+   },
+   "rggslot_DOL_8048CE30": {
+    "start": "0x8048CE30",
+    "end": "0x8048CE90",
+    "defines": {
+     "RegisterGlobalSlot": "fn_8048CE30",
+     "GlobalName": "lbl_80696E48",
+     "GlobalBlock": "lbl_80767218",
+     "RegisterSlot": "fn_8048A274",
+     "GlobalVal": "lbl_80696390",
+     "DtorObj": "fn_800086B8"
+    }
+   },
+   "rggslot_DOL_8048D744": {
+    "start": "0x8048D744",
+    "end": "0x8048D7A4",
+    "defines": {
+     "RegisterGlobalSlot": "fn_8048D744",
+     "GlobalName": "lbl_80696E98",
+     "GlobalBlock": "lbl_80767238",
+     "RegisterSlot": "fn_8048A274",
+     "GlobalVal": "lbl_80696390",
+     "DtorObj": "fn_800086B8"
+    }
+   }
+  }
+ }
+}

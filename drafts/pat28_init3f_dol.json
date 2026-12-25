@@ -1,0 +1,50 @@
+{
+ "Code/Engine/Common/InitThreeFactoriesAndRegister.cpp": {
+  "module": "dol",
+  "flags": ["-O4,s", "-use_lmw_stmw", "on"],
+  "units": {
+   "init3f_DOL_803F69F4": {
+    "start": "0x803F69F4",
+    "end": "0x803F6A50",
+    "defines": {
+     "InitThreeFactoriesAndRegister": "fn_803F69F4",
+     "GlobalBlock": "lbl_80718098",
+     "MakeFn0": "fn_803EAEB8",
+     "MakeFn1": "fn_80412FC8",
+     "MakeFn2": "fn_803E4E78",
+     "GlobalName": "lbl_8069237C",
+     "GlobalMgr": "lbl_80717EB0",
+     "RegisterSlot": "fn_8048A274"
+    }
+   },
+   "init3f_DOL_803F6CAC": {
+    "start": "0x803F6CAC",
+    "end": "0x803F6D08",
+    "defines": {
+     "InitThreeFactoriesAndRegister": "fn_803F6CAC",
+     "GlobalBlock": "lbl_807180B0",
+     "MakeFn0": "fn_803EAEB8",
+     "MakeFn1": "fn_80412FC8",
+     "MakeFn2": "fn_803E4E78",
+     "GlobalName": "lbl_8069239C",
+     "GlobalMgr": "lbl_80718028",
+     "RegisterSlot": "fn_8048A274"
+    }
+   },
+   "init3f_DOL_804215F0": {
+    "start": "0x804215F0",
+    "end": "0x8042164C",
+    "defines": {
+     "InitThreeFactoriesAndRegister": "fn_804215F0",
+     "GlobalBlock": "lbl_807184D0",
+     "MakeFn0": "fn_80412FC8",
+     "MakeFn1": "fn_8040A81C",
+     "MakeFn2": "fn_803EAEB8",
+     "GlobalName": "lbl_80692DAC",
+     "GlobalMgr": "lbl_80718418",
+     "RegisterSlot": "fn_8048A274"
+    }
+   }
+  }
+ }
+}
