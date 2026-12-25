@@ -1,0 +1,250 @@
+{
+ "Code/Engine/Objects/NullCheckedAdjusterThunk.cpp": {
+  "module": "rel",
+  "units": {
+   "NullCheckedAdjuster_REL_2DD9F8": {
+    "start": "0x2dd9f8",
+    "end": "0x2dda08",
+    "defines": {
+     "Thunk": "fn_1_2DD9F8",
+     "Target": "fn_1_2E05D0",
+     "ADJUST_OFFSET": "12"
+    }
+   },
+   "NullCheckedAdjuster_REL_316FC4": {
+    "start": "0x316fc4",
+    "end": "0x316fd4",
+    "defines": {
+     "Thunk": "fn_1_316FC4",
+     "Target": "fn_1_316D34",
+     "ADJUST_OFFSET": "12"
+    }
+   },
+   "NullCheckedAdjuster_REL_316FE8": {
+    "start": "0x316fe8",
+    "end": "0x316ff8",
+    "defines": {
+     "Thunk": "fn_1_316FE8",
+     "Target": "fn_1_316D24",
+     "ADJUST_OFFSET": "12"
+    }
+   },
+   "NullCheckedAdjuster_REL_349230": {
+    "start": "0x349230",
+    "end": "0x349240",
+    "defines": {
+     "Thunk": "fn_1_349230",
+     "Target": "fn_1_3497C0",
+     "ADJUST_OFFSET": "12"
+    }
+   },
+   "NullCheckedAdjuster_REL_349240": {
+    "start": "0x349240",
+    "end": "0x349250",
+    "defines": {
+     "Thunk": "fn_1_349240",
+     "Target": "fn_1_3497B4",
+     "ADJUST_OFFSET": "12"
+    }
+   },
+   "NullCheckedAdjuster_REL_349250": {
+    "start": "0x349250",
+    "end": "0x349260",
+    "defines": {
+     "Thunk": "fn_1_349250",
+     "Target": "fn_1_3497D4",
+     "ADJUST_OFFSET": "12"
+    }
+   },
+   "NullCheckedAdjuster_REL_349260": {
+    "start": "0x349260",
+    "end": "0x349270",
+    "defines": {
+     "Thunk": "fn_1_349260",
+     "Target": "fn_1_3497C8",
+     "ADJUST_OFFSET": "12"
+    }
+   },
+   "NullCheckedAdjuster_REL_37283C": {
+    "start": "0x37283c",
+    "end": "0x37284c",
+    "defines": {
+     "Thunk": "fn_1_37283C",
+     "Target": "fn_1_375D44",
+     "ADJUST_OFFSET": "12"
+    }
+   },
+   "NullCheckedAdjuster_REL_37284C": {
+    "start": "0x37284c",
+    "end": "0x37285c",
+    "defines": {
+     "Thunk": "fn_1_37284C",
+     "Target": "fn_1_375D4C",
+     "ADJUST_OFFSET": "12"
+    }
+   },
+   "NullCheckedAdjuster_REL_37285C": {
+    "start": "0x37285c",
+    "end": "0x37286c",
+    "defines": {
+     "Thunk": "fn_1_37285C",
+     "Target": "fn_1_375D30",
+     "ADJUST_OFFSET": "12"
+    }
+   },
+   "NullCheckedAdjuster_REL_37286C": {
+    "start": "0x37286c",
+    "end": "0x37287c",
+    "defines": {
+     "Thunk": "fn_1_37286C",
+     "Target": "fn_1_375D38",
+     "ADJUST_OFFSET": "12"
+    }
+   },
+   "NullCheckedAdjuster_REL_378E68": {
+    "start": "0x378e68",
+    "end": "0x378e78",
+    "defines": {
+     "Thunk": "fn_1_378E68",
+     "Target": "fn_1_3786F0",
+     "ADJUST_OFFSET": "12"
+    }
+   },
+   "NullCheckedAdjuster_REL_37C330": {
+    "start": "0x37c330",
+    "end": "0x37c340",
+    "defines": {
+     "Thunk": "fn_1_37C330",
+     "Target": "fn_1_37B7DC",
+     "ADJUST_OFFSET": "12"
+    }
+   },
+   "NullCheckedAdjuster_REL_37C354": {
+    "start": "0x37c354",
+    "end": "0x37c364",
+    "defines": {
+     "Thunk": "fn_1_37C354",
+     "Target": "fn_1_37B7CC",
+     "ADJUST_OFFSET": "12"
+    }
+   },
+   "NullCheckedAdjuster_REL_37C378": {
+    "start": "0x37c378",
+    "end": "0x37c388",
+    "defines": {
+     "Thunk": "fn_1_37C378",
+     "Target": "fn_1_37B7BC",
+     "ADJUST_OFFSET": "12"
+    }
+   },
+   "NullCheckedAdjuster_REL_37C39C": {
+    "start": "0x37c39c",
+    "end": "0x37c3ac",
+    "defines": {
+     "Thunk": "fn_1_37C39C",
+     "Target": "fn_1_37EA84",
+     "ADJUST_OFFSET": "12"
+    }
+   },
+   "NullCheckedAdjuster_REL_37C3AC": {
+    "start": "0x37c3ac",
+    "end": "0x37c3bc",
+    "defines": {
+     "Thunk": "fn_1_37C3AC",
+     "Target": "fn_1_37EA80",
+     "ADJUST_OFFSET": "12"
+    }
+   },
+   "NullCheckedAdjuster_REL_37C3BC": {
+    "start": "0x37c3bc",
+    "end": "0x37c3cc",
+    "defines": {
+     "Thunk": "fn_1_37C3BC",
+     "Target": "fn_1_37EA78",
+     "ADJUST_OFFSET": "12"
+    }
+   },
+   "NullCheckedAdjuster_REL_37C3CC": {
+    "start": "0x37c3cc",
+    "end": "0x37c3dc",
+    "defines": {
+     "Thunk": "fn_1_37C3CC",
+     "Target": "fn_1_37E9E8",
+     "ADJUST_OFFSET": "12"
+    }
+   },
+   "NullCheckedAdjuster_REL_37C3DC": {
+    "start": "0x37c3dc",
+    "end": "0x37c3ec",
+    "defines": {
+     "Thunk": "fn_1_37C3DC",
+     "Target": "fn_1_37EAD4",
+     "ADJUST_OFFSET": "12"
+    }
+   },
+   "NullCheckedAdjuster_REL_37C3EC": {
+    "start": "0x37c3ec",
+    "end": "0x37c3fc",
+    "defines": {
+     "Thunk": "fn_1_37C3EC",
+     "Target": "fn_1_37EA8C",
+     "ADJUST_OFFSET": "12"
+    }
+   },
+   "NullCheckedAdjuster_REL_380E8C": {
+    "start": "0x380e8c",
+    "end": "0x380e9c",
+    "defines": {
+     "Thunk": "fn_1_380E8C",
+     "Target": "fn_1_37FB28",
+     "ADJUST_OFFSET": "12"
+    }
+   },
+   "NullCheckedAdjuster_REL_380EB0": {
+    "start": "0x380eb0",
+    "end": "0x380ec0",
+    "defines": {
+     "Thunk": "fn_1_380EB0",
+     "Target": "fn_1_37FB18",
+     "ADJUST_OFFSET": "12"
+    }
+   },
+   "NullCheckedAdjuster_REL_380ED4": {
+    "start": "0x380ed4",
+    "end": "0x380ee4",
+    "defines": {
+     "Thunk": "fn_1_380ED4",
+     "Target": "fn_1_37FB08",
+     "ADJUST_OFFSET": "12"
+    }
+   },
+   "NullCheckedAdjuster_REL_38518C": {
+    "start": "0x38518c",
+    "end": "0x38519c",
+    "defines": {
+     "Thunk": "fn_1_38518C",
+     "Target": "fn_1_3865B8",
+     "ADJUST_OFFSET": "12"
+    }
+   },
+   "NullCheckedAdjuster_REL_38519C": {
+    "start": "0x38519c",
+    "end": "0x3851ac",
+    "defines": {
+     "Thunk": "fn_1_38519C",
+     "Target": "fn_1_3865C0",
+     "ADJUST_OFFSET": "12"
+    }
+   },
+   "NullCheckedAdjuster_REL_3C8934": {
+    "start": "0x3c8934",
+    "end": "0x3c8944",
+    "defines": {
+     "Thunk": "fn_1_3C8934",
+     "Target": "fn_1_3C835C",
+     "ADJUST_OFFSET": "12"
+    }
+   }
+  }
+ }
+}

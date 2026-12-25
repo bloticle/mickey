@@ -2,14 +2,14 @@
 
 Counts cover linked source ranges in the mixed build. Eight bytes of DOL zero-initialized arena state are excluded from file totals. The REL exception index remains unrecovered. Offsets and addresses are hexadecimal. BSS occupies no file bytes.
 
-**2,485,312 of 14,124,120 file bytes** are attributed to linked source (17.5962%). Both binaries still depend on retail objects.
+**2,487,972 of 14,124,120 file bytes** are attributed to linked source (17.6151%). Both binaries still depend on retail objects.
 
 | Target | Recovered | Remaining |
 |---|---:|---:|
-| sys/main.dol | 713,420 | 6,605,076 |
-| files/MickeyF213923.213924.rel | 1,771,892 | 5,033,732 |
+| sys/main.dol | 714,296 | 6,604,200 |
+| files/MickeyF213923.213924.rel | 1,773,676 | 5,031,948 |
 
-Named source files account for 1,135,896 REL code bytes. Another 290,384 bytes come from shared implementations whose class identities are unresolved.
+Named source files account for 1,137,680 REL code bytes. Another 290,384 bytes come from shared implementations whose class identities are unresolved.
 
 ## Unidentified REL classes
 
@@ -240,8 +240,10 @@ Named source files account for 1,135,896 REL code bytes. Another 290,384 bytes c
 | [PointerArrayAddFirstEmpty.cpp](Code/Engine/Containers/PointerArrayAddFirstEmpty.cpp) | 564 |
 | [FourWordEqual.cpp](Code/Engine/FourWordEqual.cpp) | 560 |
 | [IndexedPairLookup.cpp](Code/Engine/IndexedPairLookup.cpp) | 552 |
+| [ForwardArg2ToArg1.cpp](Code/Engine/Objects/ForwardArg2ToArg1.cpp) | 544 |
 | [JigsawEvents.cpp](Code/Engine/Scripting/JigsawEvents.cpp) | 528 |
 | [PlayerPickupComponent.cpp](Code/Engine/Components/PlayerPickupComponent.cpp) | 520 |
+| [VtableZeroInit8C10.cpp](Code/Engine/Objects/VtableZeroInit8C10.cpp) | 512 |
 | [RetainedListAddHead.cpp](Code/Engine/Containers/RetainedListAddHead.cpp) | 504 |
 | [GlobalRegistration.cpp](Code/Engine/Objects/GlobalRegistration.cpp) | 496 |
 | [StartupGlobals.cpp](Code/Engine/StartupGlobals.cpp) | 488 |
@@ -249,6 +251,7 @@ Named source files account for 1,135,896 REL code bytes. Another 290,384 bytes c
 | [lfunc_gaps.c](Code/Engine/Scripting/Lua/lfunc_gaps.c) | 468 |
 | [NameLength.cpp](Code/Engine/NameLength.cpp) | 448 |
 | [lstrlib_case.c](Code/Engine/Scripting/Lua/lstrlib_case.c) | 448 |
+| [NullCheckedAdjusterThunk.cpp](Code/Engine/Objects/NullCheckedAdjusterThunk.cpp) | 432 |
 | [BucketMapInit.cpp](Code/Engine/Containers/BucketMapInit.cpp) | 420 |
 | [lzio.cpp](Code/Engine/Scripting/Lua/lzio.cpp) | 420 |
 | [PointerArrayReserve.cpp](Code/Engine/Containers/PointerArrayReserve.cpp) | 416 |
@@ -270,6 +273,7 @@ Named source files account for 1,135,896 REL code bytes. Another 290,384 bytes c
 | [ObjectDestructors.cpp](Code/Engine/Containers/ObjectDestructors.cpp) | 304 |
 | [Kaim_4171B0.cpp](Code/ThirdParty/Kynapse/Kaim_4171B0.cpp) | 304 |
 | [NameCopy.cpp](Code/Engine/NameCopy.cpp) | 300 |
+| [ForwardArg1ToArg0.cpp](Code/Engine/Objects/ForwardArg1ToArg0.cpp) | 296 |
 | [EntityLookup.cpp](Code/Engine/Entities/EntityLookup.cpp) | 292 |
 | [DerivedForwarding.cpp](Code/Engine/Objects/DerivedForwarding.cpp) | 288 |
 | [RuntimeType.cpp](Code/Engine/RuntimeType.cpp) | 280 |
@@ -354,7 +358,7 @@ Named source files account for 1,135,896 REL code bytes. Another 290,384 bytes c
 | Region | File offset | Address | Bytes | Recovered |
 |---|---:|---:|---:|---:|
 | header + table | 00000000 |  | 324 | 0 |
-| section 1 (code) | 00000144 |  | 4899484 | 1427740 |
+| section 1 (code) | 00000144 |  | 4899484 | 1429524 |
 | section 2 | 004AC3E0 |  | 170712 | 153752 |
 | section 3 | 004D5EB8 |  | 276 | 4 |
 | section 4 | 004D5FCC |  | 12 | 8 |
@@ -369,7 +373,7 @@ Named source files account for 1,135,896 REL code bytes. Another 290,384 bytes c
 |---|---:|---:|---:|---:|
 | header | 00000000 |  | 256 | 0 |
 | slot 0 | 00000100 | 80004000 | 10048 | 228 |
-| slot 1 | 00002840 | 80006AE0 | 6568640 | 712824 |
+| slot 1 | 00002840 | 80006AE0 | 6568640 | 713700 |
 | slot 7 | 00646300 | 80006740 | 384 | 0 |
 | slot 8 | 00646480 | 800068C0 | 544 | 0 |
 | slot 9 | 006466A0 | 8064A5A0 | 3424 | 4 |

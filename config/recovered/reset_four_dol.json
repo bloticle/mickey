@@ -1,0 +1,128 @@
+{
+ "Code/Engine/Objects/ResetWithFourCalls.cpp": {
+  "module": "dol",
+  "units": {
+   "ResetWithFourCalls_800416B0": {
+    "start": "0x800416b0",
+    "end": "0x800416f4",
+    "defines": {
+     "Reset": "fn_800416B0",
+     "Step1": "fn_8008D644",
+     "Step2": "fn_8008B2C8",
+     "Step3": "fn_800249D0",
+     "Step4": "fn_80041660"
+    }
+   },
+   "ResetWithFourCalls_800416F4": {
+    "start": "0x800416f4",
+    "end": "0x80041738",
+    "defines": {
+     "Reset": "fn_800416F4",
+     "Step1": "fn_8008D644",
+     "Step2": "fn_8008B2C8",
+     "Step3": "fn_800249D4",
+     "Step4": "fn_80041660"
+    }
+   },
+   "ResetWithFourCalls_80041738": {
+    "start": "0x80041738",
+    "end": "0x8004177c",
+    "defines": {
+     "Reset": "fn_80041738",
+     "Step1": "fn_8008D644",
+     "Step2": "fn_8008B2C8",
+     "Step3": "fn_80023BC0",
+     "Step4": "fn_80041660"
+    }
+   },
+   "ResetWithFourCalls_800417E8": {
+    "start": "0x800417e8",
+    "end": "0x8004182c",
+    "defines": {
+     "Reset": "fn_800417E8",
+     "Step1": "fn_8008D644",
+     "Step2": "fn_8008B2C8",
+     "Step3": "fn_80023DF0",
+     "Step4": "fn_80041660"
+    }
+   },
+   "ResetWithFourCalls_8004182C": {
+    "start": "0x8004182c",
+    "end": "0x80041870",
+    "defines": {
+     "Reset": "fn_8004182C",
+     "Step1": "fn_8008D644",
+     "Step2": "fn_8008B2C8",
+     "Step3": "fn_80023F68",
+     "Step4": "fn_80041660"
+    }
+   },
+   "ResetWithFourCalls_80041870": {
+    "start": "0x80041870",
+    "end": "0x800418b4",
+    "defines": {
+     "Reset": "fn_80041870",
+     "Step1": "fn_8008D644",
+     "Step2": "fn_8008B2C8",
+     "Step3": "fn_800249E0",
+     "Step4": "fn_80041660"
+    }
+   },
+   "ResetWithFourCalls_800418B4": {
+    "start": "0x800418b4",
+    "end": "0x800418f8",
+    "defines": {
+     "Reset": "fn_800418B4",
+     "Step1": "fn_8008D644",
+     "Step2": "fn_8008B2C8",
+     "Step3": "floor",
+     "Step4": "fn_80041660"
+    }
+   },
+   "ResetWithFourCalls_800418F8": {
+    "start": "0x800418f8",
+    "end": "0x8004193c",
+    "defines": {
+     "Reset": "fn_800418F8",
+     "Step1": "fn_8008D644",
+     "Step2": "fn_8008B2C8",
+     "Step3": "fn_800249E8",
+     "Step4": "fn_80041660"
+    }
+   },
+   "ResetWithFourCalls_80041A80": {
+    "start": "0x80041a80",
+    "end": "0x80041ac4",
+    "defines": {
+     "Reset": "fn_80041A80",
+     "Step1": "fn_8008D644",
+     "Step2": "fn_8008B2C8",
+     "Step3": "fn_80024794",
+     "Step4": "fn_80041660"
+    }
+   },
+   "ResetWithFourCalls_80041AC4": {
+    "start": "0x80041ac4",
+    "end": "0x80041b08",
+    "defines": {
+     "Reset": "fn_80041AC4",
+     "Step1": "fn_8008D644",
+     "Step2": "fn_8008B2C8",
+     "Step3": "fn_800071F0",
+     "Step4": "fn_80041660"
+    }
+   },
+   "ResetWithFourCalls_80041B08": {
+    "start": "0x80041b08",
+    "end": "0x80041b4c",
+    "defines": {
+     "Reset": "fn_80041B08",
+     "Step1": "fn_8008D644",
+     "Step2": "fn_8008B2C8",
+     "Step3": "fn_80024860",
+     "Step4": "fn_80041660"
+    }
+   }
+  }
+ }
+}

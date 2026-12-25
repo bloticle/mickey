@@ -1,0 +1,135 @@
+{
+ "Code/Engine/Objects/ForwardArg1ToArg0.cpp": {
+  "module": "dol",
+  "units": {
+   "ForwardArg1To0_DOL_80071C84": {
+    "start": "0x80071c84",
+    "end": "0x80071c8c",
+    "defines": {
+     "Thunk": "fn_80071C84",
+     "Target": "fn_80112E34"
+    }
+   },
+   "ForwardArg1To0_DOL_800726D0": {
+    "start": "0x800726d0",
+    "end": "0x800726d8",
+    "defines": {
+     "Thunk": "fn_800726D0",
+     "Target": "fn_80112E3C"
+    }
+   },
+   "ForwardArg1To0_DOL_800738EC": {
+    "start": "0x800738ec",
+    "end": "0x800738f4",
+    "defines": {
+     "Thunk": "fn_800738EC",
+     "Target": "fn_80071788"
+    }
+   },
+   "ForwardArg1To0_DOL_800C386C": {
+    "start": "0x800c386c",
+    "end": "0x800c3874",
+    "defines": {
+     "Thunk": "fn_800C386C",
+     "Target": "fn_800C3874"
+    }
+   },
+   "ForwardArg1To0_DOL_800CA0EC": {
+    "start": "0x800ca0ec",
+    "end": "0x800ca0f4",
+    "defines": {
+     "Thunk": "fn_800CA0EC",
+     "Target": "fn_80112E34"
+    }
+   },
+   "ForwardArg1To0_DOL_800CA0F4": {
+    "start": "0x800ca0f4",
+    "end": "0x800ca0fc",
+    "defines": {
+     "Thunk": "fn_800CA0F4",
+     "Target": "fn_80112E3C"
+    }
+   },
+   "ForwardArg1To0_DOL_800CA104": {
+    "start": "0x800ca104",
+    "end": "0x800ca10c",
+    "defines": {
+     "Thunk": "fn_800CA104",
+     "Target": "fn_800CA10C"
+    }
+   },
+   "ForwardArg1To0_DOL_800E0DDC": {
+    "start": "0x800e0ddc",
+    "end": "0x800e0de4",
+    "defines": {
+     "Thunk": "fn_800E0DDC",
+     "Target": "fn_800E0DE4"
+    }
+   },
+   "ForwardArg1To0_DOL_800E0F98": {
+    "start": "0x800e0f98",
+    "end": "0x800e0fa0",
+    "defines": {
+     "Thunk": "fn_800E0F98",
+     "Target": "fn_800E0FA0"
+    }
+   },
+   "ForwardArg1To0_DOL_80118570": {
+    "start": "0x80118570",
+    "end": "0x80118578",
+    "defines": {
+     "Thunk": "fn_80118570",
+     "Target": "fn_80122080"
+    }
+   },
+   "ForwardArg1To0_DOL_80306390": {
+    "start": "0x80306390",
+    "end": "0x80306398",
+    "defines": {
+     "Thunk": "fn_80306390",
+     "Target": "fn_80317530"
+    }
+   },
+   "ForwardArg1To0_DOL_803063A0": {
+    "start": "0x803063a0",
+    "end": "0x803063a8",
+    "defines": {
+     "Thunk": "fn_803063A0",
+     "Target": "fn_803174D0"
+    }
+   },
+   "ForwardArg1To0_DOL_80308260": {
+    "start": "0x80308260",
+    "end": "0x80308268",
+    "defines": {
+     "Thunk": "fn_80308260",
+     "Target": "fn_80317530"
+    }
+   },
+   "ForwardArg1To0_DOL_80308270": {
+    "start": "0x80308270",
+    "end": "0x80308278",
+    "defines": {
+     "Thunk": "fn_80308270",
+     "Target": "fn_803174D0"
+    }
+   },
+   "ForwardArg1To0_DOL_804A033C": {
+    "start": "0x804a033c",
+    "end": "0x804a0344",
+    "defines": {
+     "Thunk": "fn_804A033C",
+     "Target": "fn_805005C4"
+    }
+   },
+   "ForwardArg1To0_DOL_8061DD5C": {
+    "start": "0x8061dd5c",
+    "end": "0x8061dd64",
+    "defines": {
+     "Thunk": "fn_8061DD5C",
+     "Target": "fn_805F88D0"
+    }
+   }
+  }
+ }
+}

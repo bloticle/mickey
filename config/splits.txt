@@ -5042,6 +5042,39 @@ Code/ThirdParty/Scaleform/ScriptPrototype_80041544.cpp:
 Code/ThirdParty/Scaleform/ScriptObject_800415B4.cpp:
     .text start:0x800415B4 end:0x8004161C
 
+Code/Engine/Objects/ResetWithFourCalls_800416B0.cpp:
+    .text start:0x800416B0 end:0x800416F4
+
+Code/Engine/Objects/ResetWithFourCalls_800416F4.cpp:
+    .text start:0x800416F4 end:0x80041738
+
+Code/Engine/Objects/ResetWithFourCalls_80041738.cpp:
+    .text start:0x80041738 end:0x8004177C
+
+Code/Engine/Objects/ResetWithFourCalls_800417E8.cpp:
+    .text start:0x800417E8 end:0x8004182C
+
+Code/Engine/Objects/ResetWithFourCalls_8004182C.cpp:
+    .text start:0x8004182C end:0x80041870
+
+Code/Engine/Objects/ResetWithFourCalls_80041870.cpp:
+    .text start:0x80041870 end:0x800418B4
+
+Code/Engine/Objects/ResetWithFourCalls_800418B4.cpp:
+    .text start:0x800418B4 end:0x800418F8
+
+Code/Engine/Objects/ResetWithFourCalls_800418F8.cpp:
+    .text start:0x800418F8 end:0x8004193C
+
+Code/Engine/Objects/ResetWithFourCalls_80041A80.cpp:
+    .text start:0x80041A80 end:0x80041AC4
+
+Code/Engine/Objects/ResetWithFourCalls_80041AC4.cpp:
+    .text start:0x80041AC4 end:0x80041B08
+
+Code/Engine/Objects/ResetWithFourCalls_80041B08.cpp:
+    .text start:0x80041B08 end:0x80041B4C
+
 Code/Engine/MarkInitialized_80041E00.cpp:
     .text start:0x80041E00 end:0x80041E38
 
@@ -6395,11 +6428,17 @@ Code/Engine/Objects/ForwardThunk_DOL_80071C14.cpp:
 Code/Engine/Objects/ConstructBinding_80071C28.cpp:
     .text start:0x80071C28 end:0x80071C84
 
+Code/Engine/Objects/ForwardArg1To0_DOL_80071C84.cpp:
+    .text start:0x80071C84 end:0x80071C8C
+
 Code/Engine/Containers/ChainedHashInsert_800722A8.cpp:
     .text start:0x800722A8 end:0x800723C4
 
 Code/Engine/Containers/HashSetExpand_800723E0.cpp:
     .text start:0x800723E0 end:0x8007241C
+
+Code/Engine/Objects/ForwardArg1To0_DOL_800726D0.cpp:
+    .text start:0x800726D0 end:0x800726D8
 
 Code/Engine/Objects/AssignRetained_80072F18.cpp:
     .text start:0x80072F18 end:0x80072F74
@@ -6424,6 +6463,9 @@ Code/Engine/Objects/ForwardThunk_DOL_800738DC.cpp:
 
 Code/Engine/Objects/ForwardThunk_DOL_800738E0.cpp:
     .text start:0x800738E0 end:0x800738E4
+
+Code/Engine/Objects/ForwardArg1To0_DOL_800738EC.cpp:
+    .text start:0x800738EC end:0x800738F4
 
 Code/Engine/Objects/ForwardThunk_DOL_8007391C.cpp:
     .text start:0x8007391C end:0x80073920
@@ -8345,6 +8387,9 @@ Code/Engine/Objects/ForwardThunk_DOL_800C3864.cpp:
 Code/Engine/Objects/ForwardThunk_DOL_800C3868.cpp:
     .text start:0x800C3868 end:0x800C386C
 
+Code/Engine/Objects/ForwardArg1To0_DOL_800C386C.cpp:
+    .text start:0x800C386C end:0x800C3874
+
 Code/Engine/Containers/ScatterNodeCopy_800C4FBC.cpp:
     .text start:0x800C4FBC end:0x800C5004
 
@@ -8398,6 +8443,15 @@ Code/Engine/NiSystem/DestroyDerived_800CA08C.cpp:
 
 Code/Engine/Objects/ForwardThunk_DOL_800CA0E8.cpp:
     .text start:0x800CA0E8 end:0x800CA0EC
+
+Code/Engine/Objects/ForwardArg1To0_DOL_800CA0EC.cpp:
+    .text start:0x800CA0EC end:0x800CA0F4
+
+Code/Engine/Objects/ForwardArg1To0_DOL_800CA0F4.cpp:
+    .text start:0x800CA0F4 end:0x800CA0FC
+
+Code/Engine/Objects/ForwardArg1To0_DOL_800CA104.cpp:
+    .text start:0x800CA104 end:0x800CA10C
 
 Code/Engine/Objects/ForwardThunk_DOL_800CA384.cpp:
     .text start:0x800CA384 end:0x800CA388
@@ -9050,6 +9104,9 @@ Code/Engine/Objects/ForwardThunk_DOL_800E0DD4.cpp:
 Code/Engine/Objects/ForwardThunk_DOL_800E0DD8.cpp:
     .text start:0x800E0DD8 end:0x800E0DDC
 
+Code/Engine/Objects/ForwardArg1To0_DOL_800E0DDC.cpp:
+    .text start:0x800E0DDC end:0x800E0DE4
+
 Code/Engine/Objects/ForwardThunk_DOL_800E0F8C.cpp:
     .text start:0x800E0F8C end:0x800E0F90
 
@@ -9058,6 +9115,9 @@ Code/Engine/Objects/ForwardThunk_DOL_800E0F90.cpp:
 
 Code/Engine/Objects/ForwardThunk_DOL_800E0F94.cpp:
     .text start:0x800E0F94 end:0x800E0F98
+
+Code/Engine/Objects/ForwardArg1To0_DOL_800E0F98.cpp:
+    .text start:0x800E0F98 end:0x800E0FA0
 
 Code/Engine/Objects/AdjusterExtra_DOL_800E1058.cpp:
     .text start:0x800E1058 end:0x800E1060
@@ -10099,6 +10159,9 @@ Code/Engine/Objects/ForwardThunk_DOL_80117040.cpp:
 
 Code/Engine/Containers/DestroyMemberAndFree_80117D24.cpp:
     .text start:0x80117D24 end:0x80117D74
+
+Code/Engine/Objects/ForwardArg1To0_DOL_80118570.cpp:
+    .text start:0x80118570 end:0x80118578
 
 Code/Engine/Objects/ForwardThunk_DOL_801185C4.cpp:
     .text start:0x801185C4 end:0x801185C8
@@ -13943,6 +14006,12 @@ Code/Engine/Objects/AdjusterExtra_DOL_80305F70.cpp:
 Code/Engine/BumpAndRefresh_803061F0.cpp:
     .text start:0x803061F0 end:0x80306234
 
+Code/Engine/Objects/ForwardArg1To0_DOL_80306390.cpp:
+    .text start:0x80306390 end:0x80306398
+
+Code/Engine/Objects/ForwardArg1To0_DOL_803063A0.cpp:
+    .text start:0x803063A0 end:0x803063A8
+
 Code/Engine/BumpAndClear_803063B0.cpp:
     .text start:0x803063B0 end:0x803063F8
 
@@ -13972,6 +14041,12 @@ Code/Engine/Objects/AdjusterExtra_DOL_803069F0.cpp:
 
 Code/Engine/Containers/DestroyAndFree_80306B80.cpp:
     .text start:0x80306B80 end:0x80306BD8
+
+Code/Engine/Objects/ForwardArg1To0_DOL_80308260.cpp:
+    .text start:0x80308260 end:0x80308268
+
+Code/Engine/Objects/ForwardArg1To0_DOL_80308270.cpp:
+    .text start:0x80308270 end:0x80308278
 
 Code/Engine/Objects/AdjusterExtra_DOL_80309AD0.cpp:
     .text start:0x80309AD0 end:0x80309AD8
@@ -20162,6 +20237,9 @@ Code/Engine/Objects/ForwardThunk_DOL_804A0070.cpp:
 Code/Engine/Objects/ForwardThunk_DOL_804A0338.cpp:
     .text start:0x804A0338 end:0x804A033C
 
+Code/Engine/Objects/ForwardArg1To0_DOL_804A033C.cpp:
+    .text start:0x804A033C end:0x804A0344
+
 Code/Engine/Objects/ForwardThunk_DOL_804A0524.cpp:
     .text start:0x804A0524 end:0x804A0528
 
@@ -23968,6 +24046,9 @@ Code/Engine/Objects/ForwardThunk_DOL_80608974.cpp:
 
 Code/Engine/Objects/CallFour_8060CF9C.cpp:
     .text start:0x8060CF9C end:0x8060CFC8
+
+Code/Engine/Objects/ForwardArg1To0_DOL_8061DD5C.cpp:
+    .text start:0x8061DD5C end:0x8061DD64
 
 Code/Engine/ReleaseObject_80626870.cpp:
     .text start:0x80626870 end:0x806268B0
