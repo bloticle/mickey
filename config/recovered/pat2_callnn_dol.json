@@ -1,0 +1,169 @@
+{
+ "Code/Engine/Objects/CallMemberIfNonNull.cpp": {
+  "module": "dol",
+  "units": {
+   "CallMemberIfNonNull_DOL_800D40E4": {
+    "start": "0x800d40e4",
+    "end": "0x800d40f8",
+    "defines": {
+     "CallMemberIfNonNull": "fn_800D40E4",
+     "MEMBER_OFFSET": "20",
+     "Target": "fn_800D4714"
+    }
+   },
+   "CallMemberIfNonNull_DOL_800D40F8": {
+    "start": "0x800d40f8",
+    "end": "0x800d410c",
+    "defines": {
+     "CallMemberIfNonNull": "fn_800D40F8",
+     "MEMBER_OFFSET": "20",
+     "Target": "fn_800D4A28"
+    }
+   },
+   "CallMemberIfNonNull_DOL_80115E04": {
+    "start": "0x80115e04",
+    "end": "0x80115e18",
+    "defines": {
+     "CallMemberIfNonNull": "fn_80115E04",
+     "MEMBER_OFFSET": "8",
+     "Target": "fn_80115C20"
+    }
+   },
+   "CallMemberIfNonNull_DOL_80116170": {
+    "start": "0x80116170",
+    "end": "0x80116184",
+    "defines": {
+     "CallMemberIfNonNull": "fn_80116170",
+     "MEMBER_OFFSET": "0",
+     "Target": "fn_80115C20"
+    }
+   },
+   "CallMemberIfNonNull_DOL_803D4CA4": {
+    "start": "0x803d4ca4",
+    "end": "0x803d4cb8",
+    "defines": {
+     "CallMemberIfNonNull": "fn_803D4CA4",
+     "MEMBER_OFFSET": "36",
+     "Target": "fn_803D41F0"
+    }
+   },
+   "CallMemberIfNonNull_DOL_803D5A08": {
+    "start": "0x803d5a08",
+    "end": "0x803d5a1c",
+    "defines": {
+     "CallMemberIfNonNull": "fn_803D5A08",
+     "MEMBER_OFFSET": "16",
+     "Target": "fn_803D41F0"
+    }
+   },
+   "CallMemberIfNonNull_DOL_803D7F8C": {
+    "start": "0x803d7f8c",
+    "end": "0x803d7fa0",
+    "defines": {
+     "CallMemberIfNonNull": "fn_803D7F8C",
+     "MEMBER_OFFSET": "36",
+     "Target": "fn_803D745C"
+    }
+   },
+   "CallMemberIfNonNull_DOL_803D906C": {
+    "start": "0x803d906c",
+    "end": "0x803d9080",
+    "defines": {
+     "CallMemberIfNonNull": "fn_803D906C",
+     "MEMBER_OFFSET": "28",
+     "Target": "fn_803D745C"
+    }
+   },
+   "CallMemberIfNonNull_DOL_803E969C": {
+    "start": "0x803e969c",
+    "end": "0x803e96b0",
+    "defines": {
+     "CallMemberIfNonNull": "fn_803E969C",
+     "MEMBER_OFFSET": "36",
+     "Target": "fn_803E8C7C"
+    }
+   },
+   "CallMemberIfNonNull_DOL_803EA80C": {
+    "start": "0x803ea80c",
+    "end": "0x803ea820",
+    "defines": {
+     "CallMemberIfNonNull": "fn_803EA80C",
+     "MEMBER_OFFSET": "16",
+     "Target": "fn_803E8C7C"
+    }
+   },
+   "CallMemberIfNonNull_DOL_80405830": {
+    "start": "0x80405830",
+    "end": "0x80405844",
+    "defines": {
+     "CallMemberIfNonNull": "fn_80405830",
+     "MEMBER_OFFSET": "44",
+     "Target": "fn_803E8C7C"
+    }
+   },
+   "CallMemberIfNonNull_DOL_80407C54": {
+    "start": "0x80407c54",
+    "end": "0x80407c68",
+    "defines": {
+     "CallMemberIfNonNull": "fn_80407C54",
+     "MEMBER_OFFSET": "28",
+     "Target": "fn_803E8C7C"
+    }
+   },
+   "CallMemberIfNonNull_DOL_80408C84": {
+    "start": "0x80408c84",
+    "end": "0x80408c98",
+    "defines": {
+     "CallMemberIfNonNull": "fn_80408C84",
+     "MEMBER_OFFSET": "36",
+     "Target": "fn_8040A3C4"
+    }
+   },
+   "CallMemberIfNonNull_DOL_80409A3C": {
+    "start": "0x80409a3c",
+    "end": "0x80409a50",
+    "defines": {
+     "CallMemberIfNonNull": "fn_80409A3C",
+     "MEMBER_OFFSET": "24",
+     "Target": "fn_8040A3C4"
+    }
+   },
+   "CallMemberIfNonNull_DOL_80411748": {
+    "start": "0x80411748",
+    "end": "0x8041175c",
+    "defines": {
+     "CallMemberIfNonNull": "fn_80411748",
+     "MEMBER_OFFSET": "36",
+     "Target": "fn_80412BAC"
+    }
+   },
+   "CallMemberIfNonNull_DOL_80412258": {
+    "start": "0x80412258",
+    "end": "0x8041226c",
+    "defines": {
+     "CallMemberIfNonNull": "fn_80412258",
+     "MEMBER_OFFSET": "28",
+     "Target": "fn_80412BAC"
+    }
+   },
+   "CallMemberIfNonNull_DOL_804231F8": {
+    "start": "0x804231f8",
+    "end": "0x8042320c",
+    "defines": {
+     "CallMemberIfNonNull": "fn_804231F8",
+     "MEMBER_OFFSET": "68",
+     "Target": "fn_80421A70"
+    }
+   },
+   "CallMemberIfNonNull_DOL_80423FB8": {
+    "start": "0x80423fb8",
+    "end": "0x80423fcc",
+    "defines": {
+     "CallMemberIfNonNull": "fn_80423FB8",
+     "MEMBER_OFFSET": "44",
+     "Target": "fn_80421A70"
+    }
+   }
+  }
+ }
+}

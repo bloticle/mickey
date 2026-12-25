@@ -1,0 +1,25 @@
+{
+ "Code/Engine/Objects/GetNestedWordOrNull.cpp": {
+  "module": "rel",
+  "units": {
+   "GetNestedWordOrNull_REL_A525C": {
+    "start": "0xa525c",
+    "end": "0xa5278",
+    "defines": {
+     "GetNestedWordOrNull": "fn_1_A525C",
+     "OFFSET_A": "92",
+     "OFFSET_B": "12"
+    }
+   },
+   "GetNestedWordOrNull_REL_290900": {
+    "start": "0x290900",
+    "end": "0x29091c",
+    "defines": {
+     "GetNestedWordOrNull": "fn_1_290900",
+     "OFFSET_A": "4",
+     "OFFSET_B": "0"
+    }
+   }
+  }
+ }
+}

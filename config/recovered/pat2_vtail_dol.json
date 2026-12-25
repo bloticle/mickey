@@ -1,0 +1,119 @@
+{
+ "Code/Engine/Objects/VirtualTailCall.cpp": {
+  "module": "dol",
+  "units": {
+   "VirtualTailCall_DOL_800780F8": {
+    "start": "0x800780f8",
+    "end": "0x80078108",
+    "defines": {
+     "VirtualTailCall": "fn_800780F8",
+     "VTABLE_INDEX": "3"
+    }
+   },
+   "VirtualTailCall_DOL_80152E84": {
+    "start": "0x80152e84",
+    "end": "0x80152e94",
+    "defines": {
+     "VirtualTailCall": "fn_80152E84",
+     "VTABLE_INDEX": "18"
+    }
+   },
+   "VirtualTailCall_DOL_80156784": {
+    "start": "0x80156784",
+    "end": "0x80156794",
+    "defines": {
+     "VirtualTailCall": "fn_80156784",
+     "VTABLE_INDEX": "11"
+    }
+   },
+   "VirtualTailCall_DOL_8021DC3C": {
+    "start": "0x8021dc3c",
+    "end": "0x8021dc4c",
+    "defines": {
+     "VirtualTailCall": "fn_8021DC3C",
+     "VTABLE_INDEX": "26"
+    }
+   },
+   "VirtualTailCall_DOL_802860E0": {
+    "start": "0x802860e0",
+    "end": "0x802860f0",
+    "defines": {
+     "VirtualTailCall": "fn_802860E0",
+     "VTABLE_INDEX": "9"
+    }
+   },
+   "VirtualTailCall_DOL_802A49A4": {
+    "start": "0x802a49a4",
+    "end": "0x802a49b4",
+    "defines": {
+     "VirtualTailCall": "fn_802A49A4",
+     "VTABLE_INDEX": "14"
+    }
+   },
+   "VirtualTailCall_DOL_802E1C18": {
+    "start": "0x802e1c18",
+    "end": "0x802e1c28",
+    "defines": {
+     "VirtualTailCall": "fn_802E1C18",
+     "VTABLE_INDEX": "17"
+    }
+   },
+   "VirtualTailCall_DOL_8031FE80": {
+    "start": "0x8031fe80",
+    "end": "0x8031fe90",
+    "defines": {
+     "VirtualTailCall": "fn_8031FE80",
+     "VTABLE_INDEX": "15"
+    }
+   },
+   "VirtualTailCall_DOL_80323F20": {
+    "start": "0x80323f20",
+    "end": "0x80323f30",
+    "defines": {
+     "VirtualTailCall": "fn_80323F20",
+     "VTABLE_INDEX": "10"
+    }
+   },
+   "VirtualTailCall_DOL_8033B570": {
+    "start": "0x8033b570",
+    "end": "0x8033b580",
+    "defines": {
+     "VirtualTailCall": "fn_8033B570",
+     "VTABLE_INDEX": "22"
+    }
+   },
+   "VirtualTailCall_DOL_803523B0": {
+    "start": "0x803523b0",
+    "end": "0x803523c0",
+    "defines": {
+     "VirtualTailCall": "fn_803523B0",
+     "VTABLE_INDEX": "17"
+    }
+   },
+   "VirtualTailCall_DOL_80389FB0": {
+    "start": "0x80389fb0",
+    "end": "0x80389fc0",
+    "defines": {
+     "VirtualTailCall": "fn_80389FB0",
+     "VTABLE_INDEX": "11"
+    }
+   },
+   "VirtualTailCall_DOL_8042C338": {
+    "start": "0x8042c338",
+    "end": "0x8042c348",
+    "defines": {
+     "VirtualTailCall": "fn_8042C338",
+     "VTABLE_INDEX": "18"
+    }
+   },
+   "VirtualTailCall_DOL_8063E190": {
+    "start": "0x8063e190",
+    "end": "0x8063e1a0",
+    "defines": {
+     "VirtualTailCall": "fn_8063E190",
+     "VTABLE_INDEX": "23"
+    }
+   }
+  }
+ }
+}

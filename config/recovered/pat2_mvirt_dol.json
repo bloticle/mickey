@@ -1,0 +1,574 @@
+{
+ "Code/Engine/Objects/ForwardMemberVirtual.cpp": {
+  "module": "dol",
+  "units": {
+   "ForwardMemberVirtual_DOL_800094F0": {
+    "start": "0x800094f0",
+    "end": "0x80009504",
+    "defines": {
+     "ForwardMemberVirtual": "fn_800094F0",
+     "MEMBER_OFFSET": "32",
+     "VTABLE_INDEX": "24"
+    }
+   },
+   "ForwardMemberVirtual_DOL_8008D6B4": {
+    "start": "0x8008d6b4",
+    "end": "0x8008d6c8",
+    "defines": {
+     "ForwardMemberVirtual": "fn_8008D6B4",
+     "MEMBER_OFFSET": "24",
+     "VTABLE_INDEX": "3"
+    }
+   },
+   "ForwardMemberVirtual_DOL_80121444": {
+    "start": "0x80121444",
+    "end": "0x80121458",
+    "defines": {
+     "ForwardMemberVirtual": "fn_80121444",
+     "MEMBER_OFFSET": "164",
+     "VTABLE_INDEX": "12"
+    }
+   },
+   "ForwardMemberVirtual_DOL_80121458": {
+    "start": "0x80121458",
+    "end": "0x8012146c",
+    "defines": {
+     "ForwardMemberVirtual": "fn_80121458",
+     "MEMBER_OFFSET": "164",
+     "VTABLE_INDEX": "13"
+    }
+   },
+   "ForwardMemberVirtual_DOL_8012146C": {
+    "start": "0x8012146c",
+    "end": "0x80121480",
+    "defines": {
+     "ForwardMemberVirtual": "fn_8012146C",
+     "MEMBER_OFFSET": "164",
+     "VTABLE_INDEX": "10"
+    }
+   },
+   "ForwardMemberVirtual_DOL_8014FAA4": {
+    "start": "0x8014faa4",
+    "end": "0x8014fab8",
+    "defines": {
+     "ForwardMemberVirtual": "fn_8014FAA4",
+     "MEMBER_OFFSET": "28",
+     "VTABLE_INDEX": "12"
+    }
+   },
+   "ForwardMemberVirtual_DOL_8014FAB8": {
+    "start": "0x8014fab8",
+    "end": "0x8014facc",
+    "defines": {
+     "ForwardMemberVirtual": "fn_8014FAB8",
+     "MEMBER_OFFSET": "28",
+     "VTABLE_INDEX": "13"
+    }
+   },
+   "ForwardMemberVirtual_DOL_80150900": {
+    "start": "0x80150900",
+    "end": "0x80150914",
+    "defines": {
+     "ForwardMemberVirtual": "fn_80150900",
+     "MEMBER_OFFSET": "16",
+     "VTABLE_INDEX": "3"
+    }
+   },
+   "ForwardMemberVirtual_DOL_80150914": {
+    "start": "0x80150914",
+    "end": "0x80150928",
+    "defines": {
+     "ForwardMemberVirtual": "fn_80150914",
+     "MEMBER_OFFSET": "16",
+     "VTABLE_INDEX": "4"
+    }
+   },
+   "ForwardMemberVirtual_DOL_80155BC4": {
+    "start": "0x80155bc4",
+    "end": "0x80155bd8",
+    "defines": {
+     "ForwardMemberVirtual": "fn_80155BC4",
+     "MEMBER_OFFSET": "4",
+     "VTABLE_INDEX": "12"
+    }
+   },
+   "ForwardMemberVirtual_DOL_80156528": {
+    "start": "0x80156528",
+    "end": "0x8015653c",
+    "defines": {
+     "ForwardMemberVirtual": "fn_80156528",
+     "MEMBER_OFFSET": "4",
+     "VTABLE_INDEX": "11"
+    }
+   },
+   "ForwardMemberVirtual_DOL_8015F1B0": {
+    "start": "0x8015f1b0",
+    "end": "0x8015f1c4",
+    "defines": {
+     "ForwardMemberVirtual": "fn_8015F1B0",
+     "MEMBER_OFFSET": "8",
+     "VTABLE_INDEX": "6"
+    }
+   },
+   "ForwardMemberVirtual_DOL_8015FE24": {
+    "start": "0x8015fe24",
+    "end": "0x8015fe38",
+    "defines": {
+     "ForwardMemberVirtual": "fn_8015FE24",
+     "MEMBER_OFFSET": "8",
+     "VTABLE_INDEX": "6"
+    }
+   },
+   "ForwardMemberVirtual_DOL_80160544": {
+    "start": "0x80160544",
+    "end": "0x80160558",
+    "defines": {
+     "ForwardMemberVirtual": "fn_80160544",
+     "MEMBER_OFFSET": "8",
+     "VTABLE_INDEX": "6"
+    }
+   },
+   "ForwardMemberVirtual_DOL_80160558": {
+    "start": "0x80160558",
+    "end": "0x8016056c",
+    "defines": {
+     "ForwardMemberVirtual": "fn_80160558",
+     "MEMBER_OFFSET": "8",
+     "VTABLE_INDEX": "5"
+    }
+   },
+   "ForwardMemberVirtual_DOL_80161188": {
+    "start": "0x80161188",
+    "end": "0x8016119c",
+    "defines": {
+     "ForwardMemberVirtual": "fn_80161188",
+     "MEMBER_OFFSET": "8",
+     "VTABLE_INDEX": "11"
+    }
+   },
+   "ForwardMemberVirtual_DOL_8016187C": {
+    "start": "0x8016187c",
+    "end": "0x80161890",
+    "defines": {
+     "ForwardMemberVirtual": "fn_8016187C",
+     "MEMBER_OFFSET": "8",
+     "VTABLE_INDEX": "5"
+    }
+   },
+   "ForwardMemberVirtual_DOL_80161890": {
+    "start": "0x80161890",
+    "end": "0x801618a4",
+    "defines": {
+     "ForwardMemberVirtual": "fn_80161890",
+     "MEMBER_OFFSET": "8",
+     "VTABLE_INDEX": "8"
+    }
+   },
+   "ForwardMemberVirtual_DOL_801ACC04": {
+    "start": "0x801acc04",
+    "end": "0x801acc18",
+    "defines": {
+     "ForwardMemberVirtual": "fn_801ACC04",
+     "MEMBER_OFFSET": "12",
+     "VTABLE_INDEX": "8"
+    }
+   },
+   "ForwardMemberVirtual_DOL_801ACFE8": {
+    "start": "0x801acfe8",
+    "end": "0x801acffc",
+    "defines": {
+     "ForwardMemberVirtual": "fn_801ACFE8",
+     "MEMBER_OFFSET": "32",
+     "VTABLE_INDEX": "8"
+    }
+   },
+   "ForwardMemberVirtual_DOL_801ACFFC": {
+    "start": "0x801acffc",
+    "end": "0x801ad010",
+    "defines": {
+     "ForwardMemberVirtual": "fn_801ACFFC",
+     "MEMBER_OFFSET": "32",
+     "VTABLE_INDEX": "4"
+    }
+   },
+   "ForwardMemberVirtual_DOL_801B54C4": {
+    "start": "0x801b54c4",
+    "end": "0x801b54d8",
+    "defines": {
+     "ForwardMemberVirtual": "fn_801B54C4",
+     "MEMBER_OFFSET": "0",
+     "VTABLE_INDEX": "4"
+    }
+   },
+   "ForwardMemberVirtual_DOL_801B54D8": {
+    "start": "0x801b54d8",
+    "end": "0x801b54ec",
+    "defines": {
+     "ForwardMemberVirtual": "fn_801B54D8",
+     "MEMBER_OFFSET": "0",
+     "VTABLE_INDEX": "5"
+    }
+   },
+   "ForwardMemberVirtual_DOL_801B552C": {
+    "start": "0x801b552c",
+    "end": "0x801b5540",
+    "defines": {
+     "ForwardMemberVirtual": "fn_801B552C",
+     "MEMBER_OFFSET": "0",
+     "VTABLE_INDEX": "3"
+    }
+   },
+   "ForwardMemberVirtual_DOL_801B5540": {
+    "start": "0x801b5540",
+    "end": "0x801b5554",
+    "defines": {
+     "ForwardMemberVirtual": "fn_801B5540",
+     "MEMBER_OFFSET": "0",
+     "VTABLE_INDEX": "8"
+    }
+   },
+   "ForwardMemberVirtual_DOL_801B5554": {
+    "start": "0x801b5554",
+    "end": "0x801b5568",
+    "defines": {
+     "ForwardMemberVirtual": "fn_801B5554",
+     "MEMBER_OFFSET": "0",
+     "VTABLE_INDEX": "11"
+    }
+   },
+   "ForwardMemberVirtual_DOL_801B5814": {
+    "start": "0x801b5814",
+    "end": "0x801b5828",
+    "defines": {
+     "ForwardMemberVirtual": "fn_801B5814",
+     "MEMBER_OFFSET": "0",
+     "VTABLE_INDEX": "5"
+    }
+   },
+   "ForwardMemberVirtual_DOL_801B5828": {
+    "start": "0x801b5828",
+    "end": "0x801b583c",
+    "defines": {
+     "ForwardMemberVirtual": "fn_801B5828",
+     "MEMBER_OFFSET": "0",
+     "VTABLE_INDEX": "6"
+    }
+   },
+   "ForwardMemberVirtual_DOL_801B5C04": {
+    "start": "0x801b5c04",
+    "end": "0x801b5c18",
+    "defines": {
+     "ForwardMemberVirtual": "fn_801B5C04",
+     "MEMBER_OFFSET": "0",
+     "VTABLE_INDEX": "6"
+    }
+   },
+   "ForwardMemberVirtual_DOL_801B5C18": {
+    "start": "0x801b5c18",
+    "end": "0x801b5c2c",
+    "defines": {
+     "ForwardMemberVirtual": "fn_801B5C18",
+     "MEMBER_OFFSET": "0",
+     "VTABLE_INDEX": "7"
+    }
+   },
+   "ForwardMemberVirtual_DOL_801B5C2C": {
+    "start": "0x801b5c2c",
+    "end": "0x801b5c40",
+    "defines": {
+     "ForwardMemberVirtual": "fn_801B5C2C",
+     "MEMBER_OFFSET": "0",
+     "VTABLE_INDEX": "3"
+    }
+   },
+   "ForwardMemberVirtual_DOL_801B5E3C": {
+    "start": "0x801b5e3c",
+    "end": "0x801b5e50",
+    "defines": {
+     "ForwardMemberVirtual": "fn_801B5E3C",
+     "MEMBER_OFFSET": "0",
+     "VTABLE_INDEX": "29"
+    }
+   },
+   "ForwardMemberVirtual_DOL_801B5E50": {
+    "start": "0x801b5e50",
+    "end": "0x801b5e64",
+    "defines": {
+     "ForwardMemberVirtual": "fn_801B5E50",
+     "MEMBER_OFFSET": "0",
+     "VTABLE_INDEX": "36"
+    }
+   },
+   "ForwardMemberVirtual_DOL_801DDE6C": {
+    "start": "0x801dde6c",
+    "end": "0x801dde80",
+    "defines": {
+     "ForwardMemberVirtual": "fn_801DDE6C",
+     "MEMBER_OFFSET": "24",
+     "VTABLE_INDEX": "6"
+    }
+   },
+   "ForwardMemberVirtual_DOL_801DDE80": {
+    "start": "0x801dde80",
+    "end": "0x801dde94",
+    "defines": {
+     "ForwardMemberVirtual": "fn_801DDE80",
+     "MEMBER_OFFSET": "24",
+     "VTABLE_INDEX": "5"
+    }
+   },
+   "ForwardMemberVirtual_DOL_802018C8": {
+    "start": "0x802018c8",
+    "end": "0x802018dc",
+    "defines": {
+     "ForwardMemberVirtual": "fn_802018C8",
+     "MEMBER_OFFSET": "0",
+     "VTABLE_INDEX": "8"
+    }
+   },
+   "ForwardMemberVirtual_DOL_8023F560": {
+    "start": "0x8023f560",
+    "end": "0x8023f574",
+    "defines": {
+     "ForwardMemberVirtual": "fn_8023F560",
+     "MEMBER_OFFSET": "12",
+     "VTABLE_INDEX": "10"
+    }
+   },
+   "ForwardMemberVirtual_DOL_8023F74C": {
+    "start": "0x8023f74c",
+    "end": "0x8023f760",
+    "defines": {
+     "ForwardMemberVirtual": "fn_8023F74C",
+     "MEMBER_OFFSET": "12",
+     "VTABLE_INDEX": "11"
+    }
+   },
+   "ForwardMemberVirtual_DOL_8023F764": {
+    "start": "0x8023f764",
+    "end": "0x8023f778",
+    "defines": {
+     "ForwardMemberVirtual": "fn_8023F764",
+     "MEMBER_OFFSET": "12",
+     "VTABLE_INDEX": "7"
+    }
+   },
+   "ForwardMemberVirtual_DOL_8023F778": {
+    "start": "0x8023f778",
+    "end": "0x8023f78c",
+    "defines": {
+     "ForwardMemberVirtual": "fn_8023F778",
+     "MEMBER_OFFSET": "12",
+     "VTABLE_INDEX": "6"
+    }
+   },
+   "ForwardMemberVirtual_DOL_80243328": {
+    "start": "0x80243328",
+    "end": "0x8024333c",
+    "defines": {
+     "ForwardMemberVirtual": "fn_80243328",
+     "MEMBER_OFFSET": "12",
+     "VTABLE_INDEX": "11"
+    }
+   },
+   "ForwardMemberVirtual_DOL_8024333C": {
+    "start": "0x8024333c",
+    "end": "0x80243350",
+    "defines": {
+     "ForwardMemberVirtual": "fn_8024333C",
+     "MEMBER_OFFSET": "12",
+     "VTABLE_INDEX": "12"
+    }
+   },
+   "ForwardMemberVirtual_DOL_80243350": {
+    "start": "0x80243350",
+    "end": "0x80243364",
+    "defines": {
+     "ForwardMemberVirtual": "fn_80243350",
+     "MEMBER_OFFSET": "12",
+     "VTABLE_INDEX": "13"
+    }
+   },
+   "ForwardMemberVirtual_DOL_80243364": {
+    "start": "0x80243364",
+    "end": "0x80243378",
+    "defines": {
+     "ForwardMemberVirtual": "fn_80243364",
+     "MEMBER_OFFSET": "12",
+     "VTABLE_INDEX": "14"
+    }
+   },
+   "ForwardMemberVirtual_DOL_80243378": {
+    "start": "0x80243378",
+    "end": "0x8024338c",
+    "defines": {
+     "ForwardMemberVirtual": "fn_80243378",
+     "MEMBER_OFFSET": "12",
+     "VTABLE_INDEX": "15"
+    }
+   },
+   "ForwardMemberVirtual_DOL_80245EA8": {
+    "start": "0x80245ea8",
+    "end": "0x80245ebc",
+    "defines": {
+     "ForwardMemberVirtual": "fn_80245EA8",
+     "MEMBER_OFFSET": "0",
+     "VTABLE_INDEX": "6"
+    }
+   },
+   "ForwardMemberVirtual_DOL_802767F0": {
+    "start": "0x802767f0",
+    "end": "0x80276804",
+    "defines": {
+     "ForwardMemberVirtual": "fn_802767F0",
+     "MEMBER_OFFSET": "52",
+     "VTABLE_INDEX": "9"
+    }
+   },
+   "ForwardMemberVirtual_DOL_80276E20": {
+    "start": "0x80276e20",
+    "end": "0x80276e34",
+    "defines": {
+     "ForwardMemberVirtual": "fn_80276E20",
+     "MEMBER_OFFSET": "52",
+     "VTABLE_INDEX": "6"
+    }
+   },
+   "ForwardMemberVirtual_DOL_80279984": {
+    "start": "0x80279984",
+    "end": "0x80279998",
+    "defines": {
+     "ForwardMemberVirtual": "fn_80279984",
+     "MEMBER_OFFSET": "24",
+     "VTABLE_INDEX": "13"
+    }
+   },
+   "ForwardMemberVirtual_DOL_8027A620": {
+    "start": "0x8027a620",
+    "end": "0x8027a634",
+    "defines": {
+     "ForwardMemberVirtual": "fn_8027A620",
+     "MEMBER_OFFSET": "24",
+     "VTABLE_INDEX": "13"
+    }
+   },
+   "ForwardMemberVirtual_DOL_80283AC0": {
+    "start": "0x80283ac0",
+    "end": "0x80283ad4",
+    "defines": {
+     "ForwardMemberVirtual": "fn_80283AC0",
+     "MEMBER_OFFSET": "16",
+     "VTABLE_INDEX": "9"
+    }
+   },
+   "ForwardMemberVirtual_DOL_802A9E24": {
+    "start": "0x802a9e24",
+    "end": "0x802a9e38",
+    "defines": {
+     "ForwardMemberVirtual": "fn_802A9E24",
+     "MEMBER_OFFSET": "24",
+     "VTABLE_INDEX": "9"
+    }
+   },
+   "ForwardMemberVirtual_DOL_802AC814": {
+    "start": "0x802ac814",
+    "end": "0x802ac828",
+    "defines": {
+     "ForwardMemberVirtual": "fn_802AC814",
+     "MEMBER_OFFSET": "24",
+     "VTABLE_INDEX": "6"
+    }
+   },
+   "ForwardMemberVirtual_DOL_802ADE54": {
+    "start": "0x802ade54",
+    "end": "0x802ade68",
+    "defines": {
+     "ForwardMemberVirtual": "fn_802ADE54",
+     "MEMBER_OFFSET": "12",
+     "VTABLE_INDEX": "9"
+    }
+   },
+   "ForwardMemberVirtual_DOL_80383710": {
+    "start": "0x80383710",
+    "end": "0x80383724",
+    "defines": {
+     "ForwardMemberVirtual": "fn_80383710",
+     "MEMBER_OFFSET": "216",
+     "VTABLE_INDEX": "14"
+    }
+   },
+   "ForwardMemberVirtual_DOL_80388380": {
+    "start": "0x80388380",
+    "end": "0x80388394",
+    "defines": {
+     "ForwardMemberVirtual": "fn_80388380",
+     "MEMBER_OFFSET": "188",
+     "VTABLE_INDEX": "10"
+    }
+   },
+   "ForwardMemberVirtual_DOL_803884A0": {
+    "start": "0x803884a0",
+    "end": "0x803884b4",
+    "defines": {
+     "ForwardMemberVirtual": "fn_803884A0",
+     "MEMBER_OFFSET": "188",
+     "VTABLE_INDEX": "5"
+    }
+   },
+   "ForwardMemberVirtual_DOL_803884C0": {
+    "start": "0x803884c0",
+    "end": "0x803884d4",
+    "defines": {
+     "ForwardMemberVirtual": "fn_803884C0",
+     "MEMBER_OFFSET": "188",
+     "VTABLE_INDEX": "8"
+    }
+   },
+   "ForwardMemberVirtual_DOL_803884E0": {
+    "start": "0x803884e0",
+    "end": "0x803884f4",
+    "defines": {
+     "ForwardMemberVirtual": "fn_803884E0",
+     "MEMBER_OFFSET": "188",
+     "VTABLE_INDEX": "12"
+    }
+   },
+   "ForwardMemberVirtual_DOL_804459A0": {
+    "start": "0x804459a0",
+    "end": "0x804459b4",
+    "defines": {
+     "ForwardMemberVirtual": "fn_804459A0",
+     "MEMBER_OFFSET": "8",
+     "VTABLE_INDEX": "21"
+    }
+   },
+   "ForwardMemberVirtual_DOL_804B20C4": {
+    "start": "0x804b20c4",
+    "end": "0x804b20d8",
+    "defines": {
+     "ForwardMemberVirtual": "fn_804B20C4",
+     "MEMBER_OFFSET": "1232",
+     "VTABLE_INDEX": "6"
+    }
+   },
+   "ForwardMemberVirtual_DOL_804DF22C": {
+    "start": "0x804df22c",
+    "end": "0x804df240",
+    "defines": {
+     "ForwardMemberVirtual": "fn_804DF22C",
+     "MEMBER_OFFSET": "0",
+     "VTABLE_INDEX": "29"
+    }
+   },
+   "ForwardMemberVirtual_DOL_805149A0": {
+    "start": "0x805149a0",
+    "end": "0x805149b4",
+    "defines": {
+     "ForwardMemberVirtual": "fn_805149A0",
+     "MEMBER_OFFSET": "680",
+     "VTABLE_INDEX": "28"
+    }
+   }
+  }
+ }
+}
