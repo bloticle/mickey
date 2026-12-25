@@ -30282,3 +30282,9 @@ Code/Game/AI/Script_SetCannonFleeEnabled.cpp:
 
 Code/Game/SceneApp/Script_RaiseDeathEvent.cpp:
 	.text       start:0x00077B94 end:0x00077D10
+
+Code/Engine/Events/IsListenerFiltered.cpp:
+	.text       start:0x001F3C7C end:0x001F3D24
+
+Code/Engine/Events/FindListenerFilter.cpp:
+	.text       start:0x001F4AB4 end:0x001F4B98

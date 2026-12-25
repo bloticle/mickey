@@ -1968,5 +1968,9 @@
   ],
   "Code/Game/SceneApp/RaiseDeathEvent.cpp": [
     "Script_RaiseDeathEvent"
+  ],
+  "Code/Engine/Events/EventManagerHelpers.cpp": [
+    "IsListenerFiltered",
+    "FindListenerFilter"
   ]
 }

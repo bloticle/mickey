@@ -8818,5 +8818,13 @@
     "deathEventTable": "lbl_1_data_8AD0",
     "SendEvent": "fn_1_1F3FCC",
     "$engine": "world Resolve Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopHandle PopInt"
+  },
+  "IsListenerFiltered": {
+    "IsListenerFiltered": "fn_1_1F3C7C",
+    "MutedTable_Find": "fn_1_2A5218",
+    "MutedTable_End": "fn_1_2A52DC"
+  },
+  "FindListenerFilter": {
+    "FindListenerFilter": "fn_1_1F4AB4"
   }
 }
