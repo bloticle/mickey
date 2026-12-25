@@ -1,0 +1,28 @@
+{
+ "Code/Engine/Common/ValidatePointerMap.cpp": {
+  "module": "dol",
+  "units": {
+   "pmapok_DOL_8013F948": {
+    "start": "0x8013F948",
+    "end": "0x8013FA1C",
+    "defines": {
+     "ValidatePointerMap": "fn_8013F948"
+    }
+   },
+   "pmapok_DOL_8014194C": {
+    "start": "0x8014194C",
+    "end": "0x80141A20",
+    "defines": {
+     "ValidatePointerMap": "fn_8014194C"
+    }
+   },
+   "pmapok_DOL_80155340": {
+    "start": "0x80155340",
+    "end": "0x80155414",
+    "defines": {
+     "ValidatePointerMap": "fn_80155340"
+    }
+   }
+  }
+ }
+}

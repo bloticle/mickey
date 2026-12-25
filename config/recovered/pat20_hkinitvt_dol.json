@@ -1,0 +1,77 @@
+{
+ "Code/Engine/Common/HkInitVtbl.cpp": {
+  "module": "dol",
+  "units": {
+   "hkinitvt_DOL_802B7F3C": {
+    "start": "0x802B7F3C",
+    "end": "0x802B7F78",
+    "defines": {
+     "HkInitVtbl": "fn_802B7F3C",
+     "BaseVtbl": "lbl_806BA508",
+     "GlobalVersion": "lbl_806BA258",
+     "DerivedVtbl": "lbl_806BA118"
+    }
+   },
+   "hkinitvt_DOL_802B8994": {
+    "start": "0x802B8994",
+    "end": "0x802B89D0",
+    "defines": {
+     "HkInitVtbl": "fn_802B8994",
+     "BaseVtbl": "lbl_806BA508",
+     "GlobalVersion": "lbl_806BA2D0",
+     "DerivedVtbl": "lbl_806BA260"
+    }
+   },
+   "hkinitvt_DOL_802B8FE4": {
+    "start": "0x802B8FE4",
+    "end": "0x802B9020",
+    "defines": {
+     "HkInitVtbl": "fn_802B8FE4",
+     "BaseVtbl": "lbl_806BA508",
+     "GlobalVersion": "lbl_806BA348",
+     "DerivedVtbl": "lbl_806BA2D8"
+    }
+   },
+   "hkinitvt_DOL_802B9298": {
+    "start": "0x802B9298",
+    "end": "0x802B92D4",
+    "defines": {
+     "HkInitVtbl": "fn_802B9298",
+     "BaseVtbl": "lbl_806BA508",
+     "GlobalVersion": "lbl_806BA3D0",
+     "DerivedVtbl": "lbl_806BA350"
+    }
+   },
+   "hkinitvt_DOL_802B9750": {
+    "start": "0x802B9750",
+    "end": "0x802B978C",
+    "defines": {
+     "HkInitVtbl": "fn_802B9750",
+     "BaseVtbl": "lbl_806BA508",
+     "GlobalVersion": "lbl_806BA450",
+     "DerivedVtbl": "lbl_806BA3D8"
+    }
+   },
+   "hkinitvt_DOL_802B97A0": {
+    "start": "0x802B97A0",
+    "end": "0x802B97DC",
+    "defines": {
+     "HkInitVtbl": "fn_802B97A0",
+     "BaseVtbl": "lbl_806BA508",
+     "GlobalVersion": "lbl_806BA450",
+     "DerivedVtbl": "lbl_806BA1A8"
+    }
+   },
+   "hkinitvt_DOL_802B9EE0": {
+    "start": "0x802B9EE0",
+    "end": "0x802B9F1C",
+    "defines": {
+     "HkInitVtbl": "fn_802B9EE0",
+     "BaseVtbl": "lbl_806BA508",
+     "GlobalVersion": "lbl_806BA4C8",
+     "DerivedVtbl": "lbl_806BA458"
+    }
+   }
+  }
+ }
+}

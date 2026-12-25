@@ -1,0 +1,48 @@
+{
+ "Code/Engine/Common/QueryIndexedDouble.cpp": {
+  "module": "dol",
+  "flags": [
+   "-O4,s",
+   "-use_lmw_stmw",
+   "on"
+  ],
+  "units": {
+   "qryidx_DOL_8007A720": {
+    "start": "0x8007A720",
+    "end": "0x8007A814",
+    "defines": {
+     "QueryIndexedDouble": "fn_8007A720",
+     "GetArg": "fn_8008D644",
+     "EvalArg": "fn_8008B2C8",
+     "QuerySub": "fn_8006997C",
+     "SetResult": "fn_80041660",
+     "kNegOne": "lbl_80652388"
+    }
+   },
+   "qryidx_DOL_8007AD64": {
+    "start": "0x8007AD64",
+    "end": "0x8007AE58",
+    "defines": {
+     "QueryIndexedDouble": "fn_8007AD64",
+     "GetArg": "fn_8008D644",
+     "EvalArg": "fn_8008B2C8",
+     "QuerySub": "fn_8006A4B0",
+     "SetResult": "fn_80041660",
+     "kNegOne": "lbl_80652388"
+    }
+   },
+   "qryidx_DOL_8007AE58": {
+    "start": "0x8007AE58",
+    "end": "0x8007AF4C",
+    "defines": {
+     "QueryIndexedDouble": "fn_8007AE58",
+     "GetArg": "fn_8008D644",
+     "EvalArg": "fn_8008B2C8",
+     "QuerySub": "fn_80069910",
+     "SetResult": "fn_80041660",
+     "kNegOne": "lbl_80652388"
+    }
+   }
+  }
+ }
+}

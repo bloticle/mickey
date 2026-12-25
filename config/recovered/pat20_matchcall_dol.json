@@ -1,0 +1,47 @@
+{
+ "Code/Engine/Common/MatchAndCall.cpp": {
+  "module": "dol",
+  "units": {
+   "matchcall_DOL_800738F4": {
+    "start": "0x800738F4",
+    "end": "0x8007391C",
+    "defines": {
+     "MatchAndCall": "fn_800738F4",
+     "CallFn": "fn_80071800"
+    }
+   },
+   "matchcall_DOL_800C2F08": {
+    "start": "0x800C2F08",
+    "end": "0x800C2F30",
+    "defines": {
+     "MatchAndCall": "fn_800C2F08",
+     "CallFn": "fn_800C2F30"
+    }
+   },
+   "matchcall_DOL_800CA168": {
+    "start": "0x800CA168",
+    "end": "0x800CA190",
+    "defines": {
+     "MatchAndCall": "fn_800CA168",
+     "CallFn": "fn_800CA190"
+    }
+   },
+   "matchcall_DOL_800E0E6C": {
+    "start": "0x800E0E6C",
+    "end": "0x800E0E94",
+    "defines": {
+     "MatchAndCall": "fn_800E0E6C",
+     "CallFn": "fn_800E0E94"
+    }
+   },
+   "matchcall_DOL_800E0FDC": {
+    "start": "0x800E0FDC",
+    "end": "0x800E1004",
+    "defines": {
+     "MatchAndCall": "fn_800E0FDC",
+     "CallFn": "fn_800E1004"
+    }
+   }
+  }
+ }
+}

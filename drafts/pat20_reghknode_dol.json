@@ -1,0 +1,79 @@
+{
+ "Code/Engine/Common/RegisterHkNode.cpp": {
+  "module": "dol",
+  "units": {
+   "reghknode_DOL_8015AAE8": {
+    "start": "0x8015AAE8",
+    "end": "0x8015AB28",
+    "defines": {
+     "RegisterHkNode": "fn_8015AAE8",
+     "ListHead": "lbl_8070E300",
+     "NodeSlot": "lbl_8070E5D0",
+     "NodeName": "lbl_8065AC30",
+     "NodeCreate": "fn_8015A64C",
+     "NodeTarget": "lbl_8070E5C8"
+    }
+   },
+   "reghknode_DOL_8015ADC0": {
+    "start": "0x8015ADC0",
+    "end": "0x8015AE00",
+    "defines": {
+     "RegisterHkNode": "fn_8015ADC0",
+     "ListHead": "lbl_8070E300",
+     "NodeSlot": "lbl_8070E5E8",
+     "NodeName": "lbl_8065AC50",
+     "NodeCreate": "fn_8015AB28",
+     "NodeTarget": "lbl_8070E5E0"
+    }
+   },
+   "reghknode_DOL_8015B164": {
+    "start": "0x8015B164",
+    "end": "0x8015B1A4",
+    "defines": {
+     "RegisterHkNode": "fn_8015B164",
+     "ListHead": "lbl_8070E300",
+     "NodeSlot": "lbl_8070E600",
+     "NodeName": "lbl_8065AC68",
+     "NodeCreate": "fn_8015AEDC",
+     "NodeTarget": "lbl_8070E5F8"
+    }
+   },
+   "reghknode_DOL_80163EA4": {
+    "start": "0x80163EA4",
+    "end": "0x80163EE4",
+    "defines": {
+     "RegisterHkNode": "fn_80163EA4",
+     "ListHead": "lbl_8070E300",
+     "NodeSlot": "lbl_8070EAD8",
+     "NodeName": "lbl_8065C838",
+     "NodeCreate": "fn_80163E28",
+     "NodeTarget": "lbl_8070EAD0"
+    }
+   },
+   "reghknode_DOL_80164898": {
+    "start": "0x80164898",
+    "end": "0x801648D8",
+    "defines": {
+     "RegisterHkNode": "fn_80164898",
+     "ListHead": "lbl_8070E300",
+     "NodeSlot": "lbl_8070EAF0",
+     "NodeName": "lbl_8065C848",
+     "NodeCreate": "fn_80164458",
+     "NodeTarget": "lbl_8070EAEC"
+    }
+   },
+   "reghknode_DOL_801DBC6C": {
+    "start": "0x801DBC6C",
+    "end": "0x801DBCAC",
+    "defines": {
+     "RegisterHkNode": "fn_801DBC6C",
+     "ListHead": "lbl_8070E300",
+     "NodeSlot": "lbl_8070FEE0",
+     "NodeName": "lbl_806628A0",
+     "NodeCreate": "fn_801DBB8C",
+     "NodeTarget": "lbl_8070FED8"
+    }
+   }
+  }
+ }
+}

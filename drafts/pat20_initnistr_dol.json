@@ -1,0 +1,77 @@
+{
+ "Code/Engine/Common/InitNiStreamFn.cpp": {
+  "module": "dol",
+  "flags": [
+   "-O4,s",
+   "-use_lmw_stmw",
+   "on"
+  ],
+  "units": {
+   "initnistr_DOL_803D46EC": {
+    "start": "0x803D46EC",
+    "end": "0x803D4734",
+    "defines": {
+     "InitNiStreamFn": "fn_803D46EC",
+     "MakeFn": "fn_803D61A4",
+     "GlobalSlot": "lbl_80717C58",
+     "NameTable": "lbl_80691778",
+     "Mgr": "lbl_80765AF8",
+     "Slot": "lbl_80717C60",
+     "Register": "fn_8048A274"
+    }
+   },
+   "initnistr_DOL_803D7820": {
+    "start": "0x803D7820",
+    "end": "0x803D7868",
+    "defines": {
+     "InitNiStreamFn": "fn_803D7820",
+     "MakeFn": "fn_803D98BC",
+     "GlobalSlot": "lbl_80717CF0",
+     "NameTable": "lbl_80691868",
+     "Mgr": "lbl_80765AF8",
+     "Slot": "lbl_80717CF8",
+     "Register": "fn_8048A274"
+    }
+   },
+   "initnistr_DOL_803E907C": {
+    "start": "0x803E907C",
+    "end": "0x803E90C4",
+    "defines": {
+     "InitNiStreamFn": "fn_803E907C",
+     "MakeFn": "fn_803EAEB8",
+     "GlobalSlot": "lbl_80717F18",
+     "NameTable": "lbl_80691BD8",
+     "Mgr": "lbl_80765AF8",
+     "Slot": "lbl_80717F20",
+     "Register": "fn_8048A274"
+    }
+   },
+   "initnistr_DOL_8040A7D4": {
+    "start": "0x8040A7D4",
+    "end": "0x8040A81C",
+    "defines": {
+     "InitNiStreamFn": "fn_8040A7D4",
+     "MakeFn": "fn_8040A81C",
+     "GlobalSlot": "lbl_807182B0",
+     "NameTable": "lbl_80692768",
+     "Mgr": "lbl_80765AF8",
+     "Slot": "lbl_807182B8",
+     "Register": "fn_8048A274"
+    }
+   },
+   "initnistr_DOL_80412F80": {
+    "start": "0x80412F80",
+    "end": "0x80412FC8",
+    "defines": {
+     "InitNiStreamFn": "fn_80412F80",
+     "MakeFn": "fn_80412FC8",
+     "GlobalSlot": "lbl_807183A0",
+     "NameTable": "lbl_80692B80",
+     "Mgr": "lbl_80765AF8",
+     "Slot": "lbl_807183A8",
+     "Register": "fn_8048A274"
+    }
+   }
+  }
+ }
+}

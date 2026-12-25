@@ -1,0 +1,63 @@
+{
+ "Code/Engine/Common/HkTypeInit.cpp": {
+  "module": "dol",
+  "flags": [
+   "-O4,s",
+   "-use_lmw_stmw",
+   "on"
+  ],
+  "units": {
+   "hkinit_DOL_80199004": {
+    "start": "0x80199004",
+    "end": "0x801990E8",
+    "defines": {
+     "HkTypeInit": "fn_80199004",
+     "TypeName": "lbl_8065ECD0",
+     "ParentClass": "lbl_8070E2C0",
+     "GlobalPtr": "lbl_806AAD90",
+     "MemberTable": "lbl_806AACA0",
+     "TargetClass": "lbl_8070F090",
+     "InitHkClass": "fn_8015B1A4",
+     "TypeVtbl": "lbl_806AACD0",
+     "TypeInfo": "lbl_8070F0C0",
+     "FinishFn": "fn_80198F14",
+     "CleanupFn": "fn_80198F2C"
+    }
+   },
+   "hkinit_DOL_801991D8": {
+    "start": "0x801991D8",
+    "end": "0x801992BC",
+    "defines": {
+     "HkTypeInit": "fn_801991D8",
+     "TypeName": "lbl_8065ECFC",
+     "ParentClass": "lbl_8070E2C0",
+     "GlobalPtr": "lbl_806AAD90",
+     "MemberTable": "lbl_806AACE8",
+     "TargetClass": "lbl_8070F0D0",
+     "InitHkClass": "fn_8015B1A4",
+     "TypeVtbl": "lbl_806AAD18",
+     "TypeInfo": "lbl_8070F100",
+     "FinishFn": "fn_801990E8",
+     "CleanupFn": "fn_80199100"
+    }
+   },
+   "hkinit_DOL_801994A8": {
+    "start": "0x801994A8",
+    "end": "0x8019958C",
+    "defines": {
+     "HkTypeInit": "fn_801994A8",
+     "TypeName": "lbl_8065ED60",
+     "ParentClass": "lbl_8070E2C0",
+     "GlobalPtr": "lbl_806AAD90",
+     "MemberTable": "lbl_806AAD48",
+     "TargetClass": "lbl_8070F150",
+     "InitHkClass": "fn_8015B1A4",
+     "TypeVtbl": "lbl_806AAD78",
+     "TypeInfo": "lbl_8070F180",
+     "FinishFn": "fn_80199478",
+     "CleanupFn": "fn_80199490"
+    }
+   }
+  }
+ }
+}
