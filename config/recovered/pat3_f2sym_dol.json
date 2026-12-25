@@ -1,0 +1,227 @@
+{
+ "Code/Engine/Objects/ForwardTwoSymsWithFlag.cpp": {
+  "module": "dol",
+  "units": {
+   "FwdTwoSyms_DOL_803C9FD0": {
+    "start": "0x803c9fd0",
+    "end": "0x803c9fe8",
+    "defines": {
+     "ForwardTwoSymsWithFlag": "fn_803C9FD0",
+     "symA": "fn_803C9F88",
+     "symB": "NiDeleteArray",
+     "CONST_FLAG": "1",
+     "Target": "fn_8000D664"
+    }
+   },
+   "FwdTwoSyms_DOL_803CA84C": {
+    "start": "0x803ca84c",
+    "end": "0x803ca864",
+    "defines": {
+     "ForwardTwoSymsWithFlag": "fn_803CA84C",
+     "symA": "fn_803CA804",
+     "symB": "NiDeleteArray",
+     "CONST_FLAG": "1",
+     "Target": "fn_8000D664"
+    }
+   },
+   "FwdTwoSyms_DOL_803CB644": {
+    "start": "0x803cb644",
+    "end": "0x803cb65c",
+    "defines": {
+     "ForwardTwoSymsWithFlag": "fn_803CB644",
+     "symA": "fn_803CB5B8",
+     "symB": "NiDeleteArray",
+     "CONST_FLAG": "1",
+     "Target": "fn_8000D664"
+    }
+   },
+   "FwdTwoSyms_DOL_803E1F68": {
+    "start": "0x803e1f68",
+    "end": "0x803e1f80",
+    "defines": {
+     "ForwardTwoSymsWithFlag": "fn_803E1F68",
+     "symA": "fn_803B7434",
+     "symB": "NiDeleteArray",
+     "CONST_FLAG": "1",
+     "Target": "fn_8000D664"
+    }
+   },
+   "FwdTwoSyms_DOL_803F7BD4": {
+    "start": "0x803f7bd4",
+    "end": "0x803f7bec",
+    "defines": {
+     "ForwardTwoSymsWithFlag": "fn_803F7BD4",
+     "symA": "fn_803D7B48",
+     "symB": "NiDeleteArray",
+     "CONST_FLAG": "1",
+     "Target": "fn_8000D664"
+    }
+   },
+   "FwdTwoSyms_DOL_803F8314": {
+    "start": "0x803f8314",
+    "end": "0x803f832c",
+    "defines": {
+     "ForwardTwoSymsWithFlag": "fn_803F8314",
+     "symA": "fn_803E9378",
+     "symB": "NiDeleteArray",
+     "CONST_FLAG": "1",
+     "Target": "fn_8000D664"
+    }
+   },
+   "FwdTwoSyms_DOL_803F88A0": {
+    "start": "0x803f88a0",
+    "end": "0x803f88b8",
+    "defines": {
+     "ForwardTwoSymsWithFlag": "fn_803F88A0",
+     "symA": "fn_803F8898",
+     "symB": "NiDeleteArray",
+     "CONST_FLAG": "1",
+     "Target": "fn_8000D664"
+    }
+   },
+   "FwdTwoSyms_DOL_803F9058": {
+    "start": "0x803f9058",
+    "end": "0x803f9070",
+    "defines": {
+     "ForwardTwoSymsWithFlag": "fn_803F9058",
+     "symA": "fn_803F900C",
+     "symB": "NiDeleteArray",
+     "CONST_FLAG": "1",
+     "Target": "fn_8000D664"
+    }
+   },
+   "FwdTwoSyms_DOL_803FDF74": {
+    "start": "0x803fdf74",
+    "end": "0x803fdf8c",
+    "defines": {
+     "ForwardTwoSymsWithFlag": "fn_803FDF74",
+     "symA": "fn_800086B8",
+     "symB": "NiDeleteArray",
+     "CONST_FLAG": "1",
+     "Target": "fn_8000D664"
+    }
+   },
+   "FwdTwoSyms_DOL_8041B2D4": {
+    "start": "0x8041b2d4",
+    "end": "0x8041b2ec",
+    "defines": {
+     "ForwardTwoSymsWithFlag": "fn_8041B2D4",
+     "symA": "fn_803D49EC",
+     "symB": "NiDeleteArray",
+     "CONST_FLAG": "1",
+     "Target": "fn_8000D664"
+    }
+   },
+   "FwdTwoSyms_DOL_8041B84C": {
+    "start": "0x8041b84c",
+    "end": "0x8041b864",
+    "defines": {
+     "ForwardTwoSymsWithFlag": "fn_8041B84C",
+     "symA": "fn_8041B82C",
+     "symB": "NiDeleteArray",
+     "CONST_FLAG": "1",
+     "Target": "fn_8000D664"
+    }
+   },
+   "FwdTwoSyms_DOL_8041BF08": {
+    "start": "0x8041bf08",
+    "end": "0x8041bf20",
+    "defines": {
+     "ForwardTwoSymsWithFlag": "fn_8041BF08",
+     "symA": "fn_8041BF00",
+     "symB": "NiDeleteArray",
+     "CONST_FLAG": "1",
+     "Target": "fn_8000D664"
+    }
+   },
+   "FwdTwoSyms_DOL_8041C480": {
+    "start": "0x8041c480",
+    "end": "0x8041c498",
+    "defines": {
+     "ForwardTwoSymsWithFlag": "fn_8041C480",
+     "symA": "fn_8041C478",
+     "symB": "NiDeleteArray",
+     "CONST_FLAG": "1",
+     "Target": "fn_8000D664"
+    }
+   },
+   "FwdTwoSyms_DOL_8041CB8C": {
+    "start": "0x8041cb8c",
+    "end": "0x8041cba4",
+    "defines": {
+     "ForwardTwoSymsWithFlag": "fn_8041CB8C",
+     "symA": "fn_8041CB40",
+     "symB": "NiDeleteArray",
+     "CONST_FLAG": "1",
+     "Target": "fn_8000D664"
+    }
+   },
+   "FwdTwoSyms_DOL_8041D5D4": {
+    "start": "0x8041d5d4",
+    "end": "0x8041d5ec",
+    "defines": {
+     "ForwardTwoSymsWithFlag": "fn_8041D5D4",
+     "symA": "fn_8041D58C",
+     "symB": "NiDeleteArray",
+     "CONST_FLAG": "1",
+     "Target": "fn_8000D664"
+    }
+   },
+   "FwdTwoSyms_DOL_8041DF50": {
+    "start": "0x8041df50",
+    "end": "0x8041df68",
+    "defines": {
+     "ForwardTwoSymsWithFlag": "fn_8041DF50",
+     "symA": "fn_8041DF08",
+     "symB": "NiDeleteArray",
+     "CONST_FLAG": "1",
+     "Target": "fn_8000D664"
+    }
+   },
+   "FwdTwoSyms_DOL_8041EEE0": {
+    "start": "0x8041eee0",
+    "end": "0x8041eef8",
+    "defines": {
+     "ForwardTwoSymsWithFlag": "fn_8041EEE0",
+     "symA": "fn_8041EE94",
+     "symB": "NiDeleteArray",
+     "CONST_FLAG": "1",
+     "Target": "fn_8000D664"
+    }
+   },
+   "FwdTwoSyms_DOL_804826BC": {
+    "start": "0x804826bc",
+    "end": "0x804826d4",
+    "defines": {
+     "ForwardTwoSymsWithFlag": "fn_804826BC",
+     "symA": "fn_80482450",
+     "symB": "NiDeleteArray",
+     "CONST_FLAG": "1",
+     "Target": "fn_8000D664"
+    }
+   },
+   "FwdTwoSyms_DOL_80492924": {
+    "start": "0x80492924",
+    "end": "0x8049293c",
+    "defines": {
+     "ForwardTwoSymsWithFlag": "fn_80492924",
+     "symA": "fn_8049269C",
+     "symB": "NiDeleteArray",
+     "CONST_FLAG": "1",
+     "Target": "fn_8000D664"
+    }
+   },
+   "FwdTwoSyms_DOL_805918F4": {
+    "start": "0x805918f4",
+    "end": "0x8059190c",
+    "defines": {
+     "ForwardTwoSymsWithFlag": "fn_805918F4",
+     "symA": "fn_80591868",
+     "symB": "NiDeleteArray",
+     "CONST_FLAG": "1",
+     "Target": "fn_8000D664"
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,61 @@
+{
+ "Code/Engine/Objects/ForwardWithConstArg1.cpp": {
+  "module": "rel",
+  "units": {
+   "FwdConstArg1_REL_92D30": {
+    "start": "0x92d30",
+    "end": "0x92d38",
+    "defines": {
+     "ForwardWithConstArg1": "fn_1_92D30",
+     "Target": "fn_1_92AF0",
+     "CONST_VALUE": "0"
+    }
+   },
+   "FwdConstArg1_REL_B2EF4": {
+    "start": "0xb2ef4",
+    "end": "0xb2efc",
+    "defines": {
+     "ForwardWithConstArg1": "fn_1_B2EF4",
+     "Target": "fn_1_B3370",
+     "CONST_VALUE": "1"
+    }
+   },
+   "FwdConstArg1_REL_1F79C8": {
+    "start": "0x1f79c8",
+    "end": "0x1f79d0",
+    "defines": {
+     "ForwardWithConstArg1": "fn_1_1F79C8",
+     "Target": "fn_1_1F7F5C",
+     "CONST_VALUE": "11"
+    }
+   },
+   "FwdConstArg1_REL_25B79C": {
+    "start": "0x25b79c",
+    "end": "0x25b7a4",
+    "defines": {
+     "ForwardWithConstArg1": "fn_1_25B79C",
+     "Target": "fn_1_25B7AC",
+     "CONST_VALUE": "0"
+    }
+   },
+   "FwdConstArg1_REL_25B7A4": {
+    "start": "0x25b7a4",
+    "end": "0x25b7ac",
+    "defines": {
+     "ForwardWithConstArg1": "fn_1_25B7A4",
+     "Target": "fn_1_25B7AC",
+     "CONST_VALUE": "1"
+    }
+   },
+   "FwdConstArg1_REL_41B908": {
+    "start": "0x41b908",
+    "end": "0x41b910",
+    "defines": {
+     "ForwardWithConstArg1": "fn_1_41B908",
+     "Target": "fn_1_460418",
+     "CONST_VALUE": "0"
+    }
+   }
+  }
+ }
+}

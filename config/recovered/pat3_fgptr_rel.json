@@ -1,0 +1,97 @@
+{
+ "Code/Engine/Objects/ForwardGlobalPtr.cpp": {
+  "module": "rel",
+  "units": {
+   "FwdGlobalPtr_REL_12E60": {
+    "start": "0x12e60",
+    "end": "0x12e6c",
+    "defines": {
+     "ForwardGlobalPtr": "fn_1_12E60",
+     "globalPtr": "lbl_1_bss_68",
+     "Target": "fn_1_71CC"
+    }
+   },
+   "FwdGlobalPtr_REL_12E6C": {
+    "start": "0x12e6c",
+    "end": "0x12e78",
+    "defines": {
+     "ForwardGlobalPtr": "fn_1_12E6C",
+     "globalPtr": "lbl_1_bss_7C",
+     "Target": "fn_1_16C78"
+    }
+   },
+   "FwdGlobalPtr_REL_1361C": {
+    "start": "0x1361c",
+    "end": "0x13628",
+    "defines": {
+     "ForwardGlobalPtr": "fn_1_1361C",
+     "globalPtr": "lbl_1_bss_78",
+     "Target": "fn_1_CF80"
+    }
+   },
+   "FwdGlobalPtr_REL_1374C": {
+    "start": "0x1374c",
+    "end": "0x13758",
+    "defines": {
+     "ForwardGlobalPtr": "fn_1_1374C",
+     "globalPtr": "lbl_1_bss_78",
+     "Target": "fn_1_D29C"
+    }
+   },
+   "FwdGlobalPtr_REL_13758": {
+    "start": "0x13758",
+    "end": "0x13764",
+    "defines": {
+     "ForwardGlobalPtr": "fn_1_13758",
+     "globalPtr": "lbl_1_bss_78",
+     "Target": "fn_1_D30C"
+    }
+   },
+   "FwdGlobalPtr_REL_215E4": {
+    "start": "0x215e4",
+    "end": "0x215f0",
+    "defines": {
+     "ForwardGlobalPtr": "fn_1_215E4",
+     "globalPtr": "lbl_1_bss_1CFCC",
+     "Target": "fn_1_1F74D0"
+    }
+   },
+   "FwdGlobalPtr_REL_215F0": {
+    "start": "0x215f0",
+    "end": "0x215fc",
+    "defines": {
+     "ForwardGlobalPtr": "fn_1_215F0",
+     "globalPtr": "lbl_806FF568",
+     "Target": "fn_1_2C2D4"
+    }
+   },
+   "FwdGlobalPtr_REL_2C19C": {
+    "start": "0x2c19c",
+    "end": "0x2c1a8",
+    "defines": {
+     "ForwardGlobalPtr": "fn_1_2C19C",
+     "globalPtr": "lbl_806FF568",
+     "Target": "fn_1_2C1A8"
+    }
+   },
+   "FwdGlobalPtr_REL_160664": {
+    "start": "0x160664",
+    "end": "0x160670",
+    "defines": {
+     "ForwardGlobalPtr": "fn_1_160664",
+     "globalPtr": "lbl_1_bss_10040",
+     "Target": "fn_1_160670"
+    }
+   },
+   "FwdGlobalPtr_REL_1A76D8": {
+    "start": "0x1a76d8",
+    "end": "0x1a76e4",
+    "defines": {
+     "ForwardGlobalPtr": "fn_1_1A76D8",
+     "globalPtr": "lbl_1_bss_11B04",
+     "Target": "fn_1_1CDE5C"
+    }
+   }
+  }
+ }
+}

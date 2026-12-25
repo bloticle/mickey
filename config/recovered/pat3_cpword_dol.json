@@ -1,0 +1,52 @@
+{
+ "Code/Engine/Objects/CopyWordField.cpp": {
+  "module": "dol",
+  "units": {
+   "CopyWord_DOL_8005F59C": {
+    "start": "0x8005f59c",
+    "end": "0x8005f5a8",
+    "defines": {
+     "CopyWordField": "fn_8005F59C",
+     "SRC_OFFSET": "32",
+     "DST_OFFSET": "0"
+    }
+   },
+   "CopyWord_DOL_800CA0DC": {
+    "start": "0x800ca0dc",
+    "end": "0x800ca0e8",
+    "defines": {
+     "CopyWordField": "fn_800CA0DC",
+     "SRC_OFFSET": "44",
+     "DST_OFFSET": "0"
+    }
+   },
+   "CopyWord_DOL_800F1A08": {
+    "start": "0x800f1a08",
+    "end": "0x800f1a14",
+    "defines": {
+     "CopyWordField": "fn_800F1A08",
+     "SRC_OFFSET": "0",
+     "DST_OFFSET": "2352"
+    }
+   },
+   "CopyWord_DOL_80168440": {
+    "start": "0x80168440",
+    "end": "0x8016844c",
+    "defines": {
+     "CopyWordField": "fn_80168440",
+     "SRC_OFFSET": "0",
+     "DST_OFFSET": "0"
+    }
+   },
+   "CopyWord_DOL_801D504C": {
+    "start": "0x801d504c",
+    "end": "0x801d5058",
+    "defines": {
+     "CopyWordField": "fn_801D504C",
+     "SRC_OFFSET": "0",
+     "DST_OFFSET": "0"
+    }
+   }
+  }
+ }
+}

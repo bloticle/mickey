@@ -25270,3 +25270,405 @@ Code/Engine/Objects/SetTwoConstU32_DOL_805303C4.cpp:
 
 Code/Engine/Objects/VirtualTailCall_DOL_8063E190.cpp:
     .text start:0x8063E190 end:0x8063E1A0
+
+Code/Engine/Objects/FwdGlobalPtr_DOL_80006DBC.cpp:
+    .text start:0x80006DBC end:0x80006DC8
+
+Code/Engine/Objects/FwdConstArg1_DOL_80006F5C.cpp:
+    .text start:0x80006F5C end:0x80006F64
+
+Code/Engine/Objects/FwdConstArg1_DOL_8000B8A4.cpp:
+    .text start:0x8000B8A4 end:0x8000B8AC
+
+Code/Engine/Objects/FwdConstArg1_DOL_8000B8AC.cpp:
+    .text start:0x8000B8AC end:0x8000B8B4
+
+Code/Engine/Objects/FwdConstArg1_DOL_8000B8B4.cpp:
+    .text start:0x8000B8B4 end:0x8000B8BC
+
+Code/Engine/Objects/FwdConstArg1_DOL_80046EC0.cpp:
+    .text start:0x80046EC0 end:0x80046EC8
+
+Code/Engine/Objects/FwdConstArg2_DOL_8004BB94.cpp:
+    .text start:0x8004BB94 end:0x8004BB9C
+
+Code/Engine/Objects/FwdConstArg1_DOL_8004F808.cpp:
+    .text start:0x8004F808 end:0x8004F810
+
+Code/Engine/Objects/FwdConstArg1_DOL_8004F8DC.cpp:
+    .text start:0x8004F8DC end:0x8004F8E4
+
+Code/Engine/Objects/FwdConstArg1_DOL_80056F2C.cpp:
+    .text start:0x80056F2C end:0x80056F34
+
+Code/Engine/Objects/FwdConstArg1_DOL_80059AC4.cpp:
+    .text start:0x80059AC4 end:0x80059ACC
+
+Code/Engine/Objects/FwdConstArg1_DOL_8005E3D8.cpp:
+    .text start:0x8005E3D8 end:0x8005E3E0
+
+Code/Engine/Objects/CopyWord_DOL_8005F59C.cpp:
+    .text start:0x8005F59C end:0x8005F5A8
+
+Code/Engine/Objects/FwdConstArg2_DOL_800780E0.cpp:
+    .text start:0x800780E0 end:0x800780E8
+
+Code/Engine/Objects/FwdConstArg2_DOL_800780E8.cpp:
+    .text start:0x800780E8 end:0x800780F0
+
+Code/Engine/Objects/FwdConstArg2_DOL_800780F0.cpp:
+    .text start:0x800780F0 end:0x800780F8
+
+Code/Engine/Objects/FwdConstArg1_DOL_800AC2B8.cpp:
+    .text start:0x800AC2B8 end:0x800AC2C0
+
+Code/Engine/Objects/CopyWord_DOL_800CA0DC.cpp:
+    .text start:0x800CA0DC end:0x800CA0E8
+
+Code/Engine/Objects/FwdConstArg2_DOL_800F0AB0.cpp:
+    .text start:0x800F0AB0 end:0x800F0AB8
+
+Code/Engine/Objects/CopyWord_DOL_800F1A08.cpp:
+    .text start:0x800F1A08 end:0x800F1A14
+
+Code/Engine/Objects/FwdConstArg2_DOL_800F217C.cpp:
+    .text start:0x800F217C end:0x800F2184
+
+Code/Engine/Objects/FwdConstArg2_DOL_800F2184.cpp:
+    .text start:0x800F2184 end:0x800F218C
+
+Code/Engine/Objects/FwdConstArg1_DOL_800F336C.cpp:
+    .text start:0x800F336C end:0x800F3374
+
+Code/Engine/Objects/FwdConstArg1_DOL_8010DBB8.cpp:
+    .text start:0x8010DBB8 end:0x8010DBC0
+
+Code/Engine/Objects/FwdConstArg1_DOL_80112E34.cpp:
+    .text start:0x80112E34 end:0x80112E3C
+
+Code/Engine/Objects/FwdConstArg2_DOL_80113D38.cpp:
+    .text start:0x80113D38 end:0x80113D40
+
+Code/Engine/Objects/FwdConstArg1_DOL_80114828.cpp:
+    .text start:0x80114828 end:0x80114830
+
+Code/Engine/Objects/FwdMemConstArg2_DOL_80114FA8.cpp:
+    .text start:0x80114FA8 end:0x80114FB4
+
+Code/Engine/Objects/CopyWord_DOL_80168440.cpp:
+    .text start:0x80168440 end:0x8016844C
+
+Code/Engine/Objects/CopyWord_DOL_801D504C.cpp:
+    .text start:0x801D504C end:0x801D5058
+
+Code/Engine/Objects/FwdConstArg1_DOL_801E4BD0.cpp:
+    .text start:0x801E4BD0 end:0x801E4BD8
+
+Code/Engine/Objects/FwdConstArg1_DOL_801F3B60.cpp:
+    .text start:0x801F3B60 end:0x801F3B68
+
+Code/Engine/Objects/FwdConstArg1_DOL_802238BC.cpp:
+    .text start:0x802238BC end:0x802238C4
+
+Code/Engine/Objects/FwdConstArg1_DOL_80271CFC.cpp:
+    .text start:0x80271CFC end:0x80271D04
+
+Code/Engine/Objects/FwdConstArg1_DOL_802FDD00.cpp:
+    .text start:0x802FDD00 end:0x802FDD08
+
+Code/Engine/Objects/FwdConstArg2_DOL_803184B0.cpp:
+    .text start:0x803184B0 end:0x803184B8
+
+Code/Engine/Objects/FwdConstArg1_DOL_80325BB0.cpp:
+    .text start:0x80325BB0 end:0x80325BB8
+
+Code/Engine/Objects/CopyMemFloat_DOL_803BBC80.cpp:
+    .text start:0x803BBC80 end:0x803BBC90
+
+Code/Engine/Objects/FwdMemConstArg2_DOL_803BC8A8.cpp:
+    .text start:0x803BC8A8 end:0x803BC8B4
+
+Code/Engine/Objects/FwdMemConstArg2_DOL_803BC90C.cpp:
+    .text start:0x803BC90C end:0x803BC918
+
+Code/Engine/Objects/FwdMemConstArg2_DOL_803BDBF0.cpp:
+    .text start:0x803BDBF0 end:0x803BDBFC
+
+Code/Engine/Objects/FwdMemConstArg2_DOL_803BDC48.cpp:
+    .text start:0x803BDC48 end:0x803BDC54
+
+Code/Engine/Objects/FwdMemConstArg2_DOL_803BEBB4.cpp:
+    .text start:0x803BEBB4 end:0x803BEBC0
+
+Code/Engine/Objects/FwdMemConstArg2_DOL_803BEC0C.cpp:
+    .text start:0x803BEC0C end:0x803BEC18
+
+Code/Engine/Objects/FwdTwoSyms_DOL_803C9FD0.cpp:
+    .text start:0x803C9FD0 end:0x803C9FE8
+
+Code/Engine/Objects/FwdTwoSyms_DOL_803CA84C.cpp:
+    .text start:0x803CA84C end:0x803CA864
+
+Code/Engine/Objects/FwdTwoSyms_DOL_803CB644.cpp:
+    .text start:0x803CB644 end:0x803CB65C
+
+Code/Engine/Objects/FwdMemConstArg2_DOL_803CC23C.cpp:
+    .text start:0x803CC23C end:0x803CC248
+
+Code/Engine/Objects/FwdMemConstArg2_DOL_803CC2E4.cpp:
+    .text start:0x803CC2E4 end:0x803CC2F0
+
+Code/Engine/Objects/FwdMemConstArg2_DOL_803CE6D8.cpp:
+    .text start:0x803CE6D8 end:0x803CE6E4
+
+Code/Engine/Objects/FwdMemConstArg2_DOL_803CE760.cpp:
+    .text start:0x803CE760 end:0x803CE76C
+
+Code/Engine/Objects/FwdTwoSyms_DOL_803E1F68.cpp:
+    .text start:0x803E1F68 end:0x803E1F80
+
+Code/Engine/Objects/FwdMemConstArg2_DOL_803E63B4.cpp:
+    .text start:0x803E63B4 end:0x803E63C0
+
+Code/Engine/Objects/FwdMemConstArg2_DOL_803E6488.cpp:
+    .text start:0x803E6488 end:0x803E6494
+
+Code/Engine/Objects/FwdMemConstArg2_DOL_803ECCB0.cpp:
+    .text start:0x803ECCB0 end:0x803ECCBC
+
+Code/Engine/Objects/FwdConstArg2_DOL_803F485C.cpp:
+    .text start:0x803F485C end:0x803F4864
+
+Code/Engine/Objects/FwdConstArg2_DOL_803F55F4.cpp:
+    .text start:0x803F55F4 end:0x803F55FC
+
+Code/Engine/Objects/FwdConstArg2_DOL_803F55FC.cpp:
+    .text start:0x803F55FC end:0x803F5604
+
+Code/Engine/Objects/FwdConstArg2_DOL_803F5604.cpp:
+    .text start:0x803F5604 end:0x803F560C
+
+Code/Engine/Objects/FwdConstArg2_DOL_803F560C.cpp:
+    .text start:0x803F560C end:0x803F5614
+
+Code/Engine/Objects/FwdMemConstArg2_DOL_803F7440.cpp:
+    .text start:0x803F7440 end:0x803F744C
+
+Code/Engine/Objects/FwdTwoSyms_DOL_803F7BD4.cpp:
+    .text start:0x803F7BD4 end:0x803F7BEC
+
+Code/Engine/Objects/FwdTwoSyms_DOL_803F8314.cpp:
+    .text start:0x803F8314 end:0x803F832C
+
+Code/Engine/Objects/FwdTwoSyms_DOL_803F88A0.cpp:
+    .text start:0x803F88A0 end:0x803F88B8
+
+Code/Engine/Objects/FwdTwoSyms_DOL_803F9058.cpp:
+    .text start:0x803F9058 end:0x803F9070
+
+Code/Engine/Objects/FwdTwoSyms_DOL_803FDF74.cpp:
+    .text start:0x803FDF74 end:0x803FDF8C
+
+Code/Engine/Objects/FwdMemConstArg2_DOL_80406104.cpp:
+    .text start:0x80406104 end:0x80406110
+
+Code/Engine/Objects/FwdMemConstArg2_DOL_8040640C.cpp:
+    .text start:0x8040640C end:0x80406418
+
+Code/Engine/Objects/FwdTwoSyms_DOL_8041B2D4.cpp:
+    .text start:0x8041B2D4 end:0x8041B2EC
+
+Code/Engine/Objects/FwdTwoSyms_DOL_8041B84C.cpp:
+    .text start:0x8041B84C end:0x8041B864
+
+Code/Engine/Objects/FwdTwoSyms_DOL_8041BF08.cpp:
+    .text start:0x8041BF08 end:0x8041BF20
+
+Code/Engine/Objects/FwdTwoSyms_DOL_8041C480.cpp:
+    .text start:0x8041C480 end:0x8041C498
+
+Code/Engine/Objects/FwdTwoSyms_DOL_8041CB8C.cpp:
+    .text start:0x8041CB8C end:0x8041CBA4
+
+Code/Engine/Objects/FwdTwoSyms_DOL_8041D5D4.cpp:
+    .text start:0x8041D5D4 end:0x8041D5EC
+
+Code/Engine/Objects/FwdTwoSyms_DOL_8041DF50.cpp:
+    .text start:0x8041DF50 end:0x8041DF68
+
+Code/Engine/Objects/FwdTwoSyms_DOL_8041EEE0.cpp:
+    .text start:0x8041EEE0 end:0x8041EEF8
+
+Code/Engine/Objects/FwdConstArg2_DOL_804484BC.cpp:
+    .text start:0x804484BC end:0x804484C4
+
+Code/Engine/Objects/FwdTwoSyms_DOL_804826BC.cpp:
+    .text start:0x804826BC end:0x804826D4
+
+Code/Engine/Objects/FwdConstArg1_DOL_80482730.cpp:
+    .text start:0x80482730 end:0x80482738
+
+Code/Engine/Objects/FwdTwoSyms_DOL_80492924.cpp:
+    .text start:0x80492924 end:0x8049293C
+
+Code/Engine/Objects/FwdConstArg1_DOL_80492A20.cpp:
+    .text start:0x80492A20 end:0x80492A28
+
+Code/Engine/Objects/FwdConstArg1_DOL_804940A4.cpp:
+    .text start:0x804940A4 end:0x804940AC
+
+Code/Engine/Objects/FwdConstArg1_DOL_804ABAD4.cpp:
+    .text start:0x804ABAD4 end:0x804ABADC
+
+Code/Engine/Objects/FwdMemConstArg2_DOL_804AD67C.cpp:
+    .text start:0x804AD67C end:0x804AD688
+
+Code/Engine/Objects/FwdMemConstArg2_DOL_804B0714.cpp:
+    .text start:0x804B0714 end:0x804B0720
+
+Code/Engine/Objects/FwdMemConstArg2_DOL_804B1D78.cpp:
+    .text start:0x804B1D78 end:0x804B1D84
+
+Code/Engine/Objects/FwdConstArg1_DOL_804B37EC.cpp:
+    .text start:0x804B37EC end:0x804B37F4
+
+Code/Engine/Objects/FwdConstArg1_DOL_804B381C.cpp:
+    .text start:0x804B381C end:0x804B3824
+
+Code/Engine/Objects/FwdConstArg1_DOL_804B4548.cpp:
+    .text start:0x804B4548 end:0x804B4550
+
+Code/Engine/Objects/CopyMemFloat_DOL_804C78B8.cpp:
+    .text start:0x804C78B8 end:0x804C78C8
+
+Code/Engine/Objects/CopyMemFloat_DOL_804C8B44.cpp:
+    .text start:0x804C8B44 end:0x804C8B54
+
+Code/Engine/Objects/CopyMemFloat_DOL_804C8EF8.cpp:
+    .text start:0x804C8EF8 end:0x804C8F08
+
+Code/Engine/Objects/CopyMemFloat_DOL_804D49E4.cpp:
+    .text start:0x804D49E4 end:0x804D49F4
+
+Code/Engine/Objects/SetMemFloat_DOL_804D49F4.cpp:
+    .text start:0x804D49F4 end:0x804D4A00
+
+Code/Engine/Objects/CopyMemFloat_DOL_804D4C64.cpp:
+    .text start:0x804D4C64 end:0x804D4C74
+
+Code/Engine/Objects/SetMemFloat_DOL_804D4C74.cpp:
+    .text start:0x804D4C74 end:0x804D4C80
+
+Code/Engine/Objects/CopyMemFloat_DOL_804D526C.cpp:
+    .text start:0x804D526C end:0x804D527C
+
+Code/Engine/Objects/SetMemFloat_DOL_804D527C.cpp:
+    .text start:0x804D527C end:0x804D5288
+
+Code/Engine/Objects/CopyMemFloat_DOL_804D5490.cpp:
+    .text start:0x804D5490 end:0x804D54A0
+
+Code/Engine/Objects/SetMemFloat_DOL_804D54A0.cpp:
+    .text start:0x804D54A0 end:0x804D54AC
+
+Code/Engine/Objects/CopyMemFloat_DOL_804D56B4.cpp:
+    .text start:0x804D56B4 end:0x804D56C4
+
+Code/Engine/Objects/SetMemFloat_DOL_804D56C4.cpp:
+    .text start:0x804D56C4 end:0x804D56D0
+
+Code/Engine/Objects/CopyMemFloat_DOL_804D58D8.cpp:
+    .text start:0x804D58D8 end:0x804D58E8
+
+Code/Engine/Objects/SetMemFloat_DOL_804D58E8.cpp:
+    .text start:0x804D58E8 end:0x804D58F4
+
+Code/Engine/Objects/CopyMemFloat_DOL_804D5AFC.cpp:
+    .text start:0x804D5AFC end:0x804D5B0C
+
+Code/Engine/Objects/SetMemFloat_DOL_804D5B0C.cpp:
+    .text start:0x804D5B0C end:0x804D5B18
+
+Code/Engine/Objects/CopyMemFloat_DOL_804D5D20.cpp:
+    .text start:0x804D5D20 end:0x804D5D30
+
+Code/Engine/Objects/SetMemFloat_DOL_804D5D30.cpp:
+    .text start:0x804D5D30 end:0x804D5D3C
+
+Code/Engine/Objects/CopyMemFloat_DOL_804D5F44.cpp:
+    .text start:0x804D5F44 end:0x804D5F54
+
+Code/Engine/Objects/SetMemFloat_DOL_804D5F54.cpp:
+    .text start:0x804D5F54 end:0x804D5F60
+
+Code/Engine/Objects/CopyMemFloat_DOL_804D6168.cpp:
+    .text start:0x804D6168 end:0x804D6178
+
+Code/Engine/Objects/SetMemFloat_DOL_804D6178.cpp:
+    .text start:0x804D6178 end:0x804D6184
+
+Code/Engine/Objects/CopyMemFloat_DOL_804D638C.cpp:
+    .text start:0x804D638C end:0x804D639C
+
+Code/Engine/Objects/SetMemFloat_DOL_804D639C.cpp:
+    .text start:0x804D639C end:0x804D63A8
+
+Code/Engine/Objects/CopyMemFloat_DOL_804D65B0.cpp:
+    .text start:0x804D65B0 end:0x804D65C0
+
+Code/Engine/Objects/SetMemFloat_DOL_804D65C0.cpp:
+    .text start:0x804D65C0 end:0x804D65CC
+
+Code/Engine/Objects/CopyMemFloat_DOL_804D67D4.cpp:
+    .text start:0x804D67D4 end:0x804D67E4
+
+Code/Engine/Objects/SetMemFloat_DOL_804D67E4.cpp:
+    .text start:0x804D67E4 end:0x804D67F0
+
+Code/Engine/Objects/CopyMemFloat_DOL_804D69F8.cpp:
+    .text start:0x804D69F8 end:0x804D6A08
+
+Code/Engine/Objects/SetMemFloat_DOL_804D6A08.cpp:
+    .text start:0x804D6A08 end:0x804D6A14
+
+Code/Engine/Objects/CopyMemFloat_DOL_804D6C1C.cpp:
+    .text start:0x804D6C1C end:0x804D6C2C
+
+Code/Engine/Objects/SetMemFloat_DOL_804D6C2C.cpp:
+    .text start:0x804D6C2C end:0x804D6C38
+
+Code/Engine/Objects/CopyMemFloat_DOL_804DBA10.cpp:
+    .text start:0x804DBA10 end:0x804DBA20
+
+Code/Engine/Objects/SetMemFloat_DOL_804DBA20.cpp:
+    .text start:0x804DBA20 end:0x804DBA2C
+
+Code/Engine/Objects/FwdMemConstArg2_DOL_804E9B54.cpp:
+    .text start:0x804E9B54 end:0x804E9B60
+
+Code/Engine/Objects/FwdMemConstArg2_DOL_804E9BD4.cpp:
+    .text start:0x804E9BD4 end:0x804E9BE0
+
+Code/Engine/Objects/FwdGlobalPtr_DOL_805342B4.cpp:
+    .text start:0x805342B4 end:0x805342C0
+
+Code/Engine/Objects/FwdMemConstArg2_DOL_80535198.cpp:
+    .text start:0x80535198 end:0x805351A4
+
+Code/Engine/Objects/FwdMemConstArg2_DOL_805351A4.cpp:
+    .text start:0x805351A4 end:0x805351B0
+
+Code/Engine/Objects/FwdMemConstArg2_DOL_8053552C.cpp:
+    .text start:0x8053552C end:0x80535538
+
+Code/Engine/Objects/FwdMemConstArg2_DOL_80535538.cpp:
+    .text start:0x80535538 end:0x80535544
+
+Code/Engine/Objects/FwdConstArg1_DOL_80548238.cpp:
+    .text start:0x80548238 end:0x80548240
+
+Code/Engine/Objects/FwdConstArg1_DOL_80591240.cpp:
+    .text start:0x80591240 end:0x80591248
+
+Code/Engine/Objects/FwdTwoSyms_DOL_805918F4.cpp:
+    .text start:0x805918F4 end:0x8059190C

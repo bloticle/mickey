@@ -1,0 +1,43 @@
+{
+ "Code/Engine/Objects/ForwardWithConstArg2.cpp": {
+  "module": "rel",
+  "units": {
+   "FwdConstArg2_REL_1706D0": {
+    "start": "0x1706d0",
+    "end": "0x1706d8",
+    "defines": {
+     "ForwardWithConstArg2": "fn_1_1706D0",
+     "Target": "fn_1_1705B8",
+     "CONST_VALUE": "0"
+    }
+   },
+   "FwdConstArg2_REL_23BA48": {
+    "start": "0x23ba48",
+    "end": "0x23ba50",
+    "defines": {
+     "ForwardWithConstArg2": "fn_1_23BA48",
+     "Target": "fn_1_23B998",
+     "CONST_VALUE": "0"
+    }
+   },
+   "FwdConstArg2_REL_23BA50": {
+    "start": "0x23ba50",
+    "end": "0x23ba58",
+    "defines": {
+     "ForwardWithConstArg2": "fn_1_23BA50",
+     "Target": "fn_1_23B998",
+     "CONST_VALUE": "1"
+    }
+   },
+   "FwdConstArg2_REL_3746F4": {
+    "start": "0x3746f4",
+    "end": "0x3746fc",
+    "defines": {
+     "ForwardWithConstArg2": "fn_1_3746F4",
+     "Target": "fn_1_37473C",
+     "CONST_VALUE": "0"
+    }
+   }
+  }
+ }
+}

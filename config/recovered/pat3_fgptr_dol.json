@@ -1,0 +1,25 @@
+{
+ "Code/Engine/Objects/ForwardGlobalPtr.cpp": {
+  "module": "dol",
+  "units": {
+   "FwdGlobalPtr_DOL_80006DBC": {
+    "start": "0x80006dbc",
+    "end": "0x80006dc8",
+    "defines": {
+     "ForwardGlobalPtr": "fn_80006DBC",
+     "globalPtr": "lbl_806FF4F8",
+     "Target": "fn_8059F8F0"
+    }
+   },
+   "FwdGlobalPtr_DOL_805342B4": {
+    "start": "0x805342b4",
+    "end": "0x805342c0",
+    "defines": {
+     "ForwardGlobalPtr": "fn_805342B4",
+     "globalPtr": "lbl_80767378",
+     "Target": "fn_80516554"
+    }
+   }
+  }
+ }
+}
