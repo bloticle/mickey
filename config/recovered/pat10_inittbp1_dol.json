@@ -1,0 +1,87 @@
+{
+ "Code/Engine/Common/InitTypeBytePairRet1.cpp": {
+  "module": "dol",
+  "units": {
+   "inittbp1_DOL_80302930": {
+    "start": "0x80302930",
+    "end": "0x80302950",
+    "defines": {
+     "CONST_VAL": "5",
+     "InitTypeBytePairRet1": "fn_80302930"
+    }
+   },
+   "inittbp1_DOL_8031DF20": {
+    "start": "0x8031df20",
+    "end": "0x8031df40",
+    "defines": {
+     "CONST_VAL": "2",
+     "InitTypeBytePairRet1": "fn_8031DF20"
+    }
+   },
+   "inittbp1_DOL_8031E3D0": {
+    "start": "0x8031e3d0",
+    "end": "0x8031e3f0",
+    "defines": {
+     "CONST_VAL": "2",
+     "InitTypeBytePairRet1": "fn_8031E3D0"
+    }
+   },
+   "inittbp1_DOL_80398220": {
+    "start": "0x80398220",
+    "end": "0x80398240",
+    "defines": {
+     "CONST_VAL": "2",
+     "InitTypeBytePairRet1": "fn_80398220"
+    }
+   },
+   "inittbp1_DOL_803A4690": {
+    "start": "0x803a4690",
+    "end": "0x803a46b0",
+    "defines": {
+     "CONST_VAL": "3",
+     "InitTypeBytePairRet1": "fn_803A4690"
+    }
+   },
+   "inittbp1_DOL_803A4B60": {
+    "start": "0x803a4b60",
+    "end": "0x803a4b80",
+    "defines": {
+     "CONST_VAL": "3",
+     "InitTypeBytePairRet1": "fn_803A4B60"
+    }
+   },
+   "inittbp1_DOL_803A5100": {
+    "start": "0x803a5100",
+    "end": "0x803a5120",
+    "defines": {
+     "CONST_VAL": "3",
+     "InitTypeBytePairRet1": "fn_803A5100"
+    }
+   },
+   "inittbp1_DOL_803A55E0": {
+    "start": "0x803a55e0",
+    "end": "0x803a5600",
+    "defines": {
+     "CONST_VAL": "3",
+     "InitTypeBytePairRet1": "fn_803A55E0"
+    }
+   },
+   "inittbp1_DOL_803A6700": {
+    "start": "0x803a6700",
+    "end": "0x803a6720",
+    "defines": {
+     "CONST_VAL": "2",
+     "InitTypeBytePairRet1": "fn_803A6700"
+    }
+   },
+   "inittbp1_DOL_803ABE80": {
+    "start": "0x803abe80",
+    "end": "0x803abea0",
+    "defines": {
+     "CONST_VAL": "2",
+     "InitTypeBytePairRet1": "fn_803ABE80"
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,15 @@
+{
+ "Code/Engine/Common/InitVtableAndZero4.cpp": {
+  "module": "rel",
+  "units": {
+   "initvt0_REL_1FB5F4": {
+    "start": "0x1fb5f4",
+    "end": "0x1fb60c",
+    "defines": {
+     "Vtable": "lbl_1_data_12510",
+     "InitVtableAndZero4": "fn_1_1FB5F4"
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "Code/Engine/Common/ClearAndDeleteArg1.cpp": {
+  "module": "dol",
+  "units": {
+   "clrdel1_DOL_803B6D2C": {
+    "start": "0x803b6d2c",
+    "end": "0x803b6d44",
+    "defines": {
+     "Delete": "NiDeleteObject",
+     "SIZE": "12",
+     "ClearAndDeleteArg1": "fn_803B6D2C"
+    }
+   }
+  }
+ }
+}

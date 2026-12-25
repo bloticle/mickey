@@ -1,0 +1,14 @@
+{
+ "Code/Engine/Common/InitThreeFieldsSign.cpp": {
+  "module": "dol",
+  "units": {
+   "init3sgn_DOL_80259DCC": {
+    "start": "0x80259dcc",
+    "end": "0x80259de4",
+    "defines": {
+     "InitThreeFieldsSign": "fn_80259DCC"
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,42 @@
+{
+ "Code/Engine/Common/PopLinkedPtr4.cpp": {
+  "module": "rel",
+  "units": {
+   "pop4_REL_123B0C": {
+    "start": "0x123b0c",
+    "end": "0x123b24",
+    "defines": {
+     "PopLinkedPtr4": "fn_1_123B0C"
+    }
+   },
+   "pop4_REL_123B24": {
+    "start": "0x123b24",
+    "end": "0x123b3c",
+    "defines": {
+     "PopLinkedPtr4": "fn_1_123B24"
+    }
+   },
+   "pop4_REL_14BC58": {
+    "start": "0x14bc58",
+    "end": "0x14bc70",
+    "defines": {
+     "PopLinkedPtr4": "fn_1_14BC58"
+    }
+   },
+   "pop4_REL_14BC70": {
+    "start": "0x14bc70",
+    "end": "0x14bc88",
+    "defines": {
+     "PopLinkedPtr4": "fn_1_14BC70"
+    }
+   },
+   "pop4_REL_2B2A38": {
+    "start": "0x2b2a38",
+    "end": "0x2b2a50",
+    "defines": {
+     "PopLinkedPtr4": "fn_1_2B2A38"
+    }
+   }
+  }
+ }
+}

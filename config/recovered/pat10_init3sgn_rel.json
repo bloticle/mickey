@@ -1,0 +1,49 @@
+{
+ "Code/Engine/Common/InitThreeFieldsSign.cpp": {
+  "module": "rel",
+  "units": {
+   "init3sgn_REL_1E0670": {
+    "start": "0x1e0670",
+    "end": "0x1e0688",
+    "defines": {
+     "InitThreeFieldsSign": "fn_1_1E0670"
+    }
+   },
+   "init3sgn_REL_206AEC": {
+    "start": "0x206aec",
+    "end": "0x206b04",
+    "defines": {
+     "InitThreeFieldsSign": "fn_1_206AEC"
+    }
+   },
+   "init3sgn_REL_23AF90": {
+    "start": "0x23af90",
+    "end": "0x23afa8",
+    "defines": {
+     "InitThreeFieldsSign": "fn_1_23AF90"
+    }
+   },
+   "init3sgn_REL_23B0B8": {
+    "start": "0x23b0b8",
+    "end": "0x23b0d0",
+    "defines": {
+     "InitThreeFieldsSign": "fn_1_23B0B8"
+    }
+   },
+   "init3sgn_REL_23B118": {
+    "start": "0x23b118",
+    "end": "0x23b130",
+    "defines": {
+     "InitThreeFieldsSign": "fn_1_23B118"
+    }
+   },
+   "init3sgn_REL_24B018": {
+    "start": "0x24b018",
+    "end": "0x24b030",
+    "defines": {
+     "InitThreeFieldsSign": "fn_1_24B018"
+    }
+   }
+  }
+ }
+}

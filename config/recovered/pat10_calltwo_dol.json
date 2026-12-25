@@ -1,0 +1,61 @@
+{
+ "Code/Engine/Common/CallTwo.cpp": {
+  "module": "dol",
+  "units": {
+   "calltwo_DOL_80534290": {
+    "start": "0x80534290",
+    "end": "0x805342b4",
+    "defines": {
+     "First": "fn_805B14B0",
+     "Second": "fn_805B40D0",
+     "CallTwo": "fn_80534290"
+    }
+   },
+   "calltwo_DOL_8062A3D0": {
+    "start": "0x8062a3d0",
+    "end": "0x8062a3f4",
+    "defines": {
+     "First": "fn_8062ABD0",
+     "Second": "fn_8062E170",
+     "CallTwo": "fn_8062A3D0"
+    }
+   },
+   "calltwo_DOL_8062A400": {
+    "start": "0x8062a400",
+    "end": "0x8062a424",
+    "defines": {
+     "First": "fn_8062ABD0",
+     "Second": "fn_806329E0",
+     "CallTwo": "fn_8062A400"
+    }
+   },
+   "calltwo_DOL_8062A470": {
+    "start": "0x8062a470",
+    "end": "0x8062a494",
+    "defines": {
+     "First": "fn_8062ABD0",
+     "Second": "fn_80632BF0",
+     "CallTwo": "fn_8062A470"
+    }
+   },
+   "calltwo_DOL_8062A510": {
+    "start": "0x8062a510",
+    "end": "0x8062a534",
+    "defines": {
+     "First": "fn_8062ABD0",
+     "Second": "fn_80632DE0",
+     "CallTwo": "fn_8062A510"
+    }
+   },
+   "calltwo_DOL_8062E500": {
+    "start": "0x8062e500",
+    "end": "0x8062e524",
+    "defines": {
+     "First": "fn_80599A60",
+     "Second": "fn_80628C00",
+     "CallTwo": "fn_8062E500"
+    }
+   }
+  }
+ }
+}

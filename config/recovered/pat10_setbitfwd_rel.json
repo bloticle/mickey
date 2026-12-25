@@ -1,0 +1,77 @@
+{
+ "Code/Engine/Common/SetBitAndForward.cpp": {
+  "module": "rel",
+  "units": {
+   "setbitfwd_REL_346258": {
+    "start": "0x346258",
+    "end": "0x346274",
+    "defines": {
+     "Target": "fn_1_123D80",
+     "OFFSET": "106",
+     "MASK": "0x1",
+     "SetBitAndForward": "fn_1_346258"
+    }
+   },
+   "setbitfwd_REL_346280": {
+    "start": "0x346280",
+    "end": "0x34629c",
+    "defines": {
+     "Target": "fn_1_123D80",
+     "OFFSET": "106",
+     "MASK": "0x1",
+     "SetBitAndForward": "fn_1_346280"
+    }
+   },
+   "setbitfwd_REL_3462A8": {
+    "start": "0x3462a8",
+    "end": "0x3462c4",
+    "defines": {
+     "Target": "fn_1_123D80",
+     "OFFSET": "106",
+     "MASK": "0x1",
+     "SetBitAndForward": "fn_1_3462A8"
+    }
+   },
+   "setbitfwd_REL_3462D0": {
+    "start": "0x3462d0",
+    "end": "0x3462ec",
+    "defines": {
+     "Target": "fn_1_123D80",
+     "OFFSET": "106",
+     "MASK": "0x1",
+     "SetBitAndForward": "fn_1_3462D0"
+    }
+   },
+   "setbitfwd_REL_3462F8": {
+    "start": "0x3462f8",
+    "end": "0x346314",
+    "defines": {
+     "Target": "fn_1_123D80",
+     "OFFSET": "106",
+     "MASK": "0x1",
+     "SetBitAndForward": "fn_1_3462F8"
+    }
+   },
+   "setbitfwd_REL_3463D8": {
+    "start": "0x3463d8",
+    "end": "0x3463f4",
+    "defines": {
+     "Target": "fn_1_123FD8",
+     "OFFSET": "106",
+     "MASK": "0x1",
+     "SetBitAndForward": "fn_1_3463D8"
+    }
+   },
+   "setbitfwd_REL_3463FC": {
+    "start": "0x3463fc",
+    "end": "0x346418",
+    "defines": {
+     "Target": "fn_1_123FD8",
+     "OFFSET": "106",
+     "MASK": "0x1",
+     "SetBitAndForward": "fn_1_3463FC"
+    }
+   }
+  }
+ }
+}

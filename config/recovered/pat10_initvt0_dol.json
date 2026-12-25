@@ -1,0 +1,63 @@
+{
+ "Code/Engine/Common/InitVtableAndZero4.cpp": {
+  "module": "dol",
+  "units": {
+   "initvt0_DOL_80046CBC": {
+    "start": "0x80046cbc",
+    "end": "0x80046cd4",
+    "defines": {
+     "Vtable": "lbl_806A2DF8",
+     "InitVtableAndZero4": "fn_80046CBC"
+    }
+   },
+   "initvt0_DOL_800760A8": {
+    "start": "0x800760a8",
+    "end": "0x800760c0",
+    "defines": {
+     "Vtable": "lbl_806A7630",
+     "InitVtableAndZero4": "fn_800760A8"
+    }
+   },
+   "initvt0_DOL_80092AE4": {
+    "start": "0x80092ae4",
+    "end": "0x80092afc",
+    "defines": {
+     "Vtable": "lbl_806A5A98",
+     "InitVtableAndZero4": "fn_80092AE4"
+    }
+   },
+   "initvt0_DOL_800D420C": {
+    "start": "0x800d420c",
+    "end": "0x800d4224",
+    "defines": {
+     "Vtable": "lbl_806A7554",
+     "InitVtableAndZero4": "fn_800D420C"
+    }
+   },
+   "initvt0_DOL_801150F0": {
+    "start": "0x801150f0",
+    "end": "0x80115108",
+    "defines": {
+     "Vtable": "lbl_806A8C10",
+     "InitVtableAndZero4": "fn_801150F0"
+    }
+   },
+   "initvt0_DOL_80116398": {
+    "start": "0x80116398",
+    "end": "0x801163b0",
+    "defines": {
+     "Vtable": "lbl_806A8E30",
+     "InitVtableAndZero4": "fn_80116398"
+    }
+   },
+   "initvt0_DOL_8038EE70": {
+    "start": "0x8038ee70",
+    "end": "0x8038ee88",
+    "defines": {
+     "Vtable": "lbl_806C18C0",
+     "InitVtableAndZero4": "fn_8038EE70"
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,47 @@
+{
+ "Code/Engine/Common/CallNegSign.cpp": {
+  "module": "dol",
+  "units": {
+   "callneg_DOL_8005241C": {
+    "start": "0x8005241c",
+    "end": "0x80052440",
+    "defines": {
+     "Target": "fn_8004FD54",
+     "CallNegSign": "fn_8005241C"
+    }
+   },
+   "callneg_DOL_80052E3C": {
+    "start": "0x80052e3c",
+    "end": "0x80052e60",
+    "defines": {
+     "Target": "fn_80050674",
+     "CallNegSign": "fn_80052E3C"
+    }
+   },
+   "callneg_DOL_80057C40": {
+    "start": "0x80057c40",
+    "end": "0x80057c64",
+    "defines": {
+     "Target": "fn_80057C14",
+     "CallNegSign": "fn_80057C40"
+    }
+   },
+   "callneg_DOL_8006EBE4": {
+    "start": "0x8006ebe4",
+    "end": "0x8006ec08",
+    "defines": {
+     "Target": "fn_8006EC08",
+     "CallNegSign": "fn_8006EBE4"
+    }
+   },
+   "callneg_DOL_8006EE4C": {
+    "start": "0x8006ee4c",
+    "end": "0x8006ee70",
+    "defines": {
+     "Target": "fn_8006EE70",
+     "CallNegSign": "fn_8006EE4C"
+    }
+   }
+  }
+ }
+}

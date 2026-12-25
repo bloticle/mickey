@@ -1,0 +1,49 @@
+{
+ "Code/Engine/Common/DerefWordsNotEqual.cpp": {
+  "module": "rel",
+  "units": {
+   "derefne_REL_2DB20": {
+    "start": "0x2db20",
+    "end": "0x2db3c",
+    "defines": {
+     "DerefWordsNotEqual": "fn_1_2DB20"
+    }
+   },
+   "derefne_REL_1200EC": {
+    "start": "0x1200ec",
+    "end": "0x120108",
+    "defines": {
+     "DerefWordsNotEqual": "fn_1_1200EC"
+    }
+   },
+   "derefne_REL_120120": {
+    "start": "0x120120",
+    "end": "0x12013c",
+    "defines": {
+     "DerefWordsNotEqual": "fn_1_120120"
+    }
+   },
+   "derefne_REL_120154": {
+    "start": "0x120154",
+    "end": "0x120170",
+    "defines": {
+     "DerefWordsNotEqual": "fn_1_120154"
+    }
+   },
+   "derefne_REL_120178": {
+    "start": "0x120178",
+    "end": "0x120194",
+    "defines": {
+     "DerefWordsNotEqual": "fn_1_120178"
+    }
+   },
+   "derefne_REL_2A28E0": {
+    "start": "0x2a28e0",
+    "end": "0x2a28fc",
+    "defines": {
+     "DerefWordsNotEqual": "fn_1_2A28E0"
+    }
+   }
+  }
+ }
+}

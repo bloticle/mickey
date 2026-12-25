@@ -1,0 +1,63 @@
+{
+ "Code/Engine/Common/GlobalArrayElemOffset4.cpp": {
+  "module": "rel",
+  "units": {
+   "garroff4_REL_9E418": {
+    "start": "0x9e418",
+    "end": "0x9e430",
+    "defines": {
+     "Table": "lbl_1_bss_C78",
+     "GlobalArrayElemOffset4": "fn_1_9E418"
+    }
+   },
+   "garroff4_REL_2B9FBC": {
+    "start": "0x2b9fbc",
+    "end": "0x2b9fd4",
+    "defines": {
+     "Table": "lbl_1_bss_2D164",
+     "GlobalArrayElemOffset4": "fn_1_2B9FBC"
+    }
+   },
+   "garroff4_REL_2B9FD4": {
+    "start": "0x2b9fd4",
+    "end": "0x2b9fec",
+    "defines": {
+     "Table": "lbl_1_bss_2D220",
+     "GlobalArrayElemOffset4": "fn_1_2B9FD4"
+    }
+   },
+   "garroff4_REL_36CA40": {
+    "start": "0x36ca40",
+    "end": "0x36ca58",
+    "defines": {
+     "Table": "lbl_1_bss_2CDF0",
+     "GlobalArrayElemOffset4": "fn_1_36CA40"
+    }
+   },
+   "garroff4_REL_376650": {
+    "start": "0x376650",
+    "end": "0x376668",
+    "defines": {
+     "Table": "lbl_1_bss_2CFD0",
+     "GlobalArrayElemOffset4": "fn_1_376650"
+    }
+   },
+   "garroff4_REL_3AAB64": {
+    "start": "0x3aab64",
+    "end": "0x3aab7c",
+    "defines": {
+     "Table": "lbl_1_bss_31310",
+     "GlobalArrayElemOffset4": "fn_1_3AAB64"
+    }
+   },
+   "garroff4_REL_3ADE94": {
+    "start": "0x3ade94",
+    "end": "0x3adeac",
+    "defines": {
+     "Table": "lbl_1_bss_313E8",
+     "GlobalArrayElemOffset4": "fn_1_3ADE94"
+    }
+   }
+  }
+ }
+}
