@@ -1,0 +1,63 @@
+{
+ "Code/Engine/Objects/GlobalByteGetter.cpp": {
+  "module": "dol",
+  "units": {
+   "GlobalByte_DOL_80006B08": {
+    "start": "0x80006b08",
+    "end": "0x80006b14",
+    "defines": {
+     "GetGlobalByte": "fn_80006B08",
+     "globalByte": "lbl_806FF4EC"
+    }
+   },
+   "GlobalByte_DOL_8046C070": {
+    "start": "0x8046c070",
+    "end": "0x8046c07c",
+    "defines": {
+     "GetGlobalByte": "fn_8046C070",
+     "globalByte": "lbl_806D0E10"
+    }
+   },
+   "GlobalByte_DOL_8046C07C": {
+    "start": "0x8046c07c",
+    "end": "0x8046c088",
+    "defines": {
+     "GetGlobalByte": "fn_8046C07C",
+     "globalByte": "lbl_806D0E11"
+    }
+   },
+   "GlobalByte_DOL_8046C088": {
+    "start": "0x8046c088",
+    "end": "0x8046c094",
+    "defines": {
+     "GetGlobalByte": "fn_8046C088",
+     "globalByte": "lbl_806D0E12"
+    }
+   },
+   "GlobalByte_DOL_8046C094": {
+    "start": "0x8046c094",
+    "end": "0x8046c0a0",
+    "defines": {
+     "GetGlobalByte": "fn_8046C094",
+     "globalByte": "lbl_80719540"
+    }
+   },
+   "GlobalByte_DOL_8047490C": {
+    "start": "0x8047490c",
+    "end": "0x80474918",
+    "defines": {
+     "GetGlobalByte": "fn_8047490C",
+     "globalByte": "lbl_806D1300"
+    }
+   },
+   "GlobalByte_DOL_80549554": {
+    "start": "0x80549554",
+    "end": "0x80549560",
+    "defines": {
+     "GetGlobalByte": "fn_80549554",
+     "globalByte": "lbl_8076B4F9"
+    }
+   }
+  }
+ }
+}

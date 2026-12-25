@@ -24241,3 +24241,633 @@ Code/Engine/Objects/ForwardThunk_DOL_806459A0.cpp:
 
 Code/Engine/Text/TextWriterLineWidth_806459B0.cpp:
     .text start:0x806459B0 end:0x80645B18
+
+Code/Engine/Objects/GlobalWord_DOL_80006AFC.cpp:
+    .text start:0x80006AFC end:0x80006B08
+
+Code/Engine/Objects/GlobalByte_DOL_80006B08.cpp:
+    .text start:0x80006B08 end:0x80006B14
+
+Code/Engine/Objects/GlobalWord_DOL_8000D0EC.cpp:
+    .text start:0x8000D0EC end:0x8000D0F8
+
+Code/Engine/Objects/GlobalWord_DOL_8000D0F8.cpp:
+    .text start:0x8000D0F8 end:0x8000D104
+
+Code/Engine/Objects/AddAdjuster_DOL_8003D11C.cpp:
+    .text start:0x8003D11C end:0x8003D124
+
+Code/Engine/Objects/AddAdjuster_DOL_8003F79C.cpp:
+    .text start:0x8003F79C end:0x8003F7A4
+
+Code/Engine/Objects/AddAdjuster_DOL_80042840.cpp:
+    .text start:0x80042840 end:0x80042848
+
+Code/Engine/Objects/AddAdjuster_DOL_80042AE4.cpp:
+    .text start:0x80042AE4 end:0x80042AEC
+
+Code/Engine/Objects/AddAdjuster_DOL_80042B68.cpp:
+    .text start:0x80042B68 end:0x80042B70
+
+Code/Engine/Objects/AddAdjuster_DOL_80042BD4.cpp:
+    .text start:0x80042BD4 end:0x80042BDC
+
+Code/Engine/Objects/AddAdjuster_DOL_80042C64.cpp:
+    .text start:0x80042C64 end:0x80042C6C
+
+Code/Engine/Objects/SetFieldAddr_DOL_80042D64.cpp:
+    .text start:0x80042D64 end:0x80042D74
+
+Code/Engine/Objects/AddAdjuster_DOL_80043F70.cpp:
+    .text start:0x80043F70 end:0x80043F78
+
+Code/Engine/Objects/AddAdjuster_DOL_80044618.cpp:
+    .text start:0x80044618 end:0x80044620
+
+Code/Engine/Objects/AddAdjuster_DOL_8004462C.cpp:
+    .text start:0x8004462C end:0x80044634
+
+Code/Engine/Objects/AddAdjuster_DOL_80044730.cpp:
+    .text start:0x80044730 end:0x80044738
+
+Code/Engine/Objects/AddAdjuster_DOL_80044904.cpp:
+    .text start:0x80044904 end:0x8004490C
+
+Code/Engine/Objects/AddAdjuster_DOL_80046818.cpp:
+    .text start:0x80046818 end:0x80046820
+
+Code/Engine/Objects/SetConstU8_DOL_80047574.cpp:
+    .text start:0x80047574 end:0x80047580
+
+Code/Engine/Objects/SetConstU8_DOL_80047F4C.cpp:
+    .text start:0x80047F4C end:0x80047F58
+
+Code/Engine/Objects/ChainedWord_DOL_80049238.cpp:
+    .text start:0x80049238 end:0x80049244
+
+Code/Engine/Objects/AddAdjuster_DOL_8004B278.cpp:
+    .text start:0x8004B278 end:0x8004B280
+
+Code/Engine/Objects/ChainedWord_DOL_8004D32C.cpp:
+    .text start:0x8004D32C end:0x8004D338
+
+Code/Engine/Objects/SetConstU8_DOL_8004F7FC.cpp:
+    .text start:0x8004F7FC end:0x8004F808
+
+Code/Engine/Objects/AddAdjuster_DOL_800545EC.cpp:
+    .text start:0x800545EC end:0x800545F4
+
+Code/Engine/Objects/AddAdjuster_DOL_8005823C.cpp:
+    .text start:0x8005823C end:0x80058244
+
+Code/Engine/Objects/SetConstU32_DOL_800737FC.cpp:
+    .text start:0x800737FC end:0x80073808
+
+Code/Engine/Objects/SetFieldAddr_DOL_800738BC.cpp:
+    .text start:0x800738BC end:0x800738CC
+
+Code/Engine/Objects/SetFieldAddr_DOL_800738CC.cpp:
+    .text start:0x800738CC end:0x800738DC
+
+Code/Engine/Objects/SetFieldAddr_DOL_80073CA4.cpp:
+    .text start:0x80073CA4 end:0x80073CB4
+
+Code/Engine/Objects/SetFieldAddr_DOL_800758EC.cpp:
+    .text start:0x800758EC end:0x800758FC
+
+Code/Engine/Objects/SetFieldAddr_DOL_80075B78.cpp:
+    .text start:0x80075B78 end:0x80075B88
+
+Code/Engine/Objects/SetFieldAddr_DOL_80075C18.cpp:
+    .text start:0x80075C18 end:0x80075C28
+
+Code/Engine/Objects/AddAdjuster_DOL_8007D184.cpp:
+    .text start:0x8007D184 end:0x8007D18C
+
+Code/Engine/Objects/SetFieldAddr_DOL_80086718.cpp:
+    .text start:0x80086718 end:0x80086728
+
+Code/Engine/Objects/SetFieldAddr_DOL_80086728.cpp:
+    .text start:0x80086728 end:0x80086738
+
+Code/Engine/Objects/SetFieldAddr_DOL_80086738.cpp:
+    .text start:0x80086738 end:0x80086748
+
+Code/Engine/Objects/SetFieldAddr_DOL_80086748.cpp:
+    .text start:0x80086748 end:0x80086758
+
+Code/Engine/Objects/AddAdjuster_DOL_80088B88.cpp:
+    .text start:0x80088B88 end:0x80088B90
+
+Code/Engine/Objects/AddAdjuster_DOL_80088D14.cpp:
+    .text start:0x80088D14 end:0x80088D1C
+
+Code/Engine/Objects/AddAdjuster_DOL_80098AA4.cpp:
+    .text start:0x80098AA4 end:0x80098AAC
+
+Code/Engine/Objects/AddAdjuster_DOL_80098B48.cpp:
+    .text start:0x80098B48 end:0x80098B50
+
+Code/Engine/Objects/AddAdjuster_DOL_80098F78.cpp:
+    .text start:0x80098F78 end:0x80098F80
+
+Code/Engine/Objects/AddAdjuster_DOL_80098FDC.cpp:
+    .text start:0x80098FDC end:0x80098FE4
+
+Code/Engine/Objects/AddAdjuster_DOL_80099000.cpp:
+    .text start:0x80099000 end:0x80099008
+
+Code/Engine/Objects/AddAdjuster_DOL_80099008.cpp:
+    .text start:0x80099008 end:0x80099010
+
+Code/Engine/Objects/AddAdjuster_DOL_800990FC.cpp:
+    .text start:0x800990FC end:0x80099104
+
+Code/Engine/Objects/AddAdjuster_DOL_80099870.cpp:
+    .text start:0x80099870 end:0x80099878
+
+Code/Engine/Objects/ChainedWord_DOL_8009F31C.cpp:
+    .text start:0x8009F31C end:0x8009F328
+
+Code/Engine/Objects/ChainedWord_DOL_800A5758.cpp:
+    .text start:0x800A5758 end:0x800A5764
+
+Code/Engine/Objects/SetFieldAddr_DOL_800B21D4.cpp:
+    .text start:0x800B21D4 end:0x800B21E4
+
+Code/Engine/Objects/SetFieldAddr_DOL_800B21E4.cpp:
+    .text start:0x800B21E4 end:0x800B21F4
+
+Code/Engine/Objects/AddAdjuster_DOL_800C1980.cpp:
+    .text start:0x800C1980 end:0x800C1988
+
+Code/Engine/Objects/AddAdjuster_DOL_800C3830.cpp:
+    .text start:0x800C3830 end:0x800C3838
+
+Code/Engine/Objects/AddAdjuster_DOL_800C3848.cpp:
+    .text start:0x800C3848 end:0x800C3850
+
+Code/Engine/Objects/SetConstU32_DOL_800C654C.cpp:
+    .text start:0x800C654C end:0x800C6558
+
+Code/Engine/Objects/AddAdjuster_DOL_800C6A18.cpp:
+    .text start:0x800C6A18 end:0x800C6A20
+
+Code/Engine/Objects/ChainedWord_DOL_800CD2D8.cpp:
+    .text start:0x800CD2D8 end:0x800CD2E4
+
+Code/Engine/Objects/SetFieldAddr_DOL_800CFB5C.cpp:
+    .text start:0x800CFB5C end:0x800CFB6C
+
+Code/Engine/Objects/SetFieldAddr_DOL_800CFD58.cpp:
+    .text start:0x800CFD58 end:0x800CFD68
+
+Code/Engine/Objects/SetFieldAddr_DOL_800CFF08.cpp:
+    .text start:0x800CFF08 end:0x800CFF18
+
+Code/Engine/Objects/ChainedWord_DOL_800DC704.cpp:
+    .text start:0x800DC704 end:0x800DC710
+
+Code/Engine/Objects/ChainedWord_DOL_800DC710.cpp:
+    .text start:0x800DC710 end:0x800DC71C
+
+Code/Engine/Objects/ChainedWord_DOL_800DD238.cpp:
+    .text start:0x800DD238 end:0x800DD244
+
+Code/Engine/Objects/ChainedWord_DOL_800E0B30.cpp:
+    .text start:0x800E0B30 end:0x800E0B3C
+
+Code/Engine/Objects/ChainedWord_DOL_800E0B50.cpp:
+    .text start:0x800E0B50 end:0x800E0B5C
+
+Code/Engine/Objects/SetFieldAddr_DOL_800E0DB0.cpp:
+    .text start:0x800E0DB0 end:0x800E0DC0
+
+Code/Engine/Objects/SetFieldAddr_DOL_800E0DC0.cpp:
+    .text start:0x800E0DC0 end:0x800E0DD0
+
+Code/Engine/Objects/AddAdjuster_DOL_800EFEA0.cpp:
+    .text start:0x800EFEA0 end:0x800EFEA8
+
+Code/Engine/Objects/AddAdjuster_DOL_800FDF88.cpp:
+    .text start:0x800FDF88 end:0x800FDF90
+
+Code/Engine/Objects/AddAdjuster_DOL_800FDF90.cpp:
+    .text start:0x800FDF90 end:0x800FDF98
+
+Code/Engine/Objects/AddAdjuster_DOL_800FDF98.cpp:
+    .text start:0x800FDF98 end:0x800FDFA0
+
+Code/Engine/Objects/AddAdjuster_DOL_800FDFA0.cpp:
+    .text start:0x800FDFA0 end:0x800FDFA8
+
+Code/Engine/Objects/AddAdjuster_DOL_800FDFA8.cpp:
+    .text start:0x800FDFA8 end:0x800FDFB0
+
+Code/Engine/Objects/AddAdjuster_DOL_800FDFB0.cpp:
+    .text start:0x800FDFB0 end:0x800FDFB8
+
+Code/Engine/Objects/AddAdjuster_DOL_800FE2B4.cpp:
+    .text start:0x800FE2B4 end:0x800FE2BC
+
+Code/Engine/Objects/AddAdjuster_DOL_800FE2BC.cpp:
+    .text start:0x800FE2BC end:0x800FE2C4
+
+Code/Engine/Objects/AddAdjuster_DOL_800FE2C4.cpp:
+    .text start:0x800FE2C4 end:0x800FE2CC
+
+Code/Engine/Objects/AddAdjuster_DOL_800FE2CC.cpp:
+    .text start:0x800FE2CC end:0x800FE2D4
+
+Code/Engine/Objects/AddAdjuster_DOL_800FE2D4.cpp:
+    .text start:0x800FE2D4 end:0x800FE2DC
+
+Code/Engine/Objects/GlobalFloat_DOL_800FEAA8.cpp:
+    .text start:0x800FEAA8 end:0x800FEAB4
+
+Code/Engine/Objects/AddAdjuster_DOL_801056F0.cpp:
+    .text start:0x801056F0 end:0x801056F8
+
+Code/Engine/Objects/GlobalFloat_DOL_8010BE1C.cpp:
+    .text start:0x8010BE1C end:0x8010BE28
+
+Code/Engine/Objects/AddAdjuster_DOL_8010BECC.cpp:
+    .text start:0x8010BECC end:0x8010BED4
+
+Code/Engine/Objects/AddAdjuster_DOL_8010CAAC.cpp:
+    .text start:0x8010CAAC end:0x8010CAB4
+
+Code/Engine/Objects/AddAdjuster_DOL_8010D5D0.cpp:
+    .text start:0x8010D5D0 end:0x8010D5D8
+
+Code/Engine/Objects/SetConstU8_DOL_8010FC7C.cpp:
+    .text start:0x8010FC7C end:0x8010FC88
+
+Code/Engine/Objects/SetFieldAddr_DOL_80115E74.cpp:
+    .text start:0x80115E74 end:0x80115E84
+
+Code/Engine/Objects/ChainedWord_DOL_801309E8.cpp:
+    .text start:0x801309E8 end:0x801309F4
+
+Code/Engine/Objects/SetConstU32_DOL_80147F08.cpp:
+    .text start:0x80147F08 end:0x80147F14
+
+Code/Engine/Objects/GlobalWord_DOL_801567A8.cpp:
+    .text start:0x801567A8 end:0x801567B4
+
+Code/Engine/Objects/GlobalWord_DOL_801567B4.cpp:
+    .text start:0x801567B4 end:0x801567C0
+
+Code/Engine/Objects/AddAdjuster_DOL_8015E380.cpp:
+    .text start:0x8015E380 end:0x8015E388
+
+Code/Engine/Objects/GlobalWord_DOL_80168FF4.cpp:
+    .text start:0x80168FF4 end:0x80169000
+
+Code/Engine/Objects/GlobalWord_DOL_8018BD10.cpp:
+    .text start:0x8018BD10 end:0x8018BD1C
+
+Code/Engine/Objects/SetConstU32_DOL_80191188.cpp:
+    .text start:0x80191188 end:0x80191194
+
+Code/Engine/Objects/ChainedWord_DOL_801947B8.cpp:
+    .text start:0x801947B8 end:0x801947C4
+
+Code/Engine/Objects/ChainedWord_DOL_801947EC.cpp:
+    .text start:0x801947EC end:0x801947F8
+
+Code/Engine/Objects/ChainedWord_DOL_801947F8.cpp:
+    .text start:0x801947F8 end:0x80194804
+
+Code/Engine/Objects/ChainedWord_DOL_80194814.cpp:
+    .text start:0x80194814 end:0x80194820
+
+Code/Engine/Objects/ChainedWord_DOL_80194820.cpp:
+    .text start:0x80194820 end:0x8019482C
+
+Code/Engine/Objects/SetFieldAddr_DOL_8019A780.cpp:
+    .text start:0x8019A780 end:0x8019A790
+
+Code/Engine/Objects/SetFieldAddr_DOL_8019B928.cpp:
+    .text start:0x8019B928 end:0x8019B938
+
+Code/Engine/Objects/SetFieldAddr_DOL_8019C8A0.cpp:
+    .text start:0x8019C8A0 end:0x8019C8B0
+
+Code/Engine/Objects/ChainedWord_DOL_801A4408.cpp:
+    .text start:0x801A4408 end:0x801A4414
+
+Code/Engine/Objects/SetConstU32_DOL_801A9CE4.cpp:
+    .text start:0x801A9CE4 end:0x801A9CF0
+
+Code/Engine/Objects/ChainedWord_DOL_801AB054.cpp:
+    .text start:0x801AB054 end:0x801AB060
+
+Code/Engine/Objects/ChainedWord_DOL_801ACC38.cpp:
+    .text start:0x801ACC38 end:0x801ACC44
+
+Code/Engine/Objects/GlobalFloat_DOL_801AEF8C.cpp:
+    .text start:0x801AEF8C end:0x801AEF98
+
+Code/Engine/Objects/AddAdjuster_DOL_801C2BA0.cpp:
+    .text start:0x801C2BA0 end:0x801C2BA8
+
+Code/Engine/Objects/AddAdjuster_DOL_801C2BB0.cpp:
+    .text start:0x801C2BB0 end:0x801C2BB8
+
+Code/Engine/Objects/AddAdjuster_DOL_801C2BB8.cpp:
+    .text start:0x801C2BB8 end:0x801C2BC0
+
+Code/Engine/Objects/GlobalWord_DOL_801CFFBC.cpp:
+    .text start:0x801CFFBC end:0x801CFFC8
+
+Code/Engine/Objects/GlobalWord_DOL_801CFFC8.cpp:
+    .text start:0x801CFFC8 end:0x801CFFD4
+
+Code/Engine/Objects/GlobalWord_DOL_801CFFD4.cpp:
+    .text start:0x801CFFD4 end:0x801CFFE0
+
+Code/Engine/Objects/GlobalWord_DOL_801D3D2C.cpp:
+    .text start:0x801D3D2C end:0x801D3D38
+
+Code/Engine/Objects/GlobalWord_DOL_801D4658.cpp:
+    .text start:0x801D4658 end:0x801D4664
+
+Code/Engine/Objects/AddAdjuster_DOL_801D5FC0.cpp:
+    .text start:0x801D5FC0 end:0x801D5FC8
+
+Code/Engine/Objects/ChainedWord_DOL_801E655C.cpp:
+    .text start:0x801E655C end:0x801E6568
+
+Code/Engine/Objects/ChainedWord_DOL_801E6568.cpp:
+    .text start:0x801E6568 end:0x801E6574
+
+Code/Engine/Objects/ChainedWord_DOL_801E6574.cpp:
+    .text start:0x801E6574 end:0x801E6580
+
+Code/Engine/Objects/ChainedWord_DOL_801E6580.cpp:
+    .text start:0x801E6580 end:0x801E658C
+
+Code/Engine/Objects/SetConstU8_DOL_801F6124.cpp:
+    .text start:0x801F6124 end:0x801F6130
+
+Code/Engine/Objects/ChainedWord_DOL_801F8118.cpp:
+    .text start:0x801F8118 end:0x801F8124
+
+Code/Engine/Objects/SetConstU8_DOL_80207A34.cpp:
+    .text start:0x80207A34 end:0x80207A40
+
+Code/Engine/Objects/SetConstU32_DOL_80213F68.cpp:
+    .text start:0x80213F68 end:0x80213F74
+
+Code/Engine/Objects/SetConstU32_DOL_802144BC.cpp:
+    .text start:0x802144BC end:0x802144C8
+
+Code/Engine/Objects/SetConstU32_DOL_80214870.cpp:
+    .text start:0x80214870 end:0x8021487C
+
+Code/Engine/Objects/SetConstU32_DOL_80214C1C.cpp:
+    .text start:0x80214C1C end:0x80214C28
+
+Code/Engine/Objects/SetConstU8_DOL_80218A20.cpp:
+    .text start:0x80218A20 end:0x80218A2C
+
+Code/Engine/Objects/SetConstU8_DOL_8022D17C.cpp:
+    .text start:0x8022D17C end:0x8022D188
+
+Code/Engine/Objects/SetConstU32_DOL_8022EDF4.cpp:
+    .text start:0x8022EDF4 end:0x8022EE00
+
+Code/Engine/Objects/AddAdjuster_DOL_8022EED8.cpp:
+    .text start:0x8022EED8 end:0x8022EEE0
+
+Code/Engine/Objects/AddAdjuster_DOL_8022EEE0.cpp:
+    .text start:0x8022EEE0 end:0x8022EEE8
+
+Code/Engine/Objects/AddAdjuster_DOL_8022FC18.cpp:
+    .text start:0x8022FC18 end:0x8022FC20
+
+Code/Engine/Objects/AddAdjuster_DOL_8022FC20.cpp:
+    .text start:0x8022FC20 end:0x8022FC28
+
+Code/Engine/Objects/SetConstU8_DOL_80268AA8.cpp:
+    .text start:0x80268AA8 end:0x80268AB4
+
+Code/Engine/Objects/SetFieldAddr_DOL_80273B64.cpp:
+    .text start:0x80273B64 end:0x80273B74
+
+Code/Engine/Objects/SetFieldAddr_DOL_80273B74.cpp:
+    .text start:0x80273B74 end:0x80273B84
+
+Code/Engine/Objects/SetFieldAddr_DOL_802829F4.cpp:
+    .text start:0x802829F4 end:0x80282A04
+
+Code/Engine/Objects/GlobalFloat_DOL_802A7CC0.cpp:
+    .text start:0x802A7CC0 end:0x802A7CCC
+
+Code/Engine/Objects/ChainedWord_DOL_802AACD4.cpp:
+    .text start:0x802AACD4 end:0x802AACE0
+
+Code/Engine/Objects/AddAdjuster_DOL_802BC050.cpp:
+    .text start:0x802BC050 end:0x802BC058
+
+Code/Engine/Objects/GlobalWord_DOL_802FF58C.cpp:
+    .text start:0x802FF58C end:0x802FF598
+
+Code/Engine/Objects/SetConstU32_DOL_80304FF0.cpp:
+    .text start:0x80304FF0 end:0x80304FFC
+
+Code/Engine/Objects/AddAdjuster_DOL_803055E0.cpp:
+    .text start:0x803055E0 end:0x803055E8
+
+Code/Engine/Objects/AddAdjuster_DOL_80305EA0.cpp:
+    .text start:0x80305EA0 end:0x80305EA8
+
+Code/Engine/Objects/AddAdjuster_DOL_803061E0.cpp:
+    .text start:0x803061E0 end:0x803061E8
+
+Code/Engine/Objects/AddAdjuster_DOL_80306240.cpp:
+    .text start:0x80306240 end:0x80306248
+
+Code/Engine/Objects/AddAdjuster_DOL_80306B20.cpp:
+    .text start:0x80306B20 end:0x80306B28
+
+Code/Engine/Objects/ChainedWord_DOL_8030E380.cpp:
+    .text start:0x8030E380 end:0x8030E38C
+
+Code/Engine/Objects/SetFieldAddr_DOL_8032E440.cpp:
+    .text start:0x8032E440 end:0x8032E450
+
+Code/Engine/Objects/AddAdjuster_DOL_803323D0.cpp:
+    .text start:0x803323D0 end:0x803323D8
+
+Code/Engine/Objects/AddAdjuster_DOL_803323E0.cpp:
+    .text start:0x803323E0 end:0x803323E8
+
+Code/Engine/Objects/SetConstU32_DOL_8034F870.cpp:
+    .text start:0x8034F870 end:0x8034F87C
+
+Code/Engine/Objects/AddAdjuster_DOL_80371080.cpp:
+    .text start:0x80371080 end:0x80371088
+
+Code/Engine/Objects/AddAdjuster_DOL_8037FAF0.cpp:
+    .text start:0x8037FAF0 end:0x8037FAF8
+
+Code/Engine/Objects/AddAdjuster_DOL_80380D40.cpp:
+    .text start:0x80380D40 end:0x80380D48
+
+Code/Engine/Objects/SetConstU8_DOL_8038EE40.cpp:
+    .text start:0x8038EE40 end:0x8038EE4C
+
+Code/Engine/Objects/SetConstU8_DOL_8038F510.cpp:
+    .text start:0x8038F510 end:0x8038F51C
+
+Code/Engine/Objects/GlobalFloat_DOL_803D6364.cpp:
+    .text start:0x803D6364 end:0x803D6370
+
+Code/Engine/Objects/GlobalFloat_DOL_803F880C.cpp:
+    .text start:0x803F880C end:0x803F8818
+
+Code/Engine/Objects/GlobalFloat_DOL_8040A9F0.cpp:
+    .text start:0x8040A9F0 end:0x8040A9FC
+
+Code/Engine/Objects/GlobalFloat_DOL_8041C3EC.cpp:
+    .text start:0x8041C3EC end:0x8041C3F8
+
+Code/Engine/Objects/GlobalWord_DOL_80435E90.cpp:
+    .text start:0x80435E90 end:0x80435E9C
+
+Code/Engine/Objects/GlobalWord_DOL_80435E9C.cpp:
+    .text start:0x80435E9C end:0x80435EA8
+
+Code/Engine/Objects/SetConstU32_DOL_804458E0.cpp:
+    .text start:0x804458E0 end:0x804458EC
+
+Code/Engine/Objects/GlobalByte_DOL_8046C070.cpp:
+    .text start:0x8046C070 end:0x8046C07C
+
+Code/Engine/Objects/GlobalByte_DOL_8046C07C.cpp:
+    .text start:0x8046C07C end:0x8046C088
+
+Code/Engine/Objects/GlobalByte_DOL_8046C088.cpp:
+    .text start:0x8046C088 end:0x8046C094
+
+Code/Engine/Objects/GlobalByte_DOL_8046C094.cpp:
+    .text start:0x8046C094 end:0x8046C0A0
+
+Code/Engine/Objects/GlobalWord_DOL_80470438.cpp:
+    .text start:0x80470438 end:0x80470444
+
+Code/Engine/Objects/GlobalByte_DOL_8047490C.cpp:
+    .text start:0x8047490C end:0x80474918
+
+Code/Engine/Objects/SetConstU8_DOL_80498040.cpp:
+    .text start:0x80498040 end:0x8049804C
+
+Code/Engine/Objects/GlobalWord_DOL_80499B0C.cpp:
+    .text start:0x80499B0C end:0x80499B18
+
+Code/Engine/Objects/SetConstU8_DOL_804AFEA4.cpp:
+    .text start:0x804AFEA4 end:0x804AFEB0
+
+Code/Engine/Objects/SetConstU32_DOL_80500F6C.cpp:
+    .text start:0x80500F6C end:0x80500F78
+
+Code/Engine/Objects/AddAdjuster_DOL_80503C5C.cpp:
+    .text start:0x80503C5C end:0x80503C64
+
+Code/Engine/Objects/SetFieldAddr_DOL_80504C90.cpp:
+    .text start:0x80504C90 end:0x80504CA0
+
+Code/Engine/Objects/SetConstU8_DOL_80506720.cpp:
+    .text start:0x80506720 end:0x8050672C
+
+Code/Engine/Objects/SetConstU8_DOL_80509B50.cpp:
+    .text start:0x80509B50 end:0x80509B5C
+
+Code/Engine/Objects/SetConstU32_DOL_8050D53C.cpp:
+    .text start:0x8050D53C end:0x8050D548
+
+Code/Engine/Objects/GlobalFloat_DOL_80514664.cpp:
+    .text start:0x80514664 end:0x80514670
+
+Code/Engine/Objects/GlobalWord_DOL_8051CD70.cpp:
+    .text start:0x8051CD70 end:0x8051CD7C
+
+Code/Engine/Objects/SetConstU32_DOL_8051EDFC.cpp:
+    .text start:0x8051EDFC end:0x8051EE08
+
+Code/Engine/Objects/GlobalFloat_DOL_8052B574.cpp:
+    .text start:0x8052B574 end:0x8052B580
+
+Code/Engine/Objects/AddAdjuster_DOL_80533FB4.cpp:
+    .text start:0x80533FB4 end:0x80533FBC
+
+Code/Engine/Objects/AddAdjuster_DOL_80533FBC.cpp:
+    .text start:0x80533FBC end:0x80533FC4
+
+Code/Engine/Objects/AddAdjuster_DOL_80540F44.cpp:
+    .text start:0x80540F44 end:0x80540F4C
+
+Code/Engine/Objects/AddAdjuster_DOL_80540FA4.cpp:
+    .text start:0x80540FA4 end:0x80540FAC
+
+Code/Engine/Objects/GlobalByte_DOL_80549554.cpp:
+    .text start:0x80549554 end:0x80549560
+
+Code/Engine/Objects/GlobalWord_DOL_805BF810.cpp:
+    .text start:0x805BF810 end:0x805BF81C
+
+Code/Engine/Objects/GlobalWord_DOL_805BF820.cpp:
+    .text start:0x805BF820 end:0x805BF82C
+
+Code/Engine/Objects/GlobalWord_DOL_805BFC80.cpp:
+    .text start:0x805BFC80 end:0x805BFC8C
+
+Code/Engine/Objects/AddAdjuster_DOL_805FC430.cpp:
+    .text start:0x805FC430 end:0x805FC438
+
+Code/Engine/Objects/GlobalWord_DOL_8062ABD0.cpp:
+    .text start:0x8062ABD0 end:0x8062ABDC
+
+Code/Engine/Objects/SetConstU32_DOL_80636130.cpp:
+    .text start:0x80636130 end:0x8063613C
+
+Code/Engine/Objects/AddAdjuster_DOL_80638F00.cpp:
+    .text start:0x80638F00 end:0x80638F08
+
+Code/Engine/Objects/SetConstU32_DOL_80639480.cpp:
+    .text start:0x80639480 end:0x8063948C
+
+Code/Engine/Objects/SetFieldAddr_DOL_8063A760.cpp:
+    .text start:0x8063A760 end:0x8063A770
+
+Code/Engine/Objects/SetFieldAddr_DOL_80640CA0.cpp:
+    .text start:0x80640CA0 end:0x80640CB0
+
+Code/Engine/Objects/SetFieldAddr_DOL_80641200.cpp:
+    .text start:0x80641200 end:0x80641210
+
+Code/Engine/Objects/SetFieldAddr_DOL_806419E0.cpp:
+    .text start:0x806419E0 end:0x806419F0
+
+Code/Engine/Objects/GlobalWord_DOL_80642FB0.cpp:
+    .text start:0x80642FB0 end:0x80642FBC
+
+Code/Engine/Objects/GlobalWord_DOL_80642FC0.cpp:
+    .text start:0x80642FC0 end:0x80642FCC
+
+Code/Engine/Objects/SetFieldAddr_DOL_806443A0.cpp:
+    .text start:0x806443A0 end:0x806443B0
+
+Code/Engine/Objects/GlobalWord_DOL_80645970.cpp:
+    .text start:0x80645970 end:0x8064597C
+
+Code/Engine/Objects/GlobalWord_DOL_80645980.cpp:
+    .text start:0x80645980 end:0x8064598C
+
+Code/Engine/Objects/SetConstU32_DOL_80649B50.cpp:
+    .text start:0x80649B50 end:0x80649B5C
+
+Code/Engine/Objects/AddAdjuster_DOL_8064A570.cpp:
+    .text start:0x8064A570 end:0x8064A578

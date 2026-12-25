@@ -267,13 +267,15 @@ def check(paths=None, only=None, workers=4):
     return units, passed
 
 
-def integrate():
-    units, passed = check()
+def integrate(paths=None, workers=4):
+    all_units = load()
+    units, passed = check(paths, workers=workers)
     if len(passed) != len(units):
         raise SystemExit('Remove or fix the failing units first')
+    target_units = all_units if paths is None else units
     for module, path in SPLITS.items():
         text = path.read_text()
-        own = {split_name(unit, row): row for unit, row in units.items() if row['module'] == module}
+        own = {split_name(unit, row): row for unit, row in target_units.items() if row['module'] == module}
         blocks = [block for block in re.split(r'(?m)(?=^\S)', text)
                   if block.split(':', 1)[0] not in own]
         body = ''.join(blocks).rstrip('\n') + '\n'
@@ -292,7 +294,7 @@ if __name__ == '__main__':
     parser.add_argument('--workers', type=int, default=2)
     args = parser.parse_args()
     if args.command == 'integrate':
-        integrate()
+        integrate(args.paths or None, args.workers)
     else:
         units, passed = check(args.paths or None, args.unit, args.workers)
         raise SystemExit(len(units) != len(passed) or not units)

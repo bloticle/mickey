@@ -1,0 +1,133 @@
+{
+ "Code/Engine/Objects/SetFieldAddress.cpp": {
+  "module": "rel",
+  "units": {
+   "SetFieldAddr_REL_12DF8": {
+    "start": "0x12df8",
+    "end": "0x12e08",
+    "defines": {
+     "SetVtableField": "fn_1_12DF8",
+     "vtableSym": "lbl_1_data_67D0",
+     "FIELD_OFFSET": "0"
+    }
+   },
+   "SetFieldAddr_REL_80EC4": {
+    "start": "0x80ec4",
+    "end": "0x80ed4",
+    "defines": {
+     "SetVtableField": "fn_1_80EC4",
+     "vtableSym": "lbl_1_data_8FB0",
+     "FIELD_OFFSET": "0"
+    }
+   },
+   "SetFieldAddr_REL_BE4F0": {
+    "start": "0xbe4f0",
+    "end": "0xbe500",
+    "defines": {
+     "SetVtableField": "fn_1_BE4F0",
+     "vtableSym": "lbl_1_data_32E8",
+     "FIELD_OFFSET": "0"
+    }
+   },
+   "SetFieldAddr_REL_1E5E88": {
+    "start": "0x1e5e88",
+    "end": "0x1e5e98",
+    "defines": {
+     "SetVtableField": "fn_1_1E5E88",
+     "vtableSym": "lbl_1_data_12868",
+     "FIELD_OFFSET": "0"
+    }
+   },
+   "SetFieldAddr_REL_1FB48C": {
+    "start": "0x1fb48c",
+    "end": "0x1fb49c",
+    "defines": {
+     "SetVtableField": "fn_1_1FB48C",
+     "vtableSym": "lbl_1_data_12548",
+     "FIELD_OFFSET": "0"
+    }
+   },
+   "SetFieldAddr_REL_2074EC": {
+    "start": "0x2074ec",
+    "end": "0x2074fc",
+    "defines": {
+     "SetVtableField": "fn_1_2074EC",
+     "vtableSym": "lbl_1_data_87E8",
+     "FIELD_OFFSET": "0"
+    }
+   },
+   "SetFieldAddr_REL_2078D4": {
+    "start": "0x2078d4",
+    "end": "0x2078e4",
+    "defines": {
+     "SetVtableField": "fn_1_2078D4",
+     "vtableSym": "lbl_1_data_16350",
+     "FIELD_OFFSET": "0"
+    }
+   },
+   "SetFieldAddr_REL_25F510": {
+    "start": "0x25f510",
+    "end": "0x25f520",
+    "defines": {
+     "SetVtableField": "fn_1_25F510",
+     "vtableSym": "lbl_1_data_108E0",
+     "FIELD_OFFSET": "0"
+    }
+   },
+   "SetFieldAddr_REL_381D5C": {
+    "start": "0x381d5c",
+    "end": "0x381d6c",
+    "defines": {
+     "SetVtableField": "fn_1_381D5C",
+     "vtableSym": "lbl_1_data_27138",
+     "FIELD_OFFSET": "0"
+    }
+   },
+   "SetFieldAddr_REL_41E8F0": {
+    "start": "0x41e8f0",
+    "end": "0x41e900",
+    "defines": {
+     "SetVtableField": "fn_1_41E8F0",
+     "vtableSym": "lbl_1_data_41A08",
+     "FIELD_OFFSET": "0"
+    }
+   },
+   "SetFieldAddr_REL_429118": {
+    "start": "0x429118",
+    "end": "0x429128",
+    "defines": {
+     "SetVtableField": "fn_1_429118",
+     "vtableSym": "lbl_1_data_4208C",
+     "FIELD_OFFSET": "0"
+    }
+   },
+   "SetFieldAddr_REL_429174": {
+    "start": "0x429174",
+    "end": "0x429184",
+    "defines": {
+     "SetVtableField": "fn_1_429174",
+     "vtableSym": "lbl_1_data_420D0",
+     "FIELD_OFFSET": "0"
+    }
+   },
+   "SetFieldAddr_REL_470164": {
+    "start": "0x470164",
+    "end": "0x470174",
+    "defines": {
+     "SetVtableField": "fn_1_470164",
+     "vtableSym": "lbl_1_data_477A8",
+     "FIELD_OFFSET": "0"
+    }
+   },
+   "SetFieldAddr_REL_4791B8": {
+    "start": "0x4791b8",
+    "end": "0x4791c8",
+    "defines": {
+     "SetVtableField": "fn_1_4791B8",
+     "vtableSym": "lbl_1_data_484E8",
+     "FIELD_OFFSET": "0"
+    }
+   }
+  }
+ }
+}

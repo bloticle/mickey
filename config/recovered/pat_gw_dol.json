@@ -1,0 +1,215 @@
+{
+ "Code/Engine/Objects/GlobalWordGetter.cpp": {
+  "module": "dol",
+  "units": {
+   "GlobalWord_DOL_80006AFC": {
+    "start": "0x80006afc",
+    "end": "0x80006b08",
+    "defines": {
+     "GetGlobalWord": "fn_80006AFC",
+     "globalWord": "lbl_806FF4E8"
+    }
+   },
+   "GlobalWord_DOL_8000D0EC": {
+    "start": "0x8000d0ec",
+    "end": "0x8000d0f8",
+    "defines": {
+     "GetGlobalWord": "fn_8000D0EC",
+     "globalWord": "lbl_806FF9A0"
+    }
+   },
+   "GlobalWord_DOL_8000D0F8": {
+    "start": "0x8000d0f8",
+    "end": "0x8000d104",
+    "defines": {
+     "GetGlobalWord": "fn_8000D0F8",
+     "globalWord": "lbl_806FF9A4"
+    }
+   },
+   "GlobalWord_DOL_801567A8": {
+    "start": "0x801567a8",
+    "end": "0x801567b4",
+    "defines": {
+     "GetGlobalWord": "fn_801567A8",
+     "globalWord": "lbl_8070B190"
+    }
+   },
+   "GlobalWord_DOL_801567B4": {
+    "start": "0x801567b4",
+    "end": "0x801567c0",
+    "defines": {
+     "GetGlobalWord": "fn_801567B4",
+     "globalWord": "lbl_8070B190"
+    }
+   },
+   "GlobalWord_DOL_80168FF4": {
+    "start": "0x80168ff4",
+    "end": "0x80169000",
+    "defines": {
+     "GetGlobalWord": "fn_80168FF4",
+     "globalWord": "lbl_8070E260"
+    }
+   },
+   "GlobalWord_DOL_8018BD10": {
+    "start": "0x8018bd10",
+    "end": "0x8018bd1c",
+    "defines": {
+     "GetGlobalWord": "fn_8018BD10",
+     "globalWord": "lbl_8070E970"
+    }
+   },
+   "GlobalWord_DOL_801CFFBC": {
+    "start": "0x801cffbc",
+    "end": "0x801cffc8",
+    "defines": {
+     "GetGlobalWord": "fn_801CFFBC",
+     "globalWord": "lbl_8070E5E0"
+    }
+   },
+   "GlobalWord_DOL_801CFFC8": {
+    "start": "0x801cffc8",
+    "end": "0x801cffd4",
+    "defines": {
+     "GetGlobalWord": "fn_801CFFC8",
+     "globalWord": "lbl_8070E5C8"
+    }
+   },
+   "GlobalWord_DOL_801CFFD4": {
+    "start": "0x801cffd4",
+    "end": "0x801cffe0",
+    "defines": {
+     "GetGlobalWord": "fn_801CFFD4",
+     "globalWord": "lbl_8070E5F8"
+    }
+   },
+   "GlobalWord_DOL_801D3D2C": {
+    "start": "0x801d3d2c",
+    "end": "0x801d3d38",
+    "defines": {
+     "GetGlobalWord": "fn_801D3D2C",
+     "globalWord": "lbl_8070FED8"
+    }
+   },
+   "GlobalWord_DOL_801D4658": {
+    "start": "0x801d4658",
+    "end": "0x801d4664",
+    "defines": {
+     "GetGlobalWord": "fn_801D4658",
+     "globalWord": "lbl_8070FEC0"
+    }
+   },
+   "GlobalWord_DOL_802FF58C": {
+    "start": "0x802ff58c",
+    "end": "0x802ff598",
+    "defines": {
+     "GetGlobalWord": "fn_802FF58C",
+     "globalWord": "lbl_80715E08"
+    }
+   },
+   "GlobalWord_DOL_80435E90": {
+    "start": "0x80435e90",
+    "end": "0x80435e9c",
+    "defines": {
+     "GetGlobalWord": "fn_80435E90",
+     "globalWord": "lbl_80718A20"
+    }
+   },
+   "GlobalWord_DOL_80435E9C": {
+    "start": "0x80435e9c",
+    "end": "0x80435ea8",
+    "defines": {
+     "GetGlobalWord": "fn_80435E9C",
+     "globalWord": "lbl_80718A24"
+    }
+   },
+   "GlobalWord_DOL_80470438": {
+    "start": "0x80470438",
+    "end": "0x80470444",
+    "defines": {
+     "GetGlobalWord": "fn_80470438",
+     "globalWord": "lbl_807655D4"
+    }
+   },
+   "GlobalWord_DOL_80499B0C": {
+    "start": "0x80499b0c",
+    "end": "0x80499b18",
+    "defines": {
+     "GetGlobalWord": "fn_80499B0C",
+     "globalWord": "lbl_80767670"
+    }
+   },
+   "GlobalWord_DOL_8051CD70": {
+    "start": "0x8051cd70",
+    "end": "0x8051cd7c",
+    "defines": {
+     "GetGlobalWord": "fn_8051CD70",
+     "globalWord": "lbl_8076AF08"
+    }
+   },
+   "GlobalWord_DOL_805BF810": {
+    "start": "0x805bf810",
+    "end": "0x805bf81c",
+    "defines": {
+     "GetGlobalWord": "fn_805BF810",
+     "globalWord": "lbl_80772C20"
+    }
+   },
+   "GlobalWord_DOL_805BF820": {
+    "start": "0x805bf820",
+    "end": "0x805bf82c",
+    "defines": {
+     "GetGlobalWord": "fn_805BF820",
+     "globalWord": "lbl_80772C40"
+    }
+   },
+   "GlobalWord_DOL_805BFC80": {
+    "start": "0x805bfc80",
+    "end": "0x805bfc8c",
+    "defines": {
+     "GetGlobalWord": "DVDLowGetImmBufferReg",
+     "globalWord": "lbl_80772B20"
+    }
+   },
+   "GlobalWord_DOL_8062ABD0": {
+    "start": "0x8062abd0",
+    "end": "0x8062abdc",
+    "defines": {
+     "GetGlobalWord": "fn_8062ABD0",
+     "globalWord": "lbl_807D11A0"
+    }
+   },
+   "GlobalWord_DOL_80642FB0": {
+    "start": "0x80642fb0",
+    "end": "0x80642fbc",
+    "defines": {
+     "GetGlobalWord": "fn_80642FB0",
+     "globalWord": "lbl_806FAF70"
+    }
+   },
+   "GlobalWord_DOL_80642FC0": {
+    "start": "0x80642fc0",
+    "end": "0x80642fcc",
+    "defines": {
+     "GetGlobalWord": "fn_80642FC0",
+     "globalWord": "lbl_807D12A8"
+    }
+   },
+   "GlobalWord_DOL_80645970": {
+    "start": "0x80645970",
+    "end": "0x8064597c",
+    "defines": {
+     "GetGlobalWord": "fn_80645970",
+     "globalWord": "lbl_806FAF74"
+    }
+   },
+   "GlobalWord_DOL_80645980": {
+    "start": "0x80645980",
+    "end": "0x8064598c",
+    "defines": {
+     "GetGlobalWord": "fn_80645980",
+     "globalWord": "lbl_807D12B0"
+    }
+   }
+  }
+ }
+}

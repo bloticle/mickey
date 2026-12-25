@@ -1,0 +1,682 @@
+{
+ "Code/Engine/Objects/AddAdjusterThunk.cpp": {
+  "module": "dol",
+  "units": {
+   "AddAdjuster_DOL_8003D11C": {
+    "start": "0x8003d11c",
+    "end": "0x8003d124",
+    "defines": {
+     "Thunk": "fn_8003D11C",
+     "Target": "fn_8004B6C4",
+     "ADJUST_OFFSET": "48"
+    }
+   },
+   "AddAdjuster_DOL_8003F79C": {
+    "start": "0x8003f79c",
+    "end": "0x8003f7a4",
+    "defines": {
+     "Thunk": "fn_8003F79C",
+     "Target": "fn_8004B6C4",
+     "ADJUST_OFFSET": "52"
+    }
+   },
+   "AddAdjuster_DOL_80042840": {
+    "start": "0x80042840",
+    "end": "0x80042848",
+    "defines": {
+     "Thunk": "fn_80042840",
+     "Target": "fn_80042848",
+     "ADJUST_OFFSET": "4"
+    }
+   },
+   "AddAdjuster_DOL_80042AE4": {
+    "start": "0x80042ae4",
+    "end": "0x80042aec",
+    "defines": {
+     "Thunk": "fn_80042AE4",
+     "Target": "fn_80042AEC",
+     "ADJUST_OFFSET": "4"
+    }
+   },
+   "AddAdjuster_DOL_80042B68": {
+    "start": "0x80042b68",
+    "end": "0x80042b70",
+    "defines": {
+     "Thunk": "fn_80042B68",
+     "Target": "fn_80042B70",
+     "ADJUST_OFFSET": "4"
+    }
+   },
+   "AddAdjuster_DOL_80042BD4": {
+    "start": "0x80042bd4",
+    "end": "0x80042bdc",
+    "defines": {
+     "Thunk": "fn_80042BD4",
+     "Target": "fn_80042BDC",
+     "ADJUST_OFFSET": "4"
+    }
+   },
+   "AddAdjuster_DOL_80042C64": {
+    "start": "0x80042c64",
+    "end": "0x80042c6c",
+    "defines": {
+     "Thunk": "fn_80042C64",
+     "Target": "fn_80042C6C",
+     "ADJUST_OFFSET": "4"
+    }
+   },
+   "AddAdjuster_DOL_80043F70": {
+    "start": "0x80043f70",
+    "end": "0x80043f78",
+    "defines": {
+     "Thunk": "fn_80043F70",
+     "Target": "fn_80043F78",
+     "ADJUST_OFFSET": "4"
+    }
+   },
+   "AddAdjuster_DOL_80044618": {
+    "start": "0x80044618",
+    "end": "0x80044620",
+    "defines": {
+     "Thunk": "fn_80044618",
+     "Target": "fn_80043FBC",
+     "ADJUST_OFFSET": "4"
+    }
+   },
+   "AddAdjuster_DOL_8004462C": {
+    "start": "0x8004462c",
+    "end": "0x80044634",
+    "defines": {
+     "Thunk": "fn_8004462C",
+     "Target": "fn_80044634",
+     "ADJUST_OFFSET": "4"
+    }
+   },
+   "AddAdjuster_DOL_80044730": {
+    "start": "0x80044730",
+    "end": "0x80044738",
+    "defines": {
+     "Thunk": "fn_80044730",
+     "Target": "fn_80044738",
+     "ADJUST_OFFSET": "4"
+    }
+   },
+   "AddAdjuster_DOL_80044904": {
+    "start": "0x80044904",
+    "end": "0x8004490c",
+    "defines": {
+     "Thunk": "fn_80044904",
+     "Target": "fn_8004490C",
+     "ADJUST_OFFSET": "4"
+    }
+   },
+   "AddAdjuster_DOL_80046818": {
+    "start": "0x80046818",
+    "end": "0x80046820",
+    "defines": {
+     "Thunk": "fn_80046818",
+     "Target": "fn_8004B6C4",
+     "ADJUST_OFFSET": "60"
+    }
+   },
+   "AddAdjuster_DOL_8004B278": {
+    "start": "0x8004b278",
+    "end": "0x8004b280",
+    "defines": {
+     "Thunk": "fn_8004B278",
+     "Target": "fn_8004B280",
+     "ADJUST_OFFSET": "4"
+    }
+   },
+   "AddAdjuster_DOL_800545EC": {
+    "start": "0x800545ec",
+    "end": "0x800545f4",
+    "defines": {
+     "Thunk": "fn_800545EC",
+     "Target": "fn_8004B6C4",
+     "ADJUST_OFFSET": "72"
+    }
+   },
+   "AddAdjuster_DOL_8005823C": {
+    "start": "0x8005823c",
+    "end": "0x80058244",
+    "defines": {
+     "Thunk": "fn_8005823C",
+     "Target": "fn_8003BF78",
+     "ADJUST_OFFSET": "24"
+    }
+   },
+   "AddAdjuster_DOL_8007D184": {
+    "start": "0x8007d184",
+    "end": "0x8007d18c",
+    "defines": {
+     "Thunk": "fn_8007D184",
+     "Target": "fn_8004B6C4",
+     "ADJUST_OFFSET": "56"
+    }
+   },
+   "AddAdjuster_DOL_80088B88": {
+    "start": "0x80088b88",
+    "end": "0x80088b90",
+    "defines": {
+     "Thunk": "fn_80088B88",
+     "Target": "fn_80088B90",
+     "ADJUST_OFFSET": "128"
+    }
+   },
+   "AddAdjuster_DOL_80088D14": {
+    "start": "0x80088d14",
+    "end": "0x80088d1c",
+    "defines": {
+     "Thunk": "fn_80088D14",
+     "Target": "fn_80088D1C",
+     "ADJUST_OFFSET": "200"
+    }
+   },
+   "AddAdjuster_DOL_80098AA4": {
+    "start": "0x80098aa4",
+    "end": "0x80098aac",
+    "defines": {
+     "Thunk": "fn_80098AA4",
+     "Target": "fn_80042B70",
+     "ADJUST_OFFSET": "4"
+    }
+   },
+   "AddAdjuster_DOL_80098B48": {
+    "start": "0x80098b48",
+    "end": "0x80098b50",
+    "defines": {
+     "Thunk": "fn_80098B48",
+     "Target": "fn_80098B50",
+     "ADJUST_OFFSET": "4"
+    }
+   },
+   "AddAdjuster_DOL_80098F78": {
+    "start": "0x80098f78",
+    "end": "0x80098f80",
+    "defines": {
+     "Thunk": "fn_80098F78",
+     "Target": "fn_80098F80",
+     "ADJUST_OFFSET": "4"
+    }
+   },
+   "AddAdjuster_DOL_80098FDC": {
+    "start": "0x80098fdc",
+    "end": "0x80098fe4",
+    "defines": {
+     "Thunk": "fn_80098FDC",
+     "Target": "fn_80098F80",
+     "ADJUST_OFFSET": "4"
+    }
+   },
+   "AddAdjuster_DOL_80099000": {
+    "start": "0x80099000",
+    "end": "0x80099008",
+    "defines": {
+     "Thunk": "fn_80099000",
+     "Target": "fn_8003B2AC",
+     "ADJUST_OFFSET": "4"
+    }
+   },
+   "AddAdjuster_DOL_80099008": {
+    "start": "0x80099008",
+    "end": "0x80099010",
+    "defines": {
+     "Thunk": "fn_80099008",
+     "Target": "fn_8009395C",
+     "ADJUST_OFFSET": "4"
+    }
+   },
+   "AddAdjuster_DOL_800990FC": {
+    "start": "0x800990fc",
+    "end": "0x80099104",
+    "defines": {
+     "Thunk": "fn_800990FC",
+     "Target": "fn_800939B4",
+     "ADJUST_OFFSET": "4"
+    }
+   },
+   "AddAdjuster_DOL_80099870": {
+    "start": "0x80099870",
+    "end": "0x80099878",
+    "defines": {
+     "Thunk": "fn_80099870",
+     "Target": "fn_80099878",
+     "ADJUST_OFFSET": "164"
+    }
+   },
+   "AddAdjuster_DOL_800C1980": {
+    "start": "0x800c1980",
+    "end": "0x800c1988",
+    "defines": {
+     "Thunk": "fn_800C1980",
+     "Target": "fn_800C1988",
+     "ADJUST_OFFSET": "40"
+    }
+   },
+   "AddAdjuster_DOL_800C3830": {
+    "start": "0x800c3830",
+    "end": "0x800c3838",
+    "defines": {
+     "Thunk": "fn_800C3830",
+     "Target": "fn_8003BF78",
+     "ADJUST_OFFSET": "28"
+    }
+   },
+   "AddAdjuster_DOL_800C3848": {
+    "start": "0x800c3848",
+    "end": "0x800c3850",
+    "defines": {
+     "Thunk": "fn_800C3848",
+     "Target": "fn_8003BF78",
+     "ADJUST_OFFSET": "24"
+    }
+   },
+   "AddAdjuster_DOL_800C6A18": {
+    "start": "0x800c6a18",
+    "end": "0x800c6a20",
+    "defines": {
+     "Thunk": "fn_800C6A18",
+     "Target": "fn_800C5F18",
+     "ADJUST_OFFSET": "1808"
+    }
+   },
+   "AddAdjuster_DOL_800EFEA0": {
+    "start": "0x800efea0",
+    "end": "0x800efea8",
+    "defines": {
+     "Thunk": "fn_800EFEA0",
+     "Target": "fn_8009E50C",
+     "ADJUST_OFFSET": "20"
+    }
+   },
+   "AddAdjuster_DOL_800FDF88": {
+    "start": "0x800fdf88",
+    "end": "0x800fdf90",
+    "defines": {
+     "Thunk": "fn_800FDF88",
+     "Target": "fn_800FD194",
+     "ADJUST_OFFSET": "16"
+    }
+   },
+   "AddAdjuster_DOL_800FDF90": {
+    "start": "0x800fdf90",
+    "end": "0x800fdf98",
+    "defines": {
+     "Thunk": "fn_800FDF90",
+     "Target": "fn_800F706C",
+     "ADJUST_OFFSET": "16"
+    }
+   },
+   "AddAdjuster_DOL_800FDF98": {
+    "start": "0x800fdf98",
+    "end": "0x800fdfa0",
+    "defines": {
+     "Thunk": "fn_800FDF98",
+     "Target": "fn_800FC8FC",
+     "ADJUST_OFFSET": "16"
+    }
+   },
+   "AddAdjuster_DOL_800FDFA0": {
+    "start": "0x800fdfa0",
+    "end": "0x800fdfa8",
+    "defines": {
+     "Thunk": "fn_800FDFA0",
+     "Target": "fn_800FBD74",
+     "ADJUST_OFFSET": "16"
+    }
+   },
+   "AddAdjuster_DOL_800FDFA8": {
+    "start": "0x800fdfa8",
+    "end": "0x800fdfb0",
+    "defines": {
+     "Thunk": "fn_800FDFA8",
+     "Target": "fn_800FC504",
+     "ADJUST_OFFSET": "16"
+    }
+   },
+   "AddAdjuster_DOL_800FDFB0": {
+    "start": "0x800fdfb0",
+    "end": "0x800fdfb8",
+    "defines": {
+     "Thunk": "fn_800FDFB0",
+     "Target": "fn_800FC58C",
+     "ADJUST_OFFSET": "16"
+    }
+   },
+   "AddAdjuster_DOL_800FE2B4": {
+    "start": "0x800fe2b4",
+    "end": "0x800fe2bc",
+    "defines": {
+     "Thunk": "fn_800FE2B4",
+     "Target": "fn_800F706C",
+     "ADJUST_OFFSET": "16"
+    }
+   },
+   "AddAdjuster_DOL_800FE2BC": {
+    "start": "0x800fe2bc",
+    "end": "0x800fe2c4",
+    "defines": {
+     "Thunk": "fn_800FE2BC",
+     "Target": "fn_800F97C4",
+     "ADJUST_OFFSET": "16"
+    }
+   },
+   "AddAdjuster_DOL_800FE2C4": {
+    "start": "0x800fe2c4",
+    "end": "0x800fe2cc",
+    "defines": {
+     "Thunk": "fn_800FE2C4",
+     "Target": "fn_800F8A8C",
+     "ADJUST_OFFSET": "16"
+    }
+   },
+   "AddAdjuster_DOL_800FE2CC": {
+    "start": "0x800fe2cc",
+    "end": "0x800fe2d4",
+    "defines": {
+     "Thunk": "fn_800FE2CC",
+     "Target": "fn_800F9408",
+     "ADJUST_OFFSET": "16"
+    }
+   },
+   "AddAdjuster_DOL_800FE2D4": {
+    "start": "0x800fe2d4",
+    "end": "0x800fe2dc",
+    "defines": {
+     "Thunk": "fn_800FE2D4",
+     "Target": "fn_800FE2DC",
+     "ADJUST_OFFSET": "16"
+    }
+   },
+   "AddAdjuster_DOL_801056F0": {
+    "start": "0x801056f0",
+    "end": "0x801056f8",
+    "defines": {
+     "Thunk": "fn_801056F0",
+     "Target": "fn_800ACADC",
+     "ADJUST_OFFSET": "168"
+    }
+   },
+   "AddAdjuster_DOL_8010BECC": {
+    "start": "0x8010becc",
+    "end": "0x8010bed4",
+    "defines": {
+     "Thunk": "fn_8010BECC",
+     "Target": "fn_800D7AF8",
+     "ADJUST_OFFSET": "20"
+    }
+   },
+   "AddAdjuster_DOL_8010CAAC": {
+    "start": "0x8010caac",
+    "end": "0x8010cab4",
+    "defines": {
+     "Thunk": "fn_8010CAAC",
+     "Target": "fn_8007FE4C",
+     "ADJUST_OFFSET": "16"
+    }
+   },
+   "AddAdjuster_DOL_8010D5D0": {
+    "start": "0x8010d5d0",
+    "end": "0x8010d5d8",
+    "defines": {
+     "Thunk": "fn_8010D5D0",
+     "Target": "fn_8007DCB0",
+     "ADJUST_OFFSET": "312"
+    }
+   },
+   "AddAdjuster_DOL_8015E380": {
+    "start": "0x8015e380",
+    "end": "0x8015e388",
+    "defines": {
+     "Thunk": "fn_8015E380",
+     "Target": "fn_8013FA1C",
+     "ADJUST_OFFSET": "8"
+    }
+   },
+   "AddAdjuster_DOL_801C2BA0": {
+    "start": "0x801c2ba0",
+    "end": "0x801c2ba8",
+    "defines": {
+     "Thunk": "fn_801C2BA0",
+     "Target": "fn_80146014",
+     "ADJUST_OFFSET": "12"
+    }
+   },
+   "AddAdjuster_DOL_801C2BB0": {
+    "start": "0x801c2bb0",
+    "end": "0x801c2bb8",
+    "defines": {
+     "Thunk": "fn_801C2BB0",
+     "Target": "fn_80166328",
+     "ADJUST_OFFSET": "8"
+    }
+   },
+   "AddAdjuster_DOL_801C2BB8": {
+    "start": "0x801c2bb8",
+    "end": "0x801c2bc0",
+    "defines": {
+     "Thunk": "fn_801C2BB8",
+     "Target": "fn_801662D0",
+     "ADJUST_OFFSET": "8"
+    }
+   },
+   "AddAdjuster_DOL_801D5FC0": {
+    "start": "0x801d5fc0",
+    "end": "0x801d5fc8",
+    "defines": {
+     "Thunk": "fn_801D5FC0",
+     "Target": "fn_8013F890",
+     "ADJUST_OFFSET": "40"
+    }
+   },
+   "AddAdjuster_DOL_8022EED8": {
+    "start": "0x8022eed8",
+    "end": "0x8022eee0",
+    "defines": {
+     "Thunk": "fn_8022EED8",
+     "Target": "fn_8024A7E0",
+     "ADJUST_OFFSET": "48"
+    }
+   },
+   "AddAdjuster_DOL_8022EEE0": {
+    "start": "0x8022eee0",
+    "end": "0x8022eee8",
+    "defines": {
+     "Thunk": "fn_8022EEE0",
+     "Target": "fn_8024A930",
+     "ADJUST_OFFSET": "48"
+    }
+   },
+   "AddAdjuster_DOL_8022FC18": {
+    "start": "0x8022fc18",
+    "end": "0x8022fc20",
+    "defines": {
+     "Thunk": "fn_8022FC18",
+     "Target": "fn_8024A7E0",
+     "ADJUST_OFFSET": "16"
+    }
+   },
+   "AddAdjuster_DOL_8022FC20": {
+    "start": "0x8022fc20",
+    "end": "0x8022fc28",
+    "defines": {
+     "Thunk": "fn_8022FC20",
+     "Target": "fn_8024A930",
+     "ADJUST_OFFSET": "16"
+    }
+   },
+   "AddAdjuster_DOL_802BC050": {
+    "start": "0x802bc050",
+    "end": "0x802bc058",
+    "defines": {
+     "Thunk": "fn_802BC050",
+     "Target": "fn_8014D95C",
+     "ADJUST_OFFSET": "80"
+    }
+   },
+   "AddAdjuster_DOL_803055E0": {
+    "start": "0x803055e0",
+    "end": "0x803055e8",
+    "defines": {
+     "Thunk": "fn_803055E0",
+     "Target": "fn_80315DD0",
+     "ADJUST_OFFSET": "56"
+    }
+   },
+   "AddAdjuster_DOL_80305EA0": {
+    "start": "0x80305ea0",
+    "end": "0x80305ea8",
+    "defines": {
+     "Thunk": "fn_80305EA0",
+     "Target": "fn_80319EF0",
+     "ADJUST_OFFSET": "64"
+    }
+   },
+   "AddAdjuster_DOL_803061E0": {
+    "start": "0x803061e0",
+    "end": "0x803061e8",
+    "defines": {
+     "Thunk": "fn_803061E0",
+     "Target": "fn_80312630",
+     "ADJUST_OFFSET": "92"
+    }
+   },
+   "AddAdjuster_DOL_80306240": {
+    "start": "0x80306240",
+    "end": "0x80306248",
+    "defines": {
+     "Thunk": "fn_80306240",
+     "Target": "fn_80319EF0",
+     "ADJUST_OFFSET": "64"
+    }
+   },
+   "AddAdjuster_DOL_80306B20": {
+    "start": "0x80306b20",
+    "end": "0x80306b28",
+    "defines": {
+     "Thunk": "fn_80306B20",
+     "Target": "fn_80319DD0",
+     "ADJUST_OFFSET": "64"
+    }
+   },
+   "AddAdjuster_DOL_803323D0": {
+    "start": "0x803323d0",
+    "end": "0x803323d8",
+    "defines": {
+     "Thunk": "fn_803323D0",
+     "Target": "fn_80333120",
+     "ADJUST_OFFSET": "136"
+    }
+   },
+   "AddAdjuster_DOL_803323E0": {
+    "start": "0x803323e0",
+    "end": "0x803323e8",
+    "defines": {
+     "Thunk": "fn_803323E0",
+     "Target": "fn_80333150",
+     "ADJUST_OFFSET": "136"
+    }
+   },
+   "AddAdjuster_DOL_80371080": {
+    "start": "0x80371080",
+    "end": "0x80371088",
+    "defines": {
+     "Thunk": "fn_80371080",
+     "Target": "fn_80371B80",
+     "ADJUST_OFFSET": "152"
+    }
+   },
+   "AddAdjuster_DOL_8037FAF0": {
+    "start": "0x8037faf0",
+    "end": "0x8037faf8",
+    "defines": {
+     "Thunk": "fn_8037FAF0",
+     "Target": "fn_80356600",
+     "ADJUST_OFFSET": "16"
+    }
+   },
+   "AddAdjuster_DOL_80380D40": {
+    "start": "0x80380d40",
+    "end": "0x80380d48",
+    "defines": {
+     "Thunk": "fn_80380D40",
+     "Target": "fn_803809B0",
+     "ADJUST_OFFSET": "188"
+    }
+   },
+   "AddAdjuster_DOL_80503C5C": {
+    "start": "0x80503c5c",
+    "end": "0x80503c64",
+    "defines": {
+     "Thunk": "fn_80503C5C",
+     "Target": "fn_805B70D0",
+     "ADJUST_OFFSET": "4"
+    }
+   },
+   "AddAdjuster_DOL_80533FB4": {
+    "start": "0x80533fb4",
+    "end": "0x80533fbc",
+    "defines": {
+     "Thunk": "fn_80533FB4",
+     "Target": "fn_8052C090",
+     "ADJUST_OFFSET": "300"
+    }
+   },
+   "AddAdjuster_DOL_80533FBC": {
+    "start": "0x80533fbc",
+    "end": "0x80533fc4",
+    "defines": {
+     "Thunk": "fn_80533FBC",
+     "Target": "fn_8052C14C",
+     "ADJUST_OFFSET": "300"
+    }
+   },
+   "AddAdjuster_DOL_80540F44": {
+    "start": "0x80540f44",
+    "end": "0x80540f4c",
+    "defines": {
+     "Thunk": "fn_80540F44",
+     "Target": "fn_805A0690",
+     "ADJUST_OFFSET": "8"
+    }
+   },
+   "AddAdjuster_DOL_80540FA4": {
+    "start": "0x80540fa4",
+    "end": "0x80540fac",
+    "defines": {
+     "Thunk": "fn_80540FA4",
+     "Target": "fn_805A05B0",
+     "ADJUST_OFFSET": "8"
+    }
+   },
+   "AddAdjuster_DOL_805FC430": {
+    "start": "0x805fc430",
+    "end": "0x805fc438",
+    "defines": {
+     "Thunk": "fn_805FC430",
+     "Target": "fn_80604B7C",
+     "ADJUST_OFFSET": "8"
+    }
+   },
+   "AddAdjuster_DOL_80638F00": {
+    "start": "0x80638f00",
+    "end": "0x80638f08",
+    "defines": {
+     "Thunk": "fn_80638F00",
+     "Target": "fn_806339A0",
+     "ADJUST_OFFSET": "24"
+    }
+   },
+   "AddAdjuster_DOL_8064A570": {
+    "start": "0x8064a570",
+    "end": "0x8064a578",
+    "defines": {
+     "Thunk": "fn_8064A570",
+     "Target": "fn_806489D0",
+     "ADJUST_OFFSET": "20"
+    }
+   }
+  }
+ }
+}

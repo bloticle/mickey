@@ -1,0 +1,61 @@
+{
+ "Code/Engine/Objects/ChainedWordGetter.cpp": {
+  "module": "rel",
+  "units": {
+   "ChainedWord_REL_19900C": {
+    "start": "0x19900c",
+    "end": "0x199018",
+    "defines": {
+     "GetChainedWord": "fn_1_19900C",
+     "OFFSET_A": "0",
+     "OFFSET_B": "40"
+    }
+   },
+   "ChainedWord_REL_257920": {
+    "start": "0x257920",
+    "end": "0x25792c",
+    "defines": {
+     "GetChainedWord": "fn_1_257920",
+     "OFFSET_A": "136",
+     "OFFSET_B": "96"
+    }
+   },
+   "ChainedWord_REL_474F18": {
+    "start": "0x474f18",
+    "end": "0x474f24",
+    "defines": {
+     "GetChainedWord": "fn_1_474F18",
+     "OFFSET_A": "40",
+     "OFFSET_B": "0"
+    }
+   },
+   "ChainedWord_REL_474FC4": {
+    "start": "0x474fc4",
+    "end": "0x474fd0",
+    "defines": {
+     "GetChainedWord": "fn_1_474FC4",
+     "OFFSET_A": "40",
+     "OFFSET_B": "0"
+    }
+   },
+   "ChainedWord_REL_475900": {
+    "start": "0x475900",
+    "end": "0x47590c",
+    "defines": {
+     "GetChainedWord": "fn_1_475900",
+     "OFFSET_A": "40",
+     "OFFSET_B": "4"
+    }
+   },
+   "ChainedWord_REL_47590C": {
+    "start": "0x47590c",
+    "end": "0x475918",
+    "defines": {
+     "GetChainedWord": "fn_1_47590C",
+     "OFFSET_A": "40",
+     "OFFSET_B": "4"
+    }
+   }
+  }
+ }
+}

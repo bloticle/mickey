@@ -1,0 +1,178 @@
+{
+ "Code/Engine/Objects/SetFieldConstU32.cpp": {
+  "module": "dol",
+  "units": {
+   "SetConstU32_DOL_800737FC": {
+    "start": "0x800737fc",
+    "end": "0x80073808",
+    "defines": {
+     "SetFieldConstU32": "fn_800737FC",
+     "CONST_VALUE": "0",
+     "FIELD_OFFSET": "0"
+    }
+   },
+   "SetConstU32_DOL_800C654C": {
+    "start": "0x800c654c",
+    "end": "0x800c6558",
+    "defines": {
+     "SetFieldConstU32": "fn_800C654C",
+     "CONST_VALUE": "0",
+     "FIELD_OFFSET": "4"
+    }
+   },
+   "SetConstU32_DOL_80147F08": {
+    "start": "0x80147f08",
+    "end": "0x80147f14",
+    "defines": {
+     "SetFieldConstU32": "fn_80147F08",
+     "CONST_VALUE": "-47",
+     "FIELD_OFFSET": "0"
+    }
+   },
+   "SetConstU32_DOL_80191188": {
+    "start": "0x80191188",
+    "end": "0x80191194",
+    "defines": {
+     "SetFieldConstU32": "fn_80191188",
+     "CONST_VALUE": "-1",
+     "FIELD_OFFSET": "24"
+    }
+   },
+   "SetConstU32_DOL_801A9CE4": {
+    "start": "0x801a9ce4",
+    "end": "0x801a9cf0",
+    "defines": {
+     "SetFieldConstU32": "fn_801A9CE4",
+     "CONST_VALUE": "0",
+     "FIELD_OFFSET": "16"
+    }
+   },
+   "SetConstU32_DOL_80213F68": {
+    "start": "0x80213f68",
+    "end": "0x80213f74",
+    "defines": {
+     "SetFieldConstU32": "fn_80213F68",
+     "CONST_VALUE": "0",
+     "FIELD_OFFSET": "20"
+    }
+   },
+   "SetConstU32_DOL_802144BC": {
+    "start": "0x802144bc",
+    "end": "0x802144c8",
+    "defines": {
+     "SetFieldConstU32": "fn_802144BC",
+     "CONST_VALUE": "0",
+     "FIELD_OFFSET": "24"
+    }
+   },
+   "SetConstU32_DOL_80214870": {
+    "start": "0x80214870",
+    "end": "0x8021487c",
+    "defines": {
+     "SetFieldConstU32": "fn_80214870",
+     "CONST_VALUE": "0",
+     "FIELD_OFFSET": "24"
+    }
+   },
+   "SetConstU32_DOL_80214C1C": {
+    "start": "0x80214c1c",
+    "end": "0x80214c28",
+    "defines": {
+     "SetFieldConstU32": "fn_80214C1C",
+     "CONST_VALUE": "0",
+     "FIELD_OFFSET": "24"
+    }
+   },
+   "SetConstU32_DOL_8022EDF4": {
+    "start": "0x8022edf4",
+    "end": "0x8022ee00",
+    "defines": {
+     "SetFieldConstU32": "fn_8022EDF4",
+     "CONST_VALUE": "0",
+     "FIELD_OFFSET": "8"
+    }
+   },
+   "SetConstU32_DOL_80304FF0": {
+    "start": "0x80304ff0",
+    "end": "0x80304ffc",
+    "defines": {
+     "SetFieldConstU32": "fn_80304FF0",
+     "CONST_VALUE": "0",
+     "FIELD_OFFSET": "100"
+    }
+   },
+   "SetConstU32_DOL_8034F870": {
+    "start": "0x8034f870",
+    "end": "0x8034f87c",
+    "defines": {
+     "SetFieldConstU32": "fn_8034F870",
+     "CONST_VALUE": "1",
+     "FIELD_OFFSET": "136"
+    }
+   },
+   "SetConstU32_DOL_804458E0": {
+    "start": "0x804458e0",
+    "end": "0x804458ec",
+    "defines": {
+     "SetFieldConstU32": "fn_804458E0",
+     "CONST_VALUE": "0",
+     "FIELD_OFFSET": "8"
+    }
+   },
+   "SetConstU32_DOL_80500F6C": {
+    "start": "0x80500f6c",
+    "end": "0x80500f78",
+    "defines": {
+     "SetFieldConstU32": "fn_80500F6C",
+     "CONST_VALUE": "0",
+     "FIELD_OFFSET": "4"
+    }
+   },
+   "SetConstU32_DOL_8050D53C": {
+    "start": "0x8050d53c",
+    "end": "0x8050d548",
+    "defines": {
+     "SetFieldConstU32": "fn_8050D53C",
+     "CONST_VALUE": "0",
+     "FIELD_OFFSET": "0"
+    }
+   },
+   "SetConstU32_DOL_8051EDFC": {
+    "start": "0x8051edfc",
+    "end": "0x8051ee08",
+    "defines": {
+     "SetFieldConstU32": "fn_8051EDFC",
+     "CONST_VALUE": "0",
+     "FIELD_OFFSET": "4"
+    }
+   },
+   "SetConstU32_DOL_80636130": {
+    "start": "0x80636130",
+    "end": "0x8063613c",
+    "defines": {
+     "SetFieldConstU32": "fn_80636130",
+     "CONST_VALUE": "-1",
+     "FIELD_OFFSET": "0"
+    }
+   },
+   "SetConstU32_DOL_80639480": {
+    "start": "0x80639480",
+    "end": "0x8063948c",
+    "defines": {
+     "SetFieldConstU32": "fn_80639480",
+     "CONST_VALUE": "-1",
+     "FIELD_OFFSET": "0"
+    }
+   },
+   "SetConstU32_DOL_80649B50": {
+    "start": "0x80649b50",
+    "end": "0x80649b5c",
+    "defines": {
+     "SetFieldConstU32": "fn_80649B50",
+     "CONST_VALUE": "3",
+     "FIELD_OFFSET": "48"
+    }
+   }
+  }
+ }
+}

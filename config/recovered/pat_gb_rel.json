@@ -1,0 +1,159 @@
+{
+ "Code/Engine/Objects/GlobalByteGetter.cpp": {
+  "module": "rel",
+  "units": {
+   "GlobalByte_REL_12E004": {
+    "start": "0x12e004",
+    "end": "0x12e010",
+    "defines": {
+     "GetGlobalByte": "fn_1_12E004",
+     "globalByte": "lbl_1_bss_E78"
+    }
+   },
+   "GlobalByte_REL_12FA6C": {
+    "start": "0x12fa6c",
+    "end": "0x12fa78",
+    "defines": {
+     "GetGlobalByte": "fn_1_12FA6C",
+     "globalByte": "lbl_1_bss_9A0"
+    }
+   },
+   "GlobalByte_REL_233B3C": {
+    "start": "0x233b3c",
+    "end": "0x233b48",
+    "defines": {
+     "GetGlobalByte": "fn_1_233B3C",
+     "globalByte": "lbl_80768D2D"
+    }
+   },
+   "GlobalByte_REL_3329C0": {
+    "start": "0x3329c0",
+    "end": "0x3329cc",
+    "defines": {
+     "GetGlobalByte": "fn_1_3329C0",
+     "globalByte": "lbl_1_bss_26D18"
+    }
+   },
+   "GlobalByte_REL_33346C": {
+    "start": "0x33346c",
+    "end": "0x333478",
+    "defines": {
+     "GetGlobalByte": "fn_1_33346C",
+     "globalByte": "lbl_1_bss_27A20"
+    }
+   },
+   "GlobalByte_REL_337D44": {
+    "start": "0x337d44",
+    "end": "0x337d50",
+    "defines": {
+     "GetGlobalByte": "fn_1_337D44",
+     "globalByte": "lbl_1_bss_28080"
+    }
+   },
+   "GlobalByte_REL_39C104": {
+    "start": "0x39c104",
+    "end": "0x39c110",
+    "defines": {
+     "GetGlobalByte": "fn_1_39C104",
+     "globalByte": "lbl_1_bss_2C410"
+    }
+   },
+   "GlobalByte_REL_39D0A0": {
+    "start": "0x39d0a0",
+    "end": "0x39d0ac",
+    "defines": {
+     "GetGlobalByte": "fn_1_39D0A0",
+     "globalByte": "lbl_1_bss_2D1C8"
+    }
+   },
+   "GlobalByte_REL_39D1C0": {
+    "start": "0x39d1c0",
+    "end": "0x39d1cc",
+    "defines": {
+     "GetGlobalByte": "fn_1_39D1C0",
+     "globalByte": "lbl_1_bss_2D3A8"
+    }
+   },
+   "GlobalByte_REL_39DA80": {
+    "start": "0x39da80",
+    "end": "0x39da8c",
+    "defines": {
+     "GetGlobalByte": "fn_1_39DA80",
+     "globalByte": "lbl_1_bss_2D2B0"
+    }
+   },
+   "GlobalByte_REL_39DDAC": {
+    "start": "0x39ddac",
+    "end": "0x39ddb8",
+    "defines": {
+     "GetGlobalByte": "fn_1_39DDAC",
+     "globalByte": "lbl_1_bss_2D120"
+    }
+   },
+   "GlobalByte_REL_39FF2C": {
+    "start": "0x39ff2c",
+    "end": "0x39ff38",
+    "defines": {
+     "GetGlobalByte": "fn_1_39FF2C",
+     "globalByte": "lbl_1_bss_2D028"
+    }
+   },
+   "GlobalByte_REL_3A0CA8": {
+    "start": "0x3a0ca8",
+    "end": "0x3a0cb4",
+    "defines": {
+     "GetGlobalByte": "fn_1_3A0CA8",
+     "globalByte": "lbl_1_bss_2D360"
+    }
+   },
+   "GlobalByte_REL_3E2FB4": {
+    "start": "0x3e2fb4",
+    "end": "0x3e2fc0",
+    "defines": {
+     "GetGlobalByte": "fn_1_3E2FB4",
+     "globalByte": "lbl_1_bss_31300"
+    }
+   },
+   "GlobalByte_REL_3E3AC8": {
+    "start": "0x3e3ac8",
+    "end": "0x3e3ad4",
+    "defines": {
+     "GetGlobalByte": "fn_1_3E3AC8",
+     "globalByte": "lbl_1_bss_31BD8"
+    }
+   },
+   "GlobalByte_REL_3E4728": {
+    "start": "0x3e4728",
+    "end": "0x3e4734",
+    "defines": {
+     "GetGlobalByte": "fn_1_3E4728",
+     "globalByte": "lbl_1_bss_31FB8"
+    }
+   },
+   "GlobalByte_REL_3E6610": {
+    "start": "0x3e6610",
+    "end": "0x3e661c",
+    "defines": {
+     "GetGlobalByte": "fn_1_3E6610",
+     "globalByte": "lbl_1_bss_31B00"
+    }
+   },
+   "GlobalByte_REL_3E8614": {
+    "start": "0x3e8614",
+    "end": "0x3e8620",
+    "defines": {
+     "GetGlobalByte": "fn_1_3E8614",
+     "globalByte": "lbl_1_bss_320E8"
+    }
+   },
+   "GlobalByte_REL_45E578": {
+    "start": "0x45e578",
+    "end": "0x45e584",
+    "defines": {
+     "GetGlobalByte": "fn_1_45E578",
+     "globalByte": "lbl_1_bss_4E1B0"
+    }
+   }
+  }
+ }
+}

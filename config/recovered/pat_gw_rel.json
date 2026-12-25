@@ -1,0 +1,263 @@
+{
+ "Code/Engine/Objects/GlobalWordGetter.cpp": {
+  "module": "rel",
+  "units": {
+   "GlobalWord_REL_21954": {
+    "start": "0x21954",
+    "end": "0x21960",
+    "defines": {
+     "GetGlobalWord": "fn_1_21954",
+     "globalWord": "lbl_80767378"
+    }
+   },
+   "GlobalWord_REL_3E274": {
+    "start": "0x3e274",
+    "end": "0x3e280",
+    "defines": {
+     "GetGlobalWord": "fn_1_3E274",
+     "globalWord": "lbl_1_bss_190"
+    }
+   },
+   "GlobalWord_REL_77ADC": {
+    "start": "0x77adc",
+    "end": "0x77ae8",
+    "defines": {
+     "GetGlobalWord": "fn_1_77ADC",
+     "globalWord": "lbl_1_bss_111C0"
+    }
+   },
+   "GlobalWord_REL_113570": {
+    "start": "0x113570",
+    "end": "0x11357c",
+    "defines": {
+     "GetGlobalWord": "fn_1_113570",
+     "globalWord": "lbl_1_rodata_6A0"
+    }
+   },
+   "GlobalWord_REL_160ACC": {
+    "start": "0x160acc",
+    "end": "0x160ad8",
+    "defines": {
+     "GetGlobalWord": "fn_1_160ACC",
+     "globalWord": "lbl_1_bss_10040"
+    }
+   },
+   "GlobalWord_REL_173600": {
+    "start": "0x173600",
+    "end": "0x17360c",
+    "defines": {
+     "GetGlobalWord": "fn_1_173600",
+     "globalWord": "lbl_1_bss_10E10"
+    }
+   },
+   "GlobalWord_REL_17A470": {
+    "start": "0x17a470",
+    "end": "0x17a47c",
+    "defines": {
+     "GetGlobalWord": "fn_1_17A470",
+     "globalWord": "lbl_1_bss_11110"
+    }
+   },
+   "GlobalWord_REL_1873E8": {
+    "start": "0x1873e8",
+    "end": "0x1873f4",
+    "defines": {
+     "GetGlobalWord": "fn_1_1873E8",
+     "globalWord": "lbl_1_bss_111CC"
+    }
+   },
+   "GlobalWord_REL_198F84": {
+    "start": "0x198f84",
+    "end": "0x198f90",
+    "defines": {
+     "GetGlobalWord": "fn_1_198F84",
+     "globalWord": "lbl_1_bss_1CFC8"
+    }
+   },
+   "GlobalWord_REL_1CF6E8": {
+    "start": "0x1cf6e8",
+    "end": "0x1cf6f4",
+    "defines": {
+     "GetGlobalWord": "fn_1_1CF6E8",
+     "globalWord": "lbl_1_bss_11B0C"
+    }
+   },
+   "GlobalWord_REL_1D06EC": {
+    "start": "0x1d06ec",
+    "end": "0x1d06f8",
+    "defines": {
+     "GetGlobalWord": "fn_1_1D06EC",
+     "globalWord": "lbl_1_bss_11B10"
+    }
+   },
+   "GlobalWord_REL_1D0E58": {
+    "start": "0x1d0e58",
+    "end": "0x1d0e64",
+    "defines": {
+     "GetGlobalWord": "fn_1_1D0E58",
+     "globalWord": "lbl_1_bss_11B30"
+    }
+   },
+   "GlobalWord_REL_1D1128": {
+    "start": "0x1d1128",
+    "end": "0x1d1134",
+    "defines": {
+     "GetGlobalWord": "fn_1_1D1128",
+     "globalWord": "lbl_1_bss_11B34"
+    }
+   },
+   "GlobalWord_REL_1D139C": {
+    "start": "0x1d139c",
+    "end": "0x1d13a8",
+    "defines": {
+     "GetGlobalWord": "fn_1_1D139C",
+     "globalWord": "lbl_1_bss_11B38"
+    }
+   },
+   "GlobalWord_REL_1D1658": {
+    "start": "0x1d1658",
+    "end": "0x1d1664",
+    "defines": {
+     "GetGlobalWord": "fn_1_1D1658",
+     "globalWord": "lbl_1_bss_11B3C"
+    }
+   },
+   "GlobalWord_REL_1D18E4": {
+    "start": "0x1d18e4",
+    "end": "0x1d18f0",
+    "defines": {
+     "GetGlobalWord": "fn_1_1D18E4",
+     "globalWord": "lbl_1_bss_11B40"
+    }
+   },
+   "GlobalWord_REL_1D1B8C": {
+    "start": "0x1d1b8c",
+    "end": "0x1d1b98",
+    "defines": {
+     "GetGlobalWord": "fn_1_1D1B8C",
+     "globalWord": "lbl_1_bss_11B44"
+    }
+   },
+   "GlobalWord_REL_1D241C": {
+    "start": "0x1d241c",
+    "end": "0x1d2428",
+    "defines": {
+     "GetGlobalWord": "fn_1_1D241C",
+     "globalWord": "lbl_1_bss_11B48"
+    }
+   },
+   "GlobalWord_REL_1D2E18": {
+    "start": "0x1d2e18",
+    "end": "0x1d2e24",
+    "defines": {
+     "GetGlobalWord": "fn_1_1D2E18",
+     "globalWord": "lbl_1_bss_11B4C"
+    }
+   },
+   "GlobalWord_REL_1D3918": {
+    "start": "0x1d3918",
+    "end": "0x1d3924",
+    "defines": {
+     "GetGlobalWord": "fn_1_1D3918",
+     "globalWord": "lbl_1_bss_11B50"
+    }
+   },
+   "GlobalWord_REL_1D3B1C": {
+    "start": "0x1d3b1c",
+    "end": "0x1d3b28",
+    "defines": {
+     "GetGlobalWord": "fn_1_1D3B1C",
+     "globalWord": "lbl_1_bss_11B54"
+    }
+   },
+   "GlobalWord_REL_1D40B4": {
+    "start": "0x1d40b4",
+    "end": "0x1d40c0",
+    "defines": {
+     "GetGlobalWord": "fn_1_1D40B4",
+     "globalWord": "lbl_1_bss_11B58"
+    }
+   },
+   "GlobalWord_REL_1D58B0": {
+    "start": "0x1d58b0",
+    "end": "0x1d58bc",
+    "defines": {
+     "GetGlobalWord": "fn_1_1D58B0",
+     "globalWord": "lbl_1_bss_11B5C"
+    }
+   },
+   "GlobalWord_REL_1D5BA0": {
+    "start": "0x1d5ba0",
+    "end": "0x1d5bac",
+    "defines": {
+     "GetGlobalWord": "fn_1_1D5BA0",
+     "globalWord": "lbl_1_bss_11B60"
+    }
+   },
+   "GlobalWord_REL_1D6080": {
+    "start": "0x1d6080",
+    "end": "0x1d608c",
+    "defines": {
+     "GetGlobalWord": "fn_1_1D6080",
+     "globalWord": "lbl_1_bss_11B64"
+    }
+   },
+   "GlobalWord_REL_1D6308": {
+    "start": "0x1d6308",
+    "end": "0x1d6314",
+    "defines": {
+     "GetGlobalWord": "fn_1_1D6308",
+     "globalWord": "lbl_1_bss_11B68"
+    }
+   },
+   "GlobalWord_REL_1D643C": {
+    "start": "0x1d643c",
+    "end": "0x1d6448",
+    "defines": {
+     "GetGlobalWord": "fn_1_1D643C",
+     "globalWord": "lbl_1_bss_11B6C"
+    }
+   },
+   "GlobalWord_REL_1D8500": {
+    "start": "0x1d8500",
+    "end": "0x1d850c",
+    "defines": {
+     "GetGlobalWord": "fn_1_1D8500",
+     "globalWord": "lbl_1_bss_11BD4"
+    }
+   },
+   "GlobalWord_REL_1D9E88": {
+    "start": "0x1d9e88",
+    "end": "0x1d9e94",
+    "defines": {
+     "GetGlobalWord": "fn_1_1D9E88",
+     "globalWord": "lbl_1_bss_18338"
+    }
+   },
+   "GlobalWord_REL_2EEB2C": {
+    "start": "0x2eeb2c",
+    "end": "0x2eeb38",
+    "defines": {
+     "GetGlobalWord": "fn_1_2EEB2C",
+     "globalWord": "lbl_8070FE28"
+    }
+   },
+   "GlobalWord_REL_31CA8C": {
+    "start": "0x31ca8c",
+    "end": "0x31ca98",
+    "defines": {
+     "GetGlobalWord": "fn_1_31CA8C",
+     "globalWord": "lbl_1_bss_2821C"
+    }
+   },
+   "GlobalWord_REL_4708C4": {
+    "start": "0x4708c4",
+    "end": "0x4708d0",
+    "defines": {
+     "GetGlobalWord": "fn_1_4708C4",
+     "globalWord": "lbl_1_bss_5A1D4"
+    }
+   }
+  }
+ }
+}

@@ -2,14 +2,14 @@
 
 Counts cover linked source ranges in the mixed build. Eight bytes of DOL zero-initialized arena state are excluded from file totals. The REL exception index remains unrecovered. Offsets and addresses are hexadecimal. BSS occupies no file bytes.
 
-**2,487,972 of 14,124,120 file bytes** are attributed to linked source (17.6151%). Both binaries still depend on retail objects.
+**2,492,716 of 14,124,120 file bytes** are attributed to linked source (17.6486%). Both binaries still depend on retail objects.
 
 | Target | Recovered | Remaining |
 |---|---:|---:|
-| sys/main.dol | 714,296 | 6,604,200 |
-| files/MickeyF213923.213924.rel | 1,773,676 | 5,031,948 |
+| sys/main.dol | 716,644 | 6,601,852 |
+| files/MickeyF213923.213924.rel | 1,776,072 | 5,029,552 |
 
-Named source files account for 1,137,680 REL code bytes. Another 290,384 bytes come from shared implementations whose class identities are unresolved.
+Named source files account for 1,140,076 REL code bytes. Another 290,384 bytes come from shared implementations whose class identities are unresolved.
 
 ## Unidentified REL classes
 
@@ -184,6 +184,7 @@ Named source files account for 1,137,680 REL code bytes. Another 290,384 bytes c
 | [ObjectRelease.cpp](Code/Engine/ObjectRelease.cpp) | 1,252 |
 | [SmallArrayMethods.cpp](Code/Engine/Containers/SmallArrayMethods.cpp) | 1,240 |
 | [PairArrayGrow.cpp](Code/Engine/Containers/PairArrayGrow.cpp) | 1,232 |
+| [AddAdjusterThunk.cpp](Code/Engine/Objects/AddAdjusterThunk.cpp) | 1,224 |
 | [ComponentUpdate.cpp](Code/Engine/Components/ComponentUpdate.cpp) | 1,220 |
 | [ReferenceItems.cpp](Code/Engine/Containers/ReferenceItems.cpp) | 1,192 |
 | [EntityCollision.cpp](Code/Engine/Entities/EntityCollision.cpp) | 1,164 |
@@ -259,6 +260,7 @@ Named source files account for 1,137,680 REL code bytes. Another 290,384 bytes c
 | [ObjectStreaming.cpp](Code/ThirdParty/Gamebryo/ObjectStreaming.cpp) | 408 |
 | [CountedObjectDestructor.cpp](Code/Engine/CountedObjectDestructor.cpp) | 408 |
 | [RetainedMapSetEntry.cpp](Code/Engine/Containers/RetainedMapSetEntry.cpp) | 408 |
+| [GlobalWordGetter.cpp](Code/Engine/Objects/GlobalWordGetter.cpp) | 384 |
 | [MemberConstructors.cpp](Code/Engine/Objects/MemberConstructors.cpp) | 376 |
 | [ConditionalLinks.cpp](Code/Engine/Objects/ConditionalLinks.cpp) | 372 |
 | [lbaselib_open.c](Code/Engine/Scripting/Lua/lbaselib_open.c) | 372 |
@@ -280,8 +282,11 @@ Named source files account for 1,137,680 REL code bytes. Another 290,384 bytes c
 | [lobject_str2d.c](Code/Engine/Scripting/Lua/lobject_str2d.c) | 276 |
 | [ForwardMemberThunk.cpp](Code/Engine/Objects/ForwardMemberThunk.cpp) | 272 |
 | [ProjectileEvent.cpp](Code/Engine/Components/ProjectileEvent.cpp) | 272 |
+| [GlobalFloatGetter.cpp](Code/Engine/Objects/GlobalFloatGetter.cpp) | 264 |
 | [PointerPushBack.cpp](Code/Engine/Containers/PointerPushBack.cpp) | 256 |
 | [NameStorage.cpp](Code/Engine/Text/NameStorage.cpp) | 252 |
+| [GlobalByteGetter.cpp](Code/Engine/Objects/GlobalByteGetter.cpp) | 228 |
+| [SetFieldAddress.cpp](Code/Engine/Objects/SetFieldAddress.cpp) | 224 |
 | [ltm.cpp](Code/Engine/Scripting/Lua/ltm.cpp) | 208 |
 | [StaticInitialization.cpp](Code/Engine/StaticInitialization.cpp) | 192 |
 | [ComponentLookup.cpp](Code/Engine/Components/ComponentLookup.cpp) | 180 |
@@ -297,6 +302,7 @@ Named source files account for 1,137,680 REL code bytes. Another 290,384 bytes c
 | [linit.c](Code/Engine/Scripting/Lua/linit.c) | 124 |
 | [Kaim_41F8A0.cpp](Code/ThirdParty/Kynapse/Kaim_41F8A0.cpp) | 100 |
 | [CameraOverrideComponent.cpp](Code/Engine/Components/CameraOverrideComponent.cpp) | 72 |
+| [ChainedWordGetter.cpp](Code/Engine/Objects/ChainedWordGetter.cpp) | 72 |
 | [MemberSerialization.cpp](Code/Engine/Objects/MemberSerialization.cpp) | 68 |
 | [Kaim_41F860.cpp](Code/ThirdParty/Kynapse/Kaim_41F860.cpp) | 64 |
 | [JPSLightComponent.cpp](Code/Engine/Components/JPSLightComponent.cpp) | 32 |
@@ -358,7 +364,7 @@ Named source files account for 1,137,680 REL code bytes. Another 290,384 bytes c
 | Region | File offset | Address | Bytes | Recovered |
 |---|---:|---:|---:|---:|
 | header + table | 00000000 |  | 324 | 0 |
-| section 1 (code) | 00000144 |  | 4899484 | 1429524 |
+| section 1 (code) | 00000144 |  | 4899484 | 1431920 |
 | section 2 | 004AC3E0 |  | 170712 | 153752 |
 | section 3 | 004D5EB8 |  | 276 | 4 |
 | section 4 | 004D5FCC |  | 12 | 8 |
@@ -373,7 +379,7 @@ Named source files account for 1,137,680 REL code bytes. Another 290,384 bytes c
 |---|---:|---:|---:|---:|
 | header | 00000000 |  | 256 | 0 |
 | slot 0 | 00000100 | 80004000 | 10048 | 228 |
-| slot 1 | 00002840 | 80006AE0 | 6568640 | 713700 |
+| slot 1 | 00002840 | 80006AE0 | 6568640 | 716048 |
 | slot 7 | 00646300 | 80006740 | 384 | 0 |
 | slot 8 | 00646480 | 800068C0 | 544 | 0 |
 | slot 9 | 006466A0 | 8064A5A0 | 3424 | 4 |

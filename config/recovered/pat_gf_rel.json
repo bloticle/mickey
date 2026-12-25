@@ -1,0 +1,183 @@
+{
+ "Code/Engine/Objects/GlobalFloatGetter.cpp": {
+  "module": "rel",
+  "units": {
+   "GlobalFloat_REL_3F4": {
+    "start": "0x3f4",
+    "end": "0x400",
+    "defines": {
+     "GetGlobalFloat": "fn_1_3F4",
+     "globalFloat": "lbl_1_rodata_0"
+    }
+   },
+   "GlobalFloat_REL_1F174": {
+    "start": "0x1f174",
+    "end": "0x1f180",
+    "defines": {
+     "GetGlobalFloat": "fn_1_1F174",
+     "globalFloat": "lbl_1_rodata_8"
+    }
+   },
+   "GlobalFloat_REL_1F180": {
+    "start": "0x1f180",
+    "end": "0x1f18c",
+    "defines": {
+     "GetGlobalFloat": "fn_1_1F180",
+     "globalFloat": "lbl_1_rodata_8"
+    }
+   },
+   "GlobalFloat_REL_170FFC": {
+    "start": "0x170ffc",
+    "end": "0x171008",
+    "defines": {
+     "GetGlobalFloat": "fn_1_170FFC",
+     "globalFloat": "lbl_1_rodata_F760"
+    }
+   },
+   "GlobalFloat_REL_171008": {
+    "start": "0x171008",
+    "end": "0x171014",
+    "defines": {
+     "GetGlobalFloat": "fn_1_171008",
+     "globalFloat": "lbl_1_rodata_F760"
+    }
+   },
+   "GlobalFloat_REL_172460": {
+    "start": "0x172460",
+    "end": "0x17246c",
+    "defines": {
+     "GetGlobalFloat": "fn_1_172460",
+     "globalFloat": "lbl_1_rodata_F760"
+    }
+   },
+   "GlobalFloat_REL_17246C": {
+    "start": "0x17246c",
+    "end": "0x172478",
+    "defines": {
+     "GetGlobalFloat": "fn_1_17246C",
+     "globalFloat": "lbl_1_rodata_F760"
+    }
+   },
+   "GlobalFloat_REL_172D48": {
+    "start": "0x172d48",
+    "end": "0x172d54",
+    "defines": {
+     "GetGlobalFloat": "fn_1_172D48",
+     "globalFloat": "lbl_1_rodata_F760"
+    }
+   },
+   "GlobalFloat_REL_172D54": {
+    "start": "0x172d54",
+    "end": "0x172d60",
+    "defines": {
+     "GetGlobalFloat": "fn_1_172D54",
+     "globalFloat": "lbl_1_rodata_F760"
+    }
+   },
+   "GlobalFloat_REL_175938": {
+    "start": "0x175938",
+    "end": "0x175944",
+    "defines": {
+     "GetGlobalFloat": "fn_1_175938",
+     "globalFloat": "lbl_1_rodata_F760"
+    }
+   },
+   "GlobalFloat_REL_175944": {
+    "start": "0x175944",
+    "end": "0x175950",
+    "defines": {
+     "GetGlobalFloat": "fn_1_175944",
+     "globalFloat": "lbl_1_rodata_F760"
+    }
+   },
+   "GlobalFloat_REL_212D14": {
+    "start": "0x212d14",
+    "end": "0x212d20",
+    "defines": {
+     "GetGlobalFloat": "fn_1_212D14",
+     "globalFloat": "lbl_1_rodata_10C10"
+    }
+   },
+   "GlobalFloat_REL_226D74": {
+    "start": "0x226d74",
+    "end": "0x226d80",
+    "defines": {
+     "GetGlobalFloat": "fn_1_226D74",
+     "globalFloat": "lbl_1_rodata_10B90"
+    }
+   },
+   "GlobalFloat_REL_226D80": {
+    "start": "0x226d80",
+    "end": "0x226d8c",
+    "defines": {
+     "GetGlobalFloat": "fn_1_226D80",
+     "globalFloat": "lbl_1_rodata_10B90"
+    }
+   },
+   "GlobalFloat_REL_257908": {
+    "start": "0x257908",
+    "end": "0x257914",
+    "defines": {
+     "GetGlobalFloat": "fn_1_257908",
+     "globalFloat": "lbl_1_rodata_10B90"
+    }
+   },
+   "GlobalFloat_REL_257914": {
+    "start": "0x257914",
+    "end": "0x257920",
+    "defines": {
+     "GetGlobalFloat": "fn_1_257914",
+     "globalFloat": "lbl_1_rodata_10B90"
+    }
+   },
+   "GlobalFloat_REL_25BDA0": {
+    "start": "0x25bda0",
+    "end": "0x25bdac",
+    "defines": {
+     "GetGlobalFloat": "fn_1_25BDA0",
+     "globalFloat": "lbl_1_rodata_10B90"
+    }
+   },
+   "GlobalFloat_REL_25BDAC": {
+    "start": "0x25bdac",
+    "end": "0x25bdb8",
+    "defines": {
+     "GetGlobalFloat": "fn_1_25BDAC",
+     "globalFloat": "lbl_1_rodata_10B90"
+    }
+   },
+   "GlobalFloat_REL_2B8AF8": {
+    "start": "0x2b8af8",
+    "end": "0x2b8b04",
+    "defines": {
+     "GetGlobalFloat": "fn_1_2B8AF8",
+     "globalFloat": "lbl_1_rodata_10B90"
+    }
+   },
+   "GlobalFloat_REL_30681C": {
+    "start": "0x30681c",
+    "end": "0x306828",
+    "defines": {
+     "GetGlobalFloat": "fn_1_30681C",
+     "globalFloat": "lbl_1_rodata_1A648"
+    }
+   },
+   "GlobalFloat_REL_306828": {
+    "start": "0x306828",
+    "end": "0x306834",
+    "defines": {
+     "GetGlobalFloat": "fn_1_306828",
+     "globalFloat": "lbl_1_rodata_1A648"
+    }
+   },
+   "GlobalFloat_REL_306834": {
+    "start": "0x306834",
+    "end": "0x306840",
+    "defines": {
+     "GetGlobalFloat": "fn_1_306834",
+     "globalFloat": "lbl_1_rodata_1A648"
+    }
+   }
+  }
+ }
+}
