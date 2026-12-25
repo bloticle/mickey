@@ -1,0 +1,49 @@
+{
+ "Code/Engine/Common/CreateAndInit28.cpp": {
+  "module": "dol",
+  "flags": [
+   "-sdata",
+   "8",
+   "-sdata2",
+   "8"
+  ],
+  "units": {
+   "ci28_DOL_8034DC80": {
+    "start": "0x8034DC80",
+    "end": "0x8034DD00",
+    "defines": {
+     "CreateAndInit28": "fn_8034DC80",
+     "Pool": "lbl_806FCA60",
+     "Alloc": "fn_80300220",
+     "Construct": "fn_80352B80",
+     "Vtable": "lbl_806C0208",
+     "PostInit": "fn_80352E30"
+    }
+   },
+   "ci28_DOL_80352900": {
+    "start": "0x80352900",
+    "end": "0x80352980",
+    "defines": {
+     "CreateAndInit28": "fn_80352900",
+     "Pool": "lbl_806FCA60",
+     "Alloc": "fn_80300220",
+     "Construct": "fn_80352B80",
+     "Vtable": "lbl_806C0930",
+     "PostInit": "fn_80352E30"
+    }
+   },
+   "ci28_DOL_80352AF0": {
+    "start": "0x80352AF0",
+    "end": "0x80352B70",
+    "defines": {
+     "CreateAndInit28": "fn_80352AF0",
+     "Pool": "lbl_806FCA60",
+     "Alloc": "fn_80300220",
+     "Construct": "fn_80352B80",
+     "Vtable": "lbl_806C0998",
+     "PostInit": "fn_80352E30"
+    }
+   }
+  }
+ }
+}

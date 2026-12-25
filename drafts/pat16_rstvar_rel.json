@@ -1,0 +1,34 @@
+{
+ "Code/Engine/Common/ResetVariantToUint.cpp": {
+  "module": "rel",
+  "units": {
+   "rstvar_REL_20DB58": {
+    "start": "0x20DB58",
+    "end": "0x20DBD8",
+    "defines": {
+     "ResetVariantToUint": "fn_1_20DB58",
+     "FreeValue": "fn_8008625C"
+    },
+    "pool": "lbl_1_rodata_10BA0"
+   },
+   "rstvar_REL_20DC5C": {
+    "start": "0x20DC5C",
+    "end": "0x20DCDC",
+    "defines": {
+     "ResetVariantToUint": "fn_1_20DC5C",
+     "FreeValue": "fn_8008625C"
+    },
+    "pool": "lbl_1_rodata_10BA0"
+   },
+   "rstvar_REL_20DD60": {
+    "start": "0x20DD60",
+    "end": "0x20DDE0",
+    "defines": {
+     "ResetVariantToUint": "fn_1_20DD60",
+     "FreeValue": "fn_8008625C"
+    },
+    "pool": "lbl_1_rodata_10BA0"
+   }
+  }
+ }
+}

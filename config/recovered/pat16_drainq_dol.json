@@ -1,0 +1,45 @@
+{
+ "Code/Engine/Common/DrainQueueAndIncByte.cpp": {
+  "module": "dol",
+  "flags": [
+   "-O4,s",
+   "-use_lmw_stmw",
+   "on"
+  ],
+  "units": {
+   "drainq_DOL_80058F88": {
+    "start": "0x80058F88",
+    "end": "0x80059008",
+    "defines": {
+     "DrainQueueAndIncByte": "fn_80058F88",
+     "AllocNode": "fn_80058D84",
+     "InitNode": "fn_801106A4",
+     "PushNode": "fn_801120A0",
+     "HasMore": "fn_80111FD4"
+    }
+   },
+   "drainq_DOL_800591E4": {
+    "start": "0x800591E4",
+    "end": "0x80059264",
+    "defines": {
+     "DrainQueueAndIncByte": "fn_800591E4",
+     "AllocNode": "fn_80058D84",
+     "InitNode": "fn_80110620",
+     "PushNode": "fn_801120A0",
+     "HasMore": "fn_80111FD4"
+    }
+   },
+   "drainq_DOL_80059344": {
+    "start": "0x80059344",
+    "end": "0x800593C4",
+    "defines": {
+     "DrainQueueAndIncByte": "fn_80059344",
+     "AllocNode": "fn_80058D84",
+     "InitNode": "fn_80110594",
+     "PushNode": "fn_801120A0",
+     "HasMore": "fn_80111FD4"
+    }
+   }
+  }
+ }
+}
