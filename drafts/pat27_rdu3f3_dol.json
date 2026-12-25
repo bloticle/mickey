@@ -1,0 +1,35 @@
+{
+ "Code/Engine/Common/ReadU32And3Floats.cpp": {
+  "module": "dol",
+  "units": {
+   "rdu3f3_DOL_803505D0": {
+    "start": "0x803505D0",
+    "end": "0x80350654",
+    "defines": {
+     "ReadU32And3Floats": "fn_803505D0"
+    }
+   },
+   "rdu3f3_DOL_80350BC0": {
+    "start": "0x80350BC0",
+    "end": "0x80350C44",
+    "defines": {
+     "ReadU32And3Floats": "fn_80350BC0"
+    }
+   },
+   "rdu3f3_DOL_803511B0": {
+    "start": "0x803511B0",
+    "end": "0x80351234",
+    "defines": {
+     "ReadU32And3Floats": "fn_803511B0"
+    }
+   },
+   "rdu3f3_DOL_80352510": {
+    "start": "0x80352510",
+    "end": "0x80352594",
+    "defines": {
+     "ReadU32And3Floats": "fn_80352510"
+    }
+   }
+  }
+ }
+}

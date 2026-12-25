@@ -1,0 +1,43 @@
+{
+ "Code/Engine/Common/FreeTaggedVariant.cpp": {
+  "module": "dol",
+  "units": {
+   "freetvar_DOL_8008AB88": {
+    "start": "0x8008AB88",
+    "end": "0x8008ABCC",
+    "defines": {
+     "FreeTaggedVariant": "fn_8008AB88",
+     "FreePair": "fn_8008909C",
+     "FreeObj": "fn_8003CBCC"
+    }
+   },
+   "freetvar_DOL_8008AC28": {
+    "start": "0x8008AC28",
+    "end": "0x8008AC6C",
+    "defines": {
+     "FreeTaggedVariant": "fn_8008AC28",
+     "FreePair": "fn_8008914C",
+     "FreeObj": "fn_8003D488"
+    }
+   },
+   "freetvar_DOL_8008AC6C": {
+    "start": "0x8008AC6C",
+    "end": "0x8008ACB0",
+    "defines": {
+     "FreeTaggedVariant": "fn_8008AC6C",
+     "FreePair": "fn_80089198",
+     "FreeObj": "fn_8003DAFC"
+    }
+   },
+   "freetvar_DOL_8008ACB0": {
+    "start": "0x8008ACB0",
+    "end": "0x8008ACF4",
+    "defines": {
+     "FreeTaggedVariant": "fn_8008ACB0",
+     "FreePair": "fn_800891E4",
+     "FreeObj": "fn_8003DA74"
+    }
+   }
+  }
+ }
+}

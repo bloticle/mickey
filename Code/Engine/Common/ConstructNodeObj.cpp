@@ -87,8 +87,8 @@ NodeObj* ConstructNodeObj(NodeObj* self)
     self->sub8.f24 = v;
     InitArray30(self->arr30, 3, 0, ElemCtorB, ElemDtorB);
     InitMember50(&self->sub50);
-    self->sub50.w10 = GlobalVal;
     self->sub50.vptr = &Sub50Vtbl;
+    self->sub50.w10 = GlobalVal;
     self->sub50.w14 = 0;
     ResizeArray30(self->arr30, 0x14, 0);
     self->vptr4 = DerivedVtbl;

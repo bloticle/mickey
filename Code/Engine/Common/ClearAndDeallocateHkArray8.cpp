@@ -27,11 +27,9 @@ struct HkArray8 {
 
 void ClearAndDeallocateHkArray8(HkArray8* self)
 {
-    MemorySystem* mem = GetMemorySystem();
-    bool locked = self->IsLocked();
+    Allocator* alloc = GetMemorySystem()->alloc;
     self->size = 0;
-    Allocator* alloc = mem->alloc;
-    if (!locked) {
+    if ((self->capacityAndFlags & 0x80000000u) == 0) {
         alloc->Free(self->data, self->GetCapacity(), 8);
     }
     self->data = 0;

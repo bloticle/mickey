@@ -1,0 +1,39 @@
+{
+ "Code/Engine/Common/FreePairIfNonNull.cpp": {
+  "module": "dol",
+  "units": {
+   "freepair_DOL_8008909C": {
+    "start": "0x8008909C",
+    "end": "0x800890E8",
+    "defines": {
+     "FreePairIfNonNull": "fn_8008909C",
+     "FreePtr": "fn_8003CBCC"
+    }
+   },
+   "freepair_DOL_8008914C": {
+    "start": "0x8008914C",
+    "end": "0x80089198",
+    "defines": {
+     "FreePairIfNonNull": "fn_8008914C",
+     "FreePtr": "fn_8003D488"
+    }
+   },
+   "freepair_DOL_80089198": {
+    "start": "0x80089198",
+    "end": "0x800891E4",
+    "defines": {
+     "FreePairIfNonNull": "fn_80089198",
+     "FreePtr": "fn_8003DAFC"
+    }
+   },
+   "freepair_DOL_800891E4": {
+    "start": "0x800891E4",
+    "end": "0x80089230",
+    "defines": {
+     "FreePairIfNonNull": "fn_800891E4",
+     "FreePtr": "fn_8003DA74"
+    }
+   }
+  }
+ }
+}
