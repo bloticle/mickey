@@ -1,0 +1,71 @@
+{
+ "Code/Engine/Objects/IsByteFieldZero.cpp": {
+  "module": "rel",
+  "units": {
+   "IsByteZero_REL_1A15A4": {
+    "start": "0x1a15a4",
+    "end": "0x1a15b4",
+    "defines": {
+     "IsByteFieldZero": "fn_1_1A15A4",
+     "FIELD_OFFSET": "213"
+    }
+   },
+   "IsByteZero_REL_1AB498": {
+    "start": "0x1ab498",
+    "end": "0x1ab4a8",
+    "defines": {
+     "IsByteFieldZero": "fn_1_1AB498",
+     "FIELD_OFFSET": "56"
+    }
+   },
+   "IsByteZero_REL_1B8BC4": {
+    "start": "0x1b8bc4",
+    "end": "0x1b8bd4",
+    "defines": {
+     "IsByteFieldZero": "fn_1_1B8BC4",
+     "FIELD_OFFSET": "56"
+    }
+   },
+   "IsByteZero_REL_260EBC": {
+    "start": "0x260ebc",
+    "end": "0x260ecc",
+    "defines": {
+     "IsByteFieldZero": "fn_1_260EBC",
+     "FIELD_OFFSET": "12"
+    }
+   },
+   "IsByteZero_REL_261240": {
+    "start": "0x261240",
+    "end": "0x261250",
+    "defines": {
+     "IsByteFieldZero": "fn_1_261240",
+     "FIELD_OFFSET": "64"
+    }
+   },
+   "IsByteZero_REL_27FA20": {
+    "start": "0x27fa20",
+    "end": "0x27fa30",
+    "defines": {
+     "IsByteFieldZero": "fn_1_27FA20",
+     "FIELD_OFFSET": "12"
+    }
+   },
+   "IsByteZero_REL_2F55C4": {
+    "start": "0x2f55c4",
+    "end": "0x2f55d4",
+    "defines": {
+     "IsByteFieldZero": "fn_1_2F55C4",
+     "FIELD_OFFSET": "121"
+    }
+   },
+   "IsByteZero_REL_3F54BC": {
+    "start": "0x3f54bc",
+    "end": "0x3f54cc",
+    "defines": {
+     "IsByteFieldZero": "fn_1_3F54BC",
+     "FIELD_OFFSET": "96"
+    }
+   }
+  }
+ }
+}
