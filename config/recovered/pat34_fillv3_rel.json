@@ -1,0 +1,23 @@
+{
+ "Code/Engine/Common/FillVec3WithGlobal.cpp": {
+  "module": "rel",
+  "units": {
+   "fillv3_REL_00111540": {
+    "start": "0x00111540",
+    "end": "0x00111574",
+    "defines": {
+     "FillVec3WithGlobal": "fn_1_111540",
+     "GlobalVal": "lbl_80696390"
+    }
+   },
+   "fillv3_REL_002458C0": {
+    "start": "0x002458C0",
+    "end": "0x002458F4",
+    "defines": {
+     "FillVec3WithGlobal": "fn_1_2458C0",
+     "GlobalVal": "lbl_80696390"
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,30 @@
+{
+ "Code/Engine/Common/DeleteWrapObj.cpp": {
+  "module": "dol",
+  "units": {
+   "delwrp_DOL_80056ABC": {
+    "start": "0x80056ABC",
+    "end": "0x80056B10",
+    "defines": {
+     "DeleteWrapObj": "fn_80056ABC",
+     "InnerDtor": "fn_80056B10",
+     "FreeMem": "fn_8000B8A4"
+    }
+   },
+   "delwrp_DOL_80116DB4": {
+    "start": "0x80116DB4",
+    "end": "0x80116E08",
+    "defines": {
+     "DeleteWrapObj": "fn_80116DB4",
+     "InnerDtor": "fn_801167E8",
+     "FreeMem": "fn_8000B8A4"
+    }
+   }
+  },
+  "flags": [
+   "-O4,s",
+   "-use_lmw_stmw",
+   "on"
+  ]
+ }
+}

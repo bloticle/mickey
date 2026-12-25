@@ -1,0 +1,24 @@
+{
+ "Code/Engine/Common/Vec2Length.cpp": {
+  "module": "rel",
+  "flags": ["-fp", "fmadd"],
+  "units": {
+   "vec2l_REL_00192BC8": {
+    "start": "0x00192BC8",
+    "end": "0x00192BFC",
+    "defines": {
+     "Vec2Length": "fn_1_192BC8",
+     "sqrt_fn": "fn_800071F0"
+    }
+   },
+   "vec2l_REL_00307080": {
+    "start": "0x00307080",
+    "end": "0x003070B4",
+    "defines": {
+     "Vec2Length": "fn_1_307080",
+     "sqrt_fn": "fn_800071F0"
+    }
+   }
+  }
+ }
+}

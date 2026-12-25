@@ -1,0 +1,21 @@
+{
+ "Code/Engine/Common/AnyEntryHasFlag14.cpp": {
+  "module": "dol",
+  "units": {
+   "anyf14_DOL_80310580": {
+    "start": "0x80310580",
+    "end": "0x803105BC",
+    "defines": {
+     "AnyEntryHasFlag14": "fn_80310580"
+    }
+   },
+   "anyf14_DOL_80340120": {
+    "start": "0x80340120",
+    "end": "0x8034015C",
+    "defines": {
+     "AnyEntryHasFlag14": "fn_80340120"
+    }
+   }
+  }
+ }
+}

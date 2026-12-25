@@ -1,0 +1,28 @@
+{
+ "Code/Engine/Common/ReverseDestroyArray28.cpp": {
+  "module": "dol",
+  "units": {
+   "rdst28_DOL_800ADAE8": {
+    "start": "0x800ADAE8",
+    "end": "0x800ADB40",
+    "defines": {
+     "ReverseDestroyArray28": "fn_800ADAE8",
+     "ElemDtor": "fn_80071DAC"
+    }
+   },
+   "rdst28_DOL_800B0938": {
+    "start": "0x800B0938",
+    "end": "0x800B0990",
+    "defines": {
+     "ReverseDestroyArray28": "fn_800B0938",
+     "ElemDtor": "fn_800B0814"
+    }
+   }
+  },
+  "flags": [
+   "-O4,s",
+   "-use_lmw_stmw",
+   "on"
+  ]
+ }
+}
