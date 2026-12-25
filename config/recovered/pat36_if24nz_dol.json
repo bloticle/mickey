@@ -1,0 +1,21 @@
+{
+ "Code/Engine/Common/IsField24NonZero.cpp": {
+  "module": "dol",
+  "units": {
+   "if24nz_DOL_80248FA4": {
+    "start": "0x80248FA4",
+    "end": "0x80248FB8",
+    "defines": {
+     "IsField24NonZero": "fn_80248FA4"
+    }
+   },
+   "if24nz_DOL_8052C454": {
+    "start": "0x8052C454",
+    "end": "0x8052C468",
+    "defines": {
+     "IsField24NonZero": "fn_8052C454"
+    }
+   }
+  }
+ }
+}

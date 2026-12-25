@@ -1,0 +1,21 @@
+{
+ "Code/Engine/Common/Select1Or2ByByte38.cpp": {
+  "module": "rel",
+  "units": {
+   "s12b38_REL_001B0B00": {
+    "start": "0x001B0B00",
+    "end": "0x001B0B18",
+    "defines": {
+     "Select1Or2ByByte38": "fn_1_1B0B00"
+    }
+   },
+   "s12b38_REL_001B86FC": {
+    "start": "0x001B86FC",
+    "end": "0x001B8714",
+    "defines": {
+     "Select1Or2ByByte38": "fn_1_1B86FC"
+    }
+   }
+  }
+ }
+}

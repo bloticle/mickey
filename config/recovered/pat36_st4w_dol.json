@@ -1,0 +1,21 @@
+{
+ "Code/Engine/Common/Store4Words.cpp": {
+  "module": "dol",
+  "units": {
+   "st4w_DOL_80072D78": {
+    "start": "0x80072D78",
+    "end": "0x80072D8C",
+    "defines": {
+     "Store4Words": "fn_80072D78"
+    }
+   },
+   "st4w_DOL_800D03E4": {
+    "start": "0x800D03E4",
+    "end": "0x800D03F8",
+    "defines": {
+     "Store4Words": "fn_800D03E4"
+    }
+   }
+  }
+ }
+}

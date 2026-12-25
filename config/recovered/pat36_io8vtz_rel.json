@@ -1,0 +1,23 @@
+{
+ "Code/Engine/Common/InitObj8VtblZero.cpp": {
+  "module": "rel",
+  "units": {
+   "io8vtz_REL_0018D9E8": {
+    "start": "0x0018D9E8",
+    "end": "0x0018DA00",
+    "defines": {
+     "InitObj8VtblZero": "fn_1_18D9E8",
+     "VtblSym": "lbl_1_data_414B8"
+    }
+   },
+   "io8vtz_REL_00196F80": {
+    "start": "0x00196F80",
+    "end": "0x00196F98",
+    "defines": {
+     "InitObj8VtblZero": "fn_1_196F80",
+     "VtblSym": "lbl_1_data_158C8"
+    }
+   }
+  }
+ }
+}

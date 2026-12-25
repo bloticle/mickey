@@ -1,0 +1,23 @@
+{
+ "Code/Engine/Common/InitObj18ZeroFloat.cpp": {
+  "module": "rel",
+  "units": {
+   "io18zf_REL_0023CE64": {
+    "start": "0x0023CE64",
+    "end": "0x0023CE7C",
+    "defines": {
+     "InitObj18ZeroFloat": "fn_1_23CE64",
+     "GlobalFloat": "lbl_1_rodata_10BCC"
+    }
+   },
+   "io18zf_REL_0023DF98": {
+    "start": "0x0023DF98",
+    "end": "0x0023DFB0",
+    "defines": {
+     "InitObj18ZeroFloat": "fn_1_23DF98",
+     "GlobalFloat": "lbl_1_rodata_10D58"
+    }
+   }
+  }
+ }
+}

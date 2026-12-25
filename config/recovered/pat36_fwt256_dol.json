@@ -1,0 +1,25 @@
+{
+ "Code/Engine/Common/ForwardWithTable256.cpp": {
+  "module": "dol",
+  "units": {
+   "fwt256_DOL_80039678": {
+    "start": "0x80039678",
+    "end": "0x8003968C",
+    "defines": {
+     "ForwardWithTable256": "fn_80039678",
+     "GlobalTable": "lbl_8064DFA0",
+     "ForwardTarget": "fn_8003903C"
+    }
+   },
+   "fwt256_DOL_8003968C": {
+    "start": "0x8003968C",
+    "end": "0x800396A0",
+    "defines": {
+     "ForwardWithTable256": "fn_8003968C",
+     "GlobalTable": "lbl_8064DFA0",
+     "ForwardTarget": "fn_80039338"
+    }
+   }
+  }
+ }
+}

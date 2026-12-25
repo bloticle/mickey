@@ -1,0 +1,23 @@
+{
+ "Code/Engine/Common/Fill2FloatsFromGlobal.cpp": {
+  "module": "dol",
+  "units": {
+   "f2fg_DOL_8028F4F8": {
+    "start": "0x8028F4F8",
+    "end": "0x8028F50C",
+    "defines": {
+     "Fill2FloatsFromGlobal": "fn_8028F4F8",
+     "GlobalFloat": "lbl_80675030"
+    }
+   },
+   "f2fg_DOL_802E3ED0": {
+    "start": "0x802E3ED0",
+    "end": "0x802E3EE4",
+    "defines": {
+     "Fill2FloatsFromGlobal": "fn_802E3ED0",
+     "GlobalFloat": "lbl_8067C820"
+    }
+   }
+  }
+ }
+}

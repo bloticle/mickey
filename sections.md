@@ -2,14 +2,14 @@
 
 Counts cover linked source ranges in the mixed build. Eight bytes of DOL zero-initialized arena state are excluded from file totals. The REL exception index remains unrecovered. Offsets and addresses are hexadecimal. BSS occupies no file bytes.
 
-**2,537,404 of 14,124,120 file bytes** are attributed to linked source (17.9650%). Both binaries still depend on retail objects.
+**2,537,980 of 14,124,120 file bytes** are attributed to linked source (17.9691%). Both binaries still depend on retail objects.
 
 | Target | Recovered | Remaining |
 |---|---:|---:|
-| sys/main.dol | 745,676 | 6,572,820 |
-| files/MickeyF213923.213924.rel | 1,791,728 | 5,013,896 |
+| sys/main.dol | 745,956 | 6,572,540 |
+| files/MickeyF213923.213924.rel | 1,792,024 | 5,013,600 |
 
-Named source files account for 1,155,732 REL code bytes. Another 290,384 bytes come from shared implementations whose class identities are unresolved.
+Named source files account for 1,156,028 REL code bytes. Another 290,384 bytes come from shared implementations whose class identities are unresolved.
 
 ## Unidentified REL classes
 
@@ -375,10 +375,16 @@ Named source files account for 1,155,732 REL code bytes. Another 290,384 bytes c
 | [SkipArg0Forward2.cpp](Code/Engine/Common/SkipArg0Forward2.cpp) | 60 |
 | [CallWithGlobalByte.cpp](Code/Engine/Common/CallWithGlobalByte.cpp) | 60 |
 | [GetNestedWordOrNull.cpp](Code/Engine/Objects/GetNestedWordOrNull.cpp) | 56 |
+| [InitObj54.cpp](Code/Engine/Common/InitObj54.cpp) | 56 |
 | [DestroyGlobalArr4.cpp](Code/Engine/Common/DestroyGlobalArr4.cpp) | 56 |
+| [Fill3FloatsFromGlobal.cpp](Code/Engine/Common/Fill3FloatsFromGlobal.cpp) | 48 |
 | [ForwardWithConstArg1.cpp](Code/Engine/Objects/ForwardWithConstArg1.cpp) | 48 |
+| [ClearB8W4AndDeleteObj12.cpp](Code/Engine/Common/ClearB8W4AndDeleteObj12.cpp) | 48 |
+| [InitObj8VtblZero.cpp](Code/Engine/Common/InitObj8VtblZero.cpp) | 48 |
+| [Select1Or2ByByte38.cpp](Code/Engine/Common/Select1Or2ByByte38.cpp) | 48 |
 | [CallGlobalSingletonArg1.cpp](Code/Engine/Common/CallGlobalSingletonArg1.cpp) | 48 |
 | [ForwardWithGlobalAddr1.cpp](Code/Engine/Common/ForwardWithGlobalAddr1.cpp) | 48 |
+| [InitObj18ZeroFloat.cpp](Code/Engine/Common/InitObj18ZeroFloat.cpp) | 48 |
 | [IsDerefZero.cpp](Code/Engine/Common/IsDerefZero.cpp) | 48 |
 | [SwapArgsForward2.cpp](Code/Engine/Common/SwapArgsForward2.cpp) | 48 |
 | [RotateArgsForward3.cpp](Code/Engine/Common/RotateArgsForward3.cpp) | 40 |
@@ -451,7 +457,7 @@ Named source files account for 1,155,732 REL code bytes. Another 290,384 bytes c
 | Region | File offset | Address | Bytes | Recovered |
 |---|---:|---:|---:|---:|
 | header + table | 00000000 |  | 324 | 0 |
-| section 1 (code) | 00000144 |  | 4899484 | 1447576 |
+| section 1 (code) | 00000144 |  | 4899484 | 1447872 |
 | section 2 | 004AC3E0 |  | 170712 | 153752 |
 | section 3 | 004D5EB8 |  | 276 | 4 |
 | section 4 | 004D5FCC |  | 12 | 8 |
@@ -466,7 +472,7 @@ Named source files account for 1,155,732 REL code bytes. Another 290,384 bytes c
 |---|---:|---:|---:|---:|
 | header | 00000000 |  | 256 | 0 |
 | slot 0 | 00000100 | 80004000 | 10048 | 228 |
-| slot 1 | 00002840 | 80006AE0 | 6568640 | 745080 |
+| slot 1 | 00002840 | 80006AE0 | 6568640 | 745360 |
 | slot 7 | 00646300 | 80006740 | 384 | 0 |
 | slot 8 | 00646480 | 800068C0 | 544 | 0 |
 | slot 9 | 006466A0 | 8064A5A0 | 3424 | 4 |

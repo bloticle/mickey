@@ -1,0 +1,23 @@
+{
+ "Code/Engine/Common/Fill3FloatsFromGlobal.cpp": {
+  "module": "rel",
+  "units": {
+   "f3fg_REL_000790B4": {
+    "start": "0x000790B4",
+    "end": "0x000790CC",
+    "defines": {
+     "Fill3FloatsFromGlobal": "fn_1_790B4",
+     "GlobalFloat": "lbl_1_rodata_8"
+    }
+   },
+   "f3fg_REL_0018DA00": {
+    "start": "0x0018DA00",
+    "end": "0x0018DA18",
+    "defines": {
+     "Fill3FloatsFromGlobal": "fn_1_18DA00",
+     "GlobalFloat": "lbl_1_rodata_10B90"
+    }
+   }
+  }
+ }
+}

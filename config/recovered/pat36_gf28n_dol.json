@@ -1,0 +1,21 @@
+{
+ "Code/Engine/Common/GetField28OrNull.cpp": {
+  "module": "dol",
+  "units": {
+   "gf28n_DOL_80322D50": {
+    "start": "0x80322D50",
+    "end": "0x80322D64",
+    "defines": {
+     "GetField28OrNull": "fn_80322D50"
+    }
+   },
+   "gf28n_DOL_80332BB0": {
+    "start": "0x80332BB0",
+    "end": "0x80332BC4",
+    "defines": {
+     "GetField28OrNull": "fn_80332BB0"
+    }
+   }
+  }
+ }
+}

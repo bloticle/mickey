@@ -1,0 +1,23 @@
+{
+ "Code/Engine/Common/InitObj8Vtbl.cpp": {
+  "module": "dol",
+  "units": {
+   "io8vt_DOL_8007C32C": {
+    "start": "0x8007C32C",
+    "end": "0x8007C340",
+    "defines": {
+     "InitObj8Vtbl": "fn_8007C32C",
+     "VtblSym": "lbl_806A4058"
+    }
+   },
+   "io8vt_DOL_8010DDBC": {
+    "start": "0x8010DDBC",
+    "end": "0x8010DDD0",
+    "defines": {
+     "InitObj8Vtbl": "fn_8010DDBC",
+     "VtblSym": "lbl_806A88D8"
+    }
+   }
+  }
+ }
+}
