@@ -1,0 +1,71 @@
+{
+ "Code/Engine/Common/NarrowphasePairDispatch.cpp": {
+  "module": "dol",
+  "units": {
+   "npdisp_DOL_80267ED4": {
+    "start": "0x80267ED4",
+    "end": "0x80267FA4",
+    "defines": {
+     "NarrowphasePairDispatch": "fn_80267ED4",
+     "BODY_OFF": "0x20"
+    }
+   },
+   "npdisp_DOL_80268074": {
+    "start": "0x80268074",
+    "end": "0x80268144",
+    "defines": {
+     "NarrowphasePairDispatch": "fn_80268074",
+     "BODY_OFF": "0x20"
+    }
+   },
+   "npdisp_DOL_80268538": {
+    "start": "0x80268538",
+    "end": "0x80268608",
+    "defines": {
+     "NarrowphasePairDispatch": "fn_80268538",
+     "BODY_OFF": "0x20"
+    }
+   },
+   "npdisp_DOL_802686D8": {
+    "start": "0x802686D8",
+    "end": "0x802687A8",
+    "defines": {
+     "NarrowphasePairDispatch": "fn_802686D8",
+     "BODY_OFF": "0x20"
+    }
+   },
+   "npdisp_DOL_80267FA4": {
+    "start": "0x80267FA4",
+    "end": "0x80268074",
+    "defines": {
+     "NarrowphasePairDispatch": "fn_80267FA4",
+     "BODY_OFF": "0x0C"
+    }
+   },
+   "npdisp_DOL_80268144": {
+    "start": "0x80268144",
+    "end": "0x80268214",
+    "defines": {
+     "NarrowphasePairDispatch": "fn_80268144",
+     "BODY_OFF": "0x0C"
+    }
+   },
+   "npdisp_DOL_80268608": {
+    "start": "0x80268608",
+    "end": "0x802686D8",
+    "defines": {
+     "NarrowphasePairDispatch": "fn_80268608",
+     "BODY_OFF": "0x0C"
+    }
+   },
+   "npdisp_DOL_802687A8": {
+    "start": "0x802687A8",
+    "end": "0x80268878",
+    "defines": {
+     "NarrowphasePairDispatch": "fn_802687A8",
+     "BODY_OFF": "0x0C"
+    }
+   }
+  }
+ }
+}
