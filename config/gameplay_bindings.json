@@ -8791,5 +8791,32 @@
     "io_flush": "fn_1_404324",
     "f_flush": "fn_1_40436C",
     "luaopen_io": "fn_1_404528"
+  },
+  "Script_SetBlotTentacleThreeStayHiddenTime": {
+    "Script_SetBlotTentacleThreeStayHiddenTime": "fn_1_67014",
+    "FindBlotTentacleThree": "fn_1_671AC",
+    "expectedArgs": "lbl_1_data_46C",
+    "$engine": "world Resolve Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopHandle PopFloat FindBrain"
+  },
+  "Script_SetBlotTentacleThreeBlockerInfo": {
+    "Script_SetBlotTentacleThreeBlockerInfo": "fn_1_67240",
+    "FindBlotTentacleThree": "fn_1_671AC",
+    "expectedArgs": "lbl_1_data_470",
+    "$engine": "world Resolve Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopHandle FindBrain"
+  },
+  "Script_SetCannonFleeEnabled": {
+    "Script_SetCannonFleeEnabled": "fn_1_429B4",
+    "FindBeetleworxCannon": "fn_1_42B4C",
+    "SetCannonFlee": "fn_1_42808",
+    "expectedArgs": "lbl_1_data_35C",
+    "$engine": "world Resolve Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopHandle PopBool FindBrain"
+  },
+  "Script_RaiseDeathEvent": {
+    "Script_RaiseDeathEvent": "fn_1_77B94",
+    "expectedArgs": "lbl_1_data_480",
+    "eventManager": "lbl_1_bss_1CFC8",
+    "deathEventTable": "lbl_1_data_8AD0",
+    "SendEvent": "fn_1_1F3FCC",
+    "$engine": "world Resolve Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopHandle PopInt"
   }
 }

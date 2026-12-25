@@ -30270,3 +30270,15 @@ Code/Engine/Common/goc4_REL_004ABD1C.cpp:
 
 Code/Engine/Common/goc4_REL_004ABEC4.cpp:
     .text start:0x004ABEC4 end:0x004ABF1C
+
+Code/Game/AI/Script_SetBlotTentacleThreeStayHiddenTime.cpp:
+	.text       start:0x00067014 end:0x000671AC
+
+Code/Game/AI/Script_SetBlotTentacleThreeBlockerInfo.cpp:
+	.text       start:0x00067240 end:0x00067420
+
+Code/Game/AI/Script_SetCannonFleeEnabled.cpp:
+	.text       start:0x000429B4 end:0x00042B4C
+
+Code/Game/SceneApp/Script_RaiseDeathEvent.cpp:
+	.text       start:0x00077B94 end:0x00077D10

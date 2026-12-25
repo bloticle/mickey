@@ -1958,5 +1958,15 @@
     "AccessorREL_004A2BAC",
     "AccessorREL_004A9EF4",
     "AccessorREL_004AB53C"
+  ],
+  "Code/Game/AI/BlotTentacleThreeBehavior.cpp": [
+    "Script_SetBlotTentacleThreeStayHiddenTime",
+    "Script_SetBlotTentacleThreeBlockerInfo"
+  ],
+  "Code/Game/AI/BeetleworxCannonScripts.cpp": [
+    "Script_SetCannonFleeEnabled"
+  ],
+  "Code/Game/SceneApp/RaiseDeathEvent.cpp": [
+    "Script_RaiseDeathEvent"
   ]
 }
