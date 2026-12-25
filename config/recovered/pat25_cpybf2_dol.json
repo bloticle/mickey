@@ -1,0 +1,31 @@
+{
+ "Code/Engine/Common/CopyBaseAndTwoFloats.cpp": {
+  "module": "dol",
+  "units": {
+   "cpybf2_DOL_803BF9A8": {
+    "start": "0x803BF9A8",
+    "end": "0x803BF9F0",
+    "defines": {
+     "CopyBaseAndTwoFloats": "fn_803BF9A8",
+     "CopyBase": "fn_803BE9E8"
+    }
+   },
+   "cpybf2_DOL_803C0928": {
+    "start": "0x803C0928",
+    "end": "0x803C0970",
+    "defines": {
+     "CopyBaseAndTwoFloats": "fn_803C0928",
+     "CopyBase": "fn_803C5BF4"
+    }
+   },
+   "cpybf2_DOL_803C17E0": {
+    "start": "0x803C17E0",
+    "end": "0x803C1828",
+    "defines": {
+     "CopyBaseAndTwoFloats": "fn_803C17E0",
+     "CopyBase": "fn_803C7758"
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,34 @@
+{
+ "Code/Engine/Common/CallBaseAndOtherSub.cpp": {
+  "module": "dol",
+  "units": {
+   "cbosub_DOL_803D9FE8": {
+    "start": "0x803D9FE8",
+    "end": "0x803DA02C",
+    "defines": {
+     "CallBaseAndOtherSub": "fn_803D9FE8",
+     "CallBase": "fn_803BC908",
+     "CallSub": "fn_8044E114"
+    }
+   },
+   "cbosub_DOL_8040B130": {
+    "start": "0x8040B130",
+    "end": "0x8040B174",
+    "defines": {
+     "CallBaseAndOtherSub": "fn_8040B130",
+     "CallBase": "fn_803BC908",
+     "CallSub": "fn_80488AA4"
+    }
+   },
+   "cbosub_DOL_804139A0": {
+    "start": "0x804139A0",
+    "end": "0x804139E4",
+    "defines": {
+     "CallBaseAndOtherSub": "fn_804139A0",
+     "CallBase": "fn_803BC908",
+     "CallSub": "fn_8048A1E8"
+    }
+   }
+  }
+ }
+}

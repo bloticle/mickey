@@ -1,0 +1,31 @@
+{
+ "Code/Engine/Common/InitSmallZero16.cpp": {
+  "module": "rel",
+  "units": {
+   "initsmz16_REL_278A0": {
+    "start": "0x278A0",
+    "end": "0x278C0",
+    "defines": {
+     "InitSmallZero16": "fn_1_278A0",
+     "ObjVtbl": "lbl_1_data_96AC"
+    }
+   },
+   "initsmz16_REL_2EDEC": {
+    "start": "0x2EDEC",
+    "end": "0x2EE0C",
+    "defines": {
+     "InitSmallZero16": "fn_1_2EDEC",
+     "ObjVtbl": "lbl_1_data_9670"
+    }
+   },
+   "initsmz16_REL_315B4": {
+    "start": "0x315B4",
+    "end": "0x315D4",
+    "defines": {
+     "InitSmallZero16": "fn_1_315B4",
+     "ObjVtbl": "lbl_1_data_919C"
+    }
+   }
+  }
+ }
+}

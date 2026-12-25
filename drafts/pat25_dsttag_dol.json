@@ -1,0 +1,43 @@
+{
+ "Code/Engine/Common/DestroyTaggedVal.cpp": {
+  "module": "dol",
+  "units": {
+   "dsttag_DOL_8008AB88": {
+    "start": "0x8008AB88",
+    "end": "0x8008ABCC",
+    "defines": {
+     "DestroyTaggedVal": "fn_8008AB88",
+     "DtorTag8": "fn_8008909C",
+     "FreePtr": "fn_8003CBCC"
+    }
+   },
+   "dsttag_DOL_8008AC28": {
+    "start": "0x8008AC28",
+    "end": "0x8008AC6C",
+    "defines": {
+     "DestroyTaggedVal": "fn_8008AC28",
+     "DtorTag8": "fn_8008914C",
+     "FreePtr": "fn_8003D488"
+    }
+   },
+   "dsttag_DOL_8008AC6C": {
+    "start": "0x8008AC6C",
+    "end": "0x8008ACB0",
+    "defines": {
+     "DestroyTaggedVal": "fn_8008AC6C",
+     "DtorTag8": "fn_80089198",
+     "FreePtr": "fn_8003DAFC"
+    }
+   },
+   "dsttag_DOL_8008ACB0": {
+    "start": "0x8008ACB0",
+    "end": "0x8008ACF4",
+    "defines": {
+     "DestroyTaggedVal": "fn_8008ACB0",
+     "DtorTag8": "fn_800891E4",
+     "FreePtr": "fn_8003DA74"
+    }
+   }
+  }
+ }
+}

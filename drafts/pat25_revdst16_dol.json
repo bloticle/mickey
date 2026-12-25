@@ -1,0 +1,36 @@
+{
+ "Code/Engine/Common/ReverseDestroyArray16.cpp": {
+  "module": "dol",
+  "units": {
+   "revdst16_DOL_8004CF3C": {
+    "start": "0x8004CF3C",
+    "end": "0x8004CF94",
+    "defines": {
+     "ReverseDestroyArray16": "fn_8004CF3C",
+     "DestroyElem": "fn_8008AB30"
+    }
+   },
+   "revdst16_DOL_800852FC": {
+    "start": "0x800852FC",
+    "end": "0x80085354",
+    "defines": {
+     "ReverseDestroyArray16": "fn_800852FC",
+     "DestroyElem": "fn_80040528"
+    }
+   },
+   "revdst16_DOL_800A1368": {
+    "start": "0x800A1368",
+    "end": "0x800A13C0",
+    "defines": {
+     "ReverseDestroyArray16": "fn_800A1368",
+     "DestroyElem": "fn_800A0E44"
+    }
+   }
+  },
+  "flags": [
+   "-O4,s",
+   "-use_lmw_stmw",
+   "on"
+  ]
+ }
+}

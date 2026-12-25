@@ -1,0 +1,35 @@
+{
+ "Code/Engine/Common/CopyHandleWrapper.cpp": {
+  "module": "dol",
+  "flags": [
+   "-schedule",
+   "off"
+  ],
+  "units": {
+   "cpyhdl_DOL_80048DA0": {
+    "start": "0x80048DA0",
+    "end": "0x80048DEC",
+    "defines": {
+     "CopyHandleWrapper": "fn_80048DA0",
+     "CopySub": "fn_80048DEC"
+    }
+   },
+   "cpyhdl_DOL_8004A2B0": {
+    "start": "0x8004A2B0",
+    "end": "0x8004A2FC",
+    "defines": {
+     "CopyHandleWrapper": "fn_8004A2B0",
+     "CopySub": "fn_8004A2FC"
+    }
+   },
+   "cpyhdl_DOL_8009B75C": {
+    "start": "0x8009B75C",
+    "end": "0x8009B7A8",
+    "defines": {
+     "CopyHandleWrapper": "fn_8009B75C",
+     "CopySub": "fn_8008A5C4"
+    }
+   }
+  }
+ }
+}

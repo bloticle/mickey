@@ -1,0 +1,84 @@
+{
+ "Code/Engine/Common/RegisterNamedOffset9.cpp": {
+  "module": "dol",
+  "units": {
+   "regnam9_DOL_8044BC1C": {
+    "start": "0x8044BC1C",
+    "end": "0x8044BC3C",
+    "defines": {
+     "RegisterNamedOffset9": "fn_8044BC1C",
+     "Slot": "lbl_80719360",
+     "Name": "lbl_80695AC0",
+     "Mgr": "lbl_80719508",
+     "Register": "fn_8048A274"
+    }
+   },
+   "regnam9_DOL_8044BF2C": {
+    "start": "0x8044BF2C",
+    "end": "0x8044BF4C",
+    "defines": {
+     "RegisterNamedOffset9": "fn_8044BF2C",
+     "Slot": "lbl_80719368",
+     "Name": "lbl_80695AE0",
+     "Mgr": "lbl_80719508",
+     "Register": "fn_8048A274"
+    }
+   },
+   "regnam9_DOL_8044E888": {
+    "start": "0x8044E888",
+    "end": "0x8044E8A8",
+    "defines": {
+     "RegisterNamedOffset9": "fn_8044E888",
+     "Slot": "lbl_807193D0",
+     "Name": "lbl_80695C60",
+     "Mgr": "lbl_80719508",
+     "Register": "fn_8048A274"
+    }
+   },
+   "regnam9_DOL_8046B2E0": {
+    "start": "0x8046B2E0",
+    "end": "0x8046B300",
+    "defines": {
+     "RegisterNamedOffset9": "fn_8046B2E0",
+     "Slot": "lbl_80719508",
+     "Name": "lbl_80696178",
+     "Mgr": "lbl_80765AF8",
+     "Register": "fn_8048A274"
+    }
+   },
+   "regnam9_DOL_8046B588": {
+    "start": "0x8046B588",
+    "end": "0x8046B5A8",
+    "defines": {
+     "RegisterNamedOffset9": "fn_8046B588",
+     "Slot": "lbl_80719510",
+     "Name": "lbl_80696194",
+     "Mgr": "lbl_80719508",
+     "Register": "fn_8048A274"
+    }
+   },
+   "regnam9_DOL_804716BC": {
+    "start": "0x804716BC",
+    "end": "0x804716DC",
+    "defines": {
+     "RegisterNamedOffset9": "fn_804716BC",
+     "Slot": "lbl_807655E0",
+     "Name": "lbl_806963B8",
+     "Mgr": "lbl_80719508",
+     "Register": "fn_8048A274"
+    }
+   },
+   "regnam9_DOL_804B5D0C": {
+    "start": "0x804B5D0C",
+    "end": "0x804B5D2C",
+    "defines": {
+     "RegisterNamedOffset9": "fn_804B5D0C",
+     "Slot": "lbl_80767888",
+     "Name": "lbl_80698470",
+     "Mgr": "lbl_80765AE0",
+     "Register": "fn_8048A274"
+    }
+   }
+  }
+ }
+}
