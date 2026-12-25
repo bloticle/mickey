@@ -1,0 +1,39 @@
+{
+ "Code/Engine/Common/CallWithStackOut.cpp": {
+  "module": "dol",
+  "units": {
+   "stkout_DOL_8043D5F0": {
+    "start": "0x8043D5F0",
+    "end": "0x8043D614",
+    "defines": {
+     "CallWithStackOut": "fn_8043D5F0",
+     "Target": "fn_8043D594"
+    }
+   },
+   "stkout_DOL_8043D670": {
+    "start": "0x8043D670",
+    "end": "0x8043D694",
+    "defines": {
+     "CallWithStackOut": "fn_8043D670",
+     "Target": "fn_8043D614"
+    }
+   },
+   "stkout_DOL_8043D754": {
+    "start": "0x8043D754",
+    "end": "0x8043D778",
+    "defines": {
+     "CallWithStackOut": "fn_8043D754",
+     "Target": "fn_8043D694"
+    }
+   },
+   "stkout_DOL_8043D7B8": {
+    "start": "0x8043D7B8",
+    "end": "0x8043D7DC",
+    "defines": {
+     "CallWithStackOut": "fn_8043D7B8",
+     "Target": "fn_8043D778"
+    }
+   }
+  }
+ }
+}

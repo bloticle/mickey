@@ -1,0 +1,35 @@
+{
+ "Code/Engine/Common/Copy4Floats.cpp": {
+  "module": "dol",
+  "units": {
+   "copy4f_DOL_8037B390": {
+    "start": "0x8037B390",
+    "end": "0x8037B3B4",
+    "defines": {
+     "Copy4Floats": "fn_8037B390"
+    }
+   },
+   "copy4f_DOL_803C9F08": {
+    "start": "0x803C9F08",
+    "end": "0x803C9F2C",
+    "defines": {
+     "Copy4Floats": "fn_803C9F08"
+    }
+   },
+   "copy4f_DOL_803F8818": {
+    "start": "0x803F8818",
+    "end": "0x803F883C",
+    "defines": {
+     "Copy4Floats": "fn_803F8818"
+    }
+   },
+   "copy4f_DOL_8041C3F8": {
+    "start": "0x8041C3F8",
+    "end": "0x8041C41C",
+    "defines": {
+     "Copy4Floats": "fn_8041C3F8"
+    }
+   }
+  }
+ }
+}

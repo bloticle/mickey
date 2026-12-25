@@ -1,0 +1,66 @@
+{
+ "Code/Engine/Common/ClearU16Array.cpp": {
+  "module": "rel",
+  "units": {
+   "clru16_REL_175FC": {
+    "start": "0x175FC",
+    "end": "0x17664",
+    "defines": {
+     "ClearU16Array": "fn_1_175FC",
+     "STRIDE": "0xC",
+     "DestroyElem": "fn_1_17664"
+    }
+   },
+   "clru16_REL_2446A0": {
+    "start": "0x2446A0",
+    "end": "0x244708",
+    "defines": {
+     "ClearU16Array": "fn_1_2446A0",
+     "STRIDE": "0xC",
+     "DestroyElem": "fn_1_244708"
+    }
+   },
+   "clru16_REL_29441C": {
+    "start": "0x29441C",
+    "end": "0x294484",
+    "defines": {
+     "ClearU16Array": "fn_1_29441C",
+     "STRIDE": "0xC",
+     "DestroyElem": "fn_1_294484"
+    }
+   },
+   "clru16_REL_2A2C": {
+    "start": "0x2A2C",
+    "end": "0x2A94",
+    "defines": {
+     "ClearU16Array": "fn_1_2A2C",
+     "STRIDE": "0x4",
+     "DestroyElem": "fn_1_2A94"
+    }
+   },
+   "clru16_REL_AEE2C": {
+    "start": "0xAEE2C",
+    "end": "0xAEE94",
+    "defines": {
+     "ClearU16Array": "fn_1_AEE2C",
+     "STRIDE": "0x4",
+     "DestroyElem": "fn_1_AEE94"
+    }
+   },
+   "clru16_REL_203FF8": {
+    "start": "0x203FF8",
+    "end": "0x204060",
+    "defines": {
+     "ClearU16Array": "fn_1_203FF8",
+     "STRIDE": "0x4",
+     "DestroyElem": "fn_1_204060"
+    }
+   }
+  },
+  "flags": [
+   "-O4,s",
+   "-use_lmw_stmw",
+   "on"
+  ]
+ }
+}

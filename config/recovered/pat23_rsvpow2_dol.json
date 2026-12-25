@@ -1,0 +1,71 @@
+{
+ "Code/Engine/Common/ReservePow2Min8.cpp": {
+  "module": "dol",
+  "units": {
+   "rsvpow2_DOL_8013FC48": {
+    "start": "0x8013FC48",
+    "end": "0x8013FC64",
+    "defines": {
+     "ReservePow2Min8": "fn_8013FC48",
+     "Target": "fn_8013FC84"
+    }
+   },
+   "rsvpow2_DOL_80140A5C": {
+    "start": "0x80140A5C",
+    "end": "0x80140A78",
+    "defines": {
+     "ReservePow2Min8": "fn_80140A5C",
+     "Target": "fn_80140A98"
+    }
+   },
+   "rsvpow2_DOL_801504BC": {
+    "start": "0x801504BC",
+    "end": "0x801504D8",
+    "defines": {
+     "ReservePow2Min8": "fn_801504BC",
+     "Target": "fn_801504F8"
+    }
+   },
+   "rsvpow2_DOL_80155640": {
+    "start": "0x80155640",
+    "end": "0x8015565C",
+    "defines": {
+     "ReservePow2Min8": "fn_80155640",
+     "Target": "fn_8015567C"
+    }
+   },
+   "rsvpow2_DOL_801573FC": {
+    "start": "0x801573FC",
+    "end": "0x80157418",
+    "defines": {
+     "ReservePow2Min8": "fn_801573FC",
+     "Target": "fn_80157438"
+    }
+   },
+   "rsvpow2_DOL_80158A1C": {
+    "start": "0x80158A1C",
+    "end": "0x80158A38",
+    "defines": {
+     "ReservePow2Min8": "fn_80158A1C",
+     "Target": "fn_80158A58"
+    }
+   },
+   "rsvpow2_DOL_801B4514": {
+    "start": "0x801B4514",
+    "end": "0x801B4530",
+    "defines": {
+     "ReservePow2Min8": "fn_801B4514",
+     "Target": "fn_801B425C"
+    }
+   },
+   "rsvpow2_DOL_801B4E94": {
+    "start": "0x801B4E94",
+    "end": "0x801B4EB0",
+    "defines": {
+     "ReservePow2Min8": "fn_801B4E94",
+     "Target": "fn_801B51B4"
+    }
+   }
+  }
+ }
+}

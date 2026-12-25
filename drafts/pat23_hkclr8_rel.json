@@ -1,0 +1,31 @@
+{
+ "Code/Engine/Common/ClearAndDeallocateHkArray8.cpp": {
+  "module": "rel",
+  "units": {
+   "hkclr8_REL_23AD40": {
+    "start": "0x23AD40",
+    "end": "0x23ADB4",
+    "defines": {
+     "ClearAndDeallocateHkArray8": "fn_1_23AD40",
+     "GetMemorySystem": "fn_801567A8"
+    }
+   },
+   "hkclr8_REL_29BE64": {
+    "start": "0x29BE64",
+    "end": "0x29BED8",
+    "defines": {
+     "ClearAndDeallocateHkArray8": "fn_1_29BE64",
+     "GetMemorySystem": "fn_801567A8"
+    }
+   },
+   "hkclr8_REL_386C48": {
+    "start": "0x386C48",
+    "end": "0x386CBC",
+    "defines": {
+     "ClearAndDeallocateHkArray8": "fn_1_386C48",
+     "GetMemorySystem": "fn_801567A8"
+    }
+   }
+  }
+ }
+}

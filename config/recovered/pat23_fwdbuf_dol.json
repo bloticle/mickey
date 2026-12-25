@@ -1,0 +1,67 @@
+{
+ "Code/Engine/Common/ForwardWithBufEnd.cpp": {
+  "module": "dol",
+  "units": {
+   "fwdbuf_DOL_805D9E40": {
+    "start": "0x805D9E40",
+    "end": "0x805D9E60",
+    "defines": {
+     "ForwardWithBufEnd": "fn_805D9E40",
+     "Buf": "lbl_807947E0",
+     "Callback": "fn_805D93F0",
+     "Target": "fn_8059AD10"
+    }
+   },
+   "fwdbuf_DOL_805EA7F0": {
+    "start": "0x805EA7F0",
+    "end": "0x805EA810",
+    "defines": {
+     "ForwardWithBufEnd": "fn_805EA7F0",
+     "Buf": "lbl_80799740",
+     "Callback": "fn_805E9E20",
+     "Target": "fn_8059AD10"
+    }
+   },
+   "fwdbuf_DOL_805EAD50": {
+    "start": "0x805EAD50",
+    "end": "0x805EAD70",
+    "defines": {
+     "ForwardWithBufEnd": "fn_805EAD50",
+     "Buf": "lbl_80799740",
+     "Callback": "fn_805EAAE0",
+     "Target": "fn_8059AD10"
+    }
+   },
+   "fwdbuf_DOL_805EB000": {
+    "start": "0x805EB000",
+    "end": "0x805EB020",
+    "defines": {
+     "ForwardWithBufEnd": "fn_805EB000",
+     "Buf": "lbl_80799740",
+     "Callback": "fn_805EAE80",
+     "Target": "fn_8059AD10"
+    }
+   },
+   "fwdbuf_DOL_805EBBC0": {
+    "start": "0x805EBBC0",
+    "end": "0x805EBBE0",
+    "defines": {
+     "ForwardWithBufEnd": "fn_805EBBC0",
+     "Buf": "lbl_80799740",
+     "Callback": "fn_805EBA70",
+     "Target": "fn_8059AD10"
+    }
+   },
+   "fwdbuf_DOL_805EBCC0": {
+    "start": "0x805EBCC0",
+    "end": "0x805EBCE0",
+    "defines": {
+     "ForwardWithBufEnd": "fn_805EBCC0",
+     "Buf": "lbl_80799740",
+     "Callback": "fn_805EBC00",
+     "Target": "fn_8059AD10"
+    }
+   }
+  }
+ }
+}
