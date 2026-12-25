@@ -1,0 +1,31 @@
+{
+ "Code/Engine/Common/GetSlot600Offset.cpp": {
+  "module": "dol",
+  "units": {
+   "gs600c_DOL_805C0C30": {
+    "start": "0x805C0C30",
+    "end": "0x805C0C50",
+    "defines": {
+     "GetSlot600Offset": "fn_805C0C30",
+     "GlobalIdx": "lbl_806FD7D4",
+     "GlobalBase": "lbl_80772D60",
+     "SLOT_OFF": "0x180"
+    }
+   },
+   "gs600c_DOL_805C0D10": {
+    "start": "0x805C0D10",
+    "end": "0x805C0D30",
+    "defines": {
+     "GetSlot600Offset": "fn_805C0D10",
+     "GlobalIdx": "lbl_806FD7D4",
+     "GlobalBase": "lbl_80773F60",
+     "SLOT_OFF": "0x180"
+    }
+   }
+  },
+  "flags": [
+   "-sdata",
+   "8"
+  ]
+ }
+}

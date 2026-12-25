@@ -1,0 +1,23 @@
+{
+ "Code/Engine/Common/CallRetU16.cpp": {
+  "module": "dol",
+  "units": {
+   "cru16_DOL_80113F3C": {
+    "start": "0x80113F3C",
+    "end": "0x80113F60",
+    "defines": {
+     "CallRetU16": "fn_80113F3C",
+     "CallTarget": "fn_8001DB98"
+    }
+   },
+   "cru16_DOL_80113FFC": {
+    "start": "0x80113FFC",
+    "end": "0x80114020",
+    "defines": {
+     "CallRetU16": "fn_80113FFC",
+     "CallTarget": "fn_8001DB6C"
+    }
+   }
+  }
+ }
+}
