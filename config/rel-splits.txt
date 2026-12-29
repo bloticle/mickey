@@ -31584,3 +31584,105 @@ Code/Engine/Scripting/Script_SetShadowScale.cpp:
 
 Code/Engine/Scripting/Script_Kill.cpp:
     .text start:0x00299180 end:0x002992A4
+
+Code/Game/AI/Script_AIHintIsType.cpp:
+    .text start:0x002E17E8 end:0x002E196C
+
+Code/Game/AI/Script_AIHintGetEntityOfInterest.cpp:
+    .text start:0x002E1A9C end:0x002E1BFC
+
+Code/Game/AI/Script_AIHintUsed.cpp:
+    .text start:0x002E1BFC end:0x002E1D50
+
+Code/Engine/Scripting/Script_AddPaintAmmo.cpp:
+    .text start:0x002E4BA8 end:0x002E4D08
+
+Code/Engine/Scripting/Script_AddThinnerAmmo.cpp:
+    .text start:0x002E4D08 end:0x002E4E68
+
+Code/Engine/Scripting/Script_EnableComponent.cpp:
+    .text start:0x00312D4C end:0x00312EA0
+
+Code/Engine/Scripting/Script_DisableComponent.cpp:
+    .text start:0x00312EA0 end:0x00312FF4
+
+Code/Engine/Scripting/Script_AIController_SetDisabled.cpp:
+    .text start:0x00300CBC end:0x00300E2C
+
+Code/Game/SceneApp/Script_GetIsQuestGiver.cpp:
+    .text start:0x00314C80 end:0x00314DE4
+
+Code/Game/SceneApp/Script_IsAutoQuestGiverDisabled.cpp:
+    .text start:0x003150A0 end:0x00315204
+
+Code/Game/SceneApp/Script_SetIsQuestGiver.cpp:
+    .text start:0x00314DE8 end:0x00314F44
+
+Code/Game/SceneApp/Script_DisableAutoQuestGiver.cpp:
+    .text start:0x00314F44 end:0x003150A0
+
+Code/Engine/Animation/Script_AnimGBGetIdle.cpp:
+    .text start:0x002F8298 end:0x002F8408
+
+Code/Engine/Animation/Script_AnimGBSetIdle.cpp:
+    .text start:0x002F8408 end:0x002F856C
+
+Code/Engine/Scripting/Script_StartEmitterByName.cpp:
+    .text start:0x0031BC30 end:0x0031BDA8
+
+Code/Engine/Scripting/Script_StopEmitterByName.cpp:
+    .text start:0x0031BFD4 end:0x0031C14C
+
+Code/Engine/Scripting/Script_StartEmitters.cpp:
+    .text start:0x0036ACB0 end:0x0036AE20
+
+Code/Engine/Scripting/Script_StopEmitters.cpp:
+    .text start:0x0036AE20 end:0x0036AF90
+
+Code/Engine/Scripting/Script_ClearParent.cpp:
+    .text start:0x00357490 end:0x003575B0
+
+Code/Engine/Scripting/Script_PlayerPickup_SetPendingActivation.cpp:
+    .text start:0x0038A2C0 end:0x0038A3E8
+
+Code/Engine/Scripting/Script_SplineFollower_SetDisabled.cpp:
+    .text start:0x003BDEB8 end:0x003BE028
+
+Code/Engine/Scripting/Script_SplineFollower_HasSplinePath.cpp:
+    .text start:0x003BE028 end:0x003BE198
+
+Code/Engine/Scripting/Script_SplineKnotComponent_GetNextSplineKnot.cpp:
+    .text start:0x003C0344 end:0x003C04A4
+
+Code/Engine/Scripting/Script_SetCharacterWantsCollisionEventsSet.cpp:
+    .text start:0x0037B30C end:0x0037B45C
+
+Code/Engine/Scripting/Script_SetEntitiesToNotCollide.cpp:
+    .text start:0x0037B45C end:0x0037B5C8
+
+Code/Engine/Scripting/Script_RemovePhysicsFromWorld.cpp:
+    .text start:0x0037F0DC end:0x0037F238
+
+Code/Engine/Scripting/Script_AddPhysicsToWorld.cpp:
+    .text start:0x0037F238 end:0x0037F394
+
+Code/Engine/Scripting/Script_GetCurrentTeam.cpp:
+    .text start:0x003C9444 end:0x003C95BC
+
+Code/Engine/Scripting/Script_SetR3MTColorReg.cpp:
+    .text start:0x003ACC0C end:0x003ACD58
+
+Code/Engine/Scripting/Script_SetR3MTConstReg.cpp:
+    .text start:0x003ACD58 end:0x003ACEA4
+
+Code/Engine/Scripting/Script_SetR3MTColorRegOnSubGraph.cpp:
+    .text start:0x003ACEA4 end:0x003ACFFC
+
+Code/Engine/Scripting/Script_SetR3MTConstRegOnSubGraph.cpp:
+    .text start:0x003ACFFC end:0x003AD154
+
+Code/Game/AI/Script_AIBGetTetherLoc.cpp:
+    .text start:0x00184498 end:0x001845E4
+
+Code/Game/AI/Script_AIBSetTetherLoc.cpp:
+    .text start:0x001845E4 end:0x00184730

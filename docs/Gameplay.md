@@ -38,6 +38,9 @@ The [script index](ScriptCommands.md) connects each registration to its handler.
 
 | Commands | Wii behavior |
 | --- | --- |
+| [AddPaintAmmo and AddThinnerAmmo](../Code/Engine/Scripting/ComponentScripts.cpp) | Both look up the entity's ammo component and pass the amount to the same routine. Paint selects slot 0 and thinner selects slot 1. Neither returns a value to the script. |
+| [IsQuestGiver](../Code/Game/SceneApp/QuestGiverScripts.cpp) | A missing quest giver returns false. Otherwise the script reads the component's current state. |
+| [AddPhysicsToWorld and RemovePhysicsFromWorld](../Code/Engine/Scripting/RigidBodyScripts.cpp) | Both resolve the owner and rigid body before passing the world's active simulation to the body. A missing owner or body makes the command a no-op. |
 | [AIHintEnable and AIHintGetClosest](../Code/Game/AI/AIHintScripts.cpp) | The first resolves an entity and checks for a hint component before toggling it. The second takes a type and a position and returns the closest hint handle. |
 | [FireSequencesOnRole, FireSequence and ForceSequence](../Code/Engine/Scripting/SequenceScripts.cpp) | Each pops a name and an owner handle. The sequence manager receives the same argument types through three separate entry points. |
 | [AddAffectedEntity and RemoveAffectedEntity](../Code/Engine/Scripting/ForceScripts.cpp) | Both resolve two handles and call the same function at REL offset `0x3710F0`. Only the add handler checks that the affected entity resolved before calling it. |

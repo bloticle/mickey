@@ -1039,7 +1039,9 @@
     "AnimationTrigger",
     "AnimationRead",
     "AnimationCleanup",
-    "AnimationWrite"
+    "AnimationWrite",
+    "Script_AnimGBGetIdle",
+    "Script_AnimGBSetIdle"
   ],
   "Code/Engine/Animation/AnimationComponent.cpp": [
     "RootSettings",
@@ -1989,7 +1991,9 @@
   ],
   "Code/Game/AI/AISystemScripts.cpp": [
     "Script_AI_SetDisabled",
-    "Script_AI_SetLookAtTarget"
+    "Script_AI_SetLookAtTarget",
+    "Script_AIBGetTetherLoc",
+    "Script_AIBSetTetherLoc"
   ],
   "Code/Engine/Scripting/PaintThinnerCounterScripts.cpp": [
     "Script_PaintThinnerCounterReset",
@@ -2026,11 +2030,16 @@
     "Script_MultiPosSoundStop",
     "Script_AudioStopPlaying",
     "Script_AudioStopPlayingOn",
-    "Script_AudioStopPlayingAll"
+    "Script_AudioStopPlayingAll",
+    "Script_StartEmitterByName",
+    "Script_StopEmitterByName"
   ],
   "Code/Game/AI/AIHintScripts.cpp": [
     "Script_AIHintEnable",
-    "Script_AIHintGetClosest"
+    "Script_AIHintGetClosest",
+    "Script_AIHintIsType",
+    "Script_AIHintGetEntityOfInterest",
+    "Script_AIHintUsed"
   ],
   "Code/Engine/Scripting/ForceScripts.cpp": [
     "Script_ActivateForces",
@@ -2044,6 +2053,43 @@
     "Script_SetR3MTOverrideTransparent",
     "Script_SetR3MTLockAnimation",
     "Script_SetR3MTUnlockAnimation",
-    "Script_SetShadowScale"
+    "Script_SetShadowScale",
+    "Script_SetR3MTColorReg",
+    "Script_SetR3MTConstReg",
+    "Script_SetR3MTColorRegOnSubGraph",
+    "Script_SetR3MTConstRegOnSubGraph"
+  ],
+  "Code/Engine/Scripting/ComponentScripts.cpp": [
+    "Script_AddPaintAmmo",
+    "Script_AddThinnerAmmo",
+    "Script_EnableComponent",
+    "Script_DisableComponent",
+    "Script_AIController_SetDisabled"
+  ],
+  "Code/Game/SceneApp/QuestGiverScripts.cpp": [
+    "Script_GetIsQuestGiver",
+    "Script_IsAutoQuestGiverDisabled",
+    "Script_SetIsQuestGiver",
+    "Script_DisableAutoQuestGiver"
+  ],
+  "Code/Engine/Scripting/EntityEffectScripts.cpp": [
+    "Script_StartEmitters",
+    "Script_StopEmitters",
+    "Script_ClearParent",
+    "Script_PlayerPickup_SetPendingActivation"
+  ],
+  "Code/Engine/Scripting/SplineScripts.cpp": [
+    "Script_SplineFollower_SetDisabled",
+    "Script_SplineFollower_HasSplinePath",
+    "Script_SplineKnotComponent_GetNextSplineKnot"
+  ],
+  "Code/Engine/Scripting/RigidBodyScripts.cpp": [
+    "Script_SetCharacterWantsCollisionEventsSet",
+    "Script_SetEntitiesToNotCollide",
+    "Script_RemovePhysicsFromWorld",
+    "Script_AddPhysicsToWorld"
+  ],
+  "Code/Engine/Scripting/TeamScripts.cpp": [
+    "Script_GetCurrentTeam"
   ]
 }

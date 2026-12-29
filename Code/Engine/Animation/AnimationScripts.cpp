@@ -316,4 +316,55 @@ int Script_SetNPCState(ScriptState* state) {
     return Finish(args, 0);
 }
 #endif
+
+struct IdleState {
+    char unknown[0x94];
+    bool idle;
+};
+IdleState* GetIdleState(EntityView*);
+void SetIdle(IdleState*, bool);
+
+#ifdef RANGE_Script_AnimGBGetIdle
+int Script_AnimGBGetIdle(ScriptState* state) {
+    ScriptArgs args = {state};
+    CheckCount(args, 1, "Script_GetIdle", expectedArgs,
+               "Wrong number of arguments passed to %s - got %d, expected %d");
+    Handle owner;
+    PopHandle(&args, owner);
+    EntityView* entity = ResolveEntity(owner);
+    if (!entity) {
+        ReleaseArgs(&args, -1);
+        return 0;
+    }
+    IdleState* animation = GetIdleState(entity);
+    if (animation) {
+        PushBool(&args, animation->idle);
+        ReleaseArgs(&args, -1);
+        return 1;
+    }
+    ReleaseArgs(&args, -1);
+    return 0;
+}
+#endif
+
+#ifdef RANGE_Script_AnimGBSetIdle
+int Script_AnimGBSetIdle(ScriptState* state) {
+    ScriptArgs args = {state};
+    CheckCount(args, 2, "Script_SetIdle", expectedArgs,
+               "Wrong number of arguments passed to %s - got %d, expected %d");
+    Handle owner;
+    bool idle;
+    PopBool(&args, idle);
+    PopHandle(&args, owner);
+    EntityView* entity = ResolveEntity(owner);
+    if (!entity) {
+        ReleaseArgs(&args, -1);
+        return 0;
+    }
+    IdleState* animation = GetIdleState(entity);
+    if (animation) SetIdle(animation, idle);
+    ReleaseArgs(&args, -1);
+    return 0;
+}
+#endif
 }

@@ -1,5 +1,5 @@
 #include "Brain.h"
-#include "Scripting/ScriptArgs.h"
+#include "Scripting/ScriptContext.h"
 
 struct AICharacterComponent {
     virtual void Pad00() = 0; // +0x08
@@ -265,6 +265,43 @@ int Script_AI_SetLookAtTarget(ScriptState* state) {
     }
     AICharacterComponent* aiChar = FindAICharacter(entity);
     if (aiChar) SetLookAtTarget(aiChar, &target);
+    ReleaseArgs(&args, -1);
+    return 0;
+}
+#endif
+
+void GetTetherLocation(ScriptVector*, EntityView*);
+void SetTetherLocation(EntityView*, const ScriptVector&);
+void PopVector(ScriptArgs*, ScriptVector&);
+void PushVector(ScriptArgs*, const ScriptVector&);
+
+#ifdef RANGE_Script_AIBGetTetherLoc
+int Script_AIBGetTetherLoc(ScriptState* state) {
+    ScriptArgs args = {state};
+    CheckCount(args, 1, "AISystemBrain_GetTetherLoc", expectedArgs,
+               "Wrong number of arguments passed to %s - got %d, expected %d");
+    Handle owner;
+    PopHandle(&args, owner);
+    EntityView* entity = ResolveEntity(owner);
+    ScriptVector position;
+    GetTetherLocation(&position, entity);
+    PushVector(&args, position);
+    ReleaseArgs(&args, -1);
+    return 1;
+}
+#endif
+
+#ifdef RANGE_Script_AIBSetTetherLoc
+int Script_AIBSetTetherLoc(ScriptState* state) {
+    ScriptArgs args = {state};
+    CheckCount(args, 2, "AISystemBrain_SetTetherLoc", expectedArgs,
+               "Wrong number of arguments passed to %s - got %d, expected %d");
+    Handle owner;
+    ScriptVector position;
+    PopVector(&args, position);
+    PopHandle(&args, owner);
+    EntityView* entity = ResolveEntity(owner);
+    SetTetherLocation(entity, position);
     ReleaseArgs(&args, -1);
     return 0;
 }

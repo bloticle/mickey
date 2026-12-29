@@ -24,12 +24,12 @@ Run `python -m tools.script_arguments` after rebuilding the engine index to refr
 | `AddHeroPoints` | 2 | `MickeyScoreManager_AddHeroPoints` | `01CA1C` | [PlayerScore.cpp](../Code/Game/SceneApp/PlayerScore.cpp) |
 | `AddItem` | 3 | `Script_AddItem` | `345258` | [InventoryScripts.cpp](../Code/Engine/Scripting/InventoryScripts.cpp) |
 | `AddLife` | 1 | `Script_AddLife` | `322A44` | [HealthScripts.cpp](../Code/Engine/Scripting/HealthScripts.cpp) |
-| `AddPaintAmmo` | 2 | `Script_AddPaintAmmo` | `2E4BA8` |  |
+| `AddPaintAmmo` | 2 | `Script_AddPaintAmmo` | `2E4BA8` | [ComponentScripts.cpp](../Code/Engine/Scripting/ComponentScripts.cpp) |
 | `AddPaladinPoints` | 2 | `MickeyScoreManager_AddHeroPoints` | `01CA1C` | [PlayerScore.cpp](../Code/Game/SceneApp/PlayerScore.cpp) |
-| `AddPhysicsToWorld` | 1 | `RigidBody_AddPhysicsToWorld` | `37F238` |  |
+| `AddPhysicsToWorld` | 1 | `RigidBody_AddPhysicsToWorld` | `37F238` | [RigidBodyScripts.cpp](../Code/Engine/Scripting/RigidBodyScripts.cpp) |
 | `AddScrapperPoints` | 2 | `MickeyScoreManager_AddScrapperPoints` | `01C904` | [PlayerScore.cpp](../Code/Game/SceneApp/PlayerScore.cpp) |
 | `AddShotsToWeapon` | 2 | `Script_AddShotsToWeapon` | `3DB71C` | [WeaponComponent.cpp](../Code/Engine/Components/WeaponComponent.cpp) |
-| `AddThinnerAmmo` | 2 | `Script_AddThinnerAmmo` | `2E4D08` |  |
+| `AddThinnerAmmo` | 2 | `Script_AddThinnerAmmo` | `2E4D08` | [ComponentScripts.cpp](../Code/Engine/Scripting/ComponentScripts.cpp) |
 | `AdjustJigsawAmmoSpawnPosition` | 2 |  | `2621F8` |  |
 | `AdvanceBossStage` | 1 |  | `26D398` | [WorldScripts.cpp](../Code/Engine/Scripting/WorldScripts.cpp) |
 | `AI_ClearTarget` | 1 |  | `2D469C` | [BrainScripts.cpp](../Code/Game/AI/BrainScripts.cpp) |
@@ -69,24 +69,24 @@ Run `python -m tools.script_arguments` after rebuilding the engine index to refr
 | `AIBB_SetTarget` | 2 |  | `2D635C` | [BrainScripts.cpp](../Code/Game/AI/BrainScripts.cpp) |
 | `AIBB_SetTargetHint` | 2 |  | `2D6C64` | [BrainScripts.cpp](../Code/Game/AI/BrainScripts.cpp) |
 | `AIBehaviorExitEvent_BehaviorName` | 1 |  | `2D60C8` | [GameplayEvents.cpp](../Code/Engine/Scripting/GameplayEvents.cpp) |
-| `AIBGetTetherLoc` | 1 | `AISystemBrain_GetTetherLoc` | `184498` |  |
-| `AIBSetTetherLoc` | 2 | `AISystemBrain_SetTetherLoc` | `1845E4` |  |
-| `AIController_SetDisabled` | 2 |  | `300CBC` |  |
+| `AIBGetTetherLoc` | 1 | `AISystemBrain_GetTetherLoc` | `184498` | [AISystemScripts.cpp](../Code/Game/AI/AISystemScripts.cpp) |
+| `AIBSetTetherLoc` | 2 | `AISystemBrain_SetTetherLoc` | `1845E4` | [AISystemScripts.cpp](../Code/Game/AI/AISystemScripts.cpp) |
+| `AIController_SetDisabled` | 2 |  | `300CBC` | [ComponentScripts.cpp](../Code/Engine/Scripting/ComponentScripts.cpp) |
 | `AIHintEnable` | 2 | `Script_AIHintEnable` | `2E16A0` | [AIHintScripts.cpp](../Code/Game/AI/AIHintScripts.cpp) |
 | `AIHintGetClosest` | 2 | `Script_AIHintGetClosest` | `2E196C` | [AIHintScripts.cpp](../Code/Game/AI/AIHintScripts.cpp) |
-| `AIHintGetEntityOfInterest` | 1 | `Script_AIHintGetEntityOfInterest` | `2E1A9C` |  |
-| `AIHintIsType` | 2 | `Script_AIHintIsType` | `2E17E8` |  |
-| `AIHintUsed` | 2 | `Script_AIHintUsed` | `2E1BFC` |  |
+| `AIHintGetEntityOfInterest` | 1 | `Script_AIHintGetEntityOfInterest` | `2E1A9C` | [AIHintScripts.cpp](../Code/Game/AI/AIHintScripts.cpp) |
+| `AIHintIsType` | 2 | `Script_AIHintIsType` | `2E17E8` | [AIHintScripts.cpp](../Code/Game/AI/AIHintScripts.cpp) |
+| `AIHintUsed` | 2 | `Script_AIHintUsed` | `2E1BFC` | [AIHintScripts.cpp](../Code/Game/AI/AIHintScripts.cpp) |
 | `AllowJumpBoost` | 2 | `Script_AllowJumpBoost` | `30B110` | [MotionScripts.cpp](../Code/Engine/Components/MotionScripts.cpp) |
 | `AllowMoveBackwards` | 2 | `Script_AllowMoveBackwards` | `30B258` | [MotionScripts.cpp](../Code/Engine/Components/MotionScripts.cpp) |
 | `AnimEvent` | 2 | `Script_AnimEvent` | `2E99C4` | [AnimationScripts.cpp](../Code/Engine/Animation/AnimationScripts.cpp) |
 | `AnimEvent_Type` | 1 |  | `2EA3E0` | [GameplayEvents.cpp](../Code/Engine/Scripting/GameplayEvents.cpp) |
-| `AnimGBGetIdle` | 1 | `Script_GetIdle` | `2F8298` |  |
+| `AnimGBGetIdle` | 1 | `Script_GetIdle` | `2F8298` | [AnimationScripts.cpp](../Code/Engine/Animation/AnimationScripts.cpp) |
 | `AnimGBReset` | 1 | `Script_AnimGBReset` | `2F80B4` |  |
 | `AnimGBSequence` | 2+ | `Script_AnimGBSequence` | `2F7DD8` |  |
 | `AnimGBSequenceEndedName` | 1 | `AnimGBSequenceEnded_SequenceName` | `2F856C` | [GameplayEvents.cpp](../Code/Engine/Scripting/GameplayEvents.cpp) |
 | `AnimGBSequenceGetSequenceDuration` | 2 | `Script_AnimGBSequenceGetSequenceDuration` | `2F8674` |  |
-| `AnimGBSetIdle` | 2 | `Script_SetIdle` | `2F8408` |  |
+| `AnimGBSetIdle` | 2 | `Script_SetIdle` | `2F8408` | [AnimationScripts.cpp](../Code/Engine/Animation/AnimationScripts.cpp) |
 | `AnimGetEventString` | 1 | `Script_AnimGetEventString` | `2E9FD0` | [AnimationScripts.cpp](../Code/Engine/Animation/AnimationScripts.cpp) |
 | `AnimVarFloat` | 3 | `Script_AnimVarFloat` | `2E9B3C` | [AnimationScripts.cpp](../Code/Engine/Animation/AnimationScripts.cpp) |
 | `AnimVarInt` | 3 | `Script_AnimVarInt` | `2E9CC4` | [AnimationScripts.cpp](../Code/Engine/Animation/AnimationScripts.cpp) |
@@ -133,7 +133,7 @@ Run `python -m tools.script_arguments` after rebuilding the engine index to refr
 | `ClearCameraHintYaw` | 1 | `MickeyCameraController_ClearHintYaw` | `00E678` | [CameraController.cpp](../Code/Game/SceneApp/CameraController.cpp) |
 | `ClearCutSceneStack` | 0 | `MickeyCameraController_ClearCutContextStack` | `00FC70` | [CameraController.cpp](../Code/Game/SceneApp/CameraController.cpp) |
 | `ClearNextPatrolNode` | 1 |  | `301028` |  |
-| `ClearParent` | 1 | `Call_ClearParent` | `357490` |  |
+| `ClearParent` | 1 | `Call_ClearParent` | `357490` | [EntityEffectScripts.cpp](../Code/Engine/Scripting/EntityEffectScripts.cpp) |
 | `Compare` | 1 | `Script_Compare` | `35D13C` | [LogicScripts.cpp](../Code/Engine/Scripting/LogicScripts.cpp) |
 | `CounterAdd` | 2 | `Script_CounterAdd` | `35DC68` | [LogicScripts.cpp](../Code/Engine/Scripting/LogicScripts.cpp) |
 | `CounterDivide` | 2 | `Script_CounterDivide` | `35E4F0` | [LogicScripts.cpp](../Code/Engine/Scripting/LogicScripts.cpp) |
@@ -167,8 +167,8 @@ Run `python -m tools.script_arguments` after rebuilding the engine index to refr
 | `Disable` | 1 |  | `263A0C` | [EntityScripts.cpp](../Code/Engine/Scripting/EntityScripts.cpp) |
 | `DisableAbilities_Player` | 1 | `DisableAllAbilities` | `091324` | [MickeyPlayerControllerComponent.cpp](../Code/Engine/Components/MickeyPlayerControllerComponent.cpp) |
 | `DisableAbility_Player` | 2 | `MickeyPlayerController_DisableAbility` | `090FC4` | [MickeyPlayerControllerComponent.cpp](../Code/Engine/Components/MickeyPlayerControllerComponent.cpp) |
-| `DisableAutoQuestGiver` | 2 | `Script_DisableAutoQuestGiver` | `314F44` |  |
-| `DisableComponent` | 2 |  | `312EA0` |  |
+| `DisableAutoQuestGiver` | 2 | `Script_DisableAutoQuestGiver` | `314F44` | [QuestGiverScripts.cpp](../Code/Game/SceneApp/QuestGiverScripts.cpp) |
+| `DisableComponent` | 2 |  | `312EA0` | [ComponentScripts.cpp](../Code/Engine/Scripting/ComponentScripts.cpp) |
 | `DisableGuardianSystem` | - |  | `015D48` | [PlayerScore.cpp](../Code/Game/SceneApp/PlayerScore.cpp) |
 | `DisableMotion` | 1 |  | `263C10` | [EntityScripts.cpp](../Code/Engine/Scripting/EntityScripts.cpp) |
 | `DisableMotion_Player` | 1 | `DisableMotion` | `263C10` | [EntityScripts.cpp](../Code/Engine/Scripting/EntityScripts.cpp) |
@@ -179,7 +179,7 @@ Run `python -m tools.script_arguments` after rebuilding the engine index to refr
 | `Enable` | 1 |  | `263908` | [EntityScripts.cpp](../Code/Engine/Scripting/EntityScripts.cpp) |
 | `EnableAbilities_Player` | 1 | `EnableAllAbilities` | `091444` | [MickeyPlayerControllerComponent.cpp](../Code/Engine/Components/MickeyPlayerControllerComponent.cpp) |
 | `EnableAbility_Player` | 3 | `MickeyPlayerController_EnableAbility` | `09116C` | [MickeyPlayerControllerComponent.cpp](../Code/Engine/Components/MickeyPlayerControllerComponent.cpp) |
-| `EnableComponent` | 2 |  | `312D4C` |  |
+| `EnableComponent` | 2 |  | `312D4C` | [ComponentScripts.cpp](../Code/Engine/Scripting/ComponentScripts.cpp) |
 | `EnableGuardianSystem` | - |  | `015CDC` | [PlayerScore.cpp](../Code/Game/SceneApp/PlayerScore.cpp) |
 | `EnableMotion` | 1 |  | `263B10` | [EntityScripts.cpp](../Code/Engine/Scripting/EntityScripts.cpp) |
 | `EnableMotion_Player` | 1 | `EnableMotion` | `263B10` | [EntityScripts.cpp](../Code/Engine/Scripting/EntityScripts.cpp) |
@@ -230,7 +230,7 @@ Run `python -m tools.script_arguments` after rebuilding the engine index to refr
 | `GetConfigVariableString` | 1 | `Call_GetConfigVariableString` | `26A464` |  |
 | `GetConstraintEntity` | 2 |  | `267444` | [EntityScripts.cpp](../Code/Engine/Scripting/EntityScripts.cpp) |
 | `GetCurrentCameraOverride` | 0 | `MickeyCameraController_GetLastCameraOverride` | `0112EC` | [CameraController.cpp](../Code/Game/SceneApp/CameraController.cpp) |
-| `GetCurrentTeam` | 1 | `TeamComponent_GetCurrentTeam` | `3C9444` |  |
+| `GetCurrentTeam` | 1 | `TeamComponent_GetCurrentTeam` | `3C9444` | [TeamScripts.cpp](../Code/Engine/Scripting/TeamScripts.cpp) |
 | `GetDialogResponse` | 0 | `GameState::GetDialogResponse` | `1F871C` | [GameStateScripts.cpp](../Code/Game/SceneApp/GameStateScripts.cpp) |
 | `GetDistanceBetweenEntities` | 2 | `Script_GetDistanceBetweenEntities` | `26763C` | [EntityScripts.cpp](../Code/Engine/Scripting/EntityScripts.cpp) |
 | `GetElapsedTime` | 0 | `CallF_GetElapsedTime` | `268F98` | [WorldScripts.cpp](../Code/Engine/Scripting/WorldScripts.cpp) |
@@ -246,7 +246,7 @@ Run `python -m tools.script_arguments` after rebuilding the engine index to refr
 | `GetHeadingToTarget` | 2 | `Call_GetHeadingToTarget` | `26C540` |  |
 | `GetHealth` | 1 | `Script_GetHealth` | `322634` | [HealthScripts.cpp](../Code/Engine/Scripting/HealthScripts.cpp) |
 | `GetHeroPercent` | 1 |  | `015BC8` | [PlayerScore.cpp](../Code/Game/SceneApp/PlayerScore.cpp) |
-| `GetIsQuestGiver` | 1 | `Script_GetIsQuestGiver` | `314C80` |  |
+| `GetIsQuestGiver` | 1 | `Script_GetIsQuestGiver` | `314C80` | [QuestGiverScripts.cpp](../Code/Game/SceneApp/QuestGiverScripts.cpp) |
 | `GetLeft` | 1 | `Call_GetLeft` | `26BCC8` | [WorldScripts.cpp](../Code/Engine/Scripting/WorldScripts.cpp) |
 | `GetLetterbox` | 0 | `MickeyCameraController_GetLetterbox` | `00D8C0` | [CameraController.cpp](../Code/Game/SceneApp/CameraController.cpp) |
 | `GetLives` | 1 | `Script_GetLives` | `32278C` | [HealthScripts.cpp](../Code/Engine/Scripting/HealthScripts.cpp) |
@@ -300,7 +300,7 @@ Run `python -m tools.script_arguments` after rebuilding the engine index to refr
 | `InLevelSummaryScreen` | 0 |  | `1F9028` | [GameStateScripts.cpp](../Code/Game/SceneApp/GameStateScripts.cpp) |
 | `InstantRotateToPosition` | 2 |  | `264E2C` | [EntityScripts.cpp](../Code/Engine/Scripting/EntityScripts.cpp) |
 | `IsAlive` | 1 | `Script_IsCharacterAlive` | `269D7C` | [WorldScripts.cpp](../Code/Engine/Scripting/WorldScripts.cpp) |
-| `IsAutoQuestGiverDisabled` | 1 | `Script_IsAutoQuestGiverDisabled` | `3150A0` |  |
+| `IsAutoQuestGiverDisabled` | 1 | `Script_IsAutoQuestGiverDisabled` | `3150A0` | [QuestGiverScripts.cpp](../Code/Game/SceneApp/QuestGiverScripts.cpp) |
 | `IsCharacter` | 1 | `CallF_IsCharacter` | `269AF4` | [WorldScripts.cpp](../Code/Engine/Scripting/WorldScripts.cpp) |
 | `IsHidden` | 1 |  | `263F3C` | [EntityScripts.cpp](../Code/Engine/Scripting/EntityScripts.cpp) |
 | `IsInCutscene` | 1 | `Script_IsInCutscene` | `2D56D4` | [BrainScripts.cpp](../Code/Game/AI/BrainScripts.cpp) |
@@ -351,7 +351,7 @@ Run `python -m tools.script_arguments` after rebuilding the engine index to refr
 | `PlayerHasSketchAbilities` | 1 | `SetPlayerSketchAbilities` | `0917C0` | [MickeyPlayerControllerComponent.cpp](../Code/Engine/Components/MickeyPlayerControllerComponent.cpp) |
 | `PlayerHasSketchAbilitiesSD` | 2 | `SetPlayerSketchAbilitiesSD` | `0918E8` | [MickeyPlayerControllerComponent.cpp](../Code/Engine/Components/MickeyPlayerControllerComponent.cpp) |
 | `PlayerHasUnlockedExtra` | 1 |  | `113210` | [Collectibles.cpp](../Code/Game/SceneApp/Collectibles.cpp) |
-| `PlayerPickup_SetPendingActivation` | 2 |  | `38A2C0` |  |
+| `PlayerPickup_SetPendingActivation` | 2 |  | `38A2C0` | [EntityEffectScripts.cpp](../Code/Engine/Scripting/EntityEffectScripts.cpp) |
 | `PlayerSetDripsVisible` | 2 |  | `091D8C` | [MickeyPlayerControllerComponent.cpp](../Code/Engine/Components/MickeyPlayerControllerComponent.cpp) |
 | `PlayMovieInternal` | 2+ | `GameState::IPlayMovie` | `1F8B00` |  |
 | `PotentiallyUnhideGuardian` | 1 |  | `015ED0` | [PlayerScore.cpp](../Code/Game/SceneApp/PlayerScore.cpp) |
@@ -371,7 +371,7 @@ Run `python -m tools.script_arguments` after rebuilding the engine index to refr
 | `ReleaseSecondaryCameraTarget` | 1 | `MickeyCameraController_ReleaseSecondaryCameraTarget` | `00F238` | [CameraController.cpp](../Code/Game/SceneApp/CameraController.cpp) |
 | `RemoveAffectedEntity` | 2 | `ScriptRemoveAffectedEntity` | `371778` | [ForceScripts.cpp](../Code/Engine/Scripting/ForceScripts.cpp) |
 | `RemoveItem` | 3 | `Script_RemoveItem` | `345428` | [InventoryScripts.cpp](../Code/Engine/Scripting/InventoryScripts.cpp) |
-| `RemovePhysicsFromWorld` | 1 | `RigidBody_RemovePhysicsFromWorld` | `37F0DC` |  |
+| `RemovePhysicsFromWorld` | 1 | `RigidBody_RemovePhysicsFromWorld` | `37F0DC` | [RigidBodyScripts.cpp](../Code/Engine/Scripting/RigidBodyScripts.cpp) |
 | `RequestRobotArmChangeIdle` | 2 |  | `05E32C` | [RobotArmGeneralBehavior.cpp](../Code/Game/AI/RobotArmGeneralBehavior.cpp) |
 | `RequestRobotArmElectrocute` | 3 |  | `05E174` | [RobotArmGeneralBehavior.cpp](../Code/Game/AI/RobotArmGeneralBehavior.cpp) |
 | `RequestRobotArmSmash` | 4 |  | `05DFA0` | [RobotArmGeneralBehavior.cpp](../Code/Game/AI/RobotArmGeneralBehavior.cpp) |
@@ -411,7 +411,7 @@ Run `python -m tools.script_arguments` after rebuilding the engine index to refr
 | `SetCameraHintYaw` | 2 | `MickeyCameraController_SetHintYaw` | `00DE9C` | [CameraController.cpp](../Code/Game/SceneApp/CameraController.cpp) |
 | `SetCannonFleeEnabled` | 2 |  | `0429B4` | [BeetleworxCannonScripts.cpp](../Code/Game/AI/BeetleworxCannonScripts.cpp) |
 | `SetCharacterInConversation` | 2 | `Script_BlockingConvoEvent` | `283544` |  |
-| `SetCharacterWantsCollisionEventsSet` | 2 | `CharacterRigidBody_SetWantsCollisionEventsSet` | `37B30C` |  |
+| `SetCharacterWantsCollisionEventsSet` | 2 | `CharacterRigidBody_SetWantsCollisionEventsSet` | `37B30C` | [RigidBodyScripts.cpp](../Code/Engine/Scripting/RigidBodyScripts.cpp) |
 | `SetCombatCameraValues` | 3 | `MickeyCameraController_SetCombatCamera` | `010C9C` | [CameraController.cpp](../Code/Game/SceneApp/CameraController.cpp) |
 | `SetCombatIntensityBias` | 1 | `CombatIntensity_SetBias` | `0025AC` | [PlayerScore.cpp](../Code/Game/SceneApp/PlayerScore.cpp) |
 | `SetCompareValue` | 2 | `Script_SetCompareValue` | `35CC44` | [LogicScripts.cpp](../Code/Engine/Scripting/LogicScripts.cpp) |
@@ -426,7 +426,7 @@ Run `python -m tools.script_arguments` after rebuilding the engine index to refr
 | `SetElementCount` | 3 |  | `2672B0` | [PropertyScripts.cpp](../Code/Engine/Scripting/PropertyScripts.cpp) |
 | `SetEmitterSpawnRate` | 3 | `Script_SetEmitterSpawnRate` | `36AF90` |  |
 | `SetEndingGame` | 1 |  | `26C944` | [WorldScripts.cpp](../Code/Engine/Scripting/WorldScripts.cpp) |
-| `SetEntitiesToNotCollide` | 2 | `CharacterRigidBody_SetEntitiesToNotCollide` | `37B45C` |  |
+| `SetEntitiesToNotCollide` | 2 | `CharacterRigidBody_SetEntitiesToNotCollide` | `37B45C` | [RigidBodyScripts.cpp](../Code/Engine/Scripting/RigidBodyScripts.cpp) |
 | `SetExternalVelocity` | 3 | `Script_SetExternalVelocity` | `30AAC8` | [MotionScripts.cpp](../Code/Engine/Components/MotionScripts.cpp) |
 | `SetFacing` | 2 | `Call_SetFacing` | `26BE34` |  |
 | `SetFirstPersonCameraEnabled` | 1 | `MickeyCameraController_SetFirstPersonEnabled` | `0110EC` | [CameraController.cpp](../Code/Game/SceneApp/CameraController.cpp) |
@@ -442,7 +442,7 @@ Run `python -m tools.script_arguments` after rebuilding the engine index to refr
 | `SetHealth` | 2 | `Script_SetHealth` | `3224D4` | [HealthScripts.cpp](../Code/Engine/Scripting/HealthScripts.cpp) |
 | `SetHudFor2D` | 2 | `GameState::SetHudFor2D` | `1F93B8` | [GameStateScripts.cpp](../Code/Game/SceneApp/GameStateScripts.cpp) |
 | `SetInitialValue` | 2 | `Script_SetInitialValue` | `35CFDC` | [LogicScripts.cpp](../Code/Engine/Scripting/LogicScripts.cpp) |
-| `SetIsQuestGiver` | 2 | `Script_SetIsQuestGiver` | `314DE8` |  |
+| `SetIsQuestGiver` | 2 | `Script_SetIsQuestGiver` | `314DE8` | [QuestGiverScripts.cpp](../Code/Game/SceneApp/QuestGiverScripts.cpp) |
 | `SetItemCount` | 3 | `Script_SetItemCount` | `3455D4` | [InventoryScripts.cpp](../Code/Engine/Scripting/InventoryScripts.cpp) |
 | `SetLedgeGrabEnabled` | 2 | `MMC_SetLedgeGrabEnabled` | `09C5E4` | [MickeyPlayerMotionControllerComponent.cpp](../Code/Engine/Components/MickeyPlayerMotionControllerComponent.cpp) |
 | `SetLetterbox` | 1 | `MickeyCameraController_SetLetterbox` | `00D9C4` | [CameraController.cpp](../Code/Game/SceneApp/CameraController.cpp) |
@@ -468,11 +468,11 @@ Run `python -m tools.script_arguments` after rebuilding the engine index to refr
 | `SetPropertyInt` | 3 or 4 |  | `266754` | [PropertyScripts.cpp](../Code/Engine/Scripting/PropertyScripts.cpp) |
 | `SetPropertyString` | 3 or 4 |  | `2669D4` | [PropertyScripts.cpp](../Code/Engine/Scripting/PropertyScripts.cpp) |
 | `SetPropertyVector` | 3 or 4 |  | `266BD4` | [PropertyScripts.cpp](../Code/Engine/Scripting/PropertyScripts.cpp) |
-| `SetR3MTColorReg` | 3 |  | `3ACC0C` |  |
-| `SetR3MTColorRegOnSubGraph` | 4 |  | `3ACEA4` |  |
-| `SetR3MTConstReg` | 3 |  | `3ACD58` |  |
+| `SetR3MTColorReg` | 3 |  | `3ACC0C` | [RenderScripts.cpp](../Code/Engine/Scripting/RenderScripts.cpp) |
+| `SetR3MTColorRegOnSubGraph` | 4 |  | `3ACEA4` | [RenderScripts.cpp](../Code/Engine/Scripting/RenderScripts.cpp) |
+| `SetR3MTConstReg` | 3 |  | `3ACD58` | [RenderScripts.cpp](../Code/Engine/Scripting/RenderScripts.cpp) |
 | `SetR3MTConstRegAlpha` | 3 |  | `3AD378` | [RenderScripts.cpp](../Code/Engine/Scripting/RenderScripts.cpp) |
-| `SetR3MTConstRegOnSubGraph` | 4 |  | `3ACFFC` |  |
+| `SetR3MTConstRegOnSubGraph` | 4 |  | `3ACFFC` | [RenderScripts.cpp](../Code/Engine/Scripting/RenderScripts.cpp) |
 | `SetR3MTLockAnimation` | 2 |  | `3AD51C` | [RenderScripts.cpp](../Code/Engine/Scripting/RenderScripts.cpp) |
 | `SetR3MTOverrideTransparent` | 1 |  | `3AD24C` | [RenderScripts.cpp](../Code/Engine/Scripting/RenderScripts.cpp) |
 | `SetR3MTUnlockAnimation` | 1 |  | `3AD664` | [RenderScripts.cpp](../Code/Engine/Scripting/RenderScripts.cpp) |
@@ -520,21 +520,21 @@ Run `python -m tools.script_arguments` after rebuilding the engine index to refr
 | `ShowWatchParticle` | 2 | `GameState::ShowWatchParticle` | `1F912C` |  |
 | `SplineFollower_ClearDeadEndFlag` | 1 |  | `3BE198` |  |
 | `SplineFollower_ClearStopPosition` | 1 |  | `3BE598` |  |
-| `SplineFollower_HasSplinePath` | 1 |  | `3BE028` |  |
-| `SplineFollower_SetDisabled` | 2 |  | `3BDEB8` |  |
+| `SplineFollower_HasSplinePath` | 1 |  | `3BE028` | [SplineScripts.cpp](../Code/Engine/Scripting/SplineScripts.cpp) |
+| `SplineFollower_SetDisabled` | 2 |  | `3BDEB8` | [SplineScripts.cpp](../Code/Engine/Scripting/SplineScripts.cpp) |
 | `SplineFollower_StopAtPosition` | 4 |  | `3BE324` |  |
 | `SplineFollower_TeleportToKnot` | 2 |  | `3BDACC` |  |
 | `SplineFollower_TeleportToPosition` | 4 |  | `3BDC80` |  |
-| `SplineKnotComponent_GetNextSplineKnot` | 1 | `SKC_GetNextSplineKnot` | `3C0344` |  |
+| `SplineKnotComponent_GetNextSplineKnot` | 1 | `SKC_GetNextSplineKnot` | `3C0344` | [SplineScripts.cpp](../Code/Engine/Scripting/SplineScripts.cpp) |
 | `SplineKnotComponent_SetBranchProbability` | 2 | `SKC_SetBranchProbability` | `3C04A4` |  |
 | `StartCamControl` | 1 | `StartCameraControl` | `264F5C` | [EntityScripts.cpp](../Code/Engine/Scripting/EntityScripts.cpp) |
 | `StartCameraPivotSnap` | 5 | `MickeyCameraController_StartPivotSnap` | `00F01C` | [CameraController.cpp](../Code/Game/SceneApp/CameraController.cpp) |
 | `StartCameraSideScrollPass` | 7 | `MickeyCameraController_StartSideScroll` | `010068` | [CameraController.cpp](../Code/Game/SceneApp/CameraController.cpp) |
 | `StartCameraSideScrollPassSD` | 8 | `MickeyCameraController_StartSideScrollSD` | `00FE9C` | [CameraController.cpp](../Code/Game/SceneApp/CameraController.cpp) |
 | `StartCameraSplinePass` | 7 | `MickeyCameraController_SetSpline` | `00F360` | [CameraController.cpp](../Code/Game/SceneApp/CameraController.cpp) |
-| `StartEmitterByName` | 2 | `Script_StartEmitterByName` | `31BC30` |  |
+| `StartEmitterByName` | 2 | `Script_StartEmitterByName` | `31BC30` | [AudioPlaybackScripts.cpp](../Code/Engine/Scripting/AudioPlaybackScripts.cpp) |
 | `StartEmitterByNameFireForget` | 2+ | `Script_StartEmitterByNameFireForget` | `31BDA8` |  |
-| `StartEmitters` | 1 | `Script_StartEmitters` | `36ACB0` |  |
+| `StartEmitters` | 1 | `Script_StartEmitters` | `36ACB0` | [EntityEffectScripts.cpp](../Code/Engine/Scripting/EntityEffectScripts.cpp) |
 | `StartFadeIn` | - |  | `0076E0` | [Hud.cpp](../Code/Game/SceneApp/Hud.cpp) |
 | `StartFadeInNoHUD` | - |  | `007764` | [Hud.cpp](../Code/Game/SceneApp/Hud.cpp) |
 | `StartFadeOut` | 1 |  | `0075D4` | [Hud.cpp](../Code/Game/SceneApp/Hud.cpp) |
@@ -559,8 +559,8 @@ Run `python -m tools.script_arguments` after rebuilding the engine index to refr
 | `StimulusSphereWithAlias` | 6 |  | `2896DC` |  |
 | `StopCamControl` | 1 | `StopCameraControl` | `2651C8` | [EntityScripts.cpp](../Code/Engine/Scripting/EntityScripts.cpp) |
 | `StopConversation` | 1 | `Script_StopConversation` | `28339C` |  |
-| `StopEmitterByName` | 2 | `Script_StopEmitterByName` | `31BFD4` |  |
-| `StopEmitters` | 1 | `Script_StopEmitters` | `36AE20` |  |
+| `StopEmitterByName` | 2 | `Script_StopEmitterByName` | `31BFD4` | [AudioPlaybackScripts.cpp](../Code/Engine/Scripting/AudioPlaybackScripts.cpp) |
+| `StopEmitters` | 1 | `Script_StopEmitters` | `36AE20` | [EntityEffectScripts.cpp](../Code/Engine/Scripting/EntityEffectScripts.cpp) |
 | `StopFiringWeapon` | 1 | `Script_StopFiringWeapon` | `3DB318` | [WeaponComponent.cpp](../Code/Engine/Components/WeaponComponent.cpp) |
 | `StopRotateToPosition` | 2 |  | `264D08` | [EntityScripts.cpp](../Code/Engine/Scripting/EntityScripts.cpp) |
 | `StoreEndgameData` | 0 | `SceneApp::IScriptStoreEndgameData` | `02FBD0` | [SceneScripts.cpp](../Code/Game/SceneApp/SceneScripts.cpp) |

@@ -132,4 +132,84 @@ int Script_SetShadowScale(ScriptState* state) {
     return 0;
 }
 #endif
+
+void SetColorRegister(EntityView*, const Name&, bool, int, const ScriptVector&);
+
+#ifdef RANGE_Script_SetR3MTColorReg
+int Script_SetR3MTColorReg(ScriptState* state) {
+    ScriptArgs args = {state};
+    CheckCount(args, 3, "SetR3MTColorReg", expectedArgs,
+               "Wrong number of arguments passed to %s - got %d, expected %d");
+    EntityView* entity;
+    int index;
+    ScriptVector color;
+    PopVector(&args, color);
+    PopInt(&args, index);
+    PopEntityPointer(&args, entity);
+    Name graph = {emptyName};
+    SetColorRegister(entity, graph, false, index, color);
+    ReleaseName(&graph);
+    ReleaseArgs(&args, -1);
+    return 0;
+}
+#endif
+
+#ifdef RANGE_Script_SetR3MTConstReg
+int Script_SetR3MTConstReg(ScriptState* state) {
+    ScriptArgs args = {state};
+    CheckCount(args, 3, "SetR3MTConstReg", expectedArgs,
+               "Wrong number of arguments passed to %s - got %d, expected %d");
+    EntityView* entity;
+    int index;
+    ScriptVector color;
+    PopVector(&args, color);
+    PopInt(&args, index);
+    PopEntityPointer(&args, entity);
+    Name graph = {emptyName};
+    SetColorRegister(entity, graph, true, index, color);
+    ReleaseName(&graph);
+    ReleaseArgs(&args, -1);
+    return 0;
+}
+#endif
+
+#ifdef RANGE_Script_SetR3MTColorRegOnSubGraph
+int Script_SetR3MTColorRegOnSubGraph(ScriptState* state) {
+    ScriptArgs args = {state};
+    CheckCount(args, 4, "SetR3MTColorRegOnSubGraph", expectedArgs,
+               "Wrong number of arguments passed to %s - got %d, expected %d");
+    EntityView* entity;
+    Name graph = {emptyName};
+    int index;
+    ScriptVector color;
+    PopVector(&args, color);
+    PopInt(&args, index);
+    PopName(&args, graph);
+    PopEntityPointer(&args, entity);
+    SetColorRegister(entity, graph, false, index, color);
+    ReleaseName(&graph);
+    ReleaseArgs(&args, -1);
+    return 0;
+}
+#endif
+
+#ifdef RANGE_Script_SetR3MTConstRegOnSubGraph
+int Script_SetR3MTConstRegOnSubGraph(ScriptState* state) {
+    ScriptArgs args = {state};
+    CheckCount(args, 4, "SetR3MTConstRegOnSubGraph", expectedArgs,
+               "Wrong number of arguments passed to %s - got %d, expected %d");
+    EntityView* entity;
+    Name graph = {emptyName};
+    int index;
+    ScriptVector color;
+    PopVector(&args, color);
+    PopInt(&args, index);
+    PopName(&args, graph);
+    PopEntityPointer(&args, entity);
+    SetColorRegister(entity, graph, true, index, color);
+    ReleaseName(&graph);
+    ReleaseArgs(&args, -1);
+    return 0;
+}
+#endif
 }

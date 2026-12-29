@@ -78,4 +78,51 @@ int Script_AudioStopPlayingAll(ScriptState* state) {
     return 0;
 }
 #endif
+
+void StartEmitterByName(EntityView*, const Name&, bool);
+void StopEmitterByName(EntityView*, const Name&, bool);
+
+#ifdef RANGE_Script_StartEmitterByName
+int Script_StartEmitterByName(ScriptState* state) {
+    ScriptArgs args = {state};
+    CheckCount(args, 2, "Script_StartEmitterByName", expectedArgs,
+               "Wrong number of arguments passed to %s - got %d, expected %d");
+    Handle owner;
+    Name name = {emptyName};
+    PopName(&args, name);
+    PopHandle(&args, owner);
+    EntityView* entity = ResolveEntity(owner);
+    if (!entity) {
+        ReleaseName(&name);
+        ReleaseArgs(&args, -1);
+        return 0;
+    }
+    StartEmitterByName(entity, name, false);
+    ReleaseName(&name);
+    ReleaseArgs(&args, -1);
+    return 0;
+}
+#endif
+
+#ifdef RANGE_Script_StopEmitterByName
+int Script_StopEmitterByName(ScriptState* state) {
+    ScriptArgs args = {state};
+    CheckCount(args, 2, "Script_StopEmitterByName", expectedArgs,
+               "Wrong number of arguments passed to %s - got %d, expected %d");
+    Handle owner;
+    Name name = {emptyName};
+    PopName(&args, name);
+    PopHandle(&args, owner);
+    EntityView* entity = ResolveEntity(owner);
+    if (!entity) {
+        ReleaseName(&name);
+        ReleaseArgs(&args, -1);
+        return 0;
+    }
+    StopEmitterByName(entity, name, true);
+    ReleaseName(&name);
+    ReleaseArgs(&args, -1);
+    return 0;
+}
+#endif
 }
