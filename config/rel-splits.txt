@@ -31731,3 +31731,36 @@ Code/Game/AI/Script_AI_SetLookAtRadius.cpp:
 
 Code/Engine/Scripting/Script_IsOpponent.cpp:
     .text start:0x003C92B4 end:0x003C9444
+
+Code/Engine/Scripting/Script_GetCamera.cpp:
+    .text start:0x00269FFC end:0x0026A18C
+
+Code/Engine/Scripting/Script_GetPropertyScalar.cpp:
+    .text start:0x0026A2C4 end:0x0026A464
+
+Code/Engine/Scripting/Script_GetHeadingToTarget.cpp:
+    .text start:0x0026C540 end:0x0026C6D0
+
+Code/Engine/Scripting/Script_GetHeadingToPosition.cpp:
+    .text start:0x0026C6D0 end:0x0026C840
+
+Code/Engine/Scripting/Script_GetHeading.cpp:
+    .text start:0x0026C238 end:0x0026C3B0
+
+Code/Engine/Scripting/Script_SetParentEntity.cpp:
+    .text start:0x0035714C end:0x00357304
+
+Code/Engine/Scripting/Script_SetParent.cpp:
+    .text start:0x00357304 end:0x00357490
+
+Code/Engine/Scripting/Script_SetEmitterSpawnRate.cpp:
+    .text start:0x0036AF90 end:0x0036B12C
+
+Code/Engine/Scripting/Script_Jigsaw_GetPercentagePainted.cpp:
+    .text start:0x00375DA8 end:0x00375F64
+
+Code/Engine/Scripting/Script_GetChildEntityByName.cpp:
+    .text start:0x003119FC end:0x00311BB0
+
+Code/Engine/Scripting/Script_GetChildEntityByIndex.cpp:
+    .text start:0x00311BB0 end:0x00311D50

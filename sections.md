@@ -2,12 +2,12 @@
 
 Counts cover linked source ranges in the mixed build. The REL exception index remains unrecovered. Offsets and addresses are hexadecimal. BSS occupies no file bytes.
 
-**2,777,169 of 14,124,120 file bytes** are attributed to linked source (19.6626%). Both binaries still depend on retail objects.
+**2,781,673 of 14,124,120 file bytes** are attributed to linked source (19.6945%). Both binaries still depend on retail objects.
 
 | Target | Recovered | Remaining |
 |---|---:|---:|
 | sys/main.dol | 881,809 | 6,436,687 |
-| files/MickeyF213923.213924.rel | 1,895,360 | 4,910,264 |
+| files/MickeyF213923.213924.rel | 1,899,864 | 4,905,760 |
 
 ## DOL initialized data
 
@@ -31,7 +31,7 @@ The DOL startup table lists three regions cleared at boot. Its outer span also c
 | DOL | `.bss` | 0x806FF4C0 | 64 | 862,616 | 25,768 | 836,848 |
 | REL | `.bss` | +0x00000000 | 32 | 461,836 | 3,132 | 458,704 |
 
-Named source files account for 1,259,364 REL code bytes. Another 290,384 bytes come from shared implementations whose class identities are unresolved.
+Named source files account for 1,263,868 REL code bytes. Another 290,384 bytes come from shared implementations whose class identities are unresolved.
 
 ## Unidentified REL classes
 
@@ -63,11 +63,11 @@ Named source files account for 1,259,364 REL code bytes. Another 290,384 bytes c
 | [NamedEntrySort.cpp](Code/Engine/Containers/NamedEntrySort.cpp) | 12,720 |
 | [FloatFactories.cpp](Code/Engine/Components/FloatFactories.cpp) | 12,204 |
 | [ObjectMultiMemberDtor.cpp](Code/ThirdParty/Gamebryo/ObjectMultiMemberDtor.cpp) | 11,752 |
+| [EntityScripts.cpp](Code/Engine/Scripting/EntityScripts.cpp) | 10,924 |
 | [PropertyBindings.cpp](Code/Engine/Components/PropertyBindings.cpp) | 10,920 |
 | [WorldScripts.cpp](Code/Engine/Scripting/WorldScripts.cpp) | 10,368 |
 | [AnimationComponent.cpp](Code/Engine/Animation/AnimationComponent.cpp) | 10,312 |
 | [AnimationNames.cpp](Code/Engine/Animation/AnimationNames.cpp) | 10,192 |
-| [EntityScripts.cpp](Code/Engine/Scripting/EntityScripts.cpp) | 10,108 |
 | [SceneScripts.cpp](Code/Game/SceneApp/SceneScripts.cpp) | 9,976 |
 | [lvm_full.cpp](Code/Engine/Scripting/Lua/lvm_full.cpp) | 9,652 |
 | [LinkedTrivial_REL.cpp](Code/AutoRecovered/LinkedTrivial_REL.cpp) | 9,392 |
@@ -156,6 +156,7 @@ Named source files account for 1,259,364 REL code bytes. Another 290,384 bytes c
 | [BufferRelease.cpp](Code/Engine/Containers/BufferRelease.cpp) | 2,672 |
 | [SketchScripts.cpp](Code/Engine/Scripting/SketchScripts.cpp) | 2,596 |
 | [DeletingDestructors.cpp](Code/Engine/Objects/DeletingDestructors.cpp) | 2,588 |
+| [EntityEffectScripts.cpp](Code/Engine/Scripting/EntityEffectScripts.cpp) | 2,568 |
 | [SceneTraversal.cpp](Code/Engine/Scene/SceneTraversal.cpp) | 2,544 |
 | [MemberDestructors.cpp](Code/Engine/NiSystem/MemberDestructors.cpp) | 2,496 |
 | [OrderedTree.cpp](Code/Engine/Containers/OrderedTree.cpp) | 2,480 |
@@ -224,7 +225,6 @@ Named source files account for 1,259,364 REL code bytes. Another 290,384 bytes c
 | [SizedDestructors.cpp](Code/Engine/Objects/SizedDestructors.cpp) | 1,344 |
 | [PointerArray.cpp](Code/Engine/Containers/PointerArray.cpp) | 1,336 |
 | [ForceScripts.cpp](Code/Engine/Scripting/ForceScripts.cpp) | 1,336 |
-| [EntityEffectScripts.cpp](Code/Engine/Scripting/EntityEffectScripts.cpp) | 1,320 |
 | [SmallQueries.cpp](Code/Engine/SmallQueries.cpp) | 1,316 |
 | [ArrayReallocate.cpp](Code/Engine/Containers/ArrayReallocate.cpp) | 1,308 |
 | [TableOperations.cpp](Code/Engine/Containers/TableOperations.cpp) | 1,300 |
@@ -242,6 +242,7 @@ Named source files account for 1,259,364 REL code bytes. Another 290,384 bytes c
 | [lauxlib_loadfile.c](Code/Engine/Scripting/Lua/lauxlib_loadfile.c) | 1,156 |
 | [DerivedInitialization.cpp](Code/Engine/Objects/DerivedInitialization.cpp) | 1,152 |
 | [MixedHelpers.cpp](Code/Engine/MixedHelpers.cpp) | 1,152 |
+| [TransformScripts.cpp](Code/Engine/Scripting/TransformScripts.cpp) | 1,144 |
 | [GlobalNameReset.cpp](Code/Engine/GlobalNameReset.cpp) | 1,140 |
 | [JPSEntityTemplate.cpp](Code/Engine/Components/JPSEntityTemplate.cpp) | 1,140 |
 | [lobject_part2.c](Code/Engine/Scripting/Lua/lobject_part2.c) | 1,140 |
@@ -258,6 +259,7 @@ Named source files account for 1,259,364 REL code bytes. Another 290,384 bytes c
 | [lstate.cpp](Code/Engine/Scripting/Lua/lstate.cpp) | 1,016 |
 | [TreeRelease.cpp](Code/Engine/Containers/TreeRelease.cpp) | 980 |
 | [ObjectDeletingDtor.cpp](Code/ThirdParty/Gamebryo/ObjectDeletingDtor.cpp) | 972 |
+| [JigsawEvents.cpp](Code/Engine/Scripting/JigsawEvents.cpp) | 972 |
 | [DropdownCounter.cpp](Code/Game/SceneApp/DropdownCounter.cpp) | 968 |
 | [VirtualFloatGetter.cpp](Code/Engine/Components/VirtualFloatGetter.cpp) | 960 |
 | [LifetimeVariants.cpp](Code/Engine/Objects/LifetimeVariants.cpp) | 956 |
@@ -273,6 +275,7 @@ Named source files account for 1,259,364 REL code bytes. Another 290,384 bytes c
 | [ObjectFactoryCreate.cpp](Code/ThirdParty/Gamebryo/ObjectFactoryCreate.cpp) | 868 |
 | [ScriptValueOwner.cpp](Code/Engine/ScriptValueOwner.cpp) | 868 |
 | [ArrayReserve.cpp](Code/Engine/Containers/ArrayReserve.cpp) | 864 |
+| [ChildEntityScripts.cpp](Code/Engine/Scripting/ChildEntityScripts.cpp) | 852 |
 | [lstring.cpp](Code/Engine/Scripting/Lua/lstring.cpp) | 852 |
 | [StreamArrays.cpp](Code/Engine/Streams/StreamArrays.cpp) | 840 |
 | [HealthComponent.cpp](Code/Engine/Components/HealthComponent.cpp) | 824 |
@@ -315,7 +318,6 @@ Named source files account for 1,259,364 REL code bytes. Another 290,384 bytes c
 | [FourWordEqual.cpp](Code/Engine/FourWordEqual.cpp) | 560 |
 | [IndexedPairLookup.cpp](Code/Engine/IndexedPairLookup.cpp) | 552 |
 | [ForwardArg2ToArg1.cpp](Code/Engine/Objects/ForwardArg2ToArg1.cpp) | 544 |
-| [JigsawEvents.cpp](Code/Engine/Scripting/JigsawEvents.cpp) | 528 |
 | [PlayerPickupComponent.cpp](Code/Engine/Components/PlayerPickupComponent.cpp) | 520 |
 | [VtableZeroInit8C10.cpp](Code/Engine/Objects/VtableZeroInit8C10.cpp) | 512 |
 | [RetainedListAddHead.cpp](Code/Engine/Containers/RetainedListAddHead.cpp) | 504 |
@@ -554,7 +556,7 @@ Named source files account for 1,259,364 REL code bytes. Another 290,384 bytes c
 | Region | File offset | Address | Bytes | Recovered |
 |---|---:|---:|---:|---:|
 | header + table | 00000000 |  | 324 | 0 |
-| section 1 (code) | 00000144 |  | 4899484 | 1551208 |
+| section 1 (code) | 00000144 |  | 4899484 | 1555712 |
 | section 2 | 004AC3E0 |  | 170712 | 153752 |
 | section 3 | 004D5EB8 |  | 276 | 4 |
 | section 4 | 004D5FCC |  | 12 | 8 |

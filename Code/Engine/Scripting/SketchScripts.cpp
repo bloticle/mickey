@@ -1,3 +1,4 @@
+#include "Entities/ChildList.h"
 #include "Components/Collider.h"
 #include "Scripting/ScriptContext.h"
 #include "Entities/ActorView.h"
@@ -138,9 +139,6 @@ void SetPauseTime(Camera* camera, float value) { camera->pauseTime = value; }
 EntityData* GetData(EntityView*);
 void ChangeWatchFlag(EntityData*, bool);
 void UpdateFlag(EntityData*, bool, void (*)(EntityData*, bool));
-ChildList* GetChildren(EntityView*);
-JPSGeneralEntity* ChildAt(ChildList*, unsigned);
-unsigned CountChildren(ChildList*);
 
 __declspec(noinline) void ApplyWatch(EntityView* entity, bool active) {
     UpdateFlag(GetData(entity), active, ChangeWatchFlag);

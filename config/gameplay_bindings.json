@@ -9470,5 +9470,81 @@
     "$argument": "TeamComponent_IsOpponentArgs",
     "Script_IsOpponent": "fn_1_3C92B4",
     "$engine": "Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopHandle world Resolve PushBool"
+  },
+  "Script_GetCamera": {
+    "GetCamera": "fn_1_B27C",
+    "$argument": "Call_GetCameraArgs",
+    "Script_GetCamera": "fn_1_269FFC",
+    "$engine": "Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopHandle world Resolve MakeHandle PushHandle"
+  },
+  "Script_GetPropertyScalar": {
+    "zeroScalar": "lbl_1_rodata_10B90",
+    "$argument": "Call_GetPropertyScalarArgs",
+    "Script_GetPropertyScalar": "fn_1_26A2C4",
+    "$engine": "Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopHandle world Resolve PushFloat PopName emptyName ReleaseName"
+  },
+  "Script_GetHeadingToTarget": {
+    "HeadingToTarget": "fn_1_297420",
+    "$argument": "Call_GetHeadingToTargetArgs",
+    "Script_GetHeadingToTarget": "fn_1_26C540",
+    "$engine": "Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopHandle world Resolve PushFloat"
+  },
+  "Script_GetHeadingToPosition": {
+    "HeadingToPosition": "fn_1_297470",
+    "PopVector": "fn_1_278A00",
+    "$argument": "Call_GetHeadingToPositionArgs",
+    "Script_GetHeadingToPosition": "fn_1_26C6D0",
+    "$engine": "Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopHandle world Resolve PushFloat"
+  },
+  "Script_GetHeading": {
+    "GetBasisAxis": "fn_1_296FCC",
+    "atan2": "fn_800249D8",
+    "$argument": "Call_GetHeadingArgs",
+    "Script_GetHeading": "fn_1_26C238",
+    "$engine": "Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopHandle world Resolve PushFloat"
+  },
+  "Script_SetParentEntity": {
+    "GetParentLink": "fn_1_54988",
+    "SetParent": "fn_1_353764",
+    "$argument": "Call_SetParentEntityArgs",
+    "Script_SetParentEntity": "fn_1_35714C",
+    "$engine": "Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopHandle world Resolve"
+  },
+  "Script_SetParent": {
+    "GetParentLink": "fn_1_54988",
+    "SetParent": "fn_1_353764",
+    "FindEntity": "fn_1_182B7C",
+    "$argument": "Call_SetParentArgs",
+    "Script_SetParent": "fn_1_357304",
+    "$engine": "Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopEntityPointer PopName emptyName ReleaseName world Resolve"
+  },
+  "Script_SetEmitterSpawnRate": {
+    "SetSpawnRate": "fn_1_36AB54",
+    "$argument": "Script_SetEmitterSpawnRateArgs",
+    "Script_SetEmitterSpawnRate": "fn_1_36AF90",
+    "$engine": "Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopHandle world Resolve PopName PopFloat emptyName ReleaseName RetainName"
+  },
+  "Script_Jigsaw_GetPercentagePainted": {
+    "zero": "lbl_1_rodata_21348",
+    "GetJigsaw": "fn_1_1B724",
+    "PreviousPaintedFraction": "fn_1_374F7C",
+    "CurrentPaintedFraction": "fn_1_374EC8",
+    "$argument": "Jigsaw_GetPercentagePaintedArgs",
+    "Script_Jigsaw_GetPercentagePainted": "fn_1_375DA8",
+    "$engine": "Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopHandle world Resolve PushFloat"
+  },
+  "Script_GetChildEntityByName": {
+    "GetChildren": "fn_1_3620",
+    "FindChild": "fn_1_311E18",
+    "$argument": "CC_GetChildEntityByNameArgs",
+    "Script_GetChildEntityByName": "fn_1_3119FC",
+    "$engine": "Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopHandle world Resolve MakeHandle PushHandle emptyName PopName ReleaseName"
+  },
+  "Script_GetChildEntityByIndex": {
+    "GetChildren": "fn_1_3620",
+    "ChildAt": "fn_1_311F74",
+    "$argument": "CC_GetChildEntityByIndexArgs",
+    "Script_GetChildEntityByIndex": "fn_1_311BB0",
+    "$engine": "Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopHandle world Resolve MakeHandle PushHandle PopInt"
   }
 }

@@ -1,8 +1,8 @@
+#include "Entities/ChildList.h"
 #include "Components/WeaponComponent.h"
 #include "Scripting/ScriptArgs.h"
 
 typedef ComponentProperties Arsenal;
-struct ChildList;
 struct WeaponList {
     Weapon** data;
     unsigned short count, capacity;
@@ -16,10 +16,6 @@ extern int expectedArgs;
 extern PropertyDescriptor* activeWeapon;
 extern const float zero;
 Arsenal* GetArsenal(EntityView*);
-ChildList* GetChildren(EntityView*);
-JPSGeneralEntity* ChildAt(ChildList*, unsigned);
-JPSGeneralEntity* FindChild(ChildList*, const Name&);
-unsigned CountChildren(ChildList*);
 void InsertWeapon(WeaponList*, unsigned short, Weapon* const&);
 Handle GetActiveWeapon(Arsenal*);
 Handle GetEmptyWeapon(Arsenal*);

@@ -220,10 +220,10 @@ Offsets are hexadecimal and relative to the indicated REL section. Regenerate wi
 | `FreezeCamera` | [11604](../Code/Game/SceneApp/CameraController.cpp) | 12840 | 1BC6 |
 | `GetActiveWeapon` | [2FAF6C](../Code/Engine/Components/ArsenalComponent.cpp) | 2FB700 | 1F581 |
 | `GetAutoTarget_Player` | [90E28](../Code/Engine/Components/MickeyPlayerControllerComponent.cpp) | 91F64 | 7F69 |
-| `GetCamera` | 269FFC | 26F314 | 18B38 |
+| `GetCamera` | [269FFC](../Code/Engine/Scripting/EntityScripts.cpp) | 26F314 | 18B38 |
 | `GetCameraPosition` | [114EC](../Code/Game/SceneApp/CameraController.cpp) | 127F0 | 1BB4 |
-| `GetChildEntityByIndex` | 311BB0 | 311E00 | 20506 |
-| `GetChildEntityByName` | 3119FC | 311DB0 | 204F1 |
+| `GetChildEntityByIndex` | [311BB0](../Code/Engine/Scripting/ChildEntityScripts.cpp) | 311E00 | 20506 |
+| `GetChildEntityByName` | [3119FC](../Code/Engine/Scripting/ChildEntityScripts.cpp) | 311DB0 | 204F1 |
 | `GetCombatIntensityBias` | [26B4](../Code/Game/SceneApp/PlayerScore.cpp) | 2864 | 9FD |
 | `GetConfigVariableBool` | 26A69C | 26F454 | 18B73 |
 | `GetConfigVariableFloat` | 26A8D8 | 26F4A4 | 18B89 |
@@ -241,9 +241,9 @@ Offsets are hexadecimal and relative to the indicated REL section. Regenerate wi
 | `GetFacing` | [26B9F0](../Code/Engine/Scripting/WorldScripts.cpp) | 26F774 | 18C0E |
 | `GetGameTime` | [268E98](../Code/Engine/Scripting/WorldScripts.cpp) | 26EE64 | 18A89 |
 | `GetGlobal` | 209BA4 | 209FD8 | 150F0 |
-| `GetHeading` | 26C238 | 26F954 | 18C4E |
-| `GetHeadingToPosition` | 26C6D0 | 26FA44 | 18C77 |
-| `GetHeadingToTarget` | 26C540 | 26F9F4 | 18C64 |
+| `GetHeading` | [26C238](../Code/Engine/Scripting/TransformScripts.cpp) | 26F954 | 18C4E |
+| `GetHeadingToPosition` | [26C6D0](../Code/Engine/Scripting/TransformScripts.cpp) | 26FA44 | 18C77 |
+| `GetHeadingToTarget` | [26C540](../Code/Engine/Scripting/TransformScripts.cpp) | 26F9F4 | 18C64 |
 | `GetHealth` | [322634](../Code/Engine/Scripting/HealthScripts.cpp) | 3235A0 | 210DA |
 | `GetHeroPercent` | [15BC8](../Code/Game/SceneApp/PlayerScore.cpp) | 160F4 | 1D1B |
 | `GetIsQuestGiver` | [314C80](../Code/Game/SceneApp/QuestGiverScripts.cpp) | 315264 | 206BE |
@@ -266,7 +266,7 @@ Offsets are hexadecimal and relative to the indicated REL section. Regenerate wi
 | `GetPropertyEntity` | [26617C](../Code/Engine/Scripting/PropertyScripts.cpp) | 2687F8 | 184D6 |
 | `GetPropertyFloat` | [265470](../Code/Engine/Scripting/PropertyScripts.cpp) | 268668 | 18482 |
 | `GetPropertyInt` | [26582C](../Code/Engine/Scripting/PropertyScripts.cpp) | 268708 | 184A3 |
-| `GetPropertyScalar` | 26A2C4 | 26F3B4 | 18B49 |
+| `GetPropertyScalar` | [26A2C4](../Code/Engine/Scripting/EntityScripts.cpp) | 26F3B4 | 18B49 |
 | `GetPropertyString` | [265B24](../Code/Engine/Scripting/PropertyScripts.cpp) | 268758 | 184B2 |
 | `GetPropertyVector` | 265D10 | 2687A8 | 184C4 |
 | `GetRelativePrefabEntity` | 34DAB8 | 34EA14 | 21F5B |
@@ -308,7 +308,7 @@ Offsets are hexadecimal and relative to the indicated REL section. Regenerate wi
 | `IsOpponent` | [3C92B4](../Code/Engine/Scripting/TeamScripts.cpp) | 3C9838 | 25DDF |
 | `IsPlayer` | [269C10](../Code/Engine/Scripting/WorldScripts.cpp) | 26EFF4 | 18ACE |
 | `IsValidHandle` | [269EC4](../Code/Engine/Scripting/WorldScripts.cpp) | 26F094 | 18ADF |
-| `Jigsaw_GetPercentagePainted` | 375DA8 | 3761D4 | 2398B |
+| `Jigsaw_GetPercentagePainted` | [375DA8](../Code/Engine/Scripting/JigsawEvents.cpp) | 3761D4 | 2398B |
 | `JigsawStateChangedEvent_AmmoType` | [37606C](../Code/Engine/Scripting/JigsawEvents.cpp) | 376274 | 239C8 |
 | `JigsawStateChangedEvent_Position` | [375F64](../Code/Engine/Scripting/JigsawEvents.cpp) | 376224 | 239A7 |
 | `Kill` | [299180](../Code/Engine/Scripting/WorldScripts.cpp) | 299304 | 1A0FE |
@@ -424,7 +424,7 @@ Offsets are hexadecimal and relative to the indicated REL section. Regenerate wi
 | `SetDeliveryMethod` | [264A6C](../Code/Engine/Scripting/EntityScripts.cpp) | 268078 | 1831F |
 | `SetDrawSilhouettes` | [3A11C](../Code/Game/SceneApp/SceneScripts.cpp) | 3ABE4 | 441C |
 | `SetElementCount` | [2672B0](../Code/Engine/Scripting/PropertyScripts.cpp) | 268A78 | 183BD |
-| `SetEmitterSpawnRate` | 36AF90 | 36B22C | 23344 |
+| `SetEmitterSpawnRate` | [36AF90](../Code/Engine/Scripting/EntityEffectScripts.cpp) | 36B22C | 23344 |
 | `SetEndingGame` | [26C944](../Code/Engine/Scripting/WorldScripts.cpp) | 26FBD4 | 1888D |
 | `SetEntitiesToNotCollide` | [37B45C](../Code/Engine/Scripting/RigidBodyScripts.cpp) | 37B678 | 23CFA |
 | `SetExternalVelocity` | [30AAC8](../Code/Engine/Components/MotionScripts.cpp) | 30BA70 | 200C6 |
@@ -455,8 +455,8 @@ Offsets are hexadecimal and relative to the indicated REL section. Regenerate wi
 | `SetNPCState` | [2EA264](../Code/Engine/Animation/AnimationScripts.cpp) | 2F3C38 | 1F288 |
 | `SetOverrideTurnRate` | [30B780](../Code/Engine/Components/MotionScripts.cpp) | 30BD90 | 2016B |
 | `SetPaintMax` | [345938](../Code/Engine/Scripting/InventoryScripts.cpp) | 3461A0 | 21961 |
-| `SetParent` | 357304 | 357660 | 22458 |
-| `SetParentEntity` | 35714C | 357610 | 22448 |
+| `SetParent` | [357304](../Code/Engine/Scripting/EntityEffectScripts.cpp) | 357660 | 22458 |
+| `SetParentEntity` | [35714C](../Code/Engine/Scripting/EntityEffectScripts.cpp) | 357610 | 22448 |
 | `SetPercentGameSpeed` | [265368](../Code/Engine/Scripting/EntityScripts.cpp) | 2682F8 | 18399 |
 | `SetPhysicsVelocity` | 2625C0 | 2683E8 | 181E8 |
 | `SetPlayerSpawnTransform` | [2EF88](../Code/Game/SceneApp/SceneScripts.cpp) | 3A4B4 | 42E7 |

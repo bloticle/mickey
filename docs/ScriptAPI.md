@@ -220,10 +220,10 @@ Run `python -m tools.script_arguments` after rebuilding the engine index to refr
 | `FreezeCamera` | 0 | `MickeyCameraController_FreezeCamera` | `011604` | [CameraController.cpp](../Code/Game/SceneApp/CameraController.cpp) |
 | `GetActiveWeapon` | 1 | `Script_GetActiveWeapon` | `2FAF6C` | [ArsenalComponent.cpp](../Code/Engine/Components/ArsenalComponent.cpp) |
 | `GetAutoTarget_Player` | 0 | `MickeyPlayerController_GetAutoTarget` | `090E28` | [MickeyPlayerControllerComponent.cpp](../Code/Engine/Components/MickeyPlayerControllerComponent.cpp) |
-| `GetCamera` | 1 | `Call_GetCamera` | `269FFC` |  |
+| `GetCamera` | 1 | `Call_GetCamera` | `269FFC` | [EntityScripts.cpp](../Code/Engine/Scripting/EntityScripts.cpp) |
 | `GetCameraPosition` | 0 | `MickeyCameraController_GetCameraPosition` | `0114EC` | [CameraController.cpp](../Code/Game/SceneApp/CameraController.cpp) |
-| `GetChildEntityByIndex` | 2 | `CC_GetChildEntityByIndex` | `311BB0` |  |
-| `GetChildEntityByName` | 2 | `CC_GetChildEntityByName` | `3119FC` |  |
+| `GetChildEntityByIndex` | 2 | `CC_GetChildEntityByIndex` | `311BB0` | [ChildEntityScripts.cpp](../Code/Engine/Scripting/ChildEntityScripts.cpp) |
+| `GetChildEntityByName` | 2 | `CC_GetChildEntityByName` | `3119FC` | [ChildEntityScripts.cpp](../Code/Engine/Scripting/ChildEntityScripts.cpp) |
 | `GetCombatIntensityBias` | 0 | `CombatIntensity_GetBias` | `0026B4` | [PlayerScore.cpp](../Code/Game/SceneApp/PlayerScore.cpp) |
 | `GetConfigVariableBool` | 1 | `Call_GetConfigVariableBool` | `26A69C` |  |
 | `GetConfigVariableFloat` | 1 | `Call_GetConfigVariableFloat` | `26A8D8` |  |
@@ -241,9 +241,9 @@ Run `python -m tools.script_arguments` after rebuilding the engine index to refr
 | `GetFacing` | 1 | `Call_GetFacing` | `26B9F0` | [WorldScripts.cpp](../Code/Engine/Scripting/WorldScripts.cpp) |
 | `GetGameTime` | 0 | `CallF_GetDeltaTime` | `268E98` | [WorldScripts.cpp](../Code/Engine/Scripting/WorldScripts.cpp) |
 | `GetGlobal` | 1 | `ScriptGetGlobal` | `209BA4` |  |
-| `GetHeading` | 1 | `Call_GetHeading` | `26C238` |  |
-| `GetHeadingToPosition` | 2 | `Call_GetHeadingToPosition` | `26C6D0` |  |
-| `GetHeadingToTarget` | 2 | `Call_GetHeadingToTarget` | `26C540` |  |
+| `GetHeading` | 1 | `Call_GetHeading` | `26C238` | [TransformScripts.cpp](../Code/Engine/Scripting/TransformScripts.cpp) |
+| `GetHeadingToPosition` | 2 | `Call_GetHeadingToPosition` | `26C6D0` | [TransformScripts.cpp](../Code/Engine/Scripting/TransformScripts.cpp) |
+| `GetHeadingToTarget` | 2 | `Call_GetHeadingToTarget` | `26C540` | [TransformScripts.cpp](../Code/Engine/Scripting/TransformScripts.cpp) |
 | `GetHealth` | 1 | `Script_GetHealth` | `322634` | [HealthScripts.cpp](../Code/Engine/Scripting/HealthScripts.cpp) |
 | `GetHeroPercent` | 1 |  | `015BC8` | [PlayerScore.cpp](../Code/Game/SceneApp/PlayerScore.cpp) |
 | `GetIsQuestGiver` | 1 | `Script_GetIsQuestGiver` | `314C80` | [QuestGiverScripts.cpp](../Code/Game/SceneApp/QuestGiverScripts.cpp) |
@@ -266,7 +266,7 @@ Run `python -m tools.script_arguments` after rebuilding the engine index to refr
 | `GetPropertyEntity` | 2 or 3 |  | `26617C` | [PropertyScripts.cpp](../Code/Engine/Scripting/PropertyScripts.cpp) |
 | `GetPropertyFloat` | 2 or 3 |  | `265470` | [PropertyScripts.cpp](../Code/Engine/Scripting/PropertyScripts.cpp) |
 | `GetPropertyInt` | 2 or 3 |  | `26582C` | [PropertyScripts.cpp](../Code/Engine/Scripting/PropertyScripts.cpp) |
-| `GetPropertyScalar` | 2 | `Call_GetPropertyScalar` | `26A2C4` |  |
+| `GetPropertyScalar` | 2 | `Call_GetPropertyScalar` | `26A2C4` | [EntityScripts.cpp](../Code/Engine/Scripting/EntityScripts.cpp) |
 | `GetPropertyString` | 2 or 3 |  | `265B24` | [PropertyScripts.cpp](../Code/Engine/Scripting/PropertyScripts.cpp) |
 | `GetPropertyVector` | 2 or 3 |  | `265D10` |  |
 | `GetRelativePrefabEntity` | 2 | `Script_GetRelativePrefabEntity` | `34DAB8` |  |
@@ -308,7 +308,7 @@ Run `python -m tools.script_arguments` after rebuilding the engine index to refr
 | `IsOpponent` | 2 | `TeamComponent_IsOpponent` | `3C92B4` | [TeamScripts.cpp](../Code/Engine/Scripting/TeamScripts.cpp) |
 | `IsPlayer` | 1 | `Script_IsPlayerCharacter` | `269C10` | [WorldScripts.cpp](../Code/Engine/Scripting/WorldScripts.cpp) |
 | `IsValidHandle` | 1 | `Script_IsValidHandle` | `269EC4` | [WorldScripts.cpp](../Code/Engine/Scripting/WorldScripts.cpp) |
-| `Jigsaw_GetPercentagePainted` | 1 |  | `375DA8` |  |
+| `Jigsaw_GetPercentagePainted` | 1 |  | `375DA8` | [JigsawEvents.cpp](../Code/Engine/Scripting/JigsawEvents.cpp) |
 | `JigsawStateChangedEvent_AmmoType` | 1 |  | `37606C` | [JigsawEvents.cpp](../Code/Engine/Scripting/JigsawEvents.cpp) |
 | `JigsawStateChangedEvent_Position` | 1 |  | `375F64` | [JigsawEvents.cpp](../Code/Engine/Scripting/JigsawEvents.cpp) |
 | `Kill` | 1 | `Script_Kill` | `299180` | [WorldScripts.cpp](../Code/Engine/Scripting/WorldScripts.cpp) |
@@ -424,7 +424,7 @@ Run `python -m tools.script_arguments` after rebuilding the engine index to refr
 | `SetDeliveryMethod` | 2 |  | `264A6C` | [EntityScripts.cpp](../Code/Engine/Scripting/EntityScripts.cpp) |
 | `SetDrawSilhouettes` | 1 | `SceneApp::IScriptSetDrawSilhouettes` | `03A11C` | [SceneScripts.cpp](../Code/Game/SceneApp/SceneScripts.cpp) |
 | `SetElementCount` | 3 |  | `2672B0` | [PropertyScripts.cpp](../Code/Engine/Scripting/PropertyScripts.cpp) |
-| `SetEmitterSpawnRate` | 3 | `Script_SetEmitterSpawnRate` | `36AF90` |  |
+| `SetEmitterSpawnRate` | 3 | `Script_SetEmitterSpawnRate` | `36AF90` | [EntityEffectScripts.cpp](../Code/Engine/Scripting/EntityEffectScripts.cpp) |
 | `SetEndingGame` | 1 |  | `26C944` | [WorldScripts.cpp](../Code/Engine/Scripting/WorldScripts.cpp) |
 | `SetEntitiesToNotCollide` | 2 | `CharacterRigidBody_SetEntitiesToNotCollide` | `37B45C` | [RigidBodyScripts.cpp](../Code/Engine/Scripting/RigidBodyScripts.cpp) |
 | `SetExternalVelocity` | 3 | `Script_SetExternalVelocity` | `30AAC8` | [MotionScripts.cpp](../Code/Engine/Components/MotionScripts.cpp) |
@@ -455,8 +455,8 @@ Run `python -m tools.script_arguments` after rebuilding the engine index to refr
 | `SetNPCState` | 2 | `Script_SetNPCState` | `2EA264` | [AnimationScripts.cpp](../Code/Engine/Animation/AnimationScripts.cpp) |
 | `SetOverrideTurnRate` | 2 | `Script_SetOverrideTurnRate` | `30B780` | [MotionScripts.cpp](../Code/Engine/Components/MotionScripts.cpp) |
 | `SetPaintMax` | 3 | `Script_SetPaintMax` | `345938` | [InventoryScripts.cpp](../Code/Engine/Scripting/InventoryScripts.cpp) |
-| `SetParent` | 2 | `Call_SetParent` | `357304` |  |
-| `SetParentEntity` | 2 | `Call_SetParentEntity` | `35714C` |  |
+| `SetParent` | 2 | `Call_SetParent` | `357304` | [EntityEffectScripts.cpp](../Code/Engine/Scripting/EntityEffectScripts.cpp) |
+| `SetParentEntity` | 2 | `Call_SetParentEntity` | `35714C` | [EntityEffectScripts.cpp](../Code/Engine/Scripting/EntityEffectScripts.cpp) |
 | `SetPercentGameSpeed` | 1 |  | `265368` | [EntityScripts.cpp](../Code/Engine/Scripting/EntityScripts.cpp) |
 | `SetPhysicsVelocity` | 4 |  | `2625C0` |  |
 | `SetPlayerSpawnTransform` | 1 | `SceneApp::IScriptSetPlayerSpawnTransform` | `02EF88` | [SceneScripts.cpp](../Code/Game/SceneApp/SceneScripts.cpp) |

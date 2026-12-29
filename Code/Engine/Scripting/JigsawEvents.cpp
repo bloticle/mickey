@@ -33,4 +33,39 @@ int Script_JigsawStateChangedEvent_AmmoType(ScriptState* state) {
     return 1;
 }
 #endif
+
+struct Jigsaw;
+extern const float zero;
+Jigsaw* GetJigsaw(EntityView*);
+float PreviousPaintedFraction(Jigsaw*);
+float CurrentPaintedFraction(Jigsaw*);
+void PushFloat(ScriptArgs*, float);
+
+#ifdef RANGE_Script_Jigsaw_GetPercentagePainted
+int Script_Jigsaw_GetPercentagePainted(ScriptState* state) {
+    ScriptArgs args = {state};
+    CheckCount(args, 1, "Jigsaw_GetPercentagePainted", expectedArgs,
+               "Wrong number of arguments passed to %s - got %d, expected %d");
+    Handle owner;
+    PopHandle(&args, owner);
+    EntityView* entity = ResolveEntity(owner);
+    if (!entity) {
+        PushFloat(&args, zero);
+        PushFloat(&args, zero);
+        ReleaseArgs(&args, -1);
+        return 2;
+    }
+    Jigsaw* jigsaw = GetJigsaw(entity);
+    if (!jigsaw) {
+        PushFloat(&args, zero);
+        PushFloat(&args, zero);
+        ReleaseArgs(&args, -1);
+        return 2;
+    }
+    PushFloat(&args, PreviousPaintedFraction(jigsaw));
+    PushFloat(&args, CurrentPaintedFraction(jigsaw));
+    ReleaseArgs(&args, -1);
+    return 2;
+}
+#endif
 }

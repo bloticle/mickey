@@ -38,6 +38,10 @@ The [script index](ScriptCommands.md) connects each registration to its handler.
 
 | Commands | Wii behavior |
 | --- | --- |
+| [GetChildEntityByName and GetChildEntityByIndex](../Code/Engine/Scripting/ChildEntityScripts.cpp) | Both return a single handle. It stays zero if the owner, child list, or requested child is missing. |
+| [SetParentEntity and SetParent](../Code/Engine/Scripting/EntityEffectScripts.cpp) | One takes a parent handle and the other looks up a parent by name. Both pass the resolved general entity to the parent component, including a null pointer when lookup fails. |
+| [GetHeading](../Code/Engine/Scripting/TransformScripts.cpp) | The command reads basis axis 2 and computes `atan2(x, z)`. It returns no script values for a missing entity. |
+| [Jigsaw_GetPercentagePainted](../Code/Engine/Scripting/JigsawEvents.cpp) | The first result is the stored fraction at offset 0x88. The second counts painted pieces and divides by the total. A missing owner or component returns two zeros. |
 | [UseTurret and UnuseTurret](../Code/Game/SceneApp/GameStateScripts.cpp) | Both default the transition parameter to 1.0. UseTurret also defaults its optional flag to true. UnuseTurret consumes the handle but forwards only the float to game state. |
 | [AudioSetSwitch and AudioSetState](../Code/Engine/Scripting/AudioPlaybackScripts.cpp) | Both take a handle and two names. Only the switch resolves the handle and passes an entity to the audio system. |
 | [SplineFollower_ClearDeadEndFlag and SplineFollower_ClearStopPosition](../Code/Engine/Scripting/SplineScripts.cpp) | Both return false if either the owner or its follower is missing. On success each clears one condition and returns true. |

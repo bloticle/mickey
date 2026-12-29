@@ -1,3 +1,5 @@
+#include "Entities/ChildList.h"
+#include "Entities/EntityProperties.h"
 #include "Components/ShooterComponent.h"
 #include "Components/Collider.h"
 #include "Scripting/ScriptArgs.h"
@@ -33,7 +35,9 @@ struct Constraint : ComponentProperties {
 };
 struct Camera : Unresolved<0x310, 0x340, ComponentProperties> {
     virtual void Control(EntityView*, float) = 0;
-    char unknown2C[0x90];
+    char unknown2C[0x10];
+    EntityView* target;
+    char unknown40[0x7C];
     Constraint* constraint;
 };
 struct MotionController : Disableable {
@@ -74,9 +78,6 @@ Trigger* GetAlternateTrigger(EntityView*);
 Handle FindEntity(World*, const Name&);
 Camera* GetCamera(EntityView*);
 ComponentProperties* GetCameraControl(EntityView*);
-ChildList* GetChildren(EntityView*);
-JPSGeneralEntity* ChildAt(ChildList*, unsigned);
-unsigned CountChildren(ChildList*);
 EntityData* GetData(EntityView*);
 
 inline EntityView* Player() {
@@ -820,6 +821,53 @@ int Script_ApplyTorque(ScriptState* state) {
         ApplyTorque(controller, torque, JPSGeneralEntity_GetDeltaTime(controller->owner));
     ReleaseArgs(&args, -1);
     return 0;
+}
+#endif
+
+extern const float zeroScalar;
+
+#ifdef RANGE_Script_GetCamera
+int Script_GetCamera(ScriptState* state) {
+    ScriptArgs args = {state};
+    CheckCount(args, 1, "Call_GetCamera", expectedArgs,
+               "Wrong number of arguments passed to %s - got %d, expected %d");
+    Handle owner;
+    PopHandle(&args, owner);
+    EntityView* entity = ResolveEntity(owner);
+    if (entity) {
+        EntityView* target = 0;
+        Camera* camera = GetCamera(entity);
+        if (camera) target = camera->target;
+        PushHandle(&args, HandleFor(target));
+        ReleaseArgs(&args, -1);
+        return 1;
+    }
+    ReleaseArgs(&args, -1);
+    return 0;
+}
+#endif
+
+#ifdef RANGE_Script_GetPropertyScalar
+int Script_GetPropertyScalar(ScriptState* state) {
+    ScriptArgs args = {state};
+    CheckCount(args, 2, "Call_GetPropertyScalar", expectedArgs,
+               "Wrong number of arguments passed to %s - got %d, expected %d");
+    Handle owner;
+    Name property = {emptyName};
+    PopName(&args, property);
+    PopHandle(&args, owner);
+    EntityView* entity = ResolveEntity(owner);
+    if (!entity) {
+        ReleaseName(&property);
+        ReleaseArgs(&args, -1);
+        return 0;
+    }
+    float value = zeroScalar;
+    static_cast<EntityReader*>(entity)->ReadFloat(property, value, 0);
+    PushFloat(&args, value);
+    ReleaseName(&property);
+    ReleaseArgs(&args, -1);
+    return 1;
 }
 #endif
 }

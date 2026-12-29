@@ -936,7 +936,8 @@
   ],
   "Code/Engine/Scripting/JigsawEvents.cpp": [
     "Script_JigsawStateChangedEvent_Position",
-    "Script_JigsawStateChangedEvent_AmmoType"
+    "Script_JigsawStateChangedEvent_AmmoType",
+    "Script_Jigsaw_GetPercentagePainted"
   ],
   "Code/Game/AI/BrainMovement.cpp": [
     "Script_QueueBrainEvent",
@@ -1203,7 +1204,9 @@
     "Script_ZeroCharacterVelocity",
     "Script_SetConstraintEntities",
     "Script_GetConstraintEntity",
-    "ConstraintEndpoints"
+    "ConstraintEndpoints",
+    "Script_GetCamera",
+    "Script_GetPropertyScalar"
   ],
   "Code/Engine/Scripting/PropertyScripts.cpp": [
     "Script_GetPropertyFloat",
@@ -2084,7 +2087,10 @@
     "Script_StartEmitters",
     "Script_StopEmitters",
     "Script_ClearParent",
-    "Script_PlayerPickup_SetPendingActivation"
+    "Script_PlayerPickup_SetPendingActivation",
+    "Script_SetParentEntity",
+    "Script_SetParent",
+    "Script_SetEmitterSpawnRate"
   ],
   "Code/Engine/Scripting/SplineScripts.cpp": [
     "Script_SplineFollower_SetDisabled",
@@ -2104,5 +2110,14 @@
   "Code/Engine/Scripting/TeamScripts.cpp": [
     "Script_GetCurrentTeam",
     "Script_IsOpponent"
+  ],
+  "Code/Engine/Scripting/TransformScripts.cpp": [
+    "Script_GetHeadingToTarget",
+    "Script_GetHeadingToPosition",
+    "Script_GetHeading"
+  ],
+  "Code/Engine/Scripting/ChildEntityScripts.cpp": [
+    "Script_GetChildEntityByName",
+    "Script_GetChildEntityByIndex"
   ]
 }
