@@ -1,0 +1,31 @@
+{
+  "Code/Game/SceneApp/SceneSettings.cpp": {
+    "module": "rel",
+    "defines": {
+      "scene": "lbl_1_bss_11120",
+      "settings": "lbl_1_bss_FFA8",
+      "FindSetting": "fn_1_149F94",
+      "minimum": "lbl_1_rodata_10BDC",
+      "maximum": "lbl_1_rodata_10BE0",
+      "LoadBloom": "fn_1_256794",
+      "LoadEntityDimensions": "fn_1_296098"
+    },
+    "units": {
+      "LoadBloom": {
+        "start": "0x256794",
+        "end": "0x2572b0",
+        "defines": {
+          "RANGE_LoadBloom": "1"
+        }
+      },
+      "LoadEntityDimensions": {
+        "start": "0x296098",
+        "end": "0x296670",
+        "defines": {
+          "RANGE_LoadEntityDimensions": "1"
+        }
+      }
+    },
+    "pool": "lbl_1_rodata_115AC"
+  }
+}

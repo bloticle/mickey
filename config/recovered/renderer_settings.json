@@ -1,0 +1,27 @@
+{
+  "Code/Game/SceneApp/RendererSettings.cpp": {
+    "module": "rel",
+    "defines": {
+      "settings": "lbl_1_bss_FFA8",
+      "FindSetting": "fn_1_149F94",
+      "minimum": "lbl_1_rodata_10BDC",
+      "maximum": "lbl_1_rodata_10BE0",
+      "defaults": "lbl_1_rodata_10B90",
+      "ready": "lbl_807678D0",
+      "CreateRenderer": "fn_1_173E8C",
+      "ComponentCable": "fn_805ABBE0",
+      "SetGamma": "fn_80516534",
+      "LoadRenderer": "fn_1_252B08"
+    },
+    "units": {
+      "LoadRenderer": {
+        "start": "0x252b08",
+        "end": "0x252dc0",
+        "defines": {
+          "RANGE_LoadRenderer": "1"
+        }
+      }
+    },
+    "pool": "lbl_1_rodata_115AC"
+  }
+}

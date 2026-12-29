@@ -200,6 +200,7 @@ Start with the [behavior index](BehaviorNames.md). Each settings link follows th
 
 * [Charge attacks](../Code/Game/AI/BehaviorSettings.cpp#L85) can change how vulnerable the attacker is to paint, thinner and knockback during a charge. The loader also sets the fallback time for relinquishing the attack slot to `5000.f`.
 * [Crawler spin](../Code/Game/AI/EnemySettings.cpp#L173) starts with the common attack settings. It reads the paint-in effects when the shared list is empty and binds the spin's speed and distance settings.
+* [Kamikaze chase](../Code/Game/AI/BlotlingSettings.cpp#L203) loads ordinary chase settings first. Its bomb timer defaults to `6.f`. Two blend stages start at `0.3f` and `0.7f`, with target blends of `0.5f` and `1.0f`. These are fallback values and individual encounters can override them.
 
 ## Conversation cameras
 

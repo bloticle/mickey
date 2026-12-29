@@ -1,0 +1,155 @@
+{
+  "Code/Game/SceneApp/MovieLifecycle.cpp": {
+    "module": "rel",
+    "defines": {
+      "RemoveLayer": "fn_1_20BE70",
+      "BindLayer": "fn_1_20D1C0",
+      "BindPass": "fn_1_20D214",
+      "ShutdownMovie": "fn_1_20B924",
+      "ClearImages": "fn_1_20BC5C",
+      "ResizeImages": "fn_1_20BC68",
+      "ResetMovie": "fn_1_20C24C",
+      "InitMovie": "fn_1_20C700",
+      "InitArray": "fn_1_2B1E08",
+      "arrayTable": "lbl_1_data_8930",
+      "movieArrayTable": "lbl_1_data_11358",
+      "GrowMovies": "fn_1_2A1BA8",
+      "CreateMovies": "fn_1_2A1BDC",
+      "RemoveNode": "fn_1_20BF80",
+      "InitMovieArray": "fn_1_20D318"
+    },
+    "units": {
+      "ScreenClearImages": {
+        "start": "0x20bc5c",
+        "end": "0x20bc68",
+        "defines": {
+          "RANGE_ScreenClearImages": "1"
+        },
+        "flags": []
+      },
+      "ScreenResetMovie": {
+        "start": "0x20c24c",
+        "end": "0x20c344",
+        "defines": {
+          "RANGE_ScreenResetMovie": "1"
+        },
+        "flags": [
+          "-use_lmw_stmw",
+          "on"
+        ]
+      },
+      "ScreenInitMovieArray": {
+        "start": "0x20d318",
+        "end": "0x20d404",
+        "defines": {
+          "RANGE_ScreenInitMovieArray": "1"
+        },
+        "flags": []
+      },
+      "ScreenRemoveLayer": {
+        "start": "0x20be70",
+        "end": "0x20bf80",
+        "defines": {
+          "RANGE_ScreenRemoveLayer": "1"
+        },
+        "flags": []
+      }
+    },
+    "pool": "lbl_1_rodata_115AC"
+  },
+  "Code/Engine/Localization/TextDictionary.cpp": {
+    "module": "rel",
+    "defines": {
+      "FindLanguage": "fn_1_21AB3C",
+      "translatorTable": "lbl_1_data_11160",
+      "baseTable": "lbl_1_data_11388",
+      "SetLanguages": "fn_1_21AA08",
+      "InitTranslator": "fn_1_21B354",
+      "InitTranslatorBase": "fn_1_21B39C",
+      "Narrow": "fn_1_21B5F4",
+      "Decode": "fn_1_21B630",
+      "ReadCharacter": "fn_1_21B68C",
+      "settings": "lbl_1_bss_FFA8",
+      "locale": "lbl_1_bss_1D02C",
+      "lower": "lbl_1_rodata_10BDC",
+      "upper": "lbl_1_rodata_10BE0",
+      "GetSetting": "fn_1_149F94",
+      "Translate": "fn_1_21AEF8",
+      "InitString": "fn_804B36D4",
+      "TrimLeft": "fn_804B4050",
+      "TrimRight": "fn_804B4144",
+      "Length": "fn_804B37EC",
+      "Text": "fn_804B4548",
+      "Left": "fn_804B4C60",
+      "SetString": "fn_804B4828",
+      "FreeString": "fn_804B3790",
+      "InitCapacity": "fn_804B3638",
+      "FormatString": "fn_804B4550",
+      "SetTranslation": "fn_800CDF4C",
+      "TranslateMovie": "fn_1_21B414",
+      "NormalizeKey": "fn_804B3FB4"
+    },
+    "units": {
+      "ScreenSetLanguages": {
+        "start": "0x21aa08",
+        "end": "0x21aaf8",
+        "defines": {
+          "RANGE_ScreenSetLanguages": "1"
+        },
+        "flags": [
+          "-use_lmw_stmw",
+          "on"
+        ]
+      },
+      "ScreenInitTranslator": {
+        "start": "0x21b354",
+        "end": "0x21b39c",
+        "defines": {
+          "RANGE_ScreenInitTranslator": "1"
+        },
+        "flags": []
+      },
+      "ScreenInitTranslatorBase": {
+        "start": "0x21b39c",
+        "end": "0x21b3b8",
+        "defines": {
+          "RANGE_ScreenInitTranslatorBase": "1"
+        },
+        "flags": []
+      },
+      "ScreenNarrow": {
+        "start": "0x21b5f4",
+        "end": "0x21b630",
+        "defines": {
+          "RANGE_ScreenNarrow": "1"
+        },
+        "flags": []
+      },
+      "ScreenDecode": {
+        "start": "0x21b630",
+        "end": "0x21b68c",
+        "defines": {
+          "RANGE_ScreenDecode": "1"
+        },
+        "flags": []
+      },
+      "ScreenReadCharacter": {
+        "start": "0x21b68c",
+        "end": "0x21b7d0",
+        "defines": {
+          "RANGE_ScreenReadCharacter": "1"
+        },
+        "flags": []
+      },
+      "ScreenTranslateMovie": {
+        "start": "0x21b414",
+        "end": "0x21b5f4",
+        "defines": {
+          "RANGE_ScreenTranslateMovie": "1"
+        },
+        "flags": []
+      }
+    },
+    "pool": "lbl_1_rodata_115AC"
+  }
+}

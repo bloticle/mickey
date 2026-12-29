@@ -12,7 +12,7 @@ The settings column follows the function pointer at table offset 0x10. Links ope
 | AnvilDamageReaction | 5869 | 5A444 | 475C | [LoadHideReaction](../Code/Game/AI/EnemySettings.cpp#L319) |
 | AttackAttraction | 125C7 | 19D774 | 13EC0 | [LoadAttackMove](../Code/Game/AI/BehaviorSettings.cpp#L47) |
 | BeetleworxCannonBerserk | 4AE5 | 3EB28 | 5324 | [LoadBerserk](../Code/Game/AI/EnemySettings.cpp#L41) |
-| BeetleworxCannonPaintThin | 4D29 | 42C50 | 5280 | 42F4C |
+| BeetleworxCannonPaintThin | 4D29 | 42C50 | 5280 | [LoadPaintThin](../Code/Game/AI/BlotlingSettings.cpp#L39) |
 | BeetleworxCannonRangedAttack | 4DD7 | 44410 | 3CD0 | [LoadFiringPattern](../Code/Game/AI/EnemySettings.cpp#L99) |
 | BeetleworxCannonScare | 509B | 47AC8 | 3D88 | [LoadScare](../Code/Game/AI/EnemySettings.cpp#L144) |
 | BeetleworxCrawlerSpin | 50CD | 4844C | 51DC | [LoadCrawlerSpin](../Code/Game/AI/EnemySettings.cpp#L173) |
@@ -22,12 +22,12 @@ The settings column follows the function pointer at table offset 0x10. Links ope
 | BeetleworxMeleeThinnedAttack | 5480 | 50648 | 4F98 | [LoadThinned](../Code/Game/AI/EnemySettings.cpp#L243) |
 | BeetleworxShared | 550A | 52510 | 4F34 | 527A4 |
 | BlotTentacleForcedRetraction | 5E0B | 65E04 | 447C | 12E4F4 |
-| BlotTentacleReachOut | 5E47 | 6659C | 4418 | 66748 |
+| BlotTentacleReachOut | 5E47 | 6659C | 4418 | [LoadTentacleReach](../Code/Game/AI/BlotlingSettings.cpp#L144) |
 | BlotTentacleSweep | 5EEC | 674E8 | 43B4 | [LoadSweepArc](../Code/Game/AI/EnemySettings.cpp#L373) |
-| BunnyChildrenFat | 5567 | 52C00 | 4ED0 | 52DF0 |
+| BunnyChildrenFat | 5567 | 52C00 | 4ED0 | [LoadFat](../Code/Game/AI/BlotlingSettings.cpp#L62) |
 | BunnyChildrenFleeMickey | 5580 | 5321C | 4E6C | [LoadFlee](../Code/Game/AI/EnemySettings.cpp#L273) |
-| BunnyChildrenHinderMovement | 559D | 53850 | 4E08 | 53AE4 |
-| BunnyChildrenSpatterMeld | 5657 | 55704 | 4DA4 | 55870 |
+| BunnyChildrenHinderMovement | 559D | 53850 | 4E08 | [LoadCarry](../Code/Game/AI/BlotlingSettings.cpp#L81) |
+| BunnyChildrenSpatterMeld | 5657 | 55704 | 4DA4 | [LoadMeld](../Code/Game/AI/BlotlingSettings.cpp#L101) |
 | BunnyChildrenWatchAttraction | 56A6 | 569A4 | 4D40 | [LoadAttraction](../Code/Game/AI/BehaviorSettings.cpp#L375) |
 | ChargeAttack | 126FB | 19F58C | 143A0 | [LoadCharge](../Code/Game/AI/BehaviorSettings.cpp#L85) |
 | ChaseTarget | 128A2 | 1A2168 | 14A78 | [LoadChase](../Code/Game/AI/BehaviorSettings.cpp#L138) |
@@ -56,7 +56,7 @@ The settings column follows the function pointer at table offset 0x10. Links ope
 | PlayingCardSuitSetup | 58BA | 5B8F0 | 42EC | 5BB10 |
 | RangedAttack | 12CA5 | 1ACAC0 | 14448 | [LoadRangedAttack](../Code/Game/AI/BehaviorSettings.cpp#L227) |
 | Repelled | 12D1C | 1AD8D8 | 146C0 | 1ADB10 |
-| RobotArmGeneral | 5983 | 5C890 | 3BA4 | 5CA94 |
+| RobotArmGeneral | 5983 | 5C890 | 3BA4 | [LoadSweep](../Code/Game/AI/BlotlingSettings.cpp#L347) |
 | RunHome | 12D7B | 1AE534 | 145F8 | [LoadRunHome](../Code/Game/AI/BehaviorSettings.cpp#L245) |
 | ScriptedIdle | 1325F | 1B8768 | 13CCC | 12E4F4 |
 | ScriptedMove | 1326C | 1B8A04 | 13D30 | 12E4F4 |
@@ -66,7 +66,7 @@ The settings column follows the function pointer at table offset 0x10. Links ope
 | SpinDamageReaction | 5856 | 5A2A4 | 47F0 | [LoadStimReaction](../Code/Game/AI/EnemySettings.cpp#L295) |
 | SplinePatrol | 12E49 | 1AF884 | 140E4 | [LoadSplinePatrol](../Code/Game/AI/BehaviorSettings.cpp#L299) |
 | StandIdle | 12EAC | 1B0D6C | 147A0 | 12E4F4 |
-| Stomped | 4229 | 5B208 | 44E0 | 5B40C |
+| Stomped | 4229 | 5B208 | 44E0 | [LoadStunReaction](../Code/Game/AI/BlotlingSettings.cpp#L117) |
 | StuckInGeometry | 12E92 | 1B0728 | 13D94 | [LoadIdle](../Code/Game/AI/BehaviorSettings.cpp#L313) |
 | Stunned | 12EB6 | 1B0F74 | 1465C | 12E4F4 |
 | TeamSwitch | 12EBE | 1B1324 | 13F4C | 1B15B4 |
@@ -79,12 +79,32 @@ The settings column follows the function pointer at table offset 0x10. Links ope
 | TheBlobPhysicalHitReaction | 5BFF | 618C4 | 46E0 | [LoadStimReaction](../Code/Game/AI/EnemySettings.cpp#L295) |
 | TheBlobThinnerBallAttack | 5C1A | 61C20 | 45B0 | 61F64 |
 | TheBlobVacuum | 5CC3 | 63308 | 4C30 | [LoadVacuum](../Code/Game/AI/EnemySettings.cpp#L344) |
-| TheBlobWatchAttraction | 5DE7 | 65A30 | 4548 | 65BF0 |
+| TheBlobWatchAttraction | 5DE7 | 65A30 | 4548 | [LoadExitAttraction](../Code/Game/AI/BlotlingSettings.cpp#L130) |
 | ThinnerDamageReaction | 5811 | 59DBC | 4964 | [LoadStimReaction](../Code/Game/AI/EnemySettings.cpp#L295) |
 | TronPete | 7664 | 10A784 | 386C | [LoadAttack](../Code/Game/AI/BehaviorSettings.cpp#L7) |
 | Vend | 13279 | 1B8F0C | 13BA0 | [LoadSell](../Code/Game/AI/BehaviorSettings.cpp#L430) |
 | Wander | 12FE6 | 1B3158 | 14804 | [LoadWander](../Code/Game/AI/BehaviorSettings.cpp#L347) |
 | WatchAttraction | 13058 | 1B4674 | 14724 | [LoadAttraction](../Code/Game/AI/BehaviorSettings.cpp#L375) |
+
+## Names from a single virtual getter
+
+These initializers store the literal in the same location read by slot 0x30.
+
+| Name | Literal (.rodata) | Getter (.text) | Dispatch table (.data) | Settings (.text) |
+| --- | ---: | ---: | ---: | --- |
+| ShadowBlotInhale | D6CD | FBAC0 | 3580 | FC078 |
+| ShadowBlotGround | D60C | F9EEC | 3624 | [LoadAttack](../Code/Game/AI/BehaviorSettings.cpp#L7) |
+| ShadowBlot | CC0F | EF380 | 36B0 | [LoadAttack](../Code/Game/AI/BehaviorSettings.cpp#L7) |
+| ZombieVulnerability | ED9D | 110398 | 3484 | 12E4F4 |
+| AnimatronicHook | ECF1 | 10DA54 | 34E8 | [LoadAttack](../Code/Game/AI/BehaviorSettings.cpp#L7) |
+| KamikazeCountdown | AE9E | CDADC | 3E68 | [LoadWindupPlayback](../Code/Game/AI/BlotlingSettings.cpp#L245) |
+| KamikazePassiveReaction | AF89 | CF2C8 | 3ECC | [LoadReactionInterval](../Code/Game/AI/BlotlingSettings.cpp#L264) |
+| KamikazeScare | AFB6 | CF940 | 3F48 | [LoadScarePlayback](../Code/Game/AI/BlotlingSettings.cpp#L277) |
+| KamikazeChase | ADC8 | CBF00 | 3FAC | [LoadBombChase](../Code/Game/AI/BlotlingSettings.cpp#L203) |
+| Docile | AD02 | C9B08 | 4010 | 12E4F4 |
+| BlotlingPuddle | AD09 | CA080 | 4074 | [LoadPuddle](../Code/Game/AI/BlotlingSettings.cpp#L170) |
+| FodderBlotlingSpotEnemy | AD50 | CB184 | 40D8 | [LoadAlarmMode](../Code/Game/AI/BlotlingSettings.cpp#L184) |
+| FodderBlotlingWander | AD8A | CB934 | 413C | [LoadWander](../Code/Game/AI/BehaviorSettings.cpp#L347) |
 
 ## Brain behavior lookups
 

@@ -45,6 +45,32 @@ def recover():
     return tables
 
 
+def name_literal(name, table, module, text, refs, pool, pointers):
+    """Check the interned name copied by the virtual getter against its initializer."""
+    getter = pointers.get(table + 0x30)
+    if not getter or getter[:3] != (module, 1, 1):
+        return None
+    method = getter[3]
+    storage = refs.get(method + 16)
+    base = refs.get(method + 76)
+    if not storage or storage[:3] != (module, 8, 6) or not base or base[:3] != (module, 2, 6):
+        return None
+    if refs.get(method + 96) != storage:
+        return None
+    # Names far into the pool need an extra addis before the signed addi.
+    pc = method + 88
+    offset = base[3]
+    if text[pc:pc+2] == b'\x3c\x63':
+        offset += int.from_bytes(text[pc+2:pc+4], 'big') << 16
+        pc += 12
+    if text[pc:pc+2] != b'\x38\x63':
+        return None
+    offset += int.from_bytes(text[pc+2:pc+4], 'big', signed=True)
+    if pool.startswith(name.encode('ascii') + b'\0', offset):
+        return offset
+    return None
+
+
 def behavior_lookups():
     """Follow the factory and name methods of the same retail dispatch table."""
     from tools.rel_diff import reference
@@ -71,26 +97,8 @@ def behavior_lookups():
             raise ValueError(f'Unexpected factory in {key}')
         matches = []
         for table in by_factory.get(factory, []):
-            getter = pointers.get(table + 0x30)
-            if not getter or getter[:3] != (module, 1, 1):
-                continue
-            method = getter[3]
-            storage = refs.get(method + 16)
-            base = refs.get(method + 76)
-            if not storage or storage[:3] != (module, 8, 6) or not base or base[:3] != (module, 2, 6):
-                continue
-            if refs.get(method + 96) != storage:
-                continue
-            # The Shadow Blot names need an extra addis before the signed addi.
-            pc = method + 88
-            offset = base[3]
-            if text[pc:pc+2] == b'\x3c\x63':
-                offset += int.from_bytes(text[pc+2:pc+4], 'big') << 16
-                pc += 12
-            if text[pc:pc+2] != b'\x38\x63':
-                continue
-            offset += int.from_bytes(text[pc+2:pc+4], 'big', signed=True)
-            if pool.startswith(name.encode('ascii') + b'\0', offset):
+            offset = name_literal(name, table, module, text, refs, pool, pointers)
+            if offset is not None:
                 matches.append((table, offset))
         if len(matches) != 1:
             raise ValueError(f'{key} has {len(matches)} matching dispatch tables')
@@ -113,8 +121,7 @@ def main():
     from tools.recovered import load
     loaders = {row['start']: (unit, row['source']) for unit, row in load().items()
                if row['module'] == 'rel' and unit.startswith('Load')}
-    for label, (base, getter, name, methods) in sorted(tables.items()):
-        address = methods[0x10]
+    def loader(address):
         settings = f'{address:X}'
         if address in loaders:
             unit, source = loaders[address]
@@ -122,7 +129,33 @@ def main():
                 if re.match(rf'void {unit}\(.*\) {{', line):
                     settings = f'[{unit}](../{source}#L{number})'
                     break
+        return settings
+
+    for label, (base, getter, name, methods) in sorted(tables.items()):
+        settings = loader(methods[0x10])
         lines.append(f'| {label} | {name:X} | {getter:X} | {base:X} | {settings} |')
+    from tools.rel_diff import reference
+    from tools.float_properties import descriptor_data
+    module, text, refs, symbols = reference()
+    pool, pointers = descriptor_data()
+    groups = json.loads(Path('config/behavior_dispatch.json').read_text())['groups']
+    lines += ['', '## Names from a single virtual getter', '',
+              'These initializers store the literal in the same location read by slot 0x30.', '',
+              '| Name | Literal (.rodata) | Getter (.text) | Dispatch table (.data) | Settings (.text) |',
+              '| --- | ---: | ---: | ---: | --- |']
+    count = len(tables)
+    for group in groups.values():
+        for label, spec in group.items():
+            if label in tables or 'overrides' not in spec:
+                continue
+            base = symbols[spec['table']][2]
+            count += 1
+            offset = name_literal(label, base, module, text, refs, pool, pointers)
+            if offset is None:
+                raise ValueError(f'Unconfirmed name for {label}')
+            getter = pointers[base + 0x30][3]
+            settings = loader(pointers[base + 0x10][3])
+            lines.append(f'| {label} | {offset:X} | {getter:X} | {base:X} | {settings} |')
     lines += ['', '## Brain behavior lookups', '',
               'The [lookup loop](../Code/Game/AI/BehaviorLookup.cpp) compares a factory address with the result of the virtual method at table offset 0x08. The method at 0x30 and the adjacent name initializer identify the behavior through shared storage.', '',
               '| Behavior | Lookup (.text) | Factory (.text) | Table (.data) | Name (.rodata) |',
@@ -138,7 +171,7 @@ def main():
         offsets = (0x1C,0x20,0x24,0x4C,0x50,0x5C,0x70) if label == 'BeetleworxCrawlerSpin' else (0x24,0x68,0x6C,0x70,0x74)
         lines.append(f'- **{label}** ' + ', '.join(f'`+{i:02X} → {methods[i]:X}`' for i in offsets if i in methods))
     Path('docs/BehaviorNames.md').write_text('\n'.join(lines)+'\n', encoding='utf-8')
-    print(len(tables), 'retail behavior tables traced')
+    print(count, 'retail behavior tables traced')
 
 
 if __name__ == '__main__':

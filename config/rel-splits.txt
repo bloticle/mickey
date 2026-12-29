@@ -34265,3 +34265,144 @@ Code/Game/SceneApp/ScreenDestroyPass.cpp:
 
 Code/Game/SceneApp/ScreenRenderPass.cpp:
     .text start:0x00210B38 end:0x00210DA0
+
+Code/Game/AI/BehaviorTable_ZombieVulnerability.cpp:
+    .data start:0x00003478 end:0x000034E8
+
+Code/Game/AI/BehaviorTable_AnimatronicHook.cpp:
+    .data start:0x000034E8 end:0x00003580
+
+Code/Game/AI/BehaviorTable_KamikazeCountdown.cpp:
+    .data start:0x00003E68 end:0x00003F48
+
+Code/Game/AI/BehaviorTable_KamikazeScare.cpp:
+    .data start:0x00003F48 end:0x00004010
+
+Code/Game/AI/BehaviorTable_Docile.cpp:
+    .data start:0x00004010 end:0x000040D8
+
+Code/Game/AI/BehaviorTable_FodderBlotlingSpotEnemy.cpp:
+    .data start:0x000040D8 end:0x000041A8
+
+Code/Game/AI/LoadPaintThin.cpp:
+    .text start:0x00042F4C end:0x000435BC
+
+Code/Game/AI/LoadFat.cpp:
+    .text start:0x00052DF0 end:0x00052F50
+
+Code/Game/AI/LoadCarry.cpp:
+    .text start:0x00053AE4 end:0x00053D44
+
+Code/Game/AI/LoadMeld.cpp:
+    .text start:0x00055870 end:0x000559AC
+
+Code/Game/AI/LoadMood.cpp:
+    .text start:0x00056EA0 end:0x000572F4
+
+Code/Game/AI/LoadStunReaction.cpp:
+    .text start:0x0005B40C end:0x0005B5CC
+
+Code/Game/AI/LoadSweep.cpp:
+    .text start:0x0005CA94 end:0x0005CE48
+
+Code/Game/AI/LoadExitAttraction.cpp:
+    .text start:0x00065BF0 end:0x00065D54
+
+Code/Game/AI/LoadTentacleReach.cpp:
+    .text start:0x00066748 end:0x00066824
+
+Code/Game/AI/LoadTentacleHide.cpp:
+    .text start:0x00066C10 end:0x00066CA8
+
+Code/Game/AI/LoadPuddle.cpp:
+    .text start:0x000CA3C4 end:0x000CA6A8
+
+Code/Game/AI/LoadAlarmMode.cpp:
+    .text start:0x000CB314 end:0x000CB3F8
+
+Code/Game/AI/LoadBombChase.cpp:
+    .text start:0x000CC1C8 end:0x000CCB5C
+
+Code/Game/AI/LoadAnvilAwake.cpp:
+    .text start:0x000CD260 end:0x000CD61C
+
+Code/Game/AI/LoadWindupPlayback.cpp:
+    .text start:0x000CDE00 end:0x000CE8AC
+
+Code/Game/AI/LoadReactionInterval.cpp:
+    .text start:0x000CF484 end:0x000CF5E8
+
+Code/Game/AI/LoadScarePlayback.cpp:
+    .text start:0x000CFDB8 end:0x000D016C
+
+Code/Game/AI/LoadSwoop.cpp:
+    .text start:0x001079BC end:0x00107B2C
+
+Code/Game/SceneApp/LoadFloat.cpp:
+    .text start:0x001E92C0 end:0x001E9340
+
+Code/Game/SceneApp/LoadBool.cpp:
+    .text start:0x001E9340 end:0x001E93BC
+
+Code/Game/SceneApp/LoadInt.cpp:
+    .text start:0x001E93BC end:0x001E9438
+
+Code/Game/SceneApp/LoadUnsigned.cpp:
+    .text start:0x001E9438 end:0x001E94B4
+
+Code/Game/SceneApp/LoadShort.cpp:
+    .text start:0x001E94B4 end:0x001E9530
+
+Code/Game/SceneApp/LoadUShort.cpp:
+    .text start:0x001E9530 end:0x001E95AC
+
+Code/Game/SceneApp/ScreenClearImages.cpp:
+    .text start:0x0020BC5C end:0x0020BC68
+
+Code/Game/SceneApp/ScreenRemoveLayer.cpp:
+    .text start:0x0020BE70 end:0x0020BF80
+
+Code/Game/SceneApp/ScreenResetMovie.cpp:
+    .text start:0x0020C24C end:0x0020C344
+
+Code/Game/SceneApp/ScreenInitMovieArray.cpp:
+    .text start:0x0020D318 end:0x0020D404
+
+Code/Engine/Localization/ScreenSetLanguages.cpp:
+    .text start:0x0021AA08 end:0x0021AAF8
+
+Code/Engine/Localization/ScreenInitTranslator.cpp:
+    .text start:0x0021B354 end:0x0021B39C
+
+Code/Engine/Localization/ScreenInitTranslatorBase.cpp:
+    .text start:0x0021B39C end:0x0021B3B8
+
+Code/Engine/Localization/ScreenTranslateMovie.cpp:
+    .text start:0x0021B414 end:0x0021B5F4
+
+Code/Engine/Localization/ScreenNarrow.cpp:
+    .text start:0x0021B5F4 end:0x0021B630
+
+Code/Engine/Localization/ScreenDecode.cpp:
+    .text start:0x0021B630 end:0x0021B68C
+
+Code/Engine/Localization/ScreenReadCharacter.cpp:
+    .text start:0x0021B68C end:0x0021B7D0
+
+Code/Game/SceneApp/LoadRenderer.cpp:
+    .text start:0x00252B08 end:0x00252DC0
+
+Code/Game/SceneApp/LoadBloom.cpp:
+    .text start:0x00256794 end:0x002572B0
+
+Code/Game/SceneApp/LoadEntityDimensions.cpp:
+    .text start:0x00296098 end:0x00296670
+
+Code/Game/SceneApp/CompactSamples.cpp:
+    .text start:0x00318A0C end:0x00318A90
+
+Code/Game/SceneApp/InitSamples.cpp:
+    .text start:0x00318A94 end:0x00318B9C
+
+Code/Game/SceneApp/GrowSamples.cpp:
+    .text start:0x00318B9C end:0x00318C38

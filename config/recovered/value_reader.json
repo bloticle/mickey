@@ -1,0 +1,65 @@
+{
+  "Code/Game/SceneApp/ValueReader.cpp": {
+    "module": "rel",
+    "defines": {
+      "AllocateValue": "fn_8050031C",
+      "zero": "lbl_1_rodata_10B90",
+      "ReadFloat": "fn_1_1EFFC0",
+      "ReadBool": "fn_1_1EFFD4",
+      "ReadInt": "fn_1_1EFF84",
+      "ReadUnsigned": "fn_1_1EFF98",
+      "ReadShort": "fn_1_1EFFF0",
+      "ReadUShort": "fn_1_1F0000",
+      "LoadFloat": "fn_1_1E92C0",
+      "LoadBool": "fn_1_1E9340",
+      "LoadInt": "fn_1_1E93BC",
+      "LoadUnsigned": "fn_1_1E9438",
+      "LoadShort": "fn_1_1E94B4",
+      "LoadUShort": "fn_1_1E9530"
+    },
+    "units": {
+      "LoadFloat": {
+        "start": "0x1e92c0",
+        "end": "0x1e9340",
+        "defines": {
+          "RANGE_LoadFloat": "1"
+        }
+      },
+      "LoadBool": {
+        "start": "0x1e9340",
+        "end": "0x1e93bc",
+        "defines": {
+          "RANGE_LoadBool": "1"
+        }
+      },
+      "LoadInt": {
+        "start": "0x1e93bc",
+        "end": "0x1e9438",
+        "defines": {
+          "RANGE_LoadInt": "1"
+        }
+      },
+      "LoadUnsigned": {
+        "start": "0x1e9438",
+        "end": "0x1e94b4",
+        "defines": {
+          "RANGE_LoadUnsigned": "1"
+        }
+      },
+      "LoadShort": {
+        "start": "0x1e94b4",
+        "end": "0x1e9530",
+        "defines": {
+          "RANGE_LoadShort": "1"
+        }
+      },
+      "LoadUShort": {
+        "start": "0x1e9530",
+        "end": "0x1e95ac",
+        "defines": {
+          "RANGE_LoadUShort": "1"
+        }
+      }
+    }
+  }
+}

@@ -2126,6 +2126,218 @@
           "fn_1_29F11C"
         ]
       }
+    },
+    "ZombieVulnerability": {
+      "lbl_1_data_3478": {
+        "table": "lbl_1_data_3478",
+        "extra": [
+          "fn_1_3E54C"
+        ]
+      },
+      "ZombieVulnerability": {
+        "table": "lbl_1_data_3484",
+        "overrides": {
+          "GetFactory": "fn_1_12E4E0",
+          "Unknown14": "fn_1_1104E0",
+          "Unknown20": "fn_1_11059C",
+          "Unknown24": "fn_1_1105A4",
+          "GetName": "fn_1_110398",
+          "Destroy": "fn_1_114D2C",
+          "Unknown4C": "fn_1_12E524",
+          "Update": "fn_1_1105AC",
+          "OnAnyEvent": "fn_1_1105B4"
+        }
+      }
+    },
+    "AnimatronicHook": {
+      "AnimatronicHook": {
+        "table": "lbl_1_data_34E8",
+        "overrides": {
+          "GetFactory": "fn_1_12E4B8",
+          "LoadSettings": "fn_1_19EC04",
+          "Unknown14": "fn_1_10DBFC",
+          "CanRun": "fn_1_10DF3C",
+          "Unknown20": "fn_1_10DF34",
+          "Unknown24": "fn_1_19ED90",
+          "GetName": "fn_1_10DA54",
+          "Destroy": "fn_1_114D88",
+          "Requirement": "fn_1_12E4C4",
+          "Unknown4C": "fn_1_10DFA0",
+          "Exit": "fn_1_10E824",
+          "Update": "fn_1_10DFA4",
+          "OnEvent": "fn_1_19F32C",
+          "OnAnyEvent": "fn_1_10E874"
+        },
+        "extra": [
+          "fn_1_19EF30",
+          "fn_1_19F100",
+          "fn_1_19F044",
+          "fn_1_19F034",
+          "fn_1_19EF38",
+          "fn_1_10DF98",
+          "fn_1_12E4CC",
+          "fn_1_12E4D4",
+          "fn_1_12E4DC",
+          "fn_1_19F080"
+        ]
+      },
+      "lbl_1_data_3574": {
+        "table": "lbl_1_data_3574",
+        "extra": [
+          "fn_1_10FF1C"
+        ]
+      }
+    },
+    "KamikazeCountdown": {
+      "KamikazeCountdown": {
+        "table": "lbl_1_data_3E68",
+        "overrides": {
+          "GetFactory": "fn_1_12E330",
+          "LoadSettings": "fn_1_CDE00",
+          "Unknown14": "fn_1_CE8AC",
+          "Unknown20": "fn_1_CE938",
+          "Unknown24": "fn_1_CE950",
+          "GetName": "fn_1_CDADC",
+          "Destroy": "fn_1_116070",
+          "Requirement": "fn_1_CDDF8",
+          "Unknown4C": "fn_1_CED40",
+          "Exit": "fn_1_CEE74",
+          "Update": "fn_1_CEA2C",
+          "OnEvent": "fn_1_CEF18",
+          "OnAnyEvent": "fn_1_CEEF0"
+        }
+      },
+      "KamikazePassiveReaction": {
+        "table": "lbl_1_data_3ECC",
+        "overrides": {
+          "GetFactory": "fn_1_12E324",
+          "LoadSettings": "fn_1_CF484",
+          "Unknown14": "fn_1_CF5E8",
+          "Unknown20": "fn_1_CF864",
+          "Unknown24": "fn_1_CF86C",
+          "GetName": "fn_1_CF2C8",
+          "Destroy": "fn_1_1163B0",
+          "Unknown4C": "fn_1_12E524",
+          "Update": "fn_1_CF874",
+          "OnAnyEvent": "fn_1_CF6E4"
+        },
+        "interfaces": [
+          [
+            "fn_1_1430B4",
+            "fn_1_1430AC",
+            "fn_1_1F4C00",
+            "fn_1_CF87C"
+          ]
+        ]
+      }
+    },
+    "KamikazeScare": {
+      "KamikazeScare": {
+        "table": "lbl_1_data_3F48",
+        "overrides": {
+          "GetFactory": "fn_1_12E318",
+          "LoadSettings": "fn_1_CFDB8",
+          "Unknown20": "fn_1_D016C",
+          "Unknown24": "fn_1_D0174",
+          "GetName": "fn_1_CF940",
+          "Destroy": "fn_1_116488",
+          "Unknown4C": "fn_1_CFBC4",
+          "Exit": "fn_1_CFD5C",
+          "Update": "fn_1_D0234"
+        }
+      },
+      "KamikazeChase": {
+        "table": "lbl_1_data_3FAC",
+        "overrides": {
+          "GetFactory": "fn_1_12E30C",
+          "LoadSettings": "fn_1_CC1C8",
+          "Unknown14": "fn_1_CCB5C",
+          "CanRun": "fn_1_1A2E6C",
+          "Unknown20": "fn_1_1A3DCC",
+          "Unknown24": "fn_1_1A2EF0",
+          "Unknown2C": "fn_1_1A3FF8",
+          "GetName": "fn_1_CBF00",
+          "Unknown38": "fn_1_1A4000",
+          "Configure": "fn_1_1A2490",
+          "Destroy": "fn_1_1165E8",
+          "UpdateBackground": "fn_1_CCD2C",
+          "Unknown4C": "fn_1_CCC08",
+          "Exit": "fn_1_1A3CA0",
+          "Update": "fn_1_CCC9C",
+          "OnTaskFinished": "fn_1_1A3D48"
+        }
+      }
+    },
+    "Docile": {
+      "Docile": {
+        "table": "lbl_1_data_4010",
+        "overrides": {
+          "GetFactory": "fn_1_12E300",
+          "Unknown14": "fn_1_C9C78",
+          "CanRun": "fn_1_C9CE8",
+          "Unknown20": "fn_1_C9CE0",
+          "Unknown24": "fn_1_C9D74",
+          "GetName": "fn_1_C9B08",
+          "Destroy": "fn_1_116B60",
+          "Unknown4C": "fn_1_C9D8C",
+          "Exit": "fn_1_C9DFC",
+          "Update": "fn_1_C9D84",
+          "OnAnyEvent": "fn_1_C9EA0"
+        }
+      },
+      "BlotlingPuddle": {
+        "table": "lbl_1_data_4074",
+        "overrides": {
+          "GetFactory": "fn_1_12E2F4",
+          "LoadSettings": "fn_1_CA3C4",
+          "Unknown14": "fn_1_CA6A8",
+          "Unknown20": "fn_1_CA78C",
+          "Unknown24": "fn_1_CA794",
+          "GetName": "fn_1_CA080",
+          "Destroy": "fn_1_CA280",
+          "Unknown4C": "fn_1_CAA5C",
+          "Exit": "fn_1_CA9B8",
+          "Update": "fn_1_CA7A8",
+          "OnAnyEvent": "fn_1_CAB64"
+        }
+      }
+    },
+    "FodderBlotlingSpotEnemy": {
+      "FodderBlotlingSpotEnemy": {
+        "table": "lbl_1_data_40D8",
+        "overrides": {
+          "GetFactory": "fn_1_12E2E8",
+          "LoadSettings": "fn_1_CB314",
+          "Unknown20": "fn_1_CB3F8",
+          "Unknown24": "fn_1_CB400",
+          "Unknown28": "fn_1_CB8E8",
+          "GetName": "fn_1_CB184",
+          "Destroy": "fn_1_116BBC",
+          "Unknown4C": "fn_1_CB50C",
+          "Exit": "fn_1_CB718",
+          "Update": "fn_1_CB758"
+        }
+      },
+      "FodderBlotlingWander": {
+        "table": "lbl_1_data_413C",
+        "overrides": {
+          "GetFactory": "fn_1_12E2DC",
+          "LoadSettings": "fn_1_1B34B0",
+          "Unknown14": "fn_1_1B3E14",
+          "Unknown20": "fn_1_1B3E6C",
+          "Unknown24": "fn_1_1B3E74",
+          "GetName": "fn_1_CB934",
+          "Destroy": "fn_1_116C18",
+          "Unknown4C": "fn_1_1B3E8C",
+          "Exit": "fn_1_1B43F0",
+          "Update": "fn_1_1B3FC0",
+          "OnEvent": "fn_1_1B3F6C"
+        },
+        "extra": [
+          "fn_1_CBD8C",
+          "fn_1_CBE24"
+        ]
+      }
     }
   }
 }

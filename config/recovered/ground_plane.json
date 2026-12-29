@@ -1,0 +1,36 @@
+{
+  "Code/Game/SceneApp/GroundPlane.cpp": {
+    "module": "rel",
+    "defines": {
+      "GrowSamples": "fn_1_318B9C",
+      "InitSamples": "fn_1_318A94",
+      "Allocate": "fn_1_32F0E4",
+      "Resize": "fn_1_32F0B0",
+      "Free": "fn_1_2A1434",
+      "CompactSamples": "fn_1_318A0C"
+    },
+    "units": {
+      "InitSamples": {
+        "start": "0x318a94",
+        "end": "0x318b9c",
+        "defines": {
+          "RANGE_InitSamples": "1"
+        }
+      },
+      "GrowSamples": {
+        "start": "0x318b9c",
+        "end": "0x318c38",
+        "defines": {
+          "RANGE_GrowSamples": "1"
+        }
+      },
+      "CompactSamples": {
+        "start": "0x318a0c",
+        "end": "0x318a90",
+        "defines": {
+          "RANGE_ResetSamples": "1"
+        }
+      }
+    }
+  }
+}
