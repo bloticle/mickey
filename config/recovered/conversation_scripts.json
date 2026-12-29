@@ -1,0 +1,316 @@
+{
+  "Code/Engine/Scripting/ConversationSequence.cpp": {
+    "module": "rel",
+    "pool": "lbl_1_rodata_115AC",
+    "defines": {
+      "Count": "fn_1_278298",
+      "ScriptError": "fn_1_2782A0",
+      "InitMessage": "fn_1_146020",
+      "AppendString": "fn_1_146B50",
+      "AppendInt": "fn_1_1471D4",
+      "GetMessage": "fn_1_146AAC",
+      "ReleaseMessage": "fn_1_146064",
+      "PopHandle": "fn_1_278AA8",
+      "world": "lbl_1_bss_111C0",
+      "Resolve": "fn_1_1238F4",
+      "PopBool": "fn_1_27853C",
+      "emptyName": "lbl_80696390",
+      "stopArgs": "lbl_1_data_10280",
+      "blockingArgs": "lbl_1_data_10284",
+      "zero": "lbl_1_rodata_10B90",
+      "fadeMinimum": "lbl_1_rodata_10BDC",
+      "fadeMaximum": "lbl_1_rodata_10BE0",
+      "brainEventType": "lbl_1_data_8FC8",
+      "conversationEventType": "lbl_1_data_12468",
+      "speakerEventType": "lbl_1_data_13650",
+      "eventType": "lbl_1_data_9510",
+      "manager": "lbl_1_bss_22A88",
+      "settings": "lbl_1_bss_FFA8",
+      "directory": "lbl_1_bss_1CFC8",
+      "SendEvent": "fn_1_1F3FCC",
+      "DestroyName": "fn_1_714",
+      "DestroyEvent": "fn_1_193C",
+      "IsActive": "fn_1_2838E8",
+      "GetDialog": "fn_1_282BC0",
+      "GetOverlay": "fn_1_1D9E88",
+      "GetSetting": "fn_1_149F94",
+      "StartSequence": "fn_1_27AA90",
+      "StepAt": "fn_1_27A9E0",
+      "StepCount": "fn_1_27A9F0",
+      "IsBlocking": "fn_1_27AA2C",
+      "IsPassive": "fn_1_27AA3C",
+      "IsUnskippable": "fn_1_27AA00",
+      "GetActor": "fn_1_283D4C",
+      "StepName": "fn_1_27A1BC",
+      "FinishSequence": "fn_1_2842C4",
+      "InsertFrame": "fn_1_2845A4",
+      "SetSequenceFlag": "fn_1_282FB0",
+      "SetDialogFlag": "fn_1_282FE4",
+      "Script_StopConversation": "fn_1_28339C",
+      "Script_BlockingConvoEvent": "fn_1_283544",
+      "InitConversation": "fn_1_283890",
+      "ResetConversation": "fn_1_2838F0",
+      "SetConversationSpeaker": "fn_1_2839B4",
+      "GetRootSequence": "fn_1_283D54",
+      "SelectSequence": "fn_1_283D74",
+      "StopSequence": "fn_1_283FA0",
+      "SkipConversation": "fn_1_284044",
+      "BeginConversation": "fn_1_284140",
+      "EndConversation": "fn_1_284214",
+      "HideConversation": "fn_1_284444",
+      "JumpToStep": "fn_1_2844BC",
+      "PushSequence": "fn_1_28453C",
+      "PopSequence": "fn_1_2847F0",
+      "RemoveFrame": "fn_1_28485C",
+      "SequenceName": "fn_1_27A9D4",
+      "GetSequence": "fn_1_2AAC8C",
+      "NamesFor": "fn_1_2AB634",
+      "HasNames": "fn_1_2AB820",
+      "NotifyRegistration": "fn_1_282FD8",
+      "BindSequence": "fn_1_27AAF4",
+      "InsertName": "fn_1_3014",
+      "CopyEntry": "fn_1_2817A0",
+      "DestroyEntry": "fn_1_280BCC",
+      "RoleActors": "fn_1_2ABDF8",
+      "InsertActor": "fn_1_4A290",
+      "HasRole": "fn_1_2ABFF0",
+      "EraseRole": "fn_1_2ABEEC",
+      "GetQuestGiver": "fn_1_68E98",
+      "GetFriendlyNameKey": "fn_1_314850",
+      "RetainName": "fn_1_1128",
+      "ReleaseName": "fn_1_ABC",
+      "Intern": "fn_8046F6C0",
+      "CanStart": "fn_1_2819F8",
+      "Priority": "fn_1_27AA0C",
+      "InsertEntry": "fn_1_28180C",
+      "SequenceRole": "fn_1_27A9D8",
+      "ChooseSequence": "fn_1_281B40",
+      "DestroyQueue": "fn_1_280AFC",
+      "IsQueued": "fn_1_28214C",
+      "IsPlaying": "fn_1_2821A0",
+      "ProcessSequenceEvent": "fn_1_282248",
+      "RegisterSequence": "fn_1_2822CC",
+      "RemoveQueuedEntry": "fn_1_282594",
+      "RegisterRole": "fn_1_282608",
+      "UnregisterRole": "fn_1_282644",
+      "GetFriendlyName": "fn_1_2828B0",
+      "StartOnRole": "fn_1_282BC8",
+      "StartNamedSequence": "fn_1_282D08",
+      "ForceNamedSequence": "fn_1_282E6C"
+    },
+    "units": {
+      "SetSequenceFlag": {
+        "start": "0x282fb0",
+        "end": "0x282fd8",
+        "defines": {
+          "RANGE_SetSequenceFlag": "1"
+        }
+      },
+      "SetDialogFlag": {
+        "start": "0x282fe4",
+        "end": "0x28300c",
+        "defines": {
+          "RANGE_SetDialogFlag": "1"
+        }
+      },
+      "Script_StopConversation": {
+        "start": "0x28339c",
+        "end": "0x283504",
+        "defines": {
+          "RANGE_Script_StopConversation": "1"
+        },
+        "flags": [
+          "-opt",
+          "noprop"
+        ]
+      },
+      "Script_BlockingConvoEvent": {
+        "start": "0x283544",
+        "end": "0x2836c4",
+        "defines": {
+          "RANGE_Script_BlockingConvoEvent": "1"
+        },
+        "flags": [
+          "-opt",
+          "noprop"
+        ]
+      },
+      "InitConversation": {
+        "start": "0x283890",
+        "end": "0x2838e8",
+        "defines": {
+          "RANGE_InitConversation": "1"
+        }
+      },
+      "ResetConversation": {
+        "start": "0x2838f0",
+        "end": "0x2839b4",
+        "defines": {
+          "RANGE_ResetConversation": "1"
+        }
+      },
+      "SetConversationSpeaker": {
+        "start": "0x2839b4",
+        "end": "0x283a84",
+        "defines": {
+          "RANGE_SetConversationSpeaker": "1"
+        },
+        "flags": [
+          "-opt",
+          "noprop"
+        ]
+      },
+      "GetRootSequence": {
+        "start": "0x283d54",
+        "end": "0x283d74",
+        "defines": {
+          "RANGE_GetRootSequence": "1"
+        },
+        "flags": [
+          "-opt",
+          "noprop"
+        ]
+      },
+      "SelectSequence": {
+        "start": "0x283d74",
+        "end": "0x283d80",
+        "defines": {
+          "RANGE_SelectSequence": "1"
+        }
+      },
+      "SkipConversation": {
+        "start": "0x284044",
+        "end": "0x284140",
+        "defines": {
+          "RANGE_SkipConversation": "1"
+        }
+      },
+      "BeginConversation": {
+        "start": "0x284140",
+        "end": "0x284214",
+        "defines": {
+          "RANGE_BeginConversation": "1"
+        },
+        "flags": [
+          "-opt",
+          "noprop"
+        ]
+      },
+      "EndConversation": {
+        "start": "0x284214",
+        "end": "0x2842c4",
+        "defines": {
+          "RANGE_EndConversation": "1"
+        },
+        "flags": [
+          "-opt",
+          "noprop"
+        ]
+      },
+      "HideConversation": {
+        "start": "0x284444",
+        "end": "0x2844bc",
+        "defines": {
+          "RANGE_HideConversation": "1"
+        }
+      },
+      "JumpToStep": {
+        "start": "0x2844bc",
+        "end": "0x28453c",
+        "defines": {
+          "RANGE_JumpToStep": "1"
+        }
+      },
+      "PushSequence": {
+        "start": "0x28453c",
+        "end": "0x2845a4",
+        "defines": {
+          "RANGE_PushSequence": "1"
+        },
+        "flags": [
+          "-opt",
+          "noprop"
+        ]
+      },
+      "PopSequence": {
+        "start": "0x2847f0",
+        "end": "0x28485c",
+        "defines": {
+          "RANGE_PopSequence": "1"
+        }
+      },
+      "IsQueued": {
+        "start": "0x28214c",
+        "end": "0x2821a0",
+        "defines": {
+          "RANGE_IsQueued": "1"
+        }
+      },
+      "IsPlaying": {
+        "start": "0x2821a0",
+        "end": "0x282248",
+        "defines": {
+          "RANGE_IsPlaying": "1"
+        },
+        "flags": ["-use_lmw_stmw", "on"]
+      },
+      "ProcessSequenceEvent": {
+        "start": "0x282248",
+        "end": "0x2822cc",
+        "defines": {
+          "RANGE_ProcessSequenceEvent": "1"
+        }
+      },
+      "RegisterSequence": {
+        "start": "0x2822cc",
+        "end": "0x282398",
+        "defines": {
+          "RANGE_RegisterSequence": "1"
+        }
+      },
+      "RegisterRole": {
+        "start": "0x282608",
+        "end": "0x282644",
+        "defines": {
+          "RANGE_RegisterRole": "1"
+        }
+      },
+      "GetFriendlyName": {
+        "start": "0x2828b0",
+        "end": "0x282958",
+        "defines": {
+          "RANGE_GetFriendlyName": "1"
+        }
+      },
+      "StartOnRole": {
+        "start": "0x282bc8",
+        "end": "0x282d08",
+        "defines": {
+          "RANGE_StartOnRole": "1"
+        },
+        "flags": [
+          "-use_lmw_stmw",
+          "on"
+        ]
+      },
+      "StartNamedSequence": {
+        "start": "0x282d08",
+        "end": "0x282e6c",
+        "defines": {
+          "RANGE_StartNamedSequence": "1"
+        }
+      },
+      "ForceNamedSequence": {
+        "start": "0x282e6c",
+        "end": "0x282fb0",
+        "defines": {
+          "RANGE_ForceNamedSequence": "1"
+        },
+        "flags": [
+          "-use_lmw_stmw",
+          "on"
+        ]
+      }
+    }
+  }
+}

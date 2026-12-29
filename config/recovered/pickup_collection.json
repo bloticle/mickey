@@ -1,0 +1,23 @@
+{
+  "Code/Engine/Components/PickupCollection.cpp": {
+    "module": "rel",
+    "defines": {
+      "eventTable": "lbl_1_data_9510",
+      "world": "lbl_1_bss_111C0",
+      "MakeHandle": "fn_1_12397C",
+      "directory": "lbl_1_bss_1CFC8",
+      "SendEvent": "fn_1_1F3FCC",
+      "RemoveByHandle": "fn_1_181DE4"
+    },
+    "units": {
+      "CompletePickup": {
+        "start": "0x38a00c",
+        "end": "0x38a0f8",
+        "defines": {
+          "RANGE_CompletePickup": "1",
+          "CompletePickup": "fn_1_38A00C"
+        }
+      }
+    }
+  }
+}

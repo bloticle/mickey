@@ -1,0 +1,74 @@
+{
+  "Code/Engine/Components/JPSLightComponent.cpp": {
+    "module": "rel",
+    "defines": {
+      "spotType": "lbl_807677D0",
+      "pi": "lbl_1_rodata_2136C",
+      "halfTurn": "lbl_1_rodata_21370",
+      "Cosine": "fn_80023F68",
+      "WriteColor": "fn_1_3999CC",
+      "WriteLightFloat": "fn_1_123D80",
+      "WriteType": "fn_1_1242A4",
+      "RebuildLight": "fn_1_34AE74",
+      "LIGHT_UPDATES": "1"
+    },
+    "units": {
+      "LightSetAmbient": {
+        "start": "0x34bb60",
+        "end": "0x34bbd0",
+        "defines": {
+          "RANGE_LightSetAmbient": "1",
+          "LightSetAmbient": "fn_1_34BB60"
+        }
+      },
+      "LightSetDiffuse": {
+        "start": "0x34bbd8",
+        "end": "0x34bc48",
+        "defines": {
+          "RANGE_LightSetDiffuse": "1",
+          "LightSetDiffuse": "fn_1_34BBD8"
+        }
+      },
+      "LightSetSpecular": {
+        "start": "0x34bc50",
+        "end": "0x34bcc0",
+        "defines": {
+          "RANGE_LightSetSpecular": "1",
+          "LightSetSpecular": "fn_1_34BC50"
+        }
+      },
+      "LightSetDimmer": {
+        "start": "0x34bcc8",
+        "end": "0x34bd28",
+        "defines": {
+          "RANGE_LightSetDimmer": "1",
+          "LightSetDimmer": "fn_1_34BCC8"
+        }
+      },
+      "LightSetInner": {
+        "start": "0x34bd74",
+        "end": "0x34be58",
+        "defines": {
+          "RANGE_LightSetInner": "1",
+          "LightSetInner": "fn_1_34BD74"
+        }
+      },
+      "LightSetOuter": {
+        "start": "0x34be60",
+        "end": "0x34bf44",
+        "defines": {
+          "RANGE_LightSetOuter": "1",
+          "LightSetOuter": "fn_1_34BE60"
+        }
+      },
+      "LightSetType": {
+        "start": "0x34bd30",
+        "end": "0x34bd6c",
+        "defines": {
+          "RANGE_LightSetType": "1",
+          "LightSetType": "fn_1_34BD30"
+        }
+      }
+    }
+  }
+}

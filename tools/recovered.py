@@ -267,11 +267,42 @@ def check(paths=None, only=None, workers=4):
     return units, passed
 
 
+def rel_export_errors(units, directory=Path('build/recovered')):
+    """Check incoming references too. Matching instructions can still export the wrong name."""
+    if not any(row['module'] == 'rel' for row in units.values()):
+        return
+    from check_rel import section
+    from tools.rel_diff import reference
+    module, _, _, symbols = reference()
+    expected = {}
+    for name, (owner, slot, address) in symbols.items():
+        if owner == module and slot == 1:
+            expected.setdefault(address, set()).add(name)
+    for unit, row in units.items():
+        if row['module'] != 'rel':
+            continue
+        obj = directory / (unit + '.o')
+        strings = section(obj, b'.strtab')
+        exports = {row['start']: set()}
+        for n, offset, _, info, _, area in iter_unpack('>IIIBBH', section(obj, b'.symtab')):
+            if not area or info not in (0x12, 0x22):  # defined global or weak function
+                continue
+            name = strings[n:].split(b'\0', 1)[0].decode()
+            exports.setdefault(row['start'] + offset, set()).add(name)
+        for address, names in exports.items():
+            labels = expected.get(address)
+            if labels and names.isdisjoint(labels):
+                yield f'{unit} at {address:X} exports {sorted(names)}, expected one of {sorted(labels)}'
+
+
 def integrate(paths=None, workers=4):
     all_units = load()
     units, passed = check(paths, workers=workers)
     if len(passed) != len(units):
         raise SystemExit('Remove or fix the failing units first')
+    errors = list(rel_export_errors(passed))
+    if errors:
+        raise SystemExit('\n'.join(errors))
     target_units = all_units if paths is None else units
     for module, path in SPLITS.items():
         text = path.read_text()

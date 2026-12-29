@@ -1,0 +1,108 @@
+{
+  "Code/Game/AI/BasicAIControllerComponent.cpp": {
+    "module": "rel",
+    "defines": {
+      "properties": "lbl_1_bss_27AC8",
+      "maxMoveSpeed": "lbl_1_bss_27B20",
+      "zero": "lbl_1_rodata_1A648",
+      "negativeOne": "lbl_1_rodata_1A660",
+      "aiManager": "lbl_1_bss_111CC",
+      "RemoveMotion": "fn_1_1870B4",
+      "ToPoint": "fn_1_23BB90",
+      "SetDirection": "fn_1_3000B8",
+      "GetBasisAxis": "fn_1_296FCC",
+      "GetMotionController": "fn_1_B858",
+      "UpdateDriver": "fn_1_306C40",
+      "DetachMotion": "fn_1_300024",
+      "SetDirectionVector": "fn_1_300078",
+      "SetMoveSpeed": "fn_1_300238",
+      "SetVerticalSpeed": "fn_1_3002B4",
+      "ResetControllerSpeed": "fn_1_300334",
+      "FaceOwnerDirection": "fn_1_30037C",
+      "GetInitialPatrolNode": "fn_1_3004C8",
+      "GetPatrolSpeed": "fn_1_300524",
+      "GetPatrolAnimation": "fn_1_300578",
+      "GetShouldFacePlayer": "fn_1_300618",
+      "RefreshSpeed": "fn_1_300B88"
+    },
+    "units": {
+      "DetachMotion": {
+        "start": "0x300024",
+        "end": "0x300078",
+        "defines": {
+          "RANGE_DetachMotion": "1"
+        }
+      },
+      "SetDirectionVector": {
+        "start": "0x300078",
+        "end": "0x3000b8",
+        "defines": {
+          "RANGE_SetDirectionVector": "1"
+        }
+      },
+      "SetMoveSpeed": {
+        "start": "0x300238",
+        "end": "0x3002b4",
+        "defines": {
+          "RANGE_SetMoveSpeed": "1"
+        }
+      },
+      "SetVerticalSpeed": {
+        "start": "0x3002b4",
+        "end": "0x300334",
+        "defines": {
+          "RANGE_SetVerticalSpeed": "1"
+        }
+      },
+      "ResetControllerSpeed": {
+        "start": "0x300334",
+        "end": "0x30037c",
+        "defines": {
+          "RANGE_ResetControllerSpeed": "1"
+        }
+      },
+      "FaceOwnerDirection": {
+        "start": "0x30037c",
+        "end": "0x3003e0",
+        "defines": {
+          "RANGE_FaceOwnerDirection": "1"
+        }
+      },
+      "GetInitialPatrolNode": {
+        "start": "0x3004c8",
+        "end": "0x300524",
+        "defines": {
+          "RANGE_GetInitialPatrolNode": "1"
+        }
+      },
+      "GetPatrolSpeed": {
+        "start": "0x300524",
+        "end": "0x300578",
+        "defines": {
+          "RANGE_GetPatrolSpeed": "1"
+        }
+      },
+      "GetPatrolAnimation": {
+        "start": "0x300578",
+        "end": "0x3005c8",
+        "defines": {
+          "RANGE_GetPatrolAnimation": "1"
+        }
+      },
+      "GetShouldFacePlayer": {
+        "start": "0x300618",
+        "end": "0x300668",
+        "defines": {
+          "RANGE_GetShouldFacePlayer": "1"
+        }
+      },
+      "RefreshSpeed": {
+        "start": "0x300b88",
+        "end": "0x300c78",
+        "defines": {
+          "RANGE_RefreshSpeed": "1"
+        }
+      }
+    }
+  }
+}

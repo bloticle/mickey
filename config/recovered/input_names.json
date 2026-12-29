@@ -1,0 +1,100 @@
+{
+  "Code/Engine/Input/InputNames.cpp": {
+    "module": "rel",
+    "pool": "lbl_1_rodata_115AC",
+    "defines": {
+      "CompareInput": "fn_80019340",
+      "availableControls": "lbl_1_rodata_10E14",
+      "EventName": "fn_1_2133E0",
+      "ValueName": "fn_1_2134D4",
+      "PlayerName": "fn_1_2135E0",
+      "MappingName": "fn_1_2136D4",
+      "ControlName": "fn_1_213748",
+      "ParseValue": "fn_1_21346C",
+      "ParseMapping": "fn_1_21366C",
+      "ParseControl": "fn_1_214E94",
+      "ParseEvent": "fn_1_213378",
+      "ParsePlayer": "fn_1_213578"
+    },
+    "units": {
+      "InputParseEvent": {
+        "start": "0x213378",
+        "end": "0x2133e0",
+        "defines": {
+          "RANGE_InputParseEvent": "1"
+        }
+      },
+      "InputEventName": {
+        "start": "0x2133e0",
+        "end": "0x21346c",
+        "defines": {
+          "RANGE_InputEventName": "1"
+        },
+        "flags": []
+      },
+      "InputParseValue": {
+        "start": "0x21346c",
+        "end": "0x2134d4",
+        "defines": {
+          "RANGE_InputParseValue": "1"
+        },
+        "flags": []
+      },
+      "InputValueName": {
+        "start": "0x2134d4",
+        "end": "0x213578",
+        "defines": {
+          "RANGE_InputValueName": "1"
+        },
+        "flags": []
+      },
+      "InputParsePlayer": {
+        "start": "0x213578",
+        "end": "0x2135e0",
+        "defines": {
+          "RANGE_InputParsePlayer": "1"
+        }
+      },
+      "InputPlayerName": {
+        "start": "0x2135e0",
+        "end": "0x21366c",
+        "defines": {
+          "RANGE_InputPlayerName": "1"
+        },
+        "flags": []
+      },
+      "InputParseMapping": {
+        "start": "0x21366c",
+        "end": "0x2136d4",
+        "defines": {
+          "RANGE_InputParseMapping": "1"
+        },
+        "flags": []
+      },
+      "InputMappingName": {
+        "start": "0x2136d4",
+        "end": "0x213748",
+        "defines": {
+          "RANGE_InputMappingName": "1"
+        },
+        "flags": []
+      },
+      "InputControlName": {
+        "start": "0x213748",
+        "end": "0x214e94",
+        "defines": {
+          "RANGE_InputControlName": "1"
+        },
+        "flags": []
+      },
+      "InputParseControl": {
+        "start": "0x214e94",
+        "end": "0x214f1c",
+        "defines": {
+          "RANGE_InputParseControl": "1"
+        },
+        "flags": []
+      }
+    }
+  }
+}

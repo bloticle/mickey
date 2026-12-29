@@ -132,7 +132,7 @@ Run `python -m tools.script_arguments` after rebuilding the engine index to refr
 | `ClearCameraHintSide` | 1 | `MickeyCameraController_ClearHintSide` | `00EA20` | [CameraController.cpp](../Code/Game/SceneApp/CameraController.cpp) |
 | `ClearCameraHintYaw` | 1 | `MickeyCameraController_ClearHintYaw` | `00E678` | [CameraController.cpp](../Code/Game/SceneApp/CameraController.cpp) |
 | `ClearCutSceneStack` | 0 | `MickeyCameraController_ClearCutContextStack` | `00FC70` | [CameraController.cpp](../Code/Game/SceneApp/CameraController.cpp) |
-| `ClearNextPatrolNode` | 1 |  | `301028` |  |
+| `ClearNextPatrolNode` | 1 |  | `301028` | [PatrolCommands.cpp](../Code/Game/AI/PatrolCommands.cpp) |
 | `ClearParent` | 1 | `Call_ClearParent` | `357490` | [EntityEffectScripts.cpp](../Code/Engine/Scripting/EntityEffectScripts.cpp) |
 | `Compare` | 1 | `Script_Compare` | `35D13C` | [LogicScripts.cpp](../Code/Engine/Scripting/LogicScripts.cpp) |
 | `CounterAdd` | 2 | `Script_CounterAdd` | `35DC68` | [LogicScripts.cpp](../Code/Engine/Scripting/LogicScripts.cpp) |
@@ -193,7 +193,7 @@ Run `python -m tools.script_arguments` after rebuilding the engine index to refr
 | `Event_Activator` | 1 | `Call_GetEventActivator` | `2692B4` | [EventScripts.cpp](../Code/Engine/Scripting/EventScripts.cpp) |
 | `Event_Instigator` | 1 | `Call_GetEventInstigator` | `2691A4` | [EventScripts.cpp](../Code/Engine/Scripting/EventScripts.cpp) |
 | `Exists` | 1 | `Call_Exists` | `26A18C` | [WorldScripts.cpp](../Code/Engine/Scripting/WorldScripts.cpp) |
-| `ExitCutscene` | 1 | `AI_ExitCutscene` | `184DDC` |  |
+| `ExitCutscene` | 1 | `AI_ExitCutscene` | `184DDC` | [BrainControl.cpp](../Code/Game/AI/BrainControl.cpp) |
 | `FaceEntity` | 2 | `AI_FaceEntity` | `184F90` |  |
 | `FacePoint` | 2 | `Script_FacePoint` | `2D53A4` |  |
 | `FallFromAir` | 1 | `Script_FallFromAir` | `30AD4C` | [MotionScripts.cpp](../Code/Engine/Components/MotionScripts.cpp) |
@@ -207,7 +207,7 @@ Run `python -m tools.script_arguments` after rebuilding the engine index to refr
 | `FireUser3` | 1 |  | `26CEC8` | [WorldScripts.cpp](../Code/Engine/Scripting/WorldScripts.cpp) |
 | `FireUser4` | 1 |  | `26D004` | [WorldScripts.cpp](../Code/Engine/Scripting/WorldScripts.cpp) |
 | `FireWeapon` | 1 | `Script_FireWeapon` | `3DB1D8` | [WeaponComponent.cpp](../Code/Engine/Components/WeaponComponent.cpp) |
-| `ForceKamikaze` | 1 | `Script_ForceKamikaze` | `2D4D68` |  |
+| `ForceKamikaze` | 1 | `Script_ForceKamikaze` | `2D4D68` | [PatrolCommands.cpp](../Code/Game/AI/PatrolCommands.cpp) |
 | `ForcePainted` | 1+ |  | `276578` | [PaintThinnerScripts.cpp](../Code/Engine/Scripting/PaintThinnerScripts.cpp) |
 | `ForcePaintedPop` | 1+ |  | `276858` | [PaintThinnerScripts.cpp](../Code/Engine/Scripting/PaintThinnerScripts.cpp) |
 | `ForceSequence` | 2 | `Script_ForceSequence` | `283270` | [SequenceScripts.cpp](../Code/Engine/Scripting/SequenceScripts.cpp) |
@@ -240,7 +240,7 @@ Run `python -m tools.script_arguments` after rebuilding the engine index to refr
 | `GetEntityGroupSize` | 1 |  | `26D614` | [WorldScripts.cpp](../Code/Engine/Scripting/WorldScripts.cpp) |
 | `GetFacing` | 1 | `Call_GetFacing` | `26B9F0` | [WorldScripts.cpp](../Code/Engine/Scripting/WorldScripts.cpp) |
 | `GetGameTime` | 0 | `CallF_GetDeltaTime` | `268E98` | [WorldScripts.cpp](../Code/Engine/Scripting/WorldScripts.cpp) |
-| `GetGlobal` | 1 | `ScriptGetGlobal` | `209BA4` |  |
+| `GetGlobal` | 1 | `ScriptGetGlobal` | `209BA4` | [GlobalDataManager.cpp](../Code/Game/SceneApp/GlobalDataManager.cpp) |
 | `GetHeading` | 1 | `Call_GetHeading` | `26C238` | [TransformScripts.cpp](../Code/Engine/Scripting/TransformScripts.cpp) |
 | `GetHeadingToPosition` | 2 | `Call_GetHeadingToPosition` | `26C6D0` | [TransformScripts.cpp](../Code/Engine/Scripting/TransformScripts.cpp) |
 | `GetHeadingToTarget` | 2 | `Call_GetHeadingToTarget` | `26C540` | [TransformScripts.cpp](../Code/Engine/Scripting/TransformScripts.cpp) |
@@ -320,7 +320,7 @@ Run `python -m tools.script_arguments` after rebuilding the engine index to refr
 | `LoadNIFImpl` | 1 |  | `039DCC` | [SceneScripts.cpp](../Code/Game/SceneApp/SceneScripts.cpp) |
 | `LoadSavedCameraOverride` | 0 | `MickeyCameraController_LoadCameraOverride` | `0113F4` | [CameraController.cpp](../Code/Game/SceneApp/CameraController.cpp) |
 | `LongBark` | - |  | `1E7310` |  |
-| `MakeNoticeableNoise` | - |  | `320650` |  |
+| `MakeNoticeableNoise` | - |  | `320650` | [AudioComponent.cpp](../Code/Engine/Components/AudioComponent.cpp) |
 | `MotionStateEvent_Instigator` | 1 |  | `1F4C1C` | [EventScripts.cpp](../Code/Engine/Scripting/EventScripts.cpp) |
 | `MotionStateEvent_State` | 1 |  | `1F4D2C` | [EventScripts.cpp](../Code/Engine/Scripting/EventScripts.cpp) |
 | `MoveScriptedReticleLocation` | - |  | `007A18` | [Hud.cpp](../Code/Game/SceneApp/Hud.cpp) |
@@ -384,13 +384,13 @@ Run `python -m tools.script_arguments` after rebuilding the engine index to refr
 | `RestartCurrentLevel` | 0 | `SceneApp::IScriptRestartLevel` | `02F7E8` | [SceneScripts.cpp](../Code/Game/SceneApp/SceneScripts.cpp) |
 | `RestoreShadowScale` | 1 | `RestoreShadowScale_Script` | `3B5C78` | [RenderScripts.cpp](../Code/Engine/Scripting/RenderScripts.cpp) |
 | `RestrictCutSceneInput` | 0 | `MickeyCameraController_PushCutContext` | `00FA80` | [CameraController.cpp](../Code/Game/SceneApp/CameraController.cpp) |
-| `ResumePatrol` | 1 |  | `301454` |  |
+| `ResumePatrol` | 1 |  | `301454` | [PatrolCommands.cpp](../Code/Game/AI/PatrolCommands.cpp) |
 | `ReturnToLastSolidGround` | 1 | `ScriptReturnToLastSolidGround` | `09C364` | [MickeyPlayerMotionControllerComponent.cpp](../Code/Engine/Components/MickeyPlayerMotionControllerComponent.cpp) |
 | `Reverse` | 1 |  | `26358C` |  |
-| `Rumble` | 2+ | `ScriptRumble` | `218B18` |  |
+| `Rumble` | 2+ | `ScriptRumble` | `218B18` | [InputManager.cpp](../Code/Engine/Input/InputManager.cpp) |
 | `SaveCurrentCameraOverride` | 0 | `MickeyCameraController_SaveCameraOverride` | `0111F4` | [CameraController.cpp](../Code/Game/SceneApp/CameraController.cpp) |
 | `SaveGameToMemory` | 1+ | `SceneApp::IScriptSaveCheckpoint` | `02F8E0` | [SceneScripts.cpp](../Code/Game/SceneApp/SceneScripts.cpp) |
-| `SaveQuestGlobal` | 1 | `ScriptSaveQuestGlobal` | `209D38` |  |
+| `SaveQuestGlobal` | 1 | `ScriptSaveQuestGlobal` | `209D38` | [GlobalDataManager.cpp](../Code/Game/SceneApp/GlobalDataManager.cpp) |
 | `Script_UnlockAllExtras` | 1 |  | `11333C` | [Collectibles.cpp](../Code/Game/SceneApp/Collectibles.cpp) |
 | `SendReachedPositionEvent` | 1 | `Script_SendReachedPositionEvent` | `2D555C` | [BrainMovement.cpp](../Code/Game/AI/BrainMovement.cpp) |
 | `SetActiveWeapon` | 2 | `Script_SetActiveWeapon` | `2FB224` | [ArsenalComponent.cpp](../Code/Engine/Components/ArsenalComponent.cpp) |
@@ -410,7 +410,7 @@ Run `python -m tools.script_arguments` after rebuilding the engine index to refr
 | `SetCameraHintSide` | 2 | `MickeyCameraController_SetHintSide` | `00E2B0` | [CameraController.cpp](../Code/Game/SceneApp/CameraController.cpp) |
 | `SetCameraHintYaw` | 2 | `MickeyCameraController_SetHintYaw` | `00DE9C` | [CameraController.cpp](../Code/Game/SceneApp/CameraController.cpp) |
 | `SetCannonFleeEnabled` | 2 |  | `0429B4` | [BeetleworxCannonScripts.cpp](../Code/Game/AI/BeetleworxCannonScripts.cpp) |
-| `SetCharacterInConversation` | 2 | `Script_BlockingConvoEvent` | `283544` |  |
+| `SetCharacterInConversation` | 2 | `Script_BlockingConvoEvent` | `283544` | [ConversationSequence.cpp](../Code/Engine/Scripting/ConversationSequence.cpp) |
 | `SetCharacterWantsCollisionEventsSet` | 2 | `CharacterRigidBody_SetWantsCollisionEventsSet` | `37B30C` | [RigidBodyScripts.cpp](../Code/Engine/Scripting/RigidBodyScripts.cpp) |
 | `SetCombatCameraValues` | 3 | `MickeyCameraController_SetCombatCamera` | `010C9C` | [CameraController.cpp](../Code/Game/SceneApp/CameraController.cpp) |
 | `SetCombatIntensityBias` | 1 | `CombatIntensity_SetBias` | `0025AC` | [PlayerScore.cpp](../Code/Game/SceneApp/PlayerScore.cpp) |
@@ -435,7 +435,7 @@ Run `python -m tools.script_arguments` after rebuilding the engine index to refr
 | `SetFogEnd` | 1 | `Script_SetFogEnd` | `3AF998` | [EnvironmentScripts.cpp](../Code/Engine/Scripting/EnvironmentScripts.cpp) |
 | `SetFogStart` | 1 | `Script_SetFogStart` | `3AF8A0` | [EnvironmentScripts.cpp](../Code/Engine/Scripting/EnvironmentScripts.cpp) |
 | `SetFogType` | 1 | `Script_SetFogType` | `3AFA90` | [EnvironmentScripts.cpp](../Code/Engine/Scripting/EnvironmentScripts.cpp) |
-| `SetGlobal` | 2+ | `ScriptSetGlobal` | `2099EC` |  |
+| `SetGlobal` | 2+ | `ScriptSetGlobal` | `2099EC` | [GlobalDataManager.cpp](../Code/Game/SceneApp/GlobalDataManager.cpp) |
 | `SetGroundPlaneActive` | 1 | `MickeyCameraController_SetGroundPlaneActive` | `0116FC` | [CameraGroundPlane.cpp](../Code/Game/SceneApp/CameraGroundPlane.cpp) |
 | `SetGuardianSystemVisible` | 2 | `MickeyPlaystyleManager_SetGuardianSystemVisible` | `015DB4` | [PlayerScore.cpp](../Code/Game/SceneApp/PlayerScore.cpp) |
 | `SetHeading` | 2 | `Call_SetHeading` | `26C3B0` |  |
@@ -449,7 +449,7 @@ Run `python -m tools.script_arguments` after rebuilding the engine index to refr
 | `SetLives` | 2 | `Script_SetLives` | `3228E8` | [HealthScripts.cpp](../Code/Engine/Scripting/HealthScripts.cpp) |
 | `SetLookAtTarget` | 2 | `AI_SetLookAtTarget` | `18518C` | [AISystemScripts.cpp](../Code/Game/AI/AISystemScripts.cpp) |
 | `SetMap` | 3 | `GameState::SetMapInfo` | `1F94D4` | [GameStateScripts.cpp](../Code/Game/SceneApp/GameStateScripts.cpp) |
-| `SetNextPatrolNode` | 2 |  | `301200` |  |
+| `SetNextPatrolNode` | 2 |  | `301200` | [PatrolCommands.cpp](../Code/Game/AI/PatrolCommands.cpp) |
 | `SetNIFLoaded` | 2 |  | `039C18` | [SceneScripts.cpp](../Code/Game/SceneApp/SceneScripts.cpp) |
 | `SetNPCMood` | 2 | `Script_SetNPCMood` | `2EA0E8` | [AnimationScripts.cpp](../Code/Engine/Animation/AnimationScripts.cpp) |
 | `SetNPCState` | 2 | `Script_SetNPCState` | `2EA264` | [AnimationScripts.cpp](../Code/Engine/Animation/AnimationScripts.cpp) |
@@ -558,7 +558,7 @@ Run `python -m tools.script_arguments` after rebuilding the engine index to refr
 | `StimulusSphere` | 5 |  | `289500` |  |
 | `StimulusSphereWithAlias` | 6 |  | `2896DC` |  |
 | `StopCamControl` | 1 | `StopCameraControl` | `2651C8` | [EntityScripts.cpp](../Code/Engine/Scripting/EntityScripts.cpp) |
-| `StopConversation` | 1 | `Script_StopConversation` | `28339C` |  |
+| `StopConversation` | 1 | `Script_StopConversation` | `28339C` | [ConversationSequence.cpp](../Code/Engine/Scripting/ConversationSequence.cpp) |
 | `StopEmitterByName` | 2 | `Script_StopEmitterByName` | `31BFD4` | [AudioPlaybackScripts.cpp](../Code/Engine/Scripting/AudioPlaybackScripts.cpp) |
 | `StopEmitters` | 1 | `Script_StopEmitters` | `36AE20` | [EntityEffectScripts.cpp](../Code/Engine/Scripting/EntityEffectScripts.cpp) |
 | `StopFiringWeapon` | 1 | `Script_StopFiringWeapon` | `3DB318` | [WeaponComponent.cpp](../Code/Engine/Components/WeaponComponent.cpp) |

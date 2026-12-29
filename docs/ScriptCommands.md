@@ -132,7 +132,7 @@ Offsets are hexadecimal and relative to the indicated REL section. Regenerate wi
 | `ClearCameraHintSide` | [EA20](../Code/Game/SceneApp/CameraController.cpp) | 11D50 | 18B5 |
 | `ClearCameraHintYaw` | [E678](../Code/Game/SceneApp/CameraController.cpp) | 11C60 | 1877 |
 | `ClearCutSceneStack` | [FC70](../Code/Game/SceneApp/CameraController.cpp) | 12160 | 19C1 |
-| `ClearNextPatrolNode` | 301028 | 301710 | 1FA39 |
+| `ClearNextPatrolNode` | [301028](../Code/Game/AI/PatrolCommands.cpp) | 301710 | 1FA39 |
 | `ClearParent` | [357490](../Code/Engine/Scripting/EntityEffectScripts.cpp) | 3576B0 | 22462 |
 | `Compare` | [35D13C](../Code/Engine/Scripting/LogicScripts.cpp) | 35D3E0 | 2285A |
 | `CounterAdd` | [35DC68](../Code/Engine/Scripting/LogicScripts.cpp) | 35EF84 | 2296F |
@@ -193,7 +193,7 @@ Offsets are hexadecimal and relative to the indicated REL section. Regenerate wi
 | `Event_Activator` | [2692B4](../Code/Engine/Scripting/EventScripts.cpp) | 26EE14 | 18A79 |
 | `Event_Instigator` | [2691A4](../Code/Engine/Scripting/EventScripts.cpp) | 26EDC4 | 18A68 |
 | `Exists` | [26A18C](../Code/Engine/Scripting/WorldScripts.cpp) | 26F364 | 18B42 |
-| `ExitCutscene` | 184DDC | 185A20 | 119B8 |
+| `ExitCutscene` | [184DDC](../Code/Game/AI/BrainControl.cpp) | 185A20 | 119B8 |
 | `FaceEntity` | 184F90 | 185980 | 1199F |
 | `FacePoint` | 2D53A4 | 2D94E4 | 1AD24 |
 | `FallFromAir` | [30AD4C](../Code/Engine/Components/MotionScripts.cpp) | 30BB10 | 200DA |
@@ -207,7 +207,7 @@ Offsets are hexadecimal and relative to the indicated REL section. Regenerate wi
 | `FireUser3` | [26CEC8](../Code/Engine/Scripting/WorldScripts.cpp) | 26FCC4 | 188CF |
 | `FireUser4` | [26D004](../Code/Engine/Scripting/WorldScripts.cpp) | 26FD14 | 188D9 |
 | `FireWeapon` | [3DB1D8](../Code/Engine/Components/WeaponComponent.cpp) | 3DBE88 | 26AC3 |
-| `ForceKamikaze` | 2D4D68 | 2D93F4 | 1AD01 |
+| `ForceKamikaze` | [2D4D68](../Code/Game/AI/PatrolCommands.cpp) | 2D93F4 | 1AD01 |
 | `ForcePainted` | [276578](../Code/Engine/Scripting/PaintThinnerScripts.cpp) | 2772D0 | 1974F |
 | `ForcePaintedPop` | [276858](../Code/Engine/Scripting/PaintThinnerScripts.cpp) | 277378 | 1976A |
 | `ForceSequence` | [283270](../Code/Engine/Scripting/SequenceScripts.cpp) | 2837D0 | 19B2B |
@@ -240,7 +240,7 @@ Offsets are hexadecimal and relative to the indicated REL section. Regenerate wi
 | `GetEntityGroupSize` | [26D614](../Code/Engine/Scripting/WorldScripts.cpp) | 270174 | 18922 |
 | `GetFacing` | [26B9F0](../Code/Engine/Scripting/WorldScripts.cpp) | 26F774 | 18C0E |
 | `GetGameTime` | [268E98](../Code/Engine/Scripting/WorldScripts.cpp) | 26EE64 | 18A89 |
-| `GetGlobal` | 209BA4 | 209FD8 | 150F0 |
+| `GetGlobal` | [209BA4](../Code/Game/SceneApp/GlobalDataManager.cpp) | 209FD8 | 150F0 |
 | `GetHeading` | [26C238](../Code/Engine/Scripting/TransformScripts.cpp) | 26F954 | 18C4E |
 | `GetHeadingToPosition` | [26C6D0](../Code/Engine/Scripting/TransformScripts.cpp) | 26FA44 | 18C77 |
 | `GetHeadingToTarget` | [26C540](../Code/Engine/Scripting/TransformScripts.cpp) | 26F9F4 | 18C64 |
@@ -320,7 +320,7 @@ Offsets are hexadecimal and relative to the indicated REL section. Regenerate wi
 | `LoadNIFImpl` | [39DCC](../Code/Game/SceneApp/SceneScripts.cpp) | 3AB44 | 426B |
 | `LoadSavedCameraOverride` | [113F4](../Code/Game/SceneApp/CameraController.cpp) | 12750 | 1B83 |
 | `LongBark` | 1E7310 | 1E76C0 | 1453C |
-| `MakeNoticeableNoise` | 320650 | 3209CC | 20E73 |
+| `MakeNoticeableNoise` | [320650](../Code/Engine/Components/AudioComponent.cpp) | 3209CC | 20E73 |
 | `MotionStateEvent_Instigator` | [1F4C1C](../Code/Engine/Scripting/EventScripts.cpp) | 1F5524 | 14556 |
 | `MotionStateEvent_State` | [1F4D2C](../Code/Engine/Scripting/EventScripts.cpp) | 1F5574 | 14572 |
 | `MoveScriptedReticleLocation` | [7A18](../Code/Game/SceneApp/Hud.cpp) | 8414 | E12 |
@@ -384,13 +384,13 @@ Offsets are hexadecimal and relative to the indicated REL section. Regenerate wi
 | `RestartCurrentLevel` | [2F7E8](../Code/Game/SceneApp/SceneScripts.cpp) | 3A694 | 435A |
 | `RestoreShadowScale` | [3B5C78](../Code/Engine/Scripting/RenderScripts.cpp) | 3B5E34 | 25380 |
 | `RestrictCutSceneInput` | [FA80](../Code/Game/SceneApp/CameraController.cpp) | 120C0 | 1993 |
-| `ResumePatrol` | 301454 | 3017B0 | 1FA5F |
+| `ResumePatrol` | [301454](../Code/Game/AI/PatrolCommands.cpp) | 3017B0 | 1FA5F |
 | `ReturnToLastSolidGround` | [9C364](../Code/Engine/Components/MickeyPlayerMotionControllerComponent.cpp) | 9C904 | 85F7 |
 | `Reverse` | 26358C | 267E48 | 18256 |
-| `Rumble` | 218B18 | 218CE4 | 16CFE |
+| `Rumble` | [218B18](../Code/Engine/Input/InputManager.cpp) | 218CE4 | 16CFE |
 | `SaveCurrentCameraOverride` | [111F4](../Code/Game/SceneApp/CameraController.cpp) | 12700 | 1B69 |
 | `SaveGameToMemory` | [2F8E0](../Code/Game/SceneApp/SceneScripts.cpp) | 3A6E4 | 436E |
-| `SaveQuestGlobal` | 209D38 | 20A028 | 150FA |
+| `SaveQuestGlobal` | [209D38](../Code/Game/SceneApp/GlobalDataManager.cpp) | 20A028 | 150FA |
 | `Script_UnlockAllExtras` | [11333C](../Code/Game/SceneApp/Collectibles.cpp) | 113558 | EF3C |
 | `SendReachedPositionEvent` | [2D555C](../Code/Game/AI/BrainMovement.cpp) | 2D9534 | 1AD2E |
 | `SetActiveWeapon` | [2FB224](../Code/Engine/Components/ArsenalComponent.cpp) | 2FB7A0 | 1F5A0 |
@@ -410,7 +410,7 @@ Offsets are hexadecimal and relative to the indicated REL section. Regenerate wi
 | `SetCameraHintSide` | [E2B0](../Code/Game/SceneApp/CameraController.cpp) | 11B70 | 183E |
 | `SetCameraHintYaw` | [DE9C](../Code/Game/SceneApp/CameraController.cpp) | 11A80 | 1806 |
 | `SetCannonFleeEnabled` | [429B4](../Code/Game/AI/BeetleworxCannonScripts.cpp) | 42C3C | 4D14 |
-| `SetCharacterInConversation` | 283544 | 283878 | 19B4A |
+| `SetCharacterInConversation` | [283544](../Code/Engine/Scripting/ConversationSequence.cpp) | 283878 | 19B4A |
 | `SetCharacterWantsCollisionEventsSet` | [37B30C](../Code/Engine/Scripting/RigidBodyScripts.cpp) | 37B628 | 23CD6 |
 | `SetCombatCameraValues` | [10C9C](../Code/Game/SceneApp/CameraController.cpp) | 12520 | 1AD8 |
 | `SetCombatIntensityBias` | [25AC](../Code/Game/SceneApp/PlayerScore.cpp) | 2814 | 9E6 |
@@ -435,7 +435,7 @@ Offsets are hexadecimal and relative to the indicated REL section. Regenerate wi
 | `SetFogEnd` | [3AF998](../Code/Engine/Scripting/EnvironmentScripts.cpp) | 3B0B90 | 2503A |
 | `SetFogStart` | [3AF8A0](../Code/Engine/Scripting/EnvironmentScripts.cpp) | 3B0B40 | 2502E |
 | `SetFogType` | [3AFA90](../Code/Engine/Scripting/EnvironmentScripts.cpp) | 3B0BE0 | 25044 |
-| `SetGlobal` | 2099EC | 209F88 | 150E6 |
+| `SetGlobal` | [2099EC](../Code/Game/SceneApp/GlobalDataManager.cpp) | 209F88 | 150E6 |
 | `SetGroundPlaneActive` | [116FC](../Code/Game/SceneApp/CameraGroundPlane.cpp) | 12890 | 1BD3 |
 | `SetGuardianSystemVisible` | [15DB4](../Code/Game/SceneApp/PlayerScore.cpp) | 161E4 | 1DB1 |
 | `SetHeading` | 26C3B0 | 26F9A4 | 18C59 |
@@ -449,7 +449,7 @@ Offsets are hexadecimal and relative to the indicated REL section. Regenerate wi
 | `SetLives` | [3228E8](../Code/Engine/Scripting/HealthScripts.cpp) | 323640 | 210ED |
 | `SetLookAtTarget` | [18518C](../Code/Game/AI/AISystemScripts.cpp) | 185B10 | 119DD |
 | `SetMap` | [1F94D4](../Code/Game/SceneApp/GameStateScripts.cpp) | 1F9AB0 | 14BFD |
-| `SetNextPatrolNode` | 301200 | 301760 | 1FA4D |
+| `SetNextPatrolNode` | [301200](../Code/Game/AI/PatrolCommands.cpp) | 301760 | 1FA4D |
 | `SetNIFLoaded` | [39C18](../Code/Game/SceneApp/SceneScripts.cpp) | 3AAF4 | 423F |
 | `SetNPCMood` | [2EA0E8](../Code/Engine/Animation/AnimationScripts.cpp) | 2F3BE8 | 1F27D |
 | `SetNPCState` | [2EA264](../Code/Engine/Animation/AnimationScripts.cpp) | 2F3C38 | 1F288 |
@@ -558,7 +558,7 @@ Offsets are hexadecimal and relative to the indicated REL section. Regenerate wi
 | `StimulusSphere` | 289500 | 28AED8 | 19C85 |
 | `StimulusSphereWithAlias` | 2896DC | 28AF2C | 19C94 |
 | `StopCamControl` | [2651C8](../Code/Engine/Scripting/EntityScripts.cpp) | 268168 | 18458 |
-| `StopConversation` | 28339C | 283824 | 19B39 |
+| `StopConversation` | [28339C](../Code/Engine/Scripting/ConversationSequence.cpp) | 283824 | 19B39 |
 | `StopEmitterByName` | [31BFD4](../Code/Engine/Scripting/AudioPlaybackScripts.cpp) | 31C1FC | 20C59 |
 | `StopEmitters` | [36AE20](../Code/Engine/Scripting/EntityEffectScripts.cpp) | 36B1DC | 23337 |
 | `StopFiringWeapon` | [3DB318](../Code/Engine/Components/WeaponComponent.cpp) | 3DBED8 | 26ACE |

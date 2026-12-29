@@ -1,0 +1,89 @@
+{
+  "Code/Engine/Components/ProjectileComponent.cpp": {
+    "module": "rel",
+    "defines": {
+      "RemoveEntity": "fn_1_181E6C",
+      "InitProjectile": "fn_1_390EC0",
+      "GetSecondaryComponent": "fn_1_5C550",
+      "ApplyMotionValue": "fn_1_358580",
+      "SetHidden": "fn_1_297700",
+      "SetEntityActive": "fn_1_299318",
+      "ConfigurePhysics": "fn_1_3831C8",
+      "SetVelocity": "fn_1_392670",
+      "GetBodyState": "fn_1_242E6C",
+      "GetEmitters": "fn_1_36C8",
+      "SetEmitterScale": "fn_1_369D60",
+      "properties": "lbl_1_bss_2D554",
+      "zero": "lbl_1_rodata_21348",
+      "motionProperties": "lbl_1_bss_2C8D0",
+      "world": "lbl_1_bss_111C0",
+      "MakeHandle": "fn_1_12397C"
+    },
+    "units": {
+      "ProjectileFinish": {
+        "start": "0x390b7c",
+        "end": "0x390c08",
+        "defines": {
+          "RANGE_ProjectileFinish": "1",
+          "ProjectileFinish": "fn_1_390B7C"
+        }
+      },
+      "ProjectileStimulus": {
+        "start": "0x390c08",
+        "end": "0x390c70",
+        "defines": {
+          "RANGE_ProjectileStimulus": "1",
+          "ProjectileStimulus": "fn_1_390C08"
+        }
+      },
+      "ProjectileSetSource": {
+        "start": "0x3913bc",
+        "end": "0x391410",
+        "defines": {
+          "RANGE_ProjectileSetSource": "1",
+          "ProjectileSetSource": "fn_1_3913BC"
+        }
+      },
+      "ProjectileSetPath": {
+        "start": "0x391410",
+        "end": "0x3914f4",
+        "defines": {
+          "RANGE_ProjectileSetPath": "1",
+          "ProjectileSetPath": "fn_1_391410"
+        }
+      },
+      "ProjectileMotion": {
+        "start": "0x391db0",
+        "end": "0x391df4",
+        "defines": {
+          "RANGE_ProjectileMotion": "1",
+          "ProjectileMotion": "fn_1_391DB0"
+        }
+      },
+      "ProjectileSyncArrays": {
+        "start": "0x391df8",
+        "end": "0x392100",
+        "defines": {
+          "RANGE_ProjectileSyncArrays": "1",
+          "ProjectileSyncArrays": "fn_1_391DF8"
+        }
+      },
+      "ProjectileDeactivate": {
+        "start": "0x38ea78",
+        "end": "0x38ead0",
+        "defines": {
+          "RANGE_ProjectileDeactivate": "1",
+          "ProjectileDeactivate": "fn_1_38EA78"
+        }
+      },
+      "ProjectileLaunch": {
+        "start": "0x38e834",
+        "end": "0x38e95c",
+        "defines": {
+          "RANGE_ProjectileLaunch": "1",
+          "ProjectileLaunch": "fn_1_38E834"
+        }
+      }
+    }
+  }
+}

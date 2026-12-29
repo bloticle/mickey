@@ -1,0 +1,199 @@
+{
+  "Code/Engine/Scripting/ConversationManager.cpp": {
+    "module": "rel",
+    "defines": {
+      "globalState": "lbl_1_bss_1CFD8",
+      "zero": "lbl_1_rodata_10B90",
+      "maxDistance": "lbl_1_rodata_10BE0",
+      "CheckGlobal": "fn_1_27AA20",
+      "ReadGlobal": "fn_1_209060",
+      "GetActor": "fn_1_283D4C",
+      "PushSequence": "fn_1_28453C",
+      "IsPlaying": "fn_1_2821A0",
+      "IsActive": "fn_1_2838E8",
+      "IsUnskippable": "fn_1_27AA00",
+      "GetRootSequence": "fn_1_283D54",
+      "GetSequence": "fn_1_2AAC8C",
+      "HasNames": "fn_1_2AB820",
+      "NamesFor": "fn_1_2AB634",
+      "GetQuestGiver": "fn_1_68E98",
+      "AutoQuestGiverDisabled": "fn_1_314800",
+      "IsQuestGiver": "fn_1_314760",
+      "GetBeckonRadius": "fn_1_31470C",
+      "Distance": "fn_1_296B6C",
+      "DistanceSquared": "fn_1_296C34",
+      "HasRole": "fn_1_2ABFF0",
+      "RoleActors": "fn_1_2ABDF8",
+      "world": "lbl_1_bss_111C0",
+      "Resolve": "fn_1_1238F4",
+      "TestSequence": "fn_1_27A868",
+      "HasQuestSteps": "fn_1_27A8F8",
+      "StepAt": "fn_1_27A9E0",
+      "IsBlocking": "fn_1_27AA2C",
+      "IsPassive": "fn_1_27AA3C",
+      "StartSequence": "fn_1_27AA90",
+      "BindSequence": "fn_1_27AAF4",
+      "HasBindings": "fn_1_27AB28",
+      "LoadSteps": "fn_1_27AB3C",
+      "UnloadSteps": "fn_1_27ABB4",
+      "BranchHasQuestSteps": "fn_1_27B22C",
+      "ChooseBranch": "fn_1_27B2A0",
+      "LoadBranches": "fn_1_27B338",
+      "UnloadBranches": "fn_1_27B3C4",
+      "CanStart": "fn_1_2819F8",
+      "HasAvailableQuest": "fn_1_281CAC",
+      "StartAvailableSequence": "fn_1_281DE0",
+      "AnyConversationActive": "fn_1_281EEC",
+      "UnskippableActor": "fn_1_281F58",
+      "RemoveSequencesForActor": "fn_1_282398",
+      "NearestRoleActor": "fn_1_282744"
+    },
+    "units": {
+      "TestSequence": {
+        "start": "0x27a868",
+        "end": "0x27a8f8",
+        "defines": {
+          "RANGE_TestSequence": "1"
+        }
+      },
+      "HasQuestSteps": {
+        "start": "0x27a8f8",
+        "end": "0x27a9d4",
+        "defines": {
+          "RANGE_HasQuestSteps": "1"
+        }
+      },
+      "StepAt": {
+        "start": "0x27a9e0",
+        "end": "0x27a9f0",
+        "defines": {
+          "RANGE_StepAt": "1"
+        }
+      },
+      "IsBlocking": {
+        "start": "0x27aa2c",
+        "end": "0x27aa3c",
+        "defines": {
+          "RANGE_IsBlocking": "1"
+        }
+      },
+      "IsPassive": {
+        "start": "0x27aa3c",
+        "end": "0x27aa90",
+        "defines": {
+          "RANGE_IsPassive": "1"
+        }
+      },
+      "StartSequence": {
+        "start": "0x27aa90",
+        "end": "0x27aaf4",
+        "defines": {
+          "RANGE_StartSequence": "1"
+        }
+      },
+      "BindSequence": {
+        "start": "0x27aaf4",
+        "end": "0x27ab04",
+        "defines": {
+          "RANGE_BindSequence": "1"
+        }
+      },
+      "HasBindings": {
+        "start": "0x27ab28",
+        "end": "0x27ab3c",
+        "defines": {
+          "RANGE_HasBindings": "1"
+        }
+      },
+      "LoadSteps": {
+        "start": "0x27ab3c",
+        "end": "0x27abb4",
+        "defines": {
+          "RANGE_LoadSteps": "1"
+        },
+        "flags": [
+          "-use_lmw_stmw",
+          "on"
+        ]
+      },
+      "UnloadSteps": {
+        "start": "0x27abb4",
+        "end": "0x27ac4c",
+        "defines": {
+          "RANGE_UnloadSteps": "1"
+        }
+      },
+      "BranchHasQuestSteps": {
+        "start": "0x27b22c",
+        "end": "0x27b298",
+        "defines": {
+          "RANGE_BranchHasQuestSteps": "1"
+        }
+      },
+      "ChooseBranch": {
+        "start": "0x27b2a0",
+        "end": "0x27b338",
+        "defines": {
+          "RANGE_ChooseBranch": "1"
+        },
+        "flags": [
+          "-use_lmw_stmw",
+          "on"
+        ]
+      },
+      "LoadBranches": {
+        "start": "0x27b338",
+        "end": "0x27b3c4",
+        "defines": {
+          "RANGE_LoadBranches": "1"
+        },
+        "flags": [
+          "-use_lmw_stmw",
+          "on"
+        ]
+      },
+      "UnloadBranches": {
+        "start": "0x27b3c4",
+        "end": "0x27b450",
+        "defines": {
+          "RANGE_UnloadBranches": "1"
+        }
+      },
+      "CanStart": {
+        "start": "0x2819f8",
+        "end": "0x281b40",
+        "defines": {
+          "RANGE_CanStart": "1"
+        }
+      },
+      "HasAvailableQuest": {
+        "start": "0x281cac",
+        "end": "0x281de0",
+        "defines": {
+          "RANGE_HasAvailableQuest": "1"
+        }
+      },
+      "AnyConversationActive": {
+        "start": "0x281eec",
+        "end": "0x281f58",
+        "defines": {
+          "RANGE_AnyConversationActive": "1"
+        }
+      },
+      "UnskippableActor": {
+        "start": "0x281f58",
+        "end": "0x282018",
+        "defines": {
+          "RANGE_UnskippableActor": "1"
+        }
+      },
+      "NearestRoleActor": {
+        "start": "0x282744",
+        "end": "0x2828b0",
+        "defines": {
+          "RANGE_NearestRoleActor": "1"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,323 @@
+{
+  "Code/Game/AI/MovementQueries.cpp": {
+    "module": "rel",
+    "defines": {
+      "zero": "lbl_1_rodata_10B90",
+      "heightFactor": "lbl_1_rodata_10C10",
+      "searchRadius": "lbl_1_rodata_10C34",
+      "descriptors": "lbl_1_bss_26CA0",
+      "FindMovement": "fn_1_18AFA0",
+      "GetMovement": "fn_1_18AFE8",
+      "HasMovement": "fn_1_18AFEC",
+      "GetBrain": "fn_1_1B324",
+      "GetAICharacter": "fn_1_41654",
+      "GetCamera": "fn_1_B27C",
+      "CameraMotion": "fn_1_30D444",
+      "GetPhysicsMotion": "fn_1_1BBBC",
+      "GetCharacterBody": "fn_1_4D8CC",
+      "BodyObject": "fn_1_3786F0",
+      "ShapeFor": "fn_1_2966C8",
+      "GetPosition": "fn_1_296B00",
+      "GetSkeleton": "fn_1_CD0",
+      "SetInt": "fn_1_2F35D4",
+      "GetInt": "fn_1_2F3774",
+      "ReadRadius": "fn_1_18DD54",
+      "WriteDestination": "fn_1_18DC54",
+      "IsOutsideReach": "fn_1_18F5B8",
+      "GetArsenal": "fn_1_40FFC",
+      "ReadWeaponRange": "fn_1_2FA910",
+      "GetNavigator": "fn_1_1834C0",
+      "ToPoint": "fn_1_23BB90",
+      "QueryNavigation": "fn_8044CFD4",
+      "world": "lbl_1_bss_111C0",
+      "Resolve": "fn_1_1238F4",
+      "MakeHandle": "fn_1_12397C",
+      "FindMovementByHandle": "fn_1_18B018",
+      "FindMotionState": "fn_1_18B070",
+      "GetCharacterHeight": "fn_1_18B15C",
+      "CheckMove": "fn_1_18B220",
+      "GetTargetCenter": "fn_1_18B2B4",
+      "SetMovementAnimation": "fn_1_18B334",
+      "GetMovementAnimation": "fn_1_18B36C",
+      "IsTargetWithinHeight": "fn_1_18B394",
+      "GetDestinationRadius": "fn_1_18C3FC",
+      "ApplyAlternateRadius": "fn_1_18C70C",
+      "SetDestinationRadius": "fn_1_18C788",
+      "ApplyBaseRadius": "fn_1_18C7C4",
+      "SetDestinationPoint": "fn_1_18C840",
+      "IsTargetOutsideReach": "fn_1_18C87C",
+      "GetWeaponRange": "fn_1_18C930",
+      "CheckActorNavigation": "fn_1_18CB3C",
+      "ReadSteeringValue": "fn_1_18CF44",
+      "WriteSteeringValue": "fn_1_18CF50",
+      "ReadSecondSteeringValue": "fn_1_18CF64",
+      "InitMovementPoint": "fn_1_18D9D8",
+      "UseFallback": "fn_1_18DBE0",
+      "SetMovementContext": "fn_1_18DC04",
+      "RefreshWaypoint": "fn_1_18DC10",
+      "WriteRadius": "fn_1_18DCE0",
+      "ReadWaypoint": "fn_1_18DD0C",
+      "ReadDestination": "fn_1_18DDBC",
+      "BaseRadius": "fn_1_18DDE4",
+      "AlternateRadius": "fn_1_18DE54",
+      "ClearMovementListener": "fn_1_18ECE4",
+      "SelectListener": "fn_1_18ED40",
+      "SteeringIsActive": "fn_1_18EDC0",
+      "ActivateSteering": "fn_1_18EDEC",
+      "TryStartMovement": "fn_1_18EFEC",
+      "SendMovementEvent": "fn_1_18F418",
+      "MovementSucceeded": "fn_1_18F4A4",
+      "MovementFailed": "fn_1_18F4E8",
+      "TrackMotion": "fn_1_18F52C",
+      "ReadReachCache": "fn_1_18F684",
+      "PrepareSteering": "fn_1_1BFA2C",
+      "GetMovementOwner": "fn_1_18F590",
+      "directory": "lbl_1_bss_1CFC8",
+      "reachedEventType": "lbl_1_data_9510",
+      "reachEntryType": "lbl_1_data_E860",
+      "SendEvent": "fn_1_1F3FCC",
+      "FindMotionByHandle": "fn_1_18B114",
+      "SetSteeringTarget": "fn_1_1BF4DC",
+      "ResetDriver": "fn_1_1C0C4C",
+      "StartMovement": "fn_1_18F0D8",
+      "InitEntry": "fn_1_14B960"
+    },
+    "units": {
+      "FindMovementByHandle": {
+        "start": "0x18b018",
+        "end": "0x18b070",
+        "defines": {
+          "RANGE_FindMovementByHandle": "1"
+        }
+      },
+      "FindMotionState": {
+        "start": "0x18b070",
+        "end": "0x18b114",
+        "defines": {
+          "RANGE_FindMotionState": "1"
+        }
+      },
+      "GetCharacterHeight": {
+        "start": "0x18b15c",
+        "end": "0x18b220",
+        "defines": {
+          "RANGE_GetCharacterHeight": "1"
+        }
+      },
+      "CheckMove": {
+        "start": "0x18b220",
+        "end": "0x18b2b4",
+        "defines": {
+          "RANGE_CheckMove": "1"
+        }
+      },
+      "GetTargetCenter": {
+        "start": "0x18b2b4",
+        "end": "0x18b334",
+        "defines": {
+          "RANGE_GetTargetCenter": "1"
+        },
+        "flags": [
+          "-fp_contract",
+          "on"
+        ]
+      },
+      "SetMovementAnimation": {
+        "start": "0x18b334",
+        "end": "0x18b36c",
+        "defines": {
+          "RANGE_SetMovementAnimation": "1"
+        }
+      },
+      "GetMovementAnimation": {
+        "start": "0x18b36c",
+        "end": "0x18b394",
+        "defines": {
+          "RANGE_GetMovementAnimation": "1"
+        }
+      },
+      "IsTargetWithinHeight": {
+        "start": "0x18b394",
+        "end": "0x18b448",
+        "defines": {
+          "RANGE_IsTargetWithinHeight": "1"
+        }
+      },
+      "GetDestinationRadius": {
+        "start": "0x18c3fc",
+        "end": "0x18c43c",
+        "defines": {
+          "RANGE_GetDestinationRadius": "1"
+        }
+      },
+      "ApplyAlternateRadius": {
+        "start": "0x18c70c",
+        "end": "0x18c788",
+        "defines": {
+          "RANGE_ApplyAlternateRadius": "1"
+        }
+      },
+      "SetDestinationRadius": {
+        "start": "0x18c788",
+        "end": "0x18c7c4",
+        "defines": {
+          "RANGE_SetDestinationRadius": "1"
+        }
+      },
+      "ApplyBaseRadius": {
+        "start": "0x18c7c4",
+        "end": "0x18c840",
+        "defines": {
+          "RANGE_ApplyBaseRadius": "1"
+        }
+      },
+      "SetDestinationPoint": {
+        "start": "0x18c840",
+        "end": "0x18c87c",
+        "defines": {
+          "RANGE_SetDestinationPoint": "1"
+        }
+      },
+      "IsTargetOutsideReach": {
+        "start": "0x18c87c",
+        "end": "0x18c930",
+        "defines": {
+          "RANGE_IsTargetOutsideReach": "1"
+        }
+      },
+      "GetWeaponRange": {
+        "start": "0x18c930",
+        "end": "0x18c990",
+        "defines": {
+          "RANGE_GetWeaponRange": "1"
+        }
+      },
+      "CheckActorNavigation": {
+        "start": "0x18cb3c",
+        "end": "0x18cbc0",
+        "defines": {
+          "RANGE_CheckActorNavigation": "1"
+        }
+      },
+      "ReadSteeringValue": {
+        "start": "0x18cf44",
+        "end": "0x18cf50",
+        "defines": {
+          "RANGE_ReadSteeringValue": "1"
+        }
+      },
+      "WriteSteeringValue": {
+        "start": "0x18cf50",
+        "end": "0x18cf64",
+        "defines": {
+          "RANGE_WriteSteeringValue": "1"
+        }
+      },
+      "ReadSecondSteeringValue": {
+        "start": "0x18cf64",
+        "end": "0x18cf70",
+        "defines": {
+          "RANGE_ReadSecondSteeringValue": "1"
+        }
+      },
+      "InitMovementPoint": {
+        "start": "0x18d9d8",
+        "end": "0x18d9e8",
+        "defines": {
+          "RANGE_InitMovementPoint": "1"
+        }
+      },
+      "SetMovementContext": {
+        "start": "0x18dc04",
+        "end": "0x18dc10",
+        "defines": {
+          "RANGE_SetMovementContext": "1"
+        }
+      },
+      "ReadWaypoint": {
+        "start": "0x18dd0c",
+        "end": "0x18dd54",
+        "defines": {
+          "RANGE_ReadWaypoint": "1"
+        }
+      },
+      "ReadDestination": {
+        "start": "0x18ddbc",
+        "end": "0x18dde4",
+        "defines": {
+          "RANGE_ReadDestination": "1"
+        }
+      },
+      "AlternateRadius": {
+        "start": "0x18de54",
+        "end": "0x18deec",
+        "defines": {
+          "RANGE_AlternateRadius": "1"
+        }
+      },
+      "ClearMovementListener": {
+        "start": "0x18ece4",
+        "end": "0x18ed40",
+        "defines": {
+          "RANGE_ClearMovementListener": "1"
+        }
+      },
+      "SelectListener": {
+        "start": "0x18ed40",
+        "end": "0x18edbc",
+        "defines": {
+          "RANGE_SelectListener": "1"
+        }
+      },
+      "ActivateSteering": {
+        "start": "0x18edec",
+        "end": "0x18ee3c",
+        "defines": {
+          "RANGE_ActivateSteering": "1"
+        }
+      },
+      "TryStartMovement": {
+        "start": "0x18efec",
+        "end": "0x18f088",
+        "defines": {
+          "RANGE_TryStartMovement": "1"
+        }
+      },
+      "SendMovementEvent": {
+        "start": "0x18f418",
+        "end": "0x18f4a4",
+        "defines": {
+          "RANGE_SendMovementEvent": "1"
+        }
+      },
+      "MovementSucceeded": {
+        "start": "0x18f4a4",
+        "end": "0x18f4e8",
+        "defines": {
+          "RANGE_MovementSucceeded": "1"
+        }
+      },
+      "MovementFailed": {
+        "start": "0x18f4e8",
+        "end": "0x18f52c",
+        "defines": {
+          "RANGE_MovementFailed": "1"
+        }
+      },
+      "TrackMotion": {
+        "start": "0x18f52c",
+        "end": "0x18f580",
+        "defines": {
+          "RANGE_TrackMotion": "1"
+        }
+      },
+      "ReadReachCache": {
+        "start": "0x18f684",
+        "end": "0x18f6ac",
+        "defines": {
+          "RANGE_ReadReachCache": "1"
+        }
+      }
+    }
+  }
+}

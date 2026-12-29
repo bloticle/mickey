@@ -1,0 +1,115 @@
+{
+  "Code/Engine/Components/InventoryUpdates.cpp": {
+    "module": "rel",
+    "defines": {
+      "ReadValue": "fn_1_123D8C",
+      "WriteValue": "fn_1_123D80",
+      "Resolve": "fn_1_1238F4",
+      "InitUpdate": "fn_1_20D8A8",
+      "SetOperation": "fn_1_20D964",
+      "SetPlayer": "fn_1_20D9C8",
+      "SetAttribute": "fn_1_20DA2C",
+      "SetValue": "fn_1_20DAF4",
+      "SendUpdate": "fn_1_20DDE0",
+      "DestroyUpdate": "fn_1_20D900",
+      "ReleaseName": "fn_1_ABC",
+      "world": "lbl_1_bss_111C0",
+      "Intern": "fn_8046F6C0",
+      "emptyName": "lbl_80696390",
+      "InitComponent": "fn_1_1440B0",
+      "Subscribe": "fn_1_1F2D74",
+      "MakeHandle": "fn_1_12397C",
+      "directory": "lbl_1_bss_1CFC8",
+      "eventTable": "lbl_1_data_9510",
+      "GetPickup": "fn_1_6A048",
+      "pickupProperties": "lbl_1_bss_2D420",
+      "ApplyCommand": "fn_1_343594",
+      "Duplicate": "fn_80503894",
+      "Tokenize": "fn_80019B88",
+      "CompareNames": "fn_8050388C",
+      "ParseFloat": "fn_8001B528",
+      "RetainName": "fn_1_1128",
+      "TryAddItem": "fn_1_343884",
+      "RemoveItem": "fn_1_344324",
+      "Free": "fn_805005C4"
+    },
+    "units": {
+      "InventorySetPaintMax": {
+        "start": "0x34164c",
+        "end": "0x341780",
+        "defines": {
+          "RANGE_InventorySetPaintMax": "1",
+          "InventorySetPaintMax": "fn_1_34164C"
+        }
+      },
+      "InventorySetPaintSegment": {
+        "start": "0x341788",
+        "end": "0x3418bc",
+        "defines": {
+          "RANGE_InventorySetPaintSegment": "1",
+          "InventorySetPaintSegment": "fn_1_341788"
+        }
+      },
+      "InventorySetThinner": {
+        "start": "0x3418c4",
+        "end": "0x3419f8",
+        "defines": {
+          "RANGE_InventorySetThinner": "1",
+          "InventorySetThinner": "fn_1_3418C4"
+        }
+      },
+      "InventorySetThinnerMax": {
+        "start": "0x341a00",
+        "end": "0x341b34",
+        "defines": {
+          "RANGE_InventorySetThinnerMax": "1",
+          "InventorySetThinnerMax": "fn_1_341A00"
+        }
+      },
+      "InventorySetThinnerSegment": {
+        "start": "0x341b3c",
+        "end": "0x341c70",
+        "defines": {
+          "RANGE_InventorySetThinnerSegment": "1",
+          "InventorySetThinnerSegment": "fn_1_341B3C"
+        }
+      },
+      "InventorySetETicket": {
+        "start": "0x341c78",
+        "end": "0x341dac",
+        "defines": {
+          "RANGE_InventorySetETicket": "1",
+          "InventorySetETicket": "fn_1_341C78"
+        }
+      },
+      "InventoryInit": {
+        "start": "0x3431ec",
+        "end": "0x3432bc",
+        "defines": {
+          "RANGE_InventoryInit": "1",
+          "InitializeInventory": "fn_1_3431EC"
+        }
+      },
+      "InventoryCanCollect": {
+        "start": "0x343464",
+        "end": "0x343594",
+        "defines": {
+          "RANGE_InventoryCanCollect": "1",
+          "InventoryCanCollect": "fn_1_343464"
+        },
+        "flags": [
+          "-use_lmw_stmw",
+          "on"
+        ]
+      },
+      "InventoryApplyCommand": {
+        "start": "0x343594",
+        "end": "0x343724",
+        "defines": {
+          "RANGE_InventoryApplyCommand": "1"
+        }
+      }
+    },
+    "pool": "lbl_1_rodata_21628"
+  }
+}

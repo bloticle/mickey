@@ -1,0 +1,280 @@
+{
+  "Code/Engine/Input/InputManager.cpp": {
+    "module": "rel",
+    "pool": "lbl_1_rodata_115AC",
+    "defines": {
+      "Count": "fn_1_278298",
+      "ScriptError": "fn_1_2782A0",
+      "InitMessage": "fn_1_146020",
+      "AppendString": "fn_1_146B50",
+      "AppendInt": "fn_1_1471D4",
+      "GetMessage": "fn_1_146AAC",
+      "ReleaseMessage": "fn_1_146064",
+      "ReleaseArgs": "fn_1_277AEC",
+      "PopInt": "fn_1_2786C8",
+      "PopHandle": "fn_1_278AA8",
+      "PopFloat": "fn_1_278750",
+      "Intern": "fn_8046F6C0",
+      "ReleaseName": "fn_1_ABC",
+      "emptyName": "lbl_80696390",
+      "AppendUnsigned": "fn_1_147508",
+      "expectedArgs": "lbl_1_data_FE98",
+      "zero": "lbl_1_rodata_10B90",
+      "threshold": "lbl_1_rodata_10C84",
+      "remoteManager": "lbl_1_bss_1D000",
+      "settings": "lbl_1_bss_FFA8",
+      "minimum": "lbl_1_rodata_10BDC",
+      "maximum": "lbl_1_rodata_10BE0",
+      "shakeTable": "lbl_1_data_111A0",
+      "GetInput": "fn_1_214F34",
+      "Rumble": "fn_1_21711C",
+      "SetFeedback": "fn_8044224C",
+      "ControllerStatus": "fn_80440B80",
+      "GetBindingCount": "fn_1_213338",
+      "GetBinding": "fn_1_213340",
+      "GetEventType": "fn_1_213368",
+      "GetActionId": "fn_1_213214",
+      "GetAxis": "fn_1_216DD0",
+      "ButtonDown": "fn_1_2165D0",
+      "ButtonReleased": "fn_1_216790",
+      "GetDuration": "fn_1_216948",
+      "GetAttribute": "fn_80593B30",
+      "ReadFormat": "fn_80018ED0",
+      "GetSetting": "fn_1_149F94",
+      "CheckBindings": "fn_1_217D08",
+      "CheckEvent": "fn_1_217EBC",
+      "IsBound": "fn_1_218470",
+      "ClearBinding": "fn_1_218534",
+      "Invoke": "fn_1_218668",
+      "PlayerRange": "fn_1_218724",
+      "GetStatus": "fn_1_218964",
+      "EnableAction": "fn_1_218A3C",
+      "DisableAction": "fn_1_218A8C",
+      "OverrideFeedback": "fn_1_218AB4",
+      "UpdateFeedback": "fn_1_218ACC",
+      "Script_Rumble": "fn_1_218B18",
+      "RecordError": "fn_1_218CF8",
+      "ReadAttribute": "fn_1_218D98",
+      "ReadFloat": "fn_1_218E18",
+      "InitShake": "fn_1_2199F8",
+      "GetDevices": "fn_1_216188",
+      "SetMotor": "fn_8043D7DC",
+      "defaultInterval": "lbl_1_rodata_10C54",
+      "timer": "lbl_1_bss_FFB8",
+      "FindAction": "fn_1_215E28",
+      "UpdatePlayers": "fn_1_2174B4",
+      "RefreshBindings": "fn_1_2181BC",
+      "GetMapping": "fn_1_213360",
+      "CheckAxis": "fn_1_217A7C",
+      "GetControl": "fn_1_216190",
+      "SampleControl": "fn_8043D754",
+      "inactive": "lbl_1_rodata_10BD0",
+      "one": "lbl_1_rodata_10BCC",
+      "GetControlValue": "fn_1_216ABC",
+      "Normalize": "fn_1_216F64",
+      "StopRumble": "fn_1_217218",
+      "StopAllRumble": "fn_1_2172A8",
+      "Reset": "fn_1_2172F4",
+      "Update": "fn_1_217328",
+      "SetButtonMask": "fn_1_212D64",
+      "SampleBinding": "fn_1_212B60",
+      "Cutoff": "fn_1_212D14",
+      "CopyName": "fn_1_30F4",
+      "RetainName": "fn_1_1128",
+      "ResetControl": "fn_8043D724",
+      "ResetDevices": "fn_1_218094"
+    },
+    "units": {
+      "InputCheckEvent": {
+        "start": "0x217ebc",
+        "end": "0x218094",
+        "defines": {
+          "RANGE_InputCheckEvent": "1"
+        },
+        "flags": []
+      },
+      "InputIsBound": {
+        "start": "0x218470",
+        "end": "0x218534",
+        "defines": {
+          "RANGE_InputIsBound": "1"
+        },
+        "flags": []
+      },
+      "InputInvoke": {
+        "start": "0x218668",
+        "end": "0x218724",
+        "defines": {
+          "RANGE_InputInvoke": "1"
+        },
+        "flags": [
+          "-use_lmw_stmw",
+          "on"
+        ]
+      },
+      "InputPlayerRange": {
+        "start": "0x218724",
+        "end": "0x218794",
+        "defines": {
+          "RANGE_InputPlayerRange": "1"
+        },
+        "flags": []
+      },
+      "InputGetStatus": {
+        "start": "0x218964",
+        "end": "0x218a3c",
+        "defines": {
+          "RANGE_InputGetStatus": "1"
+        },
+        "flags": []
+      },
+      "InputEnableAction": {
+        "start": "0x218a3c",
+        "end": "0x218a8c",
+        "defines": {
+          "RANGE_InputEnableAction": "1"
+        },
+        "flags": []
+      },
+      "InputDisableAction": {
+        "start": "0x218a8c",
+        "end": "0x218ab4",
+        "defines": {
+          "RANGE_InputDisableAction": "1"
+        },
+        "flags": []
+      },
+      "InputOverrideFeedback": {
+        "start": "0x218ab4",
+        "end": "0x218acc",
+        "defines": {
+          "RANGE_InputOverrideFeedback": "1"
+        },
+        "flags": []
+      },
+      "InputUpdateFeedback": {
+        "start": "0x218acc",
+        "end": "0x218b18",
+        "defines": {
+          "RANGE_InputUpdateFeedback": "1"
+        },
+        "flags": []
+      },
+      "InputScript_Rumble": {
+        "start": "0x218b18",
+        "end": "0x218c88",
+        "defines": {
+          "RANGE_InputScript_Rumble": "1"
+        },
+        "flags": []
+      },
+      "InputRecordError": {
+        "start": "0x218cf8",
+        "end": "0x218d20",
+        "defines": {
+          "RANGE_InputRecordError": "1"
+        },
+        "flags": []
+      },
+      "InputReadAttribute": {
+        "start": "0x218d98",
+        "end": "0x218e18",
+        "defines": {
+          "RANGE_InputReadAttribute": "1"
+        },
+        "flags": []
+      },
+      "InputReadFloat": {
+        "start": "0x218e18",
+        "end": "0x218eac",
+        "defines": {
+          "RANGE_InputReadFloat": "1"
+        },
+        "flags": []
+      },
+      "InputInitShake": {
+        "start": "0x2199f8",
+        "end": "0x219aac",
+        "defines": {
+          "RANGE_InputInitShake": "1"
+        },
+        "flags": []
+      },
+      "InputGetControlValue": {
+        "start": "0x216abc",
+        "end": "0x216b0c",
+        "defines": {
+          "RANGE_InputGetControlValue": "1"
+        },
+        "flags": []
+      },
+      "InputNormalize": {
+        "start": "0x216f64",
+        "end": "0x217030",
+        "defines": {
+          "RANGE_InputNormalize": "1"
+        },
+        "flags": [
+          "-fp_contract",
+          "on"
+        ]
+      },
+      "InputStopRumble": {
+        "start": "0x217218",
+        "end": "0x2172a8",
+        "defines": {
+          "RANGE_InputStopRumble": "1"
+        },
+        "flags": []
+      },
+      "InputStopAllRumble": {
+        "start": "0x2172a8",
+        "end": "0x2172f4",
+        "defines": {
+          "RANGE_InputStopAllRumble": "1"
+        },
+        "flags": []
+      },
+      "InputReset": {
+        "start": "0x2172f4",
+        "end": "0x217328",
+        "defines": {
+          "RANGE_InputReset": "1"
+        },
+        "flags": []
+      },
+      "InputUpdate": {
+        "start": "0x217328",
+        "end": "0x2174b4",
+        "defines": {
+          "RANGE_InputUpdate": "1"
+        },
+        "flags": []
+      },
+      "InputUpdatePlayers": {
+        "start": "0x2174b4",
+        "end": "0x2176f4",
+        "defines": {
+          "RANGE_InputUpdatePlayers": "1"
+        },
+        "flags": []
+      },
+      "InputRefreshBindings": {
+        "start": "0x2181bc",
+        "end": "0x218470",
+        "defines": {
+          "RANGE_InputRefreshBindings": "1"
+        },
+        "flags": []
+      },
+      "InputResetDevices": {
+        "start": "0x218094",
+        "end": "0x2181bc",
+        "defines": {
+          "RANGE_InputResetDevices": "1"
+        },
+        "flags": []
+      }
+    }
+  }
+}

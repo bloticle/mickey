@@ -1,0 +1,103 @@
+{
+  "Code/Game/AI/PatrolCommands.cpp": {
+    "module": "rel",
+    "pool": "lbl_1_rodata_1A814",
+    "defines": {
+      "Count": "fn_1_278298",
+      "ScriptError": "fn_1_2782A0",
+      "InitMessage": "fn_1_146020",
+      "AppendString": "fn_1_146B50",
+      "AppendInt": "fn_1_1471D4",
+      "GetMessage": "fn_1_146AAC",
+      "ReleaseMessage": "fn_1_146064",
+      "ReleaseArgs": "fn_1_277AEC",
+      "PopHandle": "fn_1_278AA8",
+      "world": "lbl_1_bss_111C0",
+      "Resolve": "fn_1_1238F4",
+      "directory": "lbl_1_bss_1CFC8",
+      "brainEventType": "lbl_1_data_8FC8",
+      "SendEvent": "fn_1_1F3FCC",
+      "zero": "lbl_1_rodata_1A648",
+      "FindPatrol": "fn_1_68B78",
+      "FindPatrolNode": "fn_1_301450"
+    },
+    "units": {
+      "Script_ClearNextPatrolNode": {
+        "start": "0x301028",
+        "end": "0x301200",
+        "defines": {
+          "RANGE_Script_ClearNextPatrolNode": "1",
+          "Script_ClearNextPatrolNode": "fn_1_301028",
+          "expectedArgs": "lbl_1_data_18A34"
+        }
+      },
+      "Script_SetNextPatrolNode": {
+        "start": "0x301200",
+        "end": "0x301450",
+        "defines": {
+          "RANGE_Script_SetNextPatrolNode": "1",
+          "Script_SetNextPatrolNode": "fn_1_301200",
+          "expectedArgs": "lbl_1_data_18A38"
+        }
+      },
+      "Script_ResumePatrol": {
+        "start": "0x301454",
+        "end": "0x301610",
+        "defines": {
+          "RANGE_Script_ResumePatrol": "1",
+          "Script_ResumePatrol": "fn_1_301454",
+          "expectedArgs": "lbl_1_data_18A3C"
+        }
+      },
+      "Script_ForceKamikaze": {
+        "start": "0x2d4d68",
+        "end": "0x2d4f20",
+        "defines": {
+          "RANGE_Script_ForceKamikaze": "1",
+          "Script_ForceKamikaze": "fn_1_2D4D68",
+          "expectedArgs": "lbl_1_data_188D8"
+        }
+      }
+    },
+    "flags": [
+      "-opt",
+      "noprop"
+    ]
+  },
+  "Code/Game/AI/BrainControl.cpp": {
+    "module": "rel",
+    "pool": "lbl_1_rodata_115AC",
+    "defines": {
+      "Count": "fn_1_278298",
+      "ScriptError": "fn_1_2782A0",
+      "InitMessage": "fn_1_146020",
+      "AppendString": "fn_1_146B50",
+      "AppendInt": "fn_1_1471D4",
+      "GetMessage": "fn_1_146AAC",
+      "ReleaseMessage": "fn_1_146064",
+      "ReleaseArgs": "fn_1_277AEC",
+      "PopHandle": "fn_1_278AA8",
+      "world": "lbl_1_bss_111C0",
+      "Resolve": "fn_1_1238F4",
+      "directory": "lbl_1_bss_1CFC8",
+      "brainEventType": "lbl_1_data_8FC8",
+      "SendEvent": "fn_1_1F3FCC",
+      "zero": "lbl_1_rodata_10B90"
+    },
+    "units": {
+      "Script_ExitCutscene": {
+        "start": "0x184ddc",
+        "end": "0x184f90",
+        "defines": {
+          "RANGE_Script_ExitCutscene": "1",
+          "Script_ExitCutscene": "fn_1_184DDC",
+          "expectedArgs": "lbl_1_data_FBCC"
+        }
+      }
+    },
+    "flags": [
+      "-opt",
+      "noprop"
+    ]
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "Code/Game/SceneApp/GlobalDataManager.cpp": {
+    "module": "rel",
+    "pool": "lbl_1_rodata_115AC",
+    "defines": {
+      "Count": "fn_1_278298",
+      "ScriptError": "fn_1_2782A0",
+      "InitMessage": "fn_1_146020",
+      "AppendString": "fn_1_146B50",
+      "AppendInt": "fn_1_1471D4",
+      "GetMessage": "fn_1_146AAC",
+      "ReleaseMessage": "fn_1_146064",
+      "ReleaseArgs": "fn_1_277AEC",
+      "PushInt": "fn_1_27830C",
+      "PopBool": "fn_1_27853C",
+      "PopInt": "fn_1_2786C8",
+      "PopName": "fn_1_278824",
+      "ReleaseName": "fn_1_ABC",
+      "emptyName": "lbl_80696390",
+      "AppendUnsigned": "fn_1_147508",
+      "PushNil": "fn_1_2782B4",
+      "globals": "lbl_1_bss_1CFD8",
+      "SetGlobal": "fn_1_209164",
+      "GetGlobal": "fn_1_209060",
+      "SaveQuestGlobal": "fn_1_2093C8",
+      "Script_SetGlobal": "fn_1_2099EC",
+      "Script_GetGlobal": "fn_1_209BA4",
+      "Script_SaveQuestGlobal": "fn_1_209D38",
+      "ResizeGlobals": "fn_1_2094C4",
+      "SaveLoadGlobals": "fn_1_20970C",
+      "ReadWord": "fn_1_25E440",
+      "ReadData": "fn_1_25E630",
+      "Resize": "fn_1_2A0564",
+      "Allocate": "fn_1_2A0600"
+    },
+    "units": {
+      "Script_SetGlobal": {
+        "start": "0x2099ec",
+        "end": "0x209ba4",
+        "defines": {
+          "RANGE_Script_SetGlobal": "1",
+          "expectedArgs": "lbl_1_data_FE30"
+        }
+      },
+      "Script_GetGlobal": {
+        "start": "0x209ba4",
+        "end": "0x209d38",
+        "defines": {
+          "RANGE_Script_GetGlobal": "1",
+          "expectedArgs": "lbl_1_data_FE34"
+        }
+      },
+      "Script_SaveQuestGlobal": {
+        "start": "0x209d38",
+        "end": "0x209ed8",
+        "defines": {
+          "RANGE_Script_SaveQuestGlobal": "1",
+          "expectedArgs": "lbl_1_data_FE38"
+        }
+      },
+      "GlobalResize": {
+        "start": "0x2094c4",
+        "end": "0x209660",
+        "defines": {
+          "RANGE_GlobalResize": "1"
+        },
+        "flags": [
+          "-opt",
+          "nodead"
+        ]
+      },
+      "GlobalArchive": {
+        "start": "0x20970c",
+        "end": "0x2098c8",
+        "defines": {
+          "RANGE_GlobalArchive": "1"
+        },
+        "flags": [
+          "-opt",
+          "nodead"
+        ]
+      }
+    }
+  }
+}

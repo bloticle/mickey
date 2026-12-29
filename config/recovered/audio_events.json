@@ -1,0 +1,239 @@
+{
+  "Code/Engine/Components/AudioComponent.cpp": {
+    "module": "rel",
+    "pool": "lbl_1_rodata_1A814",
+    "defines": {
+      "Count": "fn_1_278298",
+      "ReleaseArgs": "fn_1_277AEC",
+      "PopHandle": "fn_1_278AA8",
+      "ReleaseName": "fn_1_ABC",
+      "emptyName": "lbl_80696390",
+      "Intern": "fn_8046F6C0",
+      "audioProperties": "lbl_1_bss_281C8",
+      "audioManager": "lbl_1_bss_11BCC",
+      "ownerManager": "lbl_1_bss_11BC8",
+      "settings": "lbl_1_bss_FFA8",
+      "lower": "lbl_1_rodata_1A654",
+      "upper": "lbl_1_rodata_1A658",
+      "world": "lbl_1_bss_111C0",
+      "directory": "lbl_1_bss_1CFC8",
+      "eventTable": "lbl_1_data_9510",
+      "SendEvent": "fn_1_1F42F4",
+      "GetAudio": "fn_1_1D71F4",
+      "GetSetting": "fn_1_149F94",
+      "IsInitialized": "fn_80366E90",
+      "StopId": "fn_8036AEE0",
+      "StopAll": "fn_8036AE80",
+      "SetObjectSwitch": "fn_80367DA0",
+      "Insert": "fn_1_2F1268",
+      "FindSound": "fn_1_1D7A88",
+      "RemoveOwner": "fn_1_1D7340",
+      "BaseRemove": "fn_1_143C04",
+      "PlayTrigger": "fn_1_31E554",
+      "GetParentLink": "fn_1_54988",
+      "InitComponent": "fn_1_1440B0",
+      "AddOwner": "fn_1_1D729C",
+      "RegisterTrigger": "fn_1_31E13C",
+      "UpdateSound": "fn_1_31EA1C",
+      "GetRigidBody": "fn_1_3B70C",
+      "GetOther": "fn_1_1BBBC",
+      "StopPlaying": "fn_1_31C57C",
+      "StopPlayingOn": "fn_1_31C5F0",
+      "StopPlayingAll": "fn_1_31C660",
+      "SetSwitchWide": "fn_1_31C8A0",
+      "AddPlaying": "fn_1_31CDD0",
+      "MarkDirty": "fn_1_31D0C0",
+      "Detach": "fn_1_31D220",
+      "SetParent": "fn_1_31DFE0",
+      "Initialize": "fn_1_31E014",
+      "RegisterTriggers": "fn_1_31E09C",
+      "Start": "fn_1_31E4E4",
+      "RemoveBody": "fn_1_31F0AC",
+      "AddBody": "fn_1_31F104",
+      "FireAction": "fn_1_31F15C",
+      "Resolve": "fn_1_1238F4",
+      "Script_MakeNoticeableNoise": "fn_1_320650"
+    },
+    "units": {
+      "AudioStopPlaying": {
+        "start": "0x31c57c",
+        "end": "0x31c5f0",
+        "defines": {
+          "RANGE_AudioStopPlaying": "1"
+        },
+        "flags": []
+      },
+      "AudioStopPlayingOn": {
+        "start": "0x31c5f0",
+        "end": "0x31c660",
+        "defines": {
+          "RANGE_AudioStopPlayingOn": "1"
+        },
+        "flags": []
+      },
+      "AudioStopPlayingAll": {
+        "start": "0x31c660",
+        "end": "0x31c690",
+        "defines": {
+          "RANGE_AudioStopPlayingAll": "1"
+        },
+        "flags": []
+      },
+      "AudioSetSwitchWide": {
+        "start": "0x31c8a0",
+        "end": "0x31c938",
+        "defines": {
+          "RANGE_AudioSetSwitchWide": "1"
+        },
+        "flags": []
+      },
+      "AudioAddPlaying": {
+        "start": "0x31cdd0",
+        "end": "0x31ce30",
+        "defines": {
+          "RANGE_AudioAddPlaying": "1"
+        },
+        "flags": [
+          "-opt",
+          "noprop"
+        ]
+      },
+      "AudioMarkDirty": {
+        "start": "0x31d0c0",
+        "end": "0x31d140",
+        "defines": {
+          "RANGE_AudioMarkDirty": "1"
+        },
+        "flags": []
+      },
+      "AudioDetach": {
+        "start": "0x31d220",
+        "end": "0x31d2ac",
+        "defines": {
+          "RANGE_AudioDetach": "1"
+        },
+        "flags": []
+      },
+      "AudioSetParent": {
+        "start": "0x31dfe0",
+        "end": "0x31e014",
+        "defines": {
+          "RANGE_AudioSetParent": "1"
+        },
+        "flags": []
+      },
+      "AudioInitialize": {
+        "start": "0x31e014",
+        "end": "0x31e09c",
+        "defines": {
+          "RANGE_AudioInitialize": "1"
+        },
+        "flags": []
+      },
+      "AudioRegisterTriggers": {
+        "start": "0x31e09c",
+        "end": "0x31e13c",
+        "defines": {
+          "RANGE_AudioRegisterTriggers": "1"
+        },
+        "flags": []
+      },
+      "AudioStart": {
+        "start": "0x31e4e4",
+        "end": "0x31e554",
+        "defines": {
+          "RANGE_AudioStart": "1"
+        },
+        "flags": []
+      },
+      "AudioRemoveBody": {
+        "start": "0x31f0ac",
+        "end": "0x31f104",
+        "defines": {
+          "RANGE_AudioRemoveBody": "1"
+        },
+        "flags": []
+      },
+      "AudioAddBody": {
+        "start": "0x31f104",
+        "end": "0x31f15c",
+        "defines": {
+          "RANGE_AudioAddBody": "1"
+        },
+        "flags": []
+      },
+      "AudioFireAction": {
+        "start": "0x31f15c",
+        "end": "0x31f1a4",
+        "defines": {
+          "RANGE_AudioFireAction": "1"
+        },
+        "flags": []
+      },
+      "AudioScript_MakeNoticeableNoise": {
+        "start": "0x320650",
+        "end": "0x3206ec",
+        "defines": {
+          "RANGE_AudioScript_MakeNoticeableNoise": "1"
+        },
+        "flags": []
+      }
+    }
+  },
+  "Code/Engine/Components/HealthValues.cpp": {
+    "module": "rel",
+    "pool": "lbl_1_rodata_1A814",
+    "defines": {
+      "Count": "fn_1_278298",
+      "ReleaseArgs": "fn_1_277AEC",
+      "PopHandle": "fn_1_278AA8",
+      "ReleaseName": "fn_1_ABC",
+      "emptyName": "lbl_80696390",
+      "Intern": "fn_8046F6C0",
+      "world": "lbl_1_bss_111C0",
+      "healthProperties": "lbl_1_bss_28264",
+      "achievementManager": "lbl_1_bss_1CFD8",
+      "ReadValue": "fn_1_124244",
+      "WriteValue": "fn_1_124238",
+      "HealthChanged": "fn_1_324DF4",
+      "InitUpdate": "fn_1_20D8A8",
+      "SetAction": "fn_1_20D964",
+      "SetTarget": "fn_1_20D9C8",
+      "SetField": "fn_1_20DA2C",
+      "SetNumber": "fn_1_20DBD8",
+      "Submit": "fn_1_20DDE0",
+      "ReleaseUpdate": "fn_1_20D900",
+      "Award": "fn_1_209164",
+      "Resolve": "fn_1_1238F4",
+      "SetHealth": "fn_1_320AE4",
+      "SetMaxHealth": "fn_1_320B94",
+      "SetLives": "fn_1_320D30"
+    },
+    "units": {
+      "AudioSetHealth": {
+        "start": "0x320ae4",
+        "end": "0x320b8c",
+        "defines": {
+          "RANGE_AudioSetHealth": "1"
+        },
+        "flags": []
+      },
+      "AudioSetMaxHealth": {
+        "start": "0x320b94",
+        "end": "0x320d28",
+        "defines": {
+          "RANGE_AudioSetMaxHealth": "1"
+        },
+        "flags": []
+      },
+      "AudioSetLives": {
+        "start": "0x320d30",
+        "end": "0x320e64",
+        "defines": {
+          "RANGE_AudioSetLives": "1"
+        },
+        "flags": []
+      }
+    }
+  }
+}

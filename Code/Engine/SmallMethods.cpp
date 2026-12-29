@@ -247,20 +247,6 @@ bool CompareKeyBytes(void*, const void* left, const void* right)
 }
 #endif
 
-#ifdef FindNamedIndex
-const char* GetIndexName(int index);
-int CompareNames(const char* left, const char* right, unsigned size);
-
-int FindNamedIndex(const char* name)
-{
-    for (int i = 0; i < 5; ++i) {
-        if (CompareNames(GetIndexName(i), name, 0x100) == 0)
-            return i;
-    }
-    return -1;
-}
-#endif
-
 #ifdef GetFlaggedColor
 struct Color {
     float r, g, b, a;

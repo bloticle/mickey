@@ -1,0 +1,183 @@
+{
+  "Code/Engine/Input/InputQueries.cpp": {
+    "module": "rel",
+    "defines": {
+      "zero": "lbl_1_rodata_10B90",
+      "inactive": "lbl_1_rodata_10BD0",
+      "half": "lbl_1_rodata_10C10",
+      "remoteManager": "lbl_1_bss_1D000",
+      "inputManager": "lbl_1_bss_1D028",
+      "emptyName": "lbl_80696390",
+      "RetainName": "fn_1_1128",
+      "ReleaseName": "fn_1_ABC",
+      "feedbackTable": "lbl_1_data_12C90",
+      "remoteTimer": "lbl_1_bss_1D008",
+      "extensionTimer": "lbl_1_bss_1D018",
+      "GetDevices": "fn_1_216188",
+      "GetControl": "fn_1_216190",
+      "GetControlValue": "fn_1_216ABC",
+      "PlayerRange": "fn_1_218724",
+      "GetTime": "fn_805037D0",
+      "FindAction": "fn_1_215E28",
+      "ResetDevices": "fn_1_218094",
+      "GetActionId": "fn_1_213214",
+      "GetMapping": "fn_1_213360",
+      "InitAction": "fn_1_214F90",
+      "InsertAction": "fn_1_215970",
+      "InitManager": "fn_1_215148",
+      "ParseFile": "fn_1_218EAC",
+      "Cutoff": "fn_1_212D14",
+      "SampleBinding": "fn_1_212B60",
+      "ResetChannel": "fn_1_212D20",
+      "SetButtonMask": "fn_1_212D64",
+      "RecordMotion": "fn_1_212D74",
+      "FilterMotion": "fn_1_212F80",
+      "InitBinding": "fn_1_213204",
+      "AddBinding": "fn_1_213218",
+      "GetBinding": "fn_1_213340",
+      "HasInput": "fn_1_214F1C",
+      "GetInput": "fn_1_214F34",
+      "InitFeedback": "fn_1_2156C4",
+      "LoadInput": "fn_1_2157F4",
+      "PrioritizeCombos": "fn_1_215818",
+      "NewContext": "fn_1_2158EC",
+      "SwitchContext": "fn_1_215C00",
+      "HasAction": "fn_1_215D5C",
+      "FindContext": "fn_1_215DE0",
+      "GetDuration": "fn_1_216948"
+    },
+    "units": {
+      "InputSampleBinding": {
+        "start": "0x212b60",
+        "end": "0x212d14",
+        "defines": {
+          "RANGE_InputSampleBinding": "1"
+        },
+        "flags": []
+      },
+      "InputResetChannel": {
+        "start": "0x212d20",
+        "end": "0x212d64",
+        "defines": {
+          "RANGE_InputResetChannel": "1"
+        },
+        "flags": []
+      },
+      "InputSetButtonMask": {
+        "start": "0x212d64",
+        "end": "0x212d74",
+        "defines": {
+          "RANGE_InputSetButtonMask": "1"
+        },
+        "flags": []
+      },
+      "InputRecordMotion": {
+        "start": "0x212d74",
+        "end": "0x212f80",
+        "defines": {
+          "RANGE_InputRecordMotion": "1"
+        },
+        "flags": []
+      },
+      "InputInitBinding": {
+        "start": "0x213204",
+        "end": "0x213214",
+        "defines": {
+          "RANGE_InputInitBinding": "1"
+        },
+        "flags": []
+      },
+      "InputAddBinding": {
+        "start": "0x213218",
+        "end": "0x21327c",
+        "defines": {
+          "RANGE_InputAddBinding": "1"
+        },
+        "flags": []
+      },
+      "InputGetBinding": {
+        "start": "0x213340",
+        "end": "0x213350",
+        "defines": {
+          "RANGE_InputGetBinding": "1"
+        },
+        "flags": []
+      },
+      "InputHasInput": {
+        "start": "0x214f1c",
+        "end": "0x214f34",
+        "defines": {
+          "RANGE_InputHasInput": "1"
+        },
+        "flags": []
+      },
+      "InputGetInput": {
+        "start": "0x214f34",
+        "end": "0x214f90",
+        "defines": {
+          "RANGE_InputGetInput": "1"
+        },
+        "flags": []
+      },
+      "InputInitFeedback": {
+        "start": "0x2156c4",
+        "end": "0x215728",
+        "defines": {
+          "RANGE_InputInitFeedback": "1"
+        },
+        "flags": []
+      },
+      "InputLoadInput": {
+        "start": "0x2157f4",
+        "end": "0x215818",
+        "defines": {
+          "RANGE_InputLoadInput": "1"
+        },
+        "flags": []
+      },
+      "InputPrioritizeCombos": {
+        "start": "0x215818",
+        "end": "0x2158ec",
+        "defines": {
+          "RANGE_InputPrioritizeCombos": "1"
+        },
+        "flags": [
+          "-use_lmw_stmw",
+          "on"
+        ]
+      },
+      "InputNewContext": {
+        "start": "0x2158ec",
+        "end": "0x215970",
+        "defines": {
+          "RANGE_InputNewContext": "1"
+        },
+        "flags": []
+      },
+      "InputSwitchContext": {
+        "start": "0x215c00",
+        "end": "0x215d28",
+        "defines": {
+          "RANGE_InputSwitchContext": "1"
+        },
+        "flags": []
+      },
+      "InputHasAction": {
+        "start": "0x215d5c",
+        "end": "0x215de0",
+        "defines": {
+          "RANGE_InputHasAction": "1"
+        },
+        "flags": []
+      },
+      "InputGetDuration": {
+        "start": "0x216948",
+        "end": "0x216abc",
+        "defines": {
+          "RANGE_InputGetDuration": "1"
+        },
+        "flags": []
+      }
+    }
+  }
+}

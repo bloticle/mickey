@@ -32,6 +32,18 @@ The [child script handlers](../Code/Engine/Scripting/ChildEntityScripts.cpp) res
 | [SplineFollowerComponent](../Code/Engine/Components/SplineFollowerComponent.cpp) and [SplineKnotComponent](../Code/Engine/Components/SplineKnotComponent.cpp) | Follow the follower's segment changes into the knot code to see how it finds a previous segment and counts subdivisions on a branch. |
 | [SetComponentDisabled](../Code/Engine/Components/ComponentControl.cpp) | The handler compares interned name pointers and stops at the first matching component. Success and a missing target both return zero script values. |
 
+### Where does a nested conversation resume?
+
+[ConversationManager.cpp](../Code/Engine/Scripting/ConversationManager.cpp) tests the branch options in order. For a sequence that checks a global, a nonzero value for its key rules it out before the engine even tests the actor condition.
+
+[ConversationSequence.cpp](../Code/Engine/Scripting/ConversationSequence.cpp) saves the current sequence and the **next** step index on a stack. The nested sequence starts at step zero. When it returns, the engine restores the saved sequence and index, skipping the call that started the nested conversation.
+
+### Which globals survive a reload?
+
+[GlobalDataManager.cpp](../Code/Game/SceneApp/GlobalDataManager.cpp) reads the entire `GDMArray` from the archive. It then replaces every entry whose `save` flag is clear with the corresponding default value. Finding a value in the save file alone doesn't tell you what the script will see after loading.
+
+There is another wrinkle when tracing a write. `Script_SetGlobal` passes a 16-bit signed value to the manager and returns the original script integer on success. A subsequent `Script_GetGlobal` reads back the short value. An empty or missing name yields `nil`.
+
 ## Interned names
 
 [Name.h](../Code/Engine/Name.h) shares the one-pointer name type across gameplay, scripting and the component registry.
@@ -113,6 +125,16 @@ SubtractLife decrements a positive life count. It still writes the count and pla
 * `AddAmmo` at 0x2E474C caps a refill when the inventory item has a maximum. A zero or negative adjustment selects the penalty delay only when the new balance is **below** the threshold. At the threshold it uses the normal delay.
 
 One detail matters if you trace the return value. Spending the last unit sets the balance to zero and returns negative zero. Both script callbacks discard that return value.
+
+### How does the HUD hear about inventory changes?
+
+[InventoryUpdates.cpp](../Code/Engine/Components/InventoryUpdates.cpp) skips unchanged values. If the inventory belongs to the player, the setter sends a message **before** writing the new value. Other owners still get the property write.
+
+For example, changing the thinner balance to 25 sends `"UPDATE", "Player01", "Thinner", 25`. [PlayerUpdate.h](../Code/Engine/Scripting/PlayerUpdate.h) defines the four movie values and [MovieVariables.cpp](../Code/Game/SceneApp/MovieVariables.cpp) fills them in order, converting the final float to a double for the UI.
+
+### What counts as weight on a pressure plate?
+
+[PressurePlateComponent.cpp](../Code/Engine/Components/PressurePlateComponent.cpp) ignores contact with the trigger's own parent. For other contacts, the plate starts with the body's physics mass. A body of kind 4 with a physics component can override it through the entity's mass property. The plate repeats this lookup on exit and snaps the remaining weight to zero when it falls within the floating-point tolerance.
 
 ## Which power-up wins?
 
@@ -296,6 +318,12 @@ The [projectile event routine](../Code/Engine/Components/ProjectileEvent.cpp) cr
 ## Wii script commands
 
 The [command index](ScriptCommands.md) lists all 602 direct registrations in the Wii REL. Each row gives the callback and registration call offsets in the game REL. Linked callbacks have recovered source.
+
+### Which controller gets the rumble request?
+
+[Script_Rumble](../Code/Engine/Input/InputManager.cpp) reads an owner handle, a duration and an optional player index. It passes only the index and duration to the input manager. Omitting the index selects player zero. The update loop subtracts elapsed time from the timer and stops rumble when the result drops **below** zero.
+
+[InputNames.cpp](../Code/Engine/Input/InputNames.cpp) maps control IDs to names. The list includes keyboard and gamepad labels alongside Wii gestures. A name in the table alone doesn't establish that a particular device works on Wii. [InputQueries.cpp](../Code/Engine/Input/InputQueries.cpp) shows how the engine samples motion and tracks button timing.
 
 ### How the engine reads a script argument
 

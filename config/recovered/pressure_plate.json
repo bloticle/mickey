@@ -1,0 +1,110 @@
+{
+  "Code/Engine/Components/PressurePlateComponent.cpp": {
+    "module": "rel",
+    "defines": {
+      "GetParentLink": "fn_1_54988",
+      "GetTarget": "fn_1_3536E4",
+      "GetPlate": "fn_1_B45F0",
+      "GetContactEntity": "fn_1_242DA4",
+      "GetPhysics": "fn_1_1BBBC",
+      "AddWeight": "fn_1_38B26C",
+      "RemoveWeight": "fn_1_38B27C",
+      "BaseRemove": "fn_1_143C04",
+      "RemoveTrigger": "fn_1_38B584",
+      "GetTriggerComponent": "fn_1_658CC",
+      "DetachListener": "fn_1_3D1084",
+      "RemoveEntity": "fn_1_181E6C",
+      "ConfigurePhysics": "fn_1_3831C8",
+      "PreparePhysics": "fn_1_38351C",
+      "CreateTrigger": "fn_1_38B6D4",
+      "RegisterTrigger": "fn_1_182444",
+      "GetTranslate": "fn_1_351B90",
+      "SetTranslate": "fn_1_351A80",
+      "mass": "lbl_1_bss_2D220",
+      "GetMass": "fn_802BBFD0",
+      "world": "lbl_1_bss_111C0",
+      "DeleteListener": "fn_8000B8A4",
+      "plateProperties": "lbl_1_bss_2D4C0",
+      "epsilon": "lbl_1_rodata_2154C",
+      "zero": "lbl_1_rodata_21348",
+      "rootName": "lbl_1_bss_111BC",
+      "triggerName": "lbl_1_bss_2D504",
+      "FindRequirement": "fn_1_4A760",
+      "AddRequirement": "fn_1_4A5DC",
+      "AllowedToTakeRuntimeParentEntity": "fn_1_353D9C",
+      "SetParent": "fn_1_353764",
+      "Intern": "fn_8046F6C0",
+      "ReleaseName": "fn_1_ABC"
+    },
+    "units": {
+      "PlateRequirements": {
+        "start": "0x38b3dc",
+        "end": "0x38b454",
+        "defines": {
+          "RANGE_PlateRequirements": "1",
+          "PlateRequirements": "fn_1_38B3DC"
+        }
+      },
+      "PlateParent": {
+        "start": "0x38bc00",
+        "end": "0x38bd10",
+        "defines": {
+          "RANGE_PlateParent": "1",
+          "ParentPlateTrigger": "fn_1_38BC00"
+        }
+      },
+      "PlateContacts": {
+        "start": "0x38a458",
+        "end": "0x38a660",
+        "defines": {
+          "RANGE_PlateContacts": "1",
+          "PlateEnter": "fn_1_38A458",
+          "PlateLeave": "fn_1_38A55C"
+        }
+      },
+      "PlateWeight": {
+        "start": "0x38b26c",
+        "end": "0x38b2b4",
+        "defines": {
+          "RANGE_PlateWeight": "1"
+        }
+      },
+      "PlateRemove": {
+        "start": "0x38b544",
+        "end": "0x38b584",
+        "defines": {
+          "RANGE_PlateRemove": "1",
+          "RemovePlate": "fn_1_38B544"
+        }
+      },
+      "PlateRemoveTrigger": {
+        "start": "0x38b584",
+        "end": "0x38b6d4",
+        "defines": {
+          "RANGE_PlateRemoveTrigger": "1"
+        },
+        "flags": [
+          "-opt",
+          "noprop"
+        ]
+      },
+      "PlateInitialize": {
+        "start": "0x38baa0",
+        "end": "0x38bc00",
+        "defines": {
+          "RANGE_PlateInitialize": "1",
+          "InitializePlate": "fn_1_38BAA0"
+        }
+      },
+      "PlateMove": {
+        "start": "0x38c128",
+        "end": "0x38c198",
+        "defines": {
+          "RANGE_PlateMove": "1",
+          "MovePlate": "fn_1_38C128"
+        }
+      }
+    },
+    "pool": "lbl_1_rodata_21628"
+  }
+}

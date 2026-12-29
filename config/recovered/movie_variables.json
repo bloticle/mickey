@@ -1,0 +1,140 @@
+{
+  "Code/Game/SceneApp/MovieVariables.cpp": {
+    "module": "rel",
+    "defines": {
+      "InvokeMovie": "fn_800F26DC",
+      "ReleaseValue": "fn_8008625C",
+      "CallNoArgs": "fn_1_20B450",
+      "CallMovieNumber": "fn_1_20B5EC",
+      "CallMovieFlag": "fn_1_20B6F0",
+      "CallMovieText": "fn_1_20B7F4",
+      "SetMovieNumber": "fn_1_20B28C",
+      "SetMovieFlag": "fn_1_20B318",
+      "SetMovieText": "fn_1_20B150",
+      "MovieUpdate": "fn_1_20B8F8",
+      "ReleaseMovieValue": "fn_1_20B0DC",
+      "SetMovieArray3": "fn_1_20B028",
+      "SetMovieArray0": "fn_1_20B064",
+      "SetMovieArray2": "fn_1_20B0A0",
+      "FreeMovieValue": "fn_8000B8A4",
+      "SetOperation": "fn_1_20D964",
+      "SetPlayer": "fn_1_20D9C8",
+      "SetAttribute": "fn_1_20DA2C",
+      "SetTextValue": "fn_1_20DA90",
+      "SetValue": "fn_1_20DAF4",
+      "SendUpdate": "fn_1_20DDE0",
+      "ui": "lbl_1_bss_1CFDC",
+      "InitMovieValue": "fn_1_20D8F0",
+      "ConstructValues": "fn_8000D4F4",
+      "InitUpdate": "fn_1_20D8A8"
+    },
+    "units": {
+      "MovieCall": {
+        "start": "0x20b450",
+        "end": "0x20b4c8",
+        "defines": {
+          "RANGE_MovieCall": "1"
+        }
+      },
+      "CallMovieNumber": {
+        "start": "0x20b5ec",
+        "end": "0x20b6f0",
+        "defines": {
+          "RANGE_CallMovieNumber": "1"
+        }
+      },
+      "CallMovieFlag": {
+        "start": "0x20b6f0",
+        "end": "0x20b7f4",
+        "defines": {
+          "RANGE_CallMovieFlag": "1"
+        }
+      },
+      "CallMovieText": {
+        "start": "0x20b7f4",
+        "end": "0x20b8f8",
+        "defines": {
+          "RANGE_CallMovieText": "1"
+        }
+      },
+      "SetMovieNumber": {
+        "start": "0x20b28c",
+        "end": "0x20b318",
+        "defines": {
+          "RANGE_SetMovieNumber": "1"
+        }
+      },
+      "SetMovieFlag": {
+        "start": "0x20b318",
+        "end": "0x20b3a4",
+        "defines": {
+          "RANGE_SetMovieFlag": "1"
+        }
+      },
+      "SetMovieText": {
+        "start": "0x20b150",
+        "end": "0x20b1e0",
+        "defines": {
+          "RANGE_SetMovieText": "1"
+        }
+      },
+      "MovieUpdate": {
+        "start": "0x20b8f8",
+        "end": "0x20b924",
+        "defines": {
+          "RANGE_MovieUpdate": "1"
+        }
+      },
+      "ReleaseMovieValue": {
+        "start": "0x20b0dc",
+        "end": "0x20b150",
+        "defines": {
+          "RANGE_ReleaseMovieValue": "1"
+        }
+      },
+      "SetMovieArray3": {
+        "start": "0x20b028",
+        "end": "0x20b064",
+        "defines": {
+          "RANGE_SetMovieArray3": "1"
+        }
+      },
+      "SetMovieArray0": {
+        "start": "0x20b064",
+        "end": "0x20b0a0",
+        "defines": {
+          "RANGE_SetMovieArray0": "1"
+        }
+      },
+      "SetMovieArray2": {
+        "start": "0x20b0a0",
+        "end": "0x20b0dc",
+        "defines": {
+          "RANGE_SetMovieArray2": "1"
+        }
+      },
+      "PlayerUpdateFields": {
+        "start": "0x20d964",
+        "end": "0x20db58",
+        "defines": {
+          "RANGE_PlayerUpdateFields": "1"
+        }
+      },
+      "PlayerUpdateSend": {
+        "start": "0x20dde0",
+        "end": "0x20ddf4",
+        "defines": {
+          "RANGE_PlayerUpdateSend": "1"
+        }
+      },
+      "PlayerUpdateInit": {
+        "start": "0x20d8a8",
+        "end": "0x20d8f0",
+        "defines": {
+          "RANGE_PlayerUpdateInit": "1"
+        }
+      }
+    },
+    "pool": "lbl_1_rodata_115AC"
+  }
+}

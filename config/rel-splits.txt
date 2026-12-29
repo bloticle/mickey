@@ -15478,18 +15478,6 @@ Code/AutoRecovered/TrivialREL_0020A3DC.cpp:
 Code/AutoRecovered/TrivialREL_0020B024.cpp:
     .text start:0x0020B024 end:0x0020B028
 
-Code/AutoRecovered/TrivialREL_0020B060.cpp:
-    .text start:0x0020B060 end:0x0020B064
-
-Code/AutoRecovered/TrivialREL_0020B09C.cpp:
-    .text start:0x0020B09C end:0x0020B0A0
-
-Code/AutoRecovered/TrivialREL_0020B0D8.cpp:
-    .text start:0x0020B0D8 end:0x0020B0DC
-
-Code/AutoRecovered/TrivialREL_0020B920.cpp:
-    .text start:0x0020B920 end:0x0020B924
-
 Code/AutoRecovered/TrivialREL_0020BDFC.cpp:
     .text start:0x0020BDFC end:0x0020BE04
 
@@ -21609,12 +21597,6 @@ Code/Engine/Objects/AssignHandleC_2122F0.cpp:
 
 Code/Engine/NiSystem/DestroyMemberOnly_212578.cpp:
     .text start:0x00212578 end:0x002125D8
-
-Code/Engine/FindNamedIndex_213378.cpp:
-    .text start:0x00213378 end:0x002133E0
-
-Code/Engine/FindNamedIndex_213578.cpp:
-    .text start:0x00213578 end:0x002135E0
 
 Code/Engine/Objects/DestroyHandleTriple_215454.cpp:
     .text start:0x00215454 end:0x002154CC
@@ -32142,3 +32124,642 @@ Code/Engine/Scripting/SpawnedTable.cpp:
 
 Code/Engine/Scripting/Script_ForceSpawnThenParent.cpp:
     .text start:0x003C9B54 end:0x003C9D14
+
+Code/Game/AI/Script_ExitCutscene.cpp:
+    .text start:0x00184DDC end:0x00184F90
+
+Code/Game/AI/FindMovementByHandle.cpp:
+    .text start:0x0018B018 end:0x0018B070
+
+Code/Game/AI/FindMotionState.cpp:
+    .text start:0x0018B070 end:0x0018B114
+
+Code/Game/AI/GetCharacterHeight.cpp:
+    .text start:0x0018B15C end:0x0018B220
+
+Code/Game/AI/CheckMove.cpp:
+    .text start:0x0018B220 end:0x0018B2B4
+
+Code/Game/AI/GetTargetCenter.cpp:
+    .text start:0x0018B2B4 end:0x0018B334
+
+Code/Game/AI/SetMovementAnimation.cpp:
+    .text start:0x0018B334 end:0x0018B36C
+
+Code/Game/AI/GetMovementAnimation.cpp:
+    .text start:0x0018B36C end:0x0018B394
+
+Code/Game/AI/IsTargetWithinHeight.cpp:
+    .text start:0x0018B394 end:0x0018B448
+
+Code/Game/AI/GetDestinationRadius.cpp:
+    .text start:0x0018C3FC end:0x0018C43C
+
+Code/Game/AI/ApplyAlternateRadius.cpp:
+    .text start:0x0018C70C end:0x0018C788
+
+Code/Game/AI/SetDestinationRadius.cpp:
+    .text start:0x0018C788 end:0x0018C7C4
+
+Code/Game/AI/ApplyBaseRadius.cpp:
+    .text start:0x0018C7C4 end:0x0018C840
+
+Code/Game/AI/SetDestinationPoint.cpp:
+    .text start:0x0018C840 end:0x0018C87C
+
+Code/Game/AI/IsTargetOutsideReach.cpp:
+    .text start:0x0018C87C end:0x0018C930
+
+Code/Game/AI/GetWeaponRange.cpp:
+    .text start:0x0018C930 end:0x0018C990
+
+Code/Game/AI/CheckActorNavigation.cpp:
+    .text start:0x0018CB3C end:0x0018CBC0
+
+Code/Game/AI/ReadSteeringValue.cpp:
+    .text start:0x0018CF44 end:0x0018CF50
+
+Code/Game/AI/WriteSteeringValue.cpp:
+    .text start:0x0018CF50 end:0x0018CF64
+
+Code/Game/AI/ReadSecondSteeringValue.cpp:
+    .text start:0x0018CF64 end:0x0018CF70
+
+Code/Game/AI/InitMovementPoint.cpp:
+    .text start:0x0018D9D8 end:0x0018D9E8
+
+Code/Game/AI/SetMovementContext.cpp:
+    .text start:0x0018DC04 end:0x0018DC10
+
+Code/Game/AI/ReadWaypoint.cpp:
+    .text start:0x0018DD0C end:0x0018DD54
+
+Code/Game/AI/ReadDestination.cpp:
+    .text start:0x0018DDBC end:0x0018DDE4
+
+Code/Game/AI/AlternateRadius.cpp:
+    .text start:0x0018DE54 end:0x0018DEEC
+
+Code/Game/AI/ClearMovementListener.cpp:
+    .text start:0x0018ECE4 end:0x0018ED40
+
+Code/Game/AI/SelectListener.cpp:
+    .text start:0x0018ED40 end:0x0018EDBC
+
+Code/Game/AI/ActivateSteering.cpp:
+    .text start:0x0018EDEC end:0x0018EE3C
+
+Code/Game/AI/TryStartMovement.cpp:
+    .text start:0x0018EFEC end:0x0018F088
+
+Code/Game/AI/SendMovementEvent.cpp:
+    .text start:0x0018F418 end:0x0018F4A4
+
+Code/Game/AI/MovementSucceeded.cpp:
+    .text start:0x0018F4A4 end:0x0018F4E8
+
+Code/Game/AI/MovementFailed.cpp:
+    .text start:0x0018F4E8 end:0x0018F52C
+
+Code/Game/AI/TrackMotion.cpp:
+    .text start:0x0018F52C end:0x0018F580
+
+Code/Game/AI/ReadReachCache.cpp:
+    .text start:0x0018F684 end:0x0018F6AC
+
+Code/Game/SceneApp/GlobalResize.cpp:
+    .text start:0x002094C4 end:0x00209660
+
+Code/Game/SceneApp/GlobalArchive.cpp:
+    .text start:0x0020970C end:0x002098C8
+
+Code/Game/SceneApp/Script_SetGlobal.cpp:
+    .text start:0x002099EC end:0x00209BA4
+
+Code/Game/SceneApp/Script_GetGlobal.cpp:
+    .text start:0x00209BA4 end:0x00209D38
+
+Code/Game/SceneApp/Script_SaveQuestGlobal.cpp:
+    .text start:0x00209D38 end:0x00209ED8
+
+Code/Game/SceneApp/SetMovieArray3.cpp:
+    .text start:0x0020B028 end:0x0020B064
+
+Code/Game/SceneApp/SetMovieArray0.cpp:
+    .text start:0x0020B064 end:0x0020B0A0
+
+Code/Game/SceneApp/SetMovieArray2.cpp:
+    .text start:0x0020B0A0 end:0x0020B0DC
+
+Code/Game/SceneApp/ReleaseMovieValue.cpp:
+    .text start:0x0020B0DC end:0x0020B150
+
+Code/Game/SceneApp/SetMovieText.cpp:
+    .text start:0x0020B150 end:0x0020B1E0
+
+Code/Game/SceneApp/SetMovieNumber.cpp:
+    .text start:0x0020B28C end:0x0020B318
+
+Code/Game/SceneApp/SetMovieFlag.cpp:
+    .text start:0x0020B318 end:0x0020B3A4
+
+Code/Game/SceneApp/MovieCall.cpp:
+    .text start:0x0020B450 end:0x0020B4C8
+
+Code/Game/SceneApp/CallMovieNumber.cpp:
+    .text start:0x0020B5EC end:0x0020B6F0
+
+Code/Game/SceneApp/CallMovieFlag.cpp:
+    .text start:0x0020B6F0 end:0x0020B7F4
+
+Code/Game/SceneApp/CallMovieText.cpp:
+    .text start:0x0020B7F4 end:0x0020B8F8
+
+Code/Game/SceneApp/MovieUpdate.cpp:
+    .text start:0x0020B8F8 end:0x0020B924
+
+Code/Game/SceneApp/PlayerUpdateInit.cpp:
+    .text start:0x0020D8A8 end:0x0020D8F0
+
+Code/Game/SceneApp/PlayerUpdateFields.cpp:
+    .text start:0x0020D964 end:0x0020DB58
+
+Code/Game/SceneApp/PlayerUpdateSend.cpp:
+    .text start:0x0020DDE0 end:0x0020DDF4
+
+Code/Engine/Input/InputSampleBinding.cpp:
+    .text start:0x00212B60 end:0x00212D14
+
+Code/Engine/Input/InputResetChannel.cpp:
+    .text start:0x00212D20 end:0x00212D64
+
+Code/Engine/Input/InputSetButtonMask.cpp:
+    .text start:0x00212D64 end:0x00212D74
+
+Code/Engine/Input/InputRecordMotion.cpp:
+    .text start:0x00212D74 end:0x00212F80
+
+Code/Engine/Input/InputInitBinding.cpp:
+    .text start:0x00213204 end:0x00213214
+
+Code/Engine/Input/InputAddBinding.cpp:
+    .text start:0x00213218 end:0x0021327C
+
+Code/Engine/Input/InputGetBinding.cpp:
+    .text start:0x00213340 end:0x00213350
+
+Code/Engine/Input/InputParseEvent.cpp:
+    .text start:0x00213378 end:0x002133E0
+
+Code/Engine/Input/InputEventName.cpp:
+    .text start:0x002133E0 end:0x0021346C
+
+Code/Engine/Input/InputParseValue.cpp:
+    .text start:0x0021346C end:0x002134D4
+
+Code/Engine/Input/InputValueName.cpp:
+    .text start:0x002134D4 end:0x00213578
+
+Code/Engine/Input/InputParsePlayer.cpp:
+    .text start:0x00213578 end:0x002135E0
+
+Code/Engine/Input/InputPlayerName.cpp:
+    .text start:0x002135E0 end:0x0021366C
+
+Code/Engine/Input/InputParseMapping.cpp:
+    .text start:0x0021366C end:0x002136D4
+
+Code/Engine/Input/InputMappingName.cpp:
+    .text start:0x002136D4 end:0x00213748
+
+Code/Engine/Input/InputControlName.cpp:
+    .text start:0x00213748 end:0x00214E94
+
+Code/Engine/Input/InputParseControl.cpp:
+    .text start:0x00214E94 end:0x00214F1C
+
+Code/Engine/Input/InputHasInput.cpp:
+    .text start:0x00214F1C end:0x00214F34
+
+Code/Engine/Input/InputGetInput.cpp:
+    .text start:0x00214F34 end:0x00214F90
+
+Code/Engine/Input/InputInitFeedback.cpp:
+    .text start:0x002156C4 end:0x00215728
+
+Code/Engine/Input/InputLoadInput.cpp:
+    .text start:0x002157F4 end:0x00215818
+
+Code/Engine/Input/InputPrioritizeCombos.cpp:
+    .text start:0x00215818 end:0x002158EC
+
+Code/Engine/Input/InputNewContext.cpp:
+    .text start:0x002158EC end:0x00215970
+
+Code/Engine/Input/InputSwitchContext.cpp:
+    .text start:0x00215C00 end:0x00215D28
+
+Code/Engine/Input/InputHasAction.cpp:
+    .text start:0x00215D5C end:0x00215DE0
+
+Code/Engine/Input/InputGetDuration.cpp:
+    .text start:0x00216948 end:0x00216ABC
+
+Code/Engine/Input/InputGetControlValue.cpp:
+    .text start:0x00216ABC end:0x00216B0C
+
+Code/Engine/Input/InputNormalize.cpp:
+    .text start:0x00216F64 end:0x00217030
+
+Code/Engine/Input/InputStopRumble.cpp:
+    .text start:0x00217218 end:0x002172A8
+
+Code/Engine/Input/InputStopAllRumble.cpp:
+    .text start:0x002172A8 end:0x002172F4
+
+Code/Engine/Input/InputReset.cpp:
+    .text start:0x002172F4 end:0x00217328
+
+Code/Engine/Input/InputUpdate.cpp:
+    .text start:0x00217328 end:0x002174B4
+
+Code/Engine/Input/InputUpdatePlayers.cpp:
+    .text start:0x002174B4 end:0x002176F4
+
+Code/Engine/Input/InputCheckEvent.cpp:
+    .text start:0x00217EBC end:0x00218094
+
+Code/Engine/Input/InputResetDevices.cpp:
+    .text start:0x00218094 end:0x002181BC
+
+Code/Engine/Input/InputRefreshBindings.cpp:
+    .text start:0x002181BC end:0x00218470
+
+Code/Engine/Input/InputIsBound.cpp:
+    .text start:0x00218470 end:0x00218534
+
+Code/Engine/Input/InputInvoke.cpp:
+    .text start:0x00218668 end:0x00218724
+
+Code/Engine/Input/InputPlayerRange.cpp:
+    .text start:0x00218724 end:0x00218794
+
+Code/Engine/Input/InputGetStatus.cpp:
+    .text start:0x00218964 end:0x00218A3C
+
+Code/Engine/Input/InputEnableAction.cpp:
+    .text start:0x00218A3C end:0x00218A8C
+
+Code/Engine/Input/InputDisableAction.cpp:
+    .text start:0x00218A8C end:0x00218AB4
+
+Code/Engine/Input/InputOverrideFeedback.cpp:
+    .text start:0x00218AB4 end:0x00218ACC
+
+Code/Engine/Input/InputUpdateFeedback.cpp:
+    .text start:0x00218ACC end:0x00218B18
+
+Code/Engine/Input/InputScript_Rumble.cpp:
+    .text start:0x00218B18 end:0x00218C88
+
+Code/Engine/Input/InputRecordError.cpp:
+    .text start:0x00218CF8 end:0x00218D20
+
+Code/Engine/Input/InputReadAttribute.cpp:
+    .text start:0x00218D98 end:0x00218E18
+
+Code/Engine/Input/InputReadFloat.cpp:
+    .text start:0x00218E18 end:0x00218EAC
+
+Code/Engine/Input/InputInitShake.cpp:
+    .text start:0x002199F8 end:0x00219AAC
+
+Code/Engine/Scripting/TestSequence.cpp:
+    .text start:0x0027A868 end:0x0027A8F8
+
+Code/Engine/Scripting/HasQuestSteps.cpp:
+    .text start:0x0027A8F8 end:0x0027A9D4
+
+Code/Engine/Scripting/StepAt.cpp:
+    .text start:0x0027A9E0 end:0x0027A9F0
+
+Code/Engine/Scripting/IsBlocking.cpp:
+    .text start:0x0027AA2C end:0x0027AA3C
+
+Code/Engine/Scripting/IsPassive.cpp:
+    .text start:0x0027AA3C end:0x0027AA90
+
+Code/Engine/Scripting/StartSequence.cpp:
+    .text start:0x0027AA90 end:0x0027AAF4
+
+Code/Engine/Scripting/BindSequence.cpp:
+    .text start:0x0027AAF4 end:0x0027AB04
+
+Code/Engine/Scripting/HasBindings.cpp:
+    .text start:0x0027AB28 end:0x0027AB3C
+
+Code/Engine/Scripting/LoadSteps.cpp:
+    .text start:0x0027AB3C end:0x0027ABB4
+
+Code/Engine/Scripting/UnloadSteps.cpp:
+    .text start:0x0027ABB4 end:0x0027AC4C
+
+Code/Engine/Scripting/BranchHasQuestSteps.cpp:
+    .text start:0x0027B22C end:0x0027B298
+
+Code/Engine/Scripting/ChooseBranch.cpp:
+    .text start:0x0027B2A0 end:0x0027B338
+
+Code/Engine/Scripting/LoadBranches.cpp:
+    .text start:0x0027B338 end:0x0027B3C4
+
+Code/Engine/Scripting/UnloadBranches.cpp:
+    .text start:0x0027B3C4 end:0x0027B450
+
+Code/Engine/Scripting/CanStart.cpp:
+    .text start:0x002819F8 end:0x00281B40
+
+Code/Engine/Scripting/HasAvailableQuest.cpp:
+    .text start:0x00281CAC end:0x00281DE0
+
+Code/Engine/Scripting/AnyConversationActive.cpp:
+    .text start:0x00281EEC end:0x00281F58
+
+Code/Engine/Scripting/UnskippableActor.cpp:
+    .text start:0x00281F58 end:0x00282018
+
+Code/Engine/Scripting/IsQueued.cpp:
+    .text start:0x0028214C end:0x002821A0
+
+Code/Engine/Scripting/IsPlaying.cpp:
+    .text start:0x002821A0 end:0x00282248
+
+Code/Engine/Scripting/ProcessSequenceEvent.cpp:
+    .text start:0x00282248 end:0x002822CC
+
+Code/Engine/Scripting/RegisterSequence.cpp:
+    .text start:0x002822CC end:0x00282398
+
+Code/Engine/Scripting/RegisterRole.cpp:
+    .text start:0x00282608 end:0x00282644
+
+Code/Engine/Scripting/NearestRoleActor.cpp:
+    .text start:0x00282744 end:0x002828B0
+
+Code/Engine/Scripting/GetFriendlyName.cpp:
+    .text start:0x002828B0 end:0x00282958
+
+Code/Engine/Scripting/StartOnRole.cpp:
+    .text start:0x00282BC8 end:0x00282D08
+
+Code/Engine/Scripting/StartNamedSequence.cpp:
+    .text start:0x00282D08 end:0x00282E6C
+
+Code/Engine/Scripting/ForceNamedSequence.cpp:
+    .text start:0x00282E6C end:0x00282FB0
+
+Code/Engine/Scripting/SetSequenceFlag.cpp:
+    .text start:0x00282FB0 end:0x00282FD8
+
+Code/Engine/Scripting/SetDialogFlag.cpp:
+    .text start:0x00282FE4 end:0x0028300C
+
+Code/Engine/Scripting/Script_StopConversation.cpp:
+    .text start:0x0028339C end:0x00283504
+
+Code/Engine/Scripting/Script_BlockingConvoEvent.cpp:
+    .text start:0x00283544 end:0x002836C4
+
+Code/Engine/Scripting/InitConversation.cpp:
+    .text start:0x00283890 end:0x002838E8
+
+Code/Engine/Scripting/ResetConversation.cpp:
+    .text start:0x002838F0 end:0x002839B4
+
+Code/Engine/Scripting/SetConversationSpeaker.cpp:
+    .text start:0x002839B4 end:0x00283A84
+
+Code/Engine/Scripting/GetRootSequence.cpp:
+    .text start:0x00283D54 end:0x00283D74
+
+Code/Engine/Scripting/SelectSequence.cpp:
+    .text start:0x00283D74 end:0x00283D80
+
+Code/Engine/Scripting/SkipConversation.cpp:
+    .text start:0x00284044 end:0x00284140
+
+Code/Engine/Scripting/BeginConversation.cpp:
+    .text start:0x00284140 end:0x00284214
+
+Code/Engine/Scripting/EndConversation.cpp:
+    .text start:0x00284214 end:0x002842C4
+
+Code/Engine/Scripting/HideConversation.cpp:
+    .text start:0x00284444 end:0x002844BC
+
+Code/Engine/Scripting/JumpToStep.cpp:
+    .text start:0x002844BC end:0x0028453C
+
+Code/Engine/Scripting/PushSequence.cpp:
+    .text start:0x0028453C end:0x002845A4
+
+Code/Engine/Scripting/PopSequence.cpp:
+    .text start:0x002847F0 end:0x0028485C
+
+Code/Game/AI/Script_ForceKamikaze.cpp:
+    .text start:0x002D4D68 end:0x002D4F20
+
+Code/Game/AI/DetachMotion.cpp:
+    .text start:0x00300024 end:0x00300078
+
+Code/Game/AI/SetDirectionVector.cpp:
+    .text start:0x00300078 end:0x003000B8
+
+Code/Game/AI/SetMoveSpeed.cpp:
+    .text start:0x00300238 end:0x003002B4
+
+Code/Game/AI/SetVerticalSpeed.cpp:
+    .text start:0x003002B4 end:0x00300334
+
+Code/Game/AI/ResetControllerSpeed.cpp:
+    .text start:0x00300334 end:0x0030037C
+
+Code/Game/AI/FaceOwnerDirection.cpp:
+    .text start:0x0030037C end:0x003003E0
+
+Code/Game/AI/GetInitialPatrolNode.cpp:
+    .text start:0x003004C8 end:0x00300524
+
+Code/Game/AI/GetPatrolSpeed.cpp:
+    .text start:0x00300524 end:0x00300578
+
+Code/Game/AI/GetPatrolAnimation.cpp:
+    .text start:0x00300578 end:0x003005C8
+
+Code/Game/AI/GetShouldFacePlayer.cpp:
+    .text start:0x00300618 end:0x00300668
+
+Code/Game/AI/RefreshSpeed.cpp:
+    .text start:0x00300B88 end:0x00300C78
+
+Code/Game/AI/Script_ClearNextPatrolNode.cpp:
+    .text start:0x00301028 end:0x00301200
+
+Code/Game/AI/Script_SetNextPatrolNode.cpp:
+    .text start:0x00301200 end:0x00301450
+
+Code/Game/AI/Script_ResumePatrol.cpp:
+    .text start:0x00301454 end:0x00301610
+
+Code/Engine/Components/AudioStopPlaying.cpp:
+    .text start:0x0031C57C end:0x0031C5F0
+
+Code/Engine/Components/AudioStopPlayingOn.cpp:
+    .text start:0x0031C5F0 end:0x0031C660
+
+Code/Engine/Components/AudioStopPlayingAll.cpp:
+    .text start:0x0031C660 end:0x0031C690
+
+Code/Engine/Components/AudioSetSwitchWide.cpp:
+    .text start:0x0031C8A0 end:0x0031C938
+
+Code/Engine/Components/AudioAddPlaying.cpp:
+    .text start:0x0031CDD0 end:0x0031CE30
+
+Code/Engine/Components/AudioMarkDirty.cpp:
+    .text start:0x0031D0C0 end:0x0031D140
+
+Code/Engine/Components/AudioDetach.cpp:
+    .text start:0x0031D220 end:0x0031D2AC
+
+Code/Engine/Components/AudioSetParent.cpp:
+    .text start:0x0031DFE0 end:0x0031E014
+
+Code/Engine/Components/AudioInitialize.cpp:
+    .text start:0x0031E014 end:0x0031E09C
+
+Code/Engine/Components/AudioRegisterTriggers.cpp:
+    .text start:0x0031E09C end:0x0031E13C
+
+Code/Engine/Components/AudioStart.cpp:
+    .text start:0x0031E4E4 end:0x0031E554
+
+Code/Engine/Components/AudioRemoveBody.cpp:
+    .text start:0x0031F0AC end:0x0031F104
+
+Code/Engine/Components/AudioAddBody.cpp:
+    .text start:0x0031F104 end:0x0031F15C
+
+Code/Engine/Components/AudioFireAction.cpp:
+    .text start:0x0031F15C end:0x0031F1A4
+
+Code/Engine/Components/AudioScript_MakeNoticeableNoise.cpp:
+    .text start:0x00320650 end:0x003206EC
+
+Code/Engine/Components/AudioSetHealth.cpp:
+    .text start:0x00320AE4 end:0x00320B8C
+
+Code/Engine/Components/AudioSetMaxHealth.cpp:
+    .text start:0x00320B94 end:0x00320D28
+
+Code/Engine/Components/AudioSetLives.cpp:
+    .text start:0x00320D30 end:0x00320E64
+
+Code/Engine/Components/InventorySetPaintMax.cpp:
+    .text start:0x0034164C end:0x00341780
+
+Code/Engine/Components/InventorySetPaintSegment.cpp:
+    .text start:0x00341788 end:0x003418BC
+
+Code/Engine/Components/InventorySetThinner.cpp:
+    .text start:0x003418C4 end:0x003419F8
+
+Code/Engine/Components/InventorySetThinnerMax.cpp:
+    .text start:0x00341A00 end:0x00341B34
+
+Code/Engine/Components/InventorySetThinnerSegment.cpp:
+    .text start:0x00341B3C end:0x00341C70
+
+Code/Engine/Components/InventorySetETicket.cpp:
+    .text start:0x00341C78 end:0x00341DAC
+
+Code/Engine/Components/InventoryInit.cpp:
+    .text start:0x003431EC end:0x003432BC
+
+Code/Engine/Components/InventoryCanCollect.cpp:
+    .text start:0x00343464 end:0x00343594
+
+Code/Engine/Components/InventoryApplyCommand.cpp:
+    .text start:0x00343594 end:0x00343724
+
+Code/Engine/Components/LightSetAmbient.cpp:
+    .text start:0x0034BB60 end:0x0034BBD0
+
+Code/Engine/Components/LightSetDiffuse.cpp:
+    .text start:0x0034BBD8 end:0x0034BC48
+
+Code/Engine/Components/LightSetSpecular.cpp:
+    .text start:0x0034BC50 end:0x0034BCC0
+
+Code/Engine/Components/LightSetDimmer.cpp:
+    .text start:0x0034BCC8 end:0x0034BD28
+
+Code/Engine/Components/LightSetType.cpp:
+    .text start:0x0034BD30 end:0x0034BD6C
+
+Code/Engine/Components/LightSetInner.cpp:
+    .text start:0x0034BD74 end:0x0034BE58
+
+Code/Engine/Components/LightSetOuter.cpp:
+    .text start:0x0034BE60 end:0x0034BF44
+
+Code/Engine/Components/CompletePickup.cpp:
+    .text start:0x0038A00C end:0x0038A0F8
+
+Code/Engine/Components/PlateContacts.cpp:
+    .text start:0x0038A458 end:0x0038A660
+
+Code/Engine/Components/PlateWeight.cpp:
+    .text start:0x0038B26C end:0x0038B2B4
+
+Code/Engine/Components/PlateRequirements.cpp:
+    .text start:0x0038B3DC end:0x0038B454
+
+Code/Engine/Components/PlateRemove.cpp:
+    .text start:0x0038B544 end:0x0038B584
+
+Code/Engine/Components/PlateRemoveTrigger.cpp:
+    .text start:0x0038B584 end:0x0038B6D4
+
+Code/Engine/Components/PlateInitialize.cpp:
+    .text start:0x0038BAA0 end:0x0038BC00
+
+Code/Engine/Components/PlateParent.cpp:
+    .text start:0x0038BC00 end:0x0038BD10
+
+Code/Engine/Components/PlateMove.cpp:
+    .text start:0x0038C128 end:0x0038C198
+
+Code/Engine/Components/ProjectileLaunch.cpp:
+    .text start:0x0038E834 end:0x0038E95C
+
+Code/Engine/Components/ProjectileDeactivate.cpp:
+    .text start:0x0038EA78 end:0x0038EAD0
+
+Code/Engine/Components/ProjectileFinish.cpp:
+    .text start:0x00390B7C end:0x00390C08
+
+Code/Engine/Components/ProjectileStimulus.cpp:
+    .text start:0x00390C08 end:0x00390C70
+
+Code/Engine/Components/ProjectileSetSource.cpp:
+    .text start:0x003913BC end:0x00391410
+
+Code/Engine/Components/ProjectileSetPath.cpp:
+    .text start:0x00391410 end:0x003914F4
+
+Code/Engine/Components/ProjectileMotion.cpp:
+    .text start:0x00391DB0 end:0x00391DF4
+
+Code/Engine/Components/ProjectileSyncArrays.cpp:
+    .text start:0x00391DF8 end:0x00392100
