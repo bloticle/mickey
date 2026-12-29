@@ -389,3 +389,9 @@ The [watch sketch](../Code/Engine/Scripting/SketchScripts.cpp) resolves the curr
 The [deactivation draft](../drafts/README.md#watch-sketch) at 0x3B238 follows the actor loop through velocity adjustment, event 121 and the reset of "Sketch_Watch".
 
 [EnvironmentScripts.cpp](../Code/Engine/Scripting/EnvironmentScripts.cpp) preserves the Wii fog and bloom callbacks. They check the argument count, consume the supplied values and return zero Lua results.
+
+## Event cloning
+
+[CloneEvent.cpp](../Code/Engine/Events/CloneEvent.cpp) covers six Wii REL functions. The base clone at `0x12A334` allocates 16 bytes, copies the event type and both handles, and installs the base dispatch table. Each named clone allocates 20 bytes and passes a fixed type to the [event initializer](../Code/Engine/Events/EventObjectHelpers.cpp). It then installs its own dispatch table and copies the interned name at offset `0x10` through `NameCopy_1EA98`. All six return null on allocation failure.
+
+The [registry](../config/recovered/event_clones.json) pairs each type with its dispatch table. The four adjacent clones use types 3, 4, 0 and 2 in address order. The fifth uses type 161. The event names remain unidentified.

@@ -1,0 +1,70 @@
+{
+  "Code/Engine/Events/CloneEvent.cpp": {
+    "module": "rel",
+    "defines": {
+      "AllocateEvent": "fn_8000B7FC",
+      "InitEvent": "fn_1_1A568",
+      "CopyName": "fn_1_1EA98",
+      "baseTable": "lbl_1_data_9510"
+    },
+    "units": {
+      "CloneEvent_12A334": {
+        "start": "0x12a334",
+        "end": "0x12a390",
+        "defines": {
+          "CloneEvent": "fn_1_12A334"
+        }
+      },
+      "CloneNamedEvent_12DB9C": {
+        "start": "0x12db9c",
+        "end": "0x12dc0c",
+        "defines": {
+          "EVENT_TYPE": "3",
+          "eventTable": "lbl_1_data_5B70",
+          "CloneEvent": "fn_1_12DB9C",
+          "NAMED_EVENT": "1"
+        }
+      },
+      "CloneNamedEvent_12DC74": {
+        "start": "0x12dc74",
+        "end": "0x12dce4",
+        "defines": {
+          "EVENT_TYPE": "4",
+          "eventTable": "lbl_1_data_5B58",
+          "CloneEvent": "fn_1_12DC74",
+          "NAMED_EVENT": "1"
+        }
+      },
+      "CloneNamedEvent_12DD4C": {
+        "start": "0x12dd4c",
+        "end": "0x12ddbc",
+        "defines": {
+          "EVENT_TYPE": "0",
+          "eventTable": "lbl_1_data_5B40",
+          "CloneEvent": "fn_1_12DD4C",
+          "NAMED_EVENT": "1"
+        }
+      },
+      "CloneNamedEvent_12DE24": {
+        "start": "0x12de24",
+        "end": "0x12de94",
+        "defines": {
+          "EVENT_TYPE": "2",
+          "eventTable": "lbl_1_data_5B28",
+          "CloneEvent": "fn_1_12DE24",
+          "NAMED_EVENT": "1"
+        }
+      },
+      "CloneNamedEvent_2B749C": {
+        "start": "0x2b749c",
+        "end": "0x2b750c",
+        "defines": {
+          "EVENT_TYPE": "161",
+          "eventTable": "lbl_1_data_16210",
+          "CloneEvent": "fn_1_2B749C",
+          "NAMED_EVENT": "1"
+        }
+      }
+    }
+  }
+}
