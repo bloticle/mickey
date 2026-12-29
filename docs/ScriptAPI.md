@@ -37,7 +37,7 @@ Run `python -m tools.script_arguments` after rebuilding the engine index to refr
 | `AI_GetBehaviorAttribute_Int` | 3 |  | `2D9038` | [BrainScripts.cpp](../Code/Game/AI/BrainScripts.cpp) |
 | `AI_GetBehaviorAttribute_String` | 3 |  | `2D8E1C` | [BrainScripts.cpp](../Code/Game/AI/BrainScripts.cpp) |
 | `AI_SetDisabled` | 2 |  | `184730` | [AISystemScripts.cpp](../Code/Game/AI/AISystemScripts.cpp) |
-| `AI_SetLookAtRadius` | 2 | `BasicAIControllerComponent::AI_SetLookAtRadius` | `300E2C` |  |
+| `AI_SetLookAtRadius` | 2 | `BasicAIControllerComponent::AI_SetLookAtRadius` | `300E2C` | [BrainScripts.cpp](../Code/Game/AI/BrainScripts.cpp) |
 | `AI_SetPermanentTarget` | 2 |  | `2D47F0` | [BrainScripts.cpp](../Code/Game/AI/BrainScripts.cpp) |
 | `AI_SetSeeThroughDynamic` | 2 |  | `2D49A0` | [BrainScripts.cpp](../Code/Game/AI/BrainScripts.cpp) |
 | `AIBB_GetAttraction` | 1 |  | `2D70E8` | [BrainScripts.cpp](../Code/Game/AI/BrainScripts.cpp) |
@@ -95,11 +95,11 @@ Run `python -m tools.script_arguments` after rebuilding the engine index to refr
 | `ApplyForce` | 4+ |  | `2630B0` |  |
 | `ApplyImpulse` | 4+ |  | `262C20` |  |
 | `ApplyTorque` | 4 |  | `2633EC` |  |
-| `AudioPostEventOn` | 2 |  | `31FB48` |  |
+| `AudioPostEventOn` | 2 |  | `31FB48` | [AudioPlaybackScripts.cpp](../Code/Engine/Scripting/AudioPlaybackScripts.cpp) |
 | `AudioPostEventOnWiiRemote` | 2 |  | `31FCD0` |  |
-| `AudioSetParameter` | 3 |  | `3201C0` |  |
-| `AudioSetState` | 3 |  | `3204DC` |  |
-| `AudioSetSwitch` | 3 |  | `320340` |  |
+| `AudioSetParameter` | 3 |  | `3201C0` | [AudioPlaybackScripts.cpp](../Code/Engine/Scripting/AudioPlaybackScripts.cpp) |
+| `AudioSetState` | 3 |  | `3204DC` | [AudioPlaybackScripts.cpp](../Code/Engine/Scripting/AudioPlaybackScripts.cpp) |
+| `AudioSetSwitch` | 3 |  | `320340` | [AudioPlaybackScripts.cpp](../Code/Engine/Scripting/AudioPlaybackScripts.cpp) |
 | `AudioStopPlaying` | 1 |  | `31FE90` | [AudioPlaybackScripts.cpp](../Code/Engine/Scripting/AudioPlaybackScripts.cpp) |
 | `AudioStopPlayingAll` | 1 |  | `3200BC` | [AudioPlaybackScripts.cpp](../Code/Engine/Scripting/AudioPlaybackScripts.cpp) |
 | `AudioStopPlayingOn` | 1 |  | `31FF90` | [AudioPlaybackScripts.cpp](../Code/Engine/Scripting/AudioPlaybackScripts.cpp) |
@@ -305,7 +305,7 @@ Run `python -m tools.script_arguments` after rebuilding the engine index to refr
 | `IsHidden` | 1 |  | `263F3C` | [EntityScripts.cpp](../Code/Engine/Scripting/EntityScripts.cpp) |
 | `IsInCutscene` | 1 | `Script_IsInCutscene` | `2D56D4` | [BrainScripts.cpp](../Code/Game/AI/BrainScripts.cpp) |
 | `IsLoadingSaveGame` | 0 | `SceneApp::IScriptIsLoadingSaveGame` | `02FE80` | [SceneScripts.cpp](../Code/Game/SceneApp/SceneScripts.cpp) |
-| `IsOpponent` | 2 | `TeamComponent_IsOpponent` | `3C92B4` |  |
+| `IsOpponent` | 2 | `TeamComponent_IsOpponent` | `3C92B4` | [TeamScripts.cpp](../Code/Engine/Scripting/TeamScripts.cpp) |
 | `IsPlayer` | 1 | `Script_IsPlayerCharacter` | `269C10` | [WorldScripts.cpp](../Code/Engine/Scripting/WorldScripts.cpp) |
 | `IsValidHandle` | 1 | `Script_IsValidHandle` | `269EC4` | [WorldScripts.cpp](../Code/Engine/Scripting/WorldScripts.cpp) |
 | `Jigsaw_GetPercentagePainted` | 1 |  | `375DA8` |  |
@@ -448,7 +448,7 @@ Run `python -m tools.script_arguments` after rebuilding the engine index to refr
 | `SetLetterbox` | 1 | `MickeyCameraController_SetLetterbox` | `00D9C4` | [CameraController.cpp](../Code/Game/SceneApp/CameraController.cpp) |
 | `SetLives` | 2 | `Script_SetLives` | `3228E8` | [HealthScripts.cpp](../Code/Engine/Scripting/HealthScripts.cpp) |
 | `SetLookAtTarget` | 2 | `AI_SetLookAtTarget` | `18518C` | [AISystemScripts.cpp](../Code/Game/AI/AISystemScripts.cpp) |
-| `SetMap` | 3 | `GameState::SetMapInfo` | `1F94D4` |  |
+| `SetMap` | 3 | `GameState::SetMapInfo` | `1F94D4` | [GameStateScripts.cpp](../Code/Game/SceneApp/GameStateScripts.cpp) |
 | `SetNextPatrolNode` | 2 |  | `301200` |  |
 | `SetNIFLoaded` | 2 |  | `039C18` | [SceneScripts.cpp](../Code/Game/SceneApp/SceneScripts.cpp) |
 | `SetNPCMood` | 2 | `Script_SetNPCMood` | `2EA0E8` | [AnimationScripts.cpp](../Code/Engine/Animation/AnimationScripts.cpp) |
@@ -518,15 +518,15 @@ Run `python -m tools.script_arguments` after rebuilding the engine index to refr
 | `ShowHud` | 0 |  | `0074C8` | [Hud.cpp](../Code/Game/SceneApp/Hud.cpp) |
 | `ShowReticleOnly` | 0 |  | `0077E8` | [Hud.cpp](../Code/Game/SceneApp/Hud.cpp) |
 | `ShowWatchParticle` | 2 | `GameState::ShowWatchParticle` | `1F912C` |  |
-| `SplineFollower_ClearDeadEndFlag` | 1 |  | `3BE198` |  |
-| `SplineFollower_ClearStopPosition` | 1 |  | `3BE598` |  |
+| `SplineFollower_ClearDeadEndFlag` | 1 |  | `3BE198` | [SplineScripts.cpp](../Code/Engine/Scripting/SplineScripts.cpp) |
+| `SplineFollower_ClearStopPosition` | 1 |  | `3BE598` | [SplineScripts.cpp](../Code/Engine/Scripting/SplineScripts.cpp) |
 | `SplineFollower_HasSplinePath` | 1 |  | `3BE028` | [SplineScripts.cpp](../Code/Engine/Scripting/SplineScripts.cpp) |
 | `SplineFollower_SetDisabled` | 2 |  | `3BDEB8` | [SplineScripts.cpp](../Code/Engine/Scripting/SplineScripts.cpp) |
 | `SplineFollower_StopAtPosition` | 4 |  | `3BE324` |  |
-| `SplineFollower_TeleportToKnot` | 2 |  | `3BDACC` |  |
+| `SplineFollower_TeleportToKnot` | 2 |  | `3BDACC` | [SplineScripts.cpp](../Code/Engine/Scripting/SplineScripts.cpp) |
 | `SplineFollower_TeleportToPosition` | 4 |  | `3BDC80` |  |
 | `SplineKnotComponent_GetNextSplineKnot` | 1 | `SKC_GetNextSplineKnot` | `3C0344` | [SplineScripts.cpp](../Code/Engine/Scripting/SplineScripts.cpp) |
-| `SplineKnotComponent_SetBranchProbability` | 2 | `SKC_SetBranchProbability` | `3C04A4` |  |
+| `SplineKnotComponent_SetBranchProbability` | 2 | `SKC_SetBranchProbability` | `3C04A4` | [SplineScripts.cpp](../Code/Engine/Scripting/SplineScripts.cpp) |
 | `StartCamControl` | 1 | `StartCameraControl` | `264F5C` | [EntityScripts.cpp](../Code/Engine/Scripting/EntityScripts.cpp) |
 | `StartCameraPivotSnap` | 5 | `MickeyCameraController_StartPivotSnap` | `00F01C` | [CameraController.cpp](../Code/Game/SceneApp/CameraController.cpp) |
 | `StartCameraSideScrollPass` | 7 | `MickeyCameraController_StartSideScroll` | `010068` | [CameraController.cpp](../Code/Game/SceneApp/CameraController.cpp) |
@@ -602,9 +602,9 @@ Run `python -m tools.script_arguments` after rebuilding the engine index to refr
 | `UnpauseAllAI` | - |  | `184A30` |  |
 | `UnpauseWatchSketch` | - |  | `03B9D8` | [SketchScripts.cpp](../Code/Engine/Scripting/SketchScripts.cpp) |
 | `UnrestrictCutSceneInput` | 0 | `MickeyCameraController_PopCutContext` | `00FB78` | [CameraController.cpp](../Code/Game/SceneApp/CameraController.cpp) |
-| `UnuseTurret` | 1+ | `GameState::UnuseTurret` | `1F8ED8` |  |
+| `UnuseTurret` | 1+ | `GameState::UnuseTurret` | `1F8ED8` | [GameStateScripts.cpp](../Code/Game/SceneApp/GameStateScripts.cpp) |
 | `UpdatePins` | 0 | `SceneApp::IScriptUpdatePins` | `02F21C` | [SceneScripts.cpp](../Code/Game/SceneApp/SceneScripts.cpp) |
-| `UseTurret` | 1+ | `GameState::UseTurret` | `1F8D54` |  |
+| `UseTurret` | 1+ | `GameState::UseTurret` | `1F8D54` | [GameStateScripts.cpp](../Code/Game/SceneApp/GameStateScripts.cpp) |
 | `WaitForLevelToLoad` | 0 | `SceneApp::IScriptWaitForLevelLoad` | `02FF84` | [SceneScripts.cpp](../Code/Game/SceneApp/SceneScripts.cpp) |
 | `YesNoDialogBox` | - |  | `26E68C` | [WorldScripts.cpp](../Code/Engine/Scripting/WorldScripts.cpp) |
 | `YesNoDialogBoxNoPause` | - |  | `26E694` | [WorldScripts.cpp](../Code/Engine/Scripting/WorldScripts.cpp) |

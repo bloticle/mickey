@@ -29,4 +29,24 @@ int Script_GetCurrentTeam(ScriptState* state) {
     return 1;
 }
 #endif
+
+bool IsOpponent(EntityView*, EntityView*);
+
+#ifdef RANGE_Script_IsOpponent
+int Script_IsOpponent(ScriptState* state) {
+    ScriptArgs args = {state};
+    CheckCount(args, 2, "TeamComponent_IsOpponent", expectedArgs,
+               "Wrong number of arguments passed to %s - got %d, expected %d");
+    Handle owner, target;
+    PopHandle(&args, target);
+    PopHandle(&args, owner);
+    bool opponent = false;
+    EntityView* entity = ResolveEntity(owner);
+    EntityView* other = ResolveEntity(target);
+    if (entity && other) opponent = IsOpponent(entity, other);
+    PushBool(&args, opponent);
+    ReleaseArgs(&args, -1);
+    return 1;
+}
+#endif
 }

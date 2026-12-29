@@ -9379,5 +9379,96 @@
     "$argument": "AISystemBrain_SetTetherLocArgs",
     "Script_AIBSetTetherLoc": "fn_1_1845E4",
     "$engine": "Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopHandle world Resolve"
+  },
+  "Script_AudioPostEventOn": {
+    "PostEvent": "fn_1_31C4B8",
+    "$argument": "AudioPostEventOnArgs",
+    "Script_AudioPostEventOn": "fn_1_31FB48",
+    "$engine": "Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopHandle PopName emptyName ReleaseName world Resolve PushInt"
+  },
+  "Script_AudioSetParameter": {
+    "SetParameter": "fn_1_31C7B0",
+    "$argument": "AudioSetParameterArgs",
+    "Script_AudioSetParameter": "fn_1_3201C0",
+    "$engine": "Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopHandle PopName emptyName ReleaseName world Resolve PopFloat RetainName"
+  },
+  "Script_AudioSetSwitch": {
+    "SetSwitch": "fn_1_31C938",
+    "$argument": "AudioSetSwitchArgs",
+    "Script_AudioSetSwitch": "fn_1_320340",
+    "$engine": "Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopHandle PopName emptyName ReleaseName RetainName world Resolve"
+  },
+  "Script_AudioSetState": {
+    "SetState": "fn_1_31CAEC",
+    "$argument": "AudioSetStateArgs",
+    "Script_AudioSetState": "fn_1_3204DC",
+    "$engine": "Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopHandle PopName emptyName ReleaseName RetainName"
+  },
+  "Script_SetMap": {
+    "gameState": "lbl_1_bss_1CFCC",
+    "SetMapName": "fn_1_1F7B20",
+    "SetMapArea": "fn_1_1F7B74",
+    "$argument": "GameState_SetMapInfoArgs",
+    "Script_SetMap": "fn_1_1F94D4",
+    "$engine": "Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopHandle PopName emptyName ReleaseName"
+  },
+  "Script_UseTurret": {
+    "AppendUnsigned": "fn_1_147508",
+    "gameState": "lbl_1_bss_1CFCC",
+    "defaultTime": "lbl_1_rodata_10BCC",
+    "UseTurret": "fn_1_1F7CC8",
+    "Script_UseTurret": "fn_1_1F8D54",
+    "$engine": "Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopHandle PopFloat PopBool",
+    "$argument": "GameState_UseTurretMinimumArgs"
+  },
+  "Script_UnuseTurret": {
+    "AppendUnsigned": "fn_1_147508",
+    "gameState": "lbl_1_bss_1CFCC",
+    "defaultTime": "lbl_1_rodata_10BCC",
+    "UnuseTurret": "fn_1_1F7D3C",
+    "Script_UnuseTurret": "fn_1_1F8ED8",
+    "$engine": "Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopHandle PopFloat",
+    "$argument": "GameState_UnuseTurretMinimumArgs"
+  },
+  "Script_SplineFollower_ClearDeadEndFlag": {
+    "GetFollower": "fn_1_3DDAC",
+    "ClearDeadEndFlag": "fn_1_3BBDC8",
+    "$argument": "SplineFollower_ClearDeadEndFlagArgs",
+    "Script_SplineFollower_ClearDeadEndFlag": "fn_1_3BE198",
+    "$engine": "Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopHandle world Resolve PushBool"
+  },
+  "Script_SplineFollower_ClearStopPosition": {
+    "GetFollower": "fn_1_3DDAC",
+    "ClearStopPosition": "fn_1_3BDA78",
+    "$argument": "SplineFollower_ClearStopPositionArgs",
+    "Script_SplineFollower_ClearStopPosition": "fn_1_3BE598",
+    "$engine": "Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopHandle world Resolve PushBool"
+  },
+  "Script_SplineFollower_TeleportToKnot": {
+    "GetFollower": "fn_1_3DDAC",
+    "TeleportToKnot": "fn_1_3BBDD4",
+    "$argument": "SplineFollower_TeleportToKnotArgs",
+    "Script_SplineFollower_TeleportToKnot": "fn_1_3BDACC",
+    "$engine": "Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopHandle world Resolve"
+  },
+  "Script_SplineKnotComponent_SetBranchProbability": {
+    "GetKnot": "fn_1_EC068",
+    "knotProperties": "lbl_1_bss_318A0",
+    "$argument": "SKC_SetBranchProbabilityArgs",
+    "Script_SplineKnotComponent_SetBranchProbability": "fn_1_3C04A4",
+    "$engine": "Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopHandle world Resolve PopFloat"
+  },
+  "Script_AI_SetLookAtRadius": {
+    "GetLookController": "fn_1_41654",
+    "lookProperties": "lbl_1_bss_27AC8",
+    "$argument": "BasicAIControllerComponent_AI_SetLookAtRadiusArgs",
+    "Script_AI_SetLookAtRadius": "fn_1_300E2C",
+    "$engine": "Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopHandle world Resolve PopFloat"
+  },
+  "Script_IsOpponent": {
+    "IsOpponent": "fn_1_3C8BB0",
+    "$argument": "TeamComponent_IsOpponentArgs",
+    "Script_IsOpponent": "fn_1_3C92B4",
+    "$engine": "Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopHandle world Resolve PushBool"
   }
 }

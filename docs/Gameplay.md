@@ -38,6 +38,9 @@ The [script index](ScriptCommands.md) connects each registration to its handler.
 
 | Commands | Wii behavior |
 | --- | --- |
+| [UseTurret and UnuseTurret](../Code/Game/SceneApp/GameStateScripts.cpp) | Both default the transition parameter to 1.0. UseTurret also defaults its optional flag to true. UnuseTurret consumes the handle but forwards only the float to game state. |
+| [AudioSetSwitch and AudioSetState](../Code/Engine/Scripting/AudioPlaybackScripts.cpp) | Both take a handle and two names. Only the switch resolves the handle and passes an entity to the audio system. |
+| [SplineFollower_ClearDeadEndFlag and SplineFollower_ClearStopPosition](../Code/Engine/Scripting/SplineScripts.cpp) | Both return false if either the owner or its follower is missing. On success each clears one condition and returns true. |
 | [AddPaintAmmo and AddThinnerAmmo](../Code/Engine/Scripting/ComponentScripts.cpp) | Both look up the entity's ammo component and pass the amount to the same routine. Paint selects slot 0 and thinner selects slot 1. Neither returns a value to the script. |
 | [IsQuestGiver](../Code/Game/SceneApp/QuestGiverScripts.cpp) | A missing quest giver returns false. Otherwise the script reads the component's current state. |
 | [AddPhysicsToWorld and RemovePhysicsFromWorld](../Code/Engine/Scripting/RigidBodyScripts.cpp) | Both resolve the owner and rigid body before passing the world's active simulation to the body. A missing owner or body makes the command a no-op. |

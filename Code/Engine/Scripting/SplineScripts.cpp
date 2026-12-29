@@ -48,7 +48,7 @@ int Script_SplineFollower_HasSplinePath(ScriptState* state) {
 }
 #endif
 
-struct SplineKnot;
+struct SplineKnot : PropertyWriter {};
 SplineKnot* GetKnot(EntityView*);
 Handle NextKnot(SplineKnot*);
 
@@ -68,6 +68,111 @@ int Script_SplineKnotComponent_GetNextSplineKnot(ScriptState* state) {
     PushHandle(&args, target);
     ReleaseArgs(&args, -1);
     return 1;
+}
+#endif
+
+void ClearDeadEndFlag(Disableable*);
+void ClearStopPosition(Disableable*);
+void TeleportToKnot(Disableable*, EntityView*);
+struct KnotProperties {
+    PropertyDescriptor* unknown[6];
+    PropertyDescriptor* branchProbability;
+};
+extern KnotProperties knotProperties;
+
+#ifdef RANGE_Script_SplineFollower_ClearDeadEndFlag
+int Script_SplineFollower_ClearDeadEndFlag(ScriptState* state) {
+    ScriptArgs args = {state};
+    CheckCount(args, 1, "SplineFollower_ClearDeadEndFlag", expectedArgs,
+               "Wrong number of arguments passed to %s - got %d, expected %d");
+    Handle owner;
+    PopHandle(&args, owner);
+    EntityView* entity = ResolveEntity(owner);
+    if (!entity) {
+        PushBool(&args, false);
+        ReleaseArgs(&args, -1);
+        return 1;
+    }
+    Disableable* follower = GetFollower(entity);
+    if (!follower) {
+        PushBool(&args, false);
+        ReleaseArgs(&args, -1);
+        return 1;
+    }
+    ClearDeadEndFlag(follower);
+    PushBool(&args, true);
+    ReleaseArgs(&args, -1);
+    return 1;
+}
+#endif
+
+#ifdef RANGE_Script_SplineFollower_ClearStopPosition
+int Script_SplineFollower_ClearStopPosition(ScriptState* state) {
+    ScriptArgs args = {state};
+    CheckCount(args, 1, "SplineFollower_ClearStopPosition", expectedArgs,
+               "Wrong number of arguments passed to %s - got %d, expected %d");
+    Handle owner;
+    PopHandle(&args, owner);
+    EntityView* entity = ResolveEntity(owner);
+    if (!entity) {
+        PushBool(&args, false);
+        ReleaseArgs(&args, -1);
+        return 1;
+    }
+    Disableable* follower = GetFollower(entity);
+    if (!follower) {
+        PushBool(&args, false);
+        ReleaseArgs(&args, -1);
+        return 1;
+    }
+    ClearStopPosition(follower);
+    PushBool(&args, true);
+    ReleaseArgs(&args, -1);
+    return 1;
+}
+#endif
+
+#ifdef RANGE_Script_SplineFollower_TeleportToKnot
+int Script_SplineFollower_TeleportToKnot(ScriptState* state) {
+    ScriptArgs args = {state};
+    CheckCount(args, 2, "SplineFollower_TeleportToKnot", expectedArgs,
+               "Wrong number of arguments passed to %s - got %d, expected %d");
+    Handle owner, destination;
+    PopHandle(&args, destination);
+    PopHandle(&args, owner);
+    EntityView* entity = ResolveEntity(owner);
+    if (!entity) {
+        ReleaseArgs(&args, -1);
+        return 0;
+    }
+    EntityView* knot = ResolveEntity(destination);
+    if (!knot) {
+        ReleaseArgs(&args, -1);
+        return 0;
+    }
+    Disableable* follower = GetFollower(entity);
+    if (follower) TeleportToKnot(follower, knot);
+    ReleaseArgs(&args, -1);
+    return 0;
+}
+#endif
+
+#ifdef RANGE_Script_SplineKnotComponent_SetBranchProbability
+int Script_SplineKnotComponent_SetBranchProbability(ScriptState* state) {
+    ScriptArgs args = {state};
+    CheckCount(args, 2, "SKC_SetBranchProbability", expectedArgs,
+               "Wrong number of arguments passed to %s - got %d, expected %d");
+    Handle owner;
+    float probability;
+    PopFloat(&args, probability);
+    PopHandle(&args, owner);
+    EntityView* entity = ResolveEntity(owner);
+    if (entity) {
+        PropertyWriter* knot = GetKnot(entity);
+        if (knot) knot->WriteFloat(&knotProperties.branchProbability->fields[0], probability, 0);
+    }
+    ReleaseArgs(&args, -1);
+    return 0;
 }
 #endif
 }

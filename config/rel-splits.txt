@@ -31692,3 +31692,42 @@ Code/Engine/Components/AmmoSpend.cpp:
 
 Code/Engine/Components/AmmoAdjustment.cpp:
     .text start:0x002E474C end:0x002E4BA8
+
+Code/Engine/Scripting/Script_AudioPostEventOn.cpp:
+    .text start:0x0031FB48 end:0x0031FCD0
+
+Code/Engine/Scripting/Script_AudioSetParameter.cpp:
+    .text start:0x003201C0 end:0x00320340
+
+Code/Engine/Scripting/Script_AudioSetSwitch.cpp:
+    .text start:0x00320340 end:0x003204DC
+
+Code/Engine/Scripting/Script_AudioSetState.cpp:
+    .text start:0x003204DC end:0x00320650
+
+Code/Game/SceneApp/Script_SetMap.cpp:
+    .text start:0x001F94D4 end:0x001F9628
+
+Code/Game/SceneApp/Script_UseTurret.cpp:
+    .text start:0x001F8D54 end:0x001F8ED8
+
+Code/Game/SceneApp/Script_UnuseTurret.cpp:
+    .text start:0x001F8ED8 end:0x001F9028
+
+Code/Engine/Scripting/Script_SplineFollower_ClearDeadEndFlag.cpp:
+    .text start:0x003BE198 end:0x003BE324
+
+Code/Engine/Scripting/Script_SplineFollower_ClearStopPosition.cpp:
+    .text start:0x003BE598 end:0x003BE724
+
+Code/Engine/Scripting/Script_SplineFollower_TeleportToKnot.cpp:
+    .text start:0x003BDACC end:0x003BDC80
+
+Code/Engine/Scripting/Script_SplineKnotComponent_SetBranchProbability.cpp:
+    .text start:0x003C04A4 end:0x003C0614
+
+Code/Game/AI/Script_AI_SetLookAtRadius.cpp:
+    .text start:0x00300E2C end:0x00300FB0
+
+Code/Engine/Scripting/Script_IsOpponent.cpp:
+    .text start:0x003C92B4 end:0x003C9444

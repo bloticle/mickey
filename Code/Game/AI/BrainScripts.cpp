@@ -1,3 +1,4 @@
+#include "Components/ComponentProperties.h"
 #include "Scripting/ScriptArgs.h"
 #include "Brain.h"
 
@@ -667,6 +668,34 @@ int Script_AI_GetBehaviorAttribute_Int(ScriptState* state) {
     ReleaseName(&behavior);
     ReleaseArgs(&args, -1);
     return 1;
+}
+#endif
+
+struct LookProperties {
+    PropertyDescriptor* unknown[3];
+    PropertyDescriptor* radius;
+};
+extern LookProperties lookProperties;
+PropertyWriter* GetLookController(EntityView*);
+
+#ifdef RANGE_Script_AI_SetLookAtRadius
+int Script_AI_SetLookAtRadius(ScriptState* state) {
+    ScriptArgs args = {state};
+    CheckCount(args, 2, "BasicAIControllerComponent::AI_SetLookAtRadius", expectedArgs,
+               "Wrong number of arguments passed to %s - got %d, expected %d");
+    Handle owner;
+    float radius;
+    PopFloat(&args, radius);
+    PopHandle(&args, owner);
+    EntityView* entity = ResolveEntity(owner);
+    if (!entity) {
+        ReleaseArgs(&args, -1);
+        return 0;
+    }
+    PropertyWriter* controller = GetLookController(entity);
+    if (controller) controller->WriteFloat(&lookProperties.radius->fields[0], radius, 0);
+    ReleaseArgs(&args, -1);
+    return 0;
 }
 #endif
 }

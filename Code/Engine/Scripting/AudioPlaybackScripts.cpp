@@ -125,4 +125,104 @@ int Script_StopEmitterByName(ScriptState* state) {
     return 0;
 }
 #endif
+
+int PostEvent(const char*, EntityView*, int, int);
+void SetParameter(const Name&, EntityView*, float, int, int);
+void SetSwitch(const Name&, const Name&, EntityView*);
+void SetState(const Name&, const Name&);
+
+#ifdef RANGE_Script_AudioPostEventOn
+int Script_AudioPostEventOn(ScriptState* state) {
+    ScriptArgs args = {state};
+    CheckCount(args, 2, "AudioPostEventOn", expectedArgs,
+               "Wrong number of arguments passed to %s - got %d, expected %d");
+    Handle owner;
+    Name event = {emptyName};
+    PopName(&args, event);
+    PopHandle(&args, owner);
+    EntityView* entity = ResolveEntity(owner);
+    if (!entity) {
+        ReleaseName(&event);
+        ReleaseArgs(&args, -1);
+        return 0;
+    }
+    PushInt(&args, PostEvent(event.text, entity, 0, 0));
+    ReleaseName(&event);
+    ReleaseArgs(&args, -1);
+    return 1;
+}
+#endif
+
+#ifdef RANGE_Script_AudioSetParameter
+int Script_AudioSetParameter(ScriptState* state) {
+    ScriptArgs args = {state};
+    CheckCount(args, 3, "AudioSetParameter", expectedArgs,
+               "Wrong number of arguments passed to %s - got %d, expected %d");
+    Handle owner;
+    Name parameter = {emptyName};
+    float value;
+    PopFloat(&args, value);
+    PopName(&args, parameter);
+    PopHandle(&args, owner);
+    EntityView* entity = ResolveEntity(owner);
+    RetainName(&parameter);
+    Name copy = parameter;
+    SetParameter(copy, entity, value, 0, 0);
+    ReleaseName(&copy);
+    ReleaseName(&parameter);
+    ReleaseArgs(&args, -1);
+    return 0;
+}
+#endif
+
+#ifdef RANGE_Script_AudioSetSwitch
+int Script_AudioSetSwitch(ScriptState* state) {
+    ScriptArgs args = {state};
+    CheckCount(args, 3, "AudioSetSwitch", expectedArgs,
+               "Wrong number of arguments passed to %s - got %d, expected %d");
+    Handle owner;
+    Name group = {emptyName};
+    Name value = {emptyName};
+    PopName(&args, value);
+    PopName(&args, group);
+    PopHandle(&args, owner);
+    EntityView* entity = ResolveEntity(owner);
+    RetainName(&group);
+    Name groupCopy = group;
+    RetainName(&value);
+    Name valueCopy = value;
+    SetSwitch(groupCopy, valueCopy, entity);
+    ReleaseName(&valueCopy);
+    ReleaseName(&groupCopy);
+    ReleaseName(&value);
+    ReleaseName(&group);
+    ReleaseArgs(&args, -1);
+    return 0;
+}
+#endif
+
+#ifdef RANGE_Script_AudioSetState
+int Script_AudioSetState(ScriptState* state) {
+    ScriptArgs args = {state};
+    CheckCount(args, 3, "AudioSetState", expectedArgs,
+               "Wrong number of arguments passed to %s - got %d, expected %d");
+    Handle owner;
+    Name group = {emptyName};
+    Name value = {emptyName};
+    PopName(&args, value);
+    PopName(&args, group);
+    PopHandle(&args, owner);
+    RetainName(&group);
+    Name groupCopy = group;
+    RetainName(&value);
+    Name valueCopy = value;
+    SetState(groupCopy, valueCopy);
+    ReleaseName(&valueCopy);
+    ReleaseName(&groupCopy);
+    ReleaseName(&value);
+    ReleaseName(&group);
+    ReleaseArgs(&args, -1);
+    return 0;
+}
+#endif
 }

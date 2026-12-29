@@ -897,7 +897,8 @@
     "Script_AIBB_SetHasScaredPlayer",
     "Script_AI_GetBehaviorAttribute_Float",
     "Script_AI_GetBehaviorAttribute_String",
-    "Script_AI_GetBehaviorAttribute_Int"
+    "Script_AI_GetBehaviorAttribute_Int",
+    "Script_AI_SetLookAtRadius"
   ],
   "Code/Game/AI/Brain.cpp": [
     "Brain"
@@ -2018,7 +2019,10 @@
     "Script_SetHudFor2D",
     "Script_SetTicketsVisible",
     "Script_InitGlobal",
-    "Script_ResetSaveGameSlot"
+    "Script_ResetSaveGameSlot",
+    "Script_SetMap",
+    "Script_UseTurret",
+    "Script_UnuseTurret"
   ],
   "Code/Engine/Scripting/SequenceScripts.cpp": [
     "Script_FireSequencesOnRole",
@@ -2032,7 +2036,11 @@
     "Script_AudioStopPlayingOn",
     "Script_AudioStopPlayingAll",
     "Script_StartEmitterByName",
-    "Script_StopEmitterByName"
+    "Script_StopEmitterByName",
+    "Script_AudioPostEventOn",
+    "Script_AudioSetParameter",
+    "Script_AudioSetSwitch",
+    "Script_AudioSetState"
   ],
   "Code/Game/AI/AIHintScripts.cpp": [
     "Script_AIHintEnable",
@@ -2081,7 +2089,11 @@
   "Code/Engine/Scripting/SplineScripts.cpp": [
     "Script_SplineFollower_SetDisabled",
     "Script_SplineFollower_HasSplinePath",
-    "Script_SplineKnotComponent_GetNextSplineKnot"
+    "Script_SplineKnotComponent_GetNextSplineKnot",
+    "Script_SplineFollower_ClearDeadEndFlag",
+    "Script_SplineFollower_ClearStopPosition",
+    "Script_SplineFollower_TeleportToKnot",
+    "Script_SplineKnotComponent_SetBranchProbability"
   ],
   "Code/Engine/Scripting/RigidBodyScripts.cpp": [
     "Script_SetCharacterWantsCollisionEventsSet",
@@ -2090,6 +2102,7 @@
     "Script_AddPhysicsToWorld"
   ],
   "Code/Engine/Scripting/TeamScripts.cpp": [
-    "Script_GetCurrentTeam"
+    "Script_GetCurrentTeam",
+    "Script_IsOpponent"
   ]
 }

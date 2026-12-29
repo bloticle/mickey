@@ -124,4 +124,74 @@ int Script_ResetSaveGameSlot(ScriptState* state) {
     return 0;
 }
 #endif
+
+void SetMapName(GameState*, const Name&);
+void SetMapArea(GameState*, const Name&);
+extern const float defaultTime;
+void UseTurret(GameState*, const Handle&, float, bool);
+void UnuseTurret(GameState*, float);
+
+#ifdef RANGE_Script_SetMap
+int Script_SetMap(ScriptState* state) {
+    ScriptArgs args = {state};
+    CheckCount(args, 3, "GameState::SetMapInfo", expectedArgs,
+               "Wrong number of arguments passed to %s - got %d, expected %d");
+    Handle owner;
+    Name map = {emptyName};
+    Name area = {emptyName};
+    PopName(&args, area);
+    PopName(&args, map);
+    PopHandle(&args, owner);
+    SetMapName(gameState, map);
+    SetMapArea(gameState, area);
+    ReleaseName(&area);
+    ReleaseName(&map);
+    ReleaseArgs(&args, -1);
+    return 0;
+}
+#endif
+
+#ifdef RANGE_Script_UseTurret
+int Script_UseTurret(ScriptState* state) {
+    ScriptArgs args = {state};
+    CheckMinimum(args, 1, "GameState::UseTurret", expectedArgs,
+                 "Too few arguments passed to %s - got %d, needed %d");
+    Handle owner;
+    float time = defaultTime;
+    bool enabled = true;
+    int count = Count(&args);
+    if (count > 2) {
+        enabled = true;
+        PopBool(&args, enabled);
+    }
+    if (count > 1) {
+        time = defaultTime;
+        PopFloat(&args, time);
+    }
+    if (count > 0) PopHandle(&args, owner);
+    Handle turret = owner;
+    UseTurret(gameState, turret, time, enabled);
+    ReleaseArgs(&args, -1);
+    return 0;
+}
+#endif
+
+#ifdef RANGE_Script_UnuseTurret
+int Script_UnuseTurret(ScriptState* state) {
+    ScriptArgs args = {state};
+    CheckMinimum(args, 1, "GameState::UnuseTurret", expectedArgs,
+                 "Too few arguments passed to %s - got %d, needed %d");
+    Handle owner;
+    float time = defaultTime;
+    int count = Count(&args);
+    if (count > 1) {
+        time = defaultTime;
+        PopFloat(&args, time);
+    }
+    if (count > 0) PopHandle(&args, owner);
+    UnuseTurret(gameState, time);
+    ReleaseArgs(&args, -1);
+    return 0;
+}
+#endif
 }
