@@ -33863,3 +33863,405 @@ Code/Engine/Components/TerminalKnot.cpp:
 
 Code/Engine/Components/SegmentEndpoints.cpp:
     .text start:0x003C15A4 end:0x003C16DC
+
+Code/Game/AI/BehaviorTable_ShadowBlotInhale.cpp:
+    .data start:0x00003580 end:0x000036B0
+
+Code/Game/AI/BehaviorTable_ShadowBlot.cpp:
+    .data start:0x000036B0 end:0x00003758
+
+Code/Game/AI/BehaviorTable_TronPete.cpp:
+    .data start:0x00003860 end:0x000038F8
+
+Code/Game/AI/BehaviorTable_RobotArmGeneral.cpp:
+    .data start:0x00003B18 end:0x00003C08
+
+Code/Game/AI/BehaviorTable_NPCPuddle.cpp:
+    .data start:0x00003C08 end:0x00003CD0
+
+Code/Game/AI/BehaviorTable_BeetleworxCannonRangedAttack.cpp:
+    .data start:0x00003CD0 end:0x00003D88
+
+Code/Game/AI/BehaviorTable_BeetleworxCannonScare.cpp:
+    .data start:0x00003D88 end:0x00003E68
+
+Code/Game/AI/BehaviorTable_MeleeSpatterChaseTarget.cpp:
+    .data start:0x000041A8 end:0x00004288
+
+Code/Game/AI/BehaviorTable_SpatterCheer.cpp:
+    .data start:0x00004288 end:0x00004350
+
+Code/Game/AI/BehaviorTable_GremlinPlaceOrRemoveItem.cpp:
+    .data start:0x00004350 end:0x00004418
+
+Code/Game/AI/BehaviorTable_BlotTentacleReachOut.cpp:
+    .data start:0x00004418 end:0x000044E0
+
+Code/Game/AI/BehaviorTable_Stomped.cpp:
+    .data start:0x000044E0 end:0x00004548
+
+Code/Game/AI/BehaviorTable_TheBlobWatchAttraction.cpp:
+    .data start:0x00004548 end:0x000045B0
+
+Code/Game/AI/BehaviorTable_TheBlobThinnerBallAttack.cpp:
+    .data start:0x000045B0 end:0x000046E0
+
+Code/Game/AI/BehaviorTable_TheBlobPhysicalHitReaction.cpp:
+    .data start:0x000046E0 end:0x000047F0
+
+Code/Game/AI/BehaviorTable_SpinDamageReaction.cpp:
+    .data start:0x000047F0 end:0x000048E8
+
+Code/Game/AI/BehaviorTable_PhysicalDamageReaction.cpp:
+    .data start:0x000048E8 end:0x000049E0
+
+Code/Game/AI/BehaviorTable_PaintDamageReaction.cpp:
+    .data start:0x000049E0 end:0x00004AD8
+
+Code/Game/AI/BehaviorTable_TheBlobMeleeAttack.cpp:
+    .data start:0x00004B40 end:0x00004C30
+
+Code/Game/AI/BehaviorTable_TheBlobVacuum.cpp:
+    .data start:0x00004C30 end:0x00004CD8
+
+Code/Game/AI/BehaviorTable_TheBlobDeath.cpp:
+    .data start:0x00004CD8 end:0x00004D40
+
+Code/Game/AI/BehaviorTable_BunnyChildrenWatchAttraction.cpp:
+    .data start:0x00004D40 end:0x00004E08
+
+Code/Game/AI/BehaviorTable_BunnyChildrenHinderMovement.cpp:
+    .data start:0x00004E08 end:0x00004ED0
+
+Code/Game/AI/BehaviorTable_BunnyChildrenFat.cpp:
+    .data start:0x00004ED0 end:0x00004F98
+
+Code/Game/AI/BehaviorTable_BeetleworxMeleeThinnedAttack.cpp:
+    .data start:0x00004F98 end:0x000050B8
+
+Code/Game/AI/BehaviorTable_BeetleworxFodderKnockback.cpp:
+    .data start:0x000050B8 end:0x00005138
+
+Code/Game/AI/BehaviorTable_BeetleworxCrawlerVulnerable.cpp:
+    .data start:0x00005138 end:0x00005280
+
+Code/Game/AI/BehaviorTable_BeetleworxCannonPaintThin.cpp:
+    .data start:0x00005280 end:0x00005318
+
+Code/Game/AI/BehaviorTable_BeetleworxCannonBerserk.cpp:
+    .data start:0x00005318 end:0x000053B8
+
+Code/Game/AI/BehaviorTable_Paused.cpp:
+    .data start:0x00013B30 end:0x00013BA0
+
+Code/Game/AI/BehaviorTable_Vend.cpp:
+    .data start:0x00013BA0 end:0x00013C68
+
+Code/Game/AI/BehaviorTable_Conversation.cpp:
+    .data start:0x00013C68 end:0x00013D30
+
+Code/Game/AI/BehaviorTable_ScriptedMove.cpp:
+    .data start:0x00013D30 end:0x00013DF8
+
+Code/Game/AI/BehaviorTable_GetBackOnMesh.cpp:
+    .data start:0x00013DF8 end:0x00013EC0
+
+Code/Game/AI/BehaviorTable_AttackAttraction.cpp:
+    .data start:0x00013EC0 end:0x00013FB0
+
+Code/Game/AI/BehaviorTable_FindTreasure.cpp:
+    .data start:0x00013FB0 end:0x00014078
+
+Code/Game/AI/BehaviorTable_Sleep.cpp:
+    .data start:0x00014078 end:0x00014148
+
+Code/Game/AI/BehaviorTable_Patrol.cpp:
+    .data start:0x00014148 end:0x00014210
+
+Code/Game/AI/BehaviorTable_Explode.cpp:
+    .data start:0x00014210 end:0x000142D8
+
+Code/Game/AI/BehaviorTable_CombatCooldown.cpp:
+    .data start:0x000142D8 end:0x000143A0
+
+Code/Game/AI/BehaviorTable_ChargeAttack.cpp:
+    .data start:0x000143A0 end:0x00014448
+
+Code/Game/AI/BehaviorTable_RangedAttack.cpp:
+    .data start:0x00014448 end:0x000144E0
+
+Code/Game/AI/BehaviorTable_MeleeAttack.cpp:
+    .data start:0x000144E0 end:0x000145F8
+
+Code/Game/AI/BehaviorTable_RunHome.cpp:
+    .data start:0x000145F8 end:0x000146C0
+
+Code/Game/AI/BehaviorTable_Repelled.cpp:
+    .data start:0x000146C0 end:0x000147A0
+
+Code/Game/AI/BehaviorTable_StandIdle.cpp:
+    .data start:0x000147A0 end:0x00014870
+
+Code/Game/AI/BehaviorTable_Test.cpp:
+    .data start:0x00014870 end:0x000148D8
+
+Code/Game/AI/BehaviorTable_InAir.cpp:
+    .data start:0x000148D8 end:0x00014940
+
+Code/Game/AI/BehaviorTable_KnockBack.cpp:
+    .data start:0x00014940 end:0x000149A8
+
+Code/Game/AI/BehaviorTable_Death.cpp:
+    .data start:0x00014A10 end:0x00014A78
+
+Code/Game/AI/BehaviorTable_ChaseTarget.cpp:
+    .data start:0x00014A78 end:0x00014AF8
+
+Code/Game/AI/LoadBerserk.cpp:
+    .text start:0x0003EFD0 end:0x0003FF58
+
+Code/Game/AI/LoadFiringPattern.cpp:
+    .text start:0x0004557C end:0x00046C2C
+
+Code/Game/AI/LoadScare.cpp:
+    .text start:0x00047CD4 end:0x00047F60
+
+Code/Game/AI/LoadCrawlerSpin.cpp:
+    .text start:0x00048B10 end:0x00049F84
+
+Code/Game/AI/LoadVulnerable.cpp:
+    .text start:0x0004C288 end:0x0004C9A8
+
+Code/Game/AI/LoadThinned.cpp:
+    .text start:0x000509E8 end:0x000510AC
+
+Code/Game/AI/LoadFlee.cpp:
+    .text start:0x0005341C end:0x000536A8
+
+Code/Game/AI/LoadStimReaction.cpp:
+    .text start:0x00057E08 end:0x00058AE4
+
+Code/Game/AI/LoadHideReaction.cpp:
+    .text start:0x0005A910 end:0x0005ACCC
+
+Code/Game/AI/LoadVacuum.cpp:
+    .text start:0x00063A6C end:0x00064864
+
+Code/Game/AI/LoadSweepArc.cpp:
+    .text start:0x00067728 end:0x00067C0C
+
+Code/Game/AI/LoadMoodRange.cpp:
+    .text start:0x0006827C end:0x00068750
+
+Code/Game/AI/LoadAlarm.cpp:
+    .text start:0x0019D1F8 end:0x0019D388
+
+Code/Game/AI/LoadAttackMove.cpp:
+    .text start:0x0019D8E0 end:0x0019E000
+
+Code/Game/AI/LoadAttack.cpp:
+    .text start:0x0019EC04 end:0x0019ED78
+
+Code/Game/AI/LoadCharge.cpp:
+    .text start:0x0019FAE4 end:0x001A1170
+
+Code/Game/AI/LoadChase.cpp:
+    .text start:0x001A24F4 end:0x001A2E60
+
+Code/Game/AI/LoadStun.cpp:
+    .text start:0x001A7C5C end:0x001A7DD8
+
+Code/Game/AI/LoadRepel.cpp:
+    .text start:0x001A83AC end:0x001A850C
+
+Code/Game/AI/LoadTreasure.cpp:
+    .text start:0x001A8B38 end:0x001A8C6C
+
+Code/Game/AI/LoadMelee.cpp:
+    .text start:0x001A988C end:0x001A9C40
+
+Code/Game/AI/LoadAirborne.cpp:
+    .text start:0x001AAD8C end:0x001AB018
+
+Code/Game/AI/LoadPatrol.cpp:
+    .text start:0x001AB7C8 end:0x001ABA54
+
+Code/Game/AI/LoadRangedAttack.cpp:
+    .text start:0x001ACC98 end:0x001ACEA8
+
+Code/Game/AI/LoadRunHome.cpp:
+    .text start:0x001AE700 end:0x001AE828
+
+Code/Game/AI/LoadSleep.cpp:
+    .text start:0x001AECEC end:0x001AEF0C
+
+Code/Game/AI/LoadSpawn.cpp:
+    .text start:0x001AF5D4 end:0x001AF73C
+
+Code/Game/AI/LoadSplinePatrol.cpp:
+    .text start:0x001AFAC8 end:0x001AFF9C
+
+Code/Game/AI/LoadIdle.cpp:
+    .text start:0x001B0900 end:0x001B0A60
+
+Code/Game/AI/LoadDistanceWait.cpp:
+    .text start:0x001B2AD8 end:0x001B2C08
+
+Code/Game/AI/LoadWander.cpp:
+    .text start:0x001B34B0 end:0x001B3E14
+
+Code/Game/AI/LoadAttraction.cpp:
+    .text start:0x001B4994 end:0x001B4F28
+
+Code/Game/AI/LoadPlayerReaction.cpp:
+    .text start:0x001B676C end:0x001B6B1C
+
+Code/Game/AI/LoadFollow.cpp:
+    .text start:0x001B7DCC end:0x001B818C
+
+Code/Game/AI/LoadSell.cpp:
+    .text start:0x001B90DC end:0x001B9244
+
+Code/Game/SceneApp/SetPass.cpp:
+    .text start:0x001DA37C end:0x001DA3D4
+
+Code/Game/SceneApp/SetRootPass.cpp:
+    .text start:0x001DA3DC end:0x001DA434
+
+Code/Game/SceneApp/ResetCameraActor.cpp:
+    .text start:0x001DA434 end:0x001DA484
+
+Code/Game/SceneApp/CameraModel.cpp:
+    .text start:0x001DA484 end:0x001DA4C0
+
+Code/Game/SceneApp/GetCameraPosition.cpp:
+    .text start:0x001DA5A4 end:0x001DA5E4
+
+Code/Game/SceneApp/InitOffset.cpp:
+    .text start:0x001DA5F4 end:0x001DA640
+
+Code/Game/SceneApp/SetOffset.cpp:
+    .text start:0x001DA69C end:0x001DA6B0
+
+Code/Game/SceneApp/UpsideDown.cpp:
+    .text start:0x001DA92C end:0x001DA944
+
+Code/Game/SceneApp/CreateCamera.cpp:
+    .text start:0x001DA944 end:0x001DAA60
+
+Code/Game/SceneApp/ApplyCamera.cpp:
+    .text start:0x001DAAE8 end:0x001DABF0
+
+Code/Game/SceneApp/CameraDefaults.cpp:
+    .text start:0x001DACB4 end:0x001DAD78
+
+Code/Game/SceneApp/PopPass.cpp:
+    .text start:0x001DAFE8 end:0x001DB064
+
+Code/Game/SceneApp/InitPass.cpp:
+    .text start:0x001DB064 end:0x001DB088
+
+Code/Game/SceneApp/BeginPass.cpp:
+    .text start:0x001DB0D4 end:0x001DB0EC
+
+Code/Game/SceneApp/EndPass.cpp:
+    .text start:0x001DB0EC end:0x001DB12C
+
+Code/Game/SceneApp/CameraInitConversation.cpp:
+    .text start:0x001DB160 end:0x001DB1D4
+
+Code/Game/SceneApp/RestoreActors.cpp:
+    .text start:0x001DB250 end:0x001DB2A8
+
+Code/Game/SceneApp/LoadFraming.cpp:
+    .text start:0x001DB2A8 end:0x001DB5D0
+
+Code/Game/SceneApp/LoadManualCamera.cpp:
+    .text start:0x001DC448 end:0x001DC618
+
+Code/Game/SceneApp/UpdateConversation.cpp:
+    .text start:0x001DC64C end:0x001DC760
+
+Code/Game/SceneApp/ConfigureConversation.cpp:
+    .text start:0x001DC760 end:0x001DC7EC
+
+Code/Game/SceneApp/SaveFirst.cpp:
+    .text start:0x001DC7EC end:0x001DC8A8
+
+Code/Game/SceneApp/SaveSecond.cpp:
+    .text start:0x001DC8A8 end:0x001DC964
+
+Code/Game/SceneApp/RestoreFirst.cpp:
+    .text start:0x001DC964 end:0x001DCA0C
+
+Code/Game/SceneApp/RestoreSecond.cpp:
+    .text start:0x001DCA0C end:0x001DCAB4
+
+Code/Game/SceneApp/DestroyFlyCamera.cpp:
+    .text start:0x001DD38C end:0x001DD4C8
+
+Code/Game/SceneApp/EnableFlyCamera.cpp:
+    .text start:0x001DD4D4 end:0x001DD544
+
+Code/Game/SceneApp/StopFlyMovement.cpp:
+    .text start:0x001DD578 end:0x001DD58C
+
+Code/Game/SceneApp/FlyCameraInput.cpp:
+    .text start:0x001DD58C end:0x001DD6E0
+
+Code/Game/SceneApp/ProfileValue.cpp:
+    .text start:0x001DDB40 end:0x001DDB5C
+
+Code/Game/SceneApp/ScreenClearParticles.cpp:
+    .text start:0x0020EF6C end:0x0020F0F0
+
+Code/Game/SceneApp/ScreenStopEmitters.cpp:
+    .text start:0x0020F0F0 end:0x0020F26C
+
+Code/Game/SceneApp/ScreenStartEmitters.cpp:
+    .text start:0x0020F26C end:0x0020F3F8
+
+Code/Game/SceneApp/ScreenStopEffect.cpp:
+    .text start:0x0020F3F8 end:0x0020F49C
+
+Code/Game/SceneApp/ScreenStartEffect.cpp:
+    .text start:0x0020F49C end:0x0020F518
+
+Code/Game/SceneApp/ScreenEffectCommand.cpp:
+    .text start:0x0020F518 end:0x0020F808
+
+Code/Game/SceneApp/ScreenMoveEffect.cpp:
+    .text start:0x0020F808 end:0x0020F864
+
+Code/Game/SceneApp/ScreenAttachEffect.cpp:
+    .text start:0x0020FA70 end:0x0020FB94
+
+Code/Game/SceneApp/ScreenSpawnEffect.cpp:
+    .text start:0x0020FB94 end:0x0020FD18
+
+Code/Game/SceneApp/ScreenDetachEffect.cpp:
+    .text start:0x0020FD24 end:0x0020FF34
+
+Code/Game/SceneApp/ScreenPauseEffects.cpp:
+    .text start:0x0020FF34 end:0x00210140
+
+Code/Game/SceneApp/ScreenResumeEffects.cpp:
+    .text start:0x00210140 end:0x00210360
+
+Code/Game/SceneApp/ScreenClearEffects.cpp:
+    .text start:0x00210360 end:0x002104F0
+
+Code/Game/SceneApp/ScreenDespawnEffect.cpp:
+    .text start:0x002104F0 end:0x00210674
+
+Code/Game/SceneApp/ScreenUpdateEffects.cpp:
+    .text start:0x00210674 end:0x00210810
+
+Code/Game/SceneApp/ScreenInitPass.cpp:
+    .text start:0x00210810 end:0x002109C4
+
+Code/Game/SceneApp/ScreenDestroyPass.cpp:
+    .text start:0x002109C4 end:0x00210B1C
+
+Code/Game/SceneApp/ScreenRenderPass.cpp:
+    .text start:0x00210B38 end:0x00210DA0

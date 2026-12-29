@@ -194,6 +194,17 @@ The three adjacent fields starting at 0x78 use floating-point loads and stores. 
 
 The [brain](../Code/Game/AI/Brain.h) stores a behavior array at offset `0x94` and its count at `0x98`. The [lookup](../Code/Game/AI/BehaviorLookup.cpp) compares each behavior's factory with the factory at `0x5C9B8`. The same loop serves [eleven behaviors](BehaviorNames.md#brain-behavior-lookups), including the Shadow Blot's ground and inhale behaviors.
 
+## How enemies read attack settings
+
+Start with the [behavior index](BehaviorNames.md). Each settings link follows the retail dispatch table at offset `0x10`. Several enemies share a loader. For example, MeleeAttack and TheBlobMeleeAttack both call `LoadMelee`. The [shared property readers](../Code/Game/AI/BehaviorSettings.h) use the name returned by slot `0x30` for behavior properties and slot `0x34` for configuration values.
+
+* [Charge attacks](../Code/Game/AI/BehaviorSettings.cpp#L85) can change how vulnerable the attacker is to paint, thinner and knockback during a charge. The loader also sets the fallback time for relinquishing the attack slot to `5000.f`.
+* [Crawler spin](../Code/Game/AI/EnemySettings.cpp#L173) starts with the common attack settings. It reads the paint-in effects when the shared list is empty and binds the spin's speed and distance settings.
+
+## Conversation cameras
+
+[CameraPass.cpp](../Code/Game/SceneApp/CameraPass.cpp) saves and restores the two participants separately. Follow `LoadFraming` and `UpdateConversation` to see how the camera handles different character heights. [FlyCamera.cpp](../Code/Game/SceneApp/FlyCamera.cpp) handles free camera controls.
+
 ## Choosing a weapon
 
 [AttackBehavior.cpp](../Code/Game/AI/AttackBehavior.cpp) tracks the selected target and weapon separately. When an attack requires permission and targets the player, the attacker registers with the permission manager. Ending the attack stops the weapon if it still exists, clears the weapon handle and releases permission. The range query uses the fallback distance if the weapon reports a negative range.

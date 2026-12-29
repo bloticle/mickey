@@ -1,0 +1,2131 @@
+{
+  "defaults": {
+    "GetFactory": null,
+    "Unknown0C": "fn_1_12E4EC",
+    "LoadSettings": "fn_1_12E4F4",
+    "Unknown14": "fn_1_12E3E4",
+    "Shutdown": "fn_1_12E4F8",
+    "CanRun": "fn_1_12E4FC",
+    "Unknown20": null,
+    "Unknown24": null,
+    "Unknown28": "fn_1_12E504",
+    "Unknown2C": "fn_1_12E50C",
+    "GetName": null,
+    "GetConfigName": "fn_1_3DAA8",
+    "Unknown38": "fn_1_198B6C",
+    "Configure": "fn_1_12E514",
+    "Destroy": null,
+    "Requirement": "fn_1_12E518",
+    "UpdateBackground": "fn_1_12E520",
+    "Unknown4C": null,
+    "Exit": "fn_1_12E528",
+    "Update": null,
+    "OnTaskFinished": "fn_1_12E52C",
+    "OnEvent": "fn_1_12E530",
+    "OnAnyEvent": "fn_1_12E3F4"
+  },
+  "groups": {
+    "ShadowBlotInhale": {
+      "ShadowBlotInhale": {
+        "table": "lbl_1_data_3580",
+        "overrides": {
+          "GetFactory": "fn_1_12E4A4",
+          "LoadSettings": "fn_1_FC078",
+          "Unknown14": "fn_1_FC07C",
+          "CanRun": "fn_1_FC31C",
+          "Unknown20": "fn_1_FC314",
+          "Unknown24": "fn_1_FC330",
+          "GetName": "fn_1_FBAC0",
+          "Unknown38": "fn_1_FDE7C",
+          "Destroy": "fn_1_114DE8",
+          "Requirement": "fn_1_12E4B0",
+          "UpdateBackground": "fn_1_FBF64",
+          "Unknown4C": "fn_1_FC35C",
+          "Exit": "fn_1_FC544",
+          "Update": "fn_1_FC7B0",
+          "OnEvent": "fn_1_19F32C",
+          "OnAnyEvent": "fn_1_FD27C"
+        },
+        "extra": [
+          "fn_1_19EF30",
+          "fn_1_19F100",
+          "fn_1_FC740",
+          "fn_1_19F034",
+          "fn_1_19EF38",
+          "fn_1_19EEB4",
+          "fn_1_12E4CC",
+          "fn_1_12E4D4",
+          "fn_1_12E4DC",
+          "fn_1_19F080"
+        ],
+        "interfaces": [
+          [
+            "fn_1_1430FC",
+            "fn_1_1430F4",
+            "fn_1_1F4C00",
+            "fn_1_FBCD0"
+          ]
+        ]
+      },
+      "ShadowBlotGround": {
+        "table": "lbl_1_data_3624",
+        "overrides": {
+          "GetFactory": "fn_1_12E490",
+          "LoadSettings": "fn_1_19EC04",
+          "Unknown14": "fn_1_FA090",
+          "CanRun": "fn_1_FA2FC",
+          "Unknown20": "fn_1_FA2EC",
+          "Unknown24": "fn_1_FA2F4",
+          "GetName": "fn_1_F9EEC",
+          "Destroy": "fn_1_114E6C",
+          "Requirement": "fn_1_12E49C",
+          "Unknown4C": "fn_1_FA310",
+          "Exit": "fn_1_FB6B4",
+          "Update": "fn_1_FA438",
+          "OnEvent": "fn_1_19F32C",
+          "OnAnyEvent": "fn_1_FB6B8"
+        },
+        "extra": [
+          "fn_1_19EF30",
+          "fn_1_19F100",
+          "fn_1_19F044",
+          "fn_1_19F034",
+          "fn_1_19EF38",
+          "fn_1_19EEB4",
+          "fn_1_12E4CC",
+          "fn_1_12E4D4",
+          "fn_1_12E4DC",
+          "fn_1_19F080"
+        ]
+      }
+    },
+    "ShadowBlot": {
+      "ShadowBlot": {
+        "table": "lbl_1_data_36B0",
+        "overrides": {
+          "GetFactory": "fn_1_12E44C",
+          "LoadSettings": "fn_1_19EC04",
+          "Unknown14": "fn_1_EF534",
+          "Shutdown": "fn_1_EFA9C",
+          "CanRun": "fn_1_12E460",
+          "Unknown20": "fn_1_12E458",
+          "Unknown24": "fn_1_12E474",
+          "GetName": "fn_1_EF380",
+          "Unknown38": "fn_1_F0710",
+          "Destroy": "fn_1_114ECC",
+          "Requirement": "fn_1_12E488",
+          "UpdateBackground": "fn_1_F02E0",
+          "Unknown4C": "fn_1_EFB08",
+          "Exit": "fn_1_EFB9C",
+          "Update": "fn_1_EFBE4",
+          "OnEvent": "fn_1_19F32C",
+          "OnAnyEvent": "fn_1_EFD94"
+        },
+        "extra": [
+          "fn_1_19EF30",
+          "fn_1_19F100",
+          "fn_1_19F044",
+          "fn_1_19F034",
+          "fn_1_19EF38",
+          "fn_1_19EEB4",
+          "fn_1_12E4CC",
+          "fn_1_12E4D4",
+          "fn_1_12E4DC",
+          "fn_1_19F080"
+        ],
+        "interfaces": [
+          [
+            "fn_1_1430EC",
+            "fn_1_1430E4",
+            "fn_1_1F4C00",
+            "fn_1_EFE70",
+            "fn_1_EFE74"
+          ]
+        ]
+      }
+    },
+    "TronPete": {
+      "lbl_1_data_3860": {
+        "table": "lbl_1_data_3860",
+        "extra": [
+          "fn_1_F0930"
+        ]
+      },
+      "TronPete": {
+        "table": "lbl_1_data_386C",
+        "overrides": {
+          "GetFactory": "fn_1_12E3FC",
+          "LoadSettings": "fn_1_19EC04",
+          "Unknown14": "fn_1_10A98C",
+          "CanRun": "fn_1_10AC5C",
+          "Unknown20": "fn_1_10AC54",
+          "Unknown24": "fn_1_19ED90",
+          "GetName": "fn_1_10A7C8",
+          "Destroy": "fn_1_114F70",
+          "Requirement": "fn_1_12E408",
+          "Unknown4C": "fn_1_10ACC0",
+          "Exit": "fn_1_10B664",
+          "Update": "fn_1_10ACC4",
+          "OnEvent": "fn_1_19F32C",
+          "OnAnyEvent": "fn_1_10BF40"
+        },
+        "extra": [
+          "fn_1_19EF30",
+          "fn_1_19F100",
+          "fn_1_19F044",
+          "fn_1_19F034",
+          "fn_1_19EF38",
+          "fn_1_10ACB8",
+          "fn_1_12E4CC",
+          "fn_1_12E4D4",
+          "fn_1_12E4DC",
+          "fn_1_19F080"
+        ]
+      }
+    },
+    "RobotArmGeneral": {
+      "lbl_1_data_3B18": {
+        "table": "lbl_1_data_3B18",
+        "extra": [
+          "fn_1_12E39C",
+          "fn_1_12E4EC",
+          "fn_1_1079BC",
+          "fn_1_12E3E4",
+          "fn_1_12E4F8",
+          "fn_1_107BA0",
+          "fn_1_19ED78",
+          "fn_1_107B2C",
+          "fn_1_12E504",
+          "fn_1_12E50C",
+          "fn_1_1078BC",
+          "fn_1_3DAA8",
+          "fn_1_198B6C",
+          "fn_1_12E514",
+          "fn_1_1153A4",
+          "fn_1_12E518",
+          "fn_1_12E520",
+          "fn_1_107BB8",
+          "fn_1_107E54",
+          "fn_1_107F34",
+          "fn_1_12E52C",
+          "fn_1_1080B4",
+          "fn_1_12E3F4",
+          "fn_1_19EF30",
+          "fn_1_19F100",
+          "fn_1_19F044",
+          "fn_1_19F034",
+          "fn_1_19EF38",
+          "fn_1_19EEB4",
+          "fn_1_12E4CC",
+          "fn_1_12E4D4",
+          "fn_1_12E4DC",
+          "fn_1_19F080"
+        ]
+      },
+      "RobotArmGeneral": {
+        "table": "lbl_1_data_3BA4",
+        "overrides": {
+          "GetFactory": "fn_1_12E388",
+          "LoadSettings": "fn_1_5CA94",
+          "Unknown14": "fn_1_5CE48",
+          "Unknown20": "fn_1_5CEA0",
+          "Unknown24": "fn_1_5CFF8",
+          "GetName": "fn_1_5C8D4",
+          "Destroy": "fn_1_11546C",
+          "Requirement": "fn_1_12E394",
+          "Unknown4C": "fn_1_5D000",
+          "Exit": "fn_1_5D5F8",
+          "Update": "fn_1_5D004",
+          "OnEvent": "fn_1_5CEA8"
+        }
+      }
+    },
+    "NPCPuddle": {
+      "NPCPuddle": {
+        "table": "lbl_1_data_3C08",
+        "overrides": {
+          "GetFactory": "fn_1_12E374",
+          "Unknown14": "fn_1_68D04",
+          "CanRun": "fn_1_68DB4",
+          "Unknown20": "fn_1_68D68",
+          "Unknown24": "fn_1_68D70",
+          "GetName": "fn_1_68BC0",
+          "Destroy": "fn_1_11557C",
+          "Requirement": "fn_1_12E380",
+          "Unknown4C": "fn_1_68E40",
+          "Exit": "fn_1_68EB8",
+          "Update": "fn_1_68F10",
+          "OnAnyEvent": "fn_1_68E14"
+        }
+      },
+      "NPCNoticeMickey": {
+        "table": "lbl_1_data_3C6C",
+        "overrides": {
+          "GetFactory": "fn_1_12E368",
+          "LoadSettings": "fn_1_6827C",
+          "Unknown14": "fn_1_68750",
+          "CanRun": "fn_1_687BC",
+          "Unknown20": "fn_1_687A8",
+          "Unknown24": "fn_1_687B0",
+          "GetName": "fn_1_6806C",
+          "Destroy": "fn_1_1155D8",
+          "Unknown4C": "fn_1_687F0",
+          "Update": "fn_1_68898",
+          "OnAnyEvent": "fn_1_687C8"
+        }
+      }
+    },
+    "BeetleworxCannonRangedAttack": {
+      "BeetleworxCannonRangedAttack": {
+        "table": "lbl_1_data_3CD0",
+        "overrides": {
+          "GetFactory": "fn_1_12E354",
+          "LoadSettings": "fn_1_4557C",
+          "Unknown14": "fn_1_46C2C",
+          "CanRun": "fn_1_46ED8",
+          "Unknown20": "fn_1_19ED78",
+          "Unknown24": "fn_1_472D0",
+          "Unknown2C": "fn_1_1ACEB8",
+          "GetName": "fn_1_44454",
+          "GetConfigName": "fn_1_46FF8",
+          "Destroy": "fn_1_115788",
+          "Requirement": "fn_1_12E3B4",
+          "UpdateBackground": "fn_1_476EC",
+          "Unknown4C": "fn_1_47554",
+          "Exit": "fn_1_47618",
+          "Update": "fn_1_479A0",
+          "OnEvent": "fn_1_1AD564"
+        },
+        "extra": [
+          "fn_1_19EF30",
+          "fn_1_19F100",
+          "fn_1_19F044",
+          "fn_1_19F034",
+          "fn_1_19EF38",
+          "fn_1_19EEB4",
+          "fn_1_12E360",
+          "fn_1_12E4D4",
+          "fn_1_47530",
+          "fn_1_47154",
+          "fn_1_1ACF1C",
+          "fn_1_1AD800",
+          "fn_1_1AD774"
+        ],
+        "interfaces": [
+          [
+            "fn_1_1430DC",
+            "fn_1_1430D4",
+            "fn_1_1430CC",
+            "fn_1_44B70",
+            "fn_1_44B9C",
+            "fn_1_44BA4"
+          ]
+        ]
+      }
+    },
+    "BeetleworxCannonScare": {
+      "BeetleworxCannonScare": {
+        "table": "lbl_1_data_3D88",
+        "overrides": {
+          "GetFactory": "fn_1_12E348",
+          "LoadSettings": "fn_1_47CD4",
+          "Unknown14": "fn_1_47F60",
+          "Unknown20": "fn_1_4821C",
+          "Unknown24": "fn_1_48224",
+          "GetName": "fn_1_47B0C",
+          "Destroy": "fn_1_115DF4",
+          "Unknown4C": "fn_1_48008",
+          "Exit": "fn_1_48194",
+          "Update": "fn_1_482F8"
+        },
+        "interfaces": [
+          [
+            "fn_1_1430C4",
+            "fn_1_1430BC",
+            "fn_1_1F4C00",
+            "fn_1_483BC"
+          ]
+        ]
+      },
+      "lbl_1_data_3E04": {
+        "table": "lbl_1_data_3E04",
+        "extra": [
+          "fn_1_12E33C",
+          "fn_1_12E4EC",
+          "fn_1_CD260",
+          "fn_1_CD61C",
+          "fn_1_12E4F8",
+          "fn_1_12E4FC",
+          "fn_1_CD62C",
+          "fn_1_CD634",
+          "fn_1_12E504",
+          "fn_1_12E50C",
+          "fn_1_CD02C",
+          "fn_1_3DAA8",
+          "fn_1_198B6C",
+          "fn_1_12E514",
+          "fn_1_115F10",
+          "fn_1_CD258",
+          "fn_1_CD94C",
+          "fn_1_CD63C",
+          "fn_1_CD75C",
+          "fn_1_CD7C0",
+          "fn_1_12E52C",
+          "fn_1_12E530",
+          "fn_1_CD9CC"
+        ]
+      }
+    },
+    "MeleeSpatterChaseTarget": {
+      "MeleeSpatterChaseTarget": {
+        "table": "lbl_1_data_41A8",
+        "overrides": {
+          "GetFactory": "fn_1_12E2D0",
+          "LoadSettings": "fn_1_1A24F4",
+          "CanRun": "fn_1_1A2E6C",
+          "Unknown20": "fn_1_1A3DCC",
+          "Unknown24": "fn_1_1A2EF0",
+          "Unknown2C": "fn_1_1A3FF8",
+          "GetName": "fn_1_5FA7C",
+          "Unknown38": "fn_1_1A4000",
+          "Configure": "fn_1_1A2490",
+          "Destroy": "fn_1_116F0C",
+          "UpdateBackground": "fn_1_1A3070",
+          "Unknown4C": "fn_1_1A3150",
+          "Exit": "fn_1_5FEB0",
+          "Update": "fn_1_1A3468",
+          "OnTaskFinished": "fn_1_1A3D48"
+        }
+      },
+      "MeleeSpatterCombatStateChange": {
+        "table": "lbl_1_data_420C",
+        "overrides": {
+          "GetFactory": "fn_1_12E2C4",
+          "LoadSettings": "fn_1_1A65C0",
+          "Unknown14": "fn_1_60124",
+          "Unknown20": "fn_1_1A6598",
+          "Unknown24": "fn_1_601F4",
+          "GetName": "fn_1_5FEF8",
+          "Destroy": "fn_1_117200",
+          "Requirement": "fn_1_1A64B4",
+          "UpdateBackground": "fn_1_1A6DA8",
+          "Unknown4C": "fn_1_1A6CD8",
+          "Exit": "fn_1_1A6D68",
+          "Update": "fn_1_1A6DF8"
+        },
+        "interfaces": [
+          [
+            "fn_1_1430A4",
+            "fn_1_14309C",
+            "fn_1_1F4C00",
+            "fn_1_601F8"
+          ]
+        ]
+      }
+    },
+    "SpatterCheer": {
+      "SpatterCheer": {
+        "table": "lbl_1_data_4288",
+        "overrides": {
+          "GetFactory": "fn_1_12E2B8",
+          "Unknown14": "fn_1_603D8",
+          "Unknown20": "fn_1_605E8",
+          "Unknown24": "fn_1_605F0",
+          "GetName": "fn_1_60240",
+          "Destroy": "fn_1_1172D4",
+          "UpdateBackground": "fn_1_60658",
+          "Unknown4C": "fn_1_605D8",
+          "Exit": "fn_1_607EC",
+          "Update": "fn_1_606BC",
+          "OnAnyEvent": "fn_1_60418"
+        }
+      },
+      "PlayingCardSuitSetup": {
+        "table": "lbl_1_data_42EC",
+        "overrides": {
+          "GetFactory": "fn_1_12E2A4",
+          "LoadSettings": "fn_1_5BB10",
+          "Unknown14": "fn_1_5BF8C",
+          "Unknown20": "fn_1_5BFEC",
+          "Unknown24": "fn_1_5C078",
+          "GetName": "fn_1_5B934",
+          "Destroy": "fn_1_117330",
+          "Requirement": "fn_1_12E2B0",
+          "Unknown4C": "fn_1_5C080",
+          "Update": "fn_1_5C09C",
+          "OnAnyEvent": "fn_1_5BFF4"
+        }
+      }
+    },
+    "GremlinPlaceOrRemoveItem": {
+      "GremlinPlaceOrRemoveItem": {
+        "table": "lbl_1_data_4350",
+        "overrides": {
+          "GetFactory": "fn_1_12E298",
+          "LoadSettings": "fn_1_3DA18",
+          "Unknown14": "fn_1_3DAB8",
+          "CanRun": "fn_1_3DAC8",
+          "Unknown20": "fn_1_3DBB4",
+          "Unknown24": "fn_1_3DBBC",
+          "GetName": "fn_1_3D82C",
+          "Destroy": "fn_1_11749C",
+          "Unknown4C": "fn_1_3DE54",
+          "Exit": "fn_1_3E1B8",
+          "Update": "fn_1_3E028",
+          "OnEvent": "fn_1_3DC44",
+          "OnAnyEvent": "fn_1_3DAD0"
+        }
+      },
+      "BlotTentacleSweep": {
+        "table": "lbl_1_data_43B4",
+        "overrides": {
+          "GetFactory": "fn_1_12E284",
+          "LoadSettings": "fn_1_67728",
+          "Unknown14": "fn_1_67C0C",
+          "Unknown20": "fn_1_67C90",
+          "Unknown24": "fn_1_67D2C",
+          "GetName": "fn_1_6752C",
+          "Destroy": "fn_1_1174F8",
+          "Requirement": "fn_1_12E290",
+          "Unknown4C": "fn_1_67D60",
+          "Exit": "fn_1_6801C",
+          "Update": "fn_1_67EF8",
+          "OnEvent": "fn_1_67D00",
+          "OnAnyEvent": "fn_1_67C98"
+        }
+      }
+    },
+    "BlotTentacleReachOut": {
+      "BlotTentacleReachOut": {
+        "table": "lbl_1_data_4418",
+        "overrides": {
+          "GetFactory": "fn_1_12E270",
+          "LoadSettings": "fn_1_66748",
+          "Unknown14": "fn_1_66824",
+          "Unknown20": "fn_1_669A4",
+          "Unknown24": "fn_1_66BE8",
+          "GetName": "fn_1_665E0",
+          "Destroy": "fn_1_1176A8",
+          "Requirement": "fn_1_12E27C",
+          "Unknown4C": "fn_1_66C10",
+          "Exit": "fn_1_66E3C",
+          "Update": "fn_1_66CA8",
+          "OnAnyEvent": "fn_1_669AC"
+        }
+      },
+      "BlotTentacleForcedRetraction": {
+        "table": "lbl_1_data_447C",
+        "overrides": {
+          "GetFactory": "fn_1_12E25C",
+          "Unknown14": "fn_1_65F9C",
+          "Unknown20": "fn_1_661AC",
+          "Unknown24": "fn_1_661F4",
+          "GetName": "fn_1_65E48",
+          "Destroy": "fn_1_117704",
+          "Requirement": "fn_1_12E268",
+          "Unknown4C": "fn_1_66248",
+          "Exit": "fn_1_66518",
+          "Update": "fn_1_662D4",
+          "OnAnyEvent": "fn_1_661B4"
+        }
+      }
+    },
+    "Stomped": {
+      "Stomped": {
+        "table": "lbl_1_data_44E0",
+        "overrides": {
+          "GetFactory": "fn_1_12E248",
+          "Unknown0C": "fn_1_57394",
+          "LoadSettings": "fn_1_5B40C",
+          "Unknown14": "fn_1_5B5CC",
+          "CanRun": "fn_1_573A4",
+          "Unknown20": "fn_1_5737C",
+          "Unknown24": "fn_1_5B6D4",
+          "Unknown28": "fn_1_57384",
+          "Unknown2C": "fn_1_5738C",
+          "GetName": "fn_1_5B24C",
+          "Destroy": "fn_1_117760",
+          "Requirement": "fn_1_12E254",
+          "Unknown4C": "fn_1_5B61C",
+          "Exit": "fn_1_57708",
+          "Update": "fn_1_57520",
+          "OnEvent": "fn_1_577A4",
+          "OnAnyEvent": "fn_1_5B66C"
+        },
+        "extra": [
+          "fn_1_5B790"
+        ]
+      }
+    },
+    "TheBlobWatchAttraction": {
+      "TheBlobWatchAttraction": {
+        "table": "lbl_1_data_4548",
+        "overrides": {
+          "GetFactory": "fn_1_12E23C",
+          "LoadSettings": "fn_1_65BF0",
+          "CanRun": "fn_1_65D54",
+          "Unknown20": "fn_1_1B4F28",
+          "Unknown24": "fn_1_1B4FD4",
+          "GetName": "fn_1_65A74",
+          "GetConfigName": "fn_1_65BEC",
+          "Destroy": "fn_1_117858",
+          "Requirement": "fn_1_1B4904",
+          "UpdateBackground": "fn_1_1B4F30",
+          "Unknown4C": "fn_1_65DB0",
+          "Exit": "fn_1_1B5EA4",
+          "Update": "fn_1_65DAC"
+        },
+        "padding": 1
+      }
+    },
+    "TheBlobThinnerBallAttack": {
+      "TheBlobThinnerBallAttack": {
+        "table": "lbl_1_data_45B0",
+        "overrides": {
+          "GetFactory": "fn_1_12E228",
+          "LoadSettings": "fn_1_61F64",
+          "Unknown14": "fn_1_62864",
+          "CanRun": "fn_1_1ACEC0",
+          "Unknown20": "fn_1_19ED78",
+          "Unknown24": "fn_1_62A48",
+          "Unknown2C": "fn_1_1ACEB8",
+          "GetName": "fn_1_61C64",
+          "GetConfigName": "fn_1_628F0",
+          "Destroy": "fn_1_117A10",
+          "Requirement": "fn_1_12E3B4",
+          "Unknown4C": "fn_1_62EA8",
+          "Exit": "fn_1_630D0",
+          "Update": "fn_1_63144",
+          "OnEvent": "fn_1_1AD564"
+        },
+        "extra": [
+          "fn_1_19EF30",
+          "fn_1_19F100",
+          "fn_1_62A44",
+          "fn_1_19F034",
+          "fn_1_19EF38",
+          "fn_1_19EEB4",
+          "fn_1_12E234",
+          "fn_1_12E4D4",
+          "fn_1_12E4DC",
+          "fn_1_19F080",
+          "fn_1_62A3C",
+          "fn_1_1AD800",
+          "fn_1_1AD774"
+        ],
+        "interfaces": [
+          [
+            "fn_1_143094",
+            "fn_1_14308C",
+            "fn_1_143084",
+            "fn_1_62B14",
+            "fn_1_62B84",
+            "fn_1_62B8C"
+          ]
+        ],
+        "padding": 5
+      },
+      "TheBlobAnvil": {
+        "table": "lbl_1_data_467C",
+        "overrides": {
+          "GetFactory": "fn_1_12E21C",
+          "Unknown0C": "fn_1_60A4C",
+          "Unknown14": "fn_1_609B4",
+          "CanRun": "fn_1_60A18",
+          "Unknown20": "fn_1_60A10",
+          "Unknown24": "fn_1_60A5C",
+          "GetName": "fn_1_60834",
+          "Destroy": "fn_1_117C94",
+          "Unknown4C": "fn_1_60C3C",
+          "Update": "fn_1_60AA4",
+          "OnAnyEvent": "fn_1_60D04"
+        }
+      }
+    },
+    "TheBlobPhysicalHitReaction": {
+      "TheBlobPhysicalHitReaction": {
+        "table": "lbl_1_data_46E0",
+        "overrides": {
+          "GetFactory": "fn_1_12E210",
+          "Unknown0C": "fn_1_57394",
+          "LoadSettings": "fn_1_57E08",
+          "Unknown14": "fn_1_61B38",
+          "CanRun": "fn_1_573A4",
+          "Unknown20": "fn_1_5737C",
+          "Unknown24": "fn_1_573D8",
+          "Unknown28": "fn_1_57384",
+          "Unknown2C": "fn_1_5738C",
+          "GetName": "fn_1_61908",
+          "GetConfigName": "fn_1_61B34",
+          "Destroy": "fn_1_117CF0",
+          "Requirement": "fn_1_12E254",
+          "Unknown4C": "fn_1_61B84",
+          "Exit": "fn_1_57708",
+          "Update": "fn_1_57520",
+          "OnEvent": "fn_1_577A4",
+          "OnAnyEvent": "fn_1_61B88"
+        },
+        "extra": [
+          "fn_1_59190",
+          "fn_1_5A0E4",
+          "fn_1_58B9C",
+          "fn_1_5A0EC",
+          "fn_1_5A0F4",
+          "fn_1_59188"
+        ]
+      },
+      "AnvilDamageReaction": {
+        "table": "lbl_1_data_475C",
+        "overrides": {
+          "GetFactory": "fn_1_12E204",
+          "Unknown0C": "fn_1_57394",
+          "LoadSettings": "fn_1_5A910",
+          "Unknown14": "fn_1_5ACCC",
+          "CanRun": "fn_1_573A4",
+          "Unknown20": "fn_1_5737C",
+          "Unknown24": "fn_1_573D8",
+          "Unknown28": "fn_1_57384",
+          "Unknown2C": "fn_1_5A908",
+          "GetName": "fn_1_5A488",
+          "Destroy": "fn_1_117D50",
+          "Requirement": "fn_1_12E254",
+          "Unknown4C": "fn_1_5B090",
+          "Exit": "fn_1_5B18C",
+          "Update": "fn_1_57520",
+          "OnEvent": "fn_1_577A4",
+          "OnAnyEvent": "fn_1_5AD5C"
+        },
+        "extra": [
+          "fn_1_59190",
+          "fn_1_59180",
+          "fn_1_5A5C0",
+          "fn_1_5A5B0",
+          "fn_1_5A5B8",
+          "fn_1_59188"
+        ],
+        "interfaces": [
+          [
+            "fn_1_14307C",
+            "fn_1_143074",
+            "fn_1_1F4C00",
+            "fn_1_5A6B0"
+          ]
+        ]
+      }
+    },
+    "SpinDamageReaction": {
+      "SpinDamageReaction": {
+        "table": "lbl_1_data_47F0",
+        "overrides": {
+          "GetFactory": "fn_1_12E1F8",
+          "Unknown0C": "fn_1_57394",
+          "LoadSettings": "fn_1_57E08",
+          "Unknown14": "fn_1_58AE4",
+          "CanRun": "fn_1_573A4",
+          "Unknown20": "fn_1_5737C",
+          "Unknown24": "fn_1_573D8",
+          "Unknown28": "fn_1_57384",
+          "Unknown2C": "fn_1_5738C",
+          "GetName": "fn_1_5A2E8",
+          "Destroy": "fn_1_117F48",
+          "Requirement": "fn_1_12E254",
+          "Unknown4C": "fn_1_58BA8",
+          "Exit": "fn_1_57708",
+          "Update": "fn_1_57520",
+          "OnEvent": "fn_1_577A4",
+          "OnAnyEvent": "fn_1_58BFC"
+        },
+        "extra": [
+          "fn_1_59190",
+          "fn_1_5A42C",
+          "fn_1_58B9C",
+          "fn_1_5A434",
+          "fn_1_5A43C",
+          "fn_1_59188"
+        ]
+      },
+      "KnockbackDamageReaction": {
+        "table": "lbl_1_data_486C",
+        "overrides": {
+          "GetFactory": "fn_1_12E1EC",
+          "Unknown0C": "fn_1_57394",
+          "LoadSettings": "fn_1_57E08",
+          "Unknown14": "fn_1_58AE4",
+          "CanRun": "fn_1_573A4",
+          "Unknown20": "fn_1_5737C",
+          "Unknown24": "fn_1_573D8",
+          "Unknown28": "fn_1_57384",
+          "Unknown2C": "fn_1_5738C",
+          "GetName": "fn_1_5A140",
+          "Destroy": "fn_1_118030",
+          "Requirement": "fn_1_12E254",
+          "Unknown4C": "fn_1_58BA8",
+          "Exit": "fn_1_57708",
+          "Update": "fn_1_57520",
+          "OnEvent": "fn_1_577A4",
+          "OnAnyEvent": "fn_1_58BFC"
+        },
+        "extra": [
+          "fn_1_59190",
+          "fn_1_5A284",
+          "fn_1_58B9C",
+          "fn_1_5A28C",
+          "fn_1_5A294",
+          "fn_1_5A29C"
+        ]
+      }
+    },
+    "PhysicalDamageReaction": {
+      "PhysicalDamageReaction": {
+        "table": "lbl_1_data_48E8",
+        "overrides": {
+          "GetFactory": "fn_1_12E1E0",
+          "Unknown0C": "fn_1_57394",
+          "LoadSettings": "fn_1_57E08",
+          "Unknown14": "fn_1_58AE4",
+          "CanRun": "fn_1_573A4",
+          "Unknown20": "fn_1_5737C",
+          "Unknown24": "fn_1_573D8",
+          "Unknown28": "fn_1_57384",
+          "Unknown2C": "fn_1_5738C",
+          "GetName": "fn_1_59FA0",
+          "Destroy": "fn_1_61A44",
+          "Requirement": "fn_1_12E254",
+          "Unknown4C": "fn_1_58BA8",
+          "Exit": "fn_1_57708",
+          "Update": "fn_1_57520",
+          "OnEvent": "fn_1_577A4",
+          "OnAnyEvent": "fn_1_58BFC"
+        },
+        "extra": [
+          "fn_1_59190",
+          "fn_1_5A0E4",
+          "fn_1_58B9C",
+          "fn_1_5A0EC",
+          "fn_1_5A0F4",
+          "fn_1_59188"
+        ]
+      },
+      "ThinnerDamageReaction": {
+        "table": "lbl_1_data_4964",
+        "overrides": {
+          "GetFactory": "fn_1_12E1D4",
+          "Unknown0C": "fn_1_57394",
+          "LoadSettings": "fn_1_57E08",
+          "Unknown14": "fn_1_58AE4",
+          "CanRun": "fn_1_573A4",
+          "Unknown20": "fn_1_5737C",
+          "Unknown24": "fn_1_573D8",
+          "Unknown28": "fn_1_57384",
+          "Unknown2C": "fn_1_5738C",
+          "GetName": "fn_1_59E00",
+          "Destroy": "fn_1_118118",
+          "Requirement": "fn_1_12E254",
+          "Unknown4C": "fn_1_58BA8",
+          "Exit": "fn_1_57708",
+          "Update": "fn_1_57520",
+          "OnEvent": "fn_1_577A4",
+          "OnAnyEvent": "fn_1_58BFC"
+        },
+        "extra": [
+          "fn_1_59190",
+          "fn_1_59F44",
+          "fn_1_58B9C",
+          "fn_1_59F4C",
+          "fn_1_59F54",
+          "fn_1_59188"
+        ]
+      }
+    },
+    "PaintDamageReaction": {
+      "PaintDamageReaction": {
+        "table": "lbl_1_data_49E0",
+        "overrides": {
+          "GetFactory": "fn_1_12E1C8",
+          "Unknown0C": "fn_1_57394",
+          "LoadSettings": "fn_1_57E08",
+          "Unknown14": "fn_1_58AE4",
+          "CanRun": "fn_1_573A4",
+          "Unknown20": "fn_1_5737C",
+          "Unknown24": "fn_1_573D8",
+          "Unknown28": "fn_1_57384",
+          "Unknown2C": "fn_1_5738C",
+          "GetName": "fn_1_59848",
+          "Destroy": "fn_1_118200",
+          "Requirement": "fn_1_12E254",
+          "Unknown4C": "fn_1_58BA8",
+          "Exit": "fn_1_57708",
+          "Update": "fn_1_57520",
+          "OnEvent": "fn_1_577A4",
+          "OnAnyEvent": "fn_1_58BFC"
+        },
+        "extra": [
+          "fn_1_59190",
+          "fn_1_59DA4",
+          "fn_1_58B9C",
+          "fn_1_59DAC",
+          "fn_1_59DB4",
+          "fn_1_59188"
+        ]
+      },
+      "lbl_1_data_4A5C": {
+        "table": "lbl_1_data_4A5C",
+        "extra": [
+          null,
+          "fn_1_57394",
+          "fn_1_57E08",
+          "fn_1_58AE4",
+          "fn_1_12E4F8",
+          "fn_1_573A4",
+          "fn_1_5737C",
+          "fn_1_573D8",
+          "fn_1_57384",
+          "fn_1_5738C",
+          null,
+          "fn_1_3DAA8",
+          "fn_1_198B6C",
+          "fn_1_12E514",
+          "fn_1_59984",
+          "fn_1_12E254",
+          "fn_1_12E520",
+          "fn_1_58BA8",
+          "fn_1_57708",
+          "fn_1_57520",
+          "fn_1_12E52C",
+          "fn_1_577A4",
+          "fn_1_58BFC",
+          "fn_1_59190",
+          "fn_1_59180",
+          "fn_1_58B9C"
+        ],
+        "interfaces": [
+          [
+            "fn_1_59188"
+          ]
+        ]
+      }
+    },
+    "TheBlobMeleeAttack": {
+      "TheBlobMeleeAttack": {
+        "table": "lbl_1_data_4B40",
+        "overrides": {
+          "GetFactory": "fn_1_12E1BC",
+          "LoadSettings": "fn_1_1A988C",
+          "Unknown14": "fn_1_613AC",
+          "Unknown20": "fn_1_613BC",
+          "Unknown24": "fn_1_613C4",
+          "Unknown28": "fn_1_1A9C74",
+          "GetName": "fn_1_6125C",
+          "GetConfigName": "fn_1_613B8",
+          "Unknown38": "fn_1_1A9C8C",
+          "Destroy": "fn_1_1182E8",
+          "Requirement": "fn_1_12E3DC",
+          "Unknown4C": "fn_1_613C8",
+          "Exit": "fn_1_61424",
+          "Update": "fn_1_1A9D40",
+          "OnEvent": "fn_1_19F32C"
+        },
+        "extra": [
+          "fn_1_19EF30",
+          "fn_1_19F100",
+          "fn_1_613C0",
+          "fn_1_19F034",
+          "fn_1_19EF38",
+          "fn_1_19EEB4",
+          "fn_1_12E4CC",
+          "fn_1_12E4D4",
+          "fn_1_12E4DC",
+          "fn_1_19F080"
+        ]
+      },
+      "TheBlobPaintThin": {
+        "table": "lbl_1_data_4BCC",
+        "overrides": {
+          "GetFactory": "fn_1_12E1B0",
+          "Unknown20": "fn_1_61638",
+          "Unknown24": "fn_1_61640",
+          "GetName": "fn_1_614C4",
+          "Destroy": "fn_1_118468",
+          "UpdateBackground": "fn_1_61654",
+          "Unknown4C": "fn_1_618C0",
+          "Update": "fn_1_616FC"
+        }
+      }
+    },
+    "TheBlobVacuum": {
+      "TheBlobVacuum": {
+        "table": "lbl_1_data_4C30",
+        "overrides": {
+          "GetFactory": "fn_1_12E1A4",
+          "LoadSettings": "fn_1_63A6C",
+          "Unknown14": "fn_1_64864",
+          "Unknown20": "fn_1_19ED78",
+          "Unknown24": "fn_1_649E4",
+          "GetName": "fn_1_6334C",
+          "Destroy": "fn_1_1184C4",
+          "UpdateBackground": "fn_1_6395C",
+          "Unknown4C": "fn_1_64AC4",
+          "Exit": "fn_1_64C44",
+          "Update": "fn_1_64EE8",
+          "OnEvent": "fn_1_19F32C",
+          "OnAnyEvent": "fn_1_65974"
+        },
+        "extra": [
+          "fn_1_19EF30",
+          "fn_1_19F100",
+          "fn_1_64E34",
+          "fn_1_19F034",
+          "fn_1_19EF38",
+          "fn_1_19EEB4",
+          "fn_1_12E4CC",
+          "fn_1_12E4D4",
+          "fn_1_12E4DC",
+          "fn_1_19F080"
+        ],
+        "interfaces": [
+          [
+            "fn_1_14306C",
+            "fn_1_143064",
+            "fn_1_1F4C00",
+            "fn_1_63744"
+          ]
+        ],
+        "padding": 1
+      }
+    },
+    "TheBlobDeath": {
+      "TheBlobDeath": {
+        "table": "lbl_1_data_4CD8",
+        "overrides": {
+          "GetFactory": "fn_1_12E190",
+          "Unknown14": "fn_1_60F3C",
+          "Unknown20": "fn_1_1A7390",
+          "Unknown24": "fn_1_61084",
+          "GetName": "fn_1_60D9C",
+          "Destroy": "fn_1_118918",
+          "Requirement": "fn_1_12E19C",
+          "Unknown4C": "fn_1_1A770C",
+          "Update": "fn_1_1A7828",
+          "OnAnyEvent": "fn_1_60F94"
+        },
+        "extra": [
+          "fn_1_6108C"
+        ]
+      }
+    },
+    "BunnyChildrenWatchAttraction": {
+      "BunnyChildrenWatchAttraction": {
+        "table": "lbl_1_data_4D40",
+        "overrides": {
+          "GetFactory": "fn_1_12E184",
+          "LoadSettings": "fn_1_1B4994",
+          "Unknown14": "fn_1_56C90",
+          "CanRun": "fn_1_1B50F0",
+          "Unknown20": "fn_1_1B4F28",
+          "Unknown24": "fn_1_56CA0",
+          "GetName": "fn_1_569E8",
+          "GetConfigName": "fn_1_56C8C",
+          "Destroy": "fn_1_118978",
+          "Requirement": "fn_1_1B4904",
+          "UpdateBackground": "fn_1_1B4F30",
+          "Unknown4C": "fn_1_56D00",
+          "Exit": "fn_1_56D04",
+          "Update": "fn_1_1B555C"
+        }
+      },
+      "BunnyChildrenSpatterMeld": {
+        "table": "lbl_1_data_4DA4",
+        "overrides": {
+          "GetFactory": "fn_1_12E178",
+          "LoadSettings": "fn_1_55870",
+          "Unknown14": "fn_1_559AC",
+          "Unknown20": "fn_1_55A24",
+          "Unknown24": "fn_1_55A2C",
+          "GetName": "fn_1_55748",
+          "Unknown38": "fn_1_55A94",
+          "Destroy": "fn_1_118ADC",
+          "Unknown4C": "fn_1_55BB4",
+          "Exit": "fn_1_55C60",
+          "Update": "fn_1_55E6C",
+          "OnEvent": "fn_1_55DBC"
+        }
+      }
+    },
+    "BunnyChildrenHinderMovement": {
+      "BunnyChildrenHinderMovement": {
+        "table": "lbl_1_data_4E08",
+        "overrides": {
+          "GetFactory": "fn_1_12E16C",
+          "LoadSettings": "fn_1_53AE4",
+          "Unknown14": "fn_1_53D44",
+          "Unknown20": "fn_1_53D9C",
+          "Unknown24": "fn_1_53DA4",
+          "GetName": "fn_1_53894",
+          "Destroy": "fn_1_54D30",
+          "Unknown4C": "fn_1_53F80",
+          "Exit": "fn_1_54A6C",
+          "Update": "fn_1_54084",
+          "OnEvent": "fn_1_53FB4",
+          "OnAnyEvent": "fn_1_53ECC"
+        }
+      },
+      "BunnyChildrenFleeMickey": {
+        "table": "lbl_1_data_4E6C",
+        "overrides": {
+          "GetFactory": "fn_1_12E160",
+          "LoadSettings": "fn_1_5341C",
+          "Unknown20": "fn_1_536A8",
+          "Unknown24": "fn_1_536B0",
+          "GetName": "fn_1_53260",
+          "Destroy": "fn_1_118B38",
+          "Unknown4C": "fn_1_53754",
+          "Update": "fn_1_53848"
+        }
+      }
+    },
+    "BunnyChildrenFat": {
+      "BunnyChildrenFat": {
+        "table": "lbl_1_data_4ED0",
+        "overrides": {
+          "GetFactory": "fn_1_12E154",
+          "LoadSettings": "fn_1_52DF0",
+          "Unknown14": "fn_1_52F50",
+          "Unknown20": "fn_1_52F68",
+          "Unknown24": "fn_1_52F70",
+          "GetName": "fn_1_52C44",
+          "Destroy": "fn_1_118C48",
+          "Unknown4C": "fn_1_52FA8",
+          "Exit": "fn_1_52FB4",
+          "Update": "fn_1_5306C",
+          "OnAnyEvent": "fn_1_52F80"
+        }
+      },
+      "BeetleworxShared": {
+        "table": "lbl_1_data_4F34",
+        "overrides": {
+          "GetFactory": "fn_1_12E148",
+          "LoadSettings": "fn_1_527A4",
+          "Unknown20": "fn_1_52AC4",
+          "Unknown24": "fn_1_52ACC",
+          "GetName": "fn_1_52554",
+          "Destroy": "fn_1_118D08",
+          "Requirement": "fn_1_52AD4",
+          "UpdateBackground": "fn_1_52ADC",
+          "Unknown4C": "fn_1_12E524",
+          "Update": "fn_1_52ABC"
+        }
+      }
+    },
+    "BeetleworxMeleeThinnedAttack": {
+      "BeetleworxMeleeThinnedAttack": {
+        "table": "lbl_1_data_4F98",
+        "overrides": {
+          "GetFactory": "fn_1_12E134",
+          "LoadSettings": "fn_1_509E8",
+          "Unknown14": "fn_1_510AC",
+          "CanRun": "fn_1_51448",
+          "Unknown20": "fn_1_513F0",
+          "Unknown24": "fn_1_513F8",
+          "Unknown28": "fn_1_1A9C74",
+          "GetName": "fn_1_5068C",
+          "Unknown38": "fn_1_514F8",
+          "Destroy": "fn_1_118DC8",
+          "Requirement": "fn_1_12E140",
+          "UpdateBackground": "fn_1_514E4",
+          "Unknown4C": "fn_1_5188C",
+          "Exit": "fn_1_519F8",
+          "Update": "fn_1_518E0",
+          "OnEvent": "fn_1_514A0",
+          "OnAnyEvent": "fn_1_5144C"
+        },
+        "extra": [
+          "fn_1_19EF30",
+          "fn_1_19F100",
+          "fn_1_19F044",
+          "fn_1_19F034",
+          "fn_1_19EF38",
+          "fn_1_19EEB4",
+          "fn_1_12E4CC",
+          "fn_1_12E4D4",
+          "fn_1_12E4DC",
+          "fn_1_19F080"
+        ],
+        "interfaces": [
+          [
+            "fn_1_14305C",
+            "fn_1_143054",
+            "fn_1_1F4C00",
+            "fn_1_5081C"
+          ]
+        ]
+      },
+      "BeetleworxFodderVulnerable": {
+        "table": "lbl_1_data_503C",
+        "overrides": {
+          "GetFactory": "fn_1_12E128",
+          "LoadSettings": "fn_1_4ED98",
+          "Unknown14": "fn_1_4F090",
+          "Unknown20": "fn_1_4F638",
+          "Unknown24": "fn_1_4F640",
+          "GetName": "fn_1_4EB68",
+          "Destroy": "fn_1_1190F8",
+          "UpdateBackground": "fn_1_4F648",
+          "Unknown4C": "fn_1_12E524",
+          "Update": "fn_1_500A0"
+        },
+        "interfaces": [
+          [
+            "fn_1_14304C",
+            "fn_1_143044",
+            "fn_1_1F4C00",
+            "fn_1_4F698"
+          ]
+        ]
+      }
+    },
+    "BeetleworxFodderKnockback": {
+      "BeetleworxFodderKnockback": {
+        "table": "lbl_1_data_50B8",
+        "overrides": {
+          "GetFactory": "fn_1_12E114",
+          "LoadSettings": "fn_1_4E3F8",
+          "Unknown14": "fn_1_4E4DC",
+          "CanRun": "fn_1_1AB498",
+          "Unknown20": "fn_1_1AA808",
+          "Unknown24": "fn_1_1AB504",
+          "Unknown28": "fn_1_1AA810",
+          "Unknown2C": "fn_1_1AA818",
+          "GetName": "fn_1_4E25C",
+          "Destroy": "fn_1_1191F4",
+          "Requirement": "fn_1_12E120",
+          "Unknown4C": "fn_1_4E554",
+          "Exit": "fn_1_4E650",
+          "Update": "fn_1_4E5C8",
+          "OnEvent": "fn_1_4E698",
+          "OnAnyEvent": "fn_1_1AB4A8"
+        },
+        "extra": [
+          "fn_1_1AA6EC"
+        ],
+        "interfaces": [
+          [
+            "fn_1_14303C",
+            "fn_1_143034",
+            "fn_1_1F4C00",
+            "fn_1_4E740"
+          ]
+        ]
+      }
+    },
+    "BeetleworxCrawlerVulnerable": {
+      "BeetleworxCrawlerVulnerable": {
+        "table": "lbl_1_data_5138",
+        "overrides": {
+          "GetFactory": "fn_1_12E100",
+          "LoadSettings": "fn_1_4C288",
+          "Unknown14": "fn_1_4C9A8",
+          "Unknown20": "fn_1_4D060",
+          "Unknown24": "fn_1_4D090",
+          "Unknown2C": "fn_1_4CFDC",
+          "GetName": "fn_1_4BF34",
+          "Unknown38": "fn_1_4CF28",
+          "Destroy": "fn_1_11926C",
+          "UpdateBackground": "fn_1_4CEF0",
+          "Unknown4C": "fn_1_4D248",
+          "Exit": "fn_1_4DCB0",
+          "Update": "fn_1_4D974",
+          "OnEvent": "fn_1_19F32C"
+        },
+        "extra": [
+          "fn_1_19EF30",
+          "fn_1_19F100",
+          "fn_1_19F044",
+          "fn_1_19F034",
+          "fn_1_19EF38",
+          "fn_1_19EEB4",
+          "fn_1_12E4CC",
+          "fn_1_12E10C",
+          "fn_1_12E4DC",
+          "fn_1_4E198"
+        ],
+        "interfaces": [
+          [
+            "fn_1_14302C",
+            "fn_1_143024",
+            "fn_1_1F4C00",
+            "fn_1_4D11C"
+          ]
+        ]
+      },
+      "BeetleworxCrawlerSpin": {
+        "table": "lbl_1_data_51DC",
+        "overrides": {
+          "GetFactory": "fn_1_12E0F4",
+          "LoadSettings": "fn_1_48B10",
+          "Unknown14": "fn_1_49F84",
+          "CanRun": "fn_1_4A490",
+          "Unknown20": "fn_1_19ED78",
+          "Unknown24": "fn_1_4A494",
+          "GetName": "fn_1_48490",
+          "Unknown38": "fn_1_4A7BC",
+          "Configure": "fn_1_4A578",
+          "Destroy": "fn_1_1194DC",
+          "UpdateBackground": "fn_1_4A7A8",
+          "Unknown4C": "fn_1_4A8D8",
+          "Exit": "fn_1_4A984",
+          "Update": "fn_1_4AA18",
+          "OnEvent": "fn_1_4A558",
+          "OnAnyEvent": "fn_1_4A498"
+        },
+        "extra": [
+          "fn_1_19EF30",
+          "fn_1_19F100",
+          "fn_1_4AA14",
+          "fn_1_4A4E8",
+          "fn_1_19EF38",
+          "fn_1_19EEB4",
+          "fn_1_12E4CC",
+          "fn_1_12E4D4",
+          "fn_1_12E4DC",
+          "fn_1_4A870"
+        ],
+        "interfaces": [
+          [
+            "fn_1_14301C",
+            "fn_1_143014",
+            "fn_1_1F4C00",
+            "fn_1_48620"
+          ]
+        ]
+      }
+    },
+    "BeetleworxCannonPaintThin": {
+      "BeetleworxCannonPaintThin": {
+        "table": "lbl_1_data_5280",
+        "overrides": {
+          "GetFactory": "fn_1_12E0E0",
+          "LoadSettings": "fn_1_42F4C",
+          "Unknown14": "fn_1_1ACEA8",
+          "CanRun": "fn_1_1ACEC0",
+          "Unknown20": "fn_1_435BC",
+          "Unknown24": "fn_1_43604",
+          "Unknown2C": "fn_1_1ACEB8",
+          "GetName": "fn_1_42C94",
+          "Destroy": "fn_1_119AD4",
+          "Requirement": "fn_1_12E3B4",
+          "UpdateBackground": "fn_1_43B40",
+          "Unknown4C": "fn_1_43B70",
+          "Exit": "fn_1_43DC0",
+          "Update": "fn_1_43E5C",
+          "OnEvent": "fn_1_1AD564"
+        },
+        "extra": [
+          "fn_1_19EF30",
+          "fn_1_43B64",
+          "fn_1_19F044",
+          "fn_1_19F034",
+          "fn_1_19EF38",
+          "fn_1_19EEB4",
+          "fn_1_12E0EC",
+          "fn_1_12E4D4",
+          "fn_1_12E4DC",
+          "fn_1_43B58",
+          "fn_1_1ACF1C",
+          "fn_1_43CC8",
+          "fn_1_43C1C"
+        ]
+      }
+    },
+    "BeetleworxCannonBerserk": {
+      "lbl_1_data_5318": {
+        "table": "lbl_1_data_5318",
+        "extra": [
+          "fn_1_440E4"
+        ]
+      },
+      "BeetleworxCannonBerserk": {
+        "table": "lbl_1_data_5324",
+        "overrides": {
+          "GetFactory": "fn_1_12E0D4",
+          "LoadSettings": "fn_1_3EFD0",
+          "Unknown14": "fn_1_3FF58",
+          "Unknown20": "fn_1_407E0",
+          "Unknown24": "fn_1_409F0",
+          "GetName": "fn_1_3EB6C",
+          "Destroy": "fn_1_119C90",
+          "UpdateBackground": "fn_1_41B50",
+          "Unknown4C": "fn_1_40B68",
+          "Exit": "fn_1_41B64",
+          "Update": "fn_1_410A4",
+          "OnEvent": "fn_1_418E0",
+          "OnAnyEvent": "fn_1_40AB0"
+        },
+        "interfaces": [
+          [
+            "fn_1_14300C",
+            "fn_1_143004",
+            "fn_1_1F4C00",
+            "fn_1_420B8"
+          ],
+          [
+            "fn_1_41FB4"
+          ]
+        ],
+        "padding": 3
+      }
+    },
+    "Paused": {
+      "lbl_1_data_13B30": {
+        "table": "lbl_1_data_13B30",
+        "extra": [
+          "fn_1_2038E4"
+        ]
+      },
+      "Paused": {
+        "table": "lbl_1_data_13B3C",
+        "overrides": {
+          "GetFactory": "fn_1_2B81F0",
+          "Unknown14": "fn_1_1B8698",
+          "CanRun": "fn_1_1B86A8",
+          "Unknown20": "fn_1_1B8758",
+          "Unknown24": "fn_1_1B8760",
+          "GetName": "fn_1_1B852C",
+          "Destroy": "fn_1_29C850",
+          "Requirement": "fn_1_2B81FC",
+          "Unknown4C": "fn_1_1B8714",
+          "Update": "fn_1_1B86FC",
+          "OnAnyEvent": "fn_1_1B86B0"
+        }
+      }
+    },
+    "Vend": {
+      "Vend": {
+        "table": "lbl_1_data_13BA0",
+        "overrides": {
+          "GetFactory": "fn_1_2B81DC",
+          "LoadSettings": "fn_1_1B90DC",
+          "Unknown14": "fn_1_1B9244",
+          "CanRun": "fn_1_1B92EC",
+          "Unknown20": "fn_1_1B9354",
+          "Unknown24": "fn_1_1B92D8",
+          "GetName": "fn_1_1B8F50",
+          "Destroy": "fn_1_29C8AC",
+          "Requirement": "fn_1_2B81E8",
+          "Unknown4C": "fn_1_1B935C",
+          "Exit": "fn_1_1B9368",
+          "Update": "fn_1_1B93AC",
+          "OnEvent": "fn_1_1B9470",
+          "OnAnyEvent": "fn_1_1B9304"
+        }
+      },
+      "Follow": {
+        "table": "lbl_1_data_13C04",
+        "overrides": {
+          "GetFactory": "fn_1_2B81D0",
+          "LoadSettings": "fn_1_1B7DCC",
+          "Unknown14": "fn_1_1B818C",
+          "CanRun": "fn_1_1B819C",
+          "Unknown20": "fn_1_1B81A4",
+          "Unknown24": "fn_1_1B81A0",
+          "GetName": "fn_1_1B7BF8",
+          "Destroy": "fn_1_29C96C",
+          "UpdateBackground": "fn_1_1B81AC",
+          "Unknown4C": "fn_1_1B8268",
+          "Update": "fn_1_1B82AC",
+          "OnAnyEvent": "fn_1_1B81E8"
+        }
+      }
+    },
+    "Conversation": {
+      "Conversation": {
+        "table": "lbl_1_data_13C68",
+        "overrides": {
+          "GetFactory": "fn_1_2B81BC",
+          "LoadSettings": "fn_1_1B676C",
+          "Unknown14": "fn_1_1B6B1C",
+          "Unknown20": "fn_1_1B6CB0",
+          "Unknown24": "fn_1_1B6B8C",
+          "GetName": "fn_1_1B63F4",
+          "Destroy": "fn_1_1B65F4",
+          "Requirement": "fn_1_2B81C8",
+          "Unknown4C": "fn_1_1B6CB8",
+          "Exit": "fn_1_1B6CC4",
+          "Update": "fn_1_1B6D00",
+          "OnEvent": "fn_1_1B6F2C",
+          "OnAnyEvent": "fn_1_1B6B90"
+        }
+      },
+      "ScriptedIdle": {
+        "table": "lbl_1_data_13CCC",
+        "overrides": {
+          "GetFactory": "fn_1_2B81A8",
+          "Unknown14": "fn_1_1B8910",
+          "CanRun": "fn_1_1B8920",
+          "Unknown20": "fn_1_1B8988",
+          "Unknown24": "fn_1_1B8924",
+          "GetName": "fn_1_1B87AC",
+          "Destroy": "fn_1_29CACC",
+          "Requirement": "fn_1_2B81B4",
+          "Unknown4C": "fn_1_1B8990",
+          "Update": "fn_1_1B89D4",
+          "OnEvent": "fn_1_1B895C",
+          "OnAnyEvent": "fn_1_1B8930"
+        }
+      }
+    },
+    "ScriptedMove": {
+      "ScriptedMove": {
+        "table": "lbl_1_data_13D30",
+        "overrides": {
+          "GetFactory": "fn_1_2B819C",
+          "Unknown14": "fn_1_1B8BB4",
+          "CanRun": "fn_1_1B8BC4",
+          "Unknown20": "fn_1_1B8D3C",
+          "Unknown24": "fn_1_1B8BD4",
+          "GetName": "fn_1_1B8A48",
+          "Destroy": "fn_1_29CB28",
+          "Unknown4C": "fn_1_1B8D44",
+          "Update": "fn_1_1B8E7C",
+          "OnAnyEvent": "fn_1_1B8BDC"
+        }
+      },
+      "StuckInGeometry": {
+        "table": "lbl_1_data_13D94",
+        "overrides": {
+          "GetFactory": "fn_1_2B8188",
+          "LoadSettings": "fn_1_1B0900",
+          "Unknown14": "fn_1_1B0A60",
+          "CanRun": "fn_1_1B0AB8",
+          "Unknown20": "fn_1_1B0D5C",
+          "Unknown24": "fn_1_1B0D64",
+          "GetName": "fn_1_1B076C",
+          "Destroy": "fn_1_29CB84",
+          "Requirement": "fn_1_2B8194",
+          "Unknown4C": "fn_1_1B0B18",
+          "Exit": "fn_1_1B0C4C",
+          "Update": "fn_1_1B0B00",
+          "OnAnyEvent": "fn_1_1B0AC0"
+        }
+      }
+    },
+    "GetBackOnMesh": {
+      "GetBackOnMesh": {
+        "table": "lbl_1_data_13DF8",
+        "overrides": {
+          "GetFactory": "fn_1_2B8174",
+          "LoadSettings": "fn_1_1A9300",
+          "CanRun": "fn_1_1A938C",
+          "Unknown20": "fn_1_1A9318",
+          "Unknown24": "fn_1_1A9320",
+          "GetName": "fn_1_1A916C",
+          "Destroy": "fn_1_29CC44",
+          "Requirement": "fn_1_2B8180",
+          "Unknown4C": "fn_1_1A939C",
+          "Exit": "fn_1_1A93BC",
+          "Update": "fn_1_1A949C"
+        }
+      },
+      "ElectroStunned": {
+        "table": "lbl_1_data_13E5C",
+        "overrides": {
+          "GetFactory": "fn_1_2B8168",
+          "LoadSettings": "fn_1_1A7C5C",
+          "Unknown14": "fn_1_1A7DD8",
+          "Unknown20": "fn_1_1A7E80",
+          "Unknown24": "fn_1_1A7E88",
+          "GetName": "fn_1_1A7B34",
+          "Destroy": "fn_1_29CCA0",
+          "Unknown4C": "fn_1_1A7F68",
+          "Update": "fn_1_1A7F74",
+          "OnAnyEvent": "fn_1_1A7DE8"
+        }
+      }
+    },
+    "AttackAttraction": {
+      "AttackAttraction": {
+        "table": "lbl_1_data_13EC0",
+        "overrides": {
+          "GetFactory": "fn_1_2B8154",
+          "LoadSettings": "fn_1_19D8E0",
+          "Unknown14": "fn_1_19E000",
+          "CanRun": "fn_1_19E010",
+          "Unknown20": "fn_1_19E018",
+          "Unknown24": "fn_1_19E0FC",
+          "GetName": "fn_1_19D7B8",
+          "Unknown38": "fn_1_19E170",
+          "Destroy": "fn_1_29CD60",
+          "Unknown4C": "fn_1_19E3F0",
+          "Exit": "fn_1_19E540",
+          "Update": "fn_1_19E6FC",
+          "OnEvent": "fn_1_19EB54"
+        },
+        "extra": [
+          "fn_1_19E084",
+          "fn_1_19E074",
+          "fn_1_19F044",
+          "fn_1_19E100",
+          "fn_1_19EF38",
+          "fn_1_19EEB4",
+          "fn_1_2B8160",
+          "fn_1_12E4D4",
+          "fn_1_12E4DC",
+          "fn_1_19E378"
+        ]
+      },
+      "TeamSwitch": {
+        "table": "lbl_1_data_13F4C",
+        "overrides": {
+          "GetFactory": "fn_1_2B8148",
+          "LoadSettings": "fn_1_1B15B4",
+          "Unknown14": "fn_1_1B1BE8",
+          "CanRun": "fn_1_1B1E4C",
+          "Unknown20": "fn_1_1B1D98",
+          "Unknown24": "fn_1_1B1DA0",
+          "GetName": "fn_1_1B1368",
+          "Destroy": "fn_1_29CFB8",
+          "Requirement": "fn_1_1B15AC",
+          "UpdateBackground": "fn_1_1B22CC",
+          "Unknown4C": "fn_1_1B2390",
+          "Exit": "fn_1_1B2654",
+          "Update": "fn_1_1B1EA0",
+          "OnAnyEvent": "fn_1_1B2664"
+        }
+      }
+    },
+    "FindTreasure": {
+      "FindTreasure": {
+        "table": "lbl_1_data_13FB0",
+        "overrides": {
+          "GetFactory": "fn_1_2B813C",
+          "LoadSettings": "fn_1_1A8B38",
+          "CanRun": "fn_1_1A8C74",
+          "Unknown20": "fn_1_1A8C6C",
+          "Unknown24": "fn_1_1A8D64",
+          "Unknown2C": "fn_1_1A90FC",
+          "GetName": "fn_1_1A89C8",
+          "Destroy": "fn_1_29D0E0",
+          "Unknown4C": "fn_1_1A9024",
+          "Update": "fn_1_1A8F50",
+          "OnTaskFinished": "fn_1_1A9104"
+        }
+      },
+      "AlarmResponse": {
+        "table": "lbl_1_data_14014",
+        "overrides": {
+          "GetFactory": "fn_1_2B8130",
+          "LoadSettings": "fn_1_19D1F8",
+          "Unknown20": "fn_1_19D388",
+          "Unknown24": "fn_1_19D390",
+          "Unknown2C": "fn_1_19D76C",
+          "GetName": "fn_1_19D050",
+          "Destroy": "fn_1_29D13C",
+          "Unknown4C": "fn_1_19D664",
+          "Update": "fn_1_19D550"
+        }
+      }
+    },
+    "Sleep": {
+      "Sleep": {
+        "table": "lbl_1_data_14078",
+        "overrides": {
+          "GetFactory": "fn_1_2B8124",
+          "LoadSettings": "fn_1_1AECEC",
+          "Unknown14": "fn_1_1AEF0C",
+          "Unknown20": "fn_1_1AEF64",
+          "Unknown24": "fn_1_1AEF6C",
+          "GetName": "fn_1_1AEB64",
+          "Destroy": "fn_1_29D198",
+          "Requirement": "fn_1_1AECE4",
+          "Unknown4C": "fn_1_1AF1FC",
+          "Exit": "fn_1_1AF304",
+          "Update": "fn_1_1AF09C",
+          "OnEvent": "fn_1_1AEF7C",
+          "OnAnyEvent": "fn_1_1AF068"
+        },
+        "extra": [
+          "fn_1_1AF404",
+          "fn_1_1AF368"
+        ]
+      },
+      "SplinePatrol": {
+        "table": "lbl_1_data_140E4",
+        "overrides": {
+          "GetFactory": "fn_1_2B8118",
+          "LoadSettings": "fn_1_1AFAC8",
+          "Unknown14": "fn_1_1AFF9C",
+          "Unknown20": "fn_1_1B0010",
+          "Unknown24": "fn_1_1B0018",
+          "GetName": "fn_1_1AF8C8",
+          "Destroy": "fn_1_29D1F4",
+          "Unknown4C": "fn_1_1B0074",
+          "Update": "fn_1_1B010C"
+        }
+      }
+    },
+    "Patrol": {
+      "Patrol": {
+        "table": "lbl_1_data_14148",
+        "overrides": {
+          "GetFactory": "fn_1_2B810C",
+          "LoadSettings": "fn_1_1AB7C8",
+          "Unknown14": "fn_1_1ABA54",
+          "CanRun": "fn_1_1ABB2C",
+          "Unknown20": "fn_1_1ABB0C",
+          "Unknown24": "fn_1_1ABB14",
+          "GetName": "fn_1_1AB5C8",
+          "Destroy": "fn_1_29D3A4",
+          "Unknown4C": "fn_1_1ABC18",
+          "Exit": "fn_1_1ABDA0",
+          "Update": "fn_1_1ABE48",
+          "OnEvent": "fn_1_1AC43C",
+          "OnAnyEvent": "fn_1_1ABB44"
+        }
+      },
+      "Spawn": {
+        "table": "lbl_1_data_141AC",
+        "overrides": {
+          "GetFactory": "fn_1_2B8100",
+          "LoadSettings": "fn_1_1AF5D4",
+          "Unknown20": "fn_1_1AF73C",
+          "Unknown24": "fn_1_1AF744",
+          "GetName": "fn_1_1AF45C",
+          "Destroy": "fn_1_29D4B4",
+          "Unknown4C": "fn_1_1AF7C8",
+          "Update": "fn_1_1AF87C"
+        }
+      }
+    },
+    "Explode": {
+      "Explode": {
+        "table": "lbl_1_data_14210",
+        "overrides": {
+          "GetFactory": "fn_1_2B80F4",
+          "LoadSettings": "fn_1_1A83AC",
+          "Unknown14": "fn_1_1A850C",
+          "Unknown20": "fn_1_1A8578",
+          "Unknown24": "fn_1_1A8580",
+          "GetName": "fn_1_1A8158",
+          "Destroy": "fn_1_29D574",
+          "Requirement": "fn_1_1A82F0",
+          "Unknown4C": "fn_1_1A82F8",
+          "Exit": "fn_1_1A87F0",
+          "Update": "fn_1_1A8588",
+          "OnAnyEvent": "fn_1_1A87FC"
+        }
+      },
+      "Teleport": {
+        "table": "lbl_1_data_14274",
+        "overrides": {
+          "GetFactory": "fn_1_2B80E8",
+          "LoadSettings": "fn_1_1B2AD8",
+          "Unknown20": "fn_1_1B2C08",
+          "Unknown24": "fn_1_1B2C10",
+          "GetName": "fn_1_1B28D8",
+          "Destroy": "fn_1_29D634",
+          "Unknown4C": "fn_1_1B2EEC",
+          "Update": "fn_1_1B2C5C"
+        }
+      }
+    },
+    "CombatCooldown": {
+      "CombatCooldown": {
+        "table": "lbl_1_data_142D8",
+        "overrides": {
+          "GetFactory": "fn_1_2B80DC",
+          "LoadSettings": "fn_1_1A45C0",
+          "Unknown14": "fn_1_1A5524",
+          "Unknown20": "fn_1_1A5534",
+          "Unknown24": "fn_1_1A573C",
+          "GetName": "fn_1_1A41EC",
+          "Destroy": "fn_1_29D690",
+          "UpdateBackground": "fn_1_1A554C",
+          "Unknown4C": "fn_1_1A5768",
+          "Update": "fn_1_1A596C",
+          "OnEvent": "fn_1_1A57BC"
+        }
+      },
+      "CombatStateChange": {
+        "table": "lbl_1_data_1433C",
+        "overrides": {
+          "GetFactory": "fn_1_2B80D0",
+          "LoadSettings": "fn_1_1A65C0",
+          "Unknown20": "fn_1_1A6598",
+          "Unknown24": "fn_1_1A6B78",
+          "GetName": "fn_1_1A6318",
+          "Destroy": "fn_1_60064",
+          "Requirement": "fn_1_1A64B4",
+          "UpdateBackground": "fn_1_1A6DA8",
+          "Unknown4C": "fn_1_1A6CD8",
+          "Exit": "fn_1_1A6D68",
+          "Update": "fn_1_1A6DF8"
+        }
+      }
+    },
+    "ChargeAttack": {
+      "ChargeAttack": {
+        "table": "lbl_1_data_143A0",
+        "overrides": {
+          "GetFactory": "fn_1_2B80BC",
+          "LoadSettings": "fn_1_19FAE4",
+          "Unknown14": "fn_1_1A1170",
+          "CanRun": "fn_1_1A15A4",
+          "Unknown20": "fn_1_19ED78",
+          "Unknown24": "fn_1_1A12C0",
+          "GetName": "fn_1_19F5D0",
+          "Destroy": "fn_1_29DB10",
+          "Unknown4C": "fn_1_1A1334",
+          "Exit": "fn_1_1A14EC",
+          "Update": "fn_1_1A15B4",
+          "OnEvent": "fn_1_1A1FF8"
+        },
+        "extra": [
+          "fn_1_19EF30",
+          "fn_1_19F100",
+          "fn_1_19F044",
+          "fn_1_1A12C4",
+          "fn_1_19EF38",
+          "fn_1_19EEB4",
+          "fn_1_2B80C8",
+          "fn_1_12E4D4",
+          "fn_1_12E4DC",
+          "fn_1_1A1368"
+        ],
+        "interfaces": [
+          [
+            "fn_1_2D44CC",
+            "fn_1_2D44C4",
+            "fn_1_1F4C00",
+            "fn_1_1A1FD0"
+          ]
+        ],
+        "padding": 1
+      }
+    },
+    "RangedAttack": {
+      "RangedAttack": {
+        "table": "lbl_1_data_14448",
+        "overrides": {
+          "GetFactory": "fn_1_2B80B0",
+          "LoadSettings": "fn_1_1ACC98",
+          "Unknown14": "fn_1_1ACEA8",
+          "CanRun": "fn_1_1ACEC0",
+          "Unknown20": "fn_1_19ED78",
+          "Unknown24": "fn_1_19ED90",
+          "Unknown2C": "fn_1_1ACEB8",
+          "GetName": "fn_1_1ACB04",
+          "Destroy": "fn_1_42E88",
+          "Requirement": "fn_1_12E3B4",
+          "Unknown4C": "fn_1_1ACFAC",
+          "Exit": "fn_1_1AD50C",
+          "Update": "fn_1_1AD044",
+          "OnEvent": "fn_1_1AD564"
+        },
+        "extra": [
+          "fn_1_19EF30",
+          "fn_1_19F100",
+          "fn_1_19F044",
+          "fn_1_19F034",
+          "fn_1_19EF38",
+          "fn_1_19EEB4",
+          "fn_1_12E3BC",
+          "fn_1_12E4D4",
+          "fn_1_12E4DC",
+          "fn_1_19F080",
+          "fn_1_1ACF1C",
+          "fn_1_1AD800",
+          "fn_1_1AD774"
+        ]
+      }
+    },
+    "MeleeAttack": {
+      "MeleeAttack": {
+        "table": "lbl_1_data_144E0",
+        "overrides": {
+          "GetFactory": "fn_1_2B80A4",
+          "LoadSettings": "fn_1_1A988C",
+          "Unknown20": "fn_1_19ED78",
+          "Unknown24": "fn_1_19ED90",
+          "Unknown28": "fn_1_1A9C74",
+          "GetName": "fn_1_1A967C",
+          "Unknown38": "fn_1_1A9C8C",
+          "Destroy": "fn_1_51724",
+          "Requirement": "fn_1_12E3DC",
+          "Unknown4C": "fn_1_1A9C40",
+          "Exit": "fn_1_1AA27C",
+          "Update": "fn_1_1A9D40",
+          "OnEvent": "fn_1_19F32C"
+        },
+        "extra": [
+          "fn_1_19EF30",
+          "fn_1_19F100",
+          "fn_1_19F044",
+          "fn_1_19F034",
+          "fn_1_19EF38",
+          "fn_1_19EEB4",
+          "fn_1_12E4CC",
+          "fn_1_12E4D4",
+          "fn_1_12E4DC",
+          "fn_1_19F080"
+        ]
+      },
+      "lbl_1_data_1456C": {
+        "table": "lbl_1_data_1456C",
+        "extra": [
+          null,
+          "fn_1_12E4EC",
+          "fn_1_19EC04",
+          "fn_1_12E3E4",
+          "fn_1_12E4F8",
+          "fn_1_12E4FC",
+          "fn_1_19ED78",
+          "fn_1_19ED90",
+          "fn_1_12E504",
+          "fn_1_12E50C",
+          null,
+          "fn_1_3DAA8",
+          "fn_1_198B6C",
+          "fn_1_12E514",
+          "fn_1_42EE8",
+          "fn_1_12E518",
+          "fn_1_12E520",
+          "fn_1_19F110",
+          "fn_1_19F274",
+          null,
+          "fn_1_12E52C",
+          "fn_1_19F32C",
+          "fn_1_12E3F4",
+          "fn_1_19EF30",
+          "fn_1_19F100",
+          "fn_1_19F044",
+          "fn_1_19F034",
+          "fn_1_19EF38",
+          "fn_1_19EEB4",
+          "fn_1_12E4CC",
+          "fn_1_12E4D4",
+          "fn_1_12E4DC",
+          "fn_1_19F080"
+        ]
+      }
+    },
+    "RunHome": {
+      "RunHome": {
+        "table": "lbl_1_data_145F8",
+        "overrides": {
+          "GetFactory": "fn_1_2B8098",
+          "LoadSettings": "fn_1_1AE700",
+          "Unknown20": "fn_1_1AE944",
+          "Unknown24": "fn_1_1AE828",
+          "Unknown2C": "fn_1_1AEB18",
+          "GetName": "fn_1_1AE578",
+          "Destroy": "fn_1_29E19C",
+          "Unknown4C": "fn_1_1AE904",
+          "Exit": "fn_1_1AE92C",
+          "Update": "fn_1_1AE94C"
+        }
+      },
+      "Stunned": {
+        "table": "lbl_1_data_1465C",
+        "overrides": {
+          "GetFactory": "fn_1_2B808C",
+          "Unknown14": "fn_1_1B111C",
+          "CanRun": "fn_1_1B1180",
+          "Unknown20": "fn_1_1B1120",
+          "Unknown24": "fn_1_1B1128",
+          "GetName": "fn_1_1B0FB8",
+          "Destroy": "fn_1_29E1F8",
+          "Unknown4C": "fn_1_1B1190",
+          "Exit": "fn_1_1B11E4",
+          "Update": "fn_1_1B11E8"
+        }
+      }
+    },
+    "Repelled": {
+      "Repelled": {
+        "table": "lbl_1_data_146C0",
+        "overrides": {
+          "GetFactory": "fn_1_2B8080",
+          "LoadSettings": "fn_1_1ADB10",
+          "CanRun": "fn_1_1AE1B8",
+          "Unknown20": "fn_1_1AE0D8",
+          "Unknown24": "fn_1_1AE0E0",
+          "GetName": "fn_1_1AD91C",
+          "Destroy": "fn_1_29E254",
+          "Unknown4C": "fn_1_1AE264",
+          "Exit": "fn_1_1AE2D0",
+          "Update": "fn_1_1AE2E8"
+        }
+      },
+      "WatchAttraction": {
+        "table": "lbl_1_data_14724",
+        "overrides": {
+          "GetFactory": "fn_1_2B8074",
+          "LoadSettings": "fn_1_1B4994",
+          "CanRun": "fn_1_1B50F0",
+          "Unknown20": "fn_1_1B4F28",
+          "Unknown24": "fn_1_1B4FD4",
+          "GetName": "fn_1_1B46B8",
+          "Destroy": "fn_1_56B24",
+          "Requirement": "fn_1_1B4904",
+          "UpdateBackground": "fn_1_1B4F30",
+          "Unknown4C": "fn_1_1B51A0",
+          "Exit": "fn_1_1B5EA4",
+          "Update": "fn_1_1B555C"
+        },
+        "padding": 6
+      }
+    },
+    "StandIdle": {
+      "StandIdle": {
+        "table": "lbl_1_data_147A0",
+        "overrides": {
+          "GetFactory": "fn_1_2B8060",
+          "Unknown20": "fn_1_1B0F14",
+          "Unknown24": "fn_1_1B0F1C",
+          "GetName": "fn_1_1B0DB0",
+          "Destroy": "fn_1_29E364",
+          "Requirement": "fn_1_2B806C",
+          "Unknown4C": "fn_1_1B0F24",
+          "Exit": "fn_1_1B0F70",
+          "Update": "fn_1_1B0F68"
+        }
+      },
+      "Wander": {
+        "table": "lbl_1_data_14804",
+        "overrides": {
+          "GetFactory": "fn_1_2B8054",
+          "LoadSettings": "fn_1_1B34B0",
+          "Unknown14": "fn_1_1B3E14",
+          "Unknown20": "fn_1_1B3E6C",
+          "Unknown24": "fn_1_1B3E74",
+          "GetName": "fn_1_1B319C",
+          "Destroy": "fn_1_CBA9C",
+          "Unknown4C": "fn_1_1B3E8C",
+          "Exit": "fn_1_1B43F0",
+          "Update": "fn_1_1B3FC0",
+          "OnEvent": "fn_1_1B3F6C"
+        },
+        "extra": [
+          "fn_1_1B4484",
+          "fn_1_1B4488"
+        ]
+      }
+    },
+    "Test": {
+      "Test": {
+        "table": "lbl_1_data_14870",
+        "overrides": {
+          "GetFactory": "fn_1_2B8048",
+          "Unknown20": "fn_1_1B3140",
+          "Unknown24": "fn_1_1B3148",
+          "GetName": "fn_1_1B2FDC",
+          "Destroy": "fn_1_29E3C0",
+          "Unknown4C": "fn_1_12E524",
+          "Update": "fn_1_1B3150"
+        },
+        "padding": 1
+      }
+    },
+    "InAir": {
+      "InAir": {
+        "table": "lbl_1_data_148D8",
+        "overrides": {
+          "GetFactory": "fn_1_2B803C",
+          "LoadSettings": "fn_1_1AAD8C",
+          "Unknown14": "fn_1_1AB018",
+          "CanRun": "fn_1_1AB354",
+          "Unknown20": "fn_1_1AB2F0",
+          "Unknown24": "fn_1_1AB2F8",
+          "GetName": "fn_1_1AA47C",
+          "Destroy": "fn_1_29E41C",
+          "Requirement": "fn_1_12E120",
+          "Unknown4C": "fn_1_1AB078",
+          "Exit": "fn_1_1AB124",
+          "Update": "fn_1_1AB254",
+          "OnEvent": "fn_1_1AB174",
+          "OnAnyEvent": "fn_1_1AB4A8"
+        },
+        "extra": [
+          "fn_1_1AB2E8"
+        ]
+      }
+    },
+    "KnockBack": {
+      "KnockBack": {
+        "table": "lbl_1_data_14940",
+        "overrides": {
+          "GetFactory": "fn_1_2B8030",
+          "LoadSettings": "fn_1_1AA6F4",
+          "Unknown14": "fn_1_1AA7A8",
+          "CanRun": "fn_1_1AB498",
+          "Unknown20": "fn_1_1AA808",
+          "Unknown24": "fn_1_1AB504",
+          "Unknown28": "fn_1_1AA810",
+          "Unknown2C": "fn_1_1AA818",
+          "GetName": "fn_1_1AA310",
+          "Destroy": "fn_1_1AAC7C",
+          "Requirement": "fn_1_12E120",
+          "Unknown4C": "fn_1_1AA82C",
+          "Exit": "fn_1_1AA924",
+          "Update": "fn_1_1AB57C",
+          "OnEvent": "fn_1_1AAA74",
+          "OnAnyEvent": "fn_1_1AB4A8"
+        },
+        "extra": [
+          "fn_1_1AA6EC"
+        ]
+      }
+    },
+    "Death": {
+      "Death": {
+        "table": "lbl_1_data_14A10",
+        "overrides": {
+          "GetFactory": "fn_1_2B8024",
+          "Unknown14": "fn_1_1A72B8",
+          "Unknown20": "fn_1_1A7390",
+          "Unknown24": "fn_1_1A76E4",
+          "GetName": "fn_1_1A7140",
+          "Destroy": "fn_1_60ED8",
+          "Requirement": "fn_1_12E19C",
+          "Unknown4C": "fn_1_1A770C",
+          "Update": "fn_1_1A7828",
+          "OnAnyEvent": "fn_1_1A7398"
+        },
+        "extra": [
+          "fn_1_1A77CC"
+        ]
+      }
+    },
+    "ChaseTarget": {
+      "ChaseTarget": {
+        "table": "lbl_1_data_14A78",
+        "overrides": {
+          "GetFactory": "fn_1_2B8018",
+          "LoadSettings": "fn_1_1A24F4",
+          "CanRun": "fn_1_1A2E6C",
+          "Unknown20": "fn_1_1A3DCC",
+          "Unknown24": "fn_1_1A2EF0",
+          "Unknown2C": "fn_1_1A3FF8",
+          "GetName": "fn_1_1A21AC",
+          "Unknown38": "fn_1_1A4000",
+          "Configure": "fn_1_1A2490",
+          "Destroy": "fn_1_5FBB8",
+          "UpdateBackground": "fn_1_1A3070",
+          "Unknown4C": "fn_1_1A3150",
+          "Exit": "fn_1_1A3CA0",
+          "Update": "fn_1_1A3468",
+          "OnTaskFinished": "fn_1_1A3D48"
+        }
+      },
+      "lbl_1_data_14ADC": {
+        "table": "lbl_1_data_14ADC",
+        "extra": [
+          "fn_1_19CAC0",
+          "fn_1_29F540",
+          "fn_1_29F528",
+          "fn_1_29F134",
+          "fn_1_29F11C"
+        ]
+      }
+    }
+  }
+}

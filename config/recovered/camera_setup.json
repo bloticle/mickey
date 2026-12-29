@@ -1,0 +1,53 @@
+{
+  "Code/Game/SceneApp/Camera.cpp": {
+    "module": "rel",
+    "defines": {
+      "world": "lbl_1_bss_111C0",
+      "zero": "lbl_1_rodata_10B90",
+      "minimum": "lbl_1_rodata_10BDC",
+      "maximum": "lbl_1_rodata_10BE0",
+      "settings": "lbl_1_bss_FFA8",
+      "display": "lbl_80767378",
+      "Intern": "fn_8046F6C0",
+      "ReleaseName": "fn_1_ABC",
+      "FindSetting": "fn_1_149F94",
+      "CreateActor": "fn_1_1828C4",
+      "LoadCameraDefaults": "fn_1_1DACB4",
+      "UpsideDown": "fn_1_1DA92C",
+      "CreateCamera": "fn_1_1DA944",
+      "ApplyCamera": "fn_1_1DAAE8",
+      "CameraDefaults": "fn_1_1DACB4"
+    },
+    "units": {
+      "UpsideDown": {
+        "start": "0x1da92c",
+        "end": "0x1da944",
+        "defines": {
+          "RANGE_UpsideDown": "1"
+        }
+      },
+      "CreateCamera": {
+        "start": "0x1da944",
+        "end": "0x1daa60",
+        "defines": {
+          "RANGE_CreateCamera": "1"
+        }
+      },
+      "ApplyCamera": {
+        "start": "0x1daae8",
+        "end": "0x1dabf0",
+        "defines": {
+          "RANGE_ApplyCamera": "1"
+        }
+      },
+      "CameraDefaults": {
+        "start": "0x1dacb4",
+        "end": "0x1dad78",
+        "defines": {
+          "RANGE_CameraDefaults": "1"
+        }
+      }
+    },
+    "pool": "lbl_1_rodata_115AC"
+  }
+}

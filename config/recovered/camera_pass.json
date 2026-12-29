@@ -1,0 +1,213 @@
+{
+  "Code/Game/SceneApp/CameraPass.cpp": {
+    "module": "rel",
+    "defines": {
+      "world": "lbl_1_bss_111C0",
+      "Resolve": "fn_1_1238F4",
+      "MakeHandle": "fn_1_12397C",
+      "camera": "lbl_1_bss_1833C",
+      "GetModel": "fn_1_1DA4C0",
+      "GetSceneObject": "fn_1_3516F0",
+      "InitOffsetBase": "fn_1_B900",
+      "zero": "lbl_1_rodata_10B90",
+      "GetTranslation": "fn_1_1DA6B0",
+      "passTable": "lbl_1_data_12D28",
+      "conversationTable": "lbl_1_data_12C38",
+      "emptyName": "lbl_80696390",
+      "RetainName": "fn_1_1128",
+      "ReleaseName": "fn_1_ABC",
+      "GetPosition": "fn_1_296B00",
+      "GetDirection": "fn_1_296FCC",
+      "SetPose": "fn_1_2986A8",
+      "SetPass": "fn_1_1DA37C",
+      "SetRootPass": "fn_1_1DA3DC",
+      "ResetCameraActor": "fn_1_1DA434",
+      "CameraModel": "fn_1_1DA484",
+      "GetCameraActor": "fn_1_1DA574",
+      "GetCameraPosition": "fn_1_1DA5A4",
+      "InitOffset": "fn_1_1DA5F4",
+      "SetOffset": "fn_1_1DA69C",
+      "CameraHandle": "fn_1_1DAAB4",
+      "PopPass": "fn_1_1DAFE8",
+      "InitPass": "fn_1_1DB064",
+      "BeginPass": "fn_1_1DB0D4",
+      "EndPass": "fn_1_1DB0EC",
+      "InitConversation": "fn_1_1DB160",
+      "RestoreActors": "fn_1_1DB250",
+      "ConfigureConversation": "fn_1_1DC760",
+      "SaveFirst": "fn_1_1DC7EC",
+      "SaveSecond": "fn_1_1DC8A8",
+      "RestoreFirst": "fn_1_1DC964",
+      "RestoreSecond": "fn_1_1DCA0C",
+      "tuning": "lbl_1_rodata_10B90",
+      "properties": "lbl_1_bss_27F38",
+      "settings": "lbl_1_bss_FFA8",
+      "FindSetting": "fn_1_149F94",
+      "GetConversationTarget": "fn_1_1DB5D0",
+      "LoadManualCamera": "fn_1_1DC448",
+      "FrameConversation": "fn_1_1DB618",
+      "Transform": "fn_1_1DA688",
+      "CopyOrientation": "fn_1_5960C",
+      "LoadFraming": "fn_1_1DB2A8",
+      "UpdateConversation": "fn_1_1DC64C",
+      "GetMarkerEntity": "fn_1_1DBDE8",
+      "GetMarkers": "fn_1_1DC074",
+      "PositionConversation": "fn_1_1DC164",
+      "Intern": "fn_8046F6C0"
+    },
+    "units": {
+      "SetPass": {
+        "start": "0x1da37c",
+        "end": "0x1da3d4",
+        "defines": {
+          "RANGE_SetPass": "1"
+        }
+      },
+      "SetRootPass": {
+        "start": "0x1da3dc",
+        "end": "0x1da434",
+        "defines": {
+          "RANGE_SetRootPass": "1"
+        }
+      },
+      "ResetCameraActor": {
+        "start": "0x1da434",
+        "end": "0x1da484",
+        "defines": {
+          "RANGE_ResetCameraActor": "1"
+        }
+      },
+      "CameraModel": {
+        "start": "0x1da484",
+        "end": "0x1da4c0",
+        "defines": {
+          "RANGE_CameraModel": "1"
+        }
+      },
+      "GetCameraPosition": {
+        "start": "0x1da5a4",
+        "end": "0x1da5e4",
+        "defines": {
+          "RANGE_GetCameraPosition": "1"
+        }
+      },
+      "InitOffset": {
+        "start": "0x1da5f4",
+        "end": "0x1da640",
+        "defines": {
+          "RANGE_InitOffset": "1"
+        }
+      },
+      "SetOffset": {
+        "start": "0x1da69c",
+        "end": "0x1da6b0",
+        "defines": {
+          "RANGE_SetOffset": "1"
+        }
+      },
+      "PopPass": {
+        "start": "0x1dafe8",
+        "end": "0x1db064",
+        "defines": {
+          "RANGE_PopPass": "1"
+        }
+      },
+      "InitPass": {
+        "start": "0x1db064",
+        "end": "0x1db088",
+        "defines": {
+          "RANGE_InitPass": "1"
+        }
+      },
+      "BeginPass": {
+        "start": "0x1db0d4",
+        "end": "0x1db0ec",
+        "defines": {
+          "RANGE_BeginPass": "1"
+        }
+      },
+      "EndPass": {
+        "start": "0x1db0ec",
+        "end": "0x1db12c",
+        "defines": {
+          "RANGE_EndPass": "1"
+        }
+      },
+      "CameraInitConversation": {
+        "start": "0x1db160",
+        "end": "0x1db1d4",
+        "defines": {
+          "RANGE_InitConversation": "1"
+        }
+      },
+      "RestoreActors": {
+        "start": "0x1db250",
+        "end": "0x1db2a8",
+        "defines": {
+          "RANGE_RestoreActors": "1"
+        }
+      },
+      "ConfigureConversation": {
+        "start": "0x1dc760",
+        "end": "0x1dc7ec",
+        "defines": {
+          "RANGE_ConfigureConversation": "1"
+        }
+      },
+      "SaveFirst": {
+        "start": "0x1dc7ec",
+        "end": "0x1dc8a8",
+        "defines": {
+          "RANGE_SaveFirst": "1"
+        }
+      },
+      "SaveSecond": {
+        "start": "0x1dc8a8",
+        "end": "0x1dc964",
+        "defines": {
+          "RANGE_SaveSecond": "1"
+        }
+      },
+      "RestoreFirst": {
+        "start": "0x1dc964",
+        "end": "0x1dca0c",
+        "defines": {
+          "RANGE_RestoreFirst": "1"
+        }
+      },
+      "RestoreSecond": {
+        "start": "0x1dca0c",
+        "end": "0x1dcab4",
+        "defines": {
+          "RANGE_RestoreSecond": "1"
+        }
+      },
+      "LoadFraming": {
+        "start": "0x1db2a8",
+        "end": "0x1db5d0",
+        "defines": {
+          "RANGE_LoadFraming": "1"
+        }
+      },
+      "UpdateConversation": {
+        "start": "0x1dc64c",
+        "end": "0x1dc760",
+        "defines": {
+          "RANGE_UpdateConversation": "1"
+        }
+      },
+      "LoadManualCamera": {
+        "start": "0x1dc448",
+        "end": "0x1dc618",
+        "defines": {
+          "RANGE_LoadManualCamera": "1"
+        },
+        "flags": [
+          "-use_lmw_stmw",
+          "on"
+        ]
+      }
+    },
+    "pool": "lbl_1_rodata_115AC"
+  }
+}

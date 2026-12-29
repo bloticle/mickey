@@ -63,6 +63,8 @@ def source_for(name):
         return recovered()[key]['source']
     if key.startswith('Forward_'):
         return 'Code/Engine/Components/InterfaceForwarding.cpp'
+    if key.startswith('BehaviorTable_'):
+        return 'Code/Game/AI/BehaviorDispatch.cpp'
     if key.startswith('Dispatch_'):
         return 'Code/Engine/Components/ComponentDispatch.cpp'
     if key.startswith('PropertyTables_'):

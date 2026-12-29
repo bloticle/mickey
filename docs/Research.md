@@ -163,3 +163,9 @@ Run `python -m tools.rel_batch Code/Engine/Components/PropertyTables.cpp` after 
 The [table builder](../tools/component_dispatch.py) supplies per-component linker aliases to the shared C++ layout. The 89 component tables occupy 72,968 bytes. Eight neighboring dispatch records account for another 432 bytes. Their owning types remain provisional. Some records begin four bytes into an eight-byte alignment boundary. The 86 compilation ranges keep adjacent records in link order so the compiler does not insert padding between them. These ranges do not establish the original source file boundaries.
 
 Run `python -m tools.rel_batch Code/Engine/Components/ComponentDispatch.cpp` after linking. It checks all 73,400 writable bytes and 17,815 relocations. DOL code targets in the REL import records use section 4. REL code targets use section 1. The final binary comparison also checks the serialized relocation stream.
+
+## AI dispatch recovery
+
+[BehaviorDispatch.cpp](../Code/Game/AI/BehaviorDispatch.cpp) describes the common 23 methods after the two header words. The [bindings](../config/behavior_dispatch.json) cover 77 named tables from paired accessors and three Shadow Blot tables traced through factory lookups. Shared defaults compress repeated bindings and do not establish inheritance. Adjacent interfaces and aligned neighbors share link ranges. The 51 ranges occupy 9,928 bytes of REL `.data`. Run `python -m tools.rel_batch Code/Game/AI/BehaviorDispatch.cpp` after rebuilding to check symbol placement and relocation targets.
+
+The ScriptedIdle table at `.data+0x13CCC` references `.text+0x1B8924` at slot `0x24`. The branch at `0x1B8920` and this second entry both land at `0x1B8928`. Separate labels preserve the two entry addresses.

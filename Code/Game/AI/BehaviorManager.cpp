@@ -23,7 +23,7 @@ typedef Behavior* (*Factory)();
 struct Behavior {
     virtual Factory GetFactory() = 0;
     virtual void Unknown0C() = 0;
-    virtual void Unknown10() = 0;
+    virtual void LoadSettings(void*) = 0;
     virtual void Unknown14() = 0;
     virtual void Shutdown(Context*) = 0;
     virtual bool CanRun(Context*) = 0;
@@ -32,7 +32,7 @@ struct Behavior {
     virtual void Unknown28() = 0;
     virtual void Unknown2C() = 0;
     virtual ReturnedName GetName() = 0;
-    virtual void Unknown34() = 0;
+    virtual ReturnedName GetConfigName() = 0;
     virtual void Unknown38() = 0;
     virtual void Configure(void*) = 0;
     virtual void Destroy(int) = 0;

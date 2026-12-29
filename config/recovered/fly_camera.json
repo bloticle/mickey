@@ -1,0 +1,64 @@
+{
+  "Code/Game/SceneApp/FlyCamera.cpp": {
+    "module": "rel",
+    "defines": {
+      "flyTable": "lbl_1_data_12B74",
+      "eventTable": "lbl_1_data_87F8",
+      "directory": "lbl_1_bss_1CFC8",
+      "zero": "lbl_1_rodata_10B90",
+      "DestroyProfile": "fn_1_1DCF68",
+      "FreeProfiles": "fn_1_2A1970",
+      "DestroyPass": "fn_1_1DB088",
+      "InputManager": "fn_1_214F34",
+      "RegisterInput": "fn_1_215E2C",
+      "SendEvent": "fn_1_1F3FCC",
+      "ReleaseName": "fn_1_ABC",
+      "DestroyFlyCamera": "fn_1_1DD38C",
+      "EnableFlyCamera": "fn_1_1DD4D4",
+      "StopFlyMovement": "fn_1_1DD578",
+      "FlyCameraInput": "fn_1_1DD58C",
+      "ProfileValue": "fn_1_1DDB40"
+    },
+    "units": {
+      "DestroyFlyCamera": {
+        "start": "0x1dd38c",
+        "end": "0x1dd4c8",
+        "defines": {
+          "RANGE_DestroyFlyCamera": "1"
+        },
+        "flags": [
+          "-use_lmw_stmw",
+          "on"
+        ]
+      },
+      "EnableFlyCamera": {
+        "start": "0x1dd4d4",
+        "end": "0x1dd544",
+        "defines": {
+          "RANGE_EnableFlyCamera": "1"
+        }
+      },
+      "StopFlyMovement": {
+        "start": "0x1dd578",
+        "end": "0x1dd58c",
+        "defines": {
+          "RANGE_StopFlyMovement": "1"
+        }
+      },
+      "FlyCameraInput": {
+        "start": "0x1dd58c",
+        "end": "0x1dd6e0",
+        "defines": {
+          "RANGE_FlyCameraInput": "1"
+        }
+      },
+      "ProfileValue": {
+        "start": "0x1ddb40",
+        "end": "0x1ddb5c",
+        "defines": {
+          "RANGE_ProfileValue": "1"
+        }
+      }
+    }
+  }
+}

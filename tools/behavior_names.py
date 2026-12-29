@@ -106,10 +106,23 @@ def main():
              'The two accessors and the initializer reference the same storage.', '',
              'Offsets are hexadecimal and relative to the indicated REL section. '
              'A name identifies a behavior. Its remaining methods may still be unrecovered.', '',
-             '| Name | Literal (.rodata) | First accessor (.text) | Dispatch table (.data) |',
-             '| --- | ---: | ---: | ---: |']
-    for label, (base, getter, name, _) in sorted(tables.items()):
-        lines.append(f'| {label} | {name:X} | {getter:X} | {base:X} |')
+             'The settings column follows the function pointer at table offset 0x10. '
+             'Links open the corresponding loader where its source has been recovered.', '',
+             '| Name | Literal (.rodata) | First accessor (.text) | Dispatch table (.data) | Settings (.text) |',
+             '| --- | ---: | ---: | ---: | --- |']
+    from tools.recovered import load
+    loaders = {row['start']: (unit, row['source']) for unit, row in load().items()
+               if row['module'] == 'rel' and unit.startswith('Load')}
+    for label, (base, getter, name, methods) in sorted(tables.items()):
+        address = methods[0x10]
+        settings = f'{address:X}'
+        if address in loaders:
+            unit, source = loaders[address]
+            for number, line in enumerate(Path(source).read_text().splitlines(), 1):
+                if re.match(rf'void {unit}\(.*\) {{', line):
+                    settings = f'[{unit}](../{source}#L{number})'
+                    break
+        lines.append(f'| {label} | {name:X} | {getter:X} | {base:X} | {settings} |')
     lines += ['', '## Brain behavior lookups', '',
               'The [lookup loop](../Code/Game/AI/BehaviorLookup.cpp) compares a factory address with the result of the virtual method at table offset 0x08. The method at 0x30 and the adjacent name initializer identify the behavior through shared storage.', '',
               '| Behavior | Lookup (.text) | Factory (.text) | Table (.data) | Name (.rodata) |',

@@ -1,0 +1,233 @@
+{
+  "Code/Game/SceneApp/ScreenEffects.cpp": {
+    "module": "rel",
+    "defines": {
+      "nodeType": "lbl_80765AE0",
+      "particlesType": "lbl_80767F00",
+      "emitterType": "lbl_80767D08",
+      "zero": "lbl_1_rodata_10B90",
+      "gameClock": "lbl_1_bss_FFB8",
+      "effectManager": "lbl_1_bss_1CF64",
+      "GetEffect": "fn_1_2B2328",
+      "LoadScene": "fn_1_1E7DBC",
+      "StartAnimations": "fn_804BF484",
+      "UnloadScene": "fn_1_1E7F54",
+      "PositionEffect": "fn_1_20F864",
+      "UpdateScene": "fn_80443A10",
+      "UpdateRoot": "fn_1_16CCAC",
+      "Scan": "fn_80018ED0",
+      "MakeString": "fn_804B36D4",
+      "StringText": "fn_804B4548",
+      "Intern": "fn_8046F6C0",
+      "ReleaseName": "fn_1_ABC",
+      "DestroyString": "fn_804B3790",
+      "ClearParticles": "fn_1_20EF6C",
+      "StopEmitters": "fn_1_20F0F0",
+      "StartEmitters": "fn_1_20F26C",
+      "StopEffect": "fn_1_20F3F8",
+      "StartEffect": "fn_1_20F49C",
+      "EffectCommand": "fn_1_20F518",
+      "MoveEffect": "fn_1_20F808",
+      "AttachEffect": "fn_1_20FA70",
+      "SpawnEffect": "fn_1_20FB94",
+      "DetachEffect": "fn_1_20FD24",
+      "PauseEffects": "fn_1_20FF34",
+      "ResumeEffects": "fn_1_210140",
+      "ClearEffects": "fn_1_210360",
+      "DespawnEffect": "fn_1_2104F0",
+      "UpdateEffects": "fn_1_210674",
+      "renderer": "lbl_80767378",
+      "display": "lbl_1_bss_1CFE8",
+      "passTable": "lbl_1_data_9724",
+      "effectTable": "lbl_1_data_12664",
+      "timerTable": "lbl_1_data_E838",
+      "defaultName": "lbl_807671C4",
+      "one": "lbl_1_rodata_10BCC",
+      "InitBase": "fn_1_1ECB4",
+      "InitFirst": "fn_1_1EC50",
+      "InitSecond": "fn_1_1EBEC",
+      "InitViewport": "fn_1_1EBD8",
+      "InitColor": "fn_1_1EBC4",
+      "InitName": "fn_1_1EA98",
+      "SetFirst": "fn_1_1EA70",
+      "SetSecond": "fn_1_1EA48",
+      "SetThird": "fn_1_1EA20",
+      "InitCuller": "fn_80548C04",
+      "Reserve": "fn_804C3278",
+      "InitTimer": "fn_1_14B960",
+      "ReleaseArray": "fn_805005C4",
+      "DestroyCuller": "fn_80548D24",
+      "DestroyName": "fn_1_714",
+      "DestroySecond": "fn_1_1E844",
+      "DestroyFirst": "fn_1_1E8F0",
+      "DestroyBase": "fn_1_1E99C",
+      "Cull": "fn_80469180",
+      "Render": "fn_80469224",
+      "InitPass": "fn_1_210810",
+      "DestroyPass": "fn_1_2109C4",
+      "RenderPass": "fn_1_210B38"
+    },
+    "units": {
+      "ScreenClearParticles": {
+        "start": "0x20ef6c",
+        "end": "0x20f0f0",
+        "defines": {
+          "RANGE_ScreenClearParticles": "1"
+        },
+        "flags": []
+      },
+      "ScreenStopEmitters": {
+        "start": "0x20f0f0",
+        "end": "0x20f26c",
+        "defines": {
+          "RANGE_ScreenStopEmitters": "1"
+        },
+        "flags": [
+          "-inline",
+          "noauto"
+        ]
+      },
+      "ScreenStartEmitters": {
+        "start": "0x20f26c",
+        "end": "0x20f3f8",
+        "defines": {
+          "RANGE_ScreenStartEmitters": "1"
+        },
+        "flags": []
+      },
+      "ScreenStopEffect": {
+        "start": "0x20f3f8",
+        "end": "0x20f49c",
+        "defines": {
+          "RANGE_ScreenStopEffect": "1"
+        },
+        "flags": []
+      },
+      "ScreenStartEffect": {
+        "start": "0x20f49c",
+        "end": "0x20f518",
+        "defines": {
+          "RANGE_ScreenStartEffect": "1"
+        },
+        "flags": []
+      },
+      "ScreenEffectCommand": {
+        "start": "0x20f518",
+        "end": "0x20f808",
+        "defines": {
+          "RANGE_ScreenEffectCommand": "1"
+        },
+        "flags": []
+      },
+      "ScreenMoveEffect": {
+        "start": "0x20f808",
+        "end": "0x20f864",
+        "defines": {
+          "RANGE_ScreenMoveEffect": "1"
+        },
+        "flags": []
+      },
+      "ScreenAttachEffect": {
+        "start": "0x20fa70",
+        "end": "0x20fb94",
+        "defines": {
+          "RANGE_ScreenAttachEffect": "1"
+        },
+        "flags": []
+      },
+      "ScreenSpawnEffect": {
+        "start": "0x20fb94",
+        "end": "0x20fd18",
+        "defines": {
+          "RANGE_ScreenSpawnEffect": "1"
+        },
+        "flags": [
+          "-use_lmw_stmw",
+          "on"
+        ]
+      },
+      "ScreenDetachEffect": {
+        "start": "0x20fd24",
+        "end": "0x20ff34",
+        "defines": {
+          "RANGE_ScreenDetachEffect": "1"
+        },
+        "flags": []
+      },
+      "ScreenPauseEffects": {
+        "start": "0x20ff34",
+        "end": "0x210140",
+        "defines": {
+          "RANGE_ScreenPauseEffects": "1"
+        },
+        "flags": [
+          "-use_lmw_stmw",
+          "on"
+        ]
+      },
+      "ScreenResumeEffects": {
+        "start": "0x210140",
+        "end": "0x210360",
+        "defines": {
+          "RANGE_ScreenResumeEffects": "1"
+        },
+        "flags": [
+          "-use_lmw_stmw",
+          "on"
+        ]
+      },
+      "ScreenClearEffects": {
+        "start": "0x210360",
+        "end": "0x2104f0",
+        "defines": {
+          "RANGE_ScreenClearEffects": "1"
+        },
+        "flags": []
+      },
+      "ScreenDespawnEffect": {
+        "start": "0x2104f0",
+        "end": "0x210674",
+        "defines": {
+          "RANGE_ScreenDespawnEffect": "1"
+        },
+        "flags": [
+          "-use_lmw_stmw",
+          "on"
+        ]
+      },
+      "ScreenUpdateEffects": {
+        "start": "0x210674",
+        "end": "0x210810",
+        "defines": {
+          "RANGE_ScreenUpdateEffects": "1"
+        },
+        "flags": []
+      },
+      "ScreenInitPass": {
+        "start": "0x210810",
+        "end": "0x2109c4",
+        "defines": {
+          "RANGE_ScreenInitPass": "1"
+        },
+        "flags": []
+      },
+      "ScreenDestroyPass": {
+        "start": "0x2109c4",
+        "end": "0x210b1c",
+        "defines": {
+          "RANGE_ScreenDestroyPass": "1"
+        },
+        "flags": []
+      },
+      "ScreenRenderPass": {
+        "start": "0x210b38",
+        "end": "0x210da0",
+        "defines": {
+          "RANGE_ScreenRenderPass": "1"
+        },
+        "flags": []
+      }
+    },
+    "pool": "lbl_1_rodata_115AC"
+  }
+}

@@ -1,0 +1,353 @@
+{
+  "Code/Game/AI/BehaviorSettings.cpp": {
+    "module": "rel",
+    "defines": {
+      "InsertVulnerability": "fn_1_4CCA0",
+      "SetupDistanceWait": "fn_1_1B2A50",
+      "zero": "lbl_1_rodata_10B90",
+      "Intern": "fn_8046F6C0",
+      "ReleaseName": "fn_1_ABC",
+      "ReadProperty": "fn_1_2DF160",
+      "ReadFloat": "fn_1_2DF284",
+      "ReadInteger": "fn_1_2DF414",
+      "ReadBoolean": "fn_1_2DF4D8",
+      "LoadAttack": "fn_1_19EC04",
+      "LoadAlarm": "fn_1_19D1F8",
+      "LoadAttackMove": "fn_1_19D8E0",
+      "LoadCharge": "fn_1_19FAE4",
+      "LoadChase": "fn_1_1A24F4",
+      "LoadStun": "fn_1_1A7C5C",
+      "LoadRepel": "fn_1_1A83AC",
+      "LoadTreasure": "fn_1_1A8B38",
+      "LoadMelee": "fn_1_1A988C",
+      "LoadAirborne": "fn_1_1AAD8C",
+      "LoadPatrol": "fn_1_1AB7C8",
+      "LoadRangedAttack": "fn_1_1ACC98",
+      "LoadRunHome": "fn_1_1AE700",
+      "LoadSleep": "fn_1_1AECEC",
+      "LoadSpawn": "fn_1_1AF5D4",
+      "LoadSplinePatrol": "fn_1_1AFAC8",
+      "LoadIdle": "fn_1_1B0900",
+      "LoadDistanceWait": "fn_1_1B2AD8",
+      "LoadWander": "fn_1_1B34B0",
+      "LoadAttraction": "fn_1_1B4994",
+      "LoadPlayerReaction": "fn_1_1B676C",
+      "LoadFollow": "fn_1_1B7DCC",
+      "LoadSell": "fn_1_1B90DC"
+    },
+    "flags": [],
+    "units": {
+      "LoadAttack": {
+        "start": "0x19ec04",
+        "end": "0x19ed78",
+        "defines": {
+          "RANGE_LoadAttack": "1"
+        }
+      },
+      "LoadAlarm": {
+        "start": "0x19d1f8",
+        "end": "0x19d388",
+        "defines": {
+          "RANGE_LoadAlarm": "1"
+        }
+      },
+      "LoadAttackMove": {
+        "start": "0x19d8e0",
+        "end": "0x19e000",
+        "defines": {
+          "RANGE_LoadAttackMove": "1"
+        }
+      },
+      "LoadCharge": {
+        "start": "0x19fae4",
+        "end": "0x1a1170",
+        "defines": {
+          "RANGE_LoadCharge": "1"
+        }
+      },
+      "LoadChase": {
+        "start": "0x1a24f4",
+        "end": "0x1a2e60",
+        "defines": {
+          "RANGE_LoadChase": "1"
+        }
+      },
+      "LoadStun": {
+        "start": "0x1a7c5c",
+        "end": "0x1a7dd8",
+        "defines": {
+          "RANGE_LoadStun": "1"
+        }
+      },
+      "LoadRepel": {
+        "start": "0x1a83ac",
+        "end": "0x1a850c",
+        "defines": {
+          "RANGE_LoadRepel": "1"
+        }
+      },
+      "LoadTreasure": {
+        "start": "0x1a8b38",
+        "end": "0x1a8c6c",
+        "defines": {
+          "RANGE_LoadTreasure": "1"
+        }
+      },
+      "LoadMelee": {
+        "start": "0x1a988c",
+        "end": "0x1a9c40",
+        "defines": {
+          "RANGE_LoadMelee": "1"
+        }
+      },
+      "LoadAirborne": {
+        "start": "0x1aad8c",
+        "end": "0x1ab018",
+        "defines": {
+          "RANGE_LoadAirborne": "1"
+        }
+      },
+      "LoadPatrol": {
+        "start": "0x1ab7c8",
+        "end": "0x1aba54",
+        "defines": {
+          "RANGE_LoadPatrol": "1"
+        }
+      },
+      "LoadRangedAttack": {
+        "start": "0x1acc98",
+        "end": "0x1acea8",
+        "defines": {
+          "RANGE_LoadRangedAttack": "1"
+        }
+      },
+      "LoadRunHome": {
+        "start": "0x1ae700",
+        "end": "0x1ae828",
+        "defines": {
+          "RANGE_LoadRunHome": "1"
+        }
+      },
+      "LoadSleep": {
+        "start": "0x1aecec",
+        "end": "0x1aef0c",
+        "defines": {
+          "RANGE_LoadSleep": "1"
+        }
+      },
+      "LoadSpawn": {
+        "start": "0x1af5d4",
+        "end": "0x1af73c",
+        "defines": {
+          "RANGE_LoadSpawn": "1"
+        }
+      },
+      "LoadSplinePatrol": {
+        "start": "0x1afac8",
+        "end": "0x1aff9c",
+        "defines": {
+          "RANGE_LoadSplinePatrol": "1"
+        }
+      },
+      "LoadIdle": {
+        "start": "0x1b0900",
+        "end": "0x1b0a60",
+        "defines": {
+          "RANGE_LoadIdle": "1"
+        }
+      },
+      "LoadDistanceWait": {
+        "start": "0x1b2ad8",
+        "end": "0x1b2c08",
+        "defines": {
+          "RANGE_LoadDistanceWait": "1"
+        }
+      },
+      "LoadWander": {
+        "start": "0x1b34b0",
+        "end": "0x1b3e14",
+        "defines": {
+          "RANGE_LoadWander": "1"
+        }
+      },
+      "LoadAttraction": {
+        "start": "0x1b4994",
+        "end": "0x1b4f28",
+        "defines": {
+          "RANGE_LoadAttraction": "1"
+        }
+      },
+      "LoadPlayerReaction": {
+        "start": "0x1b676c",
+        "end": "0x1b6b1c",
+        "defines": {
+          "RANGE_LoadPlayerReaction": "1"
+        }
+      },
+      "LoadFollow": {
+        "start": "0x1b7dcc",
+        "end": "0x1b818c",
+        "defines": {
+          "RANGE_LoadFollow": "1"
+        }
+      },
+      "LoadSell": {
+        "start": "0x1b90dc",
+        "end": "0x1b9244",
+        "defines": {
+          "RANGE_LoadSell": "1"
+        }
+      }
+    },
+    "pool": "lbl_1_rodata_115AC"
+  },
+  "Code/Game/AI/EnemySettings.cpp": {
+    "module": "rel",
+    "defines": {
+      "InsertVulnerability": "fn_1_4CCA0",
+      "SetupDistanceWait": "fn_1_1B2A50",
+      "zero": "lbl_1_rodata_10B90",
+      "Intern": "fn_8046F6C0",
+      "ReleaseName": "fn_1_ABC",
+      "ReadProperty": "fn_1_2DF160",
+      "ReadFloat": "fn_1_2DF284",
+      "ReadInteger": "fn_1_2DF414",
+      "ReadBoolean": "fn_1_2DF4D8",
+      "LoadAttack": "fn_1_19EC04",
+      "LoadAlarm": "fn_1_19D1F8",
+      "LoadAttackMove": "fn_1_19D8E0",
+      "LoadCharge": "fn_1_19FAE4",
+      "LoadChase": "fn_1_1A24F4",
+      "LoadStun": "fn_1_1A7C5C",
+      "LoadRepel": "fn_1_1A83AC",
+      "LoadTreasure": "fn_1_1A8B38",
+      "LoadMelee": "fn_1_1A988C",
+      "LoadAirborne": "fn_1_1AAD8C",
+      "LoadPatrol": "fn_1_1AB7C8",
+      "LoadRangedAttack": "fn_1_1ACC98",
+      "LoadRunHome": "fn_1_1AE700",
+      "LoadSleep": "fn_1_1AECEC",
+      "LoadSpawn": "fn_1_1AF5D4",
+      "LoadSplinePatrol": "fn_1_1AFAC8",
+      "LoadIdle": "fn_1_1B0900",
+      "LoadDistanceWait": "fn_1_1B2AD8",
+      "LoadWander": "fn_1_1B34B0",
+      "LoadAttraction": "fn_1_1B4994",
+      "LoadPlayerReaction": "fn_1_1B676C",
+      "LoadFollow": "fn_1_1B7DCC",
+      "LoadSell": "fn_1_1B90DC",
+      "berserkEffects": "lbl_1_bss_1A0",
+      "crawlerEffects": "lbl_1_bss_208",
+      "thinnedEffects": "lbl_1_bss_278",
+      "ReadBerserkList": "fn_1_42810",
+      "ReadCrawlerList": "fn_1_4BD4C",
+      "ReadThinnedList": "fn_1_5236C",
+      "LoadMood": "fn_1_56EA0",
+      "ParsePatterns": "fn_1_44970",
+      "ParseAngles": "fn_1_44A28",
+      "ParseStage": "fn_1_44ADC",
+      "initialTime": "lbl_1_rodata_0",
+      "LoadBerserk": "fn_1_3EFD0",
+      "LoadPaintThin": "fn_1_42F4C",
+      "LoadFiringPattern": "fn_1_4557C",
+      "LoadScare": "fn_1_47CD4",
+      "LoadCrawlerSpin": "fn_1_48B10",
+      "LoadVulnerable": "fn_1_4C288",
+      "LoadThinned": "fn_1_509E8",
+      "LoadFlee": "fn_1_5341C",
+      "LoadStimReaction": "fn_1_57E08",
+      "LoadHideReaction": "fn_1_5A910",
+      "LoadVacuum": "fn_1_63A6C",
+      "LoadSweepArc": "fn_1_67728",
+      "LoadMoodRange": "fn_1_6827C"
+    },
+    "flags": [],
+    "units": {
+      "LoadBerserk": {
+        "start": "0x3efd0",
+        "end": "0x3ff58",
+        "defines": {
+          "RANGE_LoadBerserk": "1"
+        }
+      },
+      "LoadFiringPattern": {
+        "start": "0x4557c",
+        "end": "0x46c2c",
+        "defines": {
+          "RANGE_LoadFiringPattern": "1"
+        }
+      },
+      "LoadScare": {
+        "start": "0x47cd4",
+        "end": "0x47f60",
+        "defines": {
+          "RANGE_LoadScare": "1"
+        }
+      },
+      "LoadCrawlerSpin": {
+        "start": "0x48b10",
+        "end": "0x49f84",
+        "defines": {
+          "RANGE_LoadCrawlerSpin": "1"
+        }
+      },
+      "LoadVulnerable": {
+        "start": "0x4c288",
+        "end": "0x4c9a8",
+        "defines": {
+          "RANGE_LoadVulnerable": "1"
+        }
+      },
+      "LoadThinned": {
+        "start": "0x509e8",
+        "end": "0x510ac",
+        "defines": {
+          "RANGE_LoadThinned": "1"
+        }
+      },
+      "LoadFlee": {
+        "start": "0x5341c",
+        "end": "0x536a8",
+        "defines": {
+          "RANGE_LoadFlee": "1"
+        }
+      },
+      "LoadStimReaction": {
+        "start": "0x57e08",
+        "end": "0x58ae4",
+        "defines": {
+          "RANGE_LoadStimReaction": "1"
+        }
+      },
+      "LoadHideReaction": {
+        "start": "0x5a910",
+        "end": "0x5accc",
+        "defines": {
+          "RANGE_LoadHideReaction": "1"
+        }
+      },
+      "LoadVacuum": {
+        "start": "0x63a6c",
+        "end": "0x64864",
+        "defines": {
+          "RANGE_LoadVacuum": "1"
+        }
+      },
+      "LoadSweepArc": {
+        "start": "0x67728",
+        "end": "0x67c0c",
+        "defines": {
+          "RANGE_LoadSweepArc": "1"
+        }
+      },
+      "LoadMoodRange": {
+        "start": "0x6827c",
+        "end": "0x68750",
+        "defines": {
+          "RANGE_LoadMoodRange": "1"
+        }
+      }
+    },
+    "pool": "lbl_1_rodata_780"
+  }
+}
