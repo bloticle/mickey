@@ -1,6 +1,6 @@
 # Retail section inventory
 
-Counts cover linked source ranges in the mixed build. Eight bytes of DOL zero-initialized arena state are excluded from file totals. The REL exception index remains unrecovered. Offsets and addresses are hexadecimal. BSS occupies no file bytes.
+Counts cover linked source ranges in the mixed build. The REL exception index remains unrecovered. Offsets and addresses are hexadecimal. BSS occupies no file bytes.
 
 **2,758,889 of 14,124,120 file bytes** are attributed to linked source (19.5332%). Both binaries still depend on retail objects.
 
@@ -19,6 +19,17 @@ The audit checks both linker response files for extracted objects in source rang
 | `.rodata` | 16,819 |
 | `.sdata` | 93 |
 | `.sdata2` | 1,832 |
+
+## Zero-initialized storage
+
+The DOL startup table lists three regions cleared at boot. Its outer span also contains alignment gaps and initialized `.sdata2`. The REL loader allocates its own BSS at runtime, so the REL address is a section offset. The object column excludes split padding. None of this storage contributes to file progress.
+
+| Target | Section | Address or offset | Alignment | Bytes | Source object bytes | Remaining |
+|---|---|---:|---:|---:|---:|---:|
+| DOL | `.sbss` | 0x806FD1E0 | 32 | 2,420 | 308 | 2,112 |
+| DOL | `.sbss2` | 0x806FF480 | 32 | 16 | 0 | 16 |
+| DOL | `.bss` | 0x806FF4C0 | 64 | 862,616 | 25,768 | 836,848 |
+| REL | `.bss` | +0x00000000 | 32 | 461,836 | 3,132 | 458,704 |
 
 Named source files account for 1,241,084 REL code bytes. Another 290,384 bytes come from shared implementations whose class identities are unresolved.
 
@@ -541,7 +552,7 @@ Named source files account for 1,241,084 REL code bytes. Another 290,384 bytes c
 | section 3 | 004D5EB8 |  | 276 | 4 |
 | section 4 | 004D5FCC |  | 12 | 8 |
 | section 7 | 004D5FD8 |  | 309600 | 190388 |
-| section 8 |  |  | 461836 | 0 |
+| section 8 |  |  | 461836 | see storage |
 | imports | 00521938 |  | 16 | 0 |
 | relocations | 00521948 |  | 1425200 | 0 |
 
@@ -560,4 +571,4 @@ Named source files account for 1,241,084 REL code bytes. Another 290,384 bytes c
 | slot 12 | 0069AC80 | 8069EBA0 | 383360 | 4357 |
 | slot 13 | 006F8600 | 806FC520 | 3264 | 93 |
 | slot 14 | 006F92C0 | 806FDB60 | 6432 | 1832 |
-| BSS range |  | 806FD1E0 | 871544 | 0 |
+| BSS range |  | 806FD1E0 | 871544 | see storage |

@@ -69,6 +69,7 @@ This splits the original DOL and REL, compiles the recovered units, links both t
 | Command | Purpose |
 | --- | --- |
 | `python retail.py verify` | Check the size and SHA-256 of both staged binaries |
+| `python -m tools.linked_layout` | Verify DOL copy and clear tables, linked ELF contents and REL BSS layout |
 | `python -m tools.rel_batch --all` | Compare code and relocations for every explicit REL object |
 | `python -m tools.compare` | Locate differences in the latest linked outputs |
 | `python audit.py` | Refresh progress after a successful build and test rejection of altered copies |

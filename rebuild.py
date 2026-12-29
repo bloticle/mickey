@@ -574,3 +574,4 @@ if __name__=='__main__':
     module(split)
     if '--mod' not in sys.argv:
         run(sys.executable,'retail.py','verify')
+        run(sys.executable, '-m', 'tools.linked_layout')
