@@ -1,0 +1,72 @@
+{
+  "Code/Engine/Components/SplineKnotComponent.cpp": {
+    "module": "rel",
+    "defines": {
+      "GetNextStopEntity": "fn_1_3C0DFC",
+      "GetBranchPathEntity": "fn_1_3C0F18",
+      "FindPrevSplineSegment": "fn_1_3C08A8",
+      "GetKnot": "fn_1_EC068",
+      "StoreEntity": "fn_1_124418",
+      "MakeHandle": "fn_1_12397C",
+      "world": "lbl_1_bss_111C0",
+      "NextKnot": "fn_1_3C00F8",
+      "GetPreviousKnotEntity": "fn_1_3C015C",
+      "FindSplineSegment": "fn_1_3C080C",
+      "SetNextStopEntity": "fn_1_3C0D60",
+      "SetBranchPathEntity": "fn_1_3C0E7C",
+      "GetNumberSubSegments": "fn_1_3C1588",
+      "CollectKnots": "fn_1_3C0A90",
+      "NextEntry": "fn_1_123B0C",
+      "ReleaseEntry": "fn_1_11E584",
+      "Resolve": "fn_1_1238F4"
+    },
+    "units": {
+      "KnotLookup": {
+        "start": "0x3c00f8",
+        "end": "0x3c01a8",
+        "defines": {
+          "RANGE_KnotLookup": "1"
+        }
+      },
+      "KnotFind": {
+        "start": "0x3c080c",
+        "end": "0x3c08a8",
+        "defines": {
+          "RANGE_KnotFind": "1"
+        }
+      },
+      "KnotSetNext": {
+        "start": "0x3c0d60",
+        "end": "0x3c0dfc",
+        "defines": {
+          "RANGE_KnotSetNext": "1"
+        }
+      },
+      "KnotSetBranch": {
+        "start": "0x3c0e7c",
+        "end": "0x3c0f18",
+        "defines": {
+          "RANGE_KnotSetBranch": "1"
+        }
+      },
+      "KnotCount": {
+        "start": "0x3c1588",
+        "end": "0x3c15a4",
+        "defines": {
+          "RANGE_KnotCount": "1"
+        }
+      },
+      "KnotPrevious": {
+        "start": "0x3c08a8",
+        "end": "0x3c0a90",
+        "flags": [
+          "-use_lmw_stmw",
+          "on"
+        ],
+        "defines": {
+          "RANGE_KnotPrevious": "1"
+        }
+      }
+    }
+  }
+}

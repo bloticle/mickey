@@ -82,10 +82,10 @@ Run `python -m tools.script_arguments` after rebuilding the engine index to refr
 | `AnimEvent` | 2 | `Script_AnimEvent` | `2E99C4` | [AnimationScripts.cpp](../Code/Engine/Animation/AnimationScripts.cpp) |
 | `AnimEvent_Type` | 1 |  | `2EA3E0` | [GameplayEvents.cpp](../Code/Engine/Scripting/GameplayEvents.cpp) |
 | `AnimGBGetIdle` | 1 | `Script_GetIdle` | `2F8298` | [AnimationScripts.cpp](../Code/Engine/Animation/AnimationScripts.cpp) |
-| `AnimGBReset` | 1 | `Script_AnimGBReset` | `2F80B4` |  |
-| `AnimGBSequence` | 2+ | `Script_AnimGBSequence` | `2F7DD8` |  |
+| `AnimGBReset` | 1 | `Script_AnimGBReset` | `2F80B4` | [AnimationSequences.cpp](../Code/Engine/Animation/AnimationSequences.cpp) |
+| `AnimGBSequence` | 2+ | `Script_AnimGBSequence` | `2F7DD8` | [AnimationSequences.cpp](../Code/Engine/Animation/AnimationSequences.cpp) |
 | `AnimGBSequenceEndedName` | 1 | `AnimGBSequenceEnded_SequenceName` | `2F856C` | [GameplayEvents.cpp](../Code/Engine/Scripting/GameplayEvents.cpp) |
-| `AnimGBSequenceGetSequenceDuration` | 2 | `Script_AnimGBSequenceGetSequenceDuration` | `2F8674` |  |
+| `AnimGBSequenceGetSequenceDuration` | 2 | `Script_AnimGBSequenceGetSequenceDuration` | `2F8674` | [AnimationSequences.cpp](../Code/Engine/Animation/AnimationSequences.cpp) |
 | `AnimGBSetIdle` | 2 | `Script_SetIdle` | `2F8408` | [AnimationScripts.cpp](../Code/Engine/Animation/AnimationScripts.cpp) |
 | `AnimGetEventString` | 1 | `Script_AnimGetEventString` | `2E9FD0` | [AnimationScripts.cpp](../Code/Engine/Animation/AnimationScripts.cpp) |
 | `AnimVarFloat` | 3 | `Script_AnimVarFloat` | `2E9B3C` | [AnimationScripts.cpp](../Code/Engine/Animation/AnimationScripts.cpp) |
@@ -197,7 +197,7 @@ Run `python -m tools.script_arguments` after rebuilding the engine index to refr
 | `FaceEntity` | 2 | `AI_FaceEntity` | `184F90` |  |
 | `FacePoint` | 2 | `Script_FacePoint` | `2D53A4` |  |
 | `FallFromAir` | 1 | `Script_FallFromAir` | `30AD4C` | [MotionScripts.cpp](../Code/Engine/Components/MotionScripts.cpp) |
-| `FindNearestAttraction` | 1 | `AttractRepelComponent_FindNearestAttraction` | `2FCED0` |  |
+| `FindNearestAttraction` | 1 | `AttractRepelComponent_FindNearestAttraction` | `2FCED0` | [AttractRepelComponent.cpp](../Code/Engine/Components/AttractRepelComponent.cpp) |
 | `FindNearestRepelGoal` | 1 | `AttractRepelComponent_FindNearestRepelGoal` | `2FD09C` |  |
 | `FireSequence` | 2 | `Script_StartSequence` | `283144` | [SequenceScripts.cpp](../Code/Engine/Scripting/SequenceScripts.cpp) |
 | `FireSequencesOnRole` | 2 | `Script_StartSequencesOnRole` | `283018` | [SequenceScripts.cpp](../Code/Engine/Scripting/SequenceScripts.cpp) |
@@ -213,8 +213,8 @@ Run `python -m tools.script_arguments` after rebuilding the engine index to refr
 | `ForceSequence` | 2 | `Script_ForceSequence` | `283270` | [SequenceScripts.cpp](../Code/Engine/Scripting/SequenceScripts.cpp) |
 | `ForceSketched` | 1+ |  | `2766E8` | [PaintThinnerScripts.cpp](../Code/Engine/Scripting/PaintThinnerScripts.cpp) |
 | `ForceSketchedPop` | 1+ |  | `2769B0` | [PaintThinnerScripts.cpp](../Code/Engine/Scripting/PaintThinnerScripts.cpp) |
-| `ForceSpawn` | 2 | `TemplateSpawner_ForceSpawn` | `3C98F0` |  |
-| `ForceSpawnThenParent` | 1 | `TemplateSpawner_ForceSpawnThenParent` | `3C9B54` |  |
+| `ForceSpawn` | 2 | `TemplateSpawner_ForceSpawn` | `3C98F0` | [TemplateSpawnerScripts.cpp](../Code/Engine/Scripting/TemplateSpawnerScripts.cpp) |
+| `ForceSpawnThenParent` | 1 | `TemplateSpawner_ForceSpawnThenParent` | `3C9B54` | [TemplateSpawnerScripts.cpp](../Code/Engine/Scripting/TemplateSpawnerScripts.cpp) |
 | `ForEachEntityInGroup` | - |  | `26D828` |  |
 | `ForEachEntityInPrefab` | - |  | `26D95C` |  |
 | `FreezeCamera` | 0 | `MickeyCameraController_FreezeCamera` | `011604` | [CameraController.cpp](../Code/Game/SceneApp/CameraController.cpp) |
@@ -418,7 +418,7 @@ Run `python -m tools.script_arguments` after rebuilding the engine index to refr
 | `SetCompareValueThenCompare` | 2 | `Script_SetCompareValueThenCompare` | `35CDA8` | [LogicScripts.cpp](../Code/Engine/Scripting/LogicScripts.cpp) |
 | `SetConfigVariableString` | 3 | `Call_SetConfigVariableString` | `26AB34` |  |
 | `SetConstraintEntities` | 2+ |  | `262760` | [EntityScripts.cpp](../Code/Engine/Scripting/EntityScripts.cpp) |
-| `SetCurrentTeam` | 2+ | `TeamComponent_SetCurrentTeam` | `3C95BC` |  |
+| `SetCurrentTeam` | 2+ | `TeamComponent_SetCurrentTeam` | `3C95BC` | [TeamComponent.cpp](../Code/Engine/Components/TeamComponent.cpp) |
 | `SetCutSceneCameraRatio` | 2 | `MickeyCameraController_SetCutSceneCameraRatio` | `00FD68` | [CameraController.cpp](../Code/Game/SceneApp/CameraController.cpp) |
 | `SetDefaultCameraValues` | 3 | `MickeyCameraController_SetDefaultCamera` | `010A74` | [CameraController.cpp](../Code/Game/SceneApp/CameraController.cpp) |
 | `SetDeliveryMethod` | 2 |  | `264A6C` | [EntityScripts.cpp](../Code/Engine/Scripting/EntityScripts.cpp) |
@@ -539,7 +539,7 @@ Run `python -m tools.script_arguments` after rebuilding the engine index to refr
 | `StartFadeInNoHUD` | - |  | `007764` | [Hud.cpp](../Code/Game/SceneApp/Hud.cpp) |
 | `StartFadeOut` | 1 |  | `0075D4` | [Hud.cpp](../Code/Game/SceneApp/Hud.cpp) |
 | `StartRotateToPosition` | 2 |  | `264BB0` | [EntityScripts.cpp](../Code/Engine/Scripting/EntityScripts.cpp) |
-| `StartSequence` | 2+ | `Call_StartSequence` | `1F8834` |  |
+| `StartSequence` | 2+ | `Call_StartSequence` | `1F8834` | [GameState.cpp](../Code/Game/SceneApp/GameState.cpp) |
 | `StartTrackingCurrentLevelForScoring` | 1 | `MickeyScoreManager_StartTrackingCurrentLevelForScoring` | `01CFA4` | [PlayerScore.cpp](../Code/Game/SceneApp/PlayerScore.cpp) |
 | `StartTrackingCurrentLevelForScoringSD` | 2 | `MickeyScoreManager_StartTrackingCurrentLevelForScoringSD` | `01D1D4` | [PlayerScore.cpp](../Code/Game/SceneApp/PlayerScore.cpp) |
 | `StartTrackingLevelScore` | 1 |  | `01CB34` | [PlayerScore.cpp](../Code/Game/SceneApp/PlayerScore.cpp) |

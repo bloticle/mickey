@@ -82,10 +82,10 @@ Offsets are hexadecimal and relative to the indicated REL section. Regenerate wi
 | `AnimEvent` | [2E99C4](../Code/Engine/Animation/AnimationScripts.cpp) | 2F3A58 | 1F23A |
 | `AnimEvent_Type` | [2EA3E0](../Code/Engine/Scripting/GameplayEvents.cpp) | 2F3A08 | 1EBFB |
 | `AnimGBGetIdle` | [2F8298](../Code/Engine/Animation/AnimationScripts.cpp) | 2F8998 | 1F46C |
-| `AnimGBReset` | 2F80B4 | 2F88F8 | 1F452 |
-| `AnimGBSequence` | 2F7DD8 | 2F88A8 | 1F443 |
+| `AnimGBReset` | [2F80B4](../Code/Engine/Animation/AnimationSequences.cpp) | 2F88F8 | 1F452 |
+| `AnimGBSequence` | [2F7DD8](../Code/Engine/Animation/AnimationSequences.cpp) | 2F88A8 | 1F443 |
 | `AnimGBSequenceEndedName` | [2F856C](../Code/Engine/Scripting/GameplayEvents.cpp) | 2F89E8 | 1F47A |
-| `AnimGBSequenceGetSequenceDuration` | 2F8674 | 2F8A38 | 1F492 |
+| `AnimGBSequenceGetSequenceDuration` | [2F8674](../Code/Engine/Animation/AnimationSequences.cpp) | 2F8A38 | 1F492 |
 | `AnimGBSetIdle` | [2F8408](../Code/Engine/Animation/AnimationScripts.cpp) | 2F8948 | 1F45E |
 | `AnimGetEventString` | [2E9FD0](../Code/Engine/Animation/AnimationScripts.cpp) | 2F3B98 | 1F26A |
 | `AnimVarFloat` | [2E9B3C](../Code/Engine/Animation/AnimationScripts.cpp) | 2F3AA8 | 1F244 |
@@ -197,7 +197,7 @@ Offsets are hexadecimal and relative to the indicated REL section. Regenerate wi
 | `FaceEntity` | 184F90 | 185980 | 1199F |
 | `FacePoint` | 2D53A4 | 2D94E4 | 1AD24 |
 | `FallFromAir` | [30AD4C](../Code/Engine/Components/MotionScripts.cpp) | 30BB10 | 200DA |
-| `FindNearestAttraction` | 2FCED0 | 2FD2E0 | 1F6E2 |
+| `FindNearestAttraction` | [2FCED0](../Code/Engine/Components/AttractRepelComponent.cpp) | 2FD2E0 | 1F6E2 |
 | `FindNearestRepelGoal` | 2FD09C | 2FD330 | 1F6F8 |
 | `FireSequence` | [283144](../Code/Engine/Scripting/SequenceScripts.cpp) | 28377C | 19B1E |
 | `FireSequencesOnRole` | [283018](../Code/Engine/Scripting/SequenceScripts.cpp) | 283728 | 19B0A |
@@ -213,8 +213,8 @@ Offsets are hexadecimal and relative to the indicated REL section. Regenerate wi
 | `ForceSequence` | [283270](../Code/Engine/Scripting/SequenceScripts.cpp) | 2837D0 | 19B2B |
 | `ForceSketched` | [2766E8](../Code/Engine/Scripting/PaintThinnerScripts.cpp) | 277324 | 1975C |
 | `ForceSketchedPop` | [2769B0](../Code/Engine/Scripting/PaintThinnerScripts.cpp) | 2773CC | 1977A |
-| `ForceSpawn` | 3C98F0 | 3C9D74 | 25E48 |
-| `ForceSpawnThenParent` | 3C9B54 | 3C9DC4 | 25E53 |
+| `ForceSpawn` | [3C98F0](../Code/Engine/Scripting/TemplateSpawnerScripts.cpp) | 3C9D74 | 25E48 |
+| `ForceSpawnThenParent` | [3C9B54](../Code/Engine/Scripting/TemplateSpawnerScripts.cpp) | 3C9DC4 | 25E53 |
 | `ForEachEntityInGroup` | 26D828 | 2700D4 | 18D2C |
 | `ForEachEntityInPrefab` | 26D95C | 270124 | 18D41 |
 | `FreezeCamera` | [11604](../Code/Game/SceneApp/CameraController.cpp) | 12840 | 1BC6 |
@@ -418,7 +418,7 @@ Offsets are hexadecimal and relative to the indicated REL section. Regenerate wi
 | `SetCompareValueThenCompare` | [35CDA8](../Code/Engine/Scripting/LogicScripts.cpp) | 35D340 | 2282F |
 | `SetConfigVariableString` | 26AB34 | 26F4F4 | 18BA0 |
 | `SetConstraintEntities` | [262760](../Code/Engine/Scripting/EntityScripts.cpp) | 268348 | 181FB |
-| `SetCurrentTeam` | 3C95BC | 3C9888 | 25DEA |
+| `SetCurrentTeam` | [3C95BC](../Code/Engine/Components/TeamComponent.cpp) | 3C9888 | 25DEA |
 | `SetCutSceneCameraRatio` | [FD68](../Code/Game/SceneApp/CameraController.cpp) | 121B0 | 19D4 |
 | `SetDefaultCameraValues` | [10A74](../Code/Game/SceneApp/CameraController.cpp) | 124D0 | 1AC1 |
 | `SetDeliveryMethod` | [264A6C](../Code/Engine/Scripting/EntityScripts.cpp) | 268078 | 1831F |
@@ -539,7 +539,7 @@ Offsets are hexadecimal and relative to the indicated REL section. Regenerate wi
 | `StartFadeInNoHUD` | [7764](../Code/Game/SceneApp/Hud.cpp) | 82D4 | DE6 |
 | `StartFadeOut` | [75D4](../Code/Game/SceneApp/Hud.cpp) | 8234 | CE0 |
 | `StartRotateToPosition` | [264BB0](../Code/Engine/Scripting/EntityScripts.cpp) | 2681B8 | 18331 |
-| `StartSequence` | 1F8834 | 1F97E0 | 14B88 |
+| `StartSequence` | [1F8834](../Code/Game/SceneApp/GameState.cpp) | 1F97E0 | 14B88 |
 | `StartTrackingCurrentLevelForScoring` | [1CFA4](../Code/Game/SceneApp/PlayerScore.cpp) | 1D70C | 24CD |
 | `StartTrackingCurrentLevelForScoringSD` | [1D1D4](../Code/Game/SceneApp/PlayerScore.cpp) | 1D7AC | 2513 |
 | `StartTrackingLevelScore` | [1CB34](../Code/Game/SceneApp/PlayerScore.cpp) | 1D61C | 2362 |

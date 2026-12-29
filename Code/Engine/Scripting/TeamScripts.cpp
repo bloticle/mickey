@@ -1,13 +1,8 @@
-#include "Entities/ActorView.h"
+#include "Components/TeamComponent.h"
 #include "Scripting/ScriptArgs.h"
 
 extern "C" {
 extern int expectedArgs;
-struct TeamView : Unresolved<0x2F4, 0x344, Disableable> {
-    virtual int CurrentTeam() = 0;
-};
-TeamView* GetTeam(EntityView*);
-
 #ifdef RANGE_Script_GetCurrentTeam
 int Script_GetCurrentTeam(ScriptState* state) {
     ScriptArgs args = {state};

@@ -1,0 +1,179 @@
+{
+  "Code/Engine/Animation/AnimationSequences.cpp": {
+    "module": "rel",
+    "pool": "lbl_1_rodata_1A814",
+    "defines": {
+      "Count": "fn_1_278298",
+      "ScriptError": "fn_1_2782A0",
+      "InitMessage": "fn_1_146020",
+      "AppendString": "fn_1_146B50",
+      "AppendInt": "fn_1_1471D4",
+      "GetMessage": "fn_1_146AAC",
+      "ReleaseMessage": "fn_1_146064",
+      "ReleaseArgs": "fn_1_277AEC",
+      "PopHandle": "fn_1_278AA8",
+      "world": "lbl_1_bss_111C0",
+      "Resolve": "fn_1_1238F4",
+      "emptyName": "lbl_80696390",
+      "ReleaseName": "fn_1_ABC",
+      "minimum": "lbl_1_rodata_1A654",
+      "zero": "lbl_1_rodata_1A648",
+      "invalidID": "lbl_806907BC",
+      "expectedArgs": "lbl_1_data_189FC",
+      "PlaySequenceAtTime": "fn_1_2F6CFC",
+      "StopEntitySounds": "fn_1_31C5F0",
+      "GetSequenceID": "fn_803B71F0",
+      "InitSequence": "fn_1_2F5468",
+      "FindSequence": "fn_1_2F5360",
+      "GetSequence": "fn_1_2F726C",
+      "ReleaseSequence": "fn_1_22DC8C",
+      "GetPhysics": "fn_1_3B70C",
+      "GetAnimation": "fn_1_5F5A4",
+      "PushFloat": "fn_1_27835C",
+      "PopName": "fn_1_278824",
+      "SetAnimationTranslation": "fn_1_2F645C",
+      "SetAnimationScale": "fn_1_2F6520",
+      "TransformHasTranslation": "fn_1_2F6614",
+      "SetTransformRotation": "fn_1_2F6634",
+      "TransformHasRotation": "fn_1_2F6660",
+      "TransformHasScale": "fn_1_2F6690",
+      "SetAnimationTransform": "fn_1_2F66B0",
+      "PlayAnimationSequence": "fn_1_2F6CCC",
+      "StopAnimationSounds": "fn_1_2F7A04",
+      "GetSequenceDuration": "fn_1_2F7CEC",
+      "MarkAnimationPhysics": "fn_1_2F7DA8",
+      "Script_AnimGBSequenceGetSequenceDuration": "fn_1_2F8674",
+      "Script_AnimGBReset": "fn_1_2F80B4",
+      "SetIdle": "fn_1_2F5010",
+      "resetArgs": "lbl_1_data_189EC",
+      "HasManager": "fn_1_2F6C10",
+      "GetManager": "fn_1_2F6C08",
+      "ResetManager": "fn_1_2F68D0",
+      "CurrentID": "fn_1_2F3DC4",
+      "ResetSequence": "fn_1_2F66F8",
+      "one": "lbl_1_rodata_1A670",
+      "origin": "lbl_80767140",
+      "identity": "lbl_80767190",
+      "GetRoot": "fn_1_2F66F0",
+      "SetRootTransform": "fn_1_2F6364",
+      "AppendUnsigned": "fn_1_147508",
+      "PopFloat": "fn_1_278750",
+      "PopBool": "fn_1_27853C",
+      "sequenceArgs": "lbl_1_data_189E8",
+      "Script_AnimGBSequence": "fn_1_2F7DD8"
+    },
+    "units": {
+      "SetAnimationTranslation": {
+        "start": "0x2f645c",
+        "end": "0x2f6478",
+        "defines": {
+          "RANGE_SetAnimationTranslation": "1"
+        }
+      },
+      "SetAnimationScale": {
+        "start": "0x2f6520",
+        "end": "0x2f6530",
+        "defines": {
+          "RANGE_SetAnimationScale": "1"
+        }
+      },
+      "TransformHasTranslation": {
+        "start": "0x2f6614",
+        "end": "0x2f6634",
+        "defines": {
+          "RANGE_TransformHasTranslation": "1"
+        }
+      },
+      "SetTransformRotation": {
+        "start": "0x2f6634",
+        "end": "0x2f6658",
+        "defines": {
+          "RANGE_SetTransformRotation": "1"
+        }
+      },
+      "TransformHasRotation": {
+        "start": "0x2f6660",
+        "end": "0x2f6680",
+        "defines": {
+          "RANGE_TransformHasRotation": "1"
+        }
+      },
+      "TransformHasScale": {
+        "start": "0x2f6690",
+        "end": "0x2f66b0",
+        "defines": {
+          "RANGE_TransformHasScale": "1"
+        }
+      },
+      "SetAnimationTransform": {
+        "start": "0x2f66b0",
+        "end": "0x2f66f0",
+        "defines": {
+          "RANGE_SetAnimationTransform": "1"
+        }
+      },
+      "PlayAnimationSequence": {
+        "start": "0x2f6ccc",
+        "end": "0x2f6cfc",
+        "defines": {
+          "RANGE_PlayAnimationSequence": "1"
+        }
+      },
+      "StopAnimationSounds": {
+        "start": "0x2f7a04",
+        "end": "0x2f7a18",
+        "defines": {
+          "RANGE_StopAnimationSounds": "1"
+        }
+      },
+      "GetSequenceDuration": {
+        "start": "0x2f7cec",
+        "end": "0x2f7da8",
+        "defines": {
+          "RANGE_GetSequenceDuration": "1"
+        },
+        "flags": [
+          "-opt",
+          "noprop"
+        ]
+      },
+      "MarkAnimationPhysics": {
+        "start": "0x2f7da8",
+        "end": "0x2f7dd8",
+        "defines": {
+          "RANGE_MarkAnimationPhysics": "1"
+        }
+      },
+      "Script_AnimGBSequenceGetSequenceDuration": {
+        "start": "0x2f8674",
+        "end": "0x2f8848",
+        "defines": {
+          "RANGE_Script_AnimGBSequenceGetSequenceDuration": "1"
+        },
+        "flags": [
+          "-opt",
+          "noprop"
+        ]
+      },
+      "Script_AnimGBReset": {
+        "start": "0x2f80b4",
+        "end": "0x2f8298",
+        "defines": {
+          "RANGE_Script_AnimGBReset": "1"
+        },
+        "flags": [
+          "-opt",
+          "noprop"
+        ]
+      },
+      "Script_AnimGBSequence": {
+        "start": "0x2f7dd8",
+        "end": "0x2f80b4",
+        "defines": {
+          "RANGE_Script_AnimGBSequence": "1"
+        },
+        "flags": []
+      }
+    }
+  }
+}

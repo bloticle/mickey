@@ -31788,3 +31788,357 @@ Code/Engine/Components/ChildCreate.cpp:
 
 Code/Engine/Components/ChildMembership.cpp:
     .text start:0x00312AB0 end:0x00312C30
+
+Code/Game/SceneApp/StateTime.cpp:
+    .text start:0x001F7410 end:0x001F74AC
+
+Code/Game/SceneApp/StateResetSettings.cpp:
+    .text start:0x001F7568 end:0x001F758C
+
+Code/Game/SceneApp/StateSummary.cpp:
+    .text start:0x001F76F4 end:0x001F7734
+
+Code/Game/SceneApp/StateVisibility.cpp:
+    .text start:0x001F7734 end:0x001F781C
+
+Code/Game/SceneApp/StateTicket.cpp:
+    .text start:0x001F7844 end:0x001F78A8
+
+Code/Game/SceneApp/StateResetHud.cpp:
+    .text start:0x001F78C8 end:0x001F7960
+
+Code/Game/SceneApp/StateOptions.cpp:
+    .text start:0x001F7978 end:0x001F79C8
+
+Code/Game/SceneApp/StateEvents.cpp:
+    .text start:0x001F79D0 end:0x001F7AC4
+
+Code/Game/SceneApp/StateMap.cpp:
+    .text start:0x001F7BC8 end:0x001F7C50
+
+Code/Game/SceneApp/StateMovie.cpp:
+    .text start:0x001F7C60 end:0x001F7CC8
+
+Code/Game/SceneApp/StateExitTurret.cpp:
+    .text start:0x001F7D3C end:0x001F7DEC
+
+Code/Game/SceneApp/StatePause.cpp:
+    .text start:0x001F7DEC end:0x001F7E0C
+
+Code/Game/SceneApp/StateSequence.cpp:
+    .text start:0x001F7E0C end:0x001F7EDC
+
+Code/Game/SceneApp/StateSwitch.cpp:
+    .text start:0x001F7EEC end:0x001F7F74
+
+Code/Game/SceneApp/StateMessages.cpp:
+    .text start:0x001F7F94 end:0x001F80B0
+
+Code/Game/SceneApp/StateSubscribe.cpp:
+    .text start:0x001F8358 end:0x001F8448
+
+Code/Game/SceneApp/StateCommand.cpp:
+    .text start:0x001F8448 end:0x001F84EC
+
+Code/Game/SceneApp/StateHud.cpp:
+    .text start:0x001F84F4 end:0x001F8610
+
+Code/Game/SceneApp/StateMovieData.cpp:
+    .text start:0x001F8648 end:0x001F86BC
+
+Code/Game/SceneApp/StateMoviePath.cpp:
+    .text start:0x001F86BC end:0x001F871C
+
+Code/Game/SceneApp/StateSequenceScript.cpp:
+    .text start:0x001F8834 end:0x001F89F4
+
+Code/Engine/Animation/SetAnimationTranslation.cpp:
+    .text start:0x002F645C end:0x002F6478
+
+Code/Engine/Animation/SetAnimationScale.cpp:
+    .text start:0x002F6520 end:0x002F6530
+
+Code/Engine/Animation/TransformHasTranslation.cpp:
+    .text start:0x002F6614 end:0x002F6634
+
+Code/Engine/Animation/SetTransformRotation.cpp:
+    .text start:0x002F6634 end:0x002F6658
+
+Code/Engine/Animation/TransformHasRotation.cpp:
+    .text start:0x002F6660 end:0x002F6680
+
+Code/Engine/Animation/TransformHasScale.cpp:
+    .text start:0x002F6690 end:0x002F66B0
+
+Code/Engine/Animation/SetAnimationTransform.cpp:
+    .text start:0x002F66B0 end:0x002F66F0
+
+Code/Engine/Animation/PlayAnimationSequence.cpp:
+    .text start:0x002F6CCC end:0x002F6CFC
+
+Code/Engine/Animation/StopAnimationSounds.cpp:
+    .text start:0x002F7A04 end:0x002F7A18
+
+Code/Engine/Animation/GetSequenceDuration.cpp:
+    .text start:0x002F7CEC end:0x002F7DA8
+
+Code/Engine/Animation/MarkAnimationPhysics.cpp:
+    .text start:0x002F7DA8 end:0x002F7DD8
+
+Code/Engine/Animation/Script_AnimGBSequence.cpp:
+    .text start:0x002F7DD8 end:0x002F80B4
+
+Code/Engine/Animation/Script_AnimGBReset.cpp:
+    .text start:0x002F80B4 end:0x002F8298
+
+Code/Engine/Animation/Script_AnimGBSequenceGetSequenceDuration.cpp:
+    .text start:0x002F8674 end:0x002F8848
+
+Code/Engine/Components/AttractInitialize.cpp:
+    .text start:0x002FC1C4 end:0x002FC248
+
+Code/Engine/Components/AttractValidate.cpp:
+    .text start:0x002FC280 end:0x002FC2FC
+
+Code/Engine/Components/AttractRepels.cpp:
+    .text start:0x002FC3D8 end:0x002FC428
+
+Code/Engine/Components/AttractProperties.cpp:
+    .text start:0x002FC5BC end:0x002FC6AC
+
+Code/Engine/Components/AttractStationary.cpp:
+    .text start:0x002FCCD8 end:0x002FCD64
+
+Code/Engine/Components/Script_FindNearestAttraction.cpp:
+    .text start:0x002FCED0 end:0x002FD09C
+
+Code/Engine/Components/DisableNamedComponent.cpp:
+    .text start:0x00312C30 end:0x00312D4C
+
+Code/Engine/Components/ConversationInitialize.cpp:
+    .text start:0x00313E54 end:0x00314060
+
+Code/Engine/Components/ConversationRemove.cpp:
+    .text start:0x00314060 end:0x003141EC
+
+Code/Engine/Components/ConversationEvent.cpp:
+    .text start:0x00314238 end:0x003142A4
+
+Code/Engine/Components/ConversationPortrait.cpp:
+    .text start:0x00314600 end:0x00314760
+
+Code/Engine/Components/ConversationFlags.cpp:
+    .text start:0x003147B0 end:0x00314850
+
+Code/Engine/Components/ConversationFriendlyName.cpp:
+    .text start:0x00314850 end:0x003149F4
+
+Code/Engine/Components/ConversationDisabled.cpp:
+    .text start:0x00314C18 end:0x00314C80
+
+Code/Engine/Components/HealthInit.cpp:
+    .text start:0x00323F34 end:0x00324120
+
+Code/Engine/Components/HealthStep.cpp:
+    .text start:0x00324140 end:0x003241EC
+
+Code/Engine/Components/HealthValidation.cpp:
+    .text start:0x003243F0 end:0x00324454
+
+Code/Engine/Components/HealthGain.cpp:
+    .text start:0x00324454 end:0x00324588
+
+Code/Engine/Components/AttachHandle.cpp:
+    .text start:0x00353574 end:0x00353628
+
+Code/Engine/Components/DetachHandle.cpp:
+    .text start:0x00353628 end:0x003536E4
+
+Code/Engine/Components/AssignParent.cpp:
+    .text start:0x00353764 end:0x00353924
+
+Code/Engine/Components/ParentBone.cpp:
+    .text start:0x0035392C end:0x003539A4
+
+Code/Engine/Components/ParentTask.cpp:
+    .text start:0x003539D4 end:0x00353AA0
+
+Code/Engine/Components/ParentClear.cpp:
+    .text start:0x00353C80 end:0x00353D9C
+
+Code/Engine/Components/ParentPermission.cpp:
+    .text start:0x00353D9C end:0x00353ECC
+
+Code/Engine/Components/ParentListeners.cpp:
+    .text start:0x00355F74 end:0x0035601C
+
+Code/Engine/Components/ParentDetachBone.cpp:
+    .text start:0x0035601C end:0x0035613C
+
+Code/Engine/Components/EmitterReset.cpp:
+    .text start:0x00369258 end:0x00369390
+
+Code/Engine/Components/EmitterInit.cpp:
+    .text start:0x00369D64 end:0x00369DD8
+
+Code/Engine/Components/EmitterCollect.cpp:
+    .text start:0x00369FC8 end:0x0036A204
+
+Code/Engine/Components/EmitterActive.cpp:
+    .text start:0x0036A440 end:0x0036A4BC
+
+Code/Engine/Components/EmitterRemove.cpp:
+    .text start:0x0036A5E0 end:0x0036A7A8
+
+Code/Engine/Components/EmitterMark.cpp:
+    .text start:0x0036A7A8 end:0x0036A7E0
+
+Code/Engine/Components/EmitterRibbon.cpp:
+    .text start:0x0036A824 end:0x0036A874
+
+Code/Engine/Components/EmitterMultiplier.cpp:
+    .text start:0x0036AA1C end:0x0036AA24
+
+Code/Engine/Components/EmitterRate.cpp:
+    .text start:0x0036AB54 end:0x0036ACB0
+
+Code/Engine/Components/JigsawCreate.cpp:
+    .text start:0x00372B48 end:0x00372BAC
+
+Code/Engine/Components/JigsawRefresh.cpp:
+    .text start:0x00373C64 end:0x00373D14
+
+Code/Engine/Components/JigsawClear.cpp:
+    .text start:0x00374040 end:0x00374120
+
+Code/Engine/Components/JigsawReset.cpp:
+    .text start:0x00374124 end:0x00374170
+
+Code/Engine/Components/JigsawSystem.cpp:
+    .text start:0x003741F0 end:0x00374290
+
+Code/Engine/Components/JigsawRoot.cpp:
+    .text start:0x00374E24 end:0x00374EC8
+
+Code/Engine/Components/PhantomSetup.cpp:
+    .text start:0x003778BC end:0x0037799C
+
+Code/Engine/Components/PhantomNotify.cpp:
+    .text start:0x003779A0 end:0x00377A38
+
+Code/Engine/Components/PhantomMembership.cpp:
+    .text start:0x00377AA4 end:0x00377B5C
+
+Code/Engine/Components/RigidPaintCenter.cpp:
+    .text start:0x0037DA8C end:0x0037DB28
+
+Code/Engine/Components/RigidRemove.cpp:
+    .text start:0x0037DBC8 end:0x0037DC24
+
+Code/Engine/Components/RigidDirty.cpp:
+    .text start:0x0037E090 end:0x0037E0A8
+
+Code/Engine/Components/RigidScene.cpp:
+    .text start:0x0037E4E0 end:0x0037E55C
+
+Code/Engine/Components/RigidAdd.cpp:
+    .text start:0x0037E620 end:0x0037E67C
+
+Code/Engine/Components/RigidLayerProperty.cpp:
+    .text start:0x0037E9EC end:0x0037EA78
+
+Code/Engine/Components/RigidName.cpp:
+    .text start:0x0037EA8C end:0x0037EAD4
+
+Code/Engine/Components/RigidFilter.cpp:
+    .text start:0x0037EB2C end:0x0037EC0C
+
+Code/Engine/Components/RigidSystemInfo.cpp:
+    .text start:0x0037EC0C end:0x0037ECAC
+
+Code/Engine/Components/RigidLayers.cpp:
+    .text start:0x0037EDA8 end:0x0037EEB8
+
+Code/Engine/Components/RigidForces.cpp:
+    .text start:0x0037F4AC end:0x0037F93C
+
+Code/Engine/Components/RigidState.cpp:
+    .text start:0x0037F93C end:0x0037F9F0
+
+Code/Engine/Components/SplineSpeed.cpp:
+    .text start:0x003BA5D8 end:0x003BA6D8
+
+Code/Engine/Components/SplineNotify.cpp:
+    .text start:0x003BB5F0 end:0x003BB794
+
+Code/Engine/Components/SplineSegment.cpp:
+    .text start:0x003BB794 end:0x003BB804
+
+Code/Engine/Components/SplinePrevious.cpp:
+    .text start:0x003BB804 end:0x003BB9B8
+
+Code/Engine/Components/SplineInit.cpp:
+    .text start:0x003BBBC4 end:0x003BBD04
+
+Code/Engine/Components/SplineWorld.cpp:
+    .text start:0x003BBD04 end:0x003BBDC0
+
+Code/Engine/Components/SplineKnot.cpp:
+    .text start:0x003BBDD4 end:0x003BBE68
+
+Code/Engine/Components/SplineTeleport.cpp:
+    .text start:0x003BBE68 end:0x003BBEB4
+
+Code/Engine/Components/SplineHardFrame.cpp:
+    .text start:0x003BD4AC end:0x003BD56C
+
+Code/Engine/Components/SplineDisabled.cpp:
+    .text start:0x003BD908 end:0x003BD998
+
+Code/Engine/Components/SplineStop.cpp:
+    .text start:0x003BD998 end:0x003BDA78
+
+Code/Engine/Components/KnotLookup.cpp:
+    .text start:0x003C00F8 end:0x003C01A8
+
+Code/Engine/Components/KnotFind.cpp:
+    .text start:0x003C080C end:0x003C08A8
+
+Code/Engine/Components/KnotPrevious.cpp:
+    .text start:0x003C08A8 end:0x003C0A90
+
+Code/Engine/Components/KnotSetNext.cpp:
+    .text start:0x003C0D60 end:0x003C0DFC
+
+Code/Engine/Components/KnotSetBranch.cpp:
+    .text start:0x003C0E7C end:0x003C0F18
+
+Code/Engine/Components/KnotCount.cpp:
+    .text start:0x003C1588 end:0x003C15A4
+
+Code/Engine/Components/TeamRelations.cpp:
+    .text start:0x003C8BB0 end:0x003C8D0C
+
+Code/Engine/Components/TeamChange.cpp:
+    .text start:0x003C8D0C end:0x003C8EF0
+
+Code/Engine/Components/TeamSearch.cpp:
+    .text start:0x003C8EF0 end:0x003C8FE4
+
+Code/Engine/Components/TeamRestore.cpp:
+    .text start:0x003C911C end:0x003C918C
+
+Code/Engine/Components/TeamTimer.cpp:
+    .text start:0x003C91D4 end:0x003C92B4
+
+Code/Engine/Components/Script_SetCurrentTeam.cpp:
+    .text start:0x003C95BC end:0x003C97A0
+
+Code/Engine/Scripting/Script_ForceSpawn.cpp:
+    .text start:0x003C98F0 end:0x003C9AC0
+
+Code/Engine/Scripting/SpawnedTable.cpp:
+    .text start:0x003C9AC4 end:0x003C9B54
+
+Code/Engine/Scripting/Script_ForceSpawnThenParent.cpp:
+    .text start:0x003C9B54 end:0x003C9D14

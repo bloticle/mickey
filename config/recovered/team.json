@@ -1,0 +1,99 @@
+{
+  "Code/Engine/Components/TeamComponent.cpp": {
+    "module": "rel",
+    "defines": {
+      "GetTeam": "fn_1_1E80",
+      "GetCurrentTeamInternal": "fn_1_3C835C",
+      "SetCurrentTeamInternal": "fn_1_3C8354",
+      "NextTeam": "fn_1_3E2EA8",
+      "GetCurrentTeam": "fn_1_3C8C9C",
+      "AreOpponents": "fn_1_3C8BFC",
+      "IsOpponent": "fn_1_3C8BB0",
+      "OpposesTeam": "fn_1_3C8C5C",
+      "ReadTeam": "fn_1_3C8CE8",
+      "SetCurrentTeam": "fn_1_3C8D0C",
+      "GetDefaultTeam": "fn_1_3C8EF0",
+      "NextOpponent": "fn_1_3C8F34",
+      "NextFriendly": "fn_1_3C8F8C",
+      "RestoreTeam": "fn_1_3C911C",
+      "UpdateTeam": "fn_1_3C91D4",
+      "MakeHandle": "fn_1_12397C",
+      "SendEvent": "fn_1_1F3FCC",
+      "properties": "lbl_1_bss_31B70",
+      "zero": "lbl_1_rodata_24908",
+      "noTime": "lbl_1_rodata_24958",
+      "eventTable": "lbl_1_data_9510",
+      "directory": "lbl_1_bss_1CFC8",
+      "world": "lbl_1_bss_111C0"
+    },
+    "units": {
+      "TeamRelations": {
+        "start": "0x3c8bb0",
+        "end": "0x3c8d0c",
+        "defines": {
+          "RANGE_TeamRelations": "1"
+        }
+      },
+      "TeamChange": {
+        "start": "0x3c8d0c",
+        "end": "0x3c8ef0",
+        "defines": {
+          "RANGE_TeamChange": "1"
+        },
+        "flags": [
+          "-opt",
+          "nocse"
+        ]
+      },
+      "TeamSearch": {
+        "start": "0x3c8ef0",
+        "end": "0x3c8fe4",
+        "defines": {
+          "RANGE_TeamSearch": "1"
+        }
+      },
+      "TeamRestore": {
+        "start": "0x3c911c",
+        "end": "0x3c918c",
+        "defines": {
+          "RANGE_TeamRestore": "1"
+        }
+      },
+      "TeamTimer": {
+        "start": "0x3c91d4",
+        "end": "0x3c92b4",
+        "defines": {
+          "RANGE_TeamTimer": "1"
+        }
+      },
+      "Script_SetCurrentTeam": {
+        "start": "0x3c95bc",
+        "end": "0x3c97a0",
+        "defines": {
+          "Count": "fn_1_278298",
+          "ScriptError": "fn_1_2782A0",
+          "InitMessage": "fn_1_146020",
+          "AppendString": "fn_1_146B50",
+          "AppendInt": "fn_1_1471D4",
+          "GetMessage": "fn_1_146AAC",
+          "ReleaseMessage": "fn_1_146064",
+          "ReleaseArgs": "fn_1_277AEC",
+          "PopHandle": "fn_1_278AA8",
+          "world": "lbl_1_bss_111C0",
+          "Resolve": "fn_1_1238F4",
+          "PopInt": "fn_1_2786C8",
+          "PopFloat": "fn_1_278750",
+          "Script_SetCurrentTeam": "fn_1_3C95BC",
+          "AppendUnsigned": "fn_1_147508",
+          "expectedArgs": "lbl_1_data_33A58",
+          "RANGE_Script_SetCurrentTeam": "1"
+        }
+      }
+    },
+    "flags": [
+      "-inline",
+      "noauto"
+    ],
+    "pool": "lbl_1_rodata_24A38"
+  }
+}

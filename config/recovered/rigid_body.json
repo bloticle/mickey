@@ -1,0 +1,145 @@
+{
+  "Code/Engine/Components/PhysicsRigidBodyComponent.cpp": {
+    "module": "rel",
+    "defines": {
+      "CopyPosition": "fn_1_23BA58",
+      "ActivateBody": "fn_802B5994",
+      "GetCenter": "fn_1_2968AC",
+      "AddPhysicsSystem": "fn_802DD8AC",
+      "RemovePhysicsSystem": "fn_802DDAC0",
+      "RefreshPhysics": "fn_1_2422A8",
+      "UpdateRigidBody": "fn_1_37F98C",
+      "zero": "lbl_1_rodata_21348",
+      "rigidProperties": "lbl_1_bss_2D164",
+      "ChangeLayer": "fn_1_37ECAC",
+      "ApplyLinearImpulseToBodies": "fn_1_37F4AC",
+      "ApplyPointImpulseToBodies": "fn_1_37F560",
+      "ApplyAngularImpulseToBodies": "fn_1_37F628",
+      "ApplyForceToBodies": "fn_1_37F6DC",
+      "ApplyForceAtPointToBodies": "fn_1_37F7A0",
+      "ApplyTorqueToBodies": "fn_1_37F878",
+      "HandlePaintThinnerStimAtCenter": "fn_1_37DA8C",
+      "AddHavokSystemToWorld": "fn_1_37E620",
+      "RemoveHavokSystemFromWorld": "fn_1_37DBC8",
+      "ReadBodyFlag": "fn_1_37F93C",
+      "DisableRigidBody": "fn_1_37F9D8",
+      "SetCollisionLayer": "fn_1_37EDA8",
+      "OverrideCollisionLayer": "fn_1_37EE10",
+      "RestoreCollisionLayer": "fn_1_37EE68",
+      "UpdateFilter": "fn_802DACD0",
+      "GetPainted": "fn_1_37B7CC",
+      "GetReal": "fn_1_37B7BC",
+      "GetSceneRoot": "fn_1_2969B4",
+      "GetRenderNode": "fn_1_296A48",
+      "GetUseParentScene": "fn_1_37B7DC",
+      "ReadLayer": "fn_1_124244",
+      "StoreLayer": "fn_1_124238",
+      "StoreName": "fn_1_1242A4",
+      "SetCollisionFilter": "fn_1_37EB2C",
+      "SetCollisionFilterSystemInfo": "fn_1_37EC0C",
+      "IsUnpainted": "fn_1_37E4E0",
+      "GetSceneRootForEffects": "fn_1_37E50C",
+      "SetLayerProperty": "fn_1_37E9EC",
+      "SetHkxFilePath": "fn_1_37EA8C",
+      "MarkPhysicsDirty": "fn_1_37E090"
+    },
+    "units": {
+      "RigidForces": {
+        "start": "0x37f4ac",
+        "end": "0x37f93c",
+        "defines": {
+          "RANGE_RigidForces": "1"
+        },
+        "flags": [
+          "-use_lmw_stmw",
+          "on"
+        ]
+      },
+      "RigidPaintCenter": {
+        "start": "0x37da8c",
+        "end": "0x37db28",
+        "defines": {
+          "RANGE_RigidPaintCenter": "1"
+        },
+        "flags": [
+          "-use_lmw_stmw",
+          "on"
+        ]
+      },
+      "RigidAdd": {
+        "start": "0x37e620",
+        "end": "0x37e67c",
+        "defines": {
+          "RANGE_RigidAdd": "1"
+        }
+      },
+      "RigidRemove": {
+        "start": "0x37dbc8",
+        "end": "0x37dc24",
+        "defines": {
+          "RANGE_RigidRemove": "1"
+        }
+      },
+      "RigidState": {
+        "start": "0x37f93c",
+        "end": "0x37f9f0",
+        "defines": {
+          "RANGE_RigidState": "1"
+        }
+      },
+      "RigidLayers": {
+        "start": "0x37eda8",
+        "end": "0x37eeb8",
+        "defines": {
+          "RANGE_RigidLayers": "1"
+        }
+      },
+      "RigidFilter": {
+        "start": "0x37eb2c",
+        "end": "0x37ec0c",
+        "defines": {
+          "RANGE_RigidFilter": "1"
+        }
+      },
+      "RigidSystemInfo": {
+        "start": "0x37ec0c",
+        "end": "0x37ecac",
+        "defines": {
+          "RANGE_RigidSystemInfo": "1"
+        },
+        "flags": [
+          "-use_lmw_stmw",
+          "on"
+        ]
+      },
+      "RigidScene": {
+        "start": "0x37e4e0",
+        "end": "0x37e55c",
+        "defines": {
+          "RANGE_RigidScene": "1"
+        }
+      },
+      "RigidLayerProperty": {
+        "start": "0x37e9ec",
+        "end": "0x37ea78",
+        "defines": {
+          "RANGE_RigidLayerProperty": "1"
+        }
+      },
+      "RigidName": {
+        "start": "0x37ea8c",
+        "end": "0x37ead4",
+        "defines": {
+          "RANGE_RigidName": "1"
+        }
+      },
+      "RigidDirty": {
+        "start": "0x37e090",
+        "end": "0x37e0a8",
+        "defines": {
+          "RANGE_RigidDirty": "1"
+        }
+      }
+    }
+  }
+}

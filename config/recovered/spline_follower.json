@@ -1,0 +1,136 @@
+{
+  "Code/Engine/Components/SplineFollowerComponent.cpp": {
+    "module": "rel",
+    "defines": {
+      "properties": "lbl_1_bss_317F8",
+      "zero": "lbl_1_rodata_24908",
+      "world": "lbl_1_bss_111C0",
+      "GetParentLink": "fn_1_54988",
+      "GetTarget": "fn_1_3536E4",
+      "GetSpeed": "fn_1_3BA5D0",
+      "PreviousSegment": "fn_1_3BB804",
+      "NextSegment": "fn_1_3BB9B8",
+      "SetInitialSegmentInfo": "fn_1_3BB794",
+      "InitComponent": "fn_1_1440B0",
+      "GetMotion": "fn_1_B858",
+      "TeleportToKnot": "fn_1_3BBDD4",
+      "SendPassedKnotMessage": "fn_1_3BB5F0",
+      "SendHoldingMessage": "fn_1_3BB6D0",
+      "MakeHandle": "fn_1_12397C",
+      "eventTable": "lbl_1_data_9510",
+      "directory": "lbl_1_bss_1CFC8",
+      "SendEvent": "fn_1_1F3FCC",
+      "LoadFollowerProperties": "fn_1_3BBBC4",
+      "PrepareFollower": "fn_1_3BBC84",
+      "TeleportToPosition": "fn_1_3BBE68",
+      "SetFollowerDisabled": "fn_1_3BD908",
+      "SetStopPosition": "fn_1_3BD998",
+      "ScalarStorage": "fn_1_123D8C",
+      "StoreScalar": "fn_1_123D80",
+      "EntityStorage": "fn_1_124424",
+      "EmptyEntity": "fn_1_1436A0",
+      "SetInitialSpeed": "fn_1_3BA5D8",
+      "GetLookAtEntity": "fn_1_3BA644",
+      "IsKeyframed": "fn_1_37FB08",
+      "ControllerBody": "fn_1_37B2BC",
+      "ShouldApplyHardKeyFrame": "fn_1_3BD4AC",
+      "CopyTransform": "fn_1_298424",
+      "GetPosition": "fn_1_296B00",
+      "GetRotation": "fn_1_2970D0",
+      "MoveFollower": "fn_1_3BD56C",
+      "FollowerAddedToWorld": "fn_1_3BBD04",
+      "knotProperties": "lbl_1_bss_318A0",
+      "GetKnot": "fn_1_EC068",
+      "FindPrevSplineSegment": "fn_1_3C08A8",
+      "GetNextStopEntity": "fn_1_3C0DFC",
+      "GetInitialHoldTime": "fn_1_3BA598",
+      "SetInitialHoldTime": "fn_1_3BA590",
+      "GetCharacterBody": "fn_1_4D8CC",
+      "GetPhysicsMotion": "fn_1_1BBBC"
+    },
+    "units": {
+      "SplineNotify": {
+        "start": "0x3bb5f0",
+        "end": "0x3bb794",
+        "defines": {
+          "RANGE_SplineNotify": "1"
+        }
+      },
+      "SplineSegment": {
+        "start": "0x3bb794",
+        "end": "0x3bb804",
+        "defines": {
+          "RANGE_SplineSegment": "1"
+        }
+      },
+      "SplineInit": {
+        "start": "0x3bbbc4",
+        "end": "0x3bbd04",
+        "defines": {
+          "RANGE_SplineInit": "1"
+        }
+      },
+      "SplineTeleport": {
+        "start": "0x3bbe68",
+        "end": "0x3bbeb4",
+        "defines": {
+          "RANGE_SplineTeleport": "1"
+        }
+      },
+      "SplineDisabled": {
+        "start": "0x3bd908",
+        "end": "0x3bd998",
+        "defines": {
+          "RANGE_SplineDisabled": "1"
+        }
+      },
+      "SplineStop": {
+        "start": "0x3bd998",
+        "end": "0x3bda78",
+        "defines": {
+          "RANGE_SplineStop": "1"
+        }
+      },
+      "SplineSpeed": {
+        "start": "0x3ba5d8",
+        "end": "0x3ba6d8",
+        "defines": {
+          "RANGE_SplineSpeed": "1"
+        }
+      },
+      "SplineHardFrame": {
+        "start": "0x3bd4ac",
+        "end": "0x3bd56c",
+        "defines": {
+          "RANGE_SplineHardFrame": "1"
+        }
+      },
+      "SplineKnot": {
+        "start": "0x3bbdd4",
+        "end": "0x3bbe68",
+        "defines": {
+          "RANGE_SplineKnot": "1"
+        }
+      },
+      "SplineWorld": {
+        "start": "0x3bbd04",
+        "end": "0x3bbdc0",
+        "defines": {
+          "RANGE_SplineWorld": "1"
+        }
+      },
+      "SplinePrevious": {
+        "start": "0x3bb804",
+        "end": "0x3bb9b8",
+        "defines": {
+          "RANGE_SplinePrevious": "1",
+          "limits": "lbl_1_rodata_24908"
+        },
+        "flags": [
+          "-opt",
+          "noprop"
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "Code/Engine/Components/ComponentControl.cpp": {
+    "module": "rel",
+    "flags": [
+      "-use_lmw_stmw",
+      "on"
+    ],
+    "defines": {
+      "SetComponentDisabled": "fn_1_312C30",
+      "world": "lbl_1_bss_111C0",
+      "Resolve": "fn_1_1238F4",
+      "ReleaseName": "fn_1_ABC"
+    },
+    "units": {
+      "DisableNamedComponent": {
+        "start": "0x312c30",
+        "end": "0x312d4c"
+      }
+    }
+  }
+}

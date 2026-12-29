@@ -1,0 +1,114 @@
+{
+  "Code/Engine/Components/ParticleSystemControllerComponent.cpp": {
+    "module": "rel",
+    "defines": {
+      "properties": "lbl_1_bss_2CCE0",
+      "emitterType": "lbl_80767CE0",
+      "controllerType": "lbl_80767D50",
+      "systemType": "lbl_1_bss_FFF8",
+      "GetEmitters": "fn_1_36C8",
+      "GetRenderNode": "fn_1_296A48",
+      "InitComponent": "fn_1_1440B0",
+      "StopAnimations": "fn_804BF624",
+      "SetRemoveWhenDone": "fn_1_36A5E0",
+      "SetEmitterActive": "fn_1_36A440",
+      "ResetAllTimeControllers": "fn_1_369258",
+      "CalculateTimeUntilRestart": "fn_1_36AA24",
+      "VisitSystems": "fn_1_36A874",
+      "GetActiveInterpolator": "fn_804D27FC",
+      "ApplySpawnRate": "fn_803EA74C",
+      "RetainName": "fn_1_1128",
+      "ReleaseName": "fn_1_ABC",
+      "PrepareEmitters": "fn_1_369D64",
+      "NotifyMarkForRemoval": "fn_1_36A7A8",
+      "SetSegmentLength": "fn_1_36A824",
+      "SetRibbonMaxSegmentLenMultiplier": "fn_1_36A830",
+      "SetRandomRestartMultiplier": "fn_1_36AA1C",
+      "SetEmitterSpawnRate": "fn_1_36AB54",
+      "rootName": "lbl_1_bss_111BC",
+      "rootType": "lbl_807192E0",
+      "zero": "lbl_1_rodata_21348",
+      "GetUpdateComponent": "fn_1_1B1CF0",
+      "UpdateRoot": "fn_1_16CCAC",
+      "ResetControllers": "fn_1_15B4DC",
+      "StartAnimations": "fn_804BF484",
+      "nodeType": "lbl_80765AE0",
+      "particlesType": "lbl_80767F00",
+      "InsertSystem": "fn_1_36A204",
+      "RecursiveCollectParticleSystems": "fn_1_369FC8"
+    },
+    "units": {
+      "EmitterInit": {
+        "start": "0x369d64",
+        "end": "0x369dd8",
+        "defines": {
+          "RANGE_EmitterInit": "1"
+        }
+      },
+      "EmitterActive": {
+        "start": "0x36a440",
+        "end": "0x36a4bc",
+        "defines": {
+          "RANGE_EmitterActive": "1"
+        }
+      },
+      "EmitterRemove": {
+        "start": "0x36a5e0",
+        "end": "0x36a7a8",
+        "defines": {
+          "RANGE_EmitterRemove": "1"
+        },
+        "flags": [
+          "-use_lmw_stmw",
+          "on"
+        ]
+      },
+      "EmitterMark": {
+        "start": "0x36a7a8",
+        "end": "0x36a7e0",
+        "defines": {
+          "RANGE_EmitterMark": "1"
+        }
+      },
+      "EmitterRibbon": {
+        "start": "0x36a824",
+        "end": "0x36a874",
+        "defines": {
+          "RANGE_EmitterRibbon": "1"
+        }
+      },
+      "EmitterMultiplier": {
+        "start": "0x36aa1c",
+        "end": "0x36aa24",
+        "defines": {
+          "RANGE_EmitterMultiplier": "1"
+        }
+      },
+      "EmitterRate": {
+        "start": "0x36ab54",
+        "end": "0x36acb0",
+        "defines": {
+          "RANGE_EmitterRate": "1"
+        },
+        "flags": [
+          "-use_lmw_stmw",
+          "on"
+        ]
+      },
+      "EmitterReset": {
+        "start": "0x369258",
+        "end": "0x369390",
+        "defines": {
+          "RANGE_EmitterReset": "1"
+        }
+      },
+      "EmitterCollect": {
+        "start": "0x369fc8",
+        "end": "0x36a204",
+        "defines": {
+          "RANGE_EmitterCollect": "1"
+        }
+      }
+    }
+  }
+}

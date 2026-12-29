@@ -1,0 +1,117 @@
+{
+  "Code/Engine/Components/PhysicsJigsawComponent.cpp": {
+    "module": "rel",
+    "defines": {
+      "jigsawType": "lbl_1_bss_1D438",
+      "GetSceneGraph": "fn_1_1DA4C0",
+      "GetSceneObject": "fn_1_3516F0",
+      "BaseUpdate": "fn_1_37F98C",
+      "ProcessChanges": "fn_1_375930",
+      "GetJigsawRoot": "fn_1_374E24",
+      "ResetJigsaw": "fn_1_374124",
+      "UpdateParts": "fn_1_24B0D8",
+      "descriptors": "lbl_1_bss_2CFD0",
+      "ConstructJigsaw": "fn_1_371D18",
+      "RefreshJigsaw": "fn_1_373C64",
+      "ClearJigsawProperties": "fn_1_374040",
+      "CreateJigsaw": "fn_1_372B48",
+      "filterProperties": "lbl_1_bss_2D164",
+      "ApplyCollisionFilter": "fn_1_37EB2C",
+      "SetCollisionFilterSystemInfo": "fn_1_3741F0"
+    },
+    "units": {
+      "JigsawRoot": {
+        "start": "0x374e24",
+        "end": "0x374ec8",
+        "defines": {
+          "RANGE_JigsawRoot": "1"
+        },
+        "flags": []
+      },
+      "JigsawReset": {
+        "start": "0x374124",
+        "end": "0x374170",
+        "defines": {
+          "RANGE_JigsawReset": "1"
+        },
+        "flags": []
+      },
+      "JigsawRefresh": {
+        "start": "0x373c64",
+        "end": "0x373d14",
+        "defines": {
+          "RANGE_JigsawRefresh": "1"
+        },
+        "flags": []
+      },
+      "JigsawClear": {
+        "start": "0x374040",
+        "end": "0x374120",
+        "defines": {
+          "RANGE_JigsawClear": "1"
+        },
+        "flags": []
+      },
+      "JigsawCreate": {
+        "start": "0x372b48",
+        "end": "0x372bac",
+        "defines": {
+          "RANGE_JigsawCreate": "1"
+        },
+        "flags": []
+      },
+      "JigsawSystem": {
+        "start": "0x3741f0",
+        "end": "0x374290",
+        "defines": {
+          "RANGE_JigsawSystem": "1"
+        },
+        "flags": [
+          "-use_lmw_stmw",
+          "on"
+        ]
+      }
+    }
+  },
+  "Code/Engine/Components/PhysicsPhantomComponent.cpp": {
+    "module": "rel",
+    "defines": {
+      "world": "lbl_1_bss_111C0",
+      "phantomProperties": "lbl_1_bss_2D058",
+      "PreparePhantom": "fn_1_3778BC",
+      "NotifyPhantomAdded": "fn_1_3779A0",
+      "CreateOrLoadShapePhantom": "fn_1_377C88",
+      "UpdateSize": "fn_1_377B5C",
+      "FindSplineFollower": "fn_1_3DDCC",
+      "FindRotator": "fn_1_5EEAC",
+      "FindAnimationComponentGB": "fn_1_5F5C4",
+      "AddHavokSystemToWorld": "fn_1_377AA4",
+      "RemoveHavokSystemFromWorld": "fn_1_377B00",
+      "AddPhantom": "fn_802DD8AC",
+      "RemovePhantom": "fn_802DDAC0"
+    },
+    "units": {
+      "PhantomSetup": {
+        "start": "0x3778bc",
+        "end": "0x37799c",
+        "defines": {
+          "RANGE_PhantomSetup": "1"
+        }
+      },
+      "PhantomMembership": {
+        "start": "0x377aa4",
+        "end": "0x377b5c",
+        "defines": {
+          "RANGE_PhantomMembership": "1"
+        }
+      },
+      "PhantomNotify": {
+        "start": "0x3779a0",
+        "end": "0x377a38",
+        "defines": {
+          "RANGE_PhantomNotify": "1"
+        }
+      }
+    }
+  }
+}

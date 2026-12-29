@@ -1,0 +1,107 @@
+{
+  "Code/Engine/Components/ConversationComponent.cpp": {
+    "module": "rel",
+    "defines": {
+      "HandleConversationEvent": "fn_1_314238",
+      "NotifySequences": "fn_1_281DE0",
+      "MakeHandle": "fn_1_12397C",
+      "UnloadIconTexture": "fn_1_314600",
+      "GetPortraitTexture": "fn_1_3146B8",
+      "GetBeckonRadius": "fn_1_31470C",
+      "SetQuestGiver": "fn_1_3147B0",
+      "DisableAutoQuestGiver": "fn_1_3147D8",
+      "AutoQuestGiverDisabled": "fn_1_314800",
+      "GetFriendlyNameKey": "fn_1_314850",
+      "ReleaseName": "fn_1_ABC",
+      "RetainName": "fn_1_1128",
+      "SetConversationDisabled": "fn_1_314C18",
+      "GetCompanion": "fn_1_9FF50",
+      "properties": "lbl_1_bss_27F38",
+      "zero": "lbl_1_rodata_1A648",
+      "emptyName": "lbl_80696390",
+      "sequences": "lbl_1_bss_22A88",
+      "world": "lbl_1_bss_111C0",
+      "InitComponent": "fn_1_1440B0",
+      "Subscribe": "fn_1_1F2D74",
+      "LoadSequence": "fn_1_282958",
+      "AddSequence": "fn_1_2822CC",
+      "RemoveSequences": "fn_1_282398",
+      "AddRole": "fn_1_282608",
+      "RemoveRole": "fn_1_282644",
+      "RemoveComponent": "fn_1_143C04",
+      "InitializeConversation": "fn_1_313E54",
+      "RemoveConversation": "fn_1_314060",
+      "directory": "lbl_1_bss_1CFC8",
+      "eventTable": "lbl_1_data_9510"
+    },
+    "units": {
+      "ConversationEvent": {
+        "start": "0x314238",
+        "end": "0x3142a4",
+        "defines": {
+          "RANGE_ConversationEvent": "1"
+        }
+      },
+      "ConversationPortrait": {
+        "start": "0x314600",
+        "end": "0x314760",
+        "defines": {
+          "RANGE_ConversationPortrait": "1"
+        },
+        "flags": [
+          "-opt",
+          "noprop",
+          "-inline",
+          "noauto"
+        ]
+      },
+      "ConversationFlags": {
+        "start": "0x3147b0",
+        "end": "0x314850",
+        "defines": {
+          "RANGE_ConversationFlags": "1"
+        }
+      },
+      "ConversationFriendlyName": {
+        "start": "0x314850",
+        "end": "0x3149f4",
+        "defines": {
+          "RANGE_ConversationFriendlyName": "1"
+        },
+        "flags": [
+          "-use_lmw_stmw",
+          "on"
+        ]
+      },
+      "ConversationDisabled": {
+        "start": "0x314c18",
+        "end": "0x314c80",
+        "defines": {
+          "RANGE_ConversationDisabled": "1"
+        }
+      },
+      "ConversationInitialize": {
+        "start": "0x313e54",
+        "end": "0x314060",
+        "defines": {
+          "RANGE_ConversationInitialize": "1"
+        },
+        "flags": [
+          "-use_lmw_stmw",
+          "on"
+        ]
+      },
+      "ConversationRemove": {
+        "start": "0x314060",
+        "end": "0x3141ec",
+        "defines": {
+          "RANGE_ConversationRemove": "1"
+        },
+        "flags": [
+          "-use_lmw_stmw",
+          "on"
+        ]
+      }
+    }
+  }
+}

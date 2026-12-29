@@ -1,0 +1,248 @@
+{
+  "Code/Game/SceneApp/GameState.cpp": {
+    "module": "rel",
+    "pool": "lbl_1_rodata_115AC",
+    "defines": {
+      "ui": "lbl_1_bss_1CFDC",
+      "CallMovie": "fn_1_20B7F4",
+      "zero": "lbl_1_rodata_10B90",
+      "SetIgnoreLotCheck": "fn_1_1F7960",
+      "DestroyName": "fn_1_714",
+      "emptyName": "lbl_80696390",
+      "RetainName": "fn_1_1128",
+      "ReleaseName": "fn_1_ABC",
+      "Intern": "fn_8046F6C0",
+      "CompareNames": "fn_8050388C",
+      "eventTable": "lbl_1_data_9510",
+      "directory": "lbl_1_bss_1CFC8",
+      "SendEvent": "fn_1_1F3FCC",
+      "ConfigureState11": "fn_1_1F7978",
+      "SendStateEvent": "fn_1_1F79D0",
+      "ConfigureState8": "fn_1_1F7A20",
+      "ConfigureStateA00F": "fn_1_1F7A70",
+      "GetMapName": "fn_1_1F7BC8",
+      "GetMapArea": "fn_1_1F7C0C",
+      "PlayMovie": "fn_1_1F7C60",
+      "UnuseTurret": "fn_1_1F7D3C",
+      "SetPauseObjectives": "fn_1_1F7DEC",
+      "StartSequence": "fn_1_1F7E0C",
+      "SwitchStateImmediate": "fn_1_1F7EEC",
+      "SwitchState": "fn_1_1F7F5C",
+      "HasNoImmediateState": "fn_1_1F7F94",
+      "OnStateMessage": "fn_1_1F7FA8",
+      "SendStateMessage": "fn_1_1F8054",
+      "ApplySettings": "fn_1_1F758C",
+      "CallHud": "fn_1_20B450",
+      "GetInput": "fn_1_214F34",
+      "EnableReticles": "fn_1_218ACC",
+      "CallInt": "fn_1_20B4C8",
+      "CallBool": "fn_1_20B6F0",
+      "gameState": "lbl_1_bss_1CFCC",
+      "FormatText": "fn_1_650",
+      "GetPlayTime": "fn_1_1F7410",
+      "SetPlayTime": "fn_1_1F7490",
+      "ResetGameSettings": "fn_1_1F7568",
+      "InLevelSummaryScreen": "fn_1_1F76F4",
+      "ResetHud": "fn_1_1F78C8",
+      "SendCurrentCommand": "fn_1_1F8448",
+      "SetReticlesVisible": "fn_1_1F84F4",
+      "ShowCheckpoint": "fn_1_1F8568",
+      "SetCheckpointVisible": "fn_1_1F85B8",
+      "SetTempMovieData": "fn_1_1F8648",
+      "PlayTempMovie": "fn_1_1F86BC",
+      "world": "lbl_1_bss_111C0",
+      "RegisterEvent": "fn_1_1F3760",
+      "IsVisible": "fn_1_1F781C",
+      "BlockTicketHud": "fn_1_1F8640",
+      "TicketVisible": "fn_1_1F7844",
+      "RegisterPlayerEvents": "fn_1_1F8358",
+      "overlay": "lbl_1_bss_1CFE8",
+      "ClearOverlay": "fn_1_210360",
+      "SetHudVisible": "fn_1_1F7734",
+      "Script_StartSequence": "fn_1_1F8834"
+    },
+    "units": {
+      "StateOptions": {
+        "start": "0x1f7978",
+        "end": "0x1f79c8",
+        "defines": {
+          "RANGE_StateOptions": "1"
+        },
+        "flags": []
+      },
+      "StateEvents": {
+        "start": "0x1f79d0",
+        "end": "0x1f7ac4",
+        "defines": {
+          "RANGE_StateEvents": "1"
+        },
+        "flags": []
+      },
+      "StateMap": {
+        "start": "0x1f7bc8",
+        "end": "0x1f7c50",
+        "defines": {
+          "RANGE_StateMap": "1"
+        },
+        "flags": []
+      },
+      "StateExitTurret": {
+        "start": "0x1f7d3c",
+        "end": "0x1f7dec",
+        "defines": {
+          "RANGE_StateExitTurret": "1"
+        },
+        "flags": []
+      },
+      "StatePause": {
+        "start": "0x1f7dec",
+        "end": "0x1f7e0c",
+        "defines": {
+          "RANGE_StatePause": "1"
+        },
+        "flags": []
+      },
+      "StateSequence": {
+        "start": "0x1f7e0c",
+        "end": "0x1f7edc",
+        "defines": {
+          "RANGE_StateSequence": "1"
+        },
+        "flags": []
+      },
+      "StateSwitch": {
+        "start": "0x1f7eec",
+        "end": "0x1f7f74",
+        "defines": {
+          "RANGE_StateSwitch": "1"
+        },
+        "flags": []
+      },
+      "StateMessages": {
+        "start": "0x1f7f94",
+        "end": "0x1f80b0",
+        "defines": {
+          "RANGE_StateMessages": "1"
+        },
+        "flags": []
+      },
+      "StateTime": {
+        "start": "0x1f7410",
+        "end": "0x1f74ac",
+        "defines": {
+          "RANGE_StateTime": "1"
+        },
+        "flags": []
+      },
+      "StateResetSettings": {
+        "start": "0x1f7568",
+        "end": "0x1f758c",
+        "defines": {
+          "RANGE_StateResetSettings": "1"
+        },
+        "flags": []
+      },
+      "StateSummary": {
+        "start": "0x1f76f4",
+        "end": "0x1f7734",
+        "defines": {
+          "RANGE_StateSummary": "1"
+        },
+        "flags": []
+      },
+      "StateResetHud": {
+        "start": "0x1f78c8",
+        "end": "0x1f7960",
+        "defines": {
+          "RANGE_StateResetHud": "1"
+        },
+        "flags": []
+      },
+      "StateCommand": {
+        "start": "0x1f8448",
+        "end": "0x1f84ec",
+        "defines": {
+          "RANGE_StateCommand": "1"
+        },
+        "flags": []
+      },
+      "StateHud": {
+        "start": "0x1f84f4",
+        "end": "0x1f8610",
+        "defines": {
+          "RANGE_StateHud": "1"
+        },
+        "flags": []
+      },
+      "StateMovieData": {
+        "start": "0x1f8648",
+        "end": "0x1f86bc",
+        "defines": {
+          "RANGE_StateMovieData": "1"
+        },
+        "flags": []
+      },
+      "StateMoviePath": {
+        "start": "0x1f86bc",
+        "end": "0x1f871c",
+        "defines": {
+          "RANGE_StateMoviePath": "1"
+        },
+        "flags": []
+      },
+      "StateTicket": {
+        "start": "0x1f7844",
+        "end": "0x1f78a8",
+        "defines": {
+          "RANGE_StateTicket": "1"
+        },
+        "flags": []
+      },
+      "StateSubscribe": {
+        "start": "0x1f8358",
+        "end": "0x1f8448",
+        "defines": {
+          "RANGE_StateSubscribe": "1"
+        },
+        "flags": []
+      },
+      "StateVisibility": {
+        "start": "0x1f7734",
+        "end": "0x1f781c",
+        "defines": {
+          "RANGE_StateVisibility": "1"
+        },
+        "flags": []
+      },
+      "StateSequenceScript": {
+        "start": "0x1f8834",
+        "end": "0x1f89f4",
+        "defines": {
+          "RANGE_StateSequenceScript": "1",
+          "Count": "fn_1_278298",
+          "ScriptError": "fn_1_2782A0",
+          "InitMessage": "fn_1_146020",
+          "AppendString": "fn_1_146B50",
+          "AppendInt": "fn_1_1471D4",
+          "GetMessage": "fn_1_146AAC",
+          "ReleaseMessage": "fn_1_146064",
+          "ReleaseArgs": "fn_1_277AEC",
+          "PopHandle": "fn_1_278AA8",
+          "PopBool": "fn_1_27853C",
+          "PopName": "fn_1_278824",
+          "AppendUnsigned": "fn_1_147508",
+          "minimumArgs": "lbl_1_data_FE00"
+        },
+        "flags": []
+      },
+      "StateMovie": {
+        "start": "0x1f7c60",
+        "end": "0x1f7cc8",
+        "defines": {
+          "RANGE_StateMovie": "1"
+        },
+        "flags": []
+      }
+    }
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "Code/Engine/Components/HealthUpdate.cpp": {
+    "module": "rel",
+    "pool": "lbl_1_rodata_1A814",
+    "defines": {
+      "propertyRegistry": "lbl_1_bss_28264",
+      "healthSounds": "lbl_1_data_23E7C",
+      "GetCamera": "fn_1_B27C",
+      "GetSkeleton": "fn_1_CD0",
+      "SetInt": "fn_1_2F35D4",
+      "PlaySound": "fn_1_31C320",
+      "ReadCount": "fn_1_320B8C",
+      "SetHealth": "fn_1_320AE4",
+      "ValidateHealthUpdate": "fn_1_3243F0",
+      "GainHealth": "fn_1_324454",
+      "StepHealth": "fn_1_324140",
+      "settings": "lbl_1_bss_FFA8",
+      "infiniteLives": "lbl_1_bss_282C3",
+      "lower": "lbl_1_rodata_1A654",
+      "upper": "lbl_1_rodata_1A658",
+      "GetSetting": "fn_1_149F94",
+      "InitComponent": "fn_1_1440B0",
+      "InitTracking": "fn_1_3210A4",
+      "RegisterEvent": "fn_1_1F2D74",
+      "directory": "lbl_1_bss_1CFC8",
+      "eventTable": "lbl_1_data_9510",
+      "enabledDamageTypes": "lbl_1_bss_282B4",
+      "InitializeHealth": "fn_1_323F34",
+      "world": "lbl_1_bss_111C0",
+      "MakeHandle": "fn_1_12397C"
+    },
+    "units": {
+      "HealthValidation": {
+        "start": "0x3243f0",
+        "end": "0x324454",
+        "defines": {
+          "RANGE_HealthValidation": "1"
+        },
+        "flags": []
+      },
+      "HealthGain": {
+        "start": "0x324454",
+        "end": "0x324588",
+        "defines": {
+          "RANGE_HealthGain": "1"
+        },
+        "flags": [
+          "-opt",
+          "noprop"
+        ]
+      },
+      "HealthStep": {
+        "start": "0x324140",
+        "end": "0x3241ec",
+        "defines": {
+          "RANGE_HealthStep": "1"
+        },
+        "flags": []
+      },
+      "HealthInit": {
+        "start": "0x323f34",
+        "end": "0x324120",
+        "defines": {
+          "RANGE_HealthInit": "1"
+        },
+        "flags": []
+      }
+    }
+  }
+}

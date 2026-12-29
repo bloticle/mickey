@@ -22,6 +22,16 @@ The [child script handlers](../Code/Engine/Scripting/ChildEntityScripts.cpp) res
 * **Creation** at 0x31295C starts from the owner's position and rotation. A child with a parent component gets its parent set through that component. The detach branch sets the parent and then immediately clears it. A child without a parent component is added directly to the list only when detachment is off.
 * **Initialization** at 0x3120B0 reads template names one at a time and skips missing templates. The pending list keeps children until the notification pass at 0x312860. The intermediate event loop at 0x312704 remains a draft.
 
+## Following a script into the engine
+
+| Where to start | What to look for |
+| --- | --- |
+| [ForceSpawnThenParent](../Code/Engine/Scripting/TemplateSpawnerScripts.cpp) and [SetParent](../Code/Engine/Components/JPSTransformationComponent.cpp) | The script asks the spawner for one child. During normal play the parent setter checks whether the parent changed and whether the change is allowed before removing the old link. |
+| [TeamComponent](../Code/Engine/Components/TeamComponent.cpp) | Team 5 takes precedence and always counts as an opponent, even against another 5. Otherwise team 4 is neutral. The remaining pairs are opponents when exactly one member belongs to team 2. |
+| [PhysicsRigidBodyComponent](../Code/Engine/Components/PhysicsRigidBodyComponent.cpp) | Linear, point and angular impulses skip keyframed and fixed bodies. Each remaining body is activated before its motion interface receives the impulse. |
+| [SplineFollowerComponent](../Code/Engine/Components/SplineFollowerComponent.cpp) and [SplineKnotComponent](../Code/Engine/Components/SplineKnotComponent.cpp) | Follow the follower's segment changes into the knot code to see how it finds a previous segment and counts subdivisions on a branch. |
+| [SetComponentDisabled](../Code/Engine/Components/ComponentControl.cpp) | The handler compares interned name pointers and stops at the first matching component. Success and a missing target both return zero script values. |
+
 ## Interned names
 
 [Name.h](../Code/Engine/Name.h) shares the one-pointer name type across gameplay, scripting and the component registry.

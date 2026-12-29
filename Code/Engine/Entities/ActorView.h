@@ -10,7 +10,11 @@ struct Actor : Unresolved<0x100, 0x198, ComponentBase> {
     virtual int ComponentCount() = 0;
     virtual ActorComponent* ComponentAt(int) = 0;
 };
-struct Disableable : Unresolved<0x1F0, 0x2F0, NamedComponent> {
+struct ComponentIdentity : NamedComponent {
+    virtual ReturnedName GetComponentName() = 0;
+};
+struct ComponentState : Unresolved<0x1F4, 0x280, ComponentIdentity> {};
+struct Disableable : Unresolved<0x280, 0x2F0, ComponentState> {
     virtual void SetDisabled(bool) = 0;
 };
 struct Pausable : Unresolved<0x2F4, 0x2F8, Disableable> {

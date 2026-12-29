@@ -1,0 +1,98 @@
+{
+  "Code/Engine/Components/AttractRepelComponent.cpp": {
+    "module": "rel",
+    "defines": {
+      "StaticValidateTarget": "fn_1_2FC280",
+      "HasMovement": "fn_1_18AFEC",
+      "GetMovementPosition": "fn_1_18A2FC",
+      "StaticValidatePosition": "fn_1_2FC2FC",
+      "IsRepellent": "fn_1_2FC3D8",
+      "GetRadius": "fn_1_2FC5BC",
+      "GetPriority": "fn_1_2FC610",
+      "GetPreferredPosition": "fn_1_2FC65C",
+      "InsertHandle": "fn_1_4A290",
+      "AddStationaryAttractee": "fn_1_2FCCD8",
+      "RemoveStationaryAttractee": "fn_1_2FCCE8",
+      "Script_FindNearestAttraction": "fn_1_2FCED0",
+      "FindNearestAttractionToEntity": "fn_1_2FC7A4",
+      "properties": "lbl_1_bss_279B8",
+      "zero": "lbl_1_rodata_1A648",
+      "targetThreshold": "lbl_1_rodata_1A670",
+      "expectedArgs": "lbl_1_data_18A14",
+      "Count": "fn_1_278298",
+      "ScriptError": "fn_1_2782A0",
+      "InitMessage": "fn_1_146020",
+      "AppendString": "fn_1_146B50",
+      "AppendInt": "fn_1_1471D4",
+      "GetMessage": "fn_1_146AAC",
+      "ReleaseMessage": "fn_1_146064",
+      "ReleaseArgs": "fn_1_277AEC",
+      "PopHandle": "fn_1_278AA8",
+      "world": "lbl_1_bss_111C0",
+      "Resolve": "fn_1_1238F4",
+      "PushInt": "fn_1_27830C",
+      "PushHandle": "fn_1_278410",
+      "MakeHandle": "fn_1_12397C",
+      "InitializeAttraction": "fn_1_2FC1C4",
+      "InitComponent": "fn_1_1440B0",
+      "Register": "fn_1_3311AC"
+    },
+    "units": {
+      "AttractValidate": {
+        "start": "0x2fc280",
+        "end": "0x2fc2fc",
+        "defines": {
+          "RANGE_AttractValidate": "1"
+        }
+      },
+      "AttractRepels": {
+        "start": "0x2fc3d8",
+        "end": "0x2fc428",
+        "defines": {
+          "RANGE_AttractRepels": "1"
+        }
+      },
+      "AttractProperties": {
+        "start": "0x2fc5bc",
+        "end": "0x2fc6ac",
+        "defines": {
+          "RANGE_AttractProperties": "1"
+        }
+      },
+      "AttractStationary": {
+        "start": "0x2fccd8",
+        "end": "0x2fcd64",
+        "defines": {
+          "RANGE_AttractStationary": "1"
+        },
+        "flags": [
+          "-opt",
+          "nocse"
+        ]
+      },
+      "Script_FindNearestAttraction": {
+        "start": "0x2fced0",
+        "end": "0x2fd09c",
+        "defines": {
+          "RANGE_Script_FindNearestAttraction": "1"
+        },
+        "flags": [
+          "-opt",
+          "noprop"
+        ]
+      },
+      "AttractInitialize": {
+        "start": "0x2fc1c4",
+        "end": "0x2fc248",
+        "defines": {
+          "RANGE_AttractInitialize": "1"
+        },
+        "flags": [
+          "-opt",
+          "nocse"
+        ]
+      }
+    },
+    "pool": "lbl_1_rodata_1A814"
+  }
+}

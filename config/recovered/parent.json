@@ -1,0 +1,123 @@
+{
+  "Code/Engine/Components/JPSTransformationComponent.cpp": {
+    "module": "rel",
+    "defines": {
+      "FindHandle": "fn_1_3536A0",
+      "RemoveHandle": "fn_1_35366C",
+      "InsertHandle": "fn_1_4A290",
+      "AddAttached": "fn_1_353574",
+      "RemoveAttached": "fn_1_353628",
+      "ReadParent": "fn_1_124424",
+      "GetTarget": "fn_1_3536E4",
+      "WriteParent": "fn_1_124418",
+      "SetParent": "fn_1_353764",
+      "GetParentLink": "fn_1_54988",
+      "GetChildren": "fn_1_3620",
+      "AddChild": "fn_1_312AB0",
+      "RemoveChild": "fn_1_312B84",
+      "SetupParent": "fn_1_353AA0",
+      "OnEntityAttached": "fn_1_298BE0",
+      "ClearParent": "fn_1_353C80",
+      "AllowedToTakeRuntimeParentEntity": "fn_1_353D9C",
+      "GetBoneAttachName": "fn_1_353924",
+      "WriteBoneName": "fn_1_1242A4",
+      "SetBoneAttachName": "fn_1_35392C",
+      "GetTaskGroup": "fn_1_1EFF50",
+      "UpdateAttachedEntityTaskGroups": "fn_1_144F10",
+      "GetIncompatibleComponent": "fn_1_1BB14",
+      "GetFollower": "fn_1_3DDAC",
+      "OwnerGroup": "fn_1_1EDCE4",
+      "ClearAttachmentListeners": "fn_1_355FC0",
+      "Detach": "fn_1_35601C",
+      "RefreshAttachment": "fn_1_353ECC",
+      "UpdateWorldTransform": "fn_1_35419C",
+      "SetParentWithoutBone": "fn_1_3539D4",
+      "UpdateTaskGroup": "fn_1_353A28",
+      "MakeHandle": "fn_1_12397C",
+      "Resolve": "fn_1_1238F4",
+      "ReleaseName": "fn_1_ABC",
+      "ResetTransform": "fn_804C026C",
+      "emptyName": "lbl_80696390",
+      "world": "lbl_1_bss_111C0",
+      "IncRef": "fn_80159C74",
+      "DecRef": "fn_80159CF4",
+      "SetAttachmentListeners": "fn_1_355F74",
+      "InitBoneAttachment": "fn_1_3560DC"
+    },
+    "units": {
+      "AttachHandle": {
+        "start": "0x353574",
+        "end": "0x353628",
+        "defines": {
+          "RANGE_AttachHandle": "1"
+        },
+        "flags": [
+          "-opt",
+          "nocse"
+        ]
+      },
+      "DetachHandle": {
+        "start": "0x353628",
+        "end": "0x3536e4",
+        "defines": {
+          "RANGE_DetachHandle": "1"
+        }
+      },
+      "AssignParent": {
+        "start": "0x353764",
+        "end": "0x353924",
+        "defines": {
+          "RANGE_AssignParent": "1"
+        }
+      },
+      "ParentBone": {
+        "start": "0x35392c",
+        "end": "0x3539a4",
+        "defines": {
+          "RANGE_ParentBone": "1"
+        }
+      },
+      "ParentTask": {
+        "start": "0x3539d4",
+        "end": "0x353aa0",
+        "defines": {
+          "RANGE_ParentTask": "1"
+        }
+      },
+      "ParentClear": {
+        "start": "0x353c80",
+        "end": "0x353d9c",
+        "defines": {
+          "RANGE_ParentClear": "1"
+        }
+      },
+      "ParentPermission": {
+        "start": "0x353d9c",
+        "end": "0x353ecc",
+        "defines": {
+          "RANGE_ParentPermission": "1"
+        }
+      },
+      "ParentListeners": {
+        "start": "0x355f74",
+        "end": "0x35601c",
+        "defines": {
+          "RANGE_ParentListeners": "1"
+        }
+      },
+      "ParentDetachBone": {
+        "start": "0x35601c",
+        "end": "0x35613c",
+        "defines": {
+          "RANGE_ParentDetachBone": "1"
+        },
+        "flags": [
+          "-inline",
+          "noauto",
+          "-opt",
+          "noprop"
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "Code/Engine/Scripting/TemplateSpawnerScripts.cpp": {
+    "module": "rel",
+    "defines": {
+      "Count": "fn_1_278298",
+      "ScriptError": "fn_1_2782A0",
+      "InitMessage": "fn_1_146020",
+      "AppendString": "fn_1_146B50",
+      "AppendInt": "fn_1_1471D4",
+      "GetMessage": "fn_1_146AAC",
+      "ReleaseMessage": "fn_1_146064",
+      "ReleaseArgs": "fn_1_277AEC",
+      "PopHandle": "fn_1_278AA8",
+      "world": "lbl_1_bss_111C0",
+      "Resolve": "fn_1_1238F4",
+      "PushInt": "fn_1_27830C",
+      "PushHandle": "fn_1_278410",
+      "PopInt": "fn_1_2786C8",
+      "PopFloat": "fn_1_278750",
+      "GetSpawner": "fn_1_77A70",
+      "Spawn": "fn_1_3CC780",
+      "PushSpawned": "fn_1_3C9AC0",
+      "ReleaseSpawned": "fn_1_A60",
+      "SpawnOne": "fn_1_3CBE28",
+      "GetParentLink": "fn_1_54988",
+      "SetParent": "fn_1_353764",
+      "NewTable": "fn_1_277ED8",
+      "SetTable": "fn_1_277EE8",
+      "PushSpawnedTable": "fn_1_3C9AC4",
+      "Script_ForceSpawn": "fn_1_3C98F0",
+      "Script_ForceSpawnThenParent": "fn_1_3C9B54"
+    },
+    "units": {
+      "Script_ForceSpawn": {
+        "start": "0x3c98f0",
+        "end": "0x3c9ac0",
+        "defines": {
+          "RANGE_Script_ForceSpawn": "1",
+          "expectedArgs": "lbl_1_data_33A5C"
+        }
+      },
+      "SpawnedTable": {
+        "start": "0x3c9ac4",
+        "end": "0x3c9b54",
+        "defines": {
+          "RANGE_SpawnedTable": "1",
+          "expectedArgs": "lbl_1_data_33A5C"
+        }
+      },
+      "Script_ForceSpawnThenParent": {
+        "start": "0x3c9b54",
+        "end": "0x3c9d14",
+        "defines": {
+          "RANGE_Script_ForceSpawnThenParent": "1",
+          "expectedArgs": "lbl_1_data_33A60"
+        }
+      }
+    },
+    "pool": "lbl_1_rodata_24A38"
+  }
+}
