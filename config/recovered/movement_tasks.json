@@ -1,0 +1,332 @@
+{
+  "Code/Game/AI/FindSafePlace.cpp": {
+    "module": "rel",
+    "defines": {
+      "zero": "lbl_1_rodata_10B90",
+      "unlimited": "lbl_1_rodata_10BE0",
+      "speedKey": "lbl_1_bss_360E4",
+      "managerType": "lbl_1_bss_45DCC",
+      "queryType": "lbl_1_data_134D8",
+      "emptyLocation": "lbl_1_bss_564D0",
+      "allocator": "lbl_1_bss_4E1BC",
+      "onAllocation": "lbl_1_bss_4E1C0",
+      "engine": "lbl_1_bss_5A108",
+      "FindLimit": "fn_1_45F850",
+      "Stop": "fn_1_18F4A4",
+      "Reset": "fn_1_18F4E8",
+      "ConstructPathQuery": "fn_1_1BFDD8",
+      "InitQueryBase": "fn_1_47164C",
+      "SetupQueryBase": "fn_1_471794",
+      "GetManager": "fn_1_46C7D8"
+    },
+    "units": {
+      "AddDangerEntity": {
+        "start": "0x1bf4dc",
+        "end": "0x1bf564",
+        "defines": {
+          "RANGE_AddDangerEntity": "1",
+          "AddDangerEntity": "fn_1_1BF4DC"
+        }
+      },
+      "SetDangerSpeed": {
+        "start": "0x1bfa2c",
+        "end": "0x1bfabc",
+        "defines": {
+          "RANGE_SetDangerSpeed": "1",
+          "SetDangerSpeed": "fn_1_1BFA2C"
+        }
+      },
+      "NeedsSafePlace": {
+        "start": "0x1bfbb8",
+        "end": "0x1bfbec",
+        "defines": {
+          "RANGE_NeedsSafePlace": "1",
+          "NeedsSafePlace": "fn_1_1BFBB8"
+        }
+      },
+      "HasSafePlace": {
+        "start": "0x1bfbec",
+        "end": "0x1bfc04",
+        "defines": {
+          "RANGE_HasSafePlace": "1",
+          "HasSafePlace": "fn_1_1BFBEC"
+        }
+      },
+      "UpdateEscape": {
+        "start": "0x1bfc04",
+        "end": "0x1bfccc",
+        "defines": {
+          "RANGE_UpdateEscape": "1",
+          "UpdateEscape": "fn_1_1BFC04"
+        }
+      },
+      "CreatePathQuery": {
+        "start": "0x1bfd60",
+        "end": "0x1bfdd8",
+        "defines": {
+          "RANGE_CreatePathQuery": "1",
+          "CreatePathQuery": "fn_1_1BFD60"
+        }
+      },
+      "ConstructPathQuery": {
+        "start": "0x1bfdd8",
+        "end": "0x1bfe54",
+        "defines": {
+          "RANGE_ConstructPathQuery": "1",
+          "ConstructPathQuery": "fn_1_1BFDD8"
+        }
+      },
+      "SetupPathQuery": {
+        "start": "0x1bfeb8",
+        "end": "0x1bff10",
+        "defines": {
+          "RANGE_SetupPathQuery": "1",
+          "SetupPathQuery": "fn_1_1BFEB8"
+        }
+      }
+    }
+  },
+  "Code/Game/AI/BehaviorEntries.cpp": {
+    "module": "rel",
+    "defines": {
+      "zero": "lbl_1_rodata_10B90",
+      "attackFlag": "lbl_1_data_FD04",
+      "GetSkeleton": "fn_1_CD0",
+      "SendAnimationEvent": "fn_1_2F32BC",
+      "FindEntry": "fn_1_1BB030"
+    },
+    "units": {
+      "ResetAnimationTimer": {
+        "start": "0x1ae264",
+        "end": "0x1ae2d0",
+        "defines": {
+          "RANGE_ResetAnimationTimer": "1",
+          "ResetAnimationTimer": "fn_1_1AE264"
+        }
+      },
+      "SetAttackFlag": {
+        "start": "0x1b1190",
+        "end": "0x1b11e4",
+        "defines": {
+          "RANGE_SetAttackFlag": "1",
+          "SetAttackFlag": "fn_1_1B1190"
+        }
+      },
+      "ResetReaction": {
+        "start": "0x1b9368",
+        "end": "0x1b93ac",
+        "defines": {
+          "RANGE_ResetReaction": "1",
+          "ResetReaction": "fn_1_1B9368"
+        }
+      },
+      "UpdateReaction": {
+        "start": "0x1b93ac",
+        "end": "0x1b9470",
+        "defines": {
+          "RANGE_UpdateReaction": "1",
+          "UpdateReaction": "fn_1_1B93AC"
+        }
+      },
+      "GetEntryRange": {
+        "start": "0x1baed8",
+        "end": "0x1baf54",
+        "defines": {
+          "RANGE_GetEntryRange": "1",
+          "GetEntryRange": "fn_1_1BAED8"
+        }
+      },
+      "SetEntryRange": {
+        "start": "0x1baf54",
+        "end": "0x1bafbc",
+        "defines": {
+          "RANGE_SetEntryRange": "1",
+          "SetEntryRange": "fn_1_1BAF54"
+        }
+      },
+      "GetEntryPosition": {
+        "start": "0x1bafbc",
+        "end": "0x1bb030",
+        "defines": {
+          "RANGE_GetEntryPosition": "1",
+          "GetEntryPosition": "fn_1_1BAFBC"
+        }
+      },
+      "FindEntry": {
+        "start": "0x1bb030",
+        "end": "0x1bb074",
+        "defines": {
+          "RANGE_FindEntry": "1",
+          "FindEntry": "fn_1_1BB030"
+        }
+      },
+      "FindSecondaryEntry": {
+        "start": "0x1bb074",
+        "end": "0x1bb0b8",
+        "defines": {
+          "RANGE_FindSecondaryEntry": "1",
+          "FindSecondaryEntry": "fn_1_1BB074"
+        }
+      },
+      "EnableEntry": {
+        "start": "0x1bd7c4",
+        "end": "0x1bd838",
+        "defines": {
+          "RANGE_EnableEntry": "1",
+          "EnableEntry": "fn_1_1BD7C4"
+        }
+      }
+    }
+  },
+  "Code/Game/AI/PathTraversal.cpp": {
+    "module": "rel",
+    "defines": {
+      "zero": "lbl_1_rodata_10B90",
+      "invalid": "lbl_1_rodata_10BE0"
+    },
+    "units": {
+      "ResetSearch": {
+        "start": "0x1c6c04",
+        "end": "0x1c6c4c",
+        "defines": {
+          "RANGE_ResetSearch": "1",
+          "ResetSearch": "fn_1_1C6C04"
+        }
+      },
+      "VisitPath_1C89EC": {
+        "start": "0x1c89ec",
+        "end": "0x1c8a4c",
+        "defines": {
+          "RANGE_VisitPath": "1",
+          "VisitPath": "fn_1_1C89EC"
+        }
+      },
+      "VisitPath": {
+        "start": "0x1c195c",
+        "end": "0x1c19bc",
+        "defines": {
+          "RANGE_VisitPath": "1",
+          "VisitPath": "fn_1_1C195C"
+        }
+      }
+    }
+  },
+  "Code/Game/AI/MovementTasks.cpp": {
+    "module": "rel",
+    "defines": {
+      "zero": "lbl_1_rodata_10B90",
+      "invalid": "lbl_1_rodata_10BE0",
+      "taskType": "lbl_1_data_14C68",
+      "facingType": "lbl_1_data_14C48",
+      "approachType": "lbl_1_data_14C08",
+      "pursuitType": "lbl_1_data_14BE8",
+      "InitTask": "fn_1_197858",
+      "InitEvents": "fn_1_183790",
+      "groupType": "lbl_1_data_14B4C",
+      "GetMovement": "fn_1_18AFE8",
+      "StopMoving": "fn_1_18F580",
+      "ResetMovement": "fn_1_18ECE4",
+      "ReleasePath": "fn_1_18E4D4",
+      "EndPursuit": "fn_1_1987EC",
+      "EvaluateFacing": "fn_1_197B50"
+    },
+    "units": {
+      "InitTask": {
+        "start": "0x197858",
+        "end": "0x1978a0",
+        "defines": {
+          "RANGE_InitTask": "1",
+          "InitTask": "fn_1_197858"
+        }
+      },
+      "FacePosition": {
+        "start": "0x19791c",
+        "end": "0x197988",
+        "defines": {
+          "RANGE_FacePosition": "1",
+          "FacePosition": "fn_1_19791C"
+        }
+      },
+      "FaceActor": {
+        "start": "0x197988",
+        "end": "0x1979e4",
+        "defines": {
+          "RANGE_FaceActor": "1",
+          "FaceActor": "fn_1_197988"
+        }
+      },
+      "FaceAngle": {
+        "start": "0x1979e4",
+        "end": "0x197a38",
+        "defines": {
+          "RANGE_FaceAngle": "1",
+          "FaceAngle": "fn_1_1979E4"
+        }
+      },
+      "InitApproach": {
+        "start": "0x198008",
+        "end": "0x198094",
+        "defines": {
+          "RANGE_InitApproach": "1",
+          "InitApproach": "fn_1_198008"
+        }
+      },
+      "InitPursuit": {
+        "start": "0x19857c",
+        "end": "0x198608",
+        "defines": {
+          "RANGE_InitPursuit": "1",
+          "InitPursuit": "fn_1_19857C"
+        }
+      },
+      "CheckFacing": {
+        "start": "0x197b2c",
+        "end": "0x197b50",
+        "defines": {
+          "RANGE_CheckFacing": "1",
+          "CheckFacing": "fn_1_197B2C"
+        }
+      },
+      "ExitMove": {
+        "start": "0x197f9c",
+        "end": "0x197fe8",
+        "defines": {
+          "RANGE_ExitMove": "1",
+          "ExitMove": "fn_1_197F9C"
+        }
+      },
+      "ExitApproach": {
+        "start": "0x1984ac",
+        "end": "0x198540",
+        "defines": {
+          "RANGE_ExitApproach": "1",
+          "ExitApproach": "fn_1_1984AC"
+        }
+      },
+      "SetApproachPosition": {
+        "start": "0x198560",
+        "end": "0x19857c",
+        "defines": {
+          "RANGE_SetApproachPosition": "1",
+          "SetApproachPosition": "fn_1_198560"
+        }
+      },
+      "UpdatePursuit": {
+        "start": "0x198790",
+        "end": "0x1987ec",
+        "defines": {
+          "RANGE_UpdatePursuit": "1",
+          "UpdatePursuit": "fn_1_198790"
+        }
+      },
+      "InitTaskGroup": {
+        "start": "0x1988b0",
+        "end": "0x198910",
+        "defines": {
+          "RANGE_InitTaskGroup": "1",
+          "InitTaskGroup": "fn_1_1988B0"
+        }
+      }
+    }
+  }
+}

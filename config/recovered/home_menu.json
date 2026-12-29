@@ -1,0 +1,448 @@
+{
+  "Code/Game/SceneApp/HomeButtonMenu.cpp": {
+    "module": "rel",
+    "defines": {
+      "GetInput": "fn_1_214F34",
+      "OverrideFeedback": "fn_1_218AB4",
+      "zero": "lbl_1_rodata_10B90",
+      "homeMenu": "lbl_1_bss_1D240",
+      "errorManager": "lbl_1_bss_1D238",
+      "otherSystem": "lbl_1_bss_1D260",
+      "pauseSystem": "lbl_1_bss_1E4E8",
+      "SuspendSystem": "fn_1_257930",
+      "ResumeSystem": "fn_1_25794C",
+      "AudioSuspend": "fn_1_1D9580",
+      "AudioPause": "fn_1_1D9338",
+      "AudioResume": "fn_1_1D9468",
+      "AudioUnpause": "fn_1_1D9630",
+      "SetPaused": "fn_1_226E30",
+      "GetThread": "fn_1_21954",
+      "graphicsSystem": "lbl_1_bss_10E18",
+      "FindGraphics": "fn_1_218C4",
+      "SyncGraphics": "fn_1_1740BC",
+      "GXWait": "fn_805B1C60",
+      "GetMainBlock": "fn_1_173DA8",
+      "GetBlockSize": "fn_1_173DB0",
+      "Allocate": "fn_8050031C",
+      "Free": "fn_8050063C",
+      "Available": "fn_805041F4",
+      "sharedMemory": "lbl_80768D28",
+      "SaveBlock": "fn_1_21E648",
+      "RestoreBlock": "fn_1_21E744",
+      "WaitFile": "fn_802FED20",
+      "Pump": "fn_80006F4C",
+      "CloseFile": "fn_802FEF54",
+      "StartSound": "fn_8062A4A0",
+      "SoundMode": "fn_803785A0",
+      "CreateMenu": "fn_8062A1D0",
+      "InitMenu": "fn_8062A360",
+      "EnableMenu": "fn_8062A430",
+      "MenuTick": "fn_8062A390",
+      "MenuUpdate": "fn_8062A510",
+      "MenuDraw": "fn_8062A3D0",
+      "SetupGraphics": "fn_1_21C884",
+      "CopyFrame": "fn_805B2FC0",
+      "SetFrame": "fn_805AB8E0",
+      "FlushVideo": "fn_805AB7C0",
+      "WaitVideo": "fn_805AA800",
+      "GetReset": "fn_8000D0EC",
+      "GetPower": "fn_8000D0F8",
+      "SetReset": "fn_8000D0D4",
+      "SetPower": "fn_8000D0E0",
+      "GetAudioState": "fn_80006F3C",
+      "DestroyHeap": "fn_805CA520",
+      "HeapAlloc": "fn_805CA550",
+      "HeapFree": "fn_805CA600",
+      "EndDiscError": "fn_1_21B930",
+      "AllocateError": "fn_1_21B9BC",
+      "FreeError": "fn_1_21B9D4",
+      "BeginHome": "fn_1_21BE54",
+      "UpdateHome": "fn_1_21BEE8",
+      "ReserveMemory": "fn_1_21C06C",
+      "ReleaseMemory": "fn_1_21C1BC",
+      "AllocateAsset": "fn_1_21C26C",
+      "ReadAsset": "fn_1_21C2E4",
+      "WaitAssets": "fn_1_21C3A0",
+      "LoadSound": "fn_1_21C628",
+      "PlaySound": "fn_1_21C684",
+      "OnSound": "fn_1_21C6A0",
+      "InitControllers": "fn_1_21C6D0",
+      "ReadControllers": "fn_1_21C754",
+      "RestoreControllers": "fn_1_21C850",
+      "DrawHome": "fn_1_21CC4C",
+      "InstallCallbacks": "fn_1_21CCB8",
+      "RestoreCallbacks": "fn_1_21CD08",
+      "CheckExit": "fn_1_21CD40",
+      "OnReset": "fn_1_21CD60",
+      "OnPower": "fn_1_21CD74",
+      "ReleaseIcon": "fn_1_21D490",
+      "CheckIcon": "fn_1_21D614",
+      "SetupHome": "fn_1_21C418",
+      "QueueIcon": "fn_1_21D4C8"
+    },
+    "units": {
+      "SceneUIEndDiscError": {
+        "start": "0x21b930",
+        "end": "0x21b9bc",
+        "defines": {
+          "RANGE_SceneUIEndDiscError": "1"
+        },
+        "flags": []
+      },
+      "SceneUIAllocateError": {
+        "start": "0x21b9bc",
+        "end": "0x21b9d4",
+        "defines": {
+          "RANGE_SceneUIAllocateError": "1"
+        },
+        "flags": []
+      },
+      "SceneUIFreeError": {
+        "start": "0x21b9d4",
+        "end": "0x21b9e8",
+        "defines": {
+          "RANGE_SceneUIFreeError": "1"
+        },
+        "flags": []
+      },
+      "SceneUIBeginHome": {
+        "start": "0x21be54",
+        "end": "0x21bee8",
+        "defines": {
+          "RANGE_SceneUIBeginHome": "1"
+        },
+        "flags": []
+      },
+      "SceneUIUpdateHome": {
+        "start": "0x21bee8",
+        "end": "0x21bf30",
+        "defines": {
+          "RANGE_SceneUIUpdateHome": "1"
+        },
+        "flags": []
+      },
+      "SceneUIReserveMemory": {
+        "start": "0x21c06c",
+        "end": "0x21c1bc",
+        "defines": {
+          "RANGE_SceneUIReserveMemory": "1"
+        },
+        "flags": [
+          "-opt",
+          "noprop"
+        ]
+      },
+      "SceneUIReleaseMemory": {
+        "start": "0x21c1bc",
+        "end": "0x21c26c",
+        "defines": {
+          "RANGE_SceneUIReleaseMemory": "1"
+        },
+        "flags": [
+          "-opt",
+          "noprop"
+        ]
+      },
+      "SceneUIAllocateAsset": {
+        "start": "0x21c26c",
+        "end": "0x21c2e4",
+        "defines": {
+          "RANGE_SceneUIAllocateAsset": "1"
+        },
+        "flags": []
+      },
+      "SceneUIWaitAssets": {
+        "start": "0x21c3a0",
+        "end": "0x21c418",
+        "defines": {
+          "RANGE_SceneUIWaitAssets": "1"
+        },
+        "flags": []
+      },
+      "SceneUILoadSound": {
+        "start": "0x21c628",
+        "end": "0x21c684",
+        "defines": {
+          "RANGE_SceneUILoadSound": "1"
+        },
+        "flags": []
+      },
+      "SceneUIPlaySound": {
+        "start": "0x21c684",
+        "end": "0x21c69c",
+        "defines": {
+          "RANGE_SceneUIPlaySound": "1"
+        },
+        "flags": []
+      },
+      "SceneUIOnSound": {
+        "start": "0x21c6a0",
+        "end": "0x21c6d0",
+        "defines": {
+          "RANGE_SceneUIOnSound": "1"
+        },
+        "flags": []
+      },
+      "SceneUIInitControllers": {
+        "start": "0x21c6d0",
+        "end": "0x21c754",
+        "defines": {
+          "RANGE_SceneUIInitControllers": "1"
+        },
+        "flags": []
+      },
+      "SceneUIRestoreControllers": {
+        "start": "0x21c850",
+        "end": "0x21c884",
+        "defines": {
+          "RANGE_SceneUIRestoreControllers": "1"
+        },
+        "flags": []
+      },
+      "SceneUIDrawHome": {
+        "start": "0x21cc4c",
+        "end": "0x21ccb8",
+        "defines": {
+          "RANGE_SceneUIDrawHome": "1"
+        },
+        "flags": []
+      },
+      "SceneUIInstallCallbacks": {
+        "start": "0x21ccb8",
+        "end": "0x21cd08",
+        "defines": {
+          "RANGE_SceneUIInstallCallbacks": "1"
+        },
+        "flags": []
+      },
+      "SceneUIRestoreCallbacks": {
+        "start": "0x21cd08",
+        "end": "0x21cd40",
+        "defines": {
+          "RANGE_SceneUIRestoreCallbacks": "1"
+        },
+        "flags": []
+      },
+      "SceneUIOnReset": {
+        "start": "0x21cd60",
+        "end": "0x21cd74",
+        "defines": {
+          "RANGE_SceneUIOnReset": "1"
+        },
+        "flags": []
+      },
+      "SceneUIOnPower": {
+        "start": "0x21cd74",
+        "end": "0x21cd88",
+        "defines": {
+          "RANGE_SceneUIOnPower": "1"
+        },
+        "flags": []
+      },
+      "SceneUIReleaseIcon": {
+        "start": "0x21d490",
+        "end": "0x21d4c8",
+        "defines": {
+          "RANGE_SceneUIReleaseIcon": "1"
+        },
+        "flags": []
+      },
+      "SceneUICheckIcon": {
+        "start": "0x21d614",
+        "end": "0x21d630",
+        "defines": {
+          "RANGE_SceneUICheckIcon": "1"
+        },
+        "flags": []
+      },
+      "SceneUIQueueIcon": {
+        "start": "0x21d4c8",
+        "end": "0x21d614",
+        "defines": {
+          "RANGE_SceneUIQueueIcon": "1"
+        },
+        "flags": [
+          "-use_lmw_stmw",
+          "on"
+        ]
+      }
+    },
+    "pool": "lbl_1_rodata_115AC"
+  },
+  "Code/Game/SceneApp/SystemMessages.cpp": {
+    "module": "rel",
+    "defines": {
+      "RetainName": "fn_1_1128",
+      "ReleaseName": "fn_1_ABC",
+      "RegisterEvent": "fn_1_1F2D74",
+      "UnregisterEvent": "fn_1_1F3760",
+      "Broadcast": "fn_1_1F3FCC",
+      "eventTable": "lbl_1_data_9510",
+      "directory": "lbl_1_bss_1CFC8",
+      "handlers": "lbl_1_bss_1CFCC",
+      "SetMessage": "fn_1_1F7978",
+      "Log": "fn_80007274",
+      "InitBase": "fn_1_2B1E20",
+      "systemDispatch": "lbl_1_data_11190",
+      "GetSetting": "fn_1_149F94",
+      "settings": "lbl_1_bss_FFA8",
+      "lower": "lbl_1_rodata_10BDC",
+      "upper": "lbl_1_rodata_10BE0",
+      "homeMenu": "lbl_1_bss_1D240",
+      "DisableMenus": "fn_1_1F79C8",
+      "EnableMenus": "fn_1_1F79D0",
+      "InitSystemMessage": "fn_1_21D7E0",
+      "SetAnswers": "fn_1_21D85C",
+      "OpenMessage": "fn_1_21D920",
+      "CloseMessage": "fn_1_21D9E8",
+      "MessageClosed": "fn_1_21DA84",
+      "SetResult": "fn_1_21DB04",
+      "InitQueue": "fn_1_21DB4C",
+      "Enqueue": "fn_1_21DBE8",
+      "Dequeue": "fn_1_21DCA8",
+      "HasMessage": "fn_1_21DD8C",
+      "StepMessages": "fn_1_21DDD4"
+    },
+    "units": {
+      "SceneUIInitSystemMessage": {
+        "start": "0x21d7e0",
+        "end": "0x21d85c",
+        "defines": {
+          "RANGE_SceneUIInitSystemMessage": "1"
+        },
+        "flags": []
+      },
+      "SceneUISetAnswers": {
+        "start": "0x21d85c",
+        "end": "0x21d8f0",
+        "defines": {
+          "RANGE_SceneUISetAnswers": "1"
+        },
+        "flags": []
+      },
+      "SceneUIOpenMessage": {
+        "start": "0x21d920",
+        "end": "0x21d9e8",
+        "defines": {
+          "RANGE_SceneUIOpenMessage": "1"
+        },
+        "flags": []
+      },
+      "SceneUICloseMessage": {
+        "start": "0x21d9e8",
+        "end": "0x21da84",
+        "defines": {
+          "RANGE_SceneUICloseMessage": "1"
+        },
+        "flags": []
+      },
+      "SceneUIMessageClosed": {
+        "start": "0x21da84",
+        "end": "0x21db04",
+        "defines": {
+          "RANGE_SceneUIMessageClosed": "1"
+        },
+        "flags": []
+      },
+      "SceneUISetResult": {
+        "start": "0x21db04",
+        "end": "0x21db4c",
+        "defines": {
+          "RANGE_SceneUISetResult": "1"
+        },
+        "flags": []
+      },
+      "SceneUIInitQueue": {
+        "start": "0x21db4c",
+        "end": "0x21dba4",
+        "defines": {
+          "RANGE_SceneUIInitQueue": "1"
+        },
+        "flags": []
+      },
+      "SceneUIEnqueue": {
+        "start": "0x21dbe8",
+        "end": "0x21dca8",
+        "defines": {
+          "RANGE_SceneUIEnqueue": "1"
+        },
+        "flags": []
+      },
+      "SceneUIDequeue": {
+        "start": "0x21dca8",
+        "end": "0x21dd8c",
+        "defines": {
+          "RANGE_SceneUIDequeue": "1"
+        },
+        "flags": []
+      },
+      "SceneUIHasMessage": {
+        "start": "0x21dd8c",
+        "end": "0x21ddd4",
+        "defines": {
+          "RANGE_SceneUIHasMessage": "1"
+        },
+        "flags": []
+      },
+      "SceneUIStepMessages": {
+        "start": "0x21ddd4",
+        "end": "0x21df10",
+        "defines": {
+          "RANGE_SceneUIStepMessages": "1"
+        },
+        "flags": []
+      }
+    },
+    "pool": "lbl_1_rodata_115AC"
+  },
+  "Code/Game/SceneApp/MenuMemory.cpp": {
+    "module": "rel",
+    "defines": {
+      "memoryTable": "lbl_1_data_11184",
+      "InitPath": "fn_804B3638",
+      "MakeString": "fn_804B36D4",
+      "JoinPath": "fn_804B4A90",
+      "Append": "fn_804B4A08",
+      "CStr": "fn_804B4548",
+      "Assign": "fn_804B4828",
+      "DestroyString": "fn_804B3790",
+      "CreateFile": "fn_805CB990",
+      "OpenFile": "fn_805CCAD0",
+      "Write": "fn_805CBE10",
+      "Seek": "fn_805CBF00",
+      "Read": "fn_805CBD20",
+      "CloseFile": "fn_805CCD70",
+      "ResetPath": "fn_804B381C",
+      "InitBlock": "fn_1_21E590",
+      "SaveBlock": "fn_1_21E648",
+      "RestoreBlock": "fn_1_21E744"
+    },
+    "units": {
+      "SceneUIInitBlock": {
+        "start": "0x21e590",
+        "end": "0x21e5ec",
+        "defines": {
+          "RANGE_SceneUIInitBlock": "1"
+        },
+        "flags": []
+      },
+      "SceneUISaveBlock": {
+        "start": "0x21e648",
+        "end": "0x21e744",
+        "defines": {
+          "RANGE_SceneUISaveBlock": "1"
+        },
+        "flags": []
+      },
+      "SceneUIRestoreBlock": {
+        "start": "0x21e744",
+        "end": "0x21e7a4",
+        "defines": {
+          "RANGE_SceneUIRestoreBlock": "1"
+        },
+        "flags": []
+      }
+    },
+    "pool": "lbl_1_rodata_115AC"
+  }
+}

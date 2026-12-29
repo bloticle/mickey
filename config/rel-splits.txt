@@ -33093,3 +33093,390 @@ Code/Engine/Components/TriggerLeaveContact.cpp:
 
 Code/Engine/Components/TriggerEvents.cpp:
     .text start:0x003D1B14 end:0x003D1D40
+
+Code/Game/AI/InitTask.cpp:
+    .text start:0x00197858 end:0x001978A0
+
+Code/Game/AI/FacePosition.cpp:
+    .text start:0x0019791C end:0x00197988
+
+Code/Game/AI/FaceActor.cpp:
+    .text start:0x00197988 end:0x001979E4
+
+Code/Game/AI/FaceAngle.cpp:
+    .text start:0x001979E4 end:0x00197A38
+
+Code/Game/AI/CheckFacing.cpp:
+    .text start:0x00197B2C end:0x00197B50
+
+Code/Game/AI/ExitMove.cpp:
+    .text start:0x00197F9C end:0x00197FE8
+
+Code/Game/AI/InitApproach.cpp:
+    .text start:0x00198008 end:0x00198094
+
+Code/Game/AI/ExitApproach.cpp:
+    .text start:0x001984AC end:0x00198540
+
+Code/Game/AI/SetApproachPosition.cpp:
+    .text start:0x00198560 end:0x0019857C
+
+Code/Game/AI/InitPursuit.cpp:
+    .text start:0x0019857C end:0x00198608
+
+Code/Game/AI/UpdatePursuit.cpp:
+    .text start:0x00198790 end:0x001987EC
+
+Code/Game/AI/InitTaskGroup.cpp:
+    .text start:0x001988B0 end:0x00198910
+
+Code/Game/AI/ResetAnimationTimer.cpp:
+    .text start:0x001AE264 end:0x001AE2D0
+
+Code/Game/AI/SetAttackFlag.cpp:
+    .text start:0x001B1190 end:0x001B11E4
+
+Code/Game/AI/ResetReaction.cpp:
+    .text start:0x001B9368 end:0x001B93AC
+
+Code/Game/AI/UpdateReaction.cpp:
+    .text start:0x001B93AC end:0x001B9470
+
+Code/Game/AI/GetEntryRange.cpp:
+    .text start:0x001BAED8 end:0x001BAF54
+
+Code/Game/AI/SetEntryRange.cpp:
+    .text start:0x001BAF54 end:0x001BAFBC
+
+Code/Game/AI/GetEntryPosition.cpp:
+    .text start:0x001BAFBC end:0x001BB030
+
+Code/Game/AI/FindEntry.cpp:
+    .text start:0x001BB030 end:0x001BB074
+
+Code/Game/AI/FindSecondaryEntry.cpp:
+    .text start:0x001BB074 end:0x001BB0B8
+
+Code/Game/AI/EnableEntry.cpp:
+    .text start:0x001BD7C4 end:0x001BD838
+
+Code/Game/AI/AddDangerEntity.cpp:
+    .text start:0x001BF4DC end:0x001BF564
+
+Code/Game/AI/SetDangerSpeed.cpp:
+    .text start:0x001BFA2C end:0x001BFABC
+
+Code/Game/AI/NeedsSafePlace.cpp:
+    .text start:0x001BFBB8 end:0x001BFBEC
+
+Code/Game/AI/HasSafePlace.cpp:
+    .text start:0x001BFBEC end:0x001BFC04
+
+Code/Game/AI/UpdateEscape.cpp:
+    .text start:0x001BFC04 end:0x001BFCCC
+
+Code/Game/AI/CreatePathQuery.cpp:
+    .text start:0x001BFD60 end:0x001BFDD8
+
+Code/Game/AI/ConstructPathQuery.cpp:
+    .text start:0x001BFDD8 end:0x001BFE54
+
+Code/Game/AI/SetupPathQuery.cpp:
+    .text start:0x001BFEB8 end:0x001BFF10
+
+Code/Game/AI/VisitPath.cpp:
+    .text start:0x001C195C end:0x001C19BC
+
+Code/Game/AI/ResetSearch.cpp:
+    .text start:0x001C6C04 end:0x001C6C4C
+
+Code/Game/AI/VisitPath_1C89EC.cpp:
+    .text start:0x001C89EC end:0x001C8A4C
+
+Code/Game/SceneApp/SceneUIInitMovieType.cpp:
+    .text start:0x0020A040 end:0x0020A090
+
+Code/Game/SceneApp/SceneUIInitMovieValue.cpp:
+    .text start:0x0020A264 end:0x0020A2B8
+
+Code/Game/SceneApp/SceneUIInitObject.cpp:
+    .text start:0x0020A2B8 end:0x0020A2D0
+
+Code/Game/SceneApp/SceneUISetPath.cpp:
+    .text start:0x0020A2D0 end:0x0020A324
+
+Code/Game/SceneApp/SceneUILookupFile.cpp:
+    .text start:0x0020A324 end:0x0020A3AC
+
+Code/Game/SceneApp/SceneUIInitializeHUD.cpp:
+    .text start:0x0020A7C8 end:0x0020ABF4
+
+Code/Game/SceneApp/SceneUIInitNumeric.cpp:
+    .text start:0x0020AFA8 end:0x0020AFEC
+
+Code/Game/SceneApp/SceneUIReloadMovie.cpp:
+    .text start:0x0020C344 end:0x0020C3D8
+
+Code/Game/SceneApp/SceneUIEffectsPath.cpp:
+    .text start:0x0020C3D8 end:0x0020C470
+
+Code/Game/SceneApp/SceneUIOpenMainMenu.cpp:
+    .text start:0x0020C474 end:0x0020C520
+
+Code/Game/SceneApp/SceneUIReturnToHUD.cpp:
+    .text start:0x0020C658 end:0x0020C700
+
+Code/Game/SceneApp/SceneUISetLibrary.cpp:
+    .text start:0x0020C988 end:0x0020C9A0
+
+Code/Game/SceneApp/SceneUISetScale.cpp:
+    .text start:0x0020C9A8 end:0x0020C9E0
+
+Code/Game/SceneApp/SceneUISetTranslator.cpp:
+    .text start:0x0020CF00 end:0x0020CF20
+
+Code/Game/SceneApp/SceneUILoadFontLibrary.cpp:
+    .text start:0x0020D044 end:0x0020D04C
+
+Code/Game/SceneApp/SceneUILoadFontMap.cpp:
+    .text start:0x0020D04C end:0x0020D054
+
+Code/Game/SceneApp/SceneUIUpdateMode.cpp:
+    .text start:0x0020D054 end:0x0020D0EC
+
+Code/Game/SceneApp/SceneUIRefreshMovie.cpp:
+    .text start:0x0020D130 end:0x0020D138
+
+Code/Game/SceneApp/SceneUIGetRenderer.cpp:
+    .text start:0x0020D138 end:0x0020D1C0
+
+Code/Game/SceneApp/SceneUISetRenderer.cpp:
+    .text start:0x0020D1C0 end:0x0020D214
+
+Code/Game/SceneApp/SceneUISetTarget.cpp:
+    .text start:0x0020D214 end:0x0020D290
+
+Code/Game/SceneApp/SceneUIRemoveTarget.cpp:
+    .text start:0x0020D290 end:0x0020D310
+
+Code/Game/SceneApp/SceneUIRegisterProperties.cpp:
+    .text start:0x0020D408 end:0x0020D494
+
+Code/Game/SceneApp/SceneUIRegisterEffects.cpp:
+    .text start:0x0020E248 end:0x0020E340
+
+Code/Game/SceneApp/SceneUILoadPinEffects.cpp:
+    .text start:0x0020EB5C end:0x0020EBF4
+
+Code/Game/SceneApp/SceneUILoadQuestEffects.cpp:
+    .text start:0x0020EBF4 end:0x0020EC8C
+
+Code/Game/SceneApp/SceneUIUnloadMainEffects.cpp:
+    .text start:0x0020EC8C end:0x0020ECA4
+
+Code/Game/SceneApp/SceneUILoadMainEffects.cpp:
+    .text start:0x0020ECA4 end:0x0020ED3C
+
+Code/Game/SceneApp/SceneUILoadEffects.cpp:
+    .text start:0x0020ED3C end:0x0020EEB0
+
+Code/Game/SceneApp/SceneUIUnloadEffects.cpp:
+    .text start:0x0020EEB0 end:0x0020EF6C
+
+Code/Game/SceneApp/SceneUIEndDiscError.cpp:
+    .text start:0x0021B930 end:0x0021B9BC
+
+Code/Game/SceneApp/SceneUIAllocateError.cpp:
+    .text start:0x0021B9BC end:0x0021B9D4
+
+Code/Game/SceneApp/SceneUIFreeError.cpp:
+    .text start:0x0021B9D4 end:0x0021B9E8
+
+Code/Game/SceneApp/SceneUIBeginHome.cpp:
+    .text start:0x0021BE54 end:0x0021BEE8
+
+Code/Game/SceneApp/SceneUIUpdateHome.cpp:
+    .text start:0x0021BEE8 end:0x0021BF30
+
+Code/Game/SceneApp/SceneUIReserveMemory.cpp:
+    .text start:0x0021C06C end:0x0021C1BC
+
+Code/Game/SceneApp/SceneUIReleaseMemory.cpp:
+    .text start:0x0021C1BC end:0x0021C26C
+
+Code/Game/SceneApp/SceneUIAllocateAsset.cpp:
+    .text start:0x0021C26C end:0x0021C2E4
+
+Code/Game/SceneApp/SceneUIWaitAssets.cpp:
+    .text start:0x0021C3A0 end:0x0021C418
+
+Code/Game/SceneApp/SceneUILoadSound.cpp:
+    .text start:0x0021C628 end:0x0021C684
+
+Code/Game/SceneApp/SceneUIPlaySound.cpp:
+    .text start:0x0021C684 end:0x0021C69C
+
+Code/Game/SceneApp/SceneUIOnSound.cpp:
+    .text start:0x0021C6A0 end:0x0021C6D0
+
+Code/Game/SceneApp/SceneUIInitControllers.cpp:
+    .text start:0x0021C6D0 end:0x0021C754
+
+Code/Game/SceneApp/SceneUIRestoreControllers.cpp:
+    .text start:0x0021C850 end:0x0021C884
+
+Code/Game/SceneApp/SceneUIDrawHome.cpp:
+    .text start:0x0021CC4C end:0x0021CCB8
+
+Code/Game/SceneApp/SceneUIInstallCallbacks.cpp:
+    .text start:0x0021CCB8 end:0x0021CD08
+
+Code/Game/SceneApp/SceneUIRestoreCallbacks.cpp:
+    .text start:0x0021CD08 end:0x0021CD40
+
+Code/Game/SceneApp/SceneUIOnReset.cpp:
+    .text start:0x0021CD60 end:0x0021CD74
+
+Code/Game/SceneApp/SceneUIOnPower.cpp:
+    .text start:0x0021CD74 end:0x0021CD88
+
+Code/Game/SceneApp/SceneUIReleaseIcon.cpp:
+    .text start:0x0021D490 end:0x0021D4C8
+
+Code/Game/SceneApp/SceneUIQueueIcon.cpp:
+    .text start:0x0021D4C8 end:0x0021D614
+
+Code/Game/SceneApp/SceneUICheckIcon.cpp:
+    .text start:0x0021D614 end:0x0021D630
+
+Code/Game/SceneApp/SceneUIInitSystemMessage.cpp:
+    .text start:0x0021D7E0 end:0x0021D85C
+
+Code/Game/SceneApp/SceneUISetAnswers.cpp:
+    .text start:0x0021D85C end:0x0021D8F0
+
+Code/Game/SceneApp/SceneUIOpenMessage.cpp:
+    .text start:0x0021D920 end:0x0021D9E8
+
+Code/Game/SceneApp/SceneUICloseMessage.cpp:
+    .text start:0x0021D9E8 end:0x0021DA84
+
+Code/Game/SceneApp/SceneUIMessageClosed.cpp:
+    .text start:0x0021DA84 end:0x0021DB04
+
+Code/Game/SceneApp/SceneUISetResult.cpp:
+    .text start:0x0021DB04 end:0x0021DB4C
+
+Code/Game/SceneApp/SceneUIInitQueue.cpp:
+    .text start:0x0021DB4C end:0x0021DBA4
+
+Code/Game/SceneApp/SceneUIEnqueue.cpp:
+    .text start:0x0021DBE8 end:0x0021DCA8
+
+Code/Game/SceneApp/SceneUIDequeue.cpp:
+    .text start:0x0021DCA8 end:0x0021DD8C
+
+Code/Game/SceneApp/SceneUIHasMessage.cpp:
+    .text start:0x0021DD8C end:0x0021DDD4
+
+Code/Game/SceneApp/SceneUIStepMessages.cpp:
+    .text start:0x0021DDD4 end:0x0021DF10
+
+Code/Game/SceneApp/SceneUIInitBlock.cpp:
+    .text start:0x0021E590 end:0x0021E5EC
+
+Code/Game/SceneApp/SceneUISaveBlock.cpp:
+    .text start:0x0021E648 end:0x0021E744
+
+Code/Game/SceneApp/SceneUIRestoreBlock.cpp:
+    .text start:0x0021E744 end:0x0021E7A4
+
+Code/Engine/Components/UsableRemove.cpp:
+    .text start:0x003D4530 end:0x003D456C
+
+Code/Engine/Components/UsableInitialize.cpp:
+    .text start:0x003D456C end:0x003D4670
+
+Code/Engine/Components/SetEffectTime.cpp:
+    .text start:0x003D47E4 end:0x003D486C
+
+Code/Engine/Components/UsableHideEffect.cpp:
+    .text start:0x003D4A58 end:0x003D4B80
+
+Code/Engine/Components/UsableHasEffect.cpp:
+    .text start:0x003D4B80 end:0x003D4BA0
+
+Code/Engine/Components/UsableOnce.cpp:
+    .text start:0x003D4C6C end:0x003D4CBC
+
+Code/Engine/Components/UsableSetActive.cpp:
+    .text start:0x003D4CBC end:0x003D4D48
+
+Code/Engine/Components/UsableUse.cpp:
+    .text start:0x003D4D48 end:0x003D4E64
+
+Code/Engine/Components/VendingRelease.cpp:
+    .text start:0x003D51D8 end:0x003D52F4
+
+Code/Engine/Components/VendingListItems.cpp:
+    .text start:0x003D55A8 end:0x003D56BC
+
+Code/Engine/Components/VendingCount.cpp:
+    .text start:0x003D56BC end:0x003D5704
+
+Code/Engine/Components/VendingItem.cpp:
+    .text start:0x003D5704 end:0x003D58EC
+
+Code/Engine/Components/VendingCost.cpp:
+    .text start:0x003D58EC end:0x003D5988
+
+Code/Engine/Components/VendingQuantity.cpp:
+    .text start:0x003D5988 end:0x003D5A24
+
+Code/Engine/Components/VulnerabilityRelease.cpp:
+    .text start:0x003D77EC end:0x003D795C
+
+Code/Engine/Components/CreateVulnerability.cpp:
+    .text start:0x003D7978 end:0x003D7A60
+
+Code/Engine/Components/PaintSlowAmount.cpp:
+    .text start:0x003D7AD8 end:0x003D7AE8
+
+Code/Engine/Components/CalculateDamage.cpp:
+    .text start:0x003D7D90 end:0x003D7F18
+
+Code/Engine/Components/GetThreshold.cpp:
+    .text start:0x003D7F18 end:0x003D7FE0
+
+Code/Engine/Components/GetDamageMultiplier.cpp:
+    .text start:0x003D7FE0 end:0x003D80A8
+
+Code/Engine/Components/SetVulnerability.cpp:
+    .text start:0x003D80A8 end:0x003D81EC
+
+Code/Engine/Components/BelowThreshold.cpp:
+    .text start:0x003D81EC end:0x003D82DC
+
+Code/Engine/Components/DetachVulnerability.cpp:
+    .text start:0x003D843C end:0x003D847C
+
+Code/Engine/Components/SetNamedResponses.cpp:
+    .text start:0x003D847C end:0x003D8514
+
+Code/Engine/Components/CopyResponse.cpp:
+    .text start:0x003D8514 end:0x003D8530
+
+Code/Engine/Components/ResizeResponses.cpp:
+    .text start:0x003D8530 end:0x003D8654
+
+Code/Engine/Components/RemoveModifier.cpp:
+    .text start:0x003D87F0 end:0x003D8830
+
+Code/Engine/Components/InitModifier.cpp:
+    .text start:0x003D8A8C end:0x003D8AA8
+
+Code/Engine/Components/ApplyModifier.cpp:
+    .text start:0x003D8AE0 end:0x003D8B24
+
+Code/Engine/Components/RevokeModifier.cpp:
+    .text start:0x003D8B24 end:0x003D8B74

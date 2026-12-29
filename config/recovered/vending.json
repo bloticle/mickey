@@ -1,0 +1,81 @@
+{
+  "Code/Engine/Components/VendingComponent.cpp": {
+    "module": "rel",
+    "defines": {
+      "properties": "lbl_1_bss_31FC8",
+      "itemProperties": "lbl_1_bss_31BF8",
+      "emptyCost": "lbl_1_data_33A6C",
+      "emptyQuantity": "lbl_1_data_33A70",
+      "Intern": "fn_8046F6C0",
+      "RetainName": "fn_1_1128",
+      "ReleaseName": "fn_1_ABC",
+      "AppendItem": "fn_1_3014",
+      "AppendNumber": "fn_1_8B1F8",
+      "CopyText": "fn_804B3714",
+      "FindLast": "fn_804B3E70",
+      "TextLength": "fn_804B37EC",
+      "Right": "fn_804B4D94",
+      "Left": "fn_804B4C60",
+      "GetText": "fn_804B4548",
+      "DestroyText": "fn_804B3790",
+      "registration": "lbl_1_bss_31290",
+      "ResetPropertyName": "fn_1_69824",
+      "VendingRelease": "fn_1_3D51D8",
+      "VendingListItems": "fn_1_3D55A8",
+      "VendingCount": "fn_1_3D56BC",
+      "VendingItem": "fn_1_3D5704",
+      "VendingCost": "fn_1_3D58EC",
+      "VendingQuantity": "fn_1_3D5988",
+      "GetVendingSpawner": "fn_1_77A70"
+    },
+    "units": {
+      "VendingRelease": {
+        "start": "0x3d51d8",
+        "end": "0x3d52f4",
+        "defines": {
+          "RANGE_VendingRelease": "1"
+        }
+      },
+      "VendingListItems": {
+        "start": "0x3d55a8",
+        "end": "0x3d56bc",
+        "defines": {
+          "RANGE_VendingListItems": "1"
+        },
+        "flags": [
+          "-use_lmw_stmw",
+          "on"
+        ]
+      },
+      "VendingCount": {
+        "start": "0x3d56bc",
+        "end": "0x3d5704",
+        "defines": {
+          "RANGE_VendingCount": "1"
+        }
+      },
+      "VendingItem": {
+        "start": "0x3d5704",
+        "end": "0x3d58ec",
+        "defines": {
+          "RANGE_VendingItem": "1"
+        }
+      },
+      "VendingCost": {
+        "start": "0x3d58ec",
+        "end": "0x3d5988",
+        "defines": {
+          "RANGE_VendingCost": "1"
+        }
+      },
+      "VendingQuantity": {
+        "start": "0x3d5988",
+        "end": "0x3d5a24",
+        "defines": {
+          "RANGE_VendingQuantity": "1"
+        }
+      }
+    },
+    "pool": "lbl_1_rodata_24A38"
+  }
+}

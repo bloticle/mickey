@@ -1,0 +1,190 @@
+{
+  "Code/Game/SceneApp/MovieRuntime.cpp": {
+    "module": "rel",
+    "defines": {
+      "typeTable": "lbl_1_data_11310",
+      "objectTable": "lbl_1_data_11394",
+      "valueTable": "lbl_806A72C8",
+      "numericTable": "lbl_1_data_11378",
+      "GetFilePath": "fn_1_28F318",
+      "world": "lbl_1_bss_111C0",
+      "FindFile": "fn_1_28D8EC",
+      "upper": "lbl_1_rodata_10DC8",
+      "lower": "lbl_1_rodata_10C60",
+      "Release": "fn_80112E3C",
+      "SetFontLibrary": "fn_80529178",
+      "SetFontMap": "fn_80529260",
+      "GetRenderState": "fn_1_20D0EC",
+      "ClearState": "fn_800D40AC",
+      "SetMode": "fn_80528EC8",
+      "ResetMode": "fn_80528BD4",
+      "RefreshView": "fn_8052A704",
+      "QueryRenderer": "fn_80528BCC",
+      "InitRenderer": "fn_8052B3D8",
+      "rendererTable": "lbl_1_data_112D8",
+      "InstallRenderer": "fn_80528B0C",
+      "InitRendererRef": "fn_1_27DE4",
+      "AssignRenderer": "fn_1_27CE8",
+      "ReleaseRendererRef": "fn_1_27C3C",
+      "InitTargetRef": "fn_1_26924",
+      "AssignTarget": "fn_1_267E4",
+      "ReleaseTargetRef": "fn_1_26738",
+      "DetachTarget": "fn_1_26DAC",
+      "InitMovieType": "fn_1_20A040",
+      "InitMovieValue": "fn_1_20A264",
+      "InitObject": "fn_1_20A2B8",
+      "SetPath": "fn_1_20A2D0",
+      "LookupFile": "fn_1_20A324",
+      "InitNumeric": "fn_1_20AFA8",
+      "SetLibrary": "fn_1_20C988",
+      "SetScale": "fn_1_20C9A8",
+      "SetTranslator": "fn_1_20CF00",
+      "LoadFontLibrary": "fn_1_20D044",
+      "LoadFontMap": "fn_1_20D04C",
+      "UpdateMode": "fn_1_20D054",
+      "RefreshMovie": "fn_1_20D130",
+      "GetRenderer": "fn_1_20D138",
+      "SetRenderer": "fn_1_20D1C0",
+      "SetTarget": "fn_1_20D214",
+      "RemoveTarget": "fn_1_20D290"
+    },
+    "units": {
+      "SceneUIInitMovieType": {
+        "start": "0x20a040",
+        "end": "0x20a090",
+        "defines": {
+          "RANGE_SceneUIInitMovieType": "1"
+        },
+        "flags": []
+      },
+      "SceneUIInitMovieValue": {
+        "start": "0x20a264",
+        "end": "0x20a2b8",
+        "defines": {
+          "RANGE_SceneUIInitMovieValue": "1"
+        },
+        "flags": []
+      },
+      "SceneUIInitObject": {
+        "start": "0x20a2b8",
+        "end": "0x20a2d0",
+        "defines": {
+          "RANGE_SceneUIInitObject": "1"
+        },
+        "flags": []
+      },
+      "SceneUISetPath": {
+        "start": "0x20a2d0",
+        "end": "0x20a324",
+        "defines": {
+          "RANGE_SceneUISetPath": "1"
+        },
+        "flags": []
+      },
+      "SceneUILookupFile": {
+        "start": "0x20a324",
+        "end": "0x20a3ac",
+        "defines": {
+          "RANGE_SceneUILookupFile": "1"
+        },
+        "flags": []
+      },
+      "SceneUIInitNumeric": {
+        "start": "0x20afa8",
+        "end": "0x20afec",
+        "defines": {
+          "RANGE_SceneUIInitNumeric": "1"
+        },
+        "flags": []
+      },
+      "SceneUISetLibrary": {
+        "start": "0x20c988",
+        "end": "0x20c9a0",
+        "defines": {
+          "RANGE_SceneUISetLibrary": "1"
+        },
+        "flags": []
+      },
+      "SceneUISetScale": {
+        "start": "0x20c9a8",
+        "end": "0x20c9e0",
+        "defines": {
+          "RANGE_SceneUISetScale": "1"
+        },
+        "flags": []
+      },
+      "SceneUISetTranslator": {
+        "start": "0x20cf00",
+        "end": "0x20cf20",
+        "defines": {
+          "RANGE_SceneUISetTranslator": "1"
+        },
+        "flags": []
+      },
+      "SceneUILoadFontLibrary": {
+        "start": "0x20d044",
+        "end": "0x20d04c",
+        "defines": {
+          "RANGE_SceneUILoadFontLibrary": "1"
+        },
+        "flags": []
+      },
+      "SceneUILoadFontMap": {
+        "start": "0x20d04c",
+        "end": "0x20d054",
+        "defines": {
+          "RANGE_SceneUILoadFontMap": "1"
+        },
+        "flags": []
+      },
+      "SceneUIUpdateMode": {
+        "start": "0x20d054",
+        "end": "0x20d0ec",
+        "defines": {
+          "RANGE_SceneUIUpdateMode": "1"
+        },
+        "flags": []
+      },
+      "SceneUIRefreshMovie": {
+        "start": "0x20d130",
+        "end": "0x20d138",
+        "defines": {
+          "RANGE_SceneUIRefreshMovie": "1"
+        },
+        "flags": []
+      },
+      "SceneUIGetRenderer": {
+        "start": "0x20d138",
+        "end": "0x20d1c0",
+        "defines": {
+          "RANGE_SceneUIGetRenderer": "1"
+        },
+        "flags": []
+      },
+      "SceneUISetRenderer": {
+        "start": "0x20d1c0",
+        "end": "0x20d214",
+        "defines": {
+          "RANGE_SceneUISetRenderer": "1"
+        },
+        "flags": []
+      },
+      "SceneUISetTarget": {
+        "start": "0x20d214",
+        "end": "0x20d290",
+        "defines": {
+          "RANGE_SceneUISetTarget": "1"
+        },
+        "flags": []
+      },
+      "SceneUIRemoveTarget": {
+        "start": "0x20d290",
+        "end": "0x20d310",
+        "defines": {
+          "RANGE_SceneUIRemoveTarget": "1"
+        },
+        "flags": []
+      }
+    }
+  }
+}

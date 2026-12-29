@@ -1,0 +1,102 @@
+{
+  "Code/Engine/Components/UsableComponent.cpp": {
+    "module": "rel",
+    "defines": {
+      "world": "lbl_1_bss_111C0",
+      "MakeHandle": "fn_1_12397C",
+      "SendEvent": "fn_1_1F3FCC",
+      "eventTable": "lbl_1_data_9510",
+      "directory": "lbl_1_bss_1CFC8",
+      "Intern": "fn_8046F6C0",
+      "emptyName": "lbl_80696390",
+      "RetainName": "fn_1_1128",
+      "ReleaseName": "fn_1_ABC",
+      "zero": "lbl_1_rodata_24908",
+      "UsableShowEffect": "fn_1_3D486C",
+      "DestroyEffect": "fn_1_31BB54",
+      "RemoveComponent": "fn_1_143C04",
+      "RemoveUsable": "fn_1_3E2D0C",
+      "InitComponent": "fn_1_1440B0",
+      "RegisterUsable": "fn_1_3E2D60",
+      "Subscribe": "fn_1_1F2D74",
+      "GetChildren": "fn_1_3620",
+      "FindChild": "fn_1_311E18",
+      "GetMotion": "fn_1_5C550",
+      "SetMotionEnabled": "fn_1_359040",
+      "ApplyTime": "fn_1_358580",
+      "IsQuestTarget": "fn_1_281CAC",
+      "quests": "lbl_1_bss_22A88",
+      "questEffect": "lbl_1_bss_31FA8",
+      "defaultEffect": "lbl_1_bss_31F98",
+      "usableProperties": "lbl_1_bss_31F5C",
+      "fadeTime": "lbl_1_data_33A68",
+      "UsableRemove": "fn_1_3D4530",
+      "UsableInitialize": "fn_1_3D456C",
+      "SetEffectTime": "fn_1_3D47E4",
+      "UsableHideEffect": "fn_1_3D4A58",
+      "UsableHasEffect": "fn_1_3D4B80",
+      "UsableEffectName": "fn_1_3D4BCC",
+      "UsableOnce": "fn_1_3D4C6C",
+      "UsableSetActive": "fn_1_3D4CBC",
+      "UsableUse": "fn_1_3D4D48"
+    },
+    "units": {
+      "UsableRemove": {
+        "start": "0x3d4530",
+        "end": "0x3d456c",
+        "defines": {
+          "RANGE_UsableRemove": "1"
+        }
+      },
+      "UsableInitialize": {
+        "start": "0x3d456c",
+        "end": "0x3d4670",
+        "defines": {
+          "RANGE_UsableInitialize": "1"
+        }
+      },
+      "SetEffectTime": {
+        "start": "0x3d47e4",
+        "end": "0x3d486c",
+        "defines": {
+          "RANGE_SetEffectTime": "1"
+        }
+      },
+      "UsableHideEffect": {
+        "start": "0x3d4a58",
+        "end": "0x3d4b80",
+        "defines": {
+          "RANGE_UsableHideEffect": "1"
+        }
+      },
+      "UsableHasEffect": {
+        "start": "0x3d4b80",
+        "end": "0x3d4ba0",
+        "defines": {
+          "RANGE_UsableHasEffect": "1"
+        }
+      },
+      "UsableOnce": {
+        "start": "0x3d4c6c",
+        "end": "0x3d4cbc",
+        "defines": {
+          "RANGE_UsableOnce": "1"
+        }
+      },
+      "UsableSetActive": {
+        "start": "0x3d4cbc",
+        "end": "0x3d4d48",
+        "defines": {
+          "RANGE_UsableSetActive": "1"
+        }
+      },
+      "UsableUse": {
+        "start": "0x3d4d48",
+        "end": "0x3d4e64",
+        "defines": {
+          "RANGE_UsableUse": "1"
+        }
+      }
+    }
+  }
+}

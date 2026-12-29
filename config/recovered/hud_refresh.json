@@ -1,0 +1,187 @@
+{
+  "Code/Game/SceneApp/HUDInitialization.cpp": {
+    "module": "rel",
+    "defines": {
+      "world": "lbl_1_bss_111C0",
+      "Resolve": "fn_1_1238F4",
+      "GetHealth": "fn_1_1329C",
+      "healthFields": "lbl_1_bss_28264",
+      "GetInventory": "fn_1_13D64",
+      "InitUpdate": "fn_1_20D8A8",
+      "Intern": "fn_8046F6C0",
+      "ReleaseName": "fn_1_ABC",
+      "SetOperation": "fn_1_20D964",
+      "SetPlayer": "fn_1_20D9C8",
+      "SetAttribute": "fn_1_20DA2C",
+      "SetNumber": "fn_1_20DBD8",
+      "SetValue": "fn_1_20DAF4",
+      "SendUpdate": "fn_1_20DDE0",
+      "DestroyUpdate": "fn_1_20D900",
+      "InitializeHUD": "fn_1_20A7C8",
+      "inventoryProperties": "lbl_1_bss_2C108"
+    },
+    "units": {
+      "SceneUIInitializeHUD": {
+        "start": "0x20a7c8",
+        "end": "0x20abf4",
+        "defines": {
+          "RANGE_SceneUIInitializeHUD": "1"
+        },
+        "flags": []
+      }
+    },
+    "pool": "lbl_1_rodata_115AC"
+  },
+  "Code/Game/SceneApp/MenuEffects.cpp": {
+    "module": "rel",
+    "defines": {
+      "platform": "lbl_80767378",
+      "ui": "lbl_1_bss_1CFDC",
+      "Intern": "fn_8046F6C0",
+      "ReleaseName": "fn_1_ABC",
+      "RegisterMenu": "fn_1_20ABF4",
+      "Format": "fn_1_650",
+      "OpenMovie": "fn_1_20C9E8",
+      "eventTable": "lbl_1_data_9510",
+      "directory": "lbl_1_bss_1CFC8",
+      "Broadcast": "fn_1_1F3FCC",
+      "handlers": "lbl_1_bss_1CFCC",
+      "RegisterHandlers": "fn_1_1F69A4",
+      "effects": "lbl_1_bss_1CFE8",
+      "properties": "lbl_1_bss_1CFE0",
+      "timer": "lbl_1_bss_1CFF8",
+      "RegisterTimer": "fn_1_210E8C",
+      "extraHandler": "lbl_1_bss_1D388",
+      "RegisterExtra": "fn_1_2378F8",
+      "archives": "lbl_1_bss_22B0C",
+      "OpenArchive": "fn_1_28BE1C",
+      "CloseMovie": "fn_1_20C520",
+      "Loaded": "fn_1_28D3F0",
+      "CloseArchive": "fn_1_28D52C",
+      "settings": "lbl_1_bss_FFA8",
+      "GetSetting": "fn_1_149F94",
+      "lower": "lbl_1_rodata_10BDC",
+      "upper": "lbl_1_rodata_10BE0",
+      "effectManager": "lbl_1_bss_1CF64",
+      "RemoveEffect": "fn_1_1E78BC",
+      "InitLoad": "fn_80439864",
+      "GetAssetName": "fn_1_28EFF0",
+      "SetAssetName": "fn_80435D70",
+      "ReadEffect": "fn_80439A98",
+      "AddEffect": "fn_1_1E7830",
+      "FinishEffect": "fn_1_15B4DC",
+      "ClearLoad": "fn_80439954",
+      "ReloadMovie": "fn_1_20C344",
+      "EffectsPath": "fn_1_20C3D8",
+      "OpenMainMenu": "fn_1_20C474",
+      "ReturnToHUD": "fn_1_20C658",
+      "RegisterProperties": "fn_1_20D408",
+      "RegisterEffects": "fn_1_20E248",
+      "LoadPinEffects": "fn_1_20EB5C",
+      "LoadQuestEffects": "fn_1_20EBF4",
+      "UnloadMainEffects": "fn_1_20EC8C",
+      "LoadMainEffects": "fn_1_20ECA4",
+      "LoadEffects": "fn_1_20ED3C",
+      "UnloadEffects": "fn_1_20EEB0"
+    },
+    "units": {
+      "SceneUIReloadMovie": {
+        "start": "0x20c344",
+        "end": "0x20c3d8",
+        "defines": {
+          "RANGE_SceneUIReloadMovie": "1"
+        },
+        "flags": []
+      },
+      "SceneUIEffectsPath": {
+        "start": "0x20c3d8",
+        "end": "0x20c470",
+        "defines": {
+          "RANGE_SceneUIEffectsPath": "1"
+        },
+        "flags": []
+      },
+      "SceneUIOpenMainMenu": {
+        "start": "0x20c474",
+        "end": "0x20c520",
+        "defines": {
+          "RANGE_SceneUIOpenMainMenu": "1"
+        },
+        "flags": []
+      },
+      "SceneUIReturnToHUD": {
+        "start": "0x20c658",
+        "end": "0x20c700",
+        "defines": {
+          "RANGE_SceneUIReturnToHUD": "1"
+        },
+        "flags": []
+      },
+      "SceneUIRegisterProperties": {
+        "start": "0x20d408",
+        "end": "0x20d494",
+        "defines": {
+          "RANGE_SceneUIRegisterProperties": "1"
+        },
+        "flags": []
+      },
+      "SceneUIRegisterEffects": {
+        "start": "0x20e248",
+        "end": "0x20e340",
+        "defines": {
+          "RANGE_SceneUIRegisterEffects": "1"
+        },
+        "flags": []
+      },
+      "SceneUILoadPinEffects": {
+        "start": "0x20eb5c",
+        "end": "0x20ebf4",
+        "defines": {
+          "RANGE_SceneUILoadPinEffects": "1"
+        },
+        "flags": []
+      },
+      "SceneUILoadQuestEffects": {
+        "start": "0x20ebf4",
+        "end": "0x20ec8c",
+        "defines": {
+          "RANGE_SceneUILoadQuestEffects": "1"
+        },
+        "flags": []
+      },
+      "SceneUIUnloadMainEffects": {
+        "start": "0x20ec8c",
+        "end": "0x20eca4",
+        "defines": {
+          "RANGE_SceneUIUnloadMainEffects": "1"
+        },
+        "flags": []
+      },
+      "SceneUILoadMainEffects": {
+        "start": "0x20eca4",
+        "end": "0x20ed3c",
+        "defines": {
+          "RANGE_SceneUILoadMainEffects": "1"
+        },
+        "flags": []
+      },
+      "SceneUILoadEffects": {
+        "start": "0x20ed3c",
+        "end": "0x20eeb0",
+        "defines": {
+          "RANGE_SceneUILoadEffects": "1"
+        },
+        "flags": []
+      },
+      "SceneUIUnloadEffects": {
+        "start": "0x20eeb0",
+        "end": "0x20ef6c",
+        "defines": {
+          "RANGE_SceneUIUnloadEffects": "1"
+        },
+        "flags": []
+      }
+    },
+    "pool": "lbl_1_rodata_115AC"
+  }
+}

@@ -128,9 +128,21 @@ One detail matters if you trace the return value. Spending the last unit sets th
 
 ### How does the HUD hear about inventory changes?
 
+[HUDInitialization.cpp](../Code/Game/SceneApp/HUDInitialization.cpp) handles `HUD_INITIALIZED`. It marks the HUD ready before looking up the player. If the player exists, it checks health and inventory independently. Health sends lives, maximum health and current health. Inventory sends paint capacity, paint balance, thinner capacity, thinner balance and E-tickets in that order.
+
 [InventoryUpdates.cpp](../Code/Engine/Components/InventoryUpdates.cpp) skips unchanged values. If the inventory belongs to the player, the setter sends a message **before** writing the new value. Other owners still get the property write.
 
 For example, changing the thinner balance to 25 sends `"UPDATE", "Player01", "Thinner", 25`. [PlayerUpdate.h](../Code/Engine/Scripting/PlayerUpdate.h) defines the four movie values and [MovieVariables.cpp](../Code/Game/SceneApp/MovieVariables.cpp) fills them in order, converting the final float to a double for the UI.
+
+### Why does a vending list have twelve entries?
+
+[VendingListItems](../Code/Engine/Components/VendingComponent.cpp) always appends twelve rows to three parallel lists. It reads the item, price and quantity for each occupied slot. Remaining slots get an empty name and the default cost and quantity. Items past the twelfth slot never enter this list.
+
+### How does the game calculate damage?
+
+[CalculateDamage](../Code/Engine/Components/VulnerabilityComponent.cpp) returns zero if the initial threshold test rejects the hit. Otherwise it scales the amount by direction, then by the response multiplier. A non-player source gets another scale factor unless the damage type is 3. In mode 1 the game subtracts the response threshold **after** all of those multiplications.
+
+The response lookup checks the named set for a matching damage type before falling back to the component's default table. This distinction matters when the named set exists but only overrides a few types.
 
 ### What counts as weight on a pressure plate?
 
@@ -205,6 +217,8 @@ The [shooter](../Code/Engine/Components/ShooterComponent.cpp) tracks prepared pr
 The child enumeration and target point setter remain drafts. The early EM2 Wii build supplies the filenames for both components.
 
 ## Movement commands
+
+[FindSafePlace.cpp](../Code/Game/AI/FindSafePlace.cpp) shows how an actor records threats. It rejects itself and refuses new entries when its list is full. Each entry stores a squared radius unless the caller supplied the unlimited sentinel. Escape speed must be positive, and an actor-specific limit can cap it.
 
 [SteeringParameters.cpp](../Code/Game/AI/SteeringParameters.cpp) reads path search settings including `MaxCandidatePerFrame`, `MaxDistPathNode` and `NbNodesToSkip`. A negative skip count leaves the previous value in place. The same file shows how `GetTargetPosition` resolves the supplied handle and returns a position vector. An unresolved handle produces no Lua results.
 

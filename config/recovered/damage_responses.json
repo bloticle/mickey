@@ -1,0 +1,179 @@
+{
+  "Code/Engine/Components/VulnerabilityComponent.cpp": {
+    "module": "rel",
+    "defines": {
+      "HasResponse": "fn_1_3E2980",
+      "FindResponse": "fn_1_3E28B4",
+      "First": "fn_1_3E2664",
+      "End": "fn_1_3E263C",
+      "Advance": "fn_1_3E2A34",
+      "ClearModifiers": "fn_1_2C023C",
+      "ClearNamed": "fn_1_2C0318",
+      "RemoveComponent": "fn_1_143C04",
+      "GetNamed": "fn_1_3E26BC",
+      "ResizeResponses": "fn_1_3D8530",
+      "EraseModifier": "fn_1_3E2544",
+      "GetVulnerability": "fn_1_4D7DC",
+      "AddModifier": "fn_1_3D865C",
+      "DirectionScale": "fn_1_3D7AE8",
+      "properties": "lbl_1_bss_32030",
+      "world": "lbl_1_bss_111C0",
+      "zero": "lbl_1_rodata_24908",
+      "one": "lbl_1_rodata_2490C",
+      "paintSlow": "lbl_1_bss_3202C",
+      "RetainName": "fn_1_1128",
+      "ReleaseName": "fn_1_ABC",
+      "Reallocate": "fn_1_11E688",
+      "Allocate": "fn_1_11E738",
+      "Deallocate": "fn_1_11E730",
+      "category": "lbl_1_bss_320DC",
+      "typeName": "lbl_1_bss_320BC",
+      "table": "lbl_1_data_33A98",
+      "HashInt": "fn_1_148C64",
+      "EqualInt": "fn_1_148C4C",
+      "HashName": "fn_1_110934",
+      "EqualName": "fn_1_11091C",
+      "ConstructBase": "fn_1_69C84",
+      "InitModifiers": "fn_1_2A853C",
+      "InitNamed": "fn_1_2A87EC",
+      "InitTimer": "fn_1_79074",
+      "registration": "lbl_1_bss_31290",
+      "ResetPropertyName": "fn_1_69824",
+      "Intern": "fn_8046F6C0",
+      "VulnerabilityRelease": "fn_1_3D77EC",
+      "CreateVulnerability": "fn_1_3D7978",
+      "PaintSlowAmount": "fn_1_3D7AD8",
+      "CalculateDamage": "fn_1_3D7D90",
+      "GetThreshold": "fn_1_3D7F18",
+      "GetDamageMultiplier": "fn_1_3D7FE0",
+      "SetVulnerability": "fn_1_3D80A8",
+      "BelowThreshold": "fn_1_3D81EC",
+      "DetachVulnerability": "fn_1_3D843C",
+      "SetNamedResponses": "fn_1_3D847C",
+      "CopyResponse": "fn_1_3D8514",
+      "RemoveModifier": "fn_1_3D87F0",
+      "Recalculate": "fn_1_3D8830",
+      "InitModifier": "fn_1_3D8A8C",
+      "ApplyModifier": "fn_1_3D8AE0",
+      "RevokeModifier": "fn_1_3D8B24"
+    },
+    "units": {
+      "VulnerabilityRelease": {
+        "start": "0x3d77ec",
+        "end": "0x3d795c",
+        "defines": {
+          "RANGE_VulnerabilityRelease": "1"
+        },
+        "flags": [
+          "-opt",
+          "noprop"
+        ]
+      },
+      "CreateVulnerability": {
+        "start": "0x3d7978",
+        "end": "0x3d7a60",
+        "defines": {
+          "RANGE_CreateVulnerability": "1"
+        }
+      },
+      "ResizeResponses": {
+        "start": "0x3d8530",
+        "end": "0x3d8654",
+        "defines": {
+          "RANGE_ResizeResponses": "1"
+        }
+      },
+      "PaintSlowAmount": {
+        "start": "0x3d7ad8",
+        "end": "0x3d7ae8",
+        "defines": {
+          "RANGE_PaintSlowAmount": "1"
+        }
+      },
+      "CalculateDamage": {
+        "start": "0x3d7d90",
+        "end": "0x3d7f18",
+        "defines": {
+          "RANGE_CalculateDamage": "1"
+        }
+      },
+      "GetThreshold": {
+        "start": "0x3d7f18",
+        "end": "0x3d7fe0",
+        "defines": {
+          "RANGE_GetThreshold": "1"
+        }
+      },
+      "GetDamageMultiplier": {
+        "start": "0x3d7fe0",
+        "end": "0x3d80a8",
+        "defines": {
+          "RANGE_GetDamageMultiplier": "1"
+        }
+      },
+      "SetVulnerability": {
+        "start": "0x3d80a8",
+        "end": "0x3d81ec",
+        "defines": {
+          "RANGE_SetVulnerability": "1"
+        }
+      },
+      "BelowThreshold": {
+        "start": "0x3d81ec",
+        "end": "0x3d82dc",
+        "defines": {
+          "RANGE_BelowThreshold": "1"
+        }
+      },
+      "DetachVulnerability": {
+        "start": "0x3d843c",
+        "end": "0x3d847c",
+        "defines": {
+          "RANGE_DetachVulnerability": "1"
+        }
+      },
+      "SetNamedResponses": {
+        "start": "0x3d847c",
+        "end": "0x3d8514",
+        "defines": {
+          "RANGE_SetNamedResponses": "1"
+        }
+      },
+      "CopyResponse": {
+        "start": "0x3d8514",
+        "end": "0x3d8530",
+        "defines": {
+          "RANGE_CopyResponse": "1"
+        }
+      },
+      "RemoveModifier": {
+        "start": "0x3d87f0",
+        "end": "0x3d8830",
+        "defines": {
+          "RANGE_RemoveModifier": "1"
+        }
+      },
+      "InitModifier": {
+        "start": "0x3d8a8c",
+        "end": "0x3d8aa8",
+        "defines": {
+          "RANGE_InitModifier": "1"
+        }
+      },
+      "ApplyModifier": {
+        "start": "0x3d8ae0",
+        "end": "0x3d8b24",
+        "defines": {
+          "RANGE_ApplyModifier": "1"
+        }
+      },
+      "RevokeModifier": {
+        "start": "0x3d8b24",
+        "end": "0x3d8b74",
+        "defines": {
+          "RANGE_RevokeModifier": "1"
+        }
+      }
+    }
+  }
+}
