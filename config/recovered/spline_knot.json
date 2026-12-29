@@ -18,7 +18,12 @@
       "CollectKnots": "fn_1_3C0A90",
       "NextEntry": "fn_1_123B0C",
       "ReleaseEntry": "fn_1_11E584",
-      "Resolve": "fn_1_1238F4"
+      "Resolve": "fn_1_1238F4",
+      "InsertEntity": "fn_1_1F1458",
+      "FreeArray": "fn_1_2A15AC",
+      "GetPosition": "fn_1_296B00",
+      "TerminalKnot": "fn_1_3C01A8",
+      "SegmentEndpoints": "fn_1_3C15A4"
     },
     "units": {
       "KnotLookup": {
@@ -65,6 +70,20 @@
         ],
         "defines": {
           "RANGE_KnotPrevious": "1"
+        }
+      },
+      "TerminalKnot": {
+        "start": "0x3c01a8",
+        "end": "0x3c033c",
+        "defines": {
+          "RANGE_TerminalKnot": "1"
+        }
+      },
+      "SegmentEndpoints": {
+        "start": "0x3c15a4",
+        "end": "0x3c16dc",
+        "defines": {
+          "RANGE_SegmentEndpoints": "1"
         }
       }
     }

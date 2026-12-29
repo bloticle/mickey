@@ -353,7 +353,7 @@ Run `python -m tools.script_arguments` after rebuilding the engine index to refr
 | `PlayerHasUnlockedExtra` | 1 |  | `113210` | [Collectibles.cpp](../Code/Game/SceneApp/Collectibles.cpp) |
 | `PlayerPickup_SetPendingActivation` | 2 |  | `38A2C0` | [EntityEffectScripts.cpp](../Code/Engine/Scripting/EntityEffectScripts.cpp) |
 | `PlayerSetDripsVisible` | 2 |  | `091D8C` | [MickeyPlayerControllerComponent.cpp](../Code/Engine/Components/MickeyPlayerControllerComponent.cpp) |
-| `PlayMovieInternal` | 2+ | `GameState::IPlayMovie` | `1F8B00` |  |
+| `PlayMovieInternal` | 2+ | `GameState::IPlayMovie` | `1F8B00` | [FrontEndMenus.cpp](../Code/Game/SceneApp/FrontEndMenus.cpp) |
 | `PotentiallyUnhideGuardian` | 1 |  | `015ED0` | [PlayerScore.cpp](../Code/Game/SceneApp/PlayerScore.cpp) |
 | `Print` | - |  | `277C48` |  |
 | `PrintLuaStack` | 1 |  | `039B0C` | [SceneScripts.cpp](../Code/Game/SceneApp/SceneScripts.cpp) |

@@ -1,0 +1,341 @@
+{
+  "Code/Game/SceneApp/FrontEndMenus.cpp": {
+    "module": "rel",
+    "defines": {
+      "ui": "lbl_1_bss_1CFDC",
+      "gameState": "lbl_1_bss_1CFCC",
+      "SetHUD": "fn_1_1F7734",
+      "SetReticles": "fn_1_1F84F4",
+      "gameClock": "lbl_1_bss_FFB8",
+      "SetPaused": "fn_1_14B934",
+      "settings": "lbl_1_bss_FFA8",
+      "GetSetting": "fn_1_149F94",
+      "Lookup": "fn_1_14A454",
+      "movies": "lbl_1_bss_1D260",
+      "Intern": "fn_8046F6C0",
+      "ReleaseName": "fn_1_ABC",
+      "emptyName": "lbl_80696390",
+      "metrics": "lbl_1_rodata_10B90",
+      "lower": "lbl_1_rodata_10BDC",
+      "upper": "lbl_1_rodata_10BE0",
+      "low": "lbl_1_rodata_10D98",
+      "high": "lbl_1_rodata_10D9C",
+      "inactive": "lbl_1_rodata_10BD0",
+      "CallMovie": "fn_1_20B7F4",
+      "SetMovieData": "fn_1_20B064",
+      "UpdateCursor": "fn_1_20B6F0",
+      "SelectCursor": "fn_1_20A5C0",
+      "SendButton": "fn_1_20A6EC",
+      "ReadTimeout": "fn_1_1FCC64",
+      "RefreshSlots": "fn_1_1FCD64",
+      "saves": "lbl_1_bss_1E5E0",
+      "ReadSlots": "fn_1_25F824",
+      "CurrentSlot": "fn_1_25FF98",
+      "SetPlayTime": "fn_1_1F7490",
+      "optionsTable": "lbl_1_data_123C0",
+      "GetOptions": "fn_1_1F7560",
+      "titleTable": "lbl_1_data_12388",
+      "ResetState": "fn_1_1F78A8",
+      "GetFlag": "fn_1_1F7968",
+      "QueueMovie": "fn_1_226B40",
+      "IsPlaying": "fn_1_226CA0",
+      "PlayMovie": "fn_1_226B48",
+      "SetPlaying": "fn_1_1F7C58",
+      "Format": "fn_1_650",
+      "world": "lbl_1_bss_111C0",
+      "Resolve": "fn_1_1238F4",
+      "PlaySound": "fn_1_31C4B8",
+      "PlayEvent": "fn_1_31C320",
+      "sounds": "lbl_1_data_184B0",
+      "ResetCursor": "fn_1_1FD014",
+      "MainInput": "fn_1_1FD694",
+      "MainEvent": "fn_1_1FDCE0",
+      "EmptySlot": "fn_1_1FDFB4",
+      "Navigate": "fn_1_1FE014",
+      "InitOptions": "fn_1_1FE09C",
+      "EnterOptions": "fn_1_1FE15C",
+      "LeaveOptions": "fn_1_1FE23C",
+      "UpdateOptions": "fn_1_1FE25C",
+      "InitTitle": "fn_1_1FEC7C",
+      "EnterTitle": "fn_1_1FED3C",
+      "QueueLoop": "fn_1_1FF0D4",
+      "UpdateTitle": "fn_1_1FF194",
+      "NextTitle": "fn_1_1FF2E8",
+      "ExitTitle": "fn_1_1FF320",
+      "TitleMessage": "fn_1_1FF354",
+      "TitleInput": "fn_1_1FF4E8",
+      "slotTable": "lbl_1_data_160E0",
+      "deleteTable": "lbl_1_data_160C8",
+      "MakeString": "fn_804B36D4",
+      "ReleaseString": "fn_804B3790",
+      "FindLast": "fn_804B3E70",
+      "StringLength": "fn_804B37EC",
+      "Substring": "fn_804B3B34",
+      "CStr": "fn_804B4548",
+      "AssignString": "fn_804B4828",
+      "ParseInt": "fn_8001C084",
+      "StartGame": "fn_1_1FCCC0",
+      "SelectSlot": "fn_1_25FFAC",
+      "ClearSlot": "fn_1_25FF84",
+      "StopMovie": "fn_1_226C54",
+      "CheckStartup": "fn_1_25F598",
+      "Broadcast": "fn_1_1F3FCC",
+      "directory": "lbl_1_bss_1CFC8",
+      "eventTable": "lbl_1_data_9510",
+      "ParseSlot": "fn_1_1FDD74",
+      "MainMessage": "fn_1_1FD0E0",
+      "actions": "lbl_1_bss_22658",
+      "movieArgs": "lbl_1_data_FE08",
+      "waitTime": "lbl_1_rodata_10BA8",
+      "actionDelay": "lbl_1_rodata_10D54",
+      "StoreMovie": "fn_1_1F8648",
+      "Notify": "fn_1_1F42F4",
+      "CanYield": "fn_1_277664",
+      "Yield": "fn_1_277614",
+      "BeginScript": "fn_1_2781E8",
+      "PushPlayer": "fn_1_2783F4",
+      "RunAction": "fn_1_9C068",
+      "StopMusic": "fn_1_31C660",
+      "GetInput": "fn_1_214F34",
+      "EnableAction": "fn_1_218A3C",
+      "UpdateFeedback": "fn_1_218ACC",
+      "SetFlag": "fn_1_1F7960",
+      "SetMenuFlag1": "fn_1_1F8620",
+      "SetMenuFlag2": "fn_1_1F8618",
+      "scripts": "lbl_1_bss_22A80",
+      "AllocateStorage": "fn_8000B7FC",
+      "InitRegistry": "fn_1_2779CC",
+      "AppendUnsigned": "fn_1_147508",
+      "Count": "fn_1_278298",
+      "ScriptError": "fn_1_2782A0",
+      "InitMessage": "fn_1_146020",
+      "AppendString": "fn_1_146B50",
+      "AppendInt": "fn_1_1471D4",
+      "GetMessage": "fn_1_146AAC",
+      "ReleaseMessage": "fn_1_146064",
+      "ReleaseArgs": "fn_1_277AEC",
+      "PopBool": "fn_1_27853C",
+      "PopName": "fn_1_278824",
+      "PopHandle": "fn_1_278AA8",
+      "IPlayMovie": "fn_1_1F8B00",
+      "LeaveTitle": "fn_1_1FEE8C",
+      "EnterMainMenu": "fn_1_1FC378",
+      "NextMainMenu": "fn_1_1FCC0C",
+      "textures": "lbl_1_bss_23048",
+      "InitSlotFile": "fn_1_28EED0",
+      "AssetPath": "fn_1_28EFF0",
+      "FindAsset": "fn_1_28F51C",
+      "CloseAsset": "fn_1_28F684",
+      "ClearSlotFile": "fn_1_28EEFC",
+      "LoadPreview": "fn_1_29A9A8",
+      "SetPreviewPath": "fn_1_20D130",
+      "SetSlotName": "fn_1_1FDE0C"
+    },
+    "units": {
+      "FrontUIResetCursor": {
+        "start": "0x1fd014",
+        "end": "0x1fd060",
+        "defines": {
+          "RANGE_FrontUIResetCursor": "1"
+        },
+        "flags": []
+      },
+      "FrontUIMainInput": {
+        "start": "0x1fd694",
+        "end": "0x1fdce0",
+        "defines": {
+          "RANGE_FrontUIMainInput": "1"
+        },
+        "flags": []
+      },
+      "FrontUIMainEvent": {
+        "start": "0x1fdce0",
+        "end": "0x1fdd74",
+        "defines": {
+          "RANGE_FrontUIMainEvent": "1"
+        },
+        "flags": []
+      },
+      "FrontUIEmptySlot": {
+        "start": "0x1fdfb4",
+        "end": "0x1fe014",
+        "defines": {
+          "RANGE_FrontUIEmptySlot": "1"
+        },
+        "flags": []
+      },
+      "FrontUINavigate": {
+        "start": "0x1fe014",
+        "end": "0x1fe09c",
+        "defines": {
+          "RANGE_FrontUINavigate": "1"
+        },
+        "flags": []
+      },
+      "FrontUIInitOptions": {
+        "start": "0x1fe09c",
+        "end": "0x1fe100",
+        "defines": {
+          "RANGE_FrontUIInitOptions": "1"
+        },
+        "flags": []
+      },
+      "FrontUIEnterOptions": {
+        "start": "0x1fe15c",
+        "end": "0x1fe23c",
+        "defines": {
+          "RANGE_FrontUIEnterOptions": "1"
+        },
+        "flags": []
+      },
+      "FrontUILeaveOptions": {
+        "start": "0x1fe23c",
+        "end": "0x1fe25c",
+        "defines": {
+          "RANGE_FrontUILeaveOptions": "1"
+        },
+        "flags": []
+      },
+      "FrontUIUpdateOptions": {
+        "start": "0x1fe25c",
+        "end": "0x1fe274",
+        "defines": {
+          "RANGE_FrontUIUpdateOptions": "1"
+        },
+        "flags": []
+      },
+      "FrontUIInitTitle": {
+        "start": "0x1fec7c",
+        "end": "0x1fecd4",
+        "defines": {
+          "RANGE_FrontUIInitTitle": "1"
+        },
+        "flags": []
+      },
+      "FrontUIEnterTitle": {
+        "start": "0x1fed3c",
+        "end": "0x1fee8c",
+        "defines": {
+          "RANGE_FrontUIEnterTitle": "1"
+        },
+        "flags": []
+      },
+      "FrontUIQueueLoop": {
+        "start": "0x1ff0d4",
+        "end": "0x1ff194",
+        "defines": {
+          "RANGE_FrontUIQueueLoop": "1"
+        },
+        "flags": []
+      },
+      "FrontUIUpdateTitle": {
+        "start": "0x1ff194",
+        "end": "0x1ff2e8",
+        "defines": {
+          "RANGE_FrontUIUpdateTitle": "1"
+        },
+        "flags": []
+      },
+      "FrontUINextTitle": {
+        "start": "0x1ff2e8",
+        "end": "0x1ff320",
+        "defines": {
+          "RANGE_FrontUINextTitle": "1"
+        },
+        "flags": []
+      },
+      "FrontUIExitTitle": {
+        "start": "0x1ff320",
+        "end": "0x1ff354",
+        "defines": {
+          "RANGE_FrontUIExitTitle": "1"
+        },
+        "flags": []
+      },
+      "FrontUITitleMessage": {
+        "start": "0x1ff354",
+        "end": "0x1ff4e8",
+        "defines": {
+          "RANGE_FrontUITitleMessage": "1"
+        },
+        "flags": []
+      },
+      "FrontUITitleInput": {
+        "start": "0x1ff4e8",
+        "end": "0x1ff630",
+        "defines": {
+          "RANGE_FrontUITitleInput": "1"
+        },
+        "flags": []
+      },
+      "FrontUIParseSlot": {
+        "start": "0x1fdd74",
+        "end": "0x1fde0c",
+        "defines": {
+          "RANGE_FrontUIParseSlot": "1"
+        },
+        "flags": []
+      },
+      "FrontUIMainMessage": {
+        "start": "0x1fd0e0",
+        "end": "0x1fd694",
+        "defines": {
+          "RANGE_FrontUIMainMessage": "1"
+        },
+        "flags": []
+      },
+      "FrontUIIPlayMovie": {
+        "start": "0x1f8b00",
+        "end": "0x1f8d54",
+        "defines": {
+          "RANGE_FrontUIIPlayMovie": "1"
+        },
+        "flags": []
+      },
+      "FrontUILeaveTitle": {
+        "start": "0x1fee8c",
+        "end": "0x1ff0d4",
+        "defines": {
+          "RANGE_FrontUILeaveTitle": "1"
+        },
+        "flags": []
+      },
+      "FrontUIEnterMainMenu": {
+        "start": "0x1fc378",
+        "end": "0x1fc584",
+        "defines": {
+          "RANGE_FrontUIEnterMainMenu": "1"
+        },
+        "flags": []
+      },
+      "FrontUINextMainMenu": {
+        "start": "0x1fcc0c",
+        "end": "0x1fcc64",
+        "defines": {
+          "RANGE_FrontUINextMainMenu": "1"
+        },
+        "flags": []
+      },
+      "FrontUISetSlotName": {
+        "start": "0x1fde0c",
+        "end": "0x1fdfb4",
+        "defines": {
+          "RANGE_FrontUISetSlotName": "1"
+        },
+        "flags": [
+          "-use_lmw_stmw",
+          "on"
+        ]
+      },
+      "MenuUIReadTimeout": {
+        "start": "0x1fcc64",
+        "end": "0x1fccc0",
+        "defines": {
+          "RANGE_MenuUIReadTimeout": "1"
+        },
+        "flags": []
+      }
+    },
+    "pool": "lbl_1_rodata_115AC"
+  }
+}

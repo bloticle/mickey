@@ -48,7 +48,7 @@ struct SplineFollower : Unresolved<0x2EC, 0x2F0, PropertyWriter> {
 
 extern "C" {
 extern FollowerProperties properties;
-#ifndef RANGE_SplinePrevious
+#if !defined(RANGE_SplinePrevious) && !defined(RANGE_HasMoved)
 extern const float zero;
 #endif
 struct ParentLink;
@@ -285,4 +285,48 @@ bool PreviousSegment(SplineFollower* self) {
     return false;
 }
 #endif
+
+#ifdef RANGE_StoreDisabled
+void SetFlag(void*, const PropertyByte&);
+
+void StoreDisabled(SplineFollower* self, void* storage, const PropertyByte& disabled) {
+    EntityView* parent = 0;
+    ParentLink* link = GetParentLink(self->owner);
+    if (link) parent = GetTarget(link);
+    if (!parent || disabled)
+        SetFlag(storage, disabled);
+}
+#endif
+
+#ifdef RANGE_HasMoved
+struct MovementConstants {
+    float origin, one;
+    char unknown08[0x30];
+    float half;
+    float unknown3C;
+    double fallback;
+};
+extern const MovementConstants movement;
+extern const float infinity;
+float Distance(const SplineVector&,const SplineVector&);
+
+bool HasMoved(SplineFollower* self) {
+    const MovementConstants& c = movement;
+    float distance;
+    if (self->controller && !ControllerBody(self->controller) && self->motion) {
+        float dz = reinterpret_cast<const float*>(&self->position)[2] - reinterpret_cast<const float*>(&self->previous)[2];
+        float dx = reinterpret_cast<const float*>(&self->position)[0] - reinterpret_cast<const float*>(&self->previous)[0];
+        float squared = dx * dx + dz * dz;
+        float estimate = (float)__frsqrte(squared);
+        float refined = __fmadds(__fnmsubs(squared,estimate * estimate,c.one),c.half * estimate,estimate);
+        float inverse = (float)__fsel(refined,refined,c.fallback);
+        distance = (float)__fsel(squared,squared * inverse,infinity);
+    } else {
+        distance = Distance(self->position,self->previous);
+    }
+    if (distance > c.one) return true;
+    return false;
+}
+#endif
+
 }

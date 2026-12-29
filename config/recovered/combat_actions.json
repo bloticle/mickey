@@ -1,0 +1,380 @@
+{
+  "Code/Game/AI/AttackActions.cpp": {
+    "module": "rel",
+    "defines": {
+      "world": "lbl_1_bss_111C0",
+      "Resolve": "fn_1_1238F4",
+      "ChooseAttackWeapon": "fn_1_19F080",
+      "ResolveWeapon": "fn_1_1A141C",
+      "CanFireAt": "fn_1_3DAB6C",
+      "GetVulnerability": "fn_1_4D7DC",
+      "RestoreMode": "fn_1_3D87F0",
+      "RemoveOverride": "fn_1_3D8654",
+      "Intern": "fn_8046F6C0",
+      "ReleaseName": "fn_1_ABC",
+      "EndAttack": "fn_1_19F274",
+      "GetMovement": "fn_1_18AFE8",
+      "GetMotion": "fn_1_B858",
+      "SetChargeMotion": "fn_1_30A62C",
+      "StopFiringWeapon": "fn_1_3DB0D4",
+      "HandleAttackEvent": "fn_1_19F32C",
+      "CurrentWeapon": "fn_1_19F528",
+      "GetShooterToUse": "fn_1_3DAE48",
+      "GetShotsLeft": "fn_1_3DA8F0",
+      "shooterProperties": "lbl_1_bss_31720",
+      "PrepareProjectiles": "fn_1_3B8F5C",
+      "PrepareSingleScriptedProjectile": "fn_1_3B9090",
+      "SelectChargeWeapon": "fn_1_1A1368",
+      "RestoreBlast": "fn_1_1A1464",
+      "EndCharge": "fn_1_1A14EC",
+      "HandleRangedEvent": "fn_1_1AD564",
+      "PrepareShot": "fn_1_1AD5E4",
+      "PrepareVolley": "fn_1_1AD6B4"
+    },
+    "flags": [],
+    "units": {
+      "SelectChargeWeapon": {
+        "start": "0x1a1368",
+        "end": "0x1a141c",
+        "defines": {
+          "RANGE_SelectChargeWeapon": "1"
+        }
+      },
+      "RestoreBlast": {
+        "start": "0x1a1464",
+        "end": "0x1a14ec",
+        "defines": {
+          "RANGE_RestoreBlast": "1"
+        }
+      },
+      "EndCharge": {
+        "start": "0x1a14ec",
+        "end": "0x1a15a4",
+        "defines": {
+          "RANGE_EndCharge": "1"
+        }
+      },
+      "HandleRangedEvent": {
+        "start": "0x1ad564",
+        "end": "0x1ad5e4",
+        "defines": {
+          "RANGE_HandleRangedEvent": "1"
+        }
+      },
+      "PrepareShot": {
+        "start": "0x1ad5e4",
+        "end": "0x1ad6b4",
+        "defines": {
+          "RANGE_PrepareShot": "1"
+        }
+      },
+      "PrepareVolley": {
+        "start": "0x1ad6b4",
+        "end": "0x1ad774",
+        "defines": {
+          "RANGE_PrepareVolley": "1"
+        }
+      }
+    },
+    "pool": "lbl_1_rodata_115AC"
+  },
+  "Code/Game/AI/CombatEvents.cpp": {
+    "module": "rel",
+    "defines": {
+      "zero": "lbl_1_rodata_10B90",
+      "stunDuration": "lbl_1_rodata_10C80",
+      "triggerThreshold": "lbl_1_rodata_10C88",
+      "deathType": "lbl_1_data_14A10",
+      "treasureType": "lbl_1_data_13FB0",
+      "AppendName": "fn_804B4900",
+      "AppendText": "fn_804B48D0",
+      "ReleaseName": "fn_1_ABC",
+      "InitTaskGroup": "fn_1_1988B0",
+      "Listen": "fn_1_198B64",
+      "GetTarget": "fn_1_18B36C",
+      "ChooseCombatState": "fn_1_1A559C",
+      "world": "lbl_1_bss_111C0",
+      "Resolve": "fn_1_1238F4",
+      "Intern": "fn_8046F6C0",
+      "FindName": "fn_1_4A760",
+      "AddName": "fn_1_4A5DC",
+      "locks": "lbl_1_bss_1173C",
+      "ReleaseLock": "fn_1_1BD6DC",
+      "StopChasing": "fn_1_1BD838",
+      "GetMovement": "fn_1_18AFE8",
+      "SetPath": "fn_1_19013C",
+      "ClearMovement": "fn_1_18F288",
+      "FreeNodes": "fn_1_11FB10",
+      "FindActivity": "fn_1_18EB04",
+      "SetActivity": "fn_1_3582B4",
+      "HasMovement": "fn_1_18AFEC",
+      "FinishDeath": "fn_1_1A76D8",
+      "DescribeChase": "fn_1_1A4000",
+      "CacheCombatTarget": "fn_1_1A554C",
+      "BeginCombat": "fn_1_1A5768",
+      "OnCombatHit": "fn_1_1A57BC",
+      "CacheTransitionTarget": "fn_1_1A6DA8",
+      "InitDeath": "fn_1_1A7268",
+      "ListenForDeath": "fn_1_1A72B8",
+      "OnStun": "fn_1_1A7DE8",
+      "IsStunned": "fn_1_1A7E88",
+      "ListenForExplosion": "fn_1_1A850C",
+      "OnExplosionEvent": "fn_1_1A87FC",
+      "InitTreasure": "fn_1_1A8AF0",
+      "AddChaseTask": "fn_1_1A2490",
+      "ValidateChase": "fn_1_1A2E6C",
+      "EndChase": "fn_1_1A3CA0",
+      "ChaseTaskEnded": "fn_1_1A3D48",
+      "ResetDeath": "fn_1_1A770C"
+    },
+    "flags": [],
+    "units": {
+      "DescribeChase": {
+        "start": "0x1a4000",
+        "end": "0x1a41a8",
+        "defines": {
+          "RANGE_DescribeChase": "1"
+        },
+        "flags": [
+          "-opt",
+          "noprop"
+        ]
+      },
+      "CacheCombatTarget": {
+        "start": "0x1a554c",
+        "end": "0x1a559c",
+        "defines": {
+          "RANGE_CacheCombatTarget": "1"
+        }
+      },
+      "BeginCombat": {
+        "start": "0x1a5768",
+        "end": "0x1a57bc",
+        "defines": {
+          "RANGE_BeginCombat": "1"
+        }
+      },
+      "OnCombatHit": {
+        "start": "0x1a57bc",
+        "end": "0x1a596c",
+        "defines": {
+          "RANGE_OnCombatHit": "1"
+        },
+        "flags": [
+          "-opt",
+          "noprop"
+        ]
+      },
+      "CacheTransitionTarget": {
+        "start": "0x1a6da8",
+        "end": "0x1a6df8",
+        "defines": {
+          "RANGE_CacheTransitionTarget": "1"
+        }
+      },
+      "InitDeath": {
+        "start": "0x1a7268",
+        "end": "0x1a72b8",
+        "defines": {
+          "RANGE_InitDeath": "1"
+        }
+      },
+      "ListenForDeath": {
+        "start": "0x1a72b8",
+        "end": "0x1a7390",
+        "defines": {
+          "RANGE_ListenForDeath": "1"
+        }
+      },
+      "OnStun": {
+        "start": "0x1a7de8",
+        "end": "0x1a7e80",
+        "defines": {
+          "RANGE_OnStun": "1"
+        },
+        "flags": [
+          "-opt",
+          "noprop"
+        ]
+      },
+      "IsStunned": {
+        "start": "0x1a7e88",
+        "end": "0x1a7ed0",
+        "defines": {
+          "RANGE_IsStunned": "1"
+        }
+      },
+      "ListenForExplosion": {
+        "start": "0x1a850c",
+        "end": "0x1a8578",
+        "defines": {
+          "RANGE_ListenForExplosion": "1"
+        }
+      },
+      "OnExplosionEvent": {
+        "start": "0x1a87fc",
+        "end": "0x1a8984",
+        "defines": {
+          "RANGE_OnExplosionEvent": "1"
+        },
+        "flags": [
+          "-opt",
+          "noprop"
+        ]
+      },
+      "InitTreasure": {
+        "start": "0x1a8af0",
+        "end": "0x1a8b38",
+        "defines": {
+          "RANGE_InitTreasure": "1"
+        }
+      },
+      "AddChaseTask": {
+        "start": "0x1a2490",
+        "end": "0x1a24f4",
+        "defines": {
+          "RANGE_AddChaseTask": "1"
+        }
+      },
+      "ValidateChase": {
+        "start": "0x1a2e6c",
+        "end": "0x1a2ef0",
+        "defines": {
+          "RANGE_ValidateChase": "1"
+        }
+      },
+      "EndChase": {
+        "start": "0x1a3ca0",
+        "end": "0x1a3d48",
+        "defines": {
+          "RANGE_EndChase": "1"
+        }
+      },
+      "ChaseTaskEnded": {
+        "start": "0x1a3d48",
+        "end": "0x1a3dcc",
+        "defines": {
+          "RANGE_ChaseTaskEnded": "1"
+        }
+      },
+      "ResetDeath": {
+        "start": "0x1a770c",
+        "end": "0x1a77cc",
+        "defines": {
+          "RANGE_ResetDeath": "1"
+        }
+      }
+    },
+    "pool": "lbl_1_rodata_115AC"
+  },
+  "Code/Game/AI/AlarmResponse.cpp": {
+    "module": "rel",
+    "defines": {
+      "world": "lbl_1_bss_111C0",
+      "Resolve": "fn_1_1238F4",
+      "alarmType": "lbl_1_data_14014",
+      "timerType": "lbl_1_data_E860",
+      "threshold": "lbl_1_rodata_10BCC",
+      "constants": "lbl_1_rodata_10B90",
+      "InitTaskGroup": "fn_1_1988B0",
+      "InitTimer": "fn_1_14B960",
+      "InitFilter": "fn_1_1B9884",
+      "FindStimulus": "fn_1_1BA0D0",
+      "EndStimulus": "fn_1_120024",
+      "Different": "fn_1_120154",
+      "InitAction": "fn_1_19857C",
+      "StartTask": "fn_1_198910",
+      "FindTreasure": "fn_1_1A8E34",
+      "FindBrain": "fn_1_1B324",
+      "GetOffMeshTimer": "fn_1_2DDE44",
+      "FindController": "fn_1_41654",
+      "SetSpeed": "fn_1_300238",
+      "GetMesh": "fn_1_2DDE54",
+      "FindLocation": "fn_1_18BA74",
+      "recoveryType": "lbl_1_data_13DF8",
+      "GetHint": "fn_1_4403C",
+      "HintAvailable": "fn_1_2E1298",
+      "IsOpponent": "fn_1_3C8BB0",
+      "IsBlocked": "fn_1_18C87C",
+      "InitAlarm": "fn_1_19D178",
+      "CanRespond": "fn_1_19D390",
+      "UpdateTreasure": "fn_1_1A8F50",
+      "OffMesh": "fn_1_1A9320",
+      "StopRecovery": "fn_1_1A93BC",
+      "FindRecoveryLocation": "fn_1_1A9404",
+      "InitRecovery": "fn_1_1A9294",
+      "CanSeekTreasure": "fn_1_1A8C74",
+      "CheckTreasure": "fn_1_1A8D64"
+    },
+    "flags": [],
+    "units": {
+      "InitAlarm": {
+        "start": "0x19d178",
+        "end": "0x19d1f8",
+        "defines": {
+          "RANGE_InitAlarm": "1"
+        }
+      },
+      "CanRespond": {
+        "start": "0x19d390",
+        "end": "0x19d480",
+        "defines": {
+          "RANGE_CanRespond": "1"
+        }
+      },
+      "UpdateTreasure": {
+        "start": "0x1a8f50",
+        "end": "0x1a9024",
+        "defines": {
+          "RANGE_UpdateTreasure": "1"
+        },
+        "flags": [
+          "-opt",
+          "noprop"
+        ]
+      },
+      "OffMesh": {
+        "start": "0x1a9320",
+        "end": "0x1a938c",
+        "defines": {
+          "RANGE_OffMesh": "1"
+        }
+      },
+      "StopRecovery": {
+        "start": "0x1a93bc",
+        "end": "0x1a9404",
+        "defines": {
+          "RANGE_StopRecovery": "1"
+        }
+      },
+      "FindRecoveryLocation": {
+        "start": "0x1a9404",
+        "end": "0x1a949c",
+        "defines": {
+          "RANGE_FindRecoveryLocation": "1"
+        }
+      },
+      "InitRecovery": {
+        "start": "0x1a9294",
+        "end": "0x1a9300",
+        "defines": {
+          "RANGE_InitRecovery": "1"
+        }
+      },
+      "CanSeekTreasure": {
+        "start": "0x1a8c74",
+        "end": "0x1a8d64",
+        "defines": {
+          "RANGE_CanSeekTreasure": "1"
+        }
+      },
+      "CheckTreasure": {
+        "start": "0x1a8d64",
+        "end": "0x1a8e34",
+        "defines": {
+          "RANGE_CheckTreasure": "1"
+        }
+      }
+    }
+  }
+}

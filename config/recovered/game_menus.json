@@ -72,11 +72,6 @@
       "SelectCursor": "fn_1_20A5C0",
       "InitDialog": "fn_1_1F9B18",
       "DialogInput": "fn_1_1FAA38",
-      "settings": "lbl_1_bss_FFA8",
-      "lower": "lbl_1_rodata_10BDC",
-      "upper": "lbl_1_rodata_10BE0",
-      "GetSetting": "fn_1_149F94",
-      "ReadTimeout": "fn_1_1FCC64",
       "SetMovieData": "fn_1_20B064",
       "Count": "fn_1_278298",
       "ScriptError": "fn_1_2782A0",
@@ -260,14 +255,6 @@
         "end": "0x1fae2c",
         "defines": {
           "RANGE_MenuUIDialogInput": "1"
-        },
-        "flags": []
-      },
-      "MenuUIReadTimeout": {
-        "start": "0x1fcc64",
-        "end": "0x1fccc0",
-        "defines": {
-          "RANGE_MenuUIReadTimeout": "1"
         },
         "flags": []
       }

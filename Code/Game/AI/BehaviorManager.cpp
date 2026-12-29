@@ -1,16 +1,9 @@
-#include "Entities/EntityLookup.h"
+#include "BehaviorContext.h"
 #include "Name.h"
 
+using namespace AI;
+
 namespace {
-struct RefCounted { virtual void AddRef() = 0; int refs; };
-struct Actor : RefCounted, EntityView {};
-struct BrainOwner {
-    char unknown00[0x28];
-    Actor* actor;
-    char unknown2c[0x2c];
-    bool reevaluate;
-};
-struct Context { BrainOwner* brain; };
 struct Tick { Context context; float delta; };
 struct Event;
 struct Notification { BrainOwner* brain; Event* event; };
@@ -133,14 +126,14 @@ Behavior* DestroyBehavior(Behavior* self, int destroy) {
 #endif
 
 inline void ExitTask(Behavior* self, BrainOwner* brain) {
-    Context context = {brain};
+    Context context(brain);
     self->current->Exit(&context);
     if (self->current) self->current->Destroy(1);
     self->current = 0;
 }
 
 inline void EnterTask(Task* task, BrainOwner* brain) {
-    Context start = {brain};
+    Context start(brain);
     task->Enter(&start);
 }
 
@@ -161,7 +154,9 @@ int UpdateBehavior(Behavior* self, Tick* tick) {
     int done = 1;
     if (self->current) {
         float delta = tick->delta;
-        Tick update = {tick->context.brain, delta};
+        Tick update;
+        update.context.brain = tick->context.brain;
+        update.delta = delta;
         done = self->current->Update(&update);
         if (done == 1) {
             self->lastStatus = GetTaskStatus(self->current);
@@ -289,10 +284,10 @@ inline void FinishBehavior(Manager* self, Context* context) {
 #ifdef RANGE_ClearManager
 void ClearManager(Manager* self, BrainOwner* brain) {
     self->clearing = true;
-    Context context = {brain};
+    Context context(brain);
     if (self->active) FinishBehavior(self, &context);
     for (int i = 0; i < self->behaviors.count; ++i) {
-        Context shutdown = {brain};
+        Context shutdown(brain);
         self->behaviors.Get(i)->Shutdown(&shutdown);
         if (self->behaviors.Get(i)) self->behaviors.Get(i)->Destroy(1);
     }
@@ -329,7 +324,7 @@ void NotifyBegin(Listeners* self, BrainOwner* owner) {
     Iterator it = First(self->list);
     Iterator end = Limit(self->list);
     while (Different(&it, &end)) {
-        Context context = {owner};
+        Context context(owner);
         (*Current(&it))->OnBegin(&context);
         Advance(&it);
     }
@@ -341,7 +336,7 @@ void NotifyEnd(Listeners* self, BrainOwner* owner) {
     Iterator it = First(self->list);
     Iterator end = Limit(self->list);
     while (Different(&it, &end)) {
-        Context context = {owner};
+        Context context(owner);
         (*Current(&it))->OnEnd(&context);
         Advance(&it);
     }

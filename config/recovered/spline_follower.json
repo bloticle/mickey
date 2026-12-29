@@ -46,7 +46,13 @@
       "GetInitialHoldTime": "fn_1_3BA598",
       "SetInitialHoldTime": "fn_1_3BA590",
       "GetCharacterBody": "fn_1_4D8CC",
-      "GetPhysicsMotion": "fn_1_1BBBC"
+      "GetPhysicsMotion": "fn_1_1BBBC",
+      "SetFlag": "fn_1_123FD8",
+      "movement": "lbl_1_rodata_24908",
+      "infinity": "lbl_806A9700",
+      "Distance": "fn_1_AFE4",
+      "StoreDisabled": "fn_1_3BE97C",
+      "HasMoved": "fn_1_3BD81C"
     },
     "units": {
       "SplineNotify": {
@@ -130,6 +136,20 @@
           "-opt",
           "noprop"
         ]
+      },
+      "StoreDisabled": {
+        "start": "0x3be97c",
+        "end": "0x3bea0c",
+        "defines": {
+          "RANGE_StoreDisabled": "1"
+        }
+      },
+      "HasMoved": {
+        "start": "0x3bd81c",
+        "end": "0x3bd908",
+        "defines": {
+          "RANGE_HasMoved": "1"
+        }
       }
     }
   }

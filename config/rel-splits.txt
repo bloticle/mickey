@@ -33594,9 +33594,6 @@ Code/Game/SceneApp/MenuUICutsceneMessage.cpp:
 Code/Game/SceneApp/MenuUICutsceneInput.cpp:
     .text start:0x001FB83C end:0x001FB978
 
-Code/Game/SceneApp/MenuUIReadTimeout.cpp:
-    .text start:0x001FCC64 end:0x001FCCC0
-
 Code/Game/SceneApp/MovieVariableCalls.cpp:
     .text start:0x0020AFEC end:0x0020B924
     .rodata start:0x00010C48 end:0x00010C50
@@ -33665,3 +33662,204 @@ Code/Engine/Components/BuyVendingItem.cpp:
 Code/Engine/Scripting/Lua/LuaPushInteger.cpp:
     .text start:0x003F6674 end:0x003F66BC
     .rodata start:0x00026D78 end:0x00026D80
+
+Code/Game/AI/InitAlarm.cpp:
+    .text start:0x0019D178 end:0x0019D1F8
+
+Code/Game/AI/CanRespond.cpp:
+    .text start:0x0019D390 end:0x0019D480
+
+Code/Game/AI/SelectChargeWeapon.cpp:
+    .text start:0x001A1368 end:0x001A141C
+
+Code/Game/AI/RestoreBlast.cpp:
+    .text start:0x001A1464 end:0x001A14EC
+
+Code/Game/AI/EndCharge.cpp:
+    .text start:0x001A14EC end:0x001A15A4
+
+Code/Game/AI/AddChaseTask.cpp:
+    .text start:0x001A2490 end:0x001A24F4
+
+Code/Game/AI/ValidateChase.cpp:
+    .text start:0x001A2E6C end:0x001A2EF0
+
+Code/Game/AI/EndChase.cpp:
+    .text start:0x001A3CA0 end:0x001A3D48
+
+Code/Game/AI/ChaseTaskEnded.cpp:
+    .text start:0x001A3D48 end:0x001A3DCC
+
+Code/Game/AI/DescribeChase.cpp:
+    .text start:0x001A4000 end:0x001A41A8
+
+Code/Game/AI/CacheCombatTarget.cpp:
+    .text start:0x001A554C end:0x001A559C
+
+Code/Game/AI/BeginCombat.cpp:
+    .text start:0x001A5768 end:0x001A57BC
+
+Code/Game/AI/OnCombatHit.cpp:
+    .text start:0x001A57BC end:0x001A596C
+
+Code/Game/AI/CacheTransitionTarget.cpp:
+    .text start:0x001A6DA8 end:0x001A6DF8
+
+Code/Game/AI/InitDeath.cpp:
+    .text start:0x001A7268 end:0x001A72B8
+
+Code/Game/AI/ListenForDeath.cpp:
+    .text start:0x001A72B8 end:0x001A7390
+
+Code/Game/AI/ResetDeath.cpp:
+    .text start:0x001A770C end:0x001A77CC
+
+Code/Game/AI/OnStun.cpp:
+    .text start:0x001A7DE8 end:0x001A7E80
+
+Code/Game/AI/IsStunned.cpp:
+    .text start:0x001A7E88 end:0x001A7ED0
+
+Code/Game/AI/ListenForExplosion.cpp:
+    .text start:0x001A850C end:0x001A8578
+
+Code/Game/AI/OnExplosionEvent.cpp:
+    .text start:0x001A87FC end:0x001A8984
+
+Code/Game/AI/InitTreasure.cpp:
+    .text start:0x001A8AF0 end:0x001A8B38
+
+Code/Game/AI/CanSeekTreasure.cpp:
+    .text start:0x001A8C74 end:0x001A8D64
+
+Code/Game/AI/CheckTreasure.cpp:
+    .text start:0x001A8D64 end:0x001A8E34
+
+Code/Game/AI/UpdateTreasure.cpp:
+    .text start:0x001A8F50 end:0x001A9024
+
+Code/Game/AI/InitRecovery.cpp:
+    .text start:0x001A9294 end:0x001A9300
+
+Code/Game/AI/OffMesh.cpp:
+    .text start:0x001A9320 end:0x001A938C
+
+Code/Game/AI/StopRecovery.cpp:
+    .text start:0x001A93BC end:0x001A9404
+
+Code/Game/AI/FindRecoveryLocation.cpp:
+    .text start:0x001A9404 end:0x001A949C
+
+Code/Game/AI/HandleRangedEvent.cpp:
+    .text start:0x001AD564 end:0x001AD5E4
+
+Code/Game/AI/PrepareShot.cpp:
+    .text start:0x001AD5E4 end:0x001AD6B4
+
+Code/Game/AI/PrepareVolley.cpp:
+    .text start:0x001AD6B4 end:0x001AD774
+
+Code/Game/SceneApp/FrontUIIPlayMovie.cpp:
+    .text start:0x001F8B00 end:0x001F8D54
+
+Code/Game/SceneApp/FrontUIEnterMainMenu.cpp:
+    .text start:0x001FC378 end:0x001FC584
+
+Code/Game/SceneApp/FrontUINextMainMenu.cpp:
+    .text start:0x001FCC0C end:0x001FCC64
+
+Code/Game/SceneApp/MenuUIReadTimeout.cpp:
+    .text start:0x001FCC64 end:0x001FCCC0
+
+Code/Game/SceneApp/FrontUIResetCursor.cpp:
+    .text start:0x001FD014 end:0x001FD060
+
+Code/Game/SceneApp/FrontUIMainMessage.cpp:
+    .text start:0x001FD0E0 end:0x001FD694
+
+Code/Game/SceneApp/FrontUIMainInput.cpp:
+    .text start:0x001FD694 end:0x001FDCE0
+
+Code/Game/SceneApp/FrontUIMainEvent.cpp:
+    .text start:0x001FDCE0 end:0x001FDD74
+
+Code/Game/SceneApp/FrontUIParseSlot.cpp:
+    .text start:0x001FDD74 end:0x001FDE0C
+
+Code/Game/SceneApp/FrontUISetSlotName.cpp:
+    .text start:0x001FDE0C end:0x001FDFB4
+
+Code/Game/SceneApp/FrontUIEmptySlot.cpp:
+    .text start:0x001FDFB4 end:0x001FE014
+
+Code/Game/SceneApp/FrontUINavigate.cpp:
+    .text start:0x001FE014 end:0x001FE09C
+
+Code/Game/SceneApp/FrontUIInitOptions.cpp:
+    .text start:0x001FE09C end:0x001FE100
+
+Code/Game/SceneApp/FrontUIEnterOptions.cpp:
+    .text start:0x001FE15C end:0x001FE23C
+
+Code/Game/SceneApp/FrontUILeaveOptions.cpp:
+    .text start:0x001FE23C end:0x001FE25C
+
+Code/Game/SceneApp/FrontUIUpdateOptions.cpp:
+    .text start:0x001FE25C end:0x001FE274
+
+Code/Game/SceneApp/FrontUIInitTitle.cpp:
+    .text start:0x001FEC7C end:0x001FECD4
+
+Code/Game/SceneApp/FrontUIEnterTitle.cpp:
+    .text start:0x001FED3C end:0x001FEE8C
+
+Code/Game/SceneApp/FrontUILeaveTitle.cpp:
+    .text start:0x001FEE8C end:0x001FF0D4
+
+Code/Game/SceneApp/FrontUIQueueLoop.cpp:
+    .text start:0x001FF0D4 end:0x001FF194
+
+Code/Game/SceneApp/FrontUIUpdateTitle.cpp:
+    .text start:0x001FF194 end:0x001FF2E8
+
+Code/Game/SceneApp/FrontUINextTitle.cpp:
+    .text start:0x001FF2E8 end:0x001FF320
+
+Code/Game/SceneApp/FrontUIExitTitle.cpp:
+    .text start:0x001FF320 end:0x001FF354
+
+Code/Game/SceneApp/FrontUITitleMessage.cpp:
+    .text start:0x001FF354 end:0x001FF4E8
+
+Code/Game/SceneApp/FrontUITitleInput.cpp:
+    .text start:0x001FF4E8 end:0x001FF630
+
+Code/Game/SceneApp/CreateModel.cpp:
+    .text start:0x0034FD88 end:0x0034FE90
+
+Code/Game/SceneApp/ConstructModel.cpp:
+    .text start:0x00351738 end:0x00351828
+
+Code/Game/SceneApp/ConstructOwnedModel.cpp:
+    .text start:0x00351828 end:0x00351918
+
+Code/Game/SceneApp/ConstructSkybox.cpp:
+    .text start:0x003B9F88 end:0x003BA08C
+
+Code/Game/SceneApp/ConstructOwnedSkybox.cpp:
+    .text start:0x003BA08C end:0x003BA194
+
+Code/Game/SceneApp/SkyboxVisibleSet.cpp:
+    .text start:0x003BA234 end:0x003BA2CC
+
+Code/Engine/Components/HasMoved.cpp:
+    .text start:0x003BD81C end:0x003BD908
+
+Code/Engine/Components/StoreDisabled.cpp:
+    .text start:0x003BE97C end:0x003BEA0C
+
+Code/Engine/Components/TerminalKnot.cpp:
+    .text start:0x003C01A8 end:0x003C033C
+
+Code/Engine/Components/SegmentEndpoints.cpp:
+    .text start:0x003C15A4 end:0x003C16DC

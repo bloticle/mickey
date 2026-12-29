@@ -1,0 +1,84 @@
+{
+  "Code/Game/SceneApp/SceneModel.cpp": {
+    "module": "rel",
+    "defines": {
+      "InitBase": "fn_1_C84B4",
+      "InitBaseWithOwner": "fn_1_69C84",
+      "InitListener": "fn_1_69C74",
+      "modelTable": "lbl_1_data_2D3CC",
+      "sceneTable": "lbl_1_data_2D080",
+      "skyboxTable": "lbl_1_data_37F68",
+      "modelName": "lbl_1_bss_2C750",
+      "modelProperties": "lbl_1_bss_2C794",
+      "skyboxName": "lbl_1_bss_317E4",
+      "skyboxProperties": "lbl_1_bss_317C4",
+      "InitSlot0": "fn_1_20359C",
+      "InitSlot1": "fn_1_203560",
+      "InitSlot2": "fn_1_203524",
+      "InitSlot3": "fn_1_2034E0",
+      "InitObject": "fn_1_20347C",
+      "InitResource": "fn_1_203418",
+      "InitLink": "fn_1_2033B4",
+      "GetSceneObject": "fn_1_3516F0",
+      "SetTranslate": "fn_1_351A80",
+      "UpdateTransform": "fn_1_35127C",
+      "BuildVisibleSet": "fn_1_3514E4",
+      "CreateModel": "fn_1_34FD88",
+      "ConstructModel": "fn_1_351738",
+      "ConstructOwnedModel": "fn_1_351828",
+      "ConstructSkybox": "fn_1_3B9F88",
+      "ConstructOwnedSkybox": "fn_1_3BA08C",
+      "SkyboxVisibleSet": "fn_1_3BA234"
+    },
+    "units": {
+      "CreateModel": {
+        "start": "0x34fd88",
+        "end": "0x34fe90",
+        "defines": {
+          "RANGE_CreateModel": "1",
+          "zero": "lbl_1_rodata_21348"
+        }
+      },
+      "ConstructModel": {
+        "start": "0x351738",
+        "end": "0x351828",
+        "defines": {
+          "RANGE_ConstructModel": "1",
+          "zero": "lbl_1_rodata_21348"
+        }
+      },
+      "ConstructOwnedModel": {
+        "start": "0x351828",
+        "end": "0x351918",
+        "defines": {
+          "RANGE_ConstructOwnedModel": "1",
+          "zero": "lbl_1_rodata_21348"
+        }
+      },
+      "ConstructSkybox": {
+        "start": "0x3b9f88",
+        "end": "0x3ba08c",
+        "defines": {
+          "RANGE_ConstructSkybox": "1",
+          "zero": "lbl_1_rodata_24908"
+        }
+      },
+      "ConstructOwnedSkybox": {
+        "start": "0x3ba08c",
+        "end": "0x3ba194",
+        "defines": {
+          "RANGE_ConstructOwnedSkybox": "1",
+          "zero": "lbl_1_rodata_24908"
+        }
+      },
+      "SkyboxVisibleSet": {
+        "start": "0x3ba234",
+        "end": "0x3ba2cc",
+        "defines": {
+          "RANGE_SkyboxVisibleSet": "1",
+          "zero": "lbl_1_rodata_24908"
+        }
+      }
+    }
+  }
+}

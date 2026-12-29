@@ -198,6 +198,14 @@ The [brain](../Code/Game/AI/Brain.h) stores a behavior array at offset `0x94` an
 
 [AttackBehavior.cpp](../Code/Game/AI/AttackBehavior.cpp) tracks the selected target and weapon separately. When an attack requires permission and targets the player, the attacker registers with the permission manager. Ending the attack stops the weapon if it still exists, clears the weapon handle and releases permission. The range query uses the fallback distance if the weapon reports a negative range.
 
+### Which event prepares a volley?
+
+[HandleRangedEvent](../Code/Game/AI/AttackActions.cpp) forwards the event to the common attack handler first. Event 9 with index 152 prepares a volley. Event 149 uses its index to prepare a single projectile. Both paths check for a shooter and remaining shots before writing the target to the shooter. The shared [attack layout](../Code/Game/AI/AttackBehavior.h) puts the target and weapon handles at 0x3C and 0x40.
+
+### When does a stun expire?
+
+[OnStun](../Code/Game/AI/CombatEvents.cpp) resets the timer when event 15 contains key 14. A second qualifying hit resets it again. The stun is still active at the exact duration boundary and ends once elapsed time exceeds that duration.
+
 The [arsenal](../Code/Engine/Components/ArsenalComponent.cpp) looks for weapons on the owner's children. At `0x2FA6C8`, the selection loop calls a scoring function for each weapon. A score must be positive and strictly greater than the best score seen. A tie keeps the first candidate. If no candidate qualifies, the result is an empty handle.
 
 The Lua command `ChooseBestWeapon` supplies a target and a weapon type. The [type lookup](../Code/Engine/Components/WeaponComponent.cpp) compares five interned names and returns 5 for an unknown name. Selection and activation are separate calls. Setting the active weapon by name checks that the child exists and has a weapon component before changing the property and updating the attack animation.
@@ -225,6 +233,8 @@ The [shooter](../Code/Engine/Components/ShooterComponent.cpp) tracks prepared pr
 The child enumeration and target point setter remain drafts. The early EM2 Wii build supplies the filenames for both components.
 
 ## Movement commands
+
+The [spline knot traversal](../Code/Engine/Components/SplineKnotComponent.cpp) keeps a visited list so a closed path terminates at the last knot before a repeat. For interpolation, the first segment starts at the owner's position and the last ends at the next entity's position. Intermediate endpoints come from the selected branch or main path.
 
 [FindSafePlace.cpp](../Code/Game/AI/FindSafePlace.cpp) shows how an actor records threats. It rejects itself and refuses new entries when its list is full. Each entry stores a squared radius unless the caller supplied the unlimited sentinel. Escape speed must be positive, and an actor-specific limit can cap it.
 
@@ -346,6 +356,10 @@ The [collision helpers](../Code/Engine/Entities/EntityCollision.cpp) unpack a gr
 The [projectile event routine](../Code/Engine/Components/ProjectileEvent.cpp) creates handles for the owner and target and dispatches event `0x38`. States 8 and 10 skip the following owner action. The symbolic names of those states are unresolved.
 
 ## Wii script commands
+
+### How does the main menu populate a save slot?
+
+[FrontEndMenus.cpp](../Code/Game/SceneApp/FrontEndMenus.cpp) checks for the preview asset before loading an image. A successful lookup assigns the image, clears the slot's dirty flag and selects the loaded preview path. A missing asset selects the fallback path. The start button also checks whether the save manager is ready before starting the game and resetting play time.
 
 ### When does the countdown change its ticking sound?
 

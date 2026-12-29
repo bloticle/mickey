@@ -353,7 +353,7 @@ Offsets are hexadecimal and relative to the indicated REL section. Regenerate wi
 | `PlayerHasUnlockedExtra` | [113210](../Code/Game/SceneApp/Collectibles.cpp) | 113504 | EF25 |
 | `PlayerPickup_SetPendingActivation` | [38A2C0](../Code/Engine/Scripting/EntityEffectScripts.cpp) | 38A444 | 2459B |
 | `PlayerSetDripsVisible` | [91D8C](../Code/Engine/Components/MickeyPlayerControllerComponent.cpp) | 922D4 | 7F40 |
-| `PlayMovieInternal` | 1F8B00 | 1F9880 | 14BA3 |
+| `PlayMovieInternal` | [1F8B00](../Code/Game/SceneApp/FrontEndMenus.cpp) | 1F9880 | 14BA3 |
 | `PotentiallyUnhideGuardian` | [15ED0](../Code/Game/SceneApp/PlayerScore.cpp) | 16234 | 1D5A |
 | `Print` | 277C48 | 26FDB4 | 18C9F |
 | `PrintLuaStack` | [39B0C](../Code/Game/SceneApp/SceneScripts.cpp) | 3AAA4 | 4231 |

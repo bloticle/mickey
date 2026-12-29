@@ -2,15 +2,31 @@
 #include "Entities/GeneralEntityView.h"
 #include "Entities/EntityLookup.h"
 
+typedef __vec2x32float__ Pair;
+struct Point {
+    Pair xy, zw;
+    void Copy(const Point& other) {
+        xy = other.xy;
+        zw = other.zw;
+    }
+} __attribute__((aligned(16)));
+
 struct SplineKnotComponent : ComponentProperties {
     char unknown2C[0x28];
     char nextStop[8];
     char branchPath[8];
-    char unknown64[0x54];
+    char unknown64[0x40];
+    float* distances;
+    unsigned short distanceCount;
+    char unknownAA[0xA];
+    Point* mainPath;
     unsigned short mainCount;
-    char unknownBA[6];
+    unsigned short mainCapacity;
+    Point* branchPathPoints;
     unsigned short branchCount;
-    char unknownC2[10];
+    unsigned short branchCapacity;
+    float length;
+    float branchLength;
     JPSGeneralEntity* previous;
     bool previousCached;
 };
@@ -152,4 +168,65 @@ bool FindPrevSplineSegment(SplineKnotComponent* self, SegmentNodes& nodes) {
     return false;
 }
 #endif
+
+struct Visited {
+    JPSGeneralEntity** data;
+    unsigned short size, capacity;
+
+    int Find(JPSGeneralEntity* entity) const {
+        for (unsigned short i = 0; i < size; ++i)
+            if (data[i] == entity)
+                return i;
+        return -1;
+    }
+};
+struct KnotAllocator { unsigned state; };
+void InsertEntity(Visited*, unsigned short, JPSGeneralEntity* const&);
+void FreeArray(KnotAllocator*, JPSGeneralEntity**);
+
+#ifdef RANGE_TerminalKnot
+Handle TerminalKnot(SplineKnotComponent* self, bool branch) {
+    JPSGeneralEntity* current = self->owner;
+    JPSGeneralEntity* next = 0;
+    next = branch ? GetBranchPathEntity(self) : GetNextStopEntity(self);
+    Visited visited;
+    visited.data = 0;
+    visited.size = 0;
+    visited.capacity = 0;
+    InsertEntity(&visited,0,current);
+    InsertEntity(&visited,visited.size,next);
+    while (next) {
+        current = next;
+        SplineKnotComponent* knot = GetKnot(current);
+        next = branch ? GetBranchPathEntity(knot) : GetNextStopEntity(knot);
+        if (visited.Find(next) != -1)
+            break;
+        InsertEntity(&visited,visited.size,next);
+    }
+    Handle result = HandleFor(current);
+    if (visited.data) {
+        KnotAllocator allocator;
+        visited.size = 0;
+        FreeArray(&allocator,visited.data);
+        visited.data = 0;
+    }
+    visited.capacity = 0;
+    return result;
+}
+#endif
+
+void GetPosition(EntityView*, Point*);
+#ifdef RANGE_SegmentEndpoints
+void SegmentEndpoints(SplineKnotComponent* self, int i, Point* start, Point* end, bool branch) {
+    if (!i)
+        GetPosition(self->owner,start);
+    else
+        start->Copy(branch ? self->branchPathPoints[(unsigned short)(i - 1)] : self->mainPath[(unsigned short)(i - 1)]);
+    if (i == (branch ? self->branchCount : self->mainCount))
+        GetPosition(branch ? GetBranchPathEntity(self) : GetNextStopEntity(self),end);
+    else
+        end->Copy(branch ? self->branchPathPoints[(unsigned short)i] : self->mainPath[(unsigned short)i]);
+}
+#endif
+
 }

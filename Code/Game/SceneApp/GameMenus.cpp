@@ -530,33 +530,3 @@ bool CutsceneInput(Cutscene*, const Name& mode, const Name& command) {
 }
 #endif
 }
-struct MainMenu {
-    char unknown00[8];
-    Name selected;
-    float timeout;
-    bool start, unknown11, next, unknown13;
-    bool developer, unknown15, custom;
-    int unknown18, unknown1C;
-    char unknown20[12];
-    float startTime;
-    Name startLevel;
-    char unknown34[0x30];
-    Name defaultSlot;
-};
-struct MenuSetting {
-    char unknown00[12];
-    const char* text;
-    char unknown10[12];
-    float value;
-};
-extern "C" {
-extern void* settings;
-extern const float lower, upper;
-MenuSetting* GetSetting(void*, const char*, const char*, float, float);
-#ifdef RANGE_MenuUIReadTimeout
-void ReadTimeout(MainMenu* self) {
-    self->timeout = GetSetting(settings, "MainMenuTimeout", "15.0", lower, upper)->value;
-}
-#endif
-
-}
