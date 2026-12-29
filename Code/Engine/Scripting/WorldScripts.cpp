@@ -498,4 +498,20 @@ int Script_GetEntityGroupSize(ScriptState* state) {
     return Finish(args, 1);
 }
 #endif
+
+void KillEntity(EntityView*);
+
+#ifdef RANGE_Script_Kill
+int Script_Kill(ScriptState* state) {
+    ScriptArgs args = {state};
+    CheckCount(args, 1, "Script_Kill", expectedArgs,
+               "Wrong number of arguments passed to %s - got %d, expected %d");
+    Handle owner;
+    PopHandle(&args, owner);
+    World* registry = world;
+    EntityView* entity = owner.id == 0 ? 0 : Resolve(registry, owner);
+    KillEntity(entity);
+    return 0;
+}
+#endif
 }

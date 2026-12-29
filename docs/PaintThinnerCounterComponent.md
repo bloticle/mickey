@@ -10,6 +10,8 @@ The [counter callbacks](../Code/Engine/Scripting/PaintThinnerCounterScripts.cpp)
 
 [ForcePainted and ForceSketched](../Code/Engine/Scripting/PaintThinnerScripts.cpp) take a target and an optional source handle. The ordinary forms resolve the target through the world. The `Pop` forms read an entity pointer directly. Both paths skip the operation for a null target. All four call the same helper at REL text offset `0x276400`.
 
+The [thinner collision query](../Code/Engine/Scripting/PaintThinnerScripts.cpp) at `0x276CE4` passes a center and radius to the sphere query with mask `0x600003`. The meanings of its five filter flags remain unresolved. The two explosion handlers in the same file are drafts.
+
 The adjacent `CSGOnPhantom` and `CSGOperation` handlers check the argument count and consume their inputs. Neither issues a geometry operation in this build.
 
 ## How the names were recovered

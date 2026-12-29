@@ -1098,7 +1098,8 @@
     "Script_GetEntityGroupSize",
     "GameSession",
     "DialogOptions",
-    "DialogChoices"
+    "DialogChoices",
+    "Script_Kill"
   ],
   "Code/Engine/Scripting/EnvironmentScripts.cpp": [
     "Script_BeginFogChanges",
@@ -2002,6 +2003,47 @@
     "Script_ForcePaintedPop",
     "Script_ForceSketchedPop",
     "Script_CSGOnPhantom",
-    "Script_CSGOperation"
+    "Script_CSGOperation",
+    "TestThinnerSphere"
+  ],
+  "Code/Game/SceneApp/GameStateScripts.cpp": [
+    "Script_GetDialogResponse",
+    "Script_LoadMainMenu",
+    "Script_InLevelSummaryScreen",
+    "Script_PauseMenuObjectives",
+    "Script_SetHudFor2D",
+    "Script_SetTicketsVisible",
+    "Script_InitGlobal",
+    "Script_ResetSaveGameSlot"
+  ],
+  "Code/Engine/Scripting/SequenceScripts.cpp": [
+    "Script_FireSequencesOnRole",
+    "Script_FireSequence",
+    "Script_ForceSequence"
+  ],
+  "Code/Engine/Scripting/AudioPlaybackScripts.cpp": [
+    "Script_MultiPosSoundStart",
+    "Script_MultiPosSoundStop",
+    "Script_AudioStopPlaying",
+    "Script_AudioStopPlayingOn",
+    "Script_AudioStopPlayingAll"
+  ],
+  "Code/Game/AI/AIHintScripts.cpp": [
+    "Script_AIHintEnable",
+    "Script_AIHintGetClosest"
+  ],
+  "Code/Engine/Scripting/ForceScripts.cpp": [
+    "Script_ActivateForces",
+    "Script_DeactivateForces",
+    "Script_AddAffectedEntity",
+    "Script_RemoveAffectedEntity"
+  ],
+  "Code/Engine/Scripting/RenderScripts.cpp": [
+    "Script_SetR3MTConstRegAlpha",
+    "Script_RestoreShadowScale",
+    "Script_SetR3MTOverrideTransparent",
+    "Script_SetR3MTLockAnimation",
+    "Script_SetR3MTUnlockAnimation",
+    "Script_SetShadowScale"
   ]
 }

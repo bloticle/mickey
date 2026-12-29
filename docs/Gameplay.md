@@ -32,6 +32,19 @@ Write strings directly at their call sites. The [pooling tool](../tools/string_p
 
 The retail `SetSpeed` callback reads the speed and entity and returns without applying the speed. `SetPercentGameSpeed` passes the supplied float directly to the [game clock](../Code/Engine/GameClock.cpp).
 
+### Script commands worth tracing
+
+The [script index](ScriptCommands.md) connects each registration to its handler. These examples show where an argument changes the result and where the Wii handler simply consumes it.
+
+| Commands | Wii behavior |
+| --- | --- |
+| [AIHintEnable and AIHintGetClosest](../Code/Game/AI/AIHintScripts.cpp) | The first resolves an entity and checks for a hint component before toggling it. The second takes a type and a position and returns the closest hint handle. |
+| [FireSequencesOnRole, FireSequence and ForceSequence](../Code/Engine/Scripting/SequenceScripts.cpp) | Each pops a name and an owner handle. The sequence manager receives the same argument types through three separate entry points. |
+| [AddAffectedEntity and RemoveAffectedEntity](../Code/Engine/Scripting/ForceScripts.cpp) | Both resolve two handles and call the same function at REL offset `0x3710F0`. Only the add handler checks that the affected entity resolved before calling it. |
+| [AudioStopPlaying, AudioStopPlayingOn and AudioStopPlayingAll](../Code/Engine/Scripting/AudioPlaybackScripts.cpp) | The first passes a playback ID. The second resolves a handle and passes the entity. The third consumes a handle and calls the stop-all function without forwarding it. |
+| [SetShadowScale and RestoreShadowScale](../Code/Engine/Scripting/RenderScripts.cpp) | The setter passes the first three components of the script vector to the shadow component. Both handlers skip the update if the component is missing. |
+| [LoadMainMenu and InitGlobal](../Code/Game/SceneApp/GameStateScripts.cpp) | The first consumes a Boolean and a handle and returns no values. The second returns the integer it received and releases the supplied name. |
+
 ### Physics constraints
 
 `SetConstraintEntities` at `0x262760` takes a constraint owner, a first endpoint and an optional second endpoint. The third argument defaults to null. When either endpoint is the player, the callback also writes the constraint pointer to the player's camera component. That write can clear a previous pointer if the owner has no constraint.

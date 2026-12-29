@@ -117,8 +117,7 @@ int Script_CSGOperation(ScriptState* state) {
 #endif
 }
 
-// Standalone comparisons for the explosion callbacks and their collision query.
-#ifdef DRAFT_TestThinnerSphere
+#ifdef RANGE_TestThinnerSphere
 struct CastOptions {
     bool flags[5];
     unsigned ignored;

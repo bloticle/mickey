@@ -31494,3 +31494,93 @@ Code/Engine/Scripting/Script_CSGOnPhantom.cpp:
 
 Code/Engine/Scripting/Script_CSGOperation.cpp:
     .text start:0x00277130 end:0x0027726C
+
+Code/Engine/Scripting/TestThinnerSphere.cpp:
+    .text start:0x00276CE4 end:0x00276D4C
+
+Code/Game/SceneApp/Script_GetDialogResponse.cpp:
+    .text start:0x001F871C end:0x001F8834
+
+Code/Game/SceneApp/Script_LoadMainMenu.cpp:
+    .text start:0x001F89F4 end:0x001F8B00
+
+Code/Game/SceneApp/Script_InLevelSummaryScreen.cpp:
+    .text start:0x001F9028 end:0x001F912C
+
+Code/Game/SceneApp/Script_PauseMenuObjectives.cpp:
+    .text start:0x001F9288 end:0x001F93B8
+
+Code/Game/SceneApp/Script_SetHudFor2D.cpp:
+    .text start:0x001F93B8 end:0x001F94D4
+
+Code/Game/SceneApp/Script_SetTicketsVisible.cpp:
+    .text start:0x001F9628 end:0x001F9730
+
+Code/Game/SceneApp/Script_InitGlobal.cpp:
+    .text start:0x002098C8 end:0x002099EC
+
+Code/Game/SceneApp/Script_ResetSaveGameSlot.cpp:
+    .text start:0x00260620 end:0x00260718
+
+Code/Engine/Scripting/Script_FireSequencesOnRole.cpp:
+    .text start:0x00283018 end:0x00283144
+
+Code/Engine/Scripting/Script_FireSequence.cpp:
+    .text start:0x00283144 end:0x00283270
+
+Code/Engine/Scripting/Script_ForceSequence.cpp:
+    .text start:0x00283270 end:0x0028339C
+
+Code/Engine/Scripting/Script_MultiPosSoundStart.cpp:
+    .text start:0x002FED4C end:0x002FEE78
+
+Code/Engine/Scripting/Script_MultiPosSoundStop.cpp:
+    .text start:0x002FEE78 end:0x002FEFA4
+
+Code/Engine/Scripting/Script_AudioStopPlaying.cpp:
+    .text start:0x0031FE90 end:0x0031FF90
+
+Code/Engine/Scripting/Script_AudioStopPlayingOn.cpp:
+    .text start:0x0031FF90 end:0x003200BC
+
+Code/Engine/Scripting/Script_AudioStopPlayingAll.cpp:
+    .text start:0x003200BC end:0x003201C0
+
+Code/Game/AI/Script_AIHintEnable.cpp:
+    .text start:0x002E16A0 end:0x002E17E8
+
+Code/Game/AI/Script_AIHintGetClosest.cpp:
+    .text start:0x002E196C end:0x002E1A9C
+
+Code/Engine/Scripting/Script_ActivateForces.cpp:
+    .text start:0x0037137C end:0x00371490
+
+Code/Engine/Scripting/Script_DeactivateForces.cpp:
+    .text start:0x003714D8 end:0x003715EC
+
+Code/Engine/Scripting/Script_AddAffectedEntity.cpp:
+    .text start:0x003715EC end:0x00371778
+
+Code/Engine/Scripting/Script_RemoveAffectedEntity.cpp:
+    .text start:0x00371778 end:0x003718FC
+
+Code/Engine/Scripting/Script_SetR3MTConstRegAlpha.cpp:
+    .text start:0x003AD378 end:0x003AD498
+
+Code/Engine/Scripting/Script_RestoreShadowScale.cpp:
+    .text start:0x003B5C78 end:0x003B5D84
+
+Code/Engine/Scripting/Script_SetR3MTOverrideTransparent.cpp:
+    .text start:0x003AD24C end:0x003AD378
+
+Code/Engine/Scripting/Script_SetR3MTLockAnimation.cpp:
+    .text start:0x003AD51C end:0x003AD664
+
+Code/Engine/Scripting/Script_SetR3MTUnlockAnimation.cpp:
+    .text start:0x003AD664 end:0x003AD7A4
+
+Code/Engine/Scripting/Script_SetShadowScale.cpp:
+    .text start:0x003B5B34 end:0x003B5C78
+
+Code/Engine/Scripting/Script_Kill.cpp:
+    .text start:0x00299180 end:0x002992A4

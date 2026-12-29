@@ -296,7 +296,7 @@ def module(split):
                 aliases += [f'-D{k}={v}' for k, v in lua_w4.items()]
             if (key in ('Script_GetName', 'Script_IsValidHandle', 'Script_Exists', 'Script_IsAlive', 'Script_IsPlayer')
                     or key=='StartTimer' or Path(source).stem in ('BrainScripts', 'GameplayEvents', 'HealthScripts')
-                    or (key.startswith('Script_') and Path(source).stem in ('BrainMovement', 'MotionScripts', 'AnimationScripts', 'ArsenalComponent'))):
+                    or (key.startswith('Script_') and Path(source).stem in ('BrainMovement', 'AudioPlaybackScripts', 'AIHintScripts', 'MotionScripts', 'AnimationScripts', 'ArsenalComponent'))):
                 aliases+=['-opt','noprop']
             if key=='AnimationStartup':
                 aliases+=['-i','config']
