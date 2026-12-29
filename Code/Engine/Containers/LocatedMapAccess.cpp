@@ -20,9 +20,12 @@ struct Position {
     }
 };
 
+#ifndef STRING_VALUE_BYTES
+#define STRING_VALUE_BYTES 4
+#endif
 struct StringNode {
     const char* key;
-    unsigned value;
+    unsigned char value[STRING_VALUE_BYTES];
     StringNode* next;
 };
 

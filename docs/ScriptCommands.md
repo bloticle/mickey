@@ -273,7 +273,7 @@ Offsets are hexadecimal and relative to the indicated REL section. Regenerate wi
 | `GetScrapperPercent` | [15AB4](../Code/Game/SceneApp/PlayerScore.cpp) | 16054 | 1D08 |
 | `GetShotsLeft` | [3DB5C0](../Code/Engine/Components/WeaponComponent.cpp) | 3DBF78 | 26AF1 |
 | `GetSketchCount` | [91A1C](../Code/Engine/Components/MickeyPlayerControllerComponent.cpp) | 92284 | 7F06 |
-| `GetTargetPosition` | 1CF510 | 1CF6D4 | 13942 |
+| `GetTargetPosition` | [1CF510](../Code/Game/AI/SteeringParameters.cpp) | 1CF6D4 | 13942 |
 | `GetTicketCount` | [26B61C](../Code/Engine/Scripting/WorldScripts.cpp) | 26EF54 | 18AAE |
 | `GetTurnAroundTime` | [3DB458](../Code/Engine/Components/WeaponComponent.cpp) | 3DBF28 | 26ADF |
 | `GetUp` | [26BB5C](../Code/Engine/Scripting/WorldScripts.cpp) | 26F7C4 | 18C18 |

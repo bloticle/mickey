@@ -1,0 +1,358 @@
+{
+  "Code/Engine/Input/Controller.cpp": {
+    "module": "rel",
+    "defines": {
+      "GetControl": "fn_1_216190",
+      "GetDevices": "fn_1_216188",
+      "ReadButtonDown": "fn_1_216538",
+      "ReadButtonUp": "fn_1_216584",
+      "PlayerRange": "fn_1_218724",
+      "ButtonDown": "fn_1_2165D0",
+      "InitFeedback": "fn_1_2156C4",
+      "ConstructFeedback": "fn_1_17FE0",
+      "ReleaseName": "fn_1_ABC",
+      "RetainName": "fn_1_1128",
+      "DestroyName": "fn_1_714",
+      "DestroyChannelBase": "fn_1_1F4B98",
+      "Free": "fn_8000B8A4",
+      "InsertFeedback": "fn_1_29FE84",
+      "AllocateFeedback": "fn_1_2A00D0",
+      "InitArray": "fn_8000D4F4",
+      "InitBinding": "fn_1_213204",
+      "DestroyBinding": "fn_1_2131A8",
+      "InitInputEvent": "fn_1_2130E8",
+      "AddNamedBinding": "fn_1_21327C",
+      "DestroyFeedback": "fn_1_21537C",
+      "DestroyChannel": "fn_1_2153C4",
+      "InitFeedbackArray": "fn_1_215658",
+      "GrowFeedback": "fn_1_215728",
+      "ButtonReleased": "fn_1_216790"
+    },
+    "units": {
+      "WiiInitInputEvent": {
+        "start": "0x2130e8",
+        "end": "0x2131a8",
+        "defines": {
+          "RANGE_WiiInitInputEvent": "1"
+        },
+        "flags": []
+      },
+      "WiiAddNamedBinding": {
+        "start": "0x21327c",
+        "end": "0x213338",
+        "defines": {
+          "RANGE_WiiAddNamedBinding": "1"
+        },
+        "flags": []
+      },
+      "WiiDestroyFeedback": {
+        "start": "0x21537c",
+        "end": "0x2153c4",
+        "defines": {
+          "RANGE_WiiDestroyFeedback": "1"
+        },
+        "flags": []
+      },
+      "WiiDestroyChannel": {
+        "start": "0x2153c4",
+        "end": "0x215454",
+        "defines": {
+          "RANGE_WiiDestroyChannel": "1"
+        },
+        "flags": []
+      },
+      "WiiInitFeedbackArray": {
+        "start": "0x215658",
+        "end": "0x2156c4",
+        "defines": {
+          "RANGE_WiiInitFeedbackArray": "1"
+        },
+        "flags": []
+      },
+      "WiiGrowFeedback": {
+        "start": "0x215728",
+        "end": "0x2157cc",
+        "defines": {
+          "RANGE_WiiGrowFeedback": "1"
+        },
+        "flags": []
+      },
+      "WiiGetControl": {
+        "start": "0x216190",
+        "end": "0x216538",
+        "defines": {
+          "RANGE_WiiGetControl": "1"
+        },
+        "flags": []
+      },
+      "WiiButtonDown": {
+        "start": "0x2165d0",
+        "end": "0x216790",
+        "defines": {
+          "RANGE_WiiButtonDown": "1"
+        },
+        "flags": []
+      },
+      "WiiButtonReleased": {
+        "start": "0x216790",
+        "end": "0x216948",
+        "defines": {
+          "RANGE_WiiButtonReleased": "1"
+        },
+        "flags": []
+      }
+    }
+  },
+  "Code/Game/SceneApp/FMVSubtitles.cpp": {
+    "module": "rel",
+    "pool": "lbl_1_rodata_115AC",
+    "defines": {
+      "InitBase": "fn_1_2B1E18",
+      "emptyName": "lbl_80696390",
+      "Intern": "fn_8046F6C0",
+      "ReleaseName": "fn_1_ABC",
+      "menuManager": "lbl_1_bss_1CFDC",
+      "SendCommand": "fn_1_20B7F4",
+      "SetGlobal": "fn_1_20B064",
+      "InitSubtitles": "fn_1_212170",
+      "ResetSubtitles": "fn_1_2121B4",
+      "OpenSubtitles": "fn_1_212228",
+      "CloseSubtitles": "fn_1_212280",
+      "ShowSubtitles": "fn_1_2122A0",
+      "HideSubtitles": "fn_1_2122C0",
+      "UpdateSubtitles": "fn_1_212344"
+    },
+    "units": {
+      "WiiInitSubtitles": {
+        "start": "0x212170",
+        "end": "0x2121b4",
+        "defines": {
+          "RANGE_WiiInitSubtitles": "1"
+        },
+        "flags": []
+      },
+      "WiiOpenSubtitles": {
+        "start": "0x212228",
+        "end": "0x212280",
+        "defines": {
+          "RANGE_WiiOpenSubtitles": "1"
+        },
+        "flags": []
+      },
+      "WiiCloseSubtitles": {
+        "start": "0x212280",
+        "end": "0x2122a0",
+        "defines": {
+          "RANGE_WiiCloseSubtitles": "1"
+        },
+        "flags": []
+      },
+      "WiiShowSubtitles": {
+        "start": "0x2122a0",
+        "end": "0x2122c0",
+        "defines": {
+          "RANGE_WiiShowSubtitles": "1"
+        },
+        "flags": []
+      },
+      "WiiHideSubtitles": {
+        "start": "0x2122c0",
+        "end": "0x2122e0",
+        "defines": {
+          "RANGE_WiiHideSubtitles": "1"
+        },
+        "flags": []
+      },
+      "WiiUpdateSubtitles": {
+        "start": "0x212344",
+        "end": "0x2123b0",
+        "defines": {
+          "RANGE_WiiUpdateSubtitles": "1"
+        },
+        "flags": []
+      }
+    }
+  },
+  "Code/Game/SceneApp/CountdownTimer.cpp": {
+    "module": "rel",
+    "pool": "lbl_1_rodata_115AC",
+    "defines": {
+      "InitBase": "fn_1_2B1E0C",
+      "timerTable": "lbl_1_data_11340",
+      "zero": "lbl_1_rodata_10B90",
+      "settings": "lbl_1_bss_FFA8",
+      "lower": "lbl_1_rodata_10BDC",
+      "upper": "lbl_1_rodata_10BE0",
+      "GetSetting": "fn_1_149F94",
+      "menuManager": "lbl_1_bss_1CFDC",
+      "Intern": "fn_8046F6C0",
+      "ReleaseName": "fn_1_ABC",
+      "RegisterMenu": "fn_1_20ABF4",
+      "SendCommand": "fn_1_20B7F4",
+      "sounds": "lbl_1_data_184B0",
+      "PlaySound": "fn_1_31C320",
+      "Resolve": "fn_1_1238F4",
+      "world": "lbl_1_bss_111C0",
+      "Format": "fn_1_650",
+      "gameTime": "lbl_1_bss_FFB8",
+      "Expire": "fn_1_211458",
+      "OpenTimer": "fn_1_2112A8",
+      "InitTimer": "fn_1_210DA0",
+      "LoadTimer": "fn_1_210E04",
+      "RegisterTimer": "fn_1_210E8C",
+      "StopTicking": "fn_1_210EE4",
+      "StartTicking": "fn_1_210FB0",
+      "DisplayTimer": "fn_1_2110BC",
+      "UpdateTimer": "fn_1_2111A0",
+      "CloseTimer": "fn_1_2112B8",
+      "TimerCommand": "fn_1_2114B8",
+      "TIMER_FEEDBACK": "1"
+    },
+    "units": {
+      "WiiInitTimer": {
+        "start": "0x210da0",
+        "end": "0x210e04",
+        "defines": {
+          "RANGE_WiiInitTimer": "1"
+        },
+        "flags": []
+      },
+      "WiiLoadTimer": {
+        "start": "0x210e04",
+        "end": "0x210e8c",
+        "defines": {
+          "RANGE_WiiLoadTimer": "1"
+        },
+        "flags": []
+      },
+      "WiiRegisterTimer": {
+        "start": "0x210e8c",
+        "end": "0x210ee4",
+        "defines": {
+          "RANGE_WiiRegisterTimer": "1"
+        },
+        "flags": []
+      },
+      "WiiStopTicking": {
+        "start": "0x210ee4",
+        "end": "0x210fb0",
+        "defines": {
+          "RANGE_WiiStopTicking": "1"
+        },
+        "flags": []
+      },
+      "WiiStartTicking": {
+        "start": "0x210fb0",
+        "end": "0x2110bc",
+        "defines": {
+          "RANGE_WiiStartTicking": "1"
+        },
+        "flags": []
+      },
+      "WiiDisplayTimer": {
+        "start": "0x2110bc",
+        "end": "0x2111a0",
+        "defines": {
+          "RANGE_WiiDisplayTimer": "1"
+        },
+        "flags": []
+      },
+      "WiiUpdateTimer": {
+        "start": "0x2111a0",
+        "end": "0x2112a8",
+        "defines": {
+          "RANGE_WiiUpdateTimer": "1"
+        },
+        "flags": []
+      },
+      "WiiTimerCommand": {
+        "start": "0x2114b8",
+        "end": "0x2115d8",
+        "defines": {
+          "RANGE_WiiTimerCommand": "1"
+        },
+        "flags": []
+      }
+    }
+  },
+  "Code/Engine/Localization/Language.cpp": {
+    "module": "rel",
+    "defines": {
+      "InitLocaleBase": "fn_1_2B1DE0",
+      "SetupLocale": "fn_1_21A754",
+      "Compare": "fn_8050388C",
+      "languageNames": "lbl_1_rodata_111A8",
+      "regionNames": "lbl_1_rodata_111F4",
+      "showKeys": "lbl_1_bss_1D035",
+      "NormalizeKey": "fn_1_21AFB4",
+      "HashKey": "fn_1_21B0CC",
+      "FindText": "fn_1_21A648",
+      "SwapField": "fn_1_21A6AC",
+      "InitLocale": "fn_1_21A6F8",
+      "SetRegion": "fn_1_21A944",
+      "ChooseLanguage": "fn_1_21A9DC",
+      "SetLanguages": "fn_1_21AA08",
+      "SetDefaultLanguage": "fn_1_21AAF8",
+      "FindLanguage": "fn_1_21AB3C",
+      "Translate": "fn_1_21AEF8"
+    },
+    "units": {
+      "WiiSwapField": {
+        "start": "0x21a6ac",
+        "end": "0x21a6f8",
+        "defines": {
+          "RANGE_WiiSwapField": "1"
+        },
+        "flags": []
+      },
+      "WiiInitLocale": {
+        "start": "0x21a6f8",
+        "end": "0x21a748",
+        "defines": {
+          "RANGE_WiiInitLocale": "1"
+        },
+        "flags": []
+      },
+      "WiiSetRegion": {
+        "start": "0x21a944",
+        "end": "0x21a9dc",
+        "defines": {
+          "RANGE_WiiSetRegion": "1"
+        },
+        "flags": []
+      },
+      "WiiChooseLanguage": {
+        "start": "0x21a9dc",
+        "end": "0x21aa08",
+        "defines": {
+          "RANGE_WiiChooseLanguage": "1"
+        },
+        "flags": []
+      },
+      "WiiSetDefaultLanguage": {
+        "start": "0x21aaf8",
+        "end": "0x21ab3c",
+        "defines": {
+          "RANGE_WiiSetDefaultLanguage": "1"
+        },
+        "flags": []
+      },
+      "WiiFindLanguage": {
+        "start": "0x21ab3c",
+        "end": "0x21abb0",
+        "defines": {
+          "RANGE_WiiFindLanguage": "1"
+        },
+        "flags": []
+      },
+      "WiiTranslate": {
+        "start": "0x21aef8",
+        "end": "0x21afb4",
+        "defines": {
+          "RANGE_WiiTranslate": "1"
+        },
+        "flags": []
+      }
+    }
+  }
+}

@@ -108,6 +108,15 @@
         "defines": {
           "RANGE_InventoryApplyCommand": "1"
         }
+      },
+      "InventorySetPaint": {
+        "start": "0x341544",
+        "end": "0x341644",
+        "defines": {
+          "inventoryNames": "lbl_1_bss_2C0F0",
+          "InventorySetPaint": "fn_1_341544",
+          "RANGE_InventorySetPaint": "1"
+        }
       }
     },
     "pool": "lbl_1_rodata_21628"

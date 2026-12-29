@@ -2,8 +2,11 @@
 // Nodes move between the unused list and the list of the group that owns them. Names describe behaviour only.
 extern "C" {
 #if defined(RELEASE_NODE) || defined(ACQUIRE_NODE) || defined(ALLOCATE_POOL)
+#ifndef NODE_DATA_BYTES
+#define NODE_DATA_BYTES 16
+#endif
 struct Node {
-    int data[4];
+    unsigned char data[NODE_DATA_BYTES];
     unsigned group;
     Node* next;
     Node* previous;

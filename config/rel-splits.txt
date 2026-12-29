@@ -32763,3 +32763,333 @@ Code/Engine/Components/ProjectileMotion.cpp:
 
 Code/Engine/Components/ProjectileSyncArrays.cpp:
     .text start:0x00391DF8 end:0x00392100
+
+Code/Engine/Containers/DestroyElementArray_3284.cpp:
+    .text start:0x00003284 end:0x000032E4
+
+Code/Engine/Containers/DestroyElementArray_8523C.cpp:
+    .text start:0x0008523C end:0x0008529C
+
+Code/Engine/Common/clru16_REL_AECDC.cpp:
+    .text start:0x000AECDC end:0x000AED44
+
+Code/Engine/Common/clru16_REL_B8EC0.cpp:
+    .text start:0x000B8EC0 end:0x000B8F28
+
+Code/Engine/Containers/ReallocateElements_11E3E4.cpp:
+    .text start:0x0011E3E4 end:0x0011E4B0
+
+Code/Engine/Containers/ReallocateElements_11E768.cpp:
+    .text start:0x0011E768 end:0x0011E834
+
+Code/Engine/Containers/ReallocateElements_11F5CC.cpp:
+    .text start:0x0011F5CC end:0x0011F698
+
+Code/Engine/Common/clru16_REL_120944.cpp:
+    .text start:0x00120944 end:0x001209AC
+
+Code/Engine/Containers/NodePoolGrow_122CE4.cpp:
+    .text start:0x00122CE4 end:0x00122ED8
+
+Code/Engine/Common/clru16_REL_148230.cpp:
+    .text start:0x00148230 end:0x00148298
+
+Code/Engine/Containers/DestroyElementArray_148394.cpp:
+    .text start:0x00148394 end:0x001483F4
+
+Code/Engine/Containers/ReallocateElements_14BD34.cpp:
+    .text start:0x0014BD34 end:0x0014BE00
+
+Code/Game/AI/FailedCheck_190BF4.cpp:
+    .text start:0x00190BF4 end:0x00190C00
+
+Code/Game/AI/ReadAccidentRatio_1BDB90.cpp:
+    .text start:0x001BDB90 end:0x001BDC80
+
+Code/Game/AI/ReadSpeed_1C0848.cpp:
+    .text start:0x001C0848 end:0x001C0948
+
+Code/Game/AI/ReadGap_1C57DC.cpp:
+    .text start:0x001C57DC end:0x001C5A8C
+
+Code/Game/AI/ReadAccidentRatio_1C6AB4.cpp:
+    .text start:0x001C6AB4 end:0x001C6BA4
+
+Code/Game/AI/ReadMaxDistance_1C753C.cpp:
+    .text start:0x001C753C end:0x001C7650
+
+Code/Game/AI/ReadHeightLimit_1C7A90.cpp:
+    .text start:0x001C7A90 end:0x001C7BA4
+
+Code/Game/AI/ReadDistanceLimit_1C81F8.cpp:
+    .text start:0x001C81F8 end:0x001C839C
+
+Code/Game/AI/ReadMaxDistance_1C85F0.cpp:
+    .text start:0x001C85F0 end:0x001C8704
+
+Code/Game/AI/ReadDynamicAvoidance_1C8D18.cpp:
+    .text start:0x001C8D18 end:0x001C8EE0
+
+Code/Game/AI/ReadPathSearch_1CB680.cpp:
+    .text start:0x001CB680 end:0x001CB84C
+
+Code/Game/AI/Call_GetTargetPosition_1CF510.cpp:
+    .text start:0x001CF510 end:0x001CF678
+
+Code/Engine/Objects/CreateManager_1D40C0.cpp:
+    .text start:0x001D40C0 end:0x001D41D4
+
+Code/Engine/Objects/CreateManager_1D58BC.cpp:
+    .text start:0x001D58BC end:0x001D59D0
+
+Code/Engine/Containers/ReserveArray_1E0368.cpp:
+    .text start:0x001E0368 end:0x001E0438
+
+Code/Engine/Objects/CompFac_fn_1_2081D0.cpp:
+    .text start:0x002081D0 end:0x00208250
+
+Code/Engine/Objects/CompFac_fn_1_20832C.cpp:
+    .text start:0x0020832C end:0x002083AC
+
+Code/Game/SceneApp/GetMovieInteger.cpp:
+    .text start:0x0020B3A4 end:0x0020B450
+
+Code/Game/SceneApp/AssignMovie.cpp:
+    .text start:0x0020BE04 end:0x0020BE60
+
+Code/Game/SceneApp/WiiInitTimer.cpp:
+    .text start:0x00210DA0 end:0x00210E04
+
+Code/Game/SceneApp/WiiLoadTimer.cpp:
+    .text start:0x00210E04 end:0x00210E8C
+
+Code/Game/SceneApp/WiiRegisterTimer.cpp:
+    .text start:0x00210E8C end:0x00210EE4
+
+Code/Game/SceneApp/WiiStopTicking.cpp:
+    .text start:0x00210EE4 end:0x00210FB0
+
+Code/Game/SceneApp/WiiStartTicking.cpp:
+    .text start:0x00210FB0 end:0x002110BC
+
+Code/Game/SceneApp/WiiDisplayTimer.cpp:
+    .text start:0x002110BC end:0x002111A0
+
+Code/Game/SceneApp/WiiUpdateTimer.cpp:
+    .text start:0x002111A0 end:0x002112A8
+
+Code/Game/SceneApp/WiiTimerCommand.cpp:
+    .text start:0x002114B8 end:0x002115D8
+
+Code/Game/SceneApp/WiiInitSubtitles.cpp:
+    .text start:0x00212170 end:0x002121B4
+
+Code/Game/SceneApp/WiiOpenSubtitles.cpp:
+    .text start:0x00212228 end:0x00212280
+
+Code/Game/SceneApp/WiiCloseSubtitles.cpp:
+    .text start:0x00212280 end:0x002122A0
+
+Code/Game/SceneApp/WiiShowSubtitles.cpp:
+    .text start:0x002122A0 end:0x002122C0
+
+Code/Game/SceneApp/WiiHideSubtitles.cpp:
+    .text start:0x002122C0 end:0x002122E0
+
+Code/Game/SceneApp/WiiUpdateSubtitles.cpp:
+    .text start:0x00212344 end:0x002123B0
+
+Code/Engine/Input/WiiInitInputEvent.cpp:
+    .text start:0x002130E8 end:0x002131A8
+
+Code/Engine/Input/WiiAddNamedBinding.cpp:
+    .text start:0x0021327C end:0x00213338
+
+Code/Engine/Input/WiiDestroyFeedback.cpp:
+    .text start:0x0021537C end:0x002153C4
+
+Code/Engine/Input/WiiDestroyChannel.cpp:
+    .text start:0x002153C4 end:0x00215454
+
+Code/Engine/Input/WiiInitFeedbackArray.cpp:
+    .text start:0x00215658 end:0x002156C4
+
+Code/Engine/Input/WiiGrowFeedback.cpp:
+    .text start:0x00215728 end:0x002157CC
+
+Code/Engine/Input/WiiGetControl.cpp:
+    .text start:0x00216190 end:0x00216538
+
+Code/Engine/Input/WiiButtonDown.cpp:
+    .text start:0x002165D0 end:0x00216790
+
+Code/Engine/Input/WiiButtonReleased.cpp:
+    .text start:0x00216790 end:0x00216948
+
+Code/Engine/Localization/WiiSwapField.cpp:
+    .text start:0x0021A6AC end:0x0021A6F8
+
+Code/Engine/Localization/WiiInitLocale.cpp:
+    .text start:0x0021A6F8 end:0x0021A748
+
+Code/Engine/Localization/WiiSetRegion.cpp:
+    .text start:0x0021A944 end:0x0021A9DC
+
+Code/Engine/Localization/WiiChooseLanguage.cpp:
+    .text start:0x0021A9DC end:0x0021AA08
+
+Code/Engine/Localization/WiiSetDefaultLanguage.cpp:
+    .text start:0x0021AAF8 end:0x0021AB3C
+
+Code/Engine/Localization/WiiFindLanguage.cpp:
+    .text start:0x0021AB3C end:0x0021ABB0
+
+Code/Engine/Localization/WiiTranslate.cpp:
+    .text start:0x0021AEF8 end:0x0021AFB4
+
+Code/Engine/Common/clru16_REL_244550.cpp:
+    .text start:0x00244550 end:0x002445B8
+
+Code/Engine/Containers/DestroyElementArray_26EBAC.cpp:
+    .text start:0x0026EBAC end:0x0026EC0C
+
+Code/Engine/Containers/ReallocateElements_29FC80.cpp:
+    .text start:0x0029FC80 end:0x0029FD4C
+
+Code/Engine/Containers/ReallocateElements_29FE84.cpp:
+    .text start:0x0029FE84 end:0x0029FF50
+
+Code/Engine/Containers/ReallocateElements_2A01D4.cpp:
+    .text start:0x002A01D4 end:0x002A02A0
+
+Code/Engine/Containers/ReallocateElements_2A0330.cpp:
+    .text start:0x002A0330 end:0x002A03FC
+
+Code/Engine/Containers/ReallocateElements_2A07CC.cpp:
+    .text start:0x002A07CC end:0x002A0898
+
+Code/Engine/Containers/ReallocateElements_2A1098.cpp:
+    .text start:0x002A1098 end:0x002A1164
+
+Code/Engine/Containers/ReallocateElements_2A11EC.cpp:
+    .text start:0x002A11EC end:0x002A12B8
+
+Code/Engine/Containers/ChainedMapRemove_2A290C.cpp:
+    .text start:0x002A290C end:0x002A2A10
+
+Code/Engine/Containers/NodePoolGrow_2A2BC4.cpp:
+    .text start:0x002A2BC4 end:0x002A2DB8
+
+Code/Engine/Containers/RemoveKey_2A815C.cpp:
+    .text start:0x002A815C end:0x002A8240
+
+Code/Engine/Containers/ChainedMapRemove_2AC6A0.cpp:
+    .text start:0x002AC6A0 end:0x002AC7A4
+
+Code/Engine/Containers/LocatedMapFindString_2B1780.cpp:
+    .text start:0x002B1780 end:0x002B18B8
+
+Code/Engine/Containers/LocatedMapFindString_2B18B8.cpp:
+    .text start:0x002B18B8 end:0x002B19F0
+
+Code/Engine/Containers/LocatedMapFindString_2B19F0.cpp:
+    .text start:0x002B19F0 end:0x002B1B28
+
+Code/Engine/Containers/PoolReleaseNode_2B2AA0.cpp:
+    .text start:0x002B2AA0 end:0x002B2B54
+
+Code/Engine/Containers/PoolAcquireNode_2B2B54.cpp:
+    .text start:0x002B2B54 end:0x002B2BE0
+
+Code/Engine/Containers/PoolAllocate_2B2BE0.cpp:
+    .text start:0x002B2BE0 end:0x002B2C54
+
+Code/Engine/Containers/PoolReleaseNode_2B2EA8.cpp:
+    .text start:0x002B2EA8 end:0x002B2F5C
+
+Code/Engine/Containers/PoolAcquireNode_2B2F5C.cpp:
+    .text start:0x002B2F5C end:0x002B2FE8
+
+Code/Engine/Containers/PoolAllocate_2B2FE8.cpp:
+    .text start:0x002B2FE8 end:0x002B305C
+
+Code/Engine/Containers/PoolAcquireNode_2B318C.cpp:
+    .text start:0x002B318C end:0x002B3218
+
+Code/Engine/Containers/RemoveKey_2C682C.cpp:
+    .text start:0x002C682C end:0x002C6910
+
+Code/Engine/Containers/DestroyElementArray_32734C.cpp:
+    .text start:0x0032734C end:0x003273AC
+
+Code/Engine/Containers/ReallocateElements_32ED88.cpp:
+    .text start:0x0032ED88 end:0x0032EE54
+
+Code/Engine/Components/InventorySetPaint.cpp:
+    .text start:0x00341544 end:0x00341644
+
+Code/Engine/SetReferenceMember_350B9C.cpp:
+    .text start:0x00350B9C end:0x00350C5C
+
+Code/Engine/Objects/CompFac_fn_1_36DB14.cpp:
+    .text start:0x0036DB14 end:0x0036DB98
+
+Code/Engine/Objects/CompFac_fn_1_36F5C0.cpp:
+    .text start:0x0036F5C0 end:0x0036F644
+
+Code/Engine/Components/TriggerPlaneProxyRelease.cpp:
+    .text start:0x003CF1B4 end:0x003CF270
+
+Code/Engine/Components/TriggerPairInit.cpp:
+    .text start:0x003CF398 end:0x003CF3B0
+
+Code/Engine/Components/TriggerPairRemoved.cpp:
+    .text start:0x003CF3B0 end:0x003CF428
+
+Code/Engine/Components/TriggerReleaseProperties.cpp:
+    .text start:0x003CFBB4 end:0x003CFCFC
+
+Code/Engine/Components/CreateTrigger.cpp:
+    .text start:0x003CFD24 end:0x003CFE24
+
+Code/Engine/Components/TriggerDestroy.cpp:
+    .text start:0x003D0074 end:0x003D0198
+
+Code/Engine/Components/TriggerMask.cpp:
+    .text start:0x003D04B0 end:0x003D04EC
+
+Code/Engine/Components/TriggerConfigure.cpp:
+    .text start:0x003D04EC end:0x003D06E0
+
+Code/Engine/Components/TriggerClear.cpp:
+    .text start:0x003D06E0 end:0x003D0774
+
+Code/Engine/Components/TriggerInitialize.cpp:
+    .text start:0x003D0774 end:0x003D0850
+
+Code/Engine/Components/RemoveContact.cpp:
+    .text start:0x003D09A4 end:0x003D0A08
+
+Code/Engine/Components/AddTriggerListener.cpp:
+    .text start:0x003D0E18 end:0x003D0E48
+
+Code/Engine/Components/RemoveTriggerListener.cpp:
+    .text start:0x003D1084 end:0x003D10E8
+
+Code/Engine/Components/TriggerSetDisabled.cpp:
+    .text start:0x003D10E8 end:0x003D120C
+
+Code/Engine/Components/TriggerPulse.cpp:
+    .text start:0x003D120C end:0x003D12CC
+
+Code/Engine/Components/TriggerAccepts.cpp:
+    .text start:0x003D12CC end:0x003D1464
+
+Code/Engine/Components/ConstructContactRange.cpp:
+    .text start:0x003D18BC end:0x003D1934
+
+Code/Engine/Components/TriggerLeaveContact.cpp:
+    .text start:0x003D1A0C end:0x003D1B14
+
+Code/Engine/Components/TriggerEvents.cpp:
+    .text start:0x003D1B14 end:0x003D1D40

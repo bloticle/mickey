@@ -273,7 +273,7 @@ Run `python -m tools.script_arguments` after rebuilding the engine index to refr
 | `GetScrapperPercent` | 1 |  | `015AB4` | [PlayerScore.cpp](../Code/Game/SceneApp/PlayerScore.cpp) |
 | `GetShotsLeft` | 1 | `Script_GetShotsLeft` | `3DB5C0` | [WeaponComponent.cpp](../Code/Engine/Components/WeaponComponent.cpp) |
 | `GetSketchCount` | 2 |  | `091A1C` | [MickeyPlayerControllerComponent.cpp](../Code/Engine/Components/MickeyPlayerControllerComponent.cpp) |
-| `GetTargetPosition` | 1 | `Call_GetTargetPosition` | `1CF510` |  |
+| `GetTargetPosition` | 1 | `Call_GetTargetPosition` | `1CF510` | [SteeringParameters.cpp](../Code/Game/AI/SteeringParameters.cpp) |
 | `GetTicketCount` | 0 | `Call_GetTicketCount` | `26B61C` | [WorldScripts.cpp](../Code/Engine/Scripting/WorldScripts.cpp) |
 | `GetTurnAroundTime` | 1 | `Script_GetTurnAroundTime` | `3DB458` | [WeaponComponent.cpp](../Code/Engine/Components/WeaponComponent.cpp) |
 | `GetUp` | 1 | `Call_GetUp` | `26BB5C` | [WorldScripts.cpp](../Code/Engine/Scripting/WorldScripts.cpp) |

@@ -1,9 +1,11 @@
 // Chained hash map whose items come from a free list; keys and values are interned names or records that own names.
-// Item: value (0x0), key (0x4), next (0xC). Map: hash and equality callbacks, free list, buckets, item block, count.
+#ifndef MAP_KEY_BYTES
+#define MAP_KEY_BYTES 8
+#endif
 extern "C" {
 struct MapItem {
     void* value;
-    int key[2];
+    unsigned char key[MAP_KEY_BYTES];
     MapItem* next;
 };
 

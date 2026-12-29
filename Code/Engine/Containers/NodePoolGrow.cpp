@@ -1,11 +1,13 @@
 // Adds nodes to a free-list pool, either as one block or one allocation per node.
 // Growing by block is only legal while the pool is empty; otherwise it traps on address 0.
-// The 12-byte node and the pool offsets come from the code. Class names are provisional.
+#ifndef POOL_VALUE_BYTES
+#define POOL_VALUE_BYTES 8
+#endif
 extern "C" {
 void* AllocateNodes(unsigned size, unsigned* flags);
 
 struct PoolNode {
-    int value[2];
+    unsigned char value[POOL_VALUE_BYTES];
     PoolNode* next;
 };
 

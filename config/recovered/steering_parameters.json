@@ -1,0 +1,135 @@
+{
+  "Code/Game/AI/SteeringParameters.cpp": {
+    "module": "rel",
+    "pool": "lbl_1_rodata_115AC",
+    "defines": {
+      "Count": "fn_1_278298",
+      "ScriptError": "fn_1_2782A0",
+      "InitMessage": "fn_1_146020",
+      "AppendString": "fn_1_146B50",
+      "AppendInt": "fn_1_1471D4",
+      "GetMessage": "fn_1_146AAC",
+      "ReleaseMessage": "fn_1_146064",
+      "ReleaseArgs": "fn_1_277AEC",
+      "PopHandle": "fn_1_278AA8",
+      "world": "lbl_1_bss_111C0",
+      "Resolve": "fn_1_1238F4",
+      "zero": "lbl_1_rodata_10B90",
+      "one": "lbl_1_rodata_10BCC",
+      "scaleInfo": "lbl_1_bss_5A108",
+      "targetArgs": "lbl_1_data_FD3C",
+      "Key": "fn_1_45B780",
+      "Value": "fn_1_45B778",
+      "Compare": "fn_80024A50",
+      "ParseNumber": "fn_8001B528",
+      "ParseInteger": "fn_8001C084",
+      "FailedCheck": "fn_1_190BF4",
+      "SetSpeed": "fn_1_196778",
+      "ReadBase": "fn_1_1CA4C8",
+      "GetTargetPosition": "fn_1_1CEE98",
+      "PushVector": "fn_1_2783F0"
+    },
+    "units": {
+      "FailedCheck_190BF4": {
+        "start": "0x190bf4",
+        "end": "0x190c00",
+        "defines": {
+          "RANGE_FailedCheck": "1",
+          "FailedCheck": "fn_1_190BF4"
+        }
+      },
+      "ReadAccidentRatio_1BDB90": {
+        "start": "0x1bdb90",
+        "end": "0x1bdc80",
+        "defines": {
+          "RANGE_ReadAccidentRatio": "1",
+          "ReadAccidentRatio": "fn_1_1BDB90"
+        }
+      },
+      "ReadAccidentRatio_1C6AB4": {
+        "start": "0x1c6ab4",
+        "end": "0x1c6ba4",
+        "defines": {
+          "RANGE_ReadAccidentRatio": "1",
+          "ReadAccidentRatio": "fn_1_1C6AB4"
+        }
+      },
+      "ReadMaxDistance_1C753C": {
+        "start": "0x1c753c",
+        "end": "0x1c7650",
+        "defines": {
+          "RANGE_ReadMaxDistance": "1",
+          "ReadMaxDistance": "fn_1_1C753C"
+        }
+      },
+      "ReadMaxDistance_1C85F0": {
+        "start": "0x1c85f0",
+        "end": "0x1c8704",
+        "defines": {
+          "RANGE_ReadMaxDistance": "1",
+          "ReadMaxDistance": "fn_1_1C85F0"
+        }
+      },
+      "ReadHeightLimit_1C7A90": {
+        "start": "0x1c7a90",
+        "end": "0x1c7ba4",
+        "defines": {
+          "RANGE_ReadHeightLimit": "1",
+          "ReadHeightLimit": "fn_1_1C7A90"
+        }
+      },
+      "ReadDistanceLimit_1C81F8": {
+        "start": "0x1c81f8",
+        "end": "0x1c839c",
+        "defines": {
+          "RANGE_ReadDistanceLimit": "1",
+          "ReadDistanceLimit": "fn_1_1C81F8"
+        }
+      },
+      "ReadGap_1C57DC": {
+        "start": "0x1c57dc",
+        "end": "0x1c5a8c",
+        "defines": {
+          "RANGE_ReadGap": "1",
+          "ReadGap": "fn_1_1C57DC"
+        }
+      },
+      "ReadSpeed_1C0848": {
+        "start": "0x1c0848",
+        "end": "0x1c0948",
+        "defines": {
+          "RANGE_ReadSpeed": "1",
+          "ReadSpeed": "fn_1_1C0848"
+        }
+      },
+      "ReadDynamicAvoidance_1C8D18": {
+        "start": "0x1c8d18",
+        "end": "0x1c8ee0",
+        "defines": {
+          "RANGE_ReadDynamicAvoidance": "1",
+          "ReadDynamicAvoidance": "fn_1_1C8D18"
+        }
+      },
+      "ReadPathSearch_1CB680": {
+        "start": "0x1cb680",
+        "end": "0x1cb84c",
+        "defines": {
+          "RANGE_ReadPathSearch": "1",
+          "ReadPathSearch": "fn_1_1CB680"
+        }
+      },
+      "Call_GetTargetPosition_1CF510": {
+        "start": "0x1cf510",
+        "end": "0x1cf678",
+        "defines": {
+          "RANGE_Call_GetTargetPosition": "1",
+          "Call_GetTargetPosition": "fn_1_1CF510"
+        },
+        "flags": [
+          "-opt",
+          "noprop"
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,218 @@
+{
+  "Code/Engine/Components/TriggerComponent.cpp": {
+    "module": "rel",
+    "defines": {
+      "GetActor": "fn_1_3CF488",
+      "ProcessContacts": "fn_1_3D0A34",
+      "InsertListener": "fn_1_3D0E48",
+      "RemoveContact": "fn_1_3D09A4",
+      "TriggerEmpty": "fn_1_3D1CB4",
+      "InitComponent": "fn_1_1440B0",
+      "Subscribe": "fn_1_1F2D74",
+      "SendEvent": "fn_1_1F3FCC",
+      "suppressEvents": "lbl_1_bss_31DD1",
+      "zero": "lbl_1_rodata_24908",
+      "setting": "lbl_1_bss_31E30",
+      "eventTable": "lbl_1_data_9510",
+      "directory": "lbl_1_bss_1CFC8",
+      "triggerProperties": "lbl_1_bss_31DD4",
+      "groupProperties": "lbl_1_bss_28328",
+      "GetGroupComponent": "fn_1_1F2CCC",
+      "emptyName": "lbl_80696390",
+      "ReleaseName": "fn_1_ABC",
+      "GetLimit": "fn_1_3CF480",
+      "DetachPair": "fn_802B5784",
+      "pairTable": "lbl_1_data_34B98",
+      "registration": "lbl_1_bss_31290",
+      "ResetPropertyName": "fn_1_69824",
+      "Intern": "fn_8046F6C0",
+      "ClearPairs": "fn_1_3D01F4",
+      "DestroyPairs": "fn_1_2066E8",
+      "DestroyContactArray": "fn_1_3D0198",
+      "FreeListeners": "fn_1_2A1B98",
+      "DestroySubscriber": "fn_1_1F4B98",
+      "DestroyBase": "fn_1_143AC0",
+      "GetVolumeSource": "fn_1_7AA9C",
+      "PrepareVolume": "fn_80159C74",
+      "triggerTable": "lbl_1_data_36048",
+      "triggerCategory": "lbl_1_bss_31E0C",
+      "triggerType": "lbl_1_bss_31E10",
+      "ConstructBase": "fn_1_69C84",
+      "ConstructSubscriber": "fn_1_69C74",
+      "InitSource": "fn_1_204754",
+      "InitListeners": "fn_1_206B18",
+      "InitContacts": "fn_1_206B04",
+      "InitPairs": "fn_1_206AEC",
+      "InitInterval": "fn_1_206AB0",
+      "InitLimit": "fn_1_206A74",
+      "timerTable": "lbl_1_data_E860",
+      "InitTimer": "fn_1_14B960",
+      "CreateTrigger": "fn_1_3CFD24",
+      "ConstructContactRange": "fn_1_3D18BC",
+      "TriggerConfigure": "fn_1_3D04EC",
+      "TriggerInstall": "fn_1_3D0D8C",
+      "TriggerPlaneProxyRelease": "fn_1_3CF1B4",
+      "TriggerDestroy": "fn_1_3D0074",
+      "TriggerReleaseProperties": "fn_1_3CFBB4",
+      "TriggerPairInit": "fn_1_3CF398",
+      "TriggerPairRemoved": "fn_1_3CF3B0",
+      "TriggerAccepts": "fn_1_3D12CC",
+      "TriggerDetach": "fn_1_3D0864",
+      "TriggerMask": "fn_1_3D04B0",
+      "TriggerClear": "fn_1_3D06E0",
+      "TriggerInitialize": "fn_1_3D0774",
+      "AddTriggerListener": "fn_1_3D0E18",
+      "RemoveTriggerListener": "fn_1_3D1084",
+      "TriggerSetDisabled": "fn_1_3D10E8",
+      "TriggerLeaveContact": "fn_1_3D1A0C",
+      "TriggerPulse": "fn_1_3D120C",
+      "TriggerEnter": "fn_1_3D1B14",
+      "TriggerLeave": "fn_1_3D1BE4",
+      "world": "lbl_1_bss_111C0",
+      "MakeHandle": "fn_1_12397C"
+    },
+    "units": {
+      "CreateTrigger": {
+        "start": "0x3cfd24",
+        "end": "0x3cfe24",
+        "defines": {
+          "RANGE_CreateTrigger": "1"
+        }
+      },
+      "ConstructContactRange": {
+        "start": "0x3d18bc",
+        "end": "0x3d1934",
+        "defines": {
+          "RANGE_ConstructContactRange": "1"
+        }
+      },
+      "TriggerConfigure": {
+        "start": "0x3d04ec",
+        "end": "0x3d06e0",
+        "defines": {
+          "RANGE_TriggerConfigure": "1"
+        }
+      },
+      "TriggerPlaneProxyRelease": {
+        "start": "0x3cf1b4",
+        "end": "0x3cf270",
+        "defines": {
+          "RANGE_TriggerPlaneProxyRelease": "1"
+        }
+      },
+      "TriggerDestroy": {
+        "start": "0x3d0074",
+        "end": "0x3d0198",
+        "defines": {
+          "RANGE_TriggerDestroy": "1"
+        }
+      },
+      "TriggerReleaseProperties": {
+        "start": "0x3cfbb4",
+        "end": "0x3cfcfc",
+        "defines": {
+          "RANGE_TriggerReleaseProperties": "1"
+        }
+      },
+      "TriggerPairInit": {
+        "start": "0x3cf398",
+        "end": "0x3cf3b0",
+        "defines": {
+          "RANGE_TriggerPairInit": "1"
+        }
+      },
+      "TriggerPairRemoved": {
+        "start": "0x3cf3b0",
+        "end": "0x3cf428",
+        "defines": {
+          "RANGE_TriggerPairRemoved": "1"
+        }
+      },
+      "TriggerAccepts": {
+        "start": "0x3d12cc",
+        "end": "0x3d1464",
+        "defines": {
+          "RANGE_TriggerAccepts": "1"
+        },
+        "flags": [
+          "-use_lmw_stmw",
+          "on"
+        ]
+      },
+      "TriggerMask": {
+        "start": "0x3d04b0",
+        "end": "0x3d04ec",
+        "defines": {
+          "RANGE_TriggerMask": "1"
+        }
+      },
+      "TriggerClear": {
+        "start": "0x3d06e0",
+        "end": "0x3d0774",
+        "defines": {
+          "RANGE_TriggerClear": "1"
+        }
+      },
+      "TriggerInitialize": {
+        "start": "0x3d0774",
+        "end": "0x3d0850",
+        "defines": {
+          "RANGE_TriggerInitialize": "1"
+        }
+      },
+      "RemoveContact": {
+        "start": "0x3d09a4",
+        "end": "0x3d0a08",
+        "defines": {
+          "RANGE_RemoveContact": "1"
+        }
+      },
+      "AddTriggerListener": {
+        "start": "0x3d0e18",
+        "end": "0x3d0e48",
+        "defines": {
+          "RANGE_AddTriggerListener": "1"
+        }
+      },
+      "RemoveTriggerListener": {
+        "start": "0x3d1084",
+        "end": "0x3d10e8",
+        "defines": {
+          "RANGE_RemoveTriggerListener": "1"
+        }
+      },
+      "TriggerSetDisabled": {
+        "start": "0x3d10e8",
+        "end": "0x3d120c",
+        "defines": {
+          "RANGE_TriggerSetDisabled": "1"
+        }
+      },
+      "TriggerLeaveContact": {
+        "start": "0x3d1a0c",
+        "end": "0x3d1b14",
+        "defines": {
+          "RANGE_TriggerLeaveContact": "1"
+        },
+        "flags": [
+          "-use_lmw_stmw",
+          "on"
+        ]
+      },
+      "TriggerPulse": {
+        "start": "0x3d120c",
+        "end": "0x3d12cc",
+        "defines": {
+          "RANGE_TriggerPulse": "1"
+        }
+      },
+      "TriggerEvents": {
+        "start": "0x3d1b14",
+        "end": "0x3d1d40",
+        "defines": {
+          "RANGE_TriggerEvents": "1"
+        }
+      }
+    }
+  }
+}

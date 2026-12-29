@@ -169,4 +169,37 @@ bool ApplyCommand(Inventory* self, const char* command, bool checkOnly, const Na
     return success;
 }
 #endif
+
+#ifdef RANGE_InventorySetPaint
+struct InventoryNames {
+    char unknown00[0x9C];
+    Name update;
+    char unknownA0[12];
+    Name player;
+    char unknownB0[12];
+    Name paint;
+};
+extern InventoryNames inventoryNames;
+
+void InventorySetPaint(Inventory* self, void* property, const float& value) {
+    InventoryNames* names = &inventoryNames;
+    if (value != ReadValue(property)) {
+        World* registry = world;
+        Handle handle = registry->player;
+        EntityView* player = handle.id == 0 ? 0 : Resolve(registry, handle);
+        EntityView* owner = self->owner;
+        if (owner == player) {
+            PlayerUpdate message;
+            InitUpdate(&message);
+            SetOperation(&message, names->update);
+            SetPlayer(&message, names->player);
+            SetAttribute(&message, names->paint);
+            SetValue(&message, value);
+            SendUpdate(&message);
+            DestroyUpdate(&message, -1);
+        }
+        WriteValue(property, value);
+    }
+}
+#endif
 }

@@ -1,0 +1,825 @@
+{
+  "Code/Engine/Containers/ArrayReallocate.cpp": {
+    "module": "rel",
+    "units": {
+      "ReallocateElements_11E768": {
+        "start": "0x11e768",
+        "end": "0x11e834",
+        "flags": [
+          "-use_lmw_stmw",
+          "on"
+        ],
+        "defines": {
+          "AllocateElements": "fn_1_11ED54",
+          "PlaceElement": "fn_1_17FE0",
+          "CopyConstruct": "fn_1_11E954",
+          "DestroyElement": "fn_1_11E834",
+          "FreeElements": "fn_1_136F04",
+          "ELEMENT_SIZE": "0x50",
+          "Reallocate": "fn_1_11E768"
+        }
+      },
+      "ReallocateElements_11F5CC": {
+        "start": "0x11f5cc",
+        "end": "0x11f698",
+        "flags": [
+          "-use_lmw_stmw",
+          "on"
+        ],
+        "defines": {
+          "AllocateElements": "fn_1_11F708",
+          "PlaceElement": "fn_1_17FE0",
+          "CopyConstruct": "fn_1_11F698",
+          "DestroyElement": "fn_1_1108C8",
+          "FreeElements": "fn_1_11F700",
+          "ELEMENT_SIZE": "0xc",
+          "Reallocate": "fn_1_11F5CC"
+        }
+      },
+      "ReallocateElements_29FC80": {
+        "start": "0x29fc80",
+        "end": "0x29fd4c",
+        "flags": [
+          "-use_lmw_stmw",
+          "on"
+        ],
+        "defines": {
+          "AllocateElements": "fn_1_29FDE4",
+          "PlaceElement": "fn_1_17FE0",
+          "CopyConstruct": "fn_1_29FD4C",
+          "DestroyElement": "fn_1_26E92C",
+          "FreeElements": "fn_1_29FDDC",
+          "ELEMENT_SIZE": "0x28",
+          "Reallocate": "fn_1_29FC80"
+        }
+      },
+      "ReallocateElements_29FE84": {
+        "start": "0x29fe84",
+        "end": "0x29ff50",
+        "flags": [
+          "-use_lmw_stmw",
+          "on"
+        ],
+        "defines": {
+          "AllocateElements": "fn_1_2A00D0",
+          "PlaceElement": "fn_1_17FE0",
+          "CopyConstruct": "fn_1_29FF50",
+          "DestroyElement": "fn_1_21537C",
+          "FreeElements": "fn_1_2A00C8",
+          "ELEMENT_SIZE": "0x60",
+          "Reallocate": "fn_1_29FE84"
+        }
+      },
+      "ReallocateElements_2A0330": {
+        "start": "0x2a0330",
+        "end": "0x2a03fc",
+        "flags": [
+          "-use_lmw_stmw",
+          "on"
+        ],
+        "defines": {
+          "AllocateElements": "fn_1_2A0534",
+          "PlaceElement": "fn_1_17FE0",
+          "CopyConstruct": "fn_1_2A03FC",
+          "DestroyElement": "fn_1_258030",
+          "FreeElements": "fn_1_2A052C",
+          "ELEMENT_SIZE": "0x60",
+          "Reallocate": "fn_1_2A0330"
+        }
+      },
+      "ReallocateElements_2A07CC": {
+        "start": "0x2a07cc",
+        "end": "0x2a0898",
+        "flags": [
+          "-use_lmw_stmw",
+          "on"
+        ],
+        "defines": {
+          "AllocateElements": "fn_1_2A0908",
+          "PlaceElement": "fn_1_17FE0",
+          "CopyConstruct": "fn_1_2A0898",
+          "DestroyElement": "fn_1_244708",
+          "FreeElements": "fn_1_2A0900",
+          "ELEMENT_SIZE": "0xc",
+          "Reallocate": "fn_1_2A07CC"
+        }
+      },
+      "ReallocateElements_2A1098": {
+        "start": "0x2a1098",
+        "end": "0x2a1164",
+        "flags": [
+          "-use_lmw_stmw",
+          "on"
+        ],
+        "defines": {
+          "AllocateElements": "fn_1_2A11BC",
+          "PlaceElement": "fn_1_17FE0",
+          "CopyConstruct": "fn_1_2A1164",
+          "DestroyElement": "fn_1_294484",
+          "FreeElements": "fn_1_2A11B4",
+          "ELEMENT_SIZE": "0xc",
+          "Reallocate": "fn_1_2A1098"
+        }
+      },
+      "ReallocateElements_32ED88": {
+        "start": "0x32ed88",
+        "end": "0x32ee54",
+        "flags": [
+          "-use_lmw_stmw",
+          "on"
+        ],
+        "defines": {
+          "AllocateElements": "fn_1_32EF4C",
+          "PlaceElement": "fn_1_17FE0",
+          "CopyConstruct": "fn_1_32EEB4",
+          "DestroyElement": "fn_1_32EE54",
+          "FreeElements": "fn_1_32EF44",
+          "ELEMENT_SIZE": "0x1c",
+          "Reallocate": "fn_1_32ED88"
+        }
+      },
+      "ReallocateElements_11E3E4": {
+        "start": "0x11e3e4",
+        "end": "0x11e4b0",
+        "flags": [
+          "-use_lmw_stmw",
+          "on",
+          "-func_align",
+          "4"
+        ],
+        "defines": {
+          "ELEMENT_SIZE": "0x4",
+          "Reallocate": "fn_1_11E3E4",
+          "AllocateElements": "fn_1_11E4C0",
+          "PlaceElement": "fn_1_11E4B0",
+          "CopyConstruct": "fn_1_1EA98",
+          "DestroyElement": "fn_1_2A94",
+          "FreeElements": "fn_1_11E4B8"
+        }
+      },
+      "ReallocateElements_14BD34": {
+        "start": "0x14bd34",
+        "end": "0x14be00",
+        "flags": [
+          "-use_lmw_stmw",
+          "on",
+          "-func_align",
+          "4"
+        ],
+        "defines": {
+          "ELEMENT_SIZE": "0x10",
+          "Reallocate": "fn_1_14BD34",
+          "AllocateElements": "fn_1_14BEE8",
+          "PlaceElement": "fn_1_17FE0",
+          "CopyConstruct": "fn_1_14BE00",
+          "DestroyElement": "fn_1_148298",
+          "FreeElements": "fn_1_14BEE0"
+        }
+      },
+      "ReallocateElements_2A01D4": {
+        "start": "0x2a01d4",
+        "end": "0x2a02a0",
+        "flags": [
+          "-use_lmw_stmw",
+          "on",
+          "-func_align",
+          "4"
+        ],
+        "defines": {
+          "ELEMENT_SIZE": "0x8",
+          "Reallocate": "fn_1_2A01D4",
+          "AllocateElements": "fn_1_2A02F8",
+          "PlaceElement": "fn_1_17FE0",
+          "CopyConstruct": "fn_1_2A02A0",
+          "DestroyElement": "fn_1_2809F4",
+          "FreeElements": "fn_1_2A02F0"
+        }
+      },
+      "ReallocateElements_2A11EC": {
+        "start": "0x2a11ec",
+        "end": "0x2a12b8",
+        "flags": [
+          "-use_lmw_stmw",
+          "on",
+          "-func_align",
+          "4"
+        ],
+        "defines": {
+          "ELEMENT_SIZE": "0x8",
+          "Reallocate": "fn_1_2A11EC",
+          "AllocateElements": "fn_1_2A12B8",
+          "PlaceElement": "fn_1_17FE0",
+          "CopyConstruct": "fn_1_294D28",
+          "DestroyElement": "fn_1_2CD28",
+          "FreeElements": "fn_1_11ED84"
+        }
+      }
+    }
+  },
+  "Code/Engine/Containers/SmallArrayMethods.cpp": {
+    "module": "rel",
+    "units": {
+      "DestroyElementArray_3284": {
+        "start": "0x3284",
+        "end": "0x32e4",
+        "flags": [
+          "-func_align",
+          "4"
+        ],
+        "defines": {
+          "DESTROY_ARRAY": "1",
+          "DestroyArray": "fn_1_3284",
+          "DestroyElement": "fn_1_714",
+          "ELEMENT_SIZE": "0x4"
+        }
+      },
+      "DestroyElementArray_8523C": {
+        "start": "0x8523c",
+        "end": "0x8529c",
+        "flags": [
+          "-func_align",
+          "4"
+        ],
+        "defines": {
+          "DESTROY_ARRAY": "1",
+          "DestroyArray": "fn_1_8523C",
+          "DestroyElement": "fn_1_7AB44",
+          "ELEMENT_SIZE": "0x50"
+        }
+      },
+      "DestroyElementArray_148394": {
+        "start": "0x148394",
+        "end": "0x1483f4",
+        "flags": [
+          "-func_align",
+          "4"
+        ],
+        "defines": {
+          "DESTROY_ARRAY": "1",
+          "DestroyArray": "fn_1_148394",
+          "DestroyElement": "fn_1_1483F4",
+          "ELEMENT_SIZE": "0x10"
+        }
+      },
+      "DestroyElementArray_26EBAC": {
+        "start": "0x26ebac",
+        "end": "0x26ec0c",
+        "flags": [
+          "-func_align",
+          "4"
+        ],
+        "defines": {
+          "DESTROY_ARRAY": "1",
+          "DestroyArray": "fn_1_26EBAC",
+          "DestroyElement": "fn_1_26EC0C",
+          "ELEMENT_SIZE": "0x28"
+        }
+      },
+      "DestroyElementArray_32734C": {
+        "start": "0x32734c",
+        "end": "0x3273ac",
+        "flags": [
+          "-func_align",
+          "4"
+        ],
+        "defines": {
+          "DESTROY_ARRAY": "1",
+          "DestroyArray": "fn_1_32734C",
+          "DestroyElement": "fn_1_3268D4",
+          "ELEMENT_SIZE": "0x1c"
+        }
+      }
+    }
+  },
+  "Code/Engine/Common/ClearU16Array.cpp": {
+    "module": "rel",
+    "units": {
+      "clru16_REL_AECDC": {
+        "start": "0xaecdc",
+        "end": "0xaed44",
+        "flags": [
+          "-O4,s",
+          "-use_lmw_stmw",
+          "on",
+          "-func_align",
+          "4"
+        ],
+        "defines": {
+          "ClearU16Array": "fn_1_AECDC",
+          "STRIDE": "0x20",
+          "DestroyElem": "fn_1_AED44"
+        }
+      },
+      "clru16_REL_B8EC0": {
+        "start": "0xb8ec0",
+        "end": "0xb8f28",
+        "flags": [
+          "-O4,s",
+          "-use_lmw_stmw",
+          "on",
+          "-func_align",
+          "4"
+        ],
+        "defines": {
+          "ClearU16Array": "fn_1_B8EC0",
+          "STRIDE": "0x8",
+          "DestroyElem": "fn_1_B8F28"
+        }
+      },
+      "clru16_REL_120944": {
+        "start": "0x120944",
+        "end": "0x1209ac",
+        "flags": [
+          "-O4,s",
+          "-use_lmw_stmw",
+          "on",
+          "-func_align",
+          "4"
+        ],
+        "defines": {
+          "ClearU16Array": "fn_1_120944",
+          "STRIDE": "0x50",
+          "DestroyElem": "fn_1_11E834"
+        }
+      },
+      "clru16_REL_148230": {
+        "start": "0x148230",
+        "end": "0x148298",
+        "flags": [
+          "-O4,s",
+          "-use_lmw_stmw",
+          "on",
+          "-func_align",
+          "4"
+        ],
+        "defines": {
+          "ClearU16Array": "fn_1_148230",
+          "STRIDE": "0x10",
+          "DestroyElem": "fn_1_148298"
+        }
+      },
+      "clru16_REL_244550": {
+        "start": "0x244550",
+        "end": "0x2445b8",
+        "flags": [
+          "-O4,s",
+          "-use_lmw_stmw",
+          "on",
+          "-func_align",
+          "4"
+        ],
+        "defines": {
+          "ClearU16Array": "fn_1_244550",
+          "STRIDE": "0x20",
+          "DestroyElem": "fn_1_2445B8"
+        }
+      }
+    }
+  },
+  "Code/Engine/Containers/NodePoolGrow.cpp": {
+    "module": "rel",
+    "units": {
+      "NodePoolGrow_122CE4": {
+        "start": "0x122ce4",
+        "end": "0x122ed8",
+        "flags": [
+          "-func_align",
+          "4"
+        ],
+        "defines": {
+          "GROW": "1",
+          "GrowNodePool": "fn_1_122CE4",
+          "AllocateNodes": "fn_80500264",
+          "POOL_VALUE_BYTES": "0x14"
+        }
+      },
+      "NodePoolGrow_2A2BC4": {
+        "start": "0x2a2bc4",
+        "end": "0x2a2db8",
+        "flags": [
+          "-func_align",
+          "4"
+        ],
+        "defines": {
+          "GROW": "1",
+          "GrowNodePool": "fn_1_2A2BC4",
+          "AllocateNodes": "fn_80500264",
+          "POOL_VALUE_BYTES": "0x20"
+        }
+      }
+    }
+  },
+  "Code/Engine/Objects/CreateManager.cpp": {
+    "module": "rel",
+    "units": {
+      "CreateManager_1D40C0": {
+        "start": "0x1d40c0",
+        "end": "0x1d41d4",
+        "flags": [
+          "-func_align",
+          "4"
+        ],
+        "defines": {
+          "CreateManager": "fn_1_1D40C0",
+          "BaseDispatch": "lbl_1_data_14D60",
+          "TableHash": "fn_1_18ADC",
+          "TableCompare": "fn_1_18AC4",
+          "ConstructTable": "fn_1_122AC4",
+          "TableDispatch": "lbl_1_data_3478",
+          "InitialLimit": "lbl_1_rodata_10B90",
+          "PoolCreate": "fn_1_3E5BC",
+          "PoolDestroy": "fn_1_3E5A4",
+          "ConstructPool": "fn_1_123714",
+          "ConstructMember": "fn_1_14B960",
+          "MemberDispatch": "lbl_1_data_E838",
+          "EmptyName": "lbl_80696390",
+          "ReservePool": "fn_1_122CE4",
+          "ManagerDispatch": "lbl_1_data_1311C",
+          "Instance": "lbl_1_bss_11B58",
+          "MANAGER_EXTRA_BYTES": "0x18"
+        }
+      },
+      "CreateManager_1D58BC": {
+        "start": "0x1d58bc",
+        "end": "0x1d59d0",
+        "flags": [
+          "-func_align",
+          "4"
+        ],
+        "defines": {
+          "CreateManager": "fn_1_1D58BC",
+          "BaseDispatch": "lbl_1_data_14D60",
+          "TableHash": "fn_1_18ADC",
+          "TableCompare": "fn_1_18AC4",
+          "ConstructTable": "fn_1_122AC4",
+          "TableDispatch": "lbl_1_data_3478",
+          "InitialLimit": "lbl_1_rodata_10B90",
+          "PoolCreate": "fn_1_3E5BC",
+          "PoolDestroy": "fn_1_3E5A4",
+          "ConstructPool": "fn_1_123714",
+          "ConstructMember": "fn_1_14B960",
+          "MemberDispatch": "lbl_1_data_E838",
+          "EmptyName": "lbl_80696390",
+          "ReservePool": "fn_1_122CE4",
+          "ManagerDispatch": "lbl_1_data_14CC8",
+          "Instance": "lbl_1_bss_11B5C",
+          "MANAGER_EXTRA_BYTES": "0x18"
+        }
+      }
+    }
+  },
+  "Code/Engine/Containers/PointerArrayReserve.cpp": {
+    "module": "rel",
+    "units": {
+      "ReserveArray_1E0368": {
+        "start": "0x1e0368",
+        "end": "0x1e0438",
+        "flags": [
+          "-func_align",
+          "4"
+        ],
+        "defines": {
+          "ReserveArray": "fn_1_1E0368",
+          "ReallocateElements": "fn_1_11FADC",
+          "AllocateBytes": "fn_1_11FB18",
+          "ARRAY_ELEMENT_BYTES": "0x10"
+        }
+      }
+    }
+  },
+  "Code/Engine/ReferenceSetters.cpp": {
+    "module": "rel",
+    "units": {
+      "SetReferenceMember_350B9C": {
+        "start": "0x350b9c",
+        "end": "0x350c5c",
+        "flags": [
+          "-func_align",
+          "4"
+        ],
+        "defines": {
+          "SET_MEMBER": "1",
+          "SetMember": "fn_1_350B9C",
+          "MEMBER_OFFSET": "0x1cc"
+        }
+      }
+    }
+  },
+  "Code/Engine/Objects/ComponentFactoryCreate.cpp": {
+    "module": "rel",
+    "units": {
+      "CompFac_fn_1_2081D0": {
+        "start": "0x2081d0",
+        "end": "0x208250",
+        "flags": [
+          "-func_align",
+          "4"
+        ],
+        "defines": {
+          "Entry": "fn_1_2081D0",
+          "OBJ_SIZE": "0x54",
+          "BaseCtor": "fn_1_208250",
+          "gTypeA": "lbl_1_bss_2CEA0",
+          "gTypeB": "lbl_1_bss_2CEA4",
+          "TYPE_ID": "0x6",
+          "gVtable": "lbl_1_data_26488",
+          "V2_OBJ": "8",
+          "V2_TBL": "16",
+          "RET_OFF": "8"
+        }
+      },
+      "CompFac_fn_1_20832C": {
+        "start": "0x20832c",
+        "end": "0x2083ac",
+        "flags": [
+          "-func_align",
+          "4"
+        ],
+        "defines": {
+          "Entry": "fn_1_20832C",
+          "OBJ_SIZE": "0x54",
+          "BaseCtor": "fn_1_208250",
+          "gTypeA": "lbl_1_bss_2CF44",
+          "gTypeB": "lbl_1_bss_2CF48",
+          "TYPE_ID": "0x8",
+          "gVtable": "lbl_1_data_26110",
+          "V2_OBJ": "8",
+          "V2_TBL": "16",
+          "RET_OFF": "8"
+        }
+      },
+      "CompFac_fn_1_36DB14": {
+        "start": "0x36db14",
+        "end": "0x36db98",
+        "flags": [
+          "-func_align",
+          "4"
+        ],
+        "defines": {
+          "Entry": "fn_1_36DB14",
+          "OBJ_SIZE": "0x54",
+          "BaseCtor": "fn_1_36DB98",
+          "gTypeA": "lbl_1_bss_2CEA0",
+          "gTypeB": "lbl_1_bss_2CEA4",
+          "TYPE_ID": "0x6",
+          "gVtable": "lbl_1_data_26488",
+          "HAS_ARG1": "1",
+          "V2_OBJ": "8",
+          "V2_TBL": "16"
+        }
+      },
+      "CompFac_fn_1_36F5C0": {
+        "start": "0x36f5c0",
+        "end": "0x36f644",
+        "flags": [
+          "-func_align",
+          "4"
+        ],
+        "defines": {
+          "Entry": "fn_1_36F5C0",
+          "OBJ_SIZE": "0x54",
+          "BaseCtor": "fn_1_36DB98",
+          "gTypeA": "lbl_1_bss_2CF44",
+          "gTypeB": "lbl_1_bss_2CF48",
+          "TYPE_ID": "0x8",
+          "gVtable": "lbl_1_data_26110",
+          "HAS_ARG1": "1",
+          "V2_OBJ": "8",
+          "V2_TBL": "16"
+        }
+      }
+    }
+  },
+  "Code/Engine/Containers/ChainedMap.cpp": {
+    "module": "rel",
+    "units": {
+      "ChainedMapRemove_2A290C": {
+        "start": "0x2a290c",
+        "end": "0x2a2a10",
+        "flags": [
+          "-use_lmw_stmw",
+          "on",
+          "-func_align",
+          "4"
+        ],
+        "defines": {
+          "RemoveItem": "fn_1_2A290C",
+          "REMOVE_ITEM": "1",
+          "DestroyKey": "fn_1_28B34C",
+          "DestroyValue": "fn_1_714",
+          "MAP_KEY_BYTES": "0x1c"
+        }
+      },
+      "ChainedMapRemove_2AC6A0": {
+        "start": "0x2ac6a0",
+        "end": "0x2ac7a4",
+        "flags": [
+          "-use_lmw_stmw",
+          "on",
+          "-func_align",
+          "4"
+        ],
+        "defines": {
+          "RemoveItem": "fn_1_2AC6A0",
+          "REMOVE_ITEM": "1",
+          "DestroyKey": "fn_1_BB41C",
+          "DestroyValue": "fn_1_714",
+          "MAP_KEY_BYTES": "0x4"
+        }
+      }
+    }
+  },
+  "Code/Engine/Containers/HashQuery.cpp": {
+    "module": "rel",
+    "units": {
+      "RemoveKey_2A815C": {
+        "start": "0x2a815c",
+        "end": "0x2a8240",
+        "flags": [
+          "-use_lmw_stmw",
+          "on",
+          "-func_align",
+          "4"
+        ],
+        "defines": {
+          "RemoveKey": "fn_1_2A815C",
+          "REMOVE_KEY": "1",
+          "VALUE_BYTES": "0x10"
+        }
+      },
+      "RemoveKey_2C682C": {
+        "start": "0x2c682c",
+        "end": "0x2c6910",
+        "flags": [
+          "-use_lmw_stmw",
+          "on",
+          "-func_align",
+          "4"
+        ],
+        "defines": {
+          "RemoveKey": "fn_1_2C682C",
+          "REMOVE_KEY": "1",
+          "VALUE_BYTES": "0x8"
+        }
+      }
+    }
+  },
+  "Code/Engine/Containers/LocatedMapAccess.cpp": {
+    "module": "rel",
+    "units": {
+      "LocatedMapFindString_2B1780": {
+        "start": "0x2b1780",
+        "end": "0x2b18b8",
+        "flags": [
+          "-use_lmw_stmw",
+          "on",
+          "-DFIND_STRING",
+          "-func_align",
+          "4"
+        ],
+        "defines": {
+          "FindString": "fn_1_2B1780",
+          "End": "fn_1_2A2DB8",
+          "CompareIgnoreCase": "fn_80024A50",
+          "STRING_VALUE_BYTES": "0x1c"
+        }
+      },
+      "LocatedMapFindString_2B18B8": {
+        "start": "0x2b18b8",
+        "end": "0x2b19f0",
+        "flags": [
+          "-use_lmw_stmw",
+          "on",
+          "-DFIND_STRING",
+          "-func_align",
+          "4"
+        ],
+        "defines": {
+          "FindString": "fn_1_2B18B8",
+          "End": "fn_1_2A6ED8",
+          "CompareIgnoreCase": "fn_80024A50",
+          "STRING_VALUE_BYTES": "0x5f4"
+        }
+      },
+      "LocatedMapFindString_2B19F0": {
+        "start": "0x2b19f0",
+        "end": "0x2b1b28",
+        "flags": [
+          "-use_lmw_stmw",
+          "on",
+          "-DFIND_STRING",
+          "-func_align",
+          "4"
+        ],
+        "defines": {
+          "FindString": "fn_1_2B19F0",
+          "End": "fn_1_2AF568",
+          "CompareIgnoreCase": "fn_80024A50",
+          "STRING_VALUE_BYTES": "0x10"
+        }
+      }
+    }
+  },
+  "Code/Engine/Containers/SharedNodePool.cpp": {
+    "module": "rel",
+    "units": {
+      "PoolReleaseNode_2B2AA0": {
+        "start": "0x2b2aa0",
+        "end": "0x2b2b54",
+        "flags": [
+          "-func_align",
+          "4"
+        ],
+        "defines": {
+          "RELEASE_NODE": "1",
+          "ReleaseNode": "fn_1_2B2AA0",
+          "NODE_DATA_BYTES": "0xc"
+        }
+      },
+      "PoolReleaseNode_2B2EA8": {
+        "start": "0x2b2ea8",
+        "end": "0x2b2f5c",
+        "flags": [
+          "-func_align",
+          "4"
+        ],
+        "defines": {
+          "RELEASE_NODE": "1",
+          "ReleaseNode": "fn_1_2B2EA8",
+          "NODE_DATA_BYTES": "0x170"
+        }
+      },
+      "PoolAcquireNode_2B2B54": {
+        "start": "0x2b2b54",
+        "end": "0x2b2be0",
+        "flags": [
+          "-func_align",
+          "4"
+        ],
+        "defines": {
+          "ACQUIRE_NODE": "1",
+          "AcquireNode": "fn_1_2B2B54",
+          "NODE_DATA_BYTES": "0xc"
+        }
+      },
+      "PoolAcquireNode_2B2F5C": {
+        "start": "0x2b2f5c",
+        "end": "0x2b2fe8",
+        "flags": [
+          "-func_align",
+          "4"
+        ],
+        "defines": {
+          "ACQUIRE_NODE": "1",
+          "AcquireNode": "fn_1_2B2F5C",
+          "NODE_DATA_BYTES": "0x170"
+        }
+      },
+      "PoolAcquireNode_2B318C": {
+        "start": "0x2b318c",
+        "end": "0x2b3218",
+        "flags": [
+          "-func_align",
+          "4"
+        ],
+        "defines": {
+          "ACQUIRE_NODE": "1",
+          "AcquireNode": "fn_1_2B318C",
+          "NODE_DATA_BYTES": "0x30"
+        }
+      },
+      "PoolAllocate_2B2BE0": {
+        "start": "0x2b2be0",
+        "end": "0x2b2c54",
+        "flags": [
+          "-func_align",
+          "4"
+        ],
+        "defines": {
+          "ALLOCATE_POOL": "1",
+          "AllocatePool": "fn_1_2B2BE0",
+          "FreePool": "fn_1_2B2A50",
+          "LinkNodes": "fn_1_2C7600",
+          "AllocateAligned": "fn_8050031C",
+          "NODE_DATA_BYTES": "0xc"
+        }
+      },
+      "PoolAllocate_2B2FE8": {
+        "start": "0x2b2fe8",
+        "end": "0x2b305c",
+        "flags": [
+          "-func_align",
+          "4"
+        ],
+        "defines": {
+          "ALLOCATE_POOL": "1",
+          "AllocatePool": "fn_1_2B2FE8",
+          "FreePool": "fn_1_2B2E58",
+          "LinkNodes": "fn_1_2C77D0",
+          "AllocateAligned": "fn_8050031C",
+          "NODE_DATA_BYTES": "0x170"
+        }
+      }
+    }
+  }
+}

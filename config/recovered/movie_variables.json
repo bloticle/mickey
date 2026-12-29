@@ -133,6 +133,24 @@
         "defines": {
           "RANGE_PlayerUpdateInit": "1"
         }
+      },
+      "GetMovieInteger": {
+        "start": "0x20b3a4",
+        "end": "0x20b450",
+        "defines": {
+          "GetMovieInteger": "fn_1_20B3A4",
+          "RANGE_GetMovieInteger": "1"
+        }
+      },
+      "AssignMovie": {
+        "start": "0x20be04",
+        "end": "0x20be60",
+        "defines": {
+          "RetainMovie": "fn_80112E34",
+          "ReleaseMovie": "fn_80112E3C",
+          "AssignMovie": "fn_1_20BE04",
+          "RANGE_AssignMovie": "1"
+        }
       }
     },
     "pool": "lbl_1_rodata_115AC"

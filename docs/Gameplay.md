@@ -136,6 +136,12 @@ For example, changing the thinner balance to 25 sends `"UPDATE", "Player01", "Th
 
 [PressurePlateComponent.cpp](../Code/Engine/Components/PressurePlateComponent.cpp) ignores contact with the trigger's own parent. For other contacts, the plate starts with the body's physics mass. A body of kind 4 with a physics component can override it through the entity's mass property. The plate repeats this lookup on exit and snaps the remaining weight to zero when it falls within the floating-point tolerance.
 
+### Which actors can trip a trigger?
+
+[TriggerAccepts](../Code/Engine/Components/TriggerComponent.cpp) accepts every contact when the tracked group list is empty. With filters configured, the actor needs a group component and at least one group name in common with the trigger. The comparison uses interned names.
+
+The trigger owner is the instigator for all four event types. Enter (5), leave (6) and pulse (8) pass the contacting actor as the activator. Empty (7) passes zero. The enter and leave routines check the event suppression flag. The empty and pulse routines only check that the owner exists.
+
 ## Which power-up wins?
 
 The inventory reads all four power-up amounts before choosing the first one with at least one unit. Registration stores in the retail REL establish the following priority. The order applies to both the active name query and the use action.
@@ -199,6 +205,8 @@ The [shooter](../Code/Engine/Components/ShooterComponent.cpp) tracks prepared pr
 The child enumeration and target point setter remain drafts. The early EM2 Wii build supplies the filenames for both components.
 
 ## Movement commands
+
+[SteeringParameters.cpp](../Code/Game/AI/SteeringParameters.cpp) reads path search settings including `MaxCandidatePerFrame`, `MaxDistPathNode` and `NbNodesToSkip`. A negative skip count leaves the previous value in place. The same file shows how `GetTargetPosition` resolves the supplied handle and returns a position vector. An unresolved handle produces no Lua results.
 
 [Brain movement](../Code/Game/AI/BrainMovement.cpp) builds a type 12 event for `QueueBrainEvent`. Its required arguments are the actor handle and action number. An optional position and target handle default to zero. The callback checks that the actor resolves, then queues the command. `SendReachedPositionEvent` sends type 13 through a different entry point.
 
@@ -316,6 +324,14 @@ The [collision helpers](../Code/Engine/Entities/EntityCollision.cpp) unpack a gr
 The [projectile event routine](../Code/Engine/Components/ProjectileEvent.cpp) creates handles for the owner and target and dispatches event `0x38`. States 8 and 10 skip the following owner action. The symbolic names of those states are unresolved.
 
 ## Wii script commands
+
+### When does the countdown change its ticking sound?
+
+[UpdateTimer](../Code/Game/SceneApp/CountdownTimer.cpp) subtracts a positive frame delta while the timer is running. The normal tick lasts while time remaining exceeds the middle threshold. At that threshold the middle tick starts, and at the late threshold the last tick starts. With sound enabled, reaching zero selects the timeout sound and calls the expiry handler. The display code separately checks whether the seconds field changed before sending formatted text to the menu.
+
+### What appears when a translation is missing?
+
+[Translate](../Code/Engine/Localization/Language.cpp) normalizes a key and looks up its hash in the text table. Collisions advance to the next slot and wrap at the end. If lookup fails, either the global key display flag or the caller's fallback flag makes the engine return the original key. Otherwise it returns a null pointer.
 
 The [command index](ScriptCommands.md) lists all 602 direct registrations in the Wii REL. Each row gives the callback and registration call offsets in the game REL. Linked callbacks have recovered source.
 

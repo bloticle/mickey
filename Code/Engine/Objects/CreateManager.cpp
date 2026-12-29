@@ -51,6 +51,9 @@ struct Manager {
     float upperLimit;
     Pool pool;
     NamedMember member;
+#ifdef MANAGER_EXTRA_BYTES
+    char unknown68[MANAGER_EXTRA_BYTES];
+#endif
 };
 
 extern "C" Manager* Instance;

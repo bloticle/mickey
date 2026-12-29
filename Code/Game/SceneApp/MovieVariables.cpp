@@ -5,7 +5,7 @@
 struct MovieReference { unsigned references; };
 struct MovieVariables : Unresolved<8, 0x48, MovieReference> {
     virtual void SetVariable(const char*, MovieValue*, int) = 0;
-    virtual void Unknown4C() = 0;
+    virtual bool GetVariable(MovieValue*, const char*) = 0;
     virtual void SetArray(int, const char*, unsigned, const void*, unsigned, int) = 0;
 };
 struct Movie : Unresolved<0x54, 0x64, MovieVariables> {
@@ -172,6 +172,32 @@ extern UI* ui;
 void MovieUpdate(UI*, MovieValue*, unsigned);
 void SendUpdate(PlayerUpdate* self) {
     MovieUpdate(ui, self->fields, 4);
+}
+#endif
+
+#ifdef RANGE_GetMovieInteger
+bool GetMovieInteger(UI* ui, const char* key, int& value) {
+    bool found = false;
+    MovieValue result;
+    result.Init();
+    if (ui->view)
+        found = ui->view->movie->GetVariable(&result, key);
+    if (found)
+        value = (int)result.number;
+    result.Clear();
+    return found;
+}
+#endif
+
+#ifdef RANGE_AssignMovie
+void RetainMovie(Movie*);
+void ReleaseMovie(Movie*);
+
+Movie** AssignMovie(Movie** slot, Movie* next) {
+    if (next) RetainMovie(next);
+    if (*slot) ReleaseMovie(*slot);
+    *slot = next;
+    return slot;
 }
 #endif
 }

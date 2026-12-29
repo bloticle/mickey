@@ -1,10 +1,11 @@
 // Membership tests and removal for chained hash tables with 16-bit bucket counts.
-// Removed nodes go to the table's free list. Key and value types are not known,
-// so they are treated as single words.
+// Removed nodes go to the table's free list. The next link follows the value.
 #include "Containers/HashTable.h"
 
 typedef unsigned short Index;
-#ifdef WIDE_VALUE
+#ifdef VALUE_BYTES
+struct Value { unsigned char data[VALUE_BYTES]; };
+#elif defined(WIDE_VALUE)
 struct Value {
     unsigned words[2];
 };
