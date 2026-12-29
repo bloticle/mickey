@@ -1,0 +1,46 @@
+{
+  "Code/Engine/Components/AmmoRechargeComponent.cpp": {
+    "module": "rel",
+    "flags": [
+      "-opt",
+      "noprop"
+    ],
+    "defines": {
+      "AddAmmo": "fn_1_2E474C",
+      "ReadMaximum": "fn_1_3449EC",
+      "ItemCount": "fn_1_344AB0",
+      "SetItemCount": "fn_1_344724",
+      "GetInventory": "fn_1_13D64",
+      "inventoryProperties": "lbl_1_bss_2C108",
+      "recharge": "lbl_1_bss_26E98",
+      "zero": "lbl_1_rodata_1A648",
+      "negativeOne": "lbl_1_rodata_1A660",
+      "emptyName": "lbl_80696390",
+      "RetainName": "fn_1_1128",
+      "ReleaseName": "fn_1_ABC",
+      "SpendAmmo": "fn_1_2E45AC",
+      "ReadAmmo": "fn_1_2E46A0",
+      "GetCamera": "fn_1_B27C",
+      "drySound": "lbl_1_data_23E7C",
+      "PlaySound": "fn_1_31C320",
+      "fullAmmo": "lbl_1_rodata_1A680",
+      "ApplyAmmoCosts": "fn_1_2E4A0C"
+    },
+    "units": {
+      "AmmoSpend": {
+        "start": "0x2e45ac",
+        "end": "0x2e46a0",
+        "defines": {
+          "RANGE_AmmoSpend": "1"
+        }
+      },
+      "AmmoAdjustment": {
+        "start": "0x2e474c",
+        "end": "0x2e4ba8",
+        "defines": {
+          "RANGE_AmmoAdjustment": "1"
+        }
+      }
+    }
+  }
+}

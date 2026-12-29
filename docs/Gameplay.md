@@ -78,6 +78,16 @@ SubtractLife decrements a positive life count. It still writes the count and pla
 
 [InventoryComponent.cpp](../Code/Engine/Components/InventoryComponent.cpp) handles the underlying item counts. It looks up sketches by interned name in the Sketch collection. A missing sketch ends the write. Otherwise the component reads SketchMax at the same index and converts the capped amount to an integer for SketchCount. For ordinary items it appends "Max" to the item name, checks that property and writes a floating-point count.
 
+### What happens when Mickey spends paint or thinner?
+
+[AmmoRechargeComponent.cpp](../Code/Engine/Components/AmmoRechargeComponent.cpp) connects the [script callbacks](../Code/Engine/Scripting/ComponentScripts.cpp) to inventory. A setting can redirect both slots to paint.
+
+* `ApplyAmmoCosts` at 0x2E4A0C checks stimulus type 13 for paint, then type 12 for thinner. Each cost is attempted independently, so the first can succeed even if the second fails.
+* `SpendAmmo` at 0x2E45AC checks the balance. A successful check-only call leaves inventory untouched. A failed check can still play the dry sound when the owner has a camera component.
+* `AddAmmo` at 0x2E474C caps a refill when the inventory item has a maximum. A zero or negative adjustment selects the penalty delay only when the new balance is **below** the threshold. At the threshold it uses the normal delay.
+
+One detail matters if you trace the return value. Spending the last unit sets the balance to zero and returns negative zero. Both script callbacks discard that return value.
+
 ## Which power-up wins?
 
 The inventory reads all four power-up amounts before choosing the first one with at least one unit. Registration stores in the retail REL establish the following priority. The order applies to both the active name query and the use action.

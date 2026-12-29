@@ -1,12 +1,9 @@
+#include "Components/AmmoRechargeComponent.h"
 #include "Entities/ActorView.h"
 #include "Scripting/ScriptArgs.h"
 
 extern "C" {
 extern int expectedArgs;
-struct Ammo;
-enum AmmoType { Paint, Thinner };
-Ammo* GetAmmo(EntityView*);
-void AddAmmo(Ammo*, AmmoType, float);
 int SetComponentDisabled(const Handle&, const Name&, bool);
 Disableable* GetController(EntityView*);
 

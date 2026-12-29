@@ -2,12 +2,12 @@
 
 Counts cover linked source ranges in the mixed build. The REL exception index remains unrecovered. Offsets and addresses are hexadecimal. BSS occupies no file bytes.
 
-**2,770,801 of 14,124,120 file bytes** are attributed to linked source (19.6175%). Both binaries still depend on retail objects.
+**2,772,161 of 14,124,120 file bytes** are attributed to linked source (19.6271%). Both binaries still depend on retail objects.
 
 | Target | Recovered | Remaining |
 |---|---:|---:|
 | sys/main.dol | 881,809 | 6,436,687 |
-| files/MickeyF213923.213924.rel | 1,888,992 | 4,916,632 |
+| files/MickeyF213923.213924.rel | 1,890,352 | 4,915,272 |
 
 ## DOL initialized data
 
@@ -31,7 +31,7 @@ The DOL startup table lists three regions cleared at boot. Its outer span also c
 | DOL | `.bss` | 0x806FF4C0 | 64 | 862,616 | 25,768 | 836,848 |
 | REL | `.bss` | +0x00000000 | 32 | 461,836 | 3,132 | 458,704 |
 
-Named source files account for 1,252,996 REL code bytes. Another 290,384 bytes come from shared implementations whose class identities are unresolved.
+Named source files account for 1,254,356 REL code bytes. Another 290,384 bytes come from shared implementations whose class identities are unresolved.
 
 ## Unidentified REL classes
 
@@ -218,6 +218,7 @@ Named source files account for 1,252,996 REL code bytes. Another 290,384 bytes c
 | [PaintThinnerCounterScripts.cpp](Code/Engine/Scripting/PaintThinnerCounterScripts.cpp) | 1,396 |
 | [RigidBodyScripts.cpp](Code/Engine/Scripting/RigidBodyScripts.cpp) | 1,396 |
 | [ForwardThunk.cpp](Code/Engine/Objects/ForwardThunk.cpp) | 1,372 |
+| [AmmoRechargeComponent.cpp](Code/Engine/Components/AmmoRechargeComponent.cpp) | 1,360 |
 | [ArrayReset.cpp](Code/Engine/Containers/ArrayReset.cpp) | 1,344 |
 | [SizedDestructors.cpp](Code/Engine/Objects/SizedDestructors.cpp) | 1,344 |
 | [PointerArray.cpp](Code/Engine/Containers/PointerArray.cpp) | 1,336 |
@@ -553,7 +554,7 @@ Named source files account for 1,252,996 REL code bytes. Another 290,384 bytes c
 | Region | File offset | Address | Bytes | Recovered |
 |---|---:|---:|---:|---:|
 | header + table | 00000000 |  | 324 | 0 |
-| section 1 (code) | 00000144 |  | 4899484 | 1544840 |
+| section 1 (code) | 00000144 |  | 4899484 | 1546200 |
 | section 2 | 004AC3E0 |  | 170712 | 153752 |
 | section 3 | 004D5EB8 |  | 276 | 4 |
 | section 4 | 004D5FCC |  | 12 | 8 |

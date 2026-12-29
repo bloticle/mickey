@@ -31686,3 +31686,9 @@ Code/Game/AI/Script_AIBGetTetherLoc.cpp:
 
 Code/Game/AI/Script_AIBSetTetherLoc.cpp:
     .text start:0x001845E4 end:0x00184730
+
+Code/Engine/Components/AmmoSpend.cpp:
+    .text start:0x002E45AC end:0x002E46A0
+
+Code/Engine/Components/AmmoAdjustment.cpp:
+    .text start:0x002E474C end:0x002E4BA8
