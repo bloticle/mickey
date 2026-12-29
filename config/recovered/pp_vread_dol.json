@@ -1,0 +1,152 @@
+{
+  "Code/Engine/Common/VirtualReadWord.cpp": {
+    "module": "dol",
+    "flags": [],
+    "units": {
+      "VReadWord_8004144C": {
+        "start": "0x8004144C",
+        "end": "0x80041490",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_8004144C",
+          "READ_ARG": "36"
+        }
+      },
+      "VReadWord_8006F818": {
+        "start": "0x8006F818",
+        "end": "0x8006F85C",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_8006F818",
+          "READ_ARG": "28"
+        }
+      },
+      "VReadWord_800795F8": {
+        "start": "0x800795F8",
+        "end": "0x8007963C",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_800795F8",
+          "READ_ARG": "3"
+        }
+      },
+      "VReadWord_8007C2A4": {
+        "start": "0x8007C2A4",
+        "end": "0x8007C2E8",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_8007C2A4",
+          "READ_ARG": "20"
+        }
+      },
+      "VReadWord_8007C2E8": {
+        "start": "0x8007C2E8",
+        "end": "0x8007C32C",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_8007C2E8",
+          "READ_ARG": "19"
+        }
+      },
+      "VReadWord_8008D9FC": {
+        "start": "0x8008D9FC",
+        "end": "0x8008DA40",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_8008D9FC",
+          "READ_ARG": "4"
+        }
+      },
+      "VReadWord_800AE3F8": {
+        "start": "0x800AE3F8",
+        "end": "0x800AE43C",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_800AE3F8",
+          "READ_ARG": "1"
+        }
+      },
+      "VReadWord_800B9C9C": {
+        "start": "0x800B9C9C",
+        "end": "0x800B9CE0",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_800B9C9C",
+          "READ_ARG": "29"
+        }
+      },
+      "VReadWord_800B9CE0": {
+        "start": "0x800B9CE0",
+        "end": "0x800B9D24",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_800B9CE0",
+          "READ_ARG": "30"
+        }
+      },
+      "VReadWord_800B9D24": {
+        "start": "0x800B9D24",
+        "end": "0x800B9D68",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_800B9D24",
+          "READ_ARG": "10"
+        }
+      },
+      "VReadWord_800B9D68": {
+        "start": "0x800B9D68",
+        "end": "0x800B9DAC",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_800B9D68",
+          "READ_ARG": "12"
+        }
+      },
+      "VReadWord_800CC64C": {
+        "start": "0x800CC64C",
+        "end": "0x800CC690",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_800CC64C",
+          "READ_ARG": "23"
+        }
+      },
+      "VReadWord_800CE4F8": {
+        "start": "0x800CE4F8",
+        "end": "0x800CE53C",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_800CE4F8",
+          "READ_ARG": "33"
+        }
+      },
+      "VReadWord_800CE53C": {
+        "start": "0x800CE53C",
+        "end": "0x800CE580",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_800CE53C",
+          "READ_ARG": "14"
+        }
+      },
+      "VReadWord_800CE580": {
+        "start": "0x800CE580",
+        "end": "0x800CE5C4",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_800CE580",
+          "READ_ARG": "13"
+        }
+      },
+      "VReadWord_800E59C4": {
+        "start": "0x800E59C4",
+        "end": "0x800E5A08",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_800E59C4",
+          "READ_ARG": "5"
+        }
+      }
+    }
+  }
+}

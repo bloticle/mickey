@@ -1,0 +1,72 @@
+{
+  "Code/ThirdParty/Scaleform/HashSetTrivialDtor.cpp": {
+    "module": "dol",
+    "flags": [
+      "-O4,s",
+      "-use_lmw_stmw",
+      "on"
+    ],
+    "units": {
+      "SfHashDtor_800725B0": {
+        "start": "0x800725B0",
+        "end": "0x80072650",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_800725B0",
+          "FreeMem": "fn_80122080",
+          "ENTRY_STRIDE": "12"
+        }
+      },
+      "SfHashDtor_8009F9C4": {
+        "start": "0x8009F9C4",
+        "end": "0x8009FA64",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_8009F9C4",
+          "FreeMem": "fn_80122080",
+          "ENTRY_STRIDE": "8"
+        }
+      },
+      "SfHashDtor_800B1F4C": {
+        "start": "0x800B1F4C",
+        "end": "0x800B1FEC",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_800B1F4C",
+          "FreeMem": "fn_80122080",
+          "ENTRY_STRIDE": "20"
+        }
+      },
+      "SfHashDtor_800B2714": {
+        "start": "0x800B2714",
+        "end": "0x800B27B4",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_800B2714",
+          "FreeMem": "fn_80122080",
+          "ENTRY_STRIDE": "32"
+        }
+      },
+      "SfHashDtor_800B737C": {
+        "start": "0x800B737C",
+        "end": "0x800B741C",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_800B737C",
+          "FreeMem": "fn_80122080",
+          "ENTRY_STRIDE": "24"
+        }
+      },
+      "SfHashDtor_800BE1BC": {
+        "start": "0x800BE1BC",
+        "end": "0x800BE25C",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_800BE1BC",
+          "FreeMem": "fn_80122080",
+          "ENTRY_STRIDE": "16"
+        }
+      }
+    }
+  }
+}

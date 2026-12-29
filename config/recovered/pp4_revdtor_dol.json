@@ -1,0 +1,93 @@
+{
+  "Code/Engine/Containers/ReverseArrayDtor.cpp": {
+    "module": "dol",
+    "flags": [
+      "-O4,s",
+      "-use_lmw_stmw",
+      "on"
+    ],
+    "units": {
+      "RevDtor_fn_8005029C": {
+        "start": "0x8005029c",
+        "end": "0x800502f4",
+        "defines": {
+          "Entry": "fn_8005029C",
+          "ElemDtor": "fn_800502F4",
+          "ELEM_SIZE": "28"
+        }
+      },
+      "RevDtor_fn_80054D18": {
+        "start": "0x80054d18",
+        "end": "0x80054d70",
+        "defines": {
+          "Entry": "fn_80054D18",
+          "ElemDtor": "fn_80054D70",
+          "ELEM_SIZE": "12"
+        }
+      },
+      "RevDtor_fn_8005B2F4": {
+        "start": "0x8005b2f4",
+        "end": "0x8005b34c",
+        "defines": {
+          "Entry": "fn_8005B2F4",
+          "ElemDtor": "fn_8005B890",
+          "ELEM_SIZE": "84"
+        }
+      },
+      "RevDtor_fn_8005BE3C": {
+        "start": "0x8005be3c",
+        "end": "0x8005be94",
+        "defines": {
+          "Entry": "fn_8005BE3C",
+          "ElemDtor": "fn_8005BB84",
+          "ELEM_SIZE": "44"
+        }
+      },
+      "RevDtor_fn_80062A00": {
+        "start": "0x80062a00",
+        "end": "0x80062a58",
+        "defines": {
+          "Entry": "fn_80062A00",
+          "ElemDtor": "fn_80062A58",
+          "ELEM_SIZE": "48"
+        }
+      },
+      "RevDtor_fn_800ADAE8": {
+        "start": "0x800adae8",
+        "end": "0x800adb40",
+        "defines": {
+          "Entry": "fn_800ADAE8",
+          "ElemDtor": "fn_80071DAC",
+          "ELEM_SIZE": "40"
+        }
+      },
+      "RevDtor_fn_800B0938": {
+        "start": "0x800b0938",
+        "end": "0x800b0990",
+        "defines": {
+          "Entry": "fn_800B0938",
+          "ElemDtor": "fn_800B0814",
+          "ELEM_SIZE": "40"
+        }
+      },
+      "RevDtor_fn_800D22F4": {
+        "start": "0x800d22f4",
+        "end": "0x800d234c",
+        "defines": {
+          "Entry": "fn_800D22F4",
+          "ElemDtor": "fn_800D0744",
+          "ELEM_SIZE": "88"
+        }
+      },
+      "RevDtor_fn_800D5068": {
+        "start": "0x800d5068",
+        "end": "0x800d50c0",
+        "defines": {
+          "Entry": "fn_800D5068",
+          "ElemDtor": "fn_800D50C0",
+          "ELEM_SIZE": "36"
+        }
+      }
+    }
+  }
+}

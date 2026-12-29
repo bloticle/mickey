@@ -1,0 +1,88 @@
+{
+  "Code/ThirdParty/Gamebryo/ProcessCloneSinglePtr.cpp": {
+    "module": "dol",
+    "flags": [],
+    "units": {
+      "GbProcClone_803FC574": {
+        "start": "0x803FC574",
+        "end": "0x803FC650",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_803FC574",
+          "BaseProcessClone": "fn_8047B23C",
+          "MEMBER_OFF": "16"
+        }
+      },
+      "GbProcClone_804CBF10": {
+        "start": "0x804CBF10",
+        "end": "0x804CBFEC",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_804CBF10",
+          "BaseProcessClone": "fn_8047B23C",
+          "MEMBER_OFF": "72"
+        }
+      },
+      "GbProcClone_804CD6EC": {
+        "start": "0x804CD6EC",
+        "end": "0x804CD7C8",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_804CD6EC",
+          "BaseProcessClone": "fn_8047B23C",
+          "MEMBER_OFF": "12"
+        }
+      },
+      "GbProcClone_804D0794": {
+        "start": "0x804D0794",
+        "end": "0x804D0870",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_804D0794",
+          "BaseProcessClone": "fn_8047B23C",
+          "MEMBER_OFF": "68"
+        }
+      },
+      "GbProcClone_804D86EC": {
+        "start": "0x804D86EC",
+        "end": "0x804D87C8",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_804D86EC",
+          "BaseProcessClone": "fn_8047B23C",
+          "MEMBER_OFF": "24"
+        }
+      },
+      "GbProcClone_804DB438": {
+        "start": "0x804DB438",
+        "end": "0x804DB514",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_804DB438",
+          "BaseProcessClone": "fn_8047B23C",
+          "MEMBER_OFF": "76"
+        }
+      },
+      "GbProcClone_804E9008": {
+        "start": "0x804E9008",
+        "end": "0x804E90E4",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_804E9008",
+          "BaseProcessClone": "fn_804CD6EC",
+          "MEMBER_OFF": "172"
+        }
+      },
+      "GbProcClone_804F4484": {
+        "start": "0x804F4484",
+        "end": "0x804F4560",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_804F4484",
+          "BaseProcessClone": "fn_8047B23C",
+          "MEMBER_OFF": "92"
+        }
+      }
+    }
+  }
+}

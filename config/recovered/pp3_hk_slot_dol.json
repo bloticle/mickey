@@ -1,0 +1,77 @@
+{
+  "Code/ThirdParty/Havok/NamedSlotDispatch.cpp": {
+    "module": "dol",
+    "flags": [
+      "-use_lmw_stmw",
+      "on"
+    ],
+    "units": {
+      "HkSlot_801AF214": {
+        "start": "0x801AF214",
+        "end": "0x801AF2F8",
+        "defines": {
+          "Entry": "fn_801AF214",
+          "MapGet": "fn_80146F00",
+          "StrDup": "fn_80144464",
+          "MapInsert": "fn_8014679C",
+          "DISPATCH_FN": "Dispatch0"
+        }
+      },
+      "HkSlot_801AF2F8": {
+        "start": "0x801AF2F8",
+        "end": "0x801AF3DC",
+        "defines": {
+          "Entry": "fn_801AF2F8",
+          "MapGet": "fn_80146F00",
+          "StrDup": "fn_80144464",
+          "MapInsert": "fn_8014679C",
+          "DISPATCH_FN": "Dispatch2"
+        }
+      },
+      "HkSlot_801AF3DC": {
+        "start": "0x801AF3DC",
+        "end": "0x801AF4C0",
+        "defines": {
+          "Entry": "fn_801AF3DC",
+          "MapGet": "fn_80146F00",
+          "StrDup": "fn_80144464",
+          "MapInsert": "fn_8014679C",
+          "DISPATCH_FN": "Dispatch14"
+        }
+      },
+      "HkSlot_801AF5AC": {
+        "start": "0x801AF5AC",
+        "end": "0x801AF690",
+        "defines": {
+          "Entry": "fn_801AF5AC",
+          "MapGet": "fn_80146F00",
+          "StrDup": "fn_80144464",
+          "MapInsert": "fn_8014679C",
+          "DISPATCH_FN": "Dispatch4"
+        }
+      },
+      "HkSlot_801AF690": {
+        "start": "0x801AF690",
+        "end": "0x801AF774",
+        "defines": {
+          "Entry": "fn_801AF690",
+          "MapGet": "fn_80146F00",
+          "StrDup": "fn_80144464",
+          "MapInsert": "fn_8014679C",
+          "DISPATCH_FN": "Dispatch6"
+        }
+      },
+      "HkSlot_801AF774": {
+        "start": "0x801AF774",
+        "end": "0x801AF858",
+        "defines": {
+          "Entry": "fn_801AF774",
+          "MapGet": "fn_80146F00",
+          "StrDup": "fn_80144464",
+          "MapInsert": "fn_8014679C",
+          "DISPATCH_FN": "Dispatch12"
+        }
+      }
+    }
+  }
+}

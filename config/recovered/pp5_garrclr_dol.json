@@ -1,0 +1,20 @@
+{
+  "Code/ThirdParty/Scaleform/ArrayClearDtor.cpp": {
+    "module": "dol",
+    "flags": [
+      "-O4,s",
+      "-use_lmw_stmw",
+      "on"
+    ],
+    "units": {
+      "SfArrClr_fn_80054A54": {
+        "start": "0x80054a54",
+        "end": "0x80054a94",
+        "defines": {
+          "Entry": "fn_80054A54",
+          "GFree": "fn_80122080"
+        }
+      }
+    }
+  }
+}

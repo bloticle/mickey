@@ -1,0 +1,23 @@
+{
+  "Code/ThirdParty/Scaleform/HashTableClear.cpp": {
+    "module": "dol",
+    "flags": [
+      "-O4,s",
+      "-use_lmw_stmw",
+      "on"
+    ],
+    "units": {
+      "SfHashClr_fn_80064118": {
+        "start": "0x80064118",
+        "end": "0x80064194",
+        "defines": {
+          "Entry": "fn_80064118",
+          "GFree": "fn_80122080",
+          "ENTRY_SIZE": "12",
+          "ELEM_DTOR1": "1",
+          "ElemDtor1": "fn_80063F34"
+        }
+      }
+    }
+  }
+}

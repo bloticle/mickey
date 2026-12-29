@@ -1,0 +1,74 @@
+{
+  "Code/ThirdParty/Gamebryo/ObjectRefPtrDtor.cpp": {
+    "module": "rel",
+    "flags": [],
+    "units": {
+      "RefPtr2Dtor_11546C": {
+        "start": "0x0011546C",
+        "end": "0x0011557C",
+        "defines": {
+          "Entry": "fn_1_11546C",
+          "PTR_OFF": "512",
+          "PTR_OFF2": "516",
+          "OBJ_SIZE": "520",
+          "BaseDtor": "fn_1_198814"
+        }
+      },
+      "RefPtr2Dtor_118B38": {
+        "start": "0x00118B38",
+        "end": "0x00118C48",
+        "defines": {
+          "Entry": "fn_1_118B38",
+          "PTR_OFF": "56",
+          "PTR_OFF2": "60",
+          "OBJ_SIZE": "64",
+          "BaseDtor": "fn_1_198814"
+        }
+      },
+      "RefPtr2Dtor_29D3A4": {
+        "start": "0x0029D3A4",
+        "end": "0x0029D4B4",
+        "defines": {
+          "Entry": "fn_1_29D3A4",
+          "PTR_OFF": "104",
+          "PTR_OFF2": "108",
+          "OBJ_SIZE": "112",
+          "BaseDtor": "fn_1_198814"
+        }
+      },
+      "RefPtr2Dtor_29E254": {
+        "start": "0x0029E254",
+        "end": "0x0029E364",
+        "defines": {
+          "Entry": "fn_1_29E254",
+          "PTR_OFF": "88",
+          "PTR_OFF2": "92",
+          "OBJ_SIZE": "104",
+          "BaseDtor": "fn_1_198814"
+        }
+      },
+      "RefPtr2Dtor_36BBB0": {
+        "start": "0x0036BBB0",
+        "end": "0x0036BCC0",
+        "defines": {
+          "Entry": "fn_1_36BBB0",
+          "PTR_OFF": "48",
+          "PTR_OFF2": "52",
+          "OBJ_SIZE": "56",
+          "BaseDtor": "fn_1_143AC0"
+        }
+      },
+      "RefPtr2Dtor_3B5548": {
+        "start": "0x003B5548",
+        "end": "0x003B5658",
+        "defines": {
+          "Entry": "fn_1_3B5548",
+          "PTR_OFF": "52",
+          "PTR_OFF2": "56",
+          "OBJ_SIZE": "92",
+          "BaseDtor": "fn_1_143AC0"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "Code/ThirdParty/Scaleform/SubobjectVirtualTailCall.cpp": {
+    "module": "rel",
+    "flags": [
+      "-O4,s"
+    ],
+    "units": {
+      "SfSvTail_1F732C": {
+        "start": "0x001F732C",
+        "end": "0x001F733C",
+        "defines": {
+          "Entry": "fn_1_1F732C",
+          "SUB_OFF": "16",
+          "VFN": "Pad00"
+        }
+      },
+      "SfSvTail_1F7EDC": {
+        "start": "0x001F7EDC",
+        "end": "0x001F7EEC",
+        "defines": {
+          "Entry": "fn_1_1F7EDC",
+          "SUB_OFF": "16",
+          "VFN": "Pad18"
+        }
+      },
+      "SfSvTail_1F7F74": {
+        "start": "0x001F7F74",
+        "end": "0x001F7F84",
+        "defines": {
+          "Entry": "fn_1_1F7F74",
+          "SUB_OFF": "16",
+          "VFN": "Pad10"
+        }
+      },
+      "SfSvTail_1F7F84": {
+        "start": "0x001F7F84",
+        "end": "0x001F7F94",
+        "defines": {
+          "Entry": "fn_1_1F7F84",
+          "SUB_OFF": "16",
+          "VFN": "Pad14"
+        }
+      }
+    }
+  }
+}

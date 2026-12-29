@@ -1,0 +1,350 @@
+{
+  "Code/ThirdParty/Scaleform/PagedArrayAllocPage.cpp": {
+    "module": "dol",
+    "flags": [
+      "-O4,s",
+      "-use_lmw_stmw",
+      "on"
+    ],
+    "units": {
+      "SfAllocPage_8003D030": {
+        "start": "0x8003D030",
+        "end": "0x8003D0E0",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_8003D030",
+          "ReallocMem": "fn_80121FE8",
+          "AllocMem": "fn_80122134",
+          "STAT_ID": "2",
+          "GROW_INC": "5",
+          "PAGE_BYTES": "4096"
+        }
+      },
+      "SfAllocPage_800B871C": {
+        "start": "0x800B871C",
+        "end": "0x800B87CC",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_800B871C",
+          "ReallocMem": "fn_80121FE8",
+          "AllocMem": "fn_80122134",
+          "STAT_ID": "2",
+          "GROW_INC": "64",
+          "PAGE_BYTES": "256"
+        }
+      },
+      "SfAllocPage_800B882C": {
+        "start": "0x800B882C",
+        "end": "0x800B88DC",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_800B882C",
+          "ReallocMem": "fn_80121FE8",
+          "AllocMem": "fn_80122134",
+          "STAT_ID": "2",
+          "GROW_INC": "64",
+          "PAGE_BYTES": "3072"
+        }
+      },
+      "SfAllocPage_800C8BB4": {
+        "start": "0x800C8BB4",
+        "end": "0x800C8C64",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_800C8BB4",
+          "ReallocMem": "fn_80121FE8",
+          "AllocMem": "fn_80122134",
+          "STAT_ID": "195",
+          "GROW_INC": "16",
+          "PAGE_BYTES": "1792"
+        }
+      },
+      "SfAllocPage_800C9214": {
+        "start": "0x800C9214",
+        "end": "0x800C92C4",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_800C9214",
+          "ReallocMem": "fn_80121FE8",
+          "AllocMem": "fn_80122134",
+          "STAT_ID": "2",
+          "GROW_INC": "16",
+          "PAGE_BYTES": "256"
+        }
+      },
+      "SfAllocPage_800C9320": {
+        "start": "0x800C9320",
+        "end": "0x800C93D0",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_800C9320",
+          "ReallocMem": "fn_80121FE8",
+          "AllocMem": "fn_80122134",
+          "STAT_ID": "2",
+          "GROW_INC": "16",
+          "PAGE_BYTES": "128"
+        }
+      },
+      "SfAllocPage_800D1EF4": {
+        "start": "0x800D1EF4",
+        "end": "0x800D1FA4",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_800D1EF4",
+          "ReallocMem": "fn_80121FE8",
+          "AllocMem": "fn_80122134",
+          "STAT_ID": "138",
+          "GROW_INC": "64",
+          "PAGE_BYTES": "2048"
+        }
+      },
+      "SfAllocPage_801225B0": {
+        "start": "0x801225B0",
+        "end": "0x80122660",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_801225B0",
+          "ReallocMem": "fn_80121FE8",
+          "AllocMem": "fn_80122134",
+          "STAT_ID": "138",
+          "GROW_INC": "16",
+          "PAGE_BYTES": "1536"
+        }
+      },
+      "SfAllocPage_80123444": {
+        "start": "0x80123444",
+        "end": "0x801234F4",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_80123444",
+          "ReallocMem": "fn_80121FE8",
+          "AllocMem": "fn_80122134",
+          "STAT_ID": "136",
+          "GROW_INC": "64",
+          "PAGE_BYTES": "3072"
+        }
+      },
+      "SfAllocPage_80123720": {
+        "start": "0x80123720",
+        "end": "0x801237D0",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_80123720",
+          "ReallocMem": "fn_80121FE8",
+          "AllocMem": "fn_80122134",
+          "STAT_ID": "136",
+          "GROW_INC": "64",
+          "PAGE_BYTES": "15360"
+        }
+      },
+      "SfAllocPage_80123830": {
+        "start": "0x80123830",
+        "end": "0x801238E0",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_80123830",
+          "ReallocMem": "fn_80121FE8",
+          "AllocMem": "fn_80122134",
+          "STAT_ID": "136",
+          "GROW_INC": "64",
+          "PAGE_BYTES": "12288"
+        }
+      },
+      "SfAllocPage_80123FD4": {
+        "start": "0x80123FD4",
+        "end": "0x80124084",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_80123FD4",
+          "ReallocMem": "fn_80121FE8",
+          "AllocMem": "fn_80122134",
+          "STAT_ID": "136",
+          "GROW_INC": "16",
+          "PAGE_BYTES": "256"
+        }
+      },
+      "SfAllocPage_80126E84": {
+        "start": "0x80126E84",
+        "end": "0x80126F34",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_80126E84",
+          "ReallocMem": "fn_80121FE8",
+          "AllocMem": "fn_80122134",
+          "STAT_ID": "134",
+          "GROW_INC": "64",
+          "PAGE_BYTES": "4096"
+        }
+      },
+      "SfAllocPage_80127EB4": {
+        "start": "0x80127EB4",
+        "end": "0x80127F64",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_80127EB4",
+          "ReallocMem": "fn_80121FE8",
+          "AllocMem": "fn_80122134",
+          "STAT_ID": "2",
+          "GROW_INC": "64",
+          "PAGE_BYTES": "7168"
+        }
+      },
+      "SfAllocPage_801290C8": {
+        "start": "0x801290C8",
+        "end": "0x80129178",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_801290C8",
+          "ReallocMem": "fn_80121FE8",
+          "AllocMem": "fn_80122134",
+          "STAT_ID": "135",
+          "GROW_INC": "16",
+          "PAGE_BYTES": "768"
+        }
+      },
+      "SfAllocPage_8012A888": {
+        "start": "0x8012A888",
+        "end": "0x8012A938",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_8012A888",
+          "ReallocMem": "fn_80121FE8",
+          "AllocMem": "fn_80122134",
+          "STAT_ID": "137",
+          "GROW_INC": "64",
+          "PAGE_BYTES": "3072"
+        }
+      },
+      "SfAllocPage_8012E28C": {
+        "start": "0x8012E28C",
+        "end": "0x8012E33C",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_8012E28C",
+          "ReallocMem": "fn_80121FE8",
+          "AllocMem": "fn_80122134",
+          "STAT_ID": "133",
+          "GROW_INC": "64",
+          "PAGE_BYTES": "3584"
+        }
+      },
+      "SfAllocPage_8012E3D4": {
+        "start": "0x8012E3D4",
+        "end": "0x8012E484",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_8012E3D4",
+          "ReallocMem": "fn_80121FE8",
+          "AllocMem": "fn_80122134",
+          "STAT_ID": "133",
+          "GROW_INC": "64",
+          "PAGE_BYTES": "16384"
+        }
+      },
+      "SfAllocPage_8012E634": {
+        "start": "0x8012E634",
+        "end": "0x8012E6E4",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_8012E634",
+          "ReallocMem": "fn_80121FE8",
+          "AllocMem": "fn_80122134",
+          "STAT_ID": "133",
+          "GROW_INC": "64",
+          "PAGE_BYTES": "1024"
+        }
+      },
+      "SfAllocPage_8012E740": {
+        "start": "0x8012E740",
+        "end": "0x8012E7F0",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_8012E740",
+          "ReallocMem": "fn_80121FE8",
+          "AllocMem": "fn_80122134",
+          "STAT_ID": "133",
+          "GROW_INC": "64",
+          "PAGE_BYTES": "8192"
+        }
+      },
+      "SfAllocPage_8012E84C": {
+        "start": "0x8012E84C",
+        "end": "0x8012E8FC",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_8012E84C",
+          "ReallocMem": "fn_80121FE8",
+          "AllocMem": "fn_80122134",
+          "STAT_ID": "133",
+          "GROW_INC": "64",
+          "PAGE_BYTES": "4096"
+        }
+      },
+      "SfAllocPage_8012F618": {
+        "start": "0x8012F618",
+        "end": "0x8012F6C8",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_8012F618",
+          "ReallocMem": "fn_80121FE8",
+          "AllocMem": "fn_80122134",
+          "STAT_ID": "133",
+          "GROW_INC": "64",
+          "PAGE_BYTES": "768"
+        }
+      },
+      "SfAllocPage_8012F9BC": {
+        "start": "0x8012F9BC",
+        "end": "0x8012FA6C",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_8012F9BC",
+          "ReallocMem": "fn_80121FE8",
+          "AllocMem": "fn_80122134",
+          "STAT_ID": "133",
+          "GROW_INC": "64",
+          "PAGE_BYTES": "1536"
+        }
+      },
+      "SfAllocPage_80130058": {
+        "start": "0x80130058",
+        "end": "0x80130108",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_80130058",
+          "ReallocMem": "fn_80121FE8",
+          "AllocMem": "fn_80122134",
+          "STAT_ID": "133",
+          "GROW_INC": "16",
+          "PAGE_BYTES": "128"
+        }
+      },
+      "SfAllocPage_801301C0": {
+        "start": "0x801301C0",
+        "end": "0x80130270",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_801301C0",
+          "ReallocMem": "fn_80121FE8",
+          "AllocMem": "fn_80122134",
+          "STAT_ID": "133",
+          "GROW_INC": "16",
+          "PAGE_BYTES": "448"
+        }
+      },
+      "SfAllocPage_80133FA4": {
+        "start": "0x80133FA4",
+        "end": "0x80134054",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_80133FA4",
+          "ReallocMem": "fn_80121FE8",
+          "AllocMem": "fn_80122134",
+          "STAT_ID": "133",
+          "GROW_INC": "64",
+          "PAGE_BYTES": "12288"
+        }
+      }
+    }
+  }
+}

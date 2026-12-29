@@ -1,0 +1,85 @@
+{
+  "Code/Engine/Objects/PoolAcquire.cpp": {
+    "module": "rel",
+    "flags": [],
+    "units": {
+      "PoolAcq_125858": {
+        "start": "0x00125858",
+        "end": "0x00125920",
+        "defines": {
+          "Entry": "fn_1_125858",
+          "OBJ_SIZE": "28",
+          "IsInUse": "fn_1_1DB12C",
+          "ItemCtor": "fn_1_1E4364",
+          "InsertItem": "fn_1_125920"
+        }
+      },
+      "PoolAcq_125F08": {
+        "start": "0x00125F08",
+        "end": "0x00125FD0",
+        "defines": {
+          "Entry": "fn_1_125F08",
+          "OBJ_SIZE": "192",
+          "IsInUse": "fn_1_1DB12C",
+          "ItemCtor": "fn_1_1E342C",
+          "InsertItem": "fn_1_125FD0"
+        }
+      },
+      "PoolAcq_126E64": {
+        "start": "0x00126E64",
+        "end": "0x00126F2C",
+        "defines": {
+          "Entry": "fn_1_126E64",
+          "OBJ_SIZE": "256",
+          "IsInUse": "fn_1_1DB12C",
+          "ItemCtor": "fn_1_1E5350",
+          "InsertItem": "fn_1_126F2C"
+        }
+      },
+      "PoolAcq_127DF0": {
+        "start": "0x00127DF0",
+        "end": "0x00127EB8",
+        "defines": {
+          "Entry": "fn_1_127DF0",
+          "OBJ_SIZE": "116",
+          "IsInUse": "fn_1_1DB12C",
+          "ItemCtor": "fn_1_EAF30",
+          "InsertItem": "fn_1_127EB8"
+        }
+      },
+      "PoolAcq_1284A0": {
+        "start": "0x001284A0",
+        "end": "0x00128568",
+        "defines": {
+          "Entry": "fn_1_1284A0",
+          "OBJ_SIZE": "144",
+          "IsInUse": "fn_1_1DB12C",
+          "ItemCtor": "fn_1_D0BE0",
+          "InsertItem": "fn_1_128568"
+        }
+      },
+      "PoolAcq_128B50": {
+        "start": "0x00128B50",
+        "end": "0x00128C18",
+        "defines": {
+          "Entry": "fn_1_128B50",
+          "OBJ_SIZE": "84",
+          "IsInUse": "fn_1_1DB12C",
+          "ItemCtor": "fn_1_E9E34",
+          "InsertItem": "fn_1_128C18"
+        }
+      },
+      "PoolAcq_129200": {
+        "start": "0x00129200",
+        "end": "0x001292C8",
+        "defines": {
+          "Entry": "fn_1_129200",
+          "OBJ_SIZE": "112",
+          "IsInUse": "fn_1_1DB12C",
+          "ItemCtor": "fn_1_1E4BAC",
+          "InsertItem": "fn_1_1292C8"
+        }
+      }
+    }
+  }
+}

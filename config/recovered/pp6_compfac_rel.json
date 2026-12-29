@@ -1,0 +1,569 @@
+{
+  "Code/Engine/Objects/ComponentFactoryCreate.cpp": {
+    "module": "rel",
+    "flags": [],
+    "units": {
+      "CompFac_fn_1_69BE0": {
+        "start": "0x69be0",
+        "end": "0x69c74",
+        "defines": {
+          "Entry": "fn_1_69BE0",
+          "OBJ_SIZE": "52",
+          "BaseCtor": "fn_1_69C84",
+          "gTypeA": "lbl_1_bss_494",
+          "gTypeB": "lbl_1_bss_498",
+          "TYPE_ID": "2",
+          "gVtable": "lbl_1_data_1250",
+          "HAS_ARG1": "1",
+          "POST_CTOR0": "fn_1_69C74",
+          "POST_OFF0": "44",
+          "V2_OBJ": "8",
+          "V2_TBL": "16",
+          "V3_OBJ": "44",
+          "V3_TBL": "792"
+        }
+      },
+      "CompFac_fn_1_762D4": {
+        "start": "0x762d4",
+        "end": "0x76374",
+        "defines": {
+          "Entry": "fn_1_762D4",
+          "OBJ_SIZE": "56",
+          "BaseCtor": "fn_1_69C84",
+          "gTypeA": "lbl_1_bss_81C",
+          "gTypeB": "lbl_1_bss_820",
+          "TYPE_ID": "22",
+          "gVtable": "lbl_1_data_2748",
+          "HAS_ARG1": "1",
+          "POST_CTOR0": "fn_1_69C74",
+          "POST_OFF0": "44",
+          "V2_OBJ": "8",
+          "V2_TBL": "16",
+          "V3_OBJ": "44",
+          "V3_TBL": "792",
+          "Z0_B": "49",
+          "Z0_VAL": "0"
+        }
+      },
+      "CompFac_fn_1_A0D68": {
+        "start": "0xa0d68",
+        "end": "0xa0dfc",
+        "defines": {
+          "Entry": "fn_1_A0D68",
+          "OBJ_SIZE": "52",
+          "BaseCtor": "fn_1_69C84",
+          "gTypeA": "lbl_1_bss_DFC",
+          "gTypeB": "lbl_1_bss_E00",
+          "TYPE_ID": "2",
+          "gVtable": "lbl_1_data_23C0",
+          "HAS_ARG1": "1",
+          "POST_CTOR0": "fn_1_69C74",
+          "POST_OFF0": "44",
+          "V2_OBJ": "8",
+          "V2_TBL": "16",
+          "V3_OBJ": "44",
+          "V3_TBL": "792"
+        }
+      },
+      "CompFac_fn_1_C916C": {
+        "start": "0xc916c",
+        "end": "0xc9208",
+        "defines": {
+          "Entry": "fn_1_C916C",
+          "OBJ_SIZE": "56",
+          "BaseCtor": "fn_1_C84B4",
+          "gTypeA": "lbl_1_bss_81C",
+          "gTypeB": "lbl_1_bss_820",
+          "TYPE_ID": "22",
+          "gVtable": "lbl_1_data_2748",
+          "POST_CTOR0": "fn_1_69C74",
+          "POST_OFF0": "44",
+          "V2_OBJ": "8",
+          "V2_TBL": "16",
+          "V3_OBJ": "44",
+          "V3_TBL": "792",
+          "Z0_B": "49",
+          "Z0_VAL": "0",
+          "RET_OFF": "8"
+        }
+      },
+      "CompFac_fn_1_201B0C": {
+        "start": "0x201b0c",
+        "end": "0x201b9c",
+        "defines": {
+          "Entry": "fn_1_201B0C",
+          "OBJ_SIZE": "56",
+          "BaseCtor": "fn_1_C84B4",
+          "gTypeA": "lbl_1_bss_2C3DC",
+          "gTypeB": "lbl_1_bss_2C3E0",
+          "TYPE_ID": "15",
+          "gVtable": "lbl_1_data_2C610",
+          "BASE_OFF": "12",
+          "PRE_CTOR": "fn_1_2B40D4",
+          "V2_OBJ": "12",
+          "V2_TBL": "12",
+          "V3_OBJ": "20",
+          "V3_TBL": "28",
+          "RET_OFF": "20"
+        }
+      },
+      "CompFac_fn_1_201CFC": {
+        "start": "0x201cfc",
+        "end": "0x201d8c",
+        "defines": {
+          "Entry": "fn_1_201CFC",
+          "OBJ_SIZE": "52",
+          "BaseCtor": "fn_1_C84B4",
+          "gTypeA": "lbl_1_bss_27968",
+          "gTypeB": "lbl_1_bss_2796C",
+          "TYPE_ID": "1",
+          "gVtable": "lbl_1_data_1B438",
+          "POST_CTOR0": "fn_1_69C74",
+          "POST_OFF0": "44",
+          "V2_OBJ": "8",
+          "V2_TBL": "16",
+          "V3_OBJ": "44",
+          "V3_TBL": "792",
+          "RET_OFF": "8"
+        }
+      },
+      "CompFac_fn_1_201D8C": {
+        "start": "0x201d8c",
+        "end": "0x201e2c",
+        "defines": {
+          "Entry": "fn_1_201D8C",
+          "OBJ_SIZE": "72",
+          "BaseCtor": "fn_1_C84B4",
+          "gTypeA": "lbl_1_bss_2804C",
+          "gTypeB": "lbl_1_bss_28050",
+          "TYPE_ID": "2",
+          "gVtable": "lbl_1_data_194C8",
+          "BASE_OFF": "12",
+          "PRE_CTOR": "fn_1_2B44C4",
+          "AFTER_VTBL_CTOR0": "fn_1_201EF0",
+          "AFTER_VTBL_OFF0": "56",
+          "AFTER_VTBL_CTOR1": "fn_1_201EB4",
+          "AFTER_VTBL_OFF1": "64",
+          "V2_OBJ": "12",
+          "V2_TBL": "12",
+          "V3_OBJ": "20",
+          "V3_TBL": "28",
+          "RET_OFF": "20"
+        }
+      },
+      "CompFac_fn_1_20225C": {
+        "start": "0x20225c",
+        "end": "0x2022ec",
+        "defines": {
+          "Entry": "fn_1_20225C",
+          "OBJ_SIZE": "52",
+          "BaseCtor": "fn_1_C84B4",
+          "gTypeA": "lbl_1_bss_2C664",
+          "gTypeB": "lbl_1_bss_2C668",
+          "TYPE_ID": "10",
+          "gVtable": "lbl_1_data_2B7C8",
+          "V2_OBJ": "8",
+          "V2_TBL": "16",
+          "Z0_B": "45",
+          "Z0_VAL": "0",
+          "Z1_W": "48",
+          "Z1_VAL": "0",
+          "RET_OFF": "8"
+        }
+      },
+      "CompFac_fn_1_203854": {
+        "start": "0x203854",
+        "end": "0x2038e4",
+        "defines": {
+          "Entry": "fn_1_203854",
+          "OBJ_SIZE": "76",
+          "BaseCtor": "fn_1_C84B4",
+          "gTypeA": "lbl_1_bss_281A4",
+          "gTypeB": "lbl_1_bss_281A8",
+          "TYPE_ID": "2",
+          "gVtable": "lbl_1_data_1C1E8",
+          "AFTER_VTBL_CTOR0": "fn_1_20393C",
+          "AFTER_VTBL_OFF0": "44",
+          "AFTER_VTBL_A1": "4",
+          "AFTER_VTBL_A2": "12",
+          "V2_OBJ": "8",
+          "V2_TBL": "16",
+          "RET_OFF": "8"
+        }
+      },
+      "CompFac_fn_1_203AE4": {
+        "start": "0x203ae4",
+        "end": "0x203b64",
+        "defines": {
+          "Entry": "fn_1_203AE4",
+          "OBJ_SIZE": "44",
+          "BaseCtor": "fn_1_C84B4",
+          "gTypeA": "lbl_1_bss_31568",
+          "gTypeB": "lbl_1_bss_31548",
+          "TYPE_ID": "9",
+          "gVtable": "lbl_1_data_3A5A0",
+          "V2_OBJ": "8",
+          "V2_TBL": "16",
+          "RET_OFF": "8"
+        }
+      },
+      "CompFac_fn_1_203C50": {
+        "start": "0x203c50",
+        "end": "0x203ce0",
+        "defines": {
+          "Entry": "fn_1_203C50",
+          "OBJ_SIZE": "56",
+          "BaseCtor": "fn_1_C84B4",
+          "gTypeA": "lbl_1_bss_31AD0",
+          "gTypeB": "lbl_1_bss_31AB0",
+          "TYPE_ID": "2",
+          "gVtable": "lbl_1_data_36840",
+          "BASE_OFF": "12",
+          "PRE_CTOR": "fn_1_2B4424",
+          "V2_OBJ": "12",
+          "V2_TBL": "12",
+          "V3_OBJ": "20",
+          "V3_TBL": "28",
+          "RET_OFF": "20"
+        }
+      },
+      "CompFac_fn_1_203CE0": {
+        "start": "0x203ce0",
+        "end": "0x203d7c",
+        "defines": {
+          "Entry": "fn_1_203CE0",
+          "OBJ_SIZE": "64",
+          "BaseCtor": "fn_1_C84B4",
+          "gTypeA": "lbl_1_bss_279F0",
+          "gTypeB": "lbl_1_bss_279D0",
+          "TYPE_ID": "6",
+          "gVtable": "lbl_1_data_1EB18",
+          "BASE_OFF": "12",
+          "PRE_CTOR": "fn_1_2B42CC",
+          "AFTER_VTBL_CTOR0": "fn_1_418CC",
+          "AFTER_VTBL_OFF0": "56",
+          "AFTER_VTBL_A1": "0",
+          "V2_OBJ": "12",
+          "V2_TBL": "12",
+          "V3_OBJ": "20",
+          "V3_TBL": "28",
+          "RET_OFF": "20"
+        }
+      },
+      "CompFac_fn_1_203D7C": {
+        "start": "0x203d7c",
+        "end": "0x203e2c",
+        "defines": {
+          "Entry": "fn_1_203D7C",
+          "OBJ_SIZE": "72",
+          "BaseCtor": "fn_1_C84B4",
+          "gTypeA": "lbl_1_bss_31BA8",
+          "gTypeB": "lbl_1_bss_31B88",
+          "TYPE_ID": "6",
+          "gVtable": "lbl_1_data_3AD70",
+          "BASE_OFF": "12",
+          "PRE_CTOR": "fn_1_2B436C",
+          "AFTER_VTBL_CTOR0": "fn_1_203E70",
+          "AFTER_VTBL_OFF0": "56",
+          "V2_OBJ": "12",
+          "V2_TBL": "12",
+          "V3_OBJ": "20",
+          "V3_TBL": "28",
+          "HAS_FLOAT0": "1",
+          "gFloat0": "lbl_1_rodata_10B90",
+          "Z0_B": "64",
+          "Z0_VAL": "0",
+          "Z1_F": "68",
+          "Z1_FVAL": "gFloat0",
+          "RET_OFF": "20"
+        }
+      },
+      "CompFac_fn_1_204970": {
+        "start": "0x204970",
+        "end": "0x204a08",
+        "defines": {
+          "Entry": "fn_1_204970",
+          "OBJ_SIZE": "64",
+          "BaseCtor": "fn_1_C84B4",
+          "gTypeA": "lbl_1_bss_312D0",
+          "gTypeB": "lbl_1_bss_312B0",
+          "TYPE_ID": "2",
+          "gVtable": "lbl_1_data_3BBF0",
+          "V2_OBJ": "8",
+          "V2_TBL": "16",
+          "HAS_FLOAT0": "1",
+          "gFloat0": "lbl_1_rodata_10B90",
+          "Z0_B": "44",
+          "Z0_VAL": "0",
+          "Z1_F": "48",
+          "Z1_FVAL": "gFloat0",
+          "RET_OFF": "8"
+        }
+      },
+      "CompFac_fn_1_204A50": {
+        "start": "0x204a50",
+        "end": "0x204adc",
+        "defines": {
+          "Entry": "fn_1_204A50",
+          "OBJ_SIZE": "48",
+          "BaseCtor": "fn_1_C84B4",
+          "gTypeA": "lbl_1_bss_31FF4",
+          "gTypeB": "lbl_1_bss_31FD4",
+          "TYPE_ID": "3",
+          "gVtable": "lbl_1_data_34338",
+          "V2_OBJ": "8",
+          "V2_TBL": "16",
+          "Z0_B": "44",
+          "Z0_VAL": "0",
+          "RET_OFF": "8"
+        }
+      },
+      "CompFac_fn_1_204ADC": {
+        "start": "0x204adc",
+        "end": "0x204b78",
+        "defines": {
+          "Entry": "fn_1_204ADC",
+          "OBJ_SIZE": "52",
+          "BaseCtor": "fn_1_C84B4",
+          "gTypeA": "lbl_1_bss_2C16C",
+          "gTypeB": "lbl_1_bss_2C14C",
+          "TYPE_ID": "17",
+          "gVtable": "lbl_1_data_2EBE8",
+          "POST_CTOR0": "fn_1_69C74",
+          "POST_OFF0": "44",
+          "V2_OBJ": "8",
+          "V2_TBL": "16",
+          "V3_OBJ": "44",
+          "V3_TBL": "792",
+          "Z0_B": "48",
+          "Z0_VAL": "0",
+          "RET_OFF": "8"
+        }
+      },
+      "CompFac_fn_1_206070": {
+        "start": "0x206070",
+        "end": "0x206108",
+        "defines": {
+          "Entry": "fn_1_206070",
+          "OBJ_SIZE": "52",
+          "BaseCtor": "fn_1_C84B4",
+          "gTypeA": "lbl_1_bss_31654",
+          "gTypeB": "lbl_1_bss_31668",
+          "TYPE_ID": "1",
+          "gVtable": "lbl_1_data_39D40",
+          "V2_OBJ": "8",
+          "V2_TBL": "16",
+          "HAS_FLOAT0": "1",
+          "gFloat0": "lbl_1_rodata_10B90",
+          "Z0_B": "44",
+          "Z0_VAL": "0",
+          "Z1_F": "48",
+          "Z1_FVAL": "gFloat0",
+          "RET_OFF": "8"
+        }
+      },
+      "CompFac_fn_1_208124": {
+        "start": "0x208124",
+        "end": "0x2081bc",
+        "defines": {
+          "Entry": "fn_1_208124",
+          "OBJ_SIZE": "56",
+          "BaseCtor": "fn_1_C84B4",
+          "gTypeA": "lbl_1_bss_2CF9C",
+          "gTypeB": "lbl_1_bss_2CFA0",
+          "TYPE_ID": "7",
+          "gVtable": "lbl_1_data_25CD8",
+          "AFTER_VTBL_CTOR0": "fn_1_2081BC",
+          "AFTER_VTBL_OFF0": "44",
+          "AFTER_VTBL_A1": "0",
+          "V2_OBJ": "8",
+          "V2_TBL": "16",
+          "Z0_B": "52",
+          "Z0_VAL": "0",
+          "RET_OFF": "8"
+        }
+      },
+      "CompFac_fn_1_2F8E10": {
+        "start": "0x2f8e10",
+        "end": "0x2f8ea4",
+        "defines": {
+          "Entry": "fn_1_2F8E10",
+          "OBJ_SIZE": "52",
+          "BaseCtor": "fn_1_69C84",
+          "gTypeA": "lbl_1_bss_27968",
+          "gTypeB": "lbl_1_bss_2796C",
+          "TYPE_ID": "1",
+          "gVtable": "lbl_1_data_1B438",
+          "HAS_ARG1": "1",
+          "POST_CTOR0": "fn_1_69C74",
+          "POST_OFF0": "44",
+          "V2_OBJ": "8",
+          "V2_TBL": "16",
+          "V3_OBJ": "44",
+          "V3_TBL": "792"
+        }
+      },
+      "CompFac_fn_1_31B25C": {
+        "start": "0x31b25c",
+        "end": "0x31b2f0",
+        "defines": {
+          "Entry": "fn_1_31B25C",
+          "OBJ_SIZE": "76",
+          "BaseCtor": "fn_1_69C84",
+          "gTypeA": "lbl_1_bss_281A4",
+          "gTypeB": "lbl_1_bss_281A8",
+          "TYPE_ID": "2",
+          "gVtable": "lbl_1_data_1C1E8",
+          "HAS_ARG1": "1",
+          "AFTER_VTBL_CTOR0": "fn_1_20393C",
+          "AFTER_VTBL_OFF0": "44",
+          "AFTER_VTBL_A1": "4",
+          "AFTER_VTBL_A2": "12",
+          "V2_OBJ": "8",
+          "V2_TBL": "16"
+        }
+      },
+      "CompFac_fn_1_342FA8": {
+        "start": "0x342fa8",
+        "end": "0x343048",
+        "defines": {
+          "Entry": "fn_1_342FA8",
+          "OBJ_SIZE": "52",
+          "BaseCtor": "fn_1_69C84",
+          "gTypeA": "lbl_1_bss_2C16C",
+          "gTypeB": "lbl_1_bss_2C14C",
+          "TYPE_ID": "17",
+          "gVtable": "lbl_1_data_2EBE8",
+          "HAS_ARG1": "1",
+          "POST_CTOR0": "fn_1_69C74",
+          "POST_OFF0": "44",
+          "V2_OBJ": "8",
+          "V2_TBL": "16",
+          "V3_OBJ": "44",
+          "V3_TBL": "792",
+          "Z0_B": "48",
+          "Z0_VAL": "0"
+        }
+      },
+      "CompFac_fn_1_34D3D4": {
+        "start": "0x34d3d4",
+        "end": "0x34d468",
+        "defines": {
+          "Entry": "fn_1_34D3D4",
+          "OBJ_SIZE": "52",
+          "BaseCtor": "fn_1_69C84",
+          "gTypeA": "lbl_1_bss_2C664",
+          "gTypeB": "lbl_1_bss_2C668",
+          "TYPE_ID": "10",
+          "gVtable": "lbl_1_data_2B7C8",
+          "HAS_ARG1": "1",
+          "V2_OBJ": "8",
+          "V2_TBL": "16",
+          "Z0_B": "45",
+          "Z0_VAL": "0",
+          "Z1_W": "48",
+          "Z1_VAL": "0"
+        }
+      },
+      "CompFac_fn_1_37025C": {
+        "start": "0x37025c",
+        "end": "0x3702f8",
+        "defines": {
+          "Entry": "fn_1_37025C",
+          "OBJ_SIZE": "56",
+          "BaseCtor": "fn_1_69C84",
+          "gTypeA": "lbl_1_bss_2CF9C",
+          "gTypeB": "lbl_1_bss_2CFA0",
+          "TYPE_ID": "7",
+          "gVtable": "lbl_1_data_25CD8",
+          "HAS_ARG1": "1",
+          "AFTER_VTBL_CTOR0": "fn_1_2081BC",
+          "AFTER_VTBL_OFF0": "44",
+          "AFTER_VTBL_A1": "0",
+          "V2_OBJ": "8",
+          "V2_TBL": "16",
+          "Z0_B": "52",
+          "Z0_VAL": "0"
+        }
+      },
+      "CompFac_fn_1_3AA46C": {
+        "start": "0x3aa46c",
+        "end": "0x3aa508",
+        "defines": {
+          "Entry": "fn_1_3AA46C",
+          "OBJ_SIZE": "64",
+          "BaseCtor": "fn_1_69C84",
+          "gTypeA": "lbl_1_bss_312D0",
+          "gTypeB": "lbl_1_bss_312B0",
+          "TYPE_ID": "2",
+          "gVtable": "lbl_1_data_3BBF0",
+          "HAS_ARG1": "1",
+          "V2_OBJ": "8",
+          "V2_TBL": "16",
+          "HAS_FLOAT0": "1",
+          "gFloat0": "lbl_1_rodata_24908",
+          "Z0_B": "44",
+          "Z0_VAL": "0",
+          "Z1_F": "48",
+          "Z1_FVAL": "gFloat0"
+        }
+      },
+      "CompFac_fn_1_3B07D4": {
+        "start": "0x3b07d4",
+        "end": "0x3b0858",
+        "defines": {
+          "Entry": "fn_1_3B07D4",
+          "OBJ_SIZE": "44",
+          "BaseCtor": "fn_1_69C84",
+          "gTypeA": "lbl_1_bss_31568",
+          "gTypeB": "lbl_1_bss_31548",
+          "TYPE_ID": "9",
+          "gVtable": "lbl_1_data_3A5A0",
+          "HAS_ARG1": "1",
+          "V2_OBJ": "8",
+          "V2_TBL": "16"
+        }
+      },
+      "CompFac_fn_1_3B3D00": {
+        "start": "0x3b3d00",
+        "end": "0x3b3d9c",
+        "defines": {
+          "Entry": "fn_1_3B3D00",
+          "OBJ_SIZE": "52",
+          "BaseCtor": "fn_1_69C84",
+          "gTypeA": "lbl_1_bss_31654",
+          "gTypeB": "lbl_1_bss_31668",
+          "TYPE_ID": "1",
+          "gVtable": "lbl_1_data_39D40",
+          "HAS_ARG1": "1",
+          "V2_OBJ": "8",
+          "V2_TBL": "16",
+          "HAS_FLOAT0": "1",
+          "gFloat0": "lbl_1_rodata_24908",
+          "Z0_B": "44",
+          "Z0_VAL": "0",
+          "Z1_F": "48",
+          "Z1_FVAL": "gFloat0"
+        }
+      },
+      "CompFac_fn_1_3D5310": {
+        "start": "0x3d5310",
+        "end": "0x3d53a0",
+        "defines": {
+          "Entry": "fn_1_3D5310",
+          "OBJ_SIZE": "48",
+          "BaseCtor": "fn_1_69C84",
+          "gTypeA": "lbl_1_bss_31FF4",
+          "gTypeB": "lbl_1_bss_31FD4",
+          "TYPE_ID": "3",
+          "gVtable": "lbl_1_data_34338",
+          "HAS_ARG1": "1",
+          "V2_OBJ": "8",
+          "V2_TBL": "16",
+          "Z0_B": "44",
+          "Z0_VAL": "0"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,278 @@
+{
+  "Code/ThirdParty/Gamebryo/ObjectCreateFactory.cpp": {
+    "module": "dol",
+    "flags": [],
+    "units": {
+      "GbCreateObj_803C27D0": {
+        "start": "0x803C27D0",
+        "end": "0x803C28BC",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_803C27D0",
+          "Ctor": "fn_803C1EE0",
+          "OBJ_SIZE": "120"
+        }
+      },
+      "GbCreateObj_80447C84": {
+        "start": "0x80447C84",
+        "end": "0x80447D70",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_80447C84",
+          "Ctor": "fn_80447BC4",
+          "OBJ_SIZE": "268"
+        }
+      },
+      "GbCreateObj_8046AFF8": {
+        "start": "0x8046AFF8",
+        "end": "0x8046B0E4",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_8046AFF8",
+          "Ctor": "fn_8046AE34",
+          "OBJ_SIZE": "12"
+        }
+      },
+      "GbCreateObj_80472034": {
+        "start": "0x80472034",
+        "end": "0x80472120",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_80472034",
+          "Ctor": "fn_80471B9C",
+          "OBJ_SIZE": "236"
+        }
+      },
+      "GbCreateObj_8047EC90": {
+        "start": "0x8047EC90",
+        "end": "0x8047ED7C",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_8047EC90",
+          "Ctor": "fn_8047E9A0",
+          "OBJ_SIZE": "28"
+        }
+      },
+      "GbCreateObj_80481354": {
+        "start": "0x80481354",
+        "end": "0x80481440",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_80481354",
+          "Ctor": "fn_8047F26C",
+          "OBJ_SIZE": "324"
+        }
+      },
+      "GbCreateObj_804834F8": {
+        "start": "0x804834F8",
+        "end": "0x804835E4",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_804834F8",
+          "Ctor": "fn_804834B4",
+          "OBJ_SIZE": "232"
+        }
+      },
+      "GbCreateObj_804842FC": {
+        "start": "0x804842FC",
+        "end": "0x804843E8",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_804842FC",
+          "Ctor": "fn_80483FE0",
+          "OBJ_SIZE": "140"
+        }
+      },
+      "GbCreateObj_804A56E4": {
+        "start": "0x804A56E4",
+        "end": "0x804A57D0",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_804A56E4",
+          "Ctor": "fn_804A5618",
+          "OBJ_SIZE": "16"
+        }
+      },
+      "GbCreateObj_804A5B54": {
+        "start": "0x804A5B54",
+        "end": "0x804A5C40",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_804A5B54",
+          "Ctor": "fn_804A5944",
+          "OBJ_SIZE": "224"
+        }
+      },
+      "GbCreateObj_804A79D0": {
+        "start": "0x804A79D0",
+        "end": "0x804A7ABC",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_804A79D0",
+          "Ctor": "fn_804A77B0",
+          "OBJ_SIZE": "80"
+        }
+      },
+      "GbCreateObj_804A95B0": {
+        "start": "0x804A95B0",
+        "end": "0x804A969C",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_804A95B0",
+          "Ctor": "fn_804A93F0",
+          "OBJ_SIZE": "312"
+        }
+      },
+      "GbCreateObj_804BAB4C": {
+        "start": "0x804BAB4C",
+        "end": "0x804BAC38",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_804BAB4C",
+          "Ctor": "fn_804B9FD0",
+          "OBJ_SIZE": "376"
+        }
+      },
+      "GbCreateObj_804C1FA4": {
+        "start": "0x804C1FA4",
+        "end": "0x804C2090",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_804C1FA4",
+          "Ctor": "fn_804C1DEC",
+          "OBJ_SIZE": "28"
+        }
+      },
+      "GbCreateObj_804C8504": {
+        "start": "0x804C8504",
+        "end": "0x804C85F0",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_804C8504",
+          "Ctor": "fn_804C7C08",
+          "OBJ_SIZE": "148"
+        }
+      },
+      "GbCreateObj_804CB478": {
+        "start": "0x804CB478",
+        "end": "0x804CB564",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_804CB478",
+          "Ctor": "fn_804C9110",
+          "OBJ_SIZE": "272"
+        }
+      },
+      "GbCreateObj_804CD320": {
+        "start": "0x804CD320",
+        "end": "0x804CD40C",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_804CD320",
+          "Ctor": "fn_804CCFA0",
+          "OBJ_SIZE": "164"
+        }
+      },
+      "GbCreateObj_804DB514": {
+        "start": "0x804DB514",
+        "end": "0x804DB600",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_804DB514",
+          "Ctor": "fn_804DAEC4",
+          "OBJ_SIZE": "80"
+        }
+      },
+      "GbCreateObj_804E00F8": {
+        "start": "0x804E00F8",
+        "end": "0x804E01E4",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_804E00F8",
+          "Ctor": "fn_804DBBF8",
+          "OBJ_SIZE": "116"
+        }
+      },
+      "GbCreateObj_804E36EC": {
+        "start": "0x804E36EC",
+        "end": "0x804E37D8",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_804E36EC",
+          "Ctor": "fn_804E0E08",
+          "OBJ_SIZE": "764"
+        }
+      },
+      "GbCreateObj_804E71C4": {
+        "start": "0x804E71C4",
+        "end": "0x804E72B0",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_804E71C4",
+          "Ctor": "fn_804E47BC",
+          "OBJ_SIZE": "712"
+        }
+      },
+      "GbCreateObj_804EB86C": {
+        "start": "0x804EB86C",
+        "end": "0x804EB958",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_804EB86C",
+          "Ctor": "fn_804EAA54",
+          "OBJ_SIZE": "100"
+        }
+      },
+      "GbCreateObj_804F2234": {
+        "start": "0x804F2234",
+        "end": "0x804F2320",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_804F2234",
+          "Ctor": "fn_804F1E90",
+          "OBJ_SIZE": "156"
+        }
+      },
+      "GbCreateObj_805422E0": {
+        "start": "0x805422E0",
+        "end": "0x805423CC",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_805422E0",
+          "Ctor": "fn_8053F31C",
+          "OBJ_SIZE": "816"
+        }
+      },
+      "GbCreateObj_805492F8": {
+        "start": "0x805492F8",
+        "end": "0x805493E4",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_805492F8",
+          "Ctor": "fn_80548E0C",
+          "OBJ_SIZE": "180"
+        }
+      },
+      "GbCreateObj_8054D258": {
+        "start": "0x8054D258",
+        "end": "0x8054D344",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_8054D258",
+          "Ctor": "fn_8054B164",
+          "OBJ_SIZE": "532"
+        }
+      },
+      "GbCreateObj_80575824": {
+        "start": "0x80575824",
+        "end": "0x80575910",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_80575824",
+          "Ctor": "fn_80562870",
+          "OBJ_SIZE": "972"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "Code/ThirdParty/Gamebryo/LinkObjectSinglePtr.cpp": {
+    "module": "dol",
+    "flags": [],
+    "units": {
+      "LinkObj1_80418D34": {
+        "start": "0x80418D34",
+        "end": "0x80418E10",
+        "defines": {
+          "Entry": "fn_80418D34",
+          "MEMBER_OFF": "52",
+          "BaseLinkObject": "fn_803EF10C"
+        }
+      },
+      "LinkObj1_80472160": {
+        "start": "0x80472160",
+        "end": "0x8047223C",
+        "defines": {
+          "Entry": "fn_80472160",
+          "MEMBER_OFF": "228",
+          "BaseLinkObject": "fn_804B5CA8",
+          "VSLOT_48": "1"
+        }
+      },
+      "LinkObj1_80484604": {
+        "start": "0x80484604",
+        "end": "0x804846E0",
+        "defines": {
+          "Entry": "fn_80484604",
+          "MEMBER_OFF": "136",
+          "BaseLinkObject": "fn_8047B518",
+          "VSLOT_48": "1"
+        }
+      },
+      "LinkObj1_80492338": {
+        "start": "0x80492338",
+        "end": "0x80492414",
+        "defines": {
+          "Entry": "fn_80492338",
+          "MEMBER_OFF": "20",
+          "BaseLinkObject": "fn_8047B518",
+          "VSLOT_48": "1"
+        }
+      },
+      "LinkObj1_804BAD70": {
+        "start": "0x804BAD70",
+        "end": "0x804BAE4C",
+        "defines": {
+          "Entry": "fn_804BAD70",
+          "MEMBER_OFF": "320",
+          "BaseLinkObject": "fn_80469F08",
+          "VSLOT_48": "1"
+        }
+      },
+      "LinkObj1_804D34F8": {
+        "start": "0x804D34F8",
+        "end": "0x804D35D4",
+        "defines": {
+          "Entry": "fn_804D34F8",
+          "MEMBER_OFF": "64",
+          "BaseLinkObject": "fn_804D481C"
+        }
+      }
+    }
+  }
+}

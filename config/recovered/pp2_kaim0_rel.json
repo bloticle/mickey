@@ -1,0 +1,181 @@
+{
+  "Code/ThirdParty/Kynapse/ClassFactoryRegister.cpp": {
+    "module": "rel",
+    "flags": [
+      "-O4,s",
+      "-schedule",
+      "off",
+      "-DVARIANT_0ARG"
+    ],
+    "units": {
+      "KaimReg0_4183D4": {
+        "start": "0x004183D4",
+        "end": "0x004184B4",
+        "defines": {
+          "Entry": "fn_1_4183D4",
+          "OBJ_SIZE": "48",
+          "kaimAllocator": "lbl_1_bss_4E1BC",
+          "kaimAllocHook": "lbl_1_bss_4E1C0",
+          "ObjCtor": "fn_1_4184B4",
+          "classMeta": "lbl_1_bss_3610C",
+          "registryInitFlag": "lbl_1_bss_11E2",
+          "registryList": "lbl_1_bss_11E4"
+        }
+      },
+      "KaimReg0_418DEC": {
+        "start": "0x00418DEC",
+        "end": "0x00418ECC",
+        "defines": {
+          "Entry": "fn_1_418DEC",
+          "OBJ_SIZE": "48",
+          "kaimAllocator": "lbl_1_bss_4E1BC",
+          "kaimAllocHook": "lbl_1_bss_4E1C0",
+          "ObjCtor": "fn_1_418ECC",
+          "classMeta": "lbl_1_bss_3613C",
+          "registryInitFlag": "lbl_1_bss_11E2",
+          "registryList": "lbl_1_bss_11E4"
+        }
+      },
+      "KaimReg0_41C0A4": {
+        "start": "0x0041C0A4",
+        "end": "0x0041C184",
+        "defines": {
+          "Entry": "fn_1_41C0A4",
+          "OBJ_SIZE": "340",
+          "kaimAllocator": "lbl_1_bss_4E1BC",
+          "kaimAllocHook": "lbl_1_bss_4E1C0",
+          "ObjCtor": "fn_1_41C184",
+          "classMeta": "lbl_1_bss_39ECC",
+          "registryInitFlag": "lbl_1_bss_11E2",
+          "registryList": "lbl_1_bss_11E4"
+        }
+      },
+      "KaimReg0_41E1D8": {
+        "start": "0x0041E1D8",
+        "end": "0x0041E2B8",
+        "defines": {
+          "Entry": "fn_1_41E1D8",
+          "OBJ_SIZE": "100",
+          "kaimAllocator": "lbl_1_bss_4E1BC",
+          "kaimAllocHook": "lbl_1_bss_4E1C0",
+          "ObjCtor": "fn_1_41E2B8",
+          "classMeta": "lbl_1_bss_41934",
+          "registryInitFlag": "lbl_1_bss_11E2",
+          "registryList": "lbl_1_bss_11E4"
+        }
+      },
+      "KaimReg0_4218AC": {
+        "start": "0x004218AC",
+        "end": "0x0042198C",
+        "defines": {
+          "Entry": "fn_1_4218AC",
+          "OBJ_SIZE": "36",
+          "kaimAllocator": "lbl_1_bss_4E1BC",
+          "kaimAllocHook": "lbl_1_bss_4E1C0",
+          "ObjCtor": "fn_1_42198C",
+          "classMeta": "lbl_1_bss_41BE4",
+          "registryInitFlag": "lbl_1_bss_11E2",
+          "registryList": "lbl_1_bss_11E4"
+        }
+      },
+      "KaimReg0_430608": {
+        "start": "0x00430608",
+        "end": "0x004306E8",
+        "defines": {
+          "Entry": "fn_1_430608",
+          "OBJ_SIZE": "8",
+          "kaimAllocator": "lbl_1_bss_4E1BC",
+          "kaimAllocHook": "lbl_1_bss_4E1C0",
+          "ObjCtor": "fn_1_4306E8",
+          "classMeta": "lbl_1_bss_41D2C",
+          "registryInitFlag": "lbl_1_bss_11E2",
+          "registryList": "lbl_1_bss_11E4"
+        }
+      },
+      "KaimReg0_43ED9C": {
+        "start": "0x0043ED9C",
+        "end": "0x0043EE7C",
+        "defines": {
+          "Entry": "fn_1_43ED9C",
+          "OBJ_SIZE": "24",
+          "kaimAllocator": "lbl_1_bss_4E1BC",
+          "kaimAllocHook": "lbl_1_bss_4E1C0",
+          "ObjCtor": "fn_1_43EE7C",
+          "classMeta": "lbl_1_bss_42004",
+          "registryInitFlag": "lbl_1_bss_11E2",
+          "registryList": "lbl_1_bss_11E4"
+        }
+      },
+      "KaimReg0_453F20": {
+        "start": "0x00453F20",
+        "end": "0x00454000",
+        "defines": {
+          "Entry": "fn_1_453F20",
+          "OBJ_SIZE": "100",
+          "kaimAllocator": "lbl_1_bss_4E1BC",
+          "kaimAllocHook": "lbl_1_bss_4E1C0",
+          "ObjCtor": "fn_1_454000",
+          "classMeta": "lbl_1_bss_45DCC",
+          "registryInitFlag": "lbl_1_bss_11E2",
+          "registryList": "lbl_1_bss_11E4"
+        }
+      },
+      "KaimReg0_460A48": {
+        "start": "0x00460A48",
+        "end": "0x00460B28",
+        "defines": {
+          "Entry": "fn_1_460A48",
+          "OBJ_SIZE": "204",
+          "kaimAllocator": "lbl_1_bss_4E1BC",
+          "kaimAllocHook": "lbl_1_bss_4E1C0",
+          "ObjCtor": "fn_1_460B28",
+          "classMeta": "lbl_1_bss_55E9C",
+          "registryInitFlag": "lbl_1_bss_11E2",
+          "registryList": "lbl_1_bss_11E4"
+        }
+      },
+      "KaimReg0_470B98": {
+        "start": "0x00470B98",
+        "end": "0x00470C78",
+        "defines": {
+          "Entry": "fn_1_470B98",
+          "OBJ_SIZE": "12",
+          "kaimAllocator": "lbl_1_bss_4E1BC",
+          "kaimAllocHook": "lbl_1_bss_4E1C0",
+          "ObjCtor": "fn_1_470C78",
+          "classMeta": "lbl_1_bss_5DE14",
+          "registryInitFlag": "lbl_1_bss_11E2",
+          "registryList": "lbl_1_bss_11E4"
+        }
+      },
+      "KaimReg0_474BD8": {
+        "start": "0x00474BD8",
+        "end": "0x00474CB8",
+        "defines": {
+          "Entry": "fn_1_474BD8",
+          "OBJ_SIZE": "44",
+          "kaimAllocator": "lbl_1_bss_4E1BC",
+          "kaimAllocHook": "lbl_1_bss_4E1C0",
+          "ObjCtor": "fn_1_47BF48",
+          "classMeta": "lbl_1_bss_61D14",
+          "registryInitFlag": "lbl_1_bss_11E2",
+          "registryList": "lbl_1_bss_11E4"
+        }
+      },
+      "KaimReg0_485D44": {
+        "start": "0x00485D44",
+        "end": "0x00485E24",
+        "defines": {
+          "Entry": "fn_1_485D44",
+          "OBJ_SIZE": "28",
+          "kaimAllocator": "lbl_1_bss_4E1BC",
+          "kaimAllocHook": "lbl_1_bss_4E1C0",
+          "ObjCtor": "fn_1_487DF4",
+          "classMeta": "lbl_1_bss_6AF44",
+          "registryInitFlag": "lbl_1_bss_11E2",
+          "registryList": "lbl_1_bss_11E4"
+        }
+      }
+    }
+  }
+}

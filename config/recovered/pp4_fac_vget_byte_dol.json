@@ -1,0 +1,30 @@
+{
+  "Code/ThirdParty/Gamebryo/ObjectFactoryCreate.cpp": {
+    "module": "dol",
+    "flags": [],
+    "units": {
+      "Fac_fn_803D541C": {
+        "start": "0x803d541c",
+        "end": "0x803d5470",
+        "defines": {
+          "VARIANT_VGET_BYTE": "1",
+          "FUNC_NAME": "fn_803D541C",
+          "FLAGS_VAL": "0",
+          "ALLOC_SIZE": "0x18",
+          "CTOR_FN": "fn_803D568C"
+        }
+      },
+      "Fac_fn_804D9690": {
+        "start": "0x804d9690",
+        "end": "0x804d96e4",
+        "defines": {
+          "VARIANT_VGET_BYTE": "1",
+          "FUNC_NAME": "fn_804D9690",
+          "FLAGS_VAL": "0",
+          "ALLOC_SIZE": "0x18",
+          "CTOR_FN": "fn_803D568C"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,154 @@
+{
+  "Code/ThirdParty/Scaleform/SubobjectVirtualTailCall.cpp": {
+    "module": "dol",
+    "flags": [
+      "-O4,s"
+    ],
+    "units": {
+      "SfSvTail_800D7510": {
+        "start": "0x800D7510",
+        "end": "0x800D7520",
+        "defines": {
+          "Entry": "fn_800D7510",
+          "SUB_OFF": "16",
+          "VFN": "Pad08"
+        }
+      },
+      "SfSvTail_800D7538": {
+        "start": "0x800D7538",
+        "end": "0x800D7548",
+        "defines": {
+          "Entry": "fn_800D7538",
+          "SUB_OFF": "16",
+          "VFN": "Pad3C"
+        }
+      },
+      "SfSvTail_800D7550": {
+        "start": "0x800D7550",
+        "end": "0x800D7560",
+        "defines": {
+          "Entry": "fn_800D7550",
+          "SUB_OFF": "16",
+          "VFN": "Pad40"
+        }
+      },
+      "SfSvTail_800D7564": {
+        "start": "0x800D7564",
+        "end": "0x800D7574",
+        "defines": {
+          "Entry": "fn_800D7564",
+          "SUB_OFF": "16",
+          "VFN": "Pad44"
+        }
+      },
+      "SfSvTail_800FE2A4": {
+        "start": "0x800FE2A4",
+        "end": "0x800FE2B4",
+        "defines": {
+          "Entry": "fn_800FE2A4",
+          "SUB_OFF": "16",
+          "VFN": "Pad48"
+        }
+      },
+      "SfSvTail_800FE6E8": {
+        "start": "0x800FE6E8",
+        "end": "0x800FE6F8",
+        "defines": {
+          "Entry": "fn_800FE6E8",
+          "SUB_OFF": "16",
+          "VFN": "Pad48"
+        }
+      },
+      "SfSvTail_80115108": {
+        "start": "0x80115108",
+        "end": "0x80115118",
+        "defines": {
+          "Entry": "fn_80115108",
+          "SUB_OFF": "8",
+          "VFN": "Pad00"
+        }
+      },
+      "SfSvTail_80115118": {
+        "start": "0x80115118",
+        "end": "0x80115128",
+        "defines": {
+          "Entry": "fn_80115118",
+          "SUB_OFF": "8",
+          "VFN": "Pad04"
+        }
+      },
+      "SfSvTail_80115128": {
+        "start": "0x80115128",
+        "end": "0x80115138",
+        "defines": {
+          "Entry": "fn_80115128",
+          "SUB_OFF": "8",
+          "VFN": "Pad0C"
+        }
+      },
+      "SfSvTail_80115138": {
+        "start": "0x80115138",
+        "end": "0x80115148",
+        "defines": {
+          "Entry": "fn_80115138",
+          "SUB_OFF": "8",
+          "VFN": "Pad08"
+        }
+      },
+      "SfSvTail_80157F10": {
+        "start": "0x80157F10",
+        "end": "0x80157F20",
+        "defines": {
+          "Entry": "fn_80157F10",
+          "SUB_OFF": "28",
+          "VFN": "Pad5C"
+        }
+      },
+      "SfSvTail_802A432C": {
+        "start": "0x802A432C",
+        "end": "0x802A433C",
+        "defines": {
+          "Entry": "fn_802A432C",
+          "SUB_OFF": "20",
+          "VFN": "Pad40"
+        }
+      },
+      "SfSvTail_802A433C": {
+        "start": "0x802A433C",
+        "end": "0x802A434C",
+        "defines": {
+          "Entry": "fn_802A433C",
+          "SUB_OFF": "20",
+          "VFN": "Pad44"
+        }
+      },
+      "SfSvTail_802B7C18": {
+        "start": "0x802B7C18",
+        "end": "0x802B7C28",
+        "defines": {
+          "Entry": "fn_802B7C18",
+          "SUB_OFF": "224",
+          "VFN": "Pad0C"
+        }
+      },
+      "SfSvTail_802B7C38": {
+        "start": "0x802B7C38",
+        "end": "0x802B7C48",
+        "defines": {
+          "Entry": "fn_802B7C38",
+          "SUB_OFF": "224",
+          "VFN": "Pad1C"
+        }
+      },
+      "SfSvTail_802B7C48": {
+        "start": "0x802B7C48",
+        "end": "0x802B7C58",
+        "defines": {
+          "Entry": "fn_802B7C48",
+          "SUB_OFF": "224",
+          "VFN": "Pad20"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "Code/Engine/Objects/PoolPreallocate.cpp": {
+    "module": "rel",
+    "flags": [],
+    "units": {
+      "PoolPre_125B5C": {
+        "start": "0x00125B5C",
+        "end": "0x00125CB0",
+        "defines": {
+          "Entry": "fn_1_125B5C",
+          "OBJ_SIZE": "28",
+          "ReallocateElements": "fn_1_1373C0",
+          "AllocateBytes": "fn_1_1373FC",
+          "ItemCtor": "fn_1_1E4364"
+        }
+      },
+      "PoolPre_12620C": {
+        "start": "0x0012620C",
+        "end": "0x00126360",
+        "defines": {
+          "Entry": "fn_1_12620C",
+          "OBJ_SIZE": "192",
+          "ReallocateElements": "fn_1_13742C",
+          "AllocateBytes": "fn_1_137468",
+          "ItemCtor": "fn_1_1E342C"
+        }
+      },
+      "PoolPre_127168": {
+        "start": "0x00127168",
+        "end": "0x001272BC",
+        "defines": {
+          "Entry": "fn_1_127168",
+          "OBJ_SIZE": "256",
+          "ReallocateElements": "fn_1_137504",
+          "AllocateBytes": "fn_1_137540",
+          "ItemCtor": "fn_1_1E5350"
+        }
+      },
+      "PoolPre_1280F4": {
+        "start": "0x001280F4",
+        "end": "0x00128248",
+        "defines": {
+          "Entry": "fn_1_1280F4",
+          "OBJ_SIZE": "116",
+          "ReallocateElements": "fn_1_1375DC",
+          "AllocateBytes": "fn_1_137618",
+          "ItemCtor": "fn_1_EAF30"
+        }
+      },
+      "PoolPre_1287A4": {
+        "start": "0x001287A4",
+        "end": "0x001288F8",
+        "defines": {
+          "Entry": "fn_1_1287A4",
+          "OBJ_SIZE": "144",
+          "ReallocateElements": "fn_1_137648",
+          "AllocateBytes": "fn_1_137684",
+          "ItemCtor": "fn_1_D0BE0"
+        }
+      },
+      "PoolPre_128E54": {
+        "start": "0x00128E54",
+        "end": "0x00128FA8",
+        "defines": {
+          "Entry": "fn_1_128E54",
+          "OBJ_SIZE": "84",
+          "ReallocateElements": "fn_1_1376B4",
+          "AllocateBytes": "fn_1_1376F0",
+          "ItemCtor": "fn_1_E9E34"
+        }
+      },
+      "PoolPre_129504": {
+        "start": "0x00129504",
+        "end": "0x00129658",
+        "defines": {
+          "Entry": "fn_1_129504",
+          "OBJ_SIZE": "112",
+          "ReallocateElements": "fn_1_137720",
+          "AllocateBytes": "fn_1_13775C",
+          "ItemCtor": "fn_1_1E4BAC"
+        }
+      }
+    }
+  }
+}

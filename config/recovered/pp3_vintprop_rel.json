@@ -1,0 +1,78 @@
+{
+  "Code/Engine/Components/VirtualIntPropGetter.cpp": {
+    "module": "rel",
+    "flags": [],
+    "units": {
+      "VIntProp_186784": {
+        "start": "0x00186784",
+        "end": "0x0018680C",
+        "defines": {
+          "Entry": "fn_1_186784",
+          "DEFAULT_VAL": "1",
+          "HOLDER_OFF": "12",
+          "NAME_OFF": "4",
+          "gHolder": "lbl_1_bss_2D0C0",
+          "IncStringRef": "fn_1_1128",
+          "DestroyString": "fn_1_ABC",
+          "GET_PROP_FN": "GetIntProp298"
+        }
+      },
+      "VIntProp_18680C": {
+        "start": "0x0018680C",
+        "end": "0x00186894",
+        "defines": {
+          "Entry": "fn_1_18680C",
+          "DEFAULT_VAL": "1",
+          "HOLDER_OFF": "16",
+          "NAME_OFF": "4",
+          "gHolder": "lbl_1_bss_2D0C0",
+          "IncStringRef": "fn_1_1128",
+          "DestroyString": "fn_1_ABC",
+          "GET_PROP_FN": "GetIntProp298"
+        }
+      },
+      "VIntProp_187CF4": {
+        "start": "0x00187CF4",
+        "end": "0x00187D7C",
+        "defines": {
+          "Entry": "fn_1_187CF4",
+          "DEFAULT_VAL": "0",
+          "HOLDER_OFF": "16",
+          "NAME_OFF": "4",
+          "gHolder": "lbl_1_bss_26E30",
+          "IncStringRef": "fn_1_1128",
+          "DestroyString": "fn_1_ABC",
+          "GET_PROP_FN": "GetIntPropA4"
+        }
+      },
+      "VIntProp_187D7C": {
+        "start": "0x00187D7C",
+        "end": "0x00187E04",
+        "defines": {
+          "Entry": "fn_1_187D7C",
+          "DEFAULT_VAL": "0",
+          "HOLDER_OFF": "20",
+          "NAME_OFF": "4",
+          "gHolder": "lbl_1_bss_26E30",
+          "IncStringRef": "fn_1_1128",
+          "DestroyString": "fn_1_ABC",
+          "GET_PROP_FN": "GetIntPropA4"
+        }
+      },
+      "VIntProp_187E04": {
+        "start": "0x00187E04",
+        "end": "0x00187E8C",
+        "defines": {
+          "Entry": "fn_1_187E04",
+          "DEFAULT_VAL": "0",
+          "HOLDER_OFF": "24",
+          "NAME_OFF": "4",
+          "gHolder": "lbl_1_bss_26E30",
+          "IncStringRef": "fn_1_1128",
+          "DestroyString": "fn_1_ABC",
+          "GET_PROP_FN": "GetIntPropA4"
+        }
+      }
+    }
+  }
+}

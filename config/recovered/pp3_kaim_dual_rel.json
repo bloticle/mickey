@@ -1,0 +1,47 @@
+{
+  "Code/ThirdParty/Kynapse/DualArrayVirtualDispatch.cpp": {
+    "module": "rel",
+    "flags": [
+      "-schedule",
+      "off"
+    ],
+    "units": {
+      "KaimDual_4592FC": {
+        "start": "0x004592FC",
+        "end": "0x004593A4",
+        "defines": {
+          "Entry": "fn_1_4592FC",
+          "VFN1": "VFn14",
+          "VFN2": "VFn14"
+        }
+      },
+      "KaimDual_459514": {
+        "start": "0x00459514",
+        "end": "0x004595BC",
+        "defines": {
+          "Entry": "fn_1_459514",
+          "VFN1": "VFn20",
+          "VFN2": "VFn28"
+        }
+      },
+      "KaimDual_4595C0": {
+        "start": "0x004595C0",
+        "end": "0x00459668",
+        "defines": {
+          "Entry": "fn_1_4595C0",
+          "VFN1": "VFn24",
+          "VFN2": "VFn2C"
+        }
+      },
+      "KaimDual_45966C": {
+        "start": "0x0045966C",
+        "end": "0x00459714",
+        "defines": {
+          "Entry": "fn_1_45966C",
+          "VFN1": "VFn1C",
+          "VFN2": "VFn24"
+        }
+      }
+    }
+  }
+}

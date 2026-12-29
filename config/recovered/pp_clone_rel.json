@@ -1,0 +1,74 @@
+{
+  "Code/ThirdParty/Gamebryo/ObjectClone.cpp": {
+    "module": "rel",
+    "flags": [],
+    "units": {
+      "ObjClone_14E848": {
+        "start": "0x0014E848",
+        "end": "0x0014E8C0",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_1_14E848",
+          "OBJ_SIZE": "768",
+          "Ctor": "fn_1_14E578",
+          "CopyMembers": "fn_1_14E8C0"
+        }
+      },
+      "ObjClone_151324": {
+        "start": "0x00151324",
+        "end": "0x0015139C",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_1_151324",
+          "OBJ_SIZE": "260",
+          "Ctor": "fn_1_14EEFC",
+          "CopyMembers": "fn_1_15139C"
+        }
+      },
+      "ObjClone_152E84": {
+        "start": "0x00152E84",
+        "end": "0x00152EFC",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_1_152E84",
+          "OBJ_SIZE": "112",
+          "Ctor": "fn_1_152A38",
+          "CopyMembers": "fn_1_152EFC"
+        }
+      },
+      "ObjClone_153C58": {
+        "start": "0x00153C58",
+        "end": "0x00153CD0",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_1_153C58",
+          "OBJ_SIZE": "136",
+          "Ctor": "fn_1_1532A0",
+          "CopyMembers": "fn_1_153EB0"
+        }
+      },
+      "ObjClone_1548A4": {
+        "start": "0x001548A4",
+        "end": "0x0015491C",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_1_1548A4",
+          "OBJ_SIZE": "740",
+          "Ctor": "fn_1_15423C",
+          "CopyMembers": "fn_1_15491C"
+        }
+      },
+      "ObjClone_1E8908": {
+        "start": "0x001E8908",
+        "end": "0x001E8980",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_1_1E8908",
+          "OBJ_SIZE": "208",
+          "Ctor": "fn_1_1E8630",
+          "CopyMembers": "fn_1_1E8980"
+        }
+      }
+    }
+  }
+}

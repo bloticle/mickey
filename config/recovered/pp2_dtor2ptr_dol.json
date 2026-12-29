@@ -1,0 +1,30 @@
+{
+  "Code/ThirdParty/Gamebryo/ObjectRefPtrDtor.cpp": {
+    "module": "dol",
+    "flags": [],
+    "units": {
+      "RefPtr2Dtor_803C46C0": {
+        "start": "0x803C46C0",
+        "end": "0x803C47D0",
+        "defines": {
+          "Entry": "fn_803C46C0",
+          "PTR_OFF": "44",
+          "PTR_OFF2": "48",
+          "OBJ_SIZE": "52",
+          "BaseDtor": "fn_803E5DD4"
+        }
+      },
+      "RefPtr2Dtor_803C6318": {
+        "start": "0x803C6318",
+        "end": "0x803C6428",
+        "defines": {
+          "Entry": "fn_803C6318",
+          "PTR_OFF": "20",
+          "PTR_OFF2": "24",
+          "OBJ_SIZE": "28",
+          "BaseDtor": "fn_803EF294"
+        }
+      }
+    }
+  }
+}

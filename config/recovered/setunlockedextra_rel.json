@@ -1,0 +1,42 @@
+{
+  "Code/Game/SceneApp/SetUnlockedExtra.cpp": {
+    "module": "rel",
+    "flags": [
+      "-ICode/Engine"
+    ],
+    "units": {
+      "Script_SetUnlockedExtra": {
+        "start": "0x0011307C",
+        "end": "0x00113210",
+        "flags": [
+          "-DRANGE_Script_SetUnlockedExtra"
+        ],
+        "defines": {
+          "Script_SetUnlockedExtra": "fn_1_11307C",
+          "expectedArgs": "lbl_1_data_86C",
+          "unlockMgr": "lbl_1_bss_11AC",
+          "pool": "lbl_1_rodata_780",
+          "Count": "fn_1_278298",
+          "InitMessage": "fn_1_146020",
+          "AppendString": "fn_1_146B50",
+          "AppendUnsigned": "fn_1_147508",
+          "AppendInt": "fn_1_1471D4",
+          "GetMessage": "fn_1_146AAC",
+          "ScriptError": "fn_1_2782A0",
+          "ReleaseMessage": "fn_1_146064",
+          "InitStrBuf": "fn_804B3638",
+          "PopBoolAlt": "fn_1_27853C",
+          "PopString": "fn_1_27888C",
+          "TrimLeft": "fn_804B4050",
+          "TrimRight": "fn_804B4144",
+          "GetStr": "fn_804B4548",
+          "MakeName": "fn_8046F6C0",
+          "SetUnlockedExtraInternal": "fn_1_112C1C",
+          "ReleaseName": "fn_1_ABC",
+          "DestroyStr": "fn_804B3790",
+          "ReleaseArgs": "fn_1_277AEC"
+        }
+      }
+    }
+  }
+}

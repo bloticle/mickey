@@ -1,0 +1,20 @@
+{
+  "Code/ThirdParty/Gamebryo/ObjectFactoryCreate.cpp": {
+    "module": "rel",
+    "flags": [],
+    "units": {
+      "Fac_fn_1_201244": {
+        "start": "0x201244",
+        "end": "0x2012d4",
+        "defines": {
+          "VARIANT_INLINE_REFOBJ": "1",
+          "FUNC_NAME": "fn_1_201244",
+          "ALLOC_SIZE": "0x8",
+          "BASE_VTBL": "lbl_1_data_9768",
+          "REF_COUNT_GLOBAL": "lbl_807671A8",
+          "DERIVED_VTBL": "lbl_1_data_11550"
+        }
+      }
+    }
+  }
+}

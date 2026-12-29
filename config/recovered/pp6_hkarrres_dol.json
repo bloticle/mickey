@@ -1,0 +1,150 @@
+{
+  "Code/ThirdParty/Havok/ArrayReserve.cpp": {
+    "module": "dol",
+    "flags": [],
+    "units": {
+      "HkArrRes_fn_80169C80": {
+        "start": "0x80169c80",
+        "end": "0x80169cf0",
+        "defines": {
+          "Entry": "fn_80169C80",
+          "HkGetMemory": "fn_801567A8",
+          "HkArrayReserve": "fn_8013EDAC",
+          "ARR_ROUTER": "router",
+          "ELEM_SIZE": "16",
+          "MODE_SETSIZE": "1"
+        }
+      },
+      "HkArrRes_fn_801862AC": {
+        "start": "0x801862ac",
+        "end": "0x8018631c",
+        "defines": {
+          "Entry": "fn_801862AC",
+          "HkGetMemory": "fn_801567A8",
+          "HkArrayReserve": "fn_8013EDAC",
+          "ARR_ROUTER": "tempRouter",
+          "ELEM_SIZE": "16",
+          "MODE_SETSIZE": "1"
+        }
+      },
+      "HkArrRes_fn_80186538": {
+        "start": "0x80186538",
+        "end": "0x80186594",
+        "defines": {
+          "Entry": "fn_80186538",
+          "HkGetMemory": "fn_801567A8",
+          "HkArrayReserve": "fn_8013EDAC",
+          "ARR_ROUTER": "tempRouter",
+          "ELEM_SIZE": "8",
+          "MODE_EXACT": "1"
+        }
+      },
+      "HkArrRes_fn_801A9C78": {
+        "start": "0x801a9c78",
+        "end": "0x801a9ce4",
+        "defines": {
+          "Entry": "fn_801A9C78",
+          "HkGetMemory": "fn_801567A8",
+          "HkArrayReserve": "fn_8013EDAC",
+          "ARR_ROUTER": "router",
+          "ELEM_SIZE": "1",
+          "ARR_OFF": "12"
+        }
+      },
+      "HkArrRes_fn_801A9EA0": {
+        "start": "0x801a9ea0",
+        "end": "0x801a9f0c",
+        "defines": {
+          "Entry": "fn_801A9EA0",
+          "HkGetMemory": "fn_801567A8",
+          "HkArrayReserve": "fn_8013EDAC",
+          "ARR_ROUTER": "router",
+          "ELEM_SIZE": "8",
+          "ARR_OFF": "12"
+        }
+      },
+      "HkArrRes_fn_801AA070": {
+        "start": "0x801aa070",
+        "end": "0x801aa0dc",
+        "defines": {
+          "Entry": "fn_801AA070",
+          "HkGetMemory": "fn_801567A8",
+          "HkArrayReserve": "fn_8013EDAC",
+          "ARR_ROUTER": "router",
+          "ELEM_SIZE": "4",
+          "ARR_OFF": "12"
+        }
+      },
+      "HkArrRes_fn_801CC11C": {
+        "start": "0x801cc11c",
+        "end": "0x801cc18c",
+        "defines": {
+          "Entry": "fn_801CC11C",
+          "HkGetMemory": "fn_801567A8",
+          "HkArrayReserve": "fn_8013EDAC",
+          "ARR_ROUTER": "tempRouter",
+          "ELEM_SIZE": "4",
+          "MODE_SETSIZE": "1"
+        }
+      },
+      "HkArrRes_fn_801CC254": {
+        "start": "0x801cc254",
+        "end": "0x801cc2c0",
+        "defines": {
+          "Entry": "fn_801CC254",
+          "HkGetMemory": "fn_801567A8",
+          "HkArrayReserve": "fn_8013EDAC",
+          "ARR_ROUTER": "tempRouter",
+          "ELEM_SIZE": "1"
+        }
+      },
+      "HkArrRes_fn_8025D7A8": {
+        "start": "0x8025d7a8",
+        "end": "0x8025d818",
+        "defines": {
+          "Entry": "fn_8025D7A8",
+          "HkGetMemory": "fn_801567A8",
+          "HkArrayReserve": "fn_8013EDAC",
+          "ARR_ROUTER": "router",
+          "ELEM_SIZE": "2",
+          "MODE_SETSIZE": "1"
+        }
+      },
+      "HkArrRes_fn_802AB6E0": {
+        "start": "0x802ab6e0",
+        "end": "0x802ab750",
+        "defines": {
+          "Entry": "fn_802AB6E0",
+          "HkGetMemory": "fn_801567A8",
+          "HkArrayReserve": "fn_8013EDAC",
+          "ARR_ROUTER": "router",
+          "ELEM_SIZE": "64",
+          "MODE_SETSIZE": "1"
+        }
+      },
+      "HkArrRes_fn_802C819C": {
+        "start": "0x802c819c",
+        "end": "0x802c8208",
+        "defines": {
+          "Entry": "fn_802C819C",
+          "HkGetMemory": "fn_801567A8",
+          "HkArrayReserve": "fn_8013EDAC",
+          "ARR_ROUTER": "router",
+          "ELEM_SIZE": "4"
+        }
+      },
+      "HkArrRes_fn_802D5994": {
+        "start": "0x802d5994",
+        "end": "0x802d59f0",
+        "defines": {
+          "Entry": "fn_802D5994",
+          "HkGetMemory": "fn_801567A8",
+          "HkArrayReserve": "fn_8013EDAC",
+          "ARR_ROUTER": "router",
+          "ELEM_SIZE": "4",
+          "MODE_EXACT": "1"
+        }
+      }
+    }
+  }
+}

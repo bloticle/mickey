@@ -1,0 +1,60 @@
+{
+  "Code/ThirdParty/Havok/ObjectExtendedDeletingDtor.cpp": {
+    "module": "rel",
+    "flags": [],
+    "units": {
+      "HkExtDtor_fn_1_22A4D0": {
+        "start": "0x22a4d0",
+        "end": "0x22a548",
+        "defines": {
+          "Entry": "fn_1_22A4D0",
+          "HkGetMemory": "fn_801567A8",
+          "IF_DEPTH": "1",
+          "DEALLOC_FIXED_SIZE": "16",
+          "HAS_BASE": "1",
+          "BaseDtor": "fn_80146594",
+          "BASE_ARG": "-1"
+        }
+      },
+      "HkExtDtor_fn_1_23DBFC": {
+        "start": "0x23dbfc",
+        "end": "0x23dc78",
+        "defines": {
+          "Entry": "fn_1_23DBFC",
+          "HkGetMemory": "fn_801567A8",
+          "IF_DEPTH": "2",
+          "DEALLOC_FIXED_SIZE": "416",
+          "HAS_BASE": "1",
+          "BaseDtor": "fn_1_23DC78",
+          "BASE_ARG": "0"
+        }
+      },
+      "HkExtDtor_fn_1_23DC78": {
+        "start": "0x23dc78",
+        "end": "0x23dcf8",
+        "defines": {
+          "Entry": "fn_1_23DC78",
+          "HkGetMemory": "fn_801567A8",
+          "IF_DEPTH": "1",
+          "DEALLOC_FIXED_SIZE": "416",
+          "S0_CALL2": "16",
+          "D0_FN2": "fn_1_23DE50",
+          "D0_ARG2": "0",
+          "UNIQ_FN2_0": "fn_1_23DE50"
+        }
+      },
+      "HkExtDtor_fn_1_392BC0": {
+        "start": "0x392bc0",
+        "end": "0x392c34",
+        "defines": {
+          "Entry": "fn_1_392BC0",
+          "HkGetMemory": "fn_801567A8",
+          "IF_DEPTH": "2",
+          "HAS_BASE": "1",
+          "BaseDtor": "fn_1_23D628",
+          "BASE_ARG": "0"
+        }
+      }
+    }
+  }
+}

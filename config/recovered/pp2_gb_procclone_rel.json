@@ -1,0 +1,18 @@
+{
+  "Code/ThirdParty/Gamebryo/ProcessCloneSinglePtr.cpp": {
+    "module": "rel",
+    "flags": [],
+    "units": {
+      "GbProcClone_1E8984": {
+        "start": "0x001E8984",
+        "end": "0x001E8A60",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_1_1E8984",
+          "BaseProcessClone": "fn_8047B23C",
+          "MEMBER_OFF": "92"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "Code/ThirdParty/Gamebryo/SequenceInterpolator.cpp": {
+    "module": "dol",
+    "flags": [],
+    "units": {
+      "SeqInterp_803D423C": {
+        "start": "0x803D423C",
+        "end": "0x803D4360",
+        "defines": {
+          "Entry": "fn_803D423C",
+          "KEY_TYPE": "5",
+          "CreateInterp": "fn_8047B3E4",
+          "CreateKeysFromRange": "fn_803BC9D0",
+          "ReplaceKeys": "fn_803D4114"
+        }
+      },
+      "SeqInterp_803D74A8": {
+        "start": "0x803D74A8",
+        "end": "0x803D75CC",
+        "defines": {
+          "Entry": "fn_803D74A8",
+          "KEY_TYPE": "3",
+          "CreateInterp": "fn_8047B3E4",
+          "CreateKeysFromRange": "fn_803BC9D0",
+          "ReplaceKeys": "fn_803D7380"
+        }
+      },
+      "SeqInterp_803E8CC8": {
+        "start": "0x803E8CC8",
+        "end": "0x803E8DEC",
+        "defines": {
+          "Entry": "fn_803E8CC8",
+          "KEY_TYPE": "0",
+          "CreateInterp": "fn_8047B3E4",
+          "CreateKeysFromRange": "fn_803BC9D0",
+          "ReplaceKeys": "fn_803E8BA0"
+        }
+      },
+      "SeqInterp_8040A410": {
+        "start": "0x8040A410",
+        "end": "0x8040A534",
+        "defines": {
+          "Entry": "fn_8040A410",
+          "KEY_TYPE": "1",
+          "CreateInterp": "fn_8047B3E4",
+          "CreateKeysFromRange": "fn_803BC9D0",
+          "ReplaceKeys": "fn_8040A2E8"
+        }
+      },
+      "SeqInterp_80412BF8": {
+        "start": "0x80412BF8",
+        "end": "0x80412D1C",
+        "defines": {
+          "Entry": "fn_80412BF8",
+          "KEY_TYPE": "2",
+          "CreateInterp": "fn_8047B3E4",
+          "CreateKeysFromRange": "fn_803BC9D0",
+          "ReplaceKeys": "fn_80412AD0"
+        }
+      }
+    }
+  }
+}

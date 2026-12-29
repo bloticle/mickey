@@ -1,0 +1,228 @@
+{
+  "Code/ThirdParty/Scaleform/RegisterClassMember.cpp": {
+    "module": "dol",
+    "flags": [
+      "-O4,s",
+      "-use_lmw_stmw",
+      "on"
+    ],
+    "units": {
+      "SfRegMember_8009040C": {
+        "start": "0x8009040C",
+        "end": "0x800904C4",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_8009040C",
+          "HasMember": "fn_80070EEC",
+          "ClassCtor": "fn_80040618",
+          "MakeFuncRef": "fn_80070EDC",
+          "SetMapEntry": "fn_80070678",
+          "DestroyFuncRef": "fn_80070624",
+          "MakeScriptVal": "fn_80070608",
+          "DestroyScriptVal": "fn_8008AB30",
+          "MAP_OFF": "640",
+          "NAME_OFF": "120",
+          "VAL_TYPE": "11"
+        }
+      },
+      "SfRegMember_800904C4": {
+        "start": "0x800904C4",
+        "end": "0x8009057C",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_800904C4",
+          "HasMember": "fn_80070EEC",
+          "ClassCtor": "fn_8007BC34",
+          "MakeFuncRef": "fn_80070EDC",
+          "SetMapEntry": "fn_80070678",
+          "DestroyFuncRef": "fn_80070624",
+          "MakeScriptVal": "fn_80070608",
+          "DestroyScriptVal": "fn_8008AB30",
+          "MAP_OFF": "640",
+          "NAME_OFF": "48",
+          "VAL_TYPE": "11"
+        }
+      },
+      "SfRegMember_8009057C": {
+        "start": "0x8009057C",
+        "end": "0x80090634",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_8009057C",
+          "HasMember": "fn_80070EEC",
+          "ClassCtor": "fn_80043BB0",
+          "MakeFuncRef": "fn_80070EDC",
+          "SetMapEntry": "fn_80070678",
+          "DestroyFuncRef": "fn_80070624",
+          "MakeScriptVal": "fn_80070608",
+          "DestroyScriptVal": "fn_8008AB30",
+          "MAP_OFF": "640",
+          "NAME_OFF": "116",
+          "VAL_TYPE": "11"
+        }
+      },
+      "SfRegMember_80090634": {
+        "start": "0x80090634",
+        "end": "0x800906EC",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_80090634",
+          "HasMember": "fn_80070EEC",
+          "ClassCtor": "fn_8003C0D8",
+          "MakeFuncRef": "fn_80070EDC",
+          "SetMapEntry": "fn_80070678",
+          "DestroyFuncRef": "fn_80070624",
+          "MakeScriptVal": "fn_80070608",
+          "DestroyScriptVal": "fn_8008AB30",
+          "MAP_OFF": "640",
+          "NAME_OFF": "84",
+          "VAL_TYPE": "11"
+        }
+      },
+      "SfRegMember_800906EC": {
+        "start": "0x800906EC",
+        "end": "0x800907A4",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_800906EC",
+          "HasMember": "fn_80070EEC",
+          "ClassCtor": "fn_80045BBC",
+          "MakeFuncRef": "fn_80070EDC",
+          "SetMapEntry": "fn_80070678",
+          "DestroyFuncRef": "fn_80070624",
+          "MakeScriptVal": "fn_80070608",
+          "DestroyScriptVal": "fn_8008AB30",
+          "MAP_OFF": "640",
+          "NAME_OFF": "124",
+          "VAL_TYPE": "11"
+        }
+      },
+      "SfRegMember_800907A4": {
+        "start": "0x800907A4",
+        "end": "0x8009085C",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_800907A4",
+          "HasMember": "fn_80070EEC",
+          "ClassCtor": "fn_800A2CDC",
+          "MakeFuncRef": "fn_80070EDC",
+          "SetMapEntry": "fn_80070678",
+          "DestroyFuncRef": "fn_80070624",
+          "MakeScriptVal": "fn_80070608",
+          "DestroyScriptVal": "fn_8008AB30",
+          "MAP_OFF": "640",
+          "NAME_OFF": "44",
+          "VAL_TYPE": "11"
+        }
+      },
+      "SfRegMember_8009085C": {
+        "start": "0x8009085C",
+        "end": "0x80090914",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_8009085C",
+          "HasMember": "fn_80070EEC",
+          "ClassCtor": "fn_8003F5B8",
+          "MakeFuncRef": "fn_80070EDC",
+          "SetMapEntry": "fn_80070678",
+          "DestroyFuncRef": "fn_80070624",
+          "MakeScriptVal": "fn_80070608",
+          "DestroyScriptVal": "fn_8008AB30",
+          "MAP_OFF": "640",
+          "NAME_OFF": "52",
+          "VAL_TYPE": "11"
+        }
+      },
+      "SfRegMember_80090914": {
+        "start": "0x80090914",
+        "end": "0x800909CC",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_80090914",
+          "HasMember": "fn_80070EEC",
+          "ClassCtor": "fn_8003E2A0",
+          "MakeFuncRef": "fn_80070EDC",
+          "SetMapEntry": "fn_80070678",
+          "DestroyFuncRef": "fn_80070624",
+          "MakeScriptVal": "fn_80070608",
+          "DestroyScriptVal": "fn_8008AB30",
+          "MAP_OFF": "640",
+          "NAME_OFF": "28",
+          "VAL_TYPE": "11"
+        }
+      },
+      "SfRegMember_800909CC": {
+        "start": "0x800909CC",
+        "end": "0x80090A84",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_800909CC",
+          "HasMember": "fn_80070EEC",
+          "ClassCtor": "fn_8004ED94",
+          "MakeFuncRef": "fn_80070EDC",
+          "SetMapEntry": "fn_80070678",
+          "DestroyFuncRef": "fn_80070624",
+          "MakeScriptVal": "fn_80070608",
+          "DestroyScriptVal": "fn_8008AB30",
+          "MAP_OFF": "640",
+          "NAME_OFF": "20",
+          "VAL_TYPE": "11"
+        }
+      },
+      "SfRegMember_80090A84": {
+        "start": "0x80090A84",
+        "end": "0x80090B3C",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_80090A84",
+          "HasMember": "fn_80070EEC",
+          "ClassCtor": "fn_80046680",
+          "MakeFuncRef": "fn_80070EDC",
+          "SetMapEntry": "fn_80070678",
+          "DestroyFuncRef": "fn_80070624",
+          "MakeScriptVal": "fn_80070608",
+          "DestroyScriptVal": "fn_8008AB30",
+          "MAP_OFF": "640",
+          "NAME_OFF": "24",
+          "VAL_TYPE": "11"
+        }
+      },
+      "SfRegMember_80090B3C": {
+        "start": "0x80090B3C",
+        "end": "0x80090BF4",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_80090B3C",
+          "HasMember": "fn_80070EEC",
+          "ClassCtor": "fn_800543B4",
+          "MakeFuncRef": "fn_80070EDC",
+          "SetMapEntry": "fn_80070678",
+          "DestroyFuncRef": "fn_80070624",
+          "MakeScriptVal": "fn_80070608",
+          "DestroyScriptVal": "fn_8008AB30",
+          "MAP_OFF": "640",
+          "NAME_OFF": "16",
+          "VAL_TYPE": "11"
+        }
+      },
+      "SfRegMember_80090BF4": {
+        "start": "0x80090BF4",
+        "end": "0x80090CAC",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_80090BF4",
+          "HasMember": "fn_80070EEC",
+          "ClassCtor": "fn_80041E38",
+          "MakeFuncRef": "fn_80070EDC",
+          "SetMapEntry": "fn_80070678",
+          "DestroyFuncRef": "fn_80070624",
+          "MakeScriptVal": "fn_80070608",
+          "DestroyScriptVal": "fn_8008AB30",
+          "MAP_OFF": "640",
+          "NAME_OFF": "108",
+          "VAL_TYPE": "11"
+        }
+      }
+    }
+  }
+}

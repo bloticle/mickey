@@ -1,0 +1,80 @@
+{
+  "Code/ThirdParty/Havok/ArrayClearDealloc.cpp": {
+    "module": "rel",
+    "flags": [],
+    "units": {
+      "HkArrClr_1E021C": {
+        "start": "0x001E021C",
+        "end": "0x001E0290",
+        "defines": {
+          "Entry": "fn_1_1E021C",
+          "HkGetMemory": "fn_801567A8",
+          "ELEM_SIZE": "1"
+        }
+      },
+      "HkArrClr_2290A0": {
+        "start": "0x002290A0",
+        "end": "0x00229114",
+        "defines": {
+          "Entry": "fn_1_2290A0",
+          "HkGetMemory": "fn_801567A8",
+          "ELEM_SIZE": "120"
+        }
+      },
+      "HkArrClr_23CD90": {
+        "start": "0x0023CD90",
+        "end": "0x0023CE04",
+        "defines": {
+          "Entry": "fn_1_23CD90",
+          "HkGetMemory": "fn_801567A8",
+          "ELEM_SIZE": "80"
+        }
+      },
+      "HkArrClr_23CFB4": {
+        "start": "0x0023CFB4",
+        "end": "0x0023D028",
+        "defines": {
+          "Entry": "fn_1_23CFB4",
+          "HkGetMemory": "fn_801567A8",
+          "ELEM_SIZE": "64"
+        }
+      },
+      "HkArrClr_23DDDC": {
+        "start": "0x0023DDDC",
+        "end": "0x0023DE50",
+        "defines": {
+          "Entry": "fn_1_23DDDC",
+          "HkGetMemory": "fn_801567A8",
+          "ELEM_SIZE": "48"
+        }
+      },
+      "HkArrClr_23EFF0": {
+        "start": "0x0023EFF0",
+        "end": "0x0023F064",
+        "defines": {
+          "Entry": "fn_1_23EFF0",
+          "HkGetMemory": "fn_801567A8",
+          "ELEM_SIZE": "48"
+        }
+      },
+      "HkArrClr_2418F4": {
+        "start": "0x002418F4",
+        "end": "0x00241968",
+        "defines": {
+          "Entry": "fn_1_2418F4",
+          "HkGetMemory": "fn_801567A8",
+          "ELEM_SIZE": "2"
+        }
+      },
+      "HkArrClr_37B024": {
+        "start": "0x0037B024",
+        "end": "0x0037B098",
+        "defines": {
+          "Entry": "fn_1_37B024",
+          "HkGetMemory": "fn_801567A8",
+          "ELEM_SIZE": "16"
+        }
+      }
+    }
+  }
+}

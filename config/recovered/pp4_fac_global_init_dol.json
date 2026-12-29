@@ -1,0 +1,80 @@
+{
+  "Code/ThirdParty/Gamebryo/ObjectFactoryCreate.cpp": {
+    "module": "dol",
+    "flags": [],
+    "units": {
+      "Fac_fn_80470228": {
+        "start": "0x80470228",
+        "end": "0x8047026c",
+        "defines": {
+          "VARIANT_GLOBAL_INIT": "1",
+          "FUNC_NAME": "fn_80470228",
+          "FLAGS_VAL": "17",
+          "ALLOC_SIZE": "0x18",
+          "CTOR_FN": "fn_8046F484",
+          "GLOBAL_PTR": "lbl_80719588"
+        }
+      },
+      "Fac_fn_804A3928": {
+        "start": "0x804a3928",
+        "end": "0x804a396c",
+        "defines": {
+          "VARIANT_GLOBAL_INIT": "1",
+          "FUNC_NAME": "fn_804A3928",
+          "FLAGS_VAL": "0",
+          "ALLOC_SIZE": "0x14",
+          "CTOR_FN": "fn_804A34A4",
+          "GLOBAL_PTR": "lbl_80767768"
+        }
+      },
+      "Fac_fn_805039B4": {
+        "start": "0x805039b4",
+        "end": "0x805039f8",
+        "defines": {
+          "VARIANT_GLOBAL_INIT": "1",
+          "FUNC_NAME": "fn_805039B4",
+          "FLAGS_VAL": "0",
+          "ALLOC_SIZE": "0x18",
+          "CTOR_FN": "fn_80503A34",
+          "GLOBAL_PTR": "lbl_80768CA8"
+        }
+      },
+      "Fac_fn_80509AC0": {
+        "start": "0x80509ac0",
+        "end": "0x80509b04",
+        "defines": {
+          "VARIANT_GLOBAL_INIT": "1",
+          "FUNC_NAME": "fn_80509AC0",
+          "FLAGS_VAL": "0",
+          "ALLOC_SIZE": "0x20",
+          "CTOR_FN": "fn_80507328",
+          "GLOBAL_PTR": "lbl_8076ADE8"
+        }
+      },
+      "Fac_fn_805231E4": {
+        "start": "0x805231e4",
+        "end": "0x80523228",
+        "defines": {
+          "VARIANT_GLOBAL_INIT": "1",
+          "FUNC_NAME": "fn_805231E4",
+          "FLAGS_VAL": "17",
+          "ALLOC_SIZE": "0x38",
+          "CTOR_FN": "fn_80522510",
+          "GLOBAL_PTR": "lbl_8076AF88"
+        }
+      },
+      "Fac_fn_8055DCA4": {
+        "start": "0x8055dca4",
+        "end": "0x8055dce8",
+        "defines": {
+          "VARIANT_GLOBAL_INIT": "1",
+          "FUNC_NAME": "fn_8055DCA4",
+          "FLAGS_VAL": "0",
+          "ALLOC_SIZE": "0x10",
+          "CTOR_FN": "fn_8055D184",
+          "GLOBAL_PTR": "lbl_8076B560"
+        }
+      }
+    }
+  }
+}

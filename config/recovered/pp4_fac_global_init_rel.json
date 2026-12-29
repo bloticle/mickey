@@ -1,0 +1,68 @@
+{
+  "Code/ThirdParty/Gamebryo/ObjectFactoryCreate.cpp": {
+    "module": "rel",
+    "flags": [],
+    "units": {
+      "Fac_fn_1_3E280": {
+        "start": "0x3e280",
+        "end": "0x3e2c4",
+        "defines": {
+          "VARIANT_GLOBAL_INIT": "1",
+          "FUNC_NAME": "fn_1_3E280",
+          "FLAGS_VAL": "17",
+          "ALLOC_SIZE": "0xe8",
+          "CTOR_FN": "fn_1_3E314",
+          "GLOBAL_PTR": "lbl_1_bss_190"
+        }
+      },
+      "Fac_fn_1_1D06F8": {
+        "start": "0x1d06f8",
+        "end": "0x1d073c",
+        "defines": {
+          "VARIANT_GLOBAL_INIT": "1",
+          "FUNC_NAME": "fn_1_1D06F8",
+          "FLAGS_VAL": "17",
+          "ALLOC_SIZE": "0x68",
+          "CTOR_FN": "fn_1_1D078C",
+          "GLOBAL_PTR": "lbl_1_bss_11B10"
+        }
+      },
+      "Fac_fn_1_1D1B98": {
+        "start": "0x1d1b98",
+        "end": "0x1d1bdc",
+        "defines": {
+          "VARIANT_GLOBAL_INIT": "1",
+          "FUNC_NAME": "fn_1_1D1B98",
+          "FLAGS_VAL": "17",
+          "ALLOC_SIZE": "0x70",
+          "CTOR_FN": "fn_1_1D1C2C",
+          "GLOBAL_PTR": "lbl_1_bss_11B44"
+        }
+      },
+      "Fac_fn_1_1D2428": {
+        "start": "0x1d2428",
+        "end": "0x1d246c",
+        "defines": {
+          "VARIANT_GLOBAL_INIT": "1",
+          "FUNC_NAME": "fn_1_1D2428",
+          "FLAGS_VAL": "17",
+          "ALLOC_SIZE": "0x260",
+          "CTOR_FN": "fn_1_1D24BC",
+          "GLOBAL_PTR": "lbl_1_bss_11B48"
+        }
+      },
+      "Fac_fn_1_24D458": {
+        "start": "0x24d458",
+        "end": "0x24d49c",
+        "defines": {
+          "VARIANT_GLOBAL_INIT": "1",
+          "FUNC_NAME": "fn_1_24D458",
+          "FLAGS_VAL": "0",
+          "ALLOC_SIZE": "0xc",
+          "CTOR_FN": "fn_1_24D49C",
+          "GLOBAL_PTR": "lbl_1_bss_1D484"
+        }
+      }
+    }
+  }
+}

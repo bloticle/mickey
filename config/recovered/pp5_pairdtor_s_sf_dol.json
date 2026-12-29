@@ -1,0 +1,142 @@
+{
+  "Code/ThirdParty/Scaleform/PairMemberDeletingDtor.cpp": {
+    "module": "dol",
+    "flags": [
+      "-O4,s",
+      "-use_lmw_stmw",
+      "on"
+    ],
+    "units": {
+      "PairDtorS_sf_fn_80046264": {
+        "start": "0x80046264",
+        "end": "0x800462cc",
+        "defines": {
+          "Entry": "fn_80046264",
+          "FreeMem": "fn_80122080",
+          "IF_DEPTH": "1",
+          "HAS_BASE": "1",
+          "BaseDtor": "fn_800473C8",
+          "BASE_ARG": "0",
+          "S0_PAIR2": "56",
+          "D0_FNA": "fn_80041398",
+          "D0_FNB": "fn_8004133C",
+          "UNIQ_FN1R_0": "fn_80041398",
+          "UNIQ_FN1_0": "fn_8004133C"
+        }
+      },
+      "PairDtorS_sf_fn_8005334C": {
+        "start": "0x8005334c",
+        "end": "0x800533a0",
+        "defines": {
+          "Entry": "fn_8005334C",
+          "FreeMem": "fn_80122080",
+          "IF_DEPTH": "2",
+          "HAS_BASE": "1",
+          "BaseDtor": "fn_800528F4",
+          "BASE_ARG": "-1"
+        }
+      },
+      "PairDtorS_sf_fn_8005BB84": {
+        "start": "0x8005bb84",
+        "end": "0x8005bc00",
+        "defines": {
+          "Entry": "fn_8005BB84",
+          "FreeMem": "fn_80122080",
+          "IF_DEPTH": "1",
+          "HAS_BASE": "1",
+          "BaseDtor": "fn_8003BF20",
+          "BASE_ARG": "-1",
+          "S0_PAIR2": "12",
+          "D0_FNA": "fn_80041398",
+          "D0_FNB": "fn_8004133C",
+          "S1_PAIR2": "4",
+          "D1_FNA": "fn_80041398",
+          "D1_FNB": "fn_8004133C",
+          "UNIQ_FN1R_0": "fn_80041398",
+          "UNIQ_FN1_0": "fn_8004133C"
+        }
+      },
+      "PairDtorS_sf_fn_8005C1FC": {
+        "start": "0x8005c1fc",
+        "end": "0x8005c278",
+        "defines": {
+          "Entry": "fn_8005C1FC",
+          "FreeMem": "fn_80122080",
+          "IF_DEPTH": "1",
+          "HAS_BASE": "1",
+          "BaseDtor": "fn_8005BA10",
+          "BASE_ARG": "0",
+          "S0_PAIR2": "60",
+          "D0_FNA": "fn_80041398",
+          "D0_FNB": "fn_8004133C",
+          "S1_PAIR2": "56",
+          "D1_FNA": "fn_80041398",
+          "D1_FNB": "fn_8004133C",
+          "UNIQ_FN1R_0": "fn_80041398",
+          "UNIQ_FN1_0": "fn_8004133C"
+        }
+      },
+      "PairDtorS_sf_fn_80078260": {
+        "start": "0x80078260",
+        "end": "0x800782e0",
+        "defines": {
+          "Entry": "fn_80078260",
+          "FreeMem": "fn_80122080",
+          "IF_DEPTH": "1",
+          "S0_PAIR2": "76",
+          "D0_FNA": "fn_80041398",
+          "D0_FNB": "fn_8004133C",
+          "S1_PAIR2": "72",
+          "D1_FNA": "fn_80041398",
+          "D1_FNB": "fn_8004133C",
+          "S2_CALL2": "16",
+          "D2_FN2": "fn_80071CF4",
+          "D2_ARG2": "0",
+          "UNIQ_FN1R_0": "fn_80041398",
+          "UNIQ_FN1_0": "fn_8004133C",
+          "UNIQ_FN2_0": "fn_80071CF4"
+        }
+      },
+      "PairDtorS_sf_fn_800E1404": {
+        "start": "0x800e1404",
+        "end": "0x800e1488",
+        "defines": {
+          "Entry": "fn_800E1404",
+          "FreeMem": "fn_80122080",
+          "IF_DEPTH": "1",
+          "S0_UCALL2": "64",
+          "D0_FN2": "fn_800E1488",
+          "D0_ARG2": "-1",
+          "S1_UCALL2": "48",
+          "D1_FN2": "fn_8008AB30",
+          "D1_ARG2": "-1",
+          "S2_UCALL2": "32",
+          "D2_FN2": "fn_8008AB30",
+          "D2_ARG2": "-1",
+          "S3_UCALL2": "20",
+          "D3_FN2": "fn_8004017C",
+          "D3_ARG2": "-1",
+          "S4_UCALL2": "12",
+          "D4_FN2": "fn_800412EC",
+          "D4_ARG2": "-1",
+          "UNIQ_FN2_0": "fn_800E1488",
+          "UNIQ_FN2_1": "fn_8008AB30",
+          "UNIQ_FN2_2": "fn_8004017C",
+          "UNIQ_FN2_3": "fn_800412EC"
+        }
+      },
+      "PairDtorS_sf_fn_800FFF04": {
+        "start": "0x800fff04",
+        "end": "0x800fff58",
+        "defines": {
+          "Entry": "fn_800FFF04",
+          "FreeMem": "fn_80122080",
+          "IF_DEPTH": "2",
+          "S0_UFREE1": "0",
+          "D0_FN1": "fn_8003B294",
+          "UNIQ_FN1_0": "fn_8003B294"
+        }
+      }
+    }
+  }
+}

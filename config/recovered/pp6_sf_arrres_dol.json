@@ -1,0 +1,264 @@
+{
+  "Code/ThirdParty/Scaleform/ArrayDataReserve.cpp": {
+    "module": "dol",
+    "flags": [
+      "-O4,s",
+      "-use_lmw_stmw",
+      "on"
+    ],
+    "units": {
+      "SfArrRes_fn_8004D174": {
+        "start": "0x8004d174",
+        "end": "0x8004d210",
+        "defines": {
+          "Entry": "fn_8004D174",
+          "GFree": "fn_80122080",
+          "GRealloc": "fn_80121FE8",
+          "GAlloc": "fn_80121F08",
+          "ELEM_SIZE": "16",
+          "GRANULARITY": "4",
+          "STAT_ID": "2",
+          "gGlobalHeap": "lbl_8070ADAC"
+        }
+      },
+      "SfArrRes_fn_80053120": {
+        "start": "0x80053120",
+        "end": "0x800531bc",
+        "defines": {
+          "Entry": "fn_80053120",
+          "GFree": "fn_80122080",
+          "GRealloc": "fn_80121FE8",
+          "GAlloc": "fn_80121F08",
+          "ELEM_SIZE": "4",
+          "GRANULARITY": "4",
+          "STAT_ID": "2",
+          "gGlobalHeap": "lbl_8070ADAC"
+        }
+      },
+      "SfArrRes_fn_800532B4": {
+        "start": "0x800532b4",
+        "end": "0x8005334c",
+        "defines": {
+          "Entry": "fn_800532B4",
+          "GFree": "fn_80122080",
+          "GRealloc": "fn_80121FE8",
+          "GAlloc": "fn_80122134",
+          "ELEM_SIZE": "4",
+          "GRANULARITY": "4",
+          "STAT_ID": "323",
+          "USE_HEAP_ARG": "1"
+        }
+      },
+      "SfArrRes_fn_800746B0": {
+        "start": "0x800746b0",
+        "end": "0x8007474c",
+        "defines": {
+          "Entry": "fn_800746B0",
+          "GFree": "fn_80122080",
+          "GRealloc": "fn_80121FE8",
+          "GAlloc": "fn_80121F08",
+          "ELEM_SIZE": "1",
+          "GRANULARITY": "4",
+          "STAT_ID": "2",
+          "gGlobalHeap": "lbl_8070ADAC"
+        }
+      },
+      "SfArrRes_fn_800841F0": {
+        "start": "0x800841f0",
+        "end": "0x80084288",
+        "defines": {
+          "Entry": "fn_800841F0",
+          "GFree": "fn_80122080",
+          "GRealloc": "fn_80121FE8",
+          "GAlloc": "fn_80122134",
+          "ELEM_SIZE": "8",
+          "GRANULARITY": "4",
+          "STAT_ID": "2",
+          "USE_HEAP_ARG": "1"
+        }
+      },
+      "SfArrRes_fn_8008788C": {
+        "start": "0x8008788c",
+        "end": "0x80087924",
+        "defines": {
+          "Entry": "fn_8008788C",
+          "GFree": "fn_80122080",
+          "GRealloc": "fn_80121FE8",
+          "GAlloc": "fn_80122134",
+          "ELEM_SIZE": "8",
+          "GRANULARITY": "4",
+          "STAT_ID": "323",
+          "USE_HEAP_ARG": "1"
+        }
+      },
+      "SfArrRes_fn_800884E0": {
+        "start": "0x800884e0",
+        "end": "0x80088578",
+        "defines": {
+          "Entry": "fn_800884E0",
+          "GFree": "fn_80122080",
+          "GRealloc": "fn_80121FE8",
+          "GAlloc": "fn_80122134",
+          "ELEM_SIZE": "16",
+          "GRANULARITY": "4",
+          "STAT_ID": "2",
+          "USE_HEAP_ARG": "1"
+        }
+      },
+      "SfArrRes_fn_800A1020": {
+        "start": "0x800a1020",
+        "end": "0x800a10b8",
+        "defines": {
+          "Entry": "fn_800A1020",
+          "GFree": "fn_80122080",
+          "GRealloc": "fn_80121FE8",
+          "GAlloc": "fn_80122134",
+          "ELEM_SIZE": "4",
+          "GRANULARITY": "4",
+          "STAT_ID": "258",
+          "USE_HEAP_ARG": "1"
+        }
+      },
+      "SfArrRes_fn_800A1AE0": {
+        "start": "0x800a1ae0",
+        "end": "0x800a1b78",
+        "defines": {
+          "Entry": "fn_800A1AE0",
+          "GFree": "fn_80122080",
+          "GRealloc": "fn_80121FE8",
+          "GAlloc": "fn_80122134",
+          "ELEM_SIZE": "16",
+          "GRANULARITY": "4",
+          "STAT_ID": "258",
+          "USE_HEAP_ARG": "1"
+        }
+      },
+      "SfArrRes_fn_800A69B4": {
+        "start": "0x800a69b4",
+        "end": "0x800a6a4c",
+        "defines": {
+          "Entry": "fn_800A69B4",
+          "GFree": "fn_80122080",
+          "GRealloc": "fn_80121FE8",
+          "GAlloc": "fn_80122134",
+          "ELEM_SIZE": "16",
+          "GRANULARITY": "4",
+          "STAT_ID": "323",
+          "USE_HEAP_ARG": "1"
+        }
+      },
+      "SfArrRes_fn_800AF5B0": {
+        "start": "0x800af5b0",
+        "end": "0x800af648",
+        "defines": {
+          "Entry": "fn_800AF5B0",
+          "GFree": "fn_80122080",
+          "GRealloc": "fn_80121FE8",
+          "GAlloc": "fn_80122134",
+          "ELEM_SIZE": "2",
+          "GRANULARITY": "4",
+          "STAT_ID": "2",
+          "USE_HEAP_ARG": "1"
+        }
+      },
+      "SfArrRes_fn_800DDCF0": {
+        "start": "0x800ddcf0",
+        "end": "0x800ddd88",
+        "defines": {
+          "Entry": "fn_800DDCF0",
+          "GFree": "fn_80122080",
+          "GRealloc": "fn_80121FE8",
+          "GAlloc": "fn_80122134",
+          "ELEM_SIZE": "4",
+          "GRANULARITY": "4",
+          "STAT_ID": "264",
+          "USE_HEAP_ARG": "1"
+        }
+      },
+      "SfArrRes_fn_800DE900": {
+        "start": "0x800de900",
+        "end": "0x800de99c",
+        "defines": {
+          "Entry": "fn_800DE900",
+          "GFree": "fn_80122080",
+          "GRealloc": "fn_80121FE8",
+          "GAlloc": "fn_80121F08",
+          "ELEM_SIZE": "4",
+          "GRANULARITY": "4",
+          "STAT_ID": "264",
+          "gGlobalHeap": "lbl_8070ADAC"
+        }
+      },
+      "SfArrRes_fn_800E3610": {
+        "start": "0x800e3610",
+        "end": "0x800e36a8",
+        "defines": {
+          "Entry": "fn_800E3610",
+          "GFree": "fn_80122080",
+          "GRealloc": "fn_80121FE8",
+          "GAlloc": "fn_80122134",
+          "ELEM_SIZE": "8",
+          "GRANULARITY": "4",
+          "STAT_ID": "326",
+          "USE_HEAP_ARG": "1"
+        }
+      },
+      "SfArrRes_fn_800E80D4": {
+        "start": "0x800e80d4",
+        "end": "0x800e816c",
+        "defines": {
+          "Entry": "fn_800E80D4",
+          "GFree": "fn_80122080",
+          "GRealloc": "fn_80121FE8",
+          "GAlloc": "fn_80122134",
+          "ELEM_SIZE": "4",
+          "GRANULARITY": "4",
+          "STAT_ID": "326",
+          "USE_HEAP_ARG": "1"
+        }
+      },
+      "SfArrRes_fn_800F0E94": {
+        "start": "0x800f0e94",
+        "end": "0x800f0f2c",
+        "defines": {
+          "Entry": "fn_800F0E94",
+          "GFree": "fn_80122080",
+          "GRealloc": "fn_80121FE8",
+          "GAlloc": "fn_80122134",
+          "ELEM_SIZE": "4",
+          "GRANULARITY": "4",
+          "STAT_ID": "260",
+          "USE_HEAP_ARG": "1"
+        }
+      },
+      "SfArrRes_fn_800FF564": {
+        "start": "0x800ff564",
+        "end": "0x800ff5fc",
+        "defines": {
+          "Entry": "fn_800FF564",
+          "GFree": "fn_80122080",
+          "GRealloc": "fn_80121FE8",
+          "GAlloc": "fn_80122134",
+          "ELEM_SIZE": "8",
+          "GRANULARITY": "4",
+          "STAT_ID": "264",
+          "USE_HEAP_ARG": "1"
+        }
+      },
+      "SfArrRes_fn_800FFA68": {
+        "start": "0x800ffa68",
+        "end": "0x800ffb00",
+        "defines": {
+          "Entry": "fn_800FFA68",
+          "GFree": "fn_80122080",
+          "GRealloc": "fn_80121FE8",
+          "GAlloc": "fn_80122134",
+          "ELEM_SIZE": "1",
+          "GRANULARITY": "4",
+          "STAT_ID": "2",
+          "USE_HEAP_ARG": "1"
+        }
+      }
+    }
+  }
+}

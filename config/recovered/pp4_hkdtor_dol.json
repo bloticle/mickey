@@ -1,0 +1,1005 @@
+{
+  "Code/ThirdParty/Havok/ObjectDeletingDtor.cpp": {
+    "module": "dol",
+    "flags": [],
+    "units": {
+      "HkDtor_80149394": {
+        "start": "0x80149394",
+        "end": "0x80149458",
+        "defines": {
+          "Entry": "fn_80149394",
+          "HkGetMemory": "fn_801567A8",
+          "S0_ARRAY": "16",
+          "A0_ESZ": "32"
+        }
+      },
+      "HkDtor_8014BD14": {
+        "start": "0x8014BD14",
+        "end": "0x8014BDD4",
+        "defines": {
+          "Entry": "fn_8014BD14",
+          "HkGetMemory": "fn_801567A8",
+          "OBJ_SIZE": "140",
+          "HAS_DOUBLE_IF": "1",
+          "S0_UARRAY": "0",
+          "A0_ESZ": "4"
+        }
+      },
+      "HkDtor_8015A6E0": {
+        "start": "0x8015A6E0",
+        "end": "0x8015A758",
+        "defines": {
+          "Entry": "fn_8015A6E0",
+          "HkGetMemory": "fn_801567A8",
+          "S0_CALL2": "12",
+          "D0_FN2": "fn_80146594",
+          "D0_ARG2": "-1",
+          "UNIQ_FN2_0": "fn_80146594"
+        }
+      },
+      "HkDtor_8015AA6C": {
+        "start": "0x8015AA6C",
+        "end": "0x8015AAE8",
+        "defines": {
+          "Entry": "fn_8015AA6C",
+          "HkGetMemory": "fn_801567A8",
+          "HAS_DOUBLE_IF": "1",
+          "S0_CALL2": "12",
+          "D0_FN2": "fn_80146594",
+          "D0_ARG2": "-1",
+          "UNIQ_FN2_0": "fn_80146594"
+        }
+      },
+      "HkDtor_8015AD48": {
+        "start": "0x8015AD48",
+        "end": "0x8015ADC0",
+        "defines": {
+          "Entry": "fn_8015AD48",
+          "HkGetMemory": "fn_801567A8",
+          "S0_CALL2": "8",
+          "D0_FN2": "fn_80146594",
+          "D0_ARG2": "-1",
+          "UNIQ_FN2_0": "fn_80146594"
+        }
+      },
+      "HkDtor_80165A04": {
+        "start": "0x80165A04",
+        "end": "0x80165A78",
+        "defines": {
+          "Entry": "fn_80165A04",
+          "HkGetMemory": "fn_801567A8",
+          "S0_UCALL2": "8",
+          "D0_FN2": "fn_80145F68",
+          "D0_ARG2": "-1",
+          "UNIQ_FN2_0": "fn_80145F68"
+        }
+      },
+      "HkDtor_80166400": {
+        "start": "0x80166400",
+        "end": "0x801664C0",
+        "defines": {
+          "Entry": "fn_80166400",
+          "HkGetMemory": "fn_801567A8",
+          "OBJ_SIZE": "16",
+          "HAS_DOUBLE_IF": "1",
+          "S0_UARRAY": "0",
+          "A0_ESZ": "4"
+        }
+      },
+      "HkDtor_80168910": {
+        "start": "0x80168910",
+        "end": "0x801689CC",
+        "defines": {
+          "Entry": "fn_80168910",
+          "HkGetMemory": "fn_801567A8",
+          "OBJ_SIZE": "12",
+          "S0_UARRAY": "0",
+          "A0_ESZ": "4",
+          "ARR_ROUTER": "tempRouter"
+        }
+      },
+      "HkDtor_801689CC": {
+        "start": "0x801689CC",
+        "end": "0x80168A88",
+        "defines": {
+          "Entry": "fn_801689CC",
+          "HkGetMemory": "fn_801567A8",
+          "OBJ_SIZE": "12",
+          "S0_UARRAY": "0",
+          "A0_ESZ": "1"
+        }
+      },
+      "HkDtor_80168A88": {
+        "start": "0x80168A88",
+        "end": "0x80168BA0",
+        "defines": {
+          "Entry": "fn_80168A88",
+          "HkGetMemory": "fn_801567A8",
+          "S0_ARRAY": "24",
+          "A0_ESZ": "4",
+          "S1_ARRAY": "12",
+          "A1_ESZ": "2"
+        }
+      },
+      "HkDtor_801826EC": {
+        "start": "0x801826EC",
+        "end": "0x801827AC",
+        "defines": {
+          "Entry": "fn_801826EC",
+          "HkGetMemory": "fn_801567A8",
+          "OBJ_SIZE": "112",
+          "HAS_DOUBLE_IF": "1",
+          "S0_UARRAY": "0",
+          "A0_ESZ": "16"
+        }
+      },
+      "HkDtor_80182C6C": {
+        "start": "0x80182C6C",
+        "end": "0x80182D28",
+        "defines": {
+          "Entry": "fn_80182C6C",
+          "HkGetMemory": "fn_801567A8",
+          "OBJ_SIZE": "12",
+          "S0_UARRAY": "0",
+          "A0_ESZ": "64"
+        }
+      },
+      "HkDtor_80185B2C": {
+        "start": "0x80185B2C",
+        "end": "0x80185BE8",
+        "defines": {
+          "Entry": "fn_80185B2C",
+          "HkGetMemory": "fn_801567A8",
+          "OBJ_SIZE": "12",
+          "S0_UARRAY": "0",
+          "A0_ESZ": "8",
+          "ARR_ROUTER": "tempRouter"
+        }
+      },
+      "HkDtor_80185C7C": {
+        "start": "0x80185C7C",
+        "end": "0x80185D38",
+        "defines": {
+          "Entry": "fn_80185C7C",
+          "HkGetMemory": "fn_801567A8",
+          "OBJ_SIZE": "12",
+          "S0_UARRAY": "0",
+          "A0_ESZ": "16",
+          "ARR_ROUTER": "tempRouter"
+        }
+      },
+      "HkDtor_80198D84": {
+        "start": "0x80198D84",
+        "end": "0x80198DF8",
+        "defines": {
+          "Entry": "fn_80198D84",
+          "HkGetMemory": "fn_801567A8",
+          "S0_UCALL2": "20",
+          "D0_FN2": "fn_80145F68",
+          "D0_ARG2": "-1",
+          "UNIQ_FN2_0": "fn_80145F68"
+        }
+      },
+      "HkDtor_80198F40": {
+        "start": "0x80198F40",
+        "end": "0x80199004",
+        "defines": {
+          "Entry": "fn_80198F40",
+          "HkGetMemory": "fn_801567A8",
+          "S0_ARRAY": "8",
+          "A0_ESZ": "4"
+        }
+      },
+      "HkDtor_80199114": {
+        "start": "0x80199114",
+        "end": "0x801991D8",
+        "defines": {
+          "Entry": "fn_80199114",
+          "HkGetMemory": "fn_801567A8",
+          "S0_ARRAY": "8",
+          "A0_ESZ": "64"
+        }
+      },
+      "HkDtor_801992E8": {
+        "start": "0x801992E8",
+        "end": "0x801993AC",
+        "defines": {
+          "Entry": "fn_801992E8",
+          "HkGetMemory": "fn_801567A8",
+          "S0_ARRAY": "8",
+          "A0_ESZ": "16"
+        }
+      },
+      "HkDtor_80199B90": {
+        "start": "0x80199B90",
+        "end": "0x80199CA8",
+        "defines": {
+          "Entry": "fn_80199B90",
+          "HkGetMemory": "fn_801567A8",
+          "S0_ARRAY": "20",
+          "A0_ESZ": "4",
+          "S1_ARRAY": "8",
+          "A1_ESZ": "1"
+        }
+      },
+      "HkDtor_80199EF4": {
+        "start": "0x80199EF4",
+        "end": "0x8019A00C",
+        "defines": {
+          "Entry": "fn_80199EF4",
+          "HkGetMemory": "fn_801567A8",
+          "S0_ARRAY": "20",
+          "A0_ESZ": "4",
+          "S1_ARRAY": "8",
+          "A1_ESZ": "4"
+        }
+      },
+      "HkDtor_8019B494": {
+        "start": "0x8019B494",
+        "end": "0x8019B564",
+        "defines": {
+          "Entry": "fn_8019B494",
+          "HkGetMemory": "fn_801567A8",
+          "S0_ARRAY": "16",
+          "A0_ESZ": "1",
+          "S1_UCALL2": "8",
+          "D1_FN2": "fn_80145F68",
+          "D1_ARG2": "-1",
+          "UNIQ_FN2_0": "fn_80145F68"
+        }
+      },
+      "HkDtor_8019B6F8": {
+        "start": "0x8019B6F8",
+        "end": "0x8019B7EC",
+        "defines": {
+          "Entry": "fn_8019B6F8",
+          "HkGetMemory": "fn_801567A8",
+          "S0_ARRAY": "28",
+          "A0_ESZ": "1",
+          "S1_UCALL2": "24",
+          "D1_FN2": "fn_80145F68",
+          "D1_ARG2": "-1",
+          "S2_UCALL2": "20",
+          "D2_FN2": "fn_80145F68",
+          "D2_ARG2": "-1",
+          "S3_UCALL2": "16",
+          "D3_FN2": "fn_80145F68",
+          "D3_ARG2": "-1",
+          "S4_UCALL2": "8",
+          "D4_FN2": "fn_80145F68",
+          "D4_ARG2": "-1",
+          "UNIQ_FN2_0": "fn_80145F68"
+        }
+      },
+      "HkDtor_8019BBD4": {
+        "start": "0x8019BBD4",
+        "end": "0x8019BC60",
+        "defines": {
+          "Entry": "fn_8019BBD4",
+          "HkGetMemory": "fn_801567A8",
+          "S0_UCALL2": "16",
+          "D0_FN2": "fn_80145F68",
+          "D0_ARG2": "-1",
+          "S1_UCALL2": "12",
+          "D1_FN2": "fn_80145F68",
+          "D1_ARG2": "-1",
+          "S2_UCALL2": "8",
+          "D2_FN2": "fn_80145F68",
+          "D2_ARG2": "-1",
+          "UNIQ_FN2_0": "fn_80145F68"
+        }
+      },
+      "HkDtor_8019BDF8": {
+        "start": "0x8019BDF8",
+        "end": "0x8019BED4",
+        "defines": {
+          "Entry": "fn_8019BDF8",
+          "HkGetMemory": "fn_801567A8",
+          "S0_UCALL2": "28",
+          "D0_FN2": "fn_80145F68",
+          "D0_ARG2": "-1",
+          "S1_UCALL2": "24",
+          "D1_FN2": "fn_80145F68",
+          "D1_ARG2": "-1",
+          "S2_ARRAY": "12",
+          "A2_ESZ": "1",
+          "UNIQ_FN2_0": "fn_80145F68"
+        }
+      },
+      "HkDtor_8019CABC": {
+        "start": "0x8019CABC",
+        "end": "0x8019CB48",
+        "defines": {
+          "Entry": "fn_8019CABC",
+          "HkGetMemory": "fn_801567A8",
+          "HAS_BASE": "1",
+          "BaseDtor": "fn_801998D8",
+          "S0_UCALL2": "24",
+          "D0_FN2": "fn_80145F68",
+          "D0_ARG2": "-1",
+          "S1_UCALL2": "20",
+          "D1_FN2": "fn_80145F68",
+          "D1_ARG2": "-1",
+          "UNIQ_FN2_0": "fn_80145F68"
+        }
+      },
+      "HkDtor_8019CE34": {
+        "start": "0x8019CE34",
+        "end": "0x8019CEF0",
+        "defines": {
+          "Entry": "fn_8019CE34",
+          "HkGetMemory": "fn_801567A8",
+          "OBJ_SIZE": "12",
+          "S0_UARRAY": "0",
+          "A0_ESZ": "2"
+        }
+      },
+      "HkDtor_801A2280": {
+        "start": "0x801A2280",
+        "end": "0x801A2344",
+        "defines": {
+          "Entry": "fn_801A2280",
+          "HkGetMemory": "fn_801567A8",
+          "S0_ARRAY": "12",
+          "A0_ESZ": "4"
+        }
+      },
+      "HkDtor_801A234C": {
+        "start": "0x801A234C",
+        "end": "0x801A2410",
+        "defines": {
+          "Entry": "fn_801A234C",
+          "HkGetMemory": "fn_801567A8",
+          "S0_ARRAY": "12",
+          "A0_ESZ": "8"
+        }
+      },
+      "HkDtor_801A2410": {
+        "start": "0x801A2410",
+        "end": "0x801A24D4",
+        "defines": {
+          "Entry": "fn_801A2410",
+          "HkGetMemory": "fn_801567A8",
+          "S0_ARRAY": "12",
+          "A0_ESZ": "1"
+        }
+      },
+      "HkDtor_801A3AEC": {
+        "start": "0x801A3AEC",
+        "end": "0x801A3BA8",
+        "defines": {
+          "Entry": "fn_801A3AEC",
+          "HkGetMemory": "fn_801567A8",
+          "OBJ_SIZE": "12",
+          "S0_UARRAY": "0",
+          "A0_ESZ": "4"
+        }
+      },
+      "HkDtor_801A66EC": {
+        "start": "0x801A66EC",
+        "end": "0x801A67B8",
+        "defines": {
+          "Entry": "fn_801A66EC",
+          "HkGetMemory": "fn_801567A8",
+          "OBJ_SIZE": "16",
+          "S0_ARRAY": "4",
+          "A0_ESZ": "8"
+        }
+      },
+      "HkDtor_801A94B0": {
+        "start": "0x801A94B0",
+        "end": "0x801A9578",
+        "defines": {
+          "Entry": "fn_801A94B0",
+          "HkGetMemory": "fn_801567A8",
+          "HAS_DOUBLE_IF": "1",
+          "S0_ARRAY": "12",
+          "A0_ESZ": "4"
+        }
+      },
+      "HkDtor_801A9578": {
+        "start": "0x801A9578",
+        "end": "0x801A9640",
+        "defines": {
+          "Entry": "fn_801A9578",
+          "HkGetMemory": "fn_801567A8",
+          "HAS_DOUBLE_IF": "1",
+          "S0_ARRAY": "12",
+          "A0_ESZ": "8"
+        }
+      },
+      "HkDtor_801A9640": {
+        "start": "0x801A9640",
+        "end": "0x801A9708",
+        "defines": {
+          "Entry": "fn_801A9640",
+          "HkGetMemory": "fn_801567A8",
+          "HAS_DOUBLE_IF": "1",
+          "S0_ARRAY": "12",
+          "A0_ESZ": "1"
+        }
+      },
+      "HkDtor_801CC18C": {
+        "start": "0x801CC18C",
+        "end": "0x801CC248",
+        "defines": {
+          "Entry": "fn_801CC18C",
+          "HkGetMemory": "fn_801567A8",
+          "OBJ_SIZE": "12",
+          "S0_UARRAY": "0",
+          "A0_ESZ": "1",
+          "ARR_ROUTER": "tempRouter"
+        }
+      },
+      "HkDtor_801CC660": {
+        "start": "0x801CC660",
+        "end": "0x801CC724",
+        "defines": {
+          "Entry": "fn_801CC660",
+          "HkGetMemory": "fn_801567A8",
+          "S0_ARRAY": "8",
+          "A0_ESZ": "1"
+        }
+      },
+      "HkDtor_801CE424": {
+        "start": "0x801CE424",
+        "end": "0x801CE498",
+        "defines": {
+          "Entry": "fn_801CE424",
+          "HkGetMemory": "fn_801567A8",
+          "S0_UCALL2": "12",
+          "D0_FN2": "fn_80145F68",
+          "D0_ARG2": "-1",
+          "UNIQ_FN2_0": "fn_80145F68"
+        }
+      },
+      "HkDtor_801CF998": {
+        "start": "0x801CF998",
+        "end": "0x801CFA38",
+        "defines": {
+          "Entry": "fn_801CF998",
+          "HkGetMemory": "fn_801567A8",
+          "HAS_BASE": "1",
+          "BaseDtor": "fn_801D0328",
+          "S0_CALL2": "60",
+          "D0_FN2": "fn_80146594",
+          "D0_ARG2": "-1",
+          "S1_CALL2": "44",
+          "D1_FN2": "fn_80146594",
+          "D1_ARG2": "-1",
+          "S2_UCALL2": "32",
+          "D2_FN2": "fn_801CE5A0",
+          "D2_ARG2": "-1",
+          "UNIQ_FN2_0": "fn_80146594",
+          "UNIQ_FN2_1": "fn_801CE5A0"
+        }
+      },
+      "HkDtor_801DED64": {
+        "start": "0x801DED64",
+        "end": "0x801DEF2C",
+        "defines": {
+          "Entry": "fn_801DED64",
+          "HkGetMemory": "fn_801567A8",
+          "OBJ_SIZE": "56",
+          "S0_ARRAY": "44",
+          "A0_ESZ": "4",
+          "S1_ARRAY": "28",
+          "A1_ESZ": "4",
+          "S2_ARRAY": "16",
+          "A2_ESZ": "48",
+          "S3_ARRAY": "4",
+          "A3_ESZ": "48"
+        }
+      },
+      "HkDtor_801E19D0": {
+        "start": "0x801E19D0",
+        "end": "0x801E1A94",
+        "defines": {
+          "Entry": "fn_801E19D0",
+          "HkGetMemory": "fn_801567A8",
+          "S0_ARRAY": "8",
+          "A0_ESZ": "4"
+        }
+      },
+      "HkDtor_801E3024": {
+        "start": "0x801E3024",
+        "end": "0x801E3098",
+        "defines": {
+          "Entry": "fn_801E3024",
+          "HkGetMemory": "fn_801567A8",
+          "S0_UCALL2": "16",
+          "D0_FN2": "fn_801E49E4",
+          "D0_ARG2": "-1",
+          "UNIQ_FN2_0": "fn_801E49E4"
+        }
+      },
+      "HkDtor_801E50B4": {
+        "start": "0x801E50B4",
+        "end": "0x801E5178",
+        "defines": {
+          "Entry": "fn_801E50B4",
+          "HkGetMemory": "fn_801567A8",
+          "S0_ARRAY": "52",
+          "A0_ESZ": "16"
+        }
+      },
+      "HkDtor_801E5AE8": {
+        "start": "0x801E5AE8",
+        "end": "0x801E5C68",
+        "defines": {
+          "Entry": "fn_801E5AE8",
+          "HkGetMemory": "fn_801567A8",
+          "HAS_VTABLE": "1",
+          "gVtable": "lbl_806AE2B0",
+          "S0_UFREE": "8",
+          "D0_FN1": "fn_80159CF4",
+          "S1_ARRAY": "36",
+          "A1_ESZ": "2",
+          "S2_ARRAY": "24",
+          "A2_ESZ": "2",
+          "S3_ARRAY": "12",
+          "A3_ESZ": "2",
+          "UNIQ_FN1_0": "fn_80159CF4"
+        }
+      },
+      "HkDtor_801EAEAC": {
+        "start": "0x801EAEAC",
+        "end": "0x801EAF2C",
+        "defines": {
+          "Entry": "fn_801EAEAC",
+          "HkGetMemory": "fn_801567A8",
+          "HAS_BASE": "1",
+          "BaseDtor": "fn_802121C8",
+          "S0_UCALL2": "16",
+          "D0_FN2": "fn_80145F68",
+          "D0_ARG2": "-1",
+          "UNIQ_FN2_0": "fn_80145F68"
+        }
+      },
+      "HkDtor_801EB9A8": {
+        "start": "0x801EB9A8",
+        "end": "0x801EBAC0",
+        "defines": {
+          "Entry": "fn_801EB9A8",
+          "HkGetMemory": "fn_801567A8",
+          "S0_ARRAY": "20",
+          "A0_ESZ": "4",
+          "S1_ARRAY": "8",
+          "A1_ESZ": "8"
+        }
+      },
+      "HkDtor_801EBAC0": {
+        "start": "0x801EBAC0",
+        "end": "0x801EBB7C",
+        "defines": {
+          "Entry": "fn_801EBAC0",
+          "HkGetMemory": "fn_801567A8",
+          "OBJ_SIZE": "12",
+          "S0_UARRAY": "0",
+          "A0_ESZ": "8"
+        }
+      },
+      "HkDtor_801F1EB8": {
+        "start": "0x801F1EB8",
+        "end": "0x801F1F88",
+        "defines": {
+          "Entry": "fn_801F1EB8",
+          "HkGetMemory": "fn_801567A8",
+          "HAS_BASE": "1",
+          "BaseDtor": "fn_802121C8",
+          "S0_ARRAY": "12",
+          "A0_ESZ": "2"
+        }
+      },
+      "HkDtor_801F2098": {
+        "start": "0x801F2098",
+        "end": "0x801F2168",
+        "defines": {
+          "Entry": "fn_801F2098",
+          "HkGetMemory": "fn_801567A8",
+          "HAS_BASE": "1",
+          "BaseDtor": "fn_802121C8",
+          "S0_ARRAY": "12",
+          "A0_ESZ": "4"
+        }
+      },
+      "HkDtor_801F3040": {
+        "start": "0x801F3040",
+        "end": "0x801F3104",
+        "defines": {
+          "Entry": "fn_801F3040",
+          "HkGetMemory": "fn_801567A8",
+          "S0_ARRAY": "32",
+          "A0_ESZ": "2"
+        }
+      },
+      "HkDtor_801F3238": {
+        "start": "0x801F3238",
+        "end": "0x801F32C0",
+        "defines": {
+          "Entry": "fn_801F3238",
+          "HkGetMemory": "fn_801567A8",
+          "HAS_VTABLE": "1",
+          "gVtable": "lbl_806B4850",
+          "S0_UFREE": "12",
+          "D0_FN1": "fn_80159CF4",
+          "S1_UCALL2": "8",
+          "D1_FN2": "fn_80145F68",
+          "D1_ARG2": "-1",
+          "UNIQ_FN1_0": "fn_80159CF4",
+          "UNIQ_FN2_0": "fn_80145F68"
+        }
+      },
+      "HkDtor_801F410C": {
+        "start": "0x801F410C",
+        "end": "0x801F4184",
+        "defines": {
+          "Entry": "fn_801F410C",
+          "HkGetMemory": "fn_801567A8",
+          "HAS_DOUBLE_IF": "1",
+          "S0_UCALL2": "8",
+          "D0_FN2": "fn_80145F68",
+          "D0_ARG2": "-1",
+          "UNIQ_FN2_0": "fn_80145F68"
+        }
+      },
+      "HkDtor_80205770": {
+        "start": "0x80205770",
+        "end": "0x802057F4",
+        "defines": {
+          "Entry": "fn_80205770",
+          "HkGetMemory": "fn_801567A8",
+          "HAS_BASE": "1",
+          "BaseDtor": "fn_802121C8",
+          "HAS_DOUBLE_IF": "1",
+          "S0_UCALL2": "16",
+          "D0_FN2": "fn_80145F68",
+          "D0_ARG2": "-1",
+          "UNIQ_FN2_0": "fn_80145F68"
+        }
+      },
+      "HkDtor_80214D7C": {
+        "start": "0x80214D7C",
+        "end": "0x80214E40",
+        "defines": {
+          "Entry": "fn_80214D7C",
+          "HkGetMemory": "fn_801567A8",
+          "S0_ARRAY": "8",
+          "A0_ESZ": "12"
+        }
+      },
+      "HkDtor_80214E40": {
+        "start": "0x80214E40",
+        "end": "0x80214F04",
+        "defines": {
+          "Entry": "fn_80214E40",
+          "HkGetMemory": "fn_801567A8",
+          "S0_ARRAY": "8",
+          "A0_ESZ": "8"
+        }
+      },
+      "HkDtor_8022A8D4": {
+        "start": "0x8022A8D4",
+        "end": "0x8022A998",
+        "defines": {
+          "Entry": "fn_8022A8D4",
+          "HkGetMemory": "fn_801567A8",
+          "S0_ARRAY": "12",
+          "A0_ESZ": "12"
+        }
+      },
+      "HkDtor_8022A998": {
+        "start": "0x8022A998",
+        "end": "0x8022AA60",
+        "defines": {
+          "Entry": "fn_8022A998",
+          "HkGetMemory": "fn_801567A8",
+          "HAS_DOUBLE_IF": "1",
+          "S0_ARRAY": "12",
+          "A0_ESZ": "12"
+        }
+      },
+      "HkDtor_8022AF20": {
+        "start": "0x8022AF20",
+        "end": "0x8022AFE0",
+        "defines": {
+          "Entry": "fn_8022AF20",
+          "HkGetMemory": "fn_801567A8",
+          "OBJ_SIZE": "524",
+          "HAS_DOUBLE_IF": "1",
+          "S0_UARRAY": "0",
+          "A0_ESZ": "4"
+        }
+      },
+      "HkDtor_80273770": {
+        "start": "0x80273770",
+        "end": "0x802738DC",
+        "defines": {
+          "Entry": "fn_80273770",
+          "HkGetMemory": "fn_801567A8",
+          "S0_ARRAY": "48",
+          "A0_ESZ": "1",
+          "S1_ARRAY": "36",
+          "A1_ESZ": "16",
+          "S2_ARRAY": "24",
+          "A2_ESZ": "16"
+        }
+      },
+      "HkDtor_80275208": {
+        "start": "0x80275208",
+        "end": "0x80275374",
+        "defines": {
+          "Entry": "fn_80275208",
+          "HkGetMemory": "fn_801567A8",
+          "S0_ARRAY": "32",
+          "A0_ESZ": "2",
+          "S1_ARRAY": "20",
+          "A1_ESZ": "12",
+          "S2_ARRAY": "8",
+          "A2_ESZ": "1"
+        }
+      },
+      "HkDtor_802766CC": {
+        "start": "0x802766CC",
+        "end": "0x80276748",
+        "defines": {
+          "Entry": "fn_802766CC",
+          "HkGetMemory": "fn_801567A8",
+          "HAS_VTABLE": "1",
+          "gVtable": "lbl_806B8450",
+          "S0_UFREE": "20",
+          "D0_FN1": "fn_80159CF4",
+          "UNIQ_FN1_0": "fn_80159CF4"
+        }
+      },
+      "HkDtor_8027A978": {
+        "start": "0x8027A978",
+        "end": "0x8027AA90",
+        "defines": {
+          "Entry": "fn_8027A978",
+          "HkGetMemory": "fn_801567A8",
+          "S0_ARRAY": "20",
+          "A0_ESZ": "1",
+          "S1_ARRAY": "8",
+          "A1_ESZ": "2"
+        }
+      },
+      "HkDtor_80281A78": {
+        "start": "0x80281A78",
+        "end": "0x80281B90",
+        "defines": {
+          "Entry": "fn_80281A78",
+          "HkGetMemory": "fn_801567A8",
+          "S0_ARRAY": "64",
+          "A0_ESZ": "2",
+          "S1_ARRAY": "52",
+          "A1_ESZ": "56"
+        }
+      },
+      "HkDtor_802834D8": {
+        "start": "0x802834D8",
+        "end": "0x80283740",
+        "defines": {
+          "Entry": "fn_802834D8",
+          "HkGetMemory": "fn_801567A8",
+          "S0_ARRAY": "68",
+          "A0_ESZ": "2",
+          "S1_ARRAY": "56",
+          "A1_ESZ": "4",
+          "S2_ARRAY": "44",
+          "A2_ESZ": "1",
+          "S3_ARRAY": "32",
+          "A3_ESZ": "4",
+          "S4_ARRAY": "20",
+          "A4_ESZ": "2",
+          "S5_ARRAY": "8",
+          "A5_ESZ": "4"
+        }
+      },
+      "HkDtor_802A0BF8": {
+        "start": "0x802A0BF8",
+        "end": "0x802A0D64",
+        "defines": {
+          "Entry": "fn_802A0BF8",
+          "HkGetMemory": "fn_801567A8",
+          "S0_ARRAY": "44",
+          "A0_ESZ": "12",
+          "S1_ARRAY": "32",
+          "A1_ESZ": "16",
+          "S2_ARRAY": "20",
+          "A2_ESZ": "12"
+        }
+      },
+      "HkDtor_802A9700": {
+        "start": "0x802A9700",
+        "end": "0x802A977C",
+        "defines": {
+          "Entry": "fn_802A9700",
+          "HkGetMemory": "fn_801567A8",
+          "HAS_VTABLE": "1",
+          "gVtable": "lbl_806B9A60",
+          "S0_UFREE": "24",
+          "D0_FN1": "fn_80159CF4",
+          "UNIQ_FN1_0": "fn_80159CF4"
+        }
+      },
+      "HkDtor_802A9FD0": {
+        "start": "0x802A9FD0",
+        "end": "0x802AA094",
+        "defines": {
+          "Entry": "fn_802A9FD0",
+          "HkGetMemory": "fn_801567A8",
+          "S0_ARRAY": "24",
+          "A0_ESZ": "32"
+        }
+      },
+      "HkDtor_802AB620": {
+        "start": "0x802AB620",
+        "end": "0x802AB6E0",
+        "defines": {
+          "Entry": "fn_802AB620",
+          "HkGetMemory": "fn_801567A8",
+          "OBJ_SIZE": "2060",
+          "HAS_DOUBLE_IF": "1",
+          "S0_UARRAY": "0",
+          "A0_ESZ": "64"
+        }
+      },
+      "HkDtor_802ABDA4": {
+        "start": "0x802ABDA4",
+        "end": "0x802ABE68",
+        "defines": {
+          "Entry": "fn_802ABDA4",
+          "HkGetMemory": "fn_801567A8",
+          "S0_ARRAY": "24",
+          "A0_ESZ": "48"
+        }
+      },
+      "HkDtor_802AC9C0": {
+        "start": "0x802AC9C0",
+        "end": "0x802ACA38",
+        "defines": {
+          "Entry": "fn_802AC9C0",
+          "HkGetMemory": "fn_801567A8",
+          "HAS_DOUBLE_IF": "1",
+          "S0_UCALL2": "20",
+          "D0_FN2": "fn_80145F68",
+          "D0_ARG2": "-1",
+          "UNIQ_FN2_0": "fn_80145F68"
+        }
+      },
+      "HkDtor_802BC370": {
+        "start": "0x802BC370",
+        "end": "0x802BC440",
+        "defines": {
+          "Entry": "fn_802BC370",
+          "HkGetMemory": "fn_801567A8",
+          "HAS_BASE": "1",
+          "BaseDtor": "fn_802BE664",
+          "S0_ARRAY": "208",
+          "A0_ESZ": "4"
+        }
+      },
+      "HkDtor_802C53DC": {
+        "start": "0x802C53DC",
+        "end": "0x802C549C",
+        "defines": {
+          "Entry": "fn_802C53DC",
+          "HkGetMemory": "fn_801567A8",
+          "OBJ_SIZE": "268",
+          "HAS_DOUBLE_IF": "1",
+          "S0_UARRAY": "0",
+          "A0_ESZ": "4"
+        }
+      },
+      "HkDtor_802C7F5C": {
+        "start": "0x802C7F5C",
+        "end": "0x802C801C",
+        "defines": {
+          "Entry": "fn_802C7F5C",
+          "HkGetMemory": "fn_801567A8",
+          "OBJ_SIZE": "780",
+          "HAS_DOUBLE_IF": "1",
+          "S0_UARRAY": "0",
+          "A0_ESZ": "12"
+        }
+      },
+      "HkDtor_802C8208": {
+        "start": "0x802C8208",
+        "end": "0x802C82C8",
+        "defines": {
+          "Entry": "fn_802C8208",
+          "HkGetMemory": "fn_801567A8",
+          "OBJ_SIZE": "396",
+          "HAS_DOUBLE_IF": "1",
+          "S0_UARRAY": "0",
+          "A0_ESZ": "12"
+        }
+      },
+      "HkDtor_802D4294": {
+        "start": "0x802D4294",
+        "end": "0x802D4354",
+        "defines": {
+          "Entry": "fn_802D4294",
+          "HkGetMemory": "fn_801567A8",
+          "OBJ_SIZE": "76",
+          "HAS_DOUBLE_IF": "1",
+          "S0_UARRAY": "0",
+          "A0_ESZ": "4"
+        }
+      },
+      "HkDtor_802D807C": {
+        "start": "0x802D807C",
+        "end": "0x802D8258",
+        "defines": {
+          "Entry": "fn_802D807C",
+          "HkGetMemory": "fn_801567A8",
+          "HAS_VTABLE": "1",
+          "gVtable": "lbl_806BAC70",
+          "HAS_PRECALL": "1",
+          "PreCall": "fn_802D7F4C",
+          "S0_UCALL2": "56",
+          "D0_FN2": "fn_80145F68",
+          "D0_ARG2": "-1",
+          "S1_ARRAY": "44",
+          "A1_ESZ": "4",
+          "S2_ARRAY": "32",
+          "A2_ESZ": "4",
+          "S3_ARRAY": "20",
+          "A3_ESZ": "4",
+          "S4_ARRAY": "8",
+          "A4_ESZ": "4",
+          "UNIQ_FN2_0": "fn_80145F68"
+        }
+      },
+      "HkDtor_802E142C": {
+        "start": "0x802E142C",
+        "end": "0x802E1598",
+        "defines": {
+          "Entry": "fn_802E142C",
+          "HkGetMemory": "fn_801567A8",
+          "S0_ARRAY": "32",
+          "A0_ESZ": "4",
+          "S1_ARRAY": "20",
+          "A1_ESZ": "4",
+          "S2_ARRAY": "8",
+          "A2_ESZ": "4"
+        }
+      },
+      "HkDtor_802EDB8C": {
+        "start": "0x802EDB8C",
+        "end": "0x802EDC50",
+        "defines": {
+          "Entry": "fn_802EDB8C",
+          "HkGetMemory": "fn_801567A8",
+          "S0_ARRAY": "32",
+          "A0_ESZ": "1"
+        }
+      },
+      "HkDtor_802FACAC": {
+        "start": "0x802FACAC",
+        "end": "0x802FAD6C",
+        "defines": {
+          "Entry": "fn_802FACAC",
+          "HkGetMemory": "fn_801567A8",
+          "OBJ_SIZE": "448",
+          "HAS_DOUBLE_IF": "1",
+          "S0_UARRAY": "0",
+          "A0_ESZ": "144"
+        }
+      },
+      "HkDtor_802FC200": {
+        "start": "0x802FC200",
+        "end": "0x802FC2C0",
+        "defines": {
+          "Entry": "fn_802FC200",
+          "HkGetMemory": "fn_801567A8",
+          "OBJ_SIZE": "304",
+          "HAS_DOUBLE_IF": "1",
+          "S0_UARRAY": "0",
+          "A0_ESZ": "144"
+        }
+      }
+    }
+  }
+}

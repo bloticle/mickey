@@ -1,0 +1,99 @@
+{
+  "Code/Engine/Events/DualEventRegister.cpp": {
+    "module": "rel",
+    "flags": [],
+    "units": {
+      "DualReg_53D44": {
+        "start": "0x00053D44",
+        "end": "0x00053D9C",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_1_53D44",
+          "RegisterEvent": "fn_1_198B64",
+          "EVENT1": "15",
+          "FLAG1": "0",
+          "EVENT2": "12",
+          "FLAG2": "1"
+        }
+      },
+      "DualReg_5CE48": {
+        "start": "0x0005CE48",
+        "end": "0x0005CEA0",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_1_5CE48",
+          "RegisterEvent": "fn_1_198B64",
+          "EVENT1": "9",
+          "FLAG1": "0",
+          "EVENT2": "13",
+          "FLAG2": "0"
+        }
+      },
+      "DualReg_68750": {
+        "start": "0x00068750",
+        "end": "0x000687A8",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_1_68750",
+          "RegisterEvent": "fn_1_198B64",
+          "EVENT1": "147",
+          "FLAG1": "0",
+          "EVENT2": "146",
+          "FLAG2": "0"
+        }
+      },
+      "DualReg_1AB3F0": {
+        "start": "0x001AB3F0",
+        "end": "0x001AB448",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_1_1AB3F0",
+          "RegisterEvent": "fn_1_198B64",
+          "EVENT1": "41",
+          "FLAG1": "0",
+          "EVENT2": "42",
+          "FLAG2": "0"
+        }
+      },
+      "DualReg_1AEF0C": {
+        "start": "0x001AEF0C",
+        "end": "0x001AEF64",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_1_1AEF0C",
+          "RegisterEvent": "fn_1_198B64",
+          "EVENT1": "12",
+          "FLAG1": "0",
+          "EVENT2": "15",
+          "FLAG2": "0"
+        }
+      },
+      "DualReg_1B0A60": {
+        "start": "0x001B0A60",
+        "end": "0x001B0AB8",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_1_1B0A60",
+          "RegisterEvent": "fn_1_198B64",
+          "EVENT1": "143",
+          "FLAG1": "0",
+          "EVENT2": "144",
+          "FLAG2": "0"
+        }
+      },
+      "DualReg_1B3E14": {
+        "start": "0x001B3E14",
+        "end": "0x001B3E6C",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_1_1B3E14",
+          "RegisterEvent": "fn_1_198B64",
+          "EVENT1": "111",
+          "FLAG1": "0",
+          "EVENT2": "112",
+          "FLAG2": "0"
+        }
+      }
+    }
+  }
+}

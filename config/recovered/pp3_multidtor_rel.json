@@ -1,0 +1,598 @@
+{
+  "Code/ThirdParty/Gamebryo/ObjectMultiMemberDtor.cpp": {
+    "module": "rel",
+    "flags": [],
+    "units": {
+      "MultiDtor_197C": {
+        "start": "0x0000197C",
+        "end": "0x00001BCC",
+        "defines": {
+          "Entry": "fn_1_197C",
+          "OBJ_SIZE": "80",
+          "BaseDtor": "fn_1_1F4B98",
+          "S0_SMART": "60",
+          "S1_SMART": "56",
+          "S2_SMART": "20",
+          "S3_SMART": "16",
+          "S4_SMART": "12",
+          "S5_SMART": "8"
+        }
+      },
+      "MultiDtor_9E24": {
+        "start": "0x00009E24",
+        "end": "0x00009EC8",
+        "defines": {
+          "Entry": "fn_1_9E24",
+          "OBJ_SIZE": "32",
+          "NO_BASE": "1",
+          "HAS_VTABLE": "1",
+          "gVtable": "lbl_1_data_7BAC",
+          "S0_FREE": "8",
+          "D0_FN1": "fn_8050063C",
+          "S1_FREE": "12",
+          "D1_FN1": "fn_8050063C",
+          "S2_FREE": "16",
+          "D2_FN1": "fn_8050063C",
+          "S3_FREE": "20",
+          "D3_FN1": "fn_8050063C",
+          "UNIQ_FN1_0": "fn_8050063C"
+        }
+      },
+      "MultiDtor_1E6FC": {
+        "start": "0x0001E6FC",
+        "end": "0x0001E844",
+        "defines": {
+          "Entry": "fn_1_1E6FC",
+          "OBJ_SIZE": "80",
+          "INLINED_NIREF_BASE": "1",
+          "gNiRefVtable": "lbl_1_data_9768",
+          "gNiRefCount": "lbl_807671A8",
+          "S0_CALL1": "76",
+          "D0_FN1": "fn_1_ABC",
+          "S1_SMART": "16",
+          "S2_SMART": "12",
+          "UNIQ_FN1_0": "fn_1_ABC"
+        }
+      },
+      "MultiDtor_54D30": {
+        "start": "0x00054D30",
+        "end": "0x00054DA0",
+        "defines": {
+          "Entry": "fn_1_54D30",
+          "OBJ_SIZE": "128",
+          "BaseDtor": "fn_1_198814",
+          "HAS_VTABLE": "1",
+          "gVtable": "lbl_1_data_4E08",
+          "HAS_PRECALL": "1",
+          "PreCall": "fn_1_5564C"
+        }
+      },
+      "MultiDtor_57C9C": {
+        "start": "0x00057C9C",
+        "end": "0x00057E08",
+        "defines": {
+          "Entry": "fn_1_57C9C",
+          "OBJ_SIZE": "120",
+          "BaseDtor": "fn_1_198814",
+          "S0_CALL1": "116",
+          "D0_FN1": "fn_1_ABC",
+          "S1_SMART": "112",
+          "S2_SMART": "108",
+          "S3_SMART": "104",
+          "UNIQ_FN1_0": "fn_1_ABC"
+        }
+      },
+      "MultiDtor_5FBB8": {
+        "start": "0x0005FBB8",
+        "end": "0x0005FEA8",
+        "defines": {
+          "Entry": "fn_1_5FBB8",
+          "OBJ_SIZE": "144",
+          "BaseDtor": "fn_1_198814",
+          "S0_SMART": "92",
+          "S1_SMART": "88",
+          "S2_SMART": "84",
+          "S3_SMART": "80",
+          "S4_SMART": "76",
+          "S5_SMART": "72",
+          "S6_SMART": "68",
+          "S7_SMART": "64"
+        }
+      },
+      "MultiDtor_CBA9C": {
+        "start": "0x000CBA9C",
+        "end": "0x000CBD8C",
+        "defines": {
+          "Entry": "fn_1_CBA9C",
+          "OBJ_SIZE": "168",
+          "BaseDtor": "fn_1_198814",
+          "S0_SMART": "160",
+          "S1_SMART": "156",
+          "S2_SMART": "152",
+          "S3_SMART": "148",
+          "S4_SMART": "144",
+          "S5_SMART": "140",
+          "S6_SMART": "136",
+          "S7_SMART": "132"
+        }
+      },
+      "MultiDtor_D07B4": {
+        "start": "0x000D07B4",
+        "end": "0x000D0938",
+        "defines": {
+          "Entry": "fn_1_D07B4",
+          "OBJ_SIZE": "112",
+          "BaseDtor": "fn_1_1DD38C",
+          "S0_CALL1": "108",
+          "D0_FN1": "fn_1_ABC",
+          "S1_CALL1": "104",
+          "D1_FN1": "fn_1_ABC",
+          "S2_CALL1": "100",
+          "D2_FN1": "fn_1_ABC",
+          "S3_SMART": "96",
+          "S4_SMART": "92",
+          "S5_SMART": "88",
+          "UNIQ_FN1_0": "fn_1_ABC"
+        }
+      },
+      "MultiDtor_EB3C4": {
+        "start": "0x000EB3C4",
+        "end": "0x000EB598",
+        "defines": {
+          "Entry": "fn_1_EB3C4",
+          "OBJ_SIZE": "116",
+          "BaseDtor": "fn_1_1DB088",
+          "S0_SMART": "112",
+          "S1_SMART": "108",
+          "S2_CALL1": "88",
+          "D2_FN1": "fn_1_ABC",
+          "S3_CALL1": "84",
+          "D3_FN1": "fn_1_ABC",
+          "S4_CALL1": "80",
+          "D4_FN1": "fn_1_ABC",
+          "S5_SMART": "76",
+          "S6_SMART": "72",
+          "UNIQ_FN1_0": "fn_1_ABC"
+        }
+      },
+      "MultiDtor_EE940": {
+        "start": "0x000EE940",
+        "end": "0x000EEA18",
+        "defines": {
+          "Entry": "fn_1_EE940",
+          "OBJ_SIZE": "28",
+          "BaseDtor": "fn_1_1F4B98",
+          "S0_CALL1": "24",
+          "D0_FN1": "fn_1_ABC",
+          "S1_CALL1": "20",
+          "D1_FN1": "fn_1_ABC",
+          "S2_SMART": "16",
+          "UNIQ_FN1_0": "fn_1_ABC"
+        }
+      },
+      "MultiDtor_1155D8": {
+        "start": "0x001155D8",
+        "end": "0x00115788",
+        "defines": {
+          "Entry": "fn_1_1155D8",
+          "OBJ_SIZE": "96",
+          "BaseDtor": "fn_1_198814",
+          "S0_SMART": "92",
+          "S1_SMART": "88",
+          "S2_SMART": "84",
+          "S3_SMART": "80"
+        }
+      },
+      "MultiDtor_116070": {
+        "start": "0x00116070",
+        "end": "0x001163B0",
+        "defines": {
+          "Entry": "fn_1_116070",
+          "OBJ_SIZE": "128",
+          "BaseDtor": "fn_1_198814",
+          "S0_SMART": "124",
+          "S1_SMART": "120",
+          "S2_SMART": "116",
+          "S3_SMART": "112",
+          "S4_SMART": "108",
+          "S5_SMART": "104",
+          "S6_SMART": "100",
+          "S7_SMART": "96",
+          "S8_SMART": "92"
+        }
+      },
+      "MultiDtor_117330": {
+        "start": "0x00117330",
+        "end": "0x0011749C",
+        "defines": {
+          "Entry": "fn_1_117330",
+          "OBJ_SIZE": "80",
+          "BaseDtor": "fn_1_198814",
+          "S0_SMART": "76",
+          "S1_SMART": "72",
+          "S2_SMART": "68",
+          "S3_CALL1": "60",
+          "D3_FN1": "fn_1_A60",
+          "UNIQ_FN1_0": "fn_1_A60"
+        }
+      },
+      "MultiDtor_1174F8": {
+        "start": "0x001174F8",
+        "end": "0x001176A8",
+        "defines": {
+          "Entry": "fn_1_1174F8",
+          "OBJ_SIZE": "84",
+          "BaseDtor": "fn_1_198814",
+          "S0_SMART": "80",
+          "S1_SMART": "76",
+          "S2_SMART": "72",
+          "S3_SMART": "68"
+        }
+      },
+      "MultiDtor_1264A8": {
+        "start": "0x001264A8",
+        "end": "0x0012662C",
+        "defines": {
+          "Entry": "fn_1_1264A8",
+          "OBJ_SIZE": "192",
+          "BaseDtor": "fn_1_1E3FEC",
+          "S0_SMART": "168",
+          "S1_SMART": "164",
+          "S2_CALL1": "144",
+          "D2_FN1": "fn_1_ABC",
+          "S3_CALL1": "140",
+          "D3_FN1": "fn_1_ABC",
+          "S4_CALL1": "136",
+          "D4_FN1": "fn_1_ABC",
+          "S5_SMART": "132",
+          "UNIQ_FN1_0": "fn_1_ABC"
+        }
+      },
+      "MultiDtor_1542A8": {
+        "start": "0x001542A8",
+        "end": "0x00154318",
+        "defines": {
+          "Entry": "fn_1_1542A8",
+          "OBJ_SIZE": "740",
+          "BaseDtor": "fn_804E4E4C",
+          "HAS_VTABLE": "1",
+          "gVtable": "lbl_1_data_E9C8",
+          "HAS_PRECALL": "1",
+          "PreCall": "fn_1_154798"
+        }
+      },
+      "MultiDtor_18ACC4": {
+        "start": "0x0018ACC4",
+        "end": "0x0018AD6C",
+        "defines": {
+          "Entry": "fn_1_18ACC4",
+          "OBJ_SIZE": "44",
+          "INLINED_NIREF_BASE": "1",
+          "gNiRefVtable": "lbl_1_data_9768",
+          "gNiRefCount": "lbl_807671A8",
+          "S0_CALL1": "40",
+          "D0_FN1": "fn_1_ABC",
+          "S1_CALL2": "8",
+          "D1_FN2": "fn_1_14CA28",
+          "D1_ARG2": "0",
+          "UNIQ_FN1_0": "fn_1_ABC",
+          "UNIQ_FN2_0": "fn_1_14CA28"
+        }
+      },
+      "MultiDtor_1B65F4": {
+        "start": "0x001B65F4",
+        "end": "0x001B676C",
+        "defines": {
+          "Entry": "fn_1_1B65F4",
+          "OBJ_SIZE": "84",
+          "BaseDtor": "fn_1_198814",
+          "S0_SMART": "80",
+          "S1_SMART": "76",
+          "S2_SMART": "72",
+          "S3_CALL1": "68",
+          "D3_FN1": "fn_1_ABC",
+          "S4_CALL1": "64",
+          "D4_FN1": "fn_1_ABC",
+          "UNIQ_FN1_0": "fn_1_ABC"
+        }
+      },
+      "MultiDtor_1D1D28": {
+        "start": "0x001D1D28",
+        "end": "0x001D1D94",
+        "defines": {
+          "Entry": "fn_1_1D1D28",
+          "OBJ_SIZE": "112",
+          "BaseDtor": "fn_1_1CCDC0",
+          "S0_CALL1": "104",
+          "D0_FN1": "fn_1_1D1D94",
+          "UNIQ_FN1_0": "fn_1_1D1D94"
+        }
+      },
+      "MultiDtor_1DA828": {
+        "start": "0x001DA828",
+        "end": "0x001DA92C",
+        "defines": {
+          "Entry": "fn_1_1DA828",
+          "OBJ_SIZE": "32",
+          "NO_BASE": "1",
+          "S0_SMART": "28",
+          "S1_SMART": "4"
+        }
+      },
+      "MultiDtor_1DB1D4": {
+        "start": "0x001DB1D4",
+        "end": "0x001DB240",
+        "defines": {
+          "Entry": "fn_1_1DB1D4",
+          "OBJ_SIZE": "320",
+          "BaseDtor": "fn_1_1DB088",
+          "S0_CALL1": "96",
+          "D0_FN1": "fn_1_ABC",
+          "UNIQ_FN1_0": "fn_1_ABC"
+        }
+      },
+      "MultiDtor_1E440C": {
+        "start": "0x001E440C",
+        "end": "0x001E44D8",
+        "defines": {
+          "Entry": "fn_1_1E440C",
+          "OBJ_SIZE": "28",
+          "BaseDtor": "fn_1_1DB088",
+          "S0_CALL1": "24",
+          "D0_FN1": "fn_1_ABC",
+          "S1_SMART": "20",
+          "UNIQ_FN1_0": "fn_1_ABC"
+        }
+      },
+      "MultiDtor_20D498": {
+        "start": "0x0020D498",
+        "end": "0x0020D510",
+        "defines": {
+          "Entry": "fn_1_20D498",
+          "OBJ_SIZE": "16",
+          "NO_BASE": "1",
+          "S0_CALL1": "12",
+          "D0_FN1": "fn_1_ABC",
+          "S1_CALL1": "8",
+          "D1_FN1": "fn_1_ABC",
+          "S2_CALL1": "4",
+          "D2_FN1": "fn_1_ABC",
+          "UNIQ_FN1_0": "fn_1_ABC"
+        }
+      },
+      "MultiDtor_232EB8": {
+        "start": "0x00232EB8",
+        "end": "0x00232F38",
+        "defines": {
+          "Entry": "fn_1_232EB8",
+          "OBJ_SIZE": "20",
+          "BaseDtor": "fn_80435D10",
+          "HAS_VTABLE": "1",
+          "gVtable": "lbl_1_data_115B8",
+          "S0_FREE": "8",
+          "D0_FN1": "fn_8050063C",
+          "UNIQ_FN1_0": "fn_8050063C"
+        }
+      },
+      "MultiDtor_233318": {
+        "start": "0x00233318",
+        "end": "0x00233410",
+        "defines": {
+          "Entry": "fn_1_233318",
+          "OBJ_SIZE": "48",
+          "BaseDtor": "fn_80435D10",
+          "HAS_VTABLE": "1",
+          "gVtable": "lbl_1_data_10E60",
+          "S0_FREE": "36",
+          "D0_FN1": "fn_80159CF4",
+          "S1_CALL1": "44",
+          "D1_FN1": "fn_1_ABC",
+          "S2_CALL1": "40",
+          "D2_FN1": "fn_1_ABC",
+          "S3_SMART": "32",
+          "UNIQ_FN1_0": "fn_80159CF4",
+          "UNIQ_FN1_1": "fn_1_ABC"
+        }
+      },
+      "MultiDtor_29CFB8": {
+        "start": "0x0029CFB8",
+        "end": "0x0029D0E0",
+        "defines": {
+          "Entry": "fn_1_29CFB8",
+          "OBJ_SIZE": "180",
+          "BaseDtor": "fn_1_198814",
+          "S0_SMART": "176",
+          "S1_SMART": "172",
+          "S2_CALL1": "168",
+          "D2_FN1": "fn_1_ABC",
+          "S3_CALL1": "164",
+          "D3_FN1": "fn_1_ABC",
+          "UNIQ_FN1_0": "fn_1_ABC"
+        }
+      },
+      "MultiDtor_29D1F4": {
+        "start": "0x0029D1F4",
+        "end": "0x0029D3A4",
+        "defines": {
+          "Entry": "fn_1_29D1F4",
+          "OBJ_SIZE": "80",
+          "BaseDtor": "fn_1_198814",
+          "S0_SMART": "76",
+          "S1_SMART": "72",
+          "S2_SMART": "68",
+          "S3_SMART": "64"
+        }
+      },
+      "MultiDtor_29D690": {
+        "start": "0x0029D690",
+        "end": "0x0029DB10",
+        "defines": {
+          "Entry": "fn_1_29D690",
+          "OBJ_SIZE": "144",
+          "BaseDtor": "fn_1_198814",
+          "S0_SMART": "128",
+          "S1_SMART": "124",
+          "S2_SMART": "120",
+          "S3_SMART": "116",
+          "S4_SMART": "112",
+          "S5_SMART": "108",
+          "S6_SMART": "104",
+          "S7_SMART": "100",
+          "S8_SMART": "96",
+          "S9_SMART": "92",
+          "S10_SMART": "88",
+          "S11_SMART": "84",
+          "S12_SMART": "80"
+        }
+      },
+      "MultiDtor_29E648": {
+        "start": "0x0029E648",
+        "end": "0x0029E6B4",
+        "defines": {
+          "Entry": "fn_1_29E648",
+          "OBJ_SIZE": "68",
+          "BaseDtor": "fn_1_1977F8",
+          "S0_CALL1": "40",
+          "D0_FN1": "fn_1_A60",
+          "UNIQ_FN1_0": "fn_1_A60"
+        }
+      },
+      "MultiDtor_2F62C0": {
+        "start": "0x002F62C0",
+        "end": "0x002F6364",
+        "defines": {
+          "Entry": "fn_1_2F62C0",
+          "OBJ_SIZE": "16",
+          "INLINED_NIREF_BASE": "1",
+          "gNiRefVtable": "lbl_1_data_9768",
+          "gNiRefCount": "lbl_807671A8",
+          "S0_CALL1": "12",
+          "D0_FN1": "fn_1_ABC",
+          "S1_CALL1": "8",
+          "D1_FN1": "fn_1_ABC",
+          "UNIQ_FN1_0": "fn_1_ABC"
+        }
+      },
+      "MultiDtor_315D7C": {
+        "start": "0x00315D7C",
+        "end": "0x00315DE8",
+        "defines": {
+          "Entry": "fn_1_315D7C",
+          "OBJ_SIZE": "56",
+          "BaseDtor": "fn_1_143AC0",
+          "S0_CALL1": "48",
+          "D0_FN1": "fn_1_315DE8",
+          "UNIQ_FN1_0": "fn_1_315DE8"
+        }
+      },
+      "MultiDtor_31B2F0": {
+        "start": "0x0031B2F0",
+        "end": "0x0031B360",
+        "defines": {
+          "Entry": "fn_1_31B2F0",
+          "OBJ_SIZE": "76",
+          "BaseDtor": "fn_1_143AC0",
+          "S0_CALL2": "44",
+          "D0_FN2": "fn_1_2A8A04",
+          "D0_ARG2": "0",
+          "UNIQ_FN2_0": "fn_1_2A8A04"
+        }
+      },
+      "MultiDtor_366698": {
+        "start": "0x00366698",
+        "end": "0x003667C4",
+        "defines": {
+          "Entry": "fn_1_366698",
+          "OBJ_SIZE": "340",
+          "BaseDtor": "fn_1_143AC0",
+          "S0_SMART": "280",
+          "S1_CALL1": "276",
+          "D1_FN1": "fn_1_ABC",
+          "S2_SMART": "272",
+          "S3_CALL2": "56",
+          "D3_FN2": "fn_1_202604",
+          "D3_ARG2": "0",
+          "UNIQ_FN1_0": "fn_1_ABC",
+          "UNIQ_FN2_0": "fn_1_202604"
+        }
+      },
+      "MultiDtor_36E608": {
+        "start": "0x0036E608",
+        "end": "0x0036E680",
+        "defines": {
+          "Entry": "fn_1_36E608",
+          "OBJ_SIZE": "84",
+          "BaseDtor": "fn_1_143AC0",
+          "S0_CALL1": "80",
+          "D0_FN1": "fn_1_ABC",
+          "S1_CALL1": "76",
+          "D1_FN1": "fn_1_ABC",
+          "UNIQ_FN1_0": "fn_1_ABC"
+        }
+      },
+      "MultiDtor_3774D4": {
+        "start": "0x003774D4",
+        "end": "0x0037754C",
+        "defines": {
+          "Entry": "fn_1_3774D4",
+          "OBJ_SIZE": "88",
+          "BaseDtor": "fn_1_143AC0",
+          "S0_CALL1": "64",
+          "D0_FN1": "fn_1_ABC",
+          "S1_CALL1": "60",
+          "D1_FN1": "fn_1_ABC",
+          "UNIQ_FN1_0": "fn_1_ABC"
+        }
+      },
+      "MultiDtor_399888": {
+        "start": "0x00399888",
+        "end": "0x003998E8",
+        "defines": {
+          "Entry": "fn_1_399888",
+          "OBJ_SIZE": "12",
+          "NO_BASE": "1",
+          "S0_CALL1": "8",
+          "D0_FN1": "fn_1_ABC",
+          "UNIQ_FN1_0": "fn_1_ABC"
+        }
+      },
+      "MultiDtor_3AAAF8": {
+        "start": "0x003AAAF8",
+        "end": "0x003AAB64",
+        "defines": {
+          "Entry": "fn_1_3AAAF8",
+          "OBJ_SIZE": "60",
+          "BaseDtor": "fn_1_143AC0",
+          "S0_CALL1": "48",
+          "D0_FN1": "fn_1_315DE8",
+          "UNIQ_FN1_0": "fn_1_315DE8"
+        }
+      },
+      "MultiDtor_3B6A80": {
+        "start": "0x003B6A80",
+        "end": "0x003B6AEC",
+        "defines": {
+          "Entry": "fn_1_3B6A80",
+          "OBJ_SIZE": "128",
+          "BaseDtor": "fn_1_143AC0",
+          "S0_CALL1": "60",
+          "D0_FN1": "fn_1_A60",
+          "UNIQ_FN1_0": "fn_1_A60"
+        }
+      },
+      "MultiDtor_3C79DC": {
+        "start": "0x003C79DC",
+        "end": "0x003C7A4C",
+        "defines": {
+          "Entry": "fn_1_3C79DC",
+          "OBJ_SIZE": "72",
+          "BaseDtor": "fn_1_143AC0",
+          "S0_CALL2": "56",
+          "D0_FN2": "fn_1_202604",
+          "D0_ARG2": "0",
+          "UNIQ_FN2_0": "fn_1_202604"
+        }
+      }
+    }
+  }
+}

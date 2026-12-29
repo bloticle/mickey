@@ -1,0 +1,96 @@
+{
+  "Code/ThirdParty/Scaleform/ArrayReserveGlobal.cpp": {
+    "module": "dol",
+    "flags": [
+      "-O4,s",
+      "-use_lmw_stmw",
+      "on"
+    ],
+    "units": {
+      "SfResGlob_80050578": {
+        "start": "0x80050578",
+        "end": "0x80050614",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_80050578",
+          "globalHeap": "lbl_8070ADAC",
+          "FreeMem": "fn_80122080",
+          "ReallocMem": "fn_80121FE8",
+          "AllocMem": "fn_80121F08",
+          "ELEM_SIZE": "28",
+          "STAT_ID": "2"
+        }
+      },
+      "SfResGlob_800B7AF0": {
+        "start": "0x800B7AF0",
+        "end": "0x800B7B8C",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_800B7AF0",
+          "globalHeap": "lbl_8070ADAC",
+          "FreeMem": "fn_80122080",
+          "ReallocMem": "fn_80121FE8",
+          "AllocMem": "fn_80121F08",
+          "ELEM_SIZE": "40",
+          "STAT_ID": "2"
+        }
+      },
+      "SfResGlob_800D1CC0": {
+        "start": "0x800D1CC0",
+        "end": "0x800D1D5C",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_800D1CC0",
+          "globalHeap": "lbl_8070ADAC",
+          "FreeMem": "fn_80122080",
+          "ReallocMem": "fn_80121FE8",
+          "AllocMem": "fn_80121F08",
+          "ELEM_SIZE": "40",
+          "STAT_ID": "259"
+        }
+      },
+      "SfResGlob_800F6D40": {
+        "start": "0x800F6D40",
+        "end": "0x800F6DDC",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_800F6D40",
+          "globalHeap": "lbl_8070ADAC",
+          "FreeMem": "fn_80122080",
+          "ReallocMem": "fn_80121FE8",
+          "AllocMem": "fn_80121F08",
+          "ELEM_SIZE": "24",
+          "STAT_ID": "259"
+        }
+      },
+      "SfResGlob_800F87D8": {
+        "start": "0x800F87D8",
+        "end": "0x800F8874",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_800F87D8",
+          "globalHeap": "lbl_8070ADAC",
+          "FreeMem": "fn_80122080",
+          "ReallocMem": "fn_80121FE8",
+          "AllocMem": "fn_80121F08",
+          "ELEM_SIZE": "20",
+          "STAT_ID": "2"
+        }
+      },
+      "SfResGlob_80111C58": {
+        "start": "0x80111C58",
+        "end": "0x80111CF4",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_80111C58",
+          "globalHeap": "lbl_8070ADAC",
+          "FreeMem": "fn_80122080",
+          "ReallocMem": "fn_80121FE8",
+          "AllocMem": "fn_80121F08",
+          "ELEM_SIZE": "12",
+          "STAT_ID": "2"
+        }
+      }
+    }
+  }
+}

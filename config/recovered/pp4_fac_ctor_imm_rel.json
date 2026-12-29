@@ -1,0 +1,80 @@
+{
+  "Code/ThirdParty/Gamebryo/ObjectFactoryCreate.cpp": {
+    "module": "rel",
+    "flags": [],
+    "units": {
+      "Fac_fn_1_1A9760": {
+        "start": "0x1a9760",
+        "end": "0x1a97a0",
+        "defines": {
+          "VARIANT_CTOR_IMM": "1",
+          "FUNC_NAME": "fn_1_1A9760",
+          "FLAGS_VAL": "0",
+          "ALLOC_SIZE": "0x80",
+          "CTOR_FN": "fn_1_1A97A8",
+          "CTOR_ARG0": "0"
+        }
+      },
+      "Fac_fn_1_201010": {
+        "start": "0x201010",
+        "end": "0x201050",
+        "defines": {
+          "VARIANT_CTOR_IMM": "1",
+          "FUNC_NAME": "fn_1_201010",
+          "FLAGS_VAL": "0",
+          "ALLOC_SIZE": "0x8",
+          "CTOR_FN": "fn_1_230F30",
+          "CTOR_ARG0": "0"
+        }
+      },
+      "Fac_fn_1_201070": {
+        "start": "0x201070",
+        "end": "0x2010b0",
+        "defines": {
+          "VARIANT_CTOR_IMM": "1",
+          "FUNC_NAME": "fn_1_201070",
+          "FLAGS_VAL": "0",
+          "ALLOC_SIZE": "0x34",
+          "CTOR_FN": "fn_1_22D160",
+          "CTOR_ARG0": "0"
+        }
+      },
+      "Fac_fn_1_2010D0": {
+        "start": "0x2010d0",
+        "end": "0x201110",
+        "defines": {
+          "VARIANT_CTOR_IMM": "1",
+          "FUNC_NAME": "fn_1_2010D0",
+          "FLAGS_VAL": "0",
+          "ALLOC_SIZE": "0x6c",
+          "CTOR_FN": "fn_1_22E14C",
+          "CTOR_ARG0": "0"
+        }
+      },
+      "Fac_fn_1_2013AC": {
+        "start": "0x2013ac",
+        "end": "0x2013ec",
+        "defines": {
+          "VARIANT_CTOR_IMM": "1",
+          "FUNC_NAME": "fn_1_2013AC",
+          "FLAGS_VAL": "0",
+          "ALLOC_SIZE": "0x20",
+          "CTOR_FN": "fn_1_22B39C",
+          "CTOR_ARG0": "0"
+        }
+      },
+      "Fac_fn_1_201884": {
+        "start": "0x201884",
+        "end": "0x2018c4",
+        "defines": {
+          "VARIANT_CTOR_IMM": "1",
+          "FUNC_NAME": "fn_1_201884",
+          "FLAGS_VAL": "0",
+          "ALLOC_SIZE": "0xd94",
+          "CTOR_FN": "fn_1_2312A0",
+          "CTOR_ARG0": "0"
+        }
+      }
+    }
+  }
+}

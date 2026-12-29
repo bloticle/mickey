@@ -1,0 +1,176 @@
+{
+  "Code/ThirdParty/Havok/RefPtrAssign.cpp": {
+    "module": "dol",
+    "flags": [],
+    "units": {
+      "HkRefPtr_801EBB84": {
+        "start": "0x801EBB84",
+        "end": "0x801EBBFC",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_801EBB84",
+          "GetLockMode": "fn_80159BF8",
+          "LockAll": "fn_80159C08",
+          "UnlockAll": "fn_80159C4C",
+          "AddReference": "fn_80159C74",
+          "RemoveReference": "fn_80159CF4",
+          "FIELD_OFF": "44"
+        }
+      },
+      "HkRefPtr_801ECA94": {
+        "start": "0x801ECA94",
+        "end": "0x801ECB0C",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_801ECA94",
+          "GetLockMode": "fn_80159BF8",
+          "LockAll": "fn_80159C08",
+          "UnlockAll": "fn_80159C4C",
+          "AddReference": "fn_80159C74",
+          "RemoveReference": "fn_80159CF4",
+          "FIELD_OFF": "48"
+        }
+      },
+      "HkRefPtr_801ECB0C": {
+        "start": "0x801ECB0C",
+        "end": "0x801ECB84",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_801ECB0C",
+          "GetLockMode": "fn_80159BF8",
+          "LockAll": "fn_80159C08",
+          "UnlockAll": "fn_80159C4C",
+          "AddReference": "fn_80159C74",
+          "RemoveReference": "fn_80159CF4",
+          "FIELD_OFF": "72"
+        }
+      },
+      "HkRefPtr_801ECB84": {
+        "start": "0x801ECB84",
+        "end": "0x801ECBFC",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_801ECB84",
+          "GetLockMode": "fn_80159BF8",
+          "LockAll": "fn_80159C08",
+          "UnlockAll": "fn_80159C4C",
+          "AddReference": "fn_80159C74",
+          "RemoveReference": "fn_80159CF4",
+          "FIELD_OFF": "76"
+        }
+      },
+      "HkRefPtr_801ECBFC": {
+        "start": "0x801ECBFC",
+        "end": "0x801ECC74",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_801ECBFC",
+          "GetLockMode": "fn_80159BF8",
+          "LockAll": "fn_80159C08",
+          "UnlockAll": "fn_80159C4C",
+          "AddReference": "fn_80159C74",
+          "RemoveReference": "fn_80159CF4",
+          "FIELD_OFF": "80"
+        }
+      },
+      "HkRefPtr_801ECC74": {
+        "start": "0x801ECC74",
+        "end": "0x801ECCEC",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_801ECC74",
+          "GetLockMode": "fn_80159BF8",
+          "LockAll": "fn_80159C08",
+          "UnlockAll": "fn_80159C4C",
+          "AddReference": "fn_80159C74",
+          "RemoveReference": "fn_80159CF4",
+          "FIELD_OFF": "84"
+        }
+      },
+      "HkRefPtr_801F18B4": {
+        "start": "0x801F18B4",
+        "end": "0x801F192C",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_801F18B4",
+          "GetLockMode": "fn_80159BF8",
+          "LockAll": "fn_80159C08",
+          "UnlockAll": "fn_80159C4C",
+          "AddReference": "fn_80159C74",
+          "RemoveReference": "fn_80159CF4",
+          "FIELD_OFF": "84"
+        }
+      },
+      "HkRefPtr_801F3A14": {
+        "start": "0x801F3A14",
+        "end": "0x801F3A8C",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_801F3A14",
+          "GetLockMode": "fn_80159BF8",
+          "LockAll": "fn_80159C08",
+          "UnlockAll": "fn_80159C4C",
+          "AddReference": "fn_80159C74",
+          "RemoveReference": "fn_80159CF4",
+          "FIELD_OFF": "24"
+        }
+      },
+      "HkRefPtr_801FD184": {
+        "start": "0x801FD184",
+        "end": "0x801FD1FC",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_801FD184",
+          "GetLockMode": "fn_80159BF8",
+          "LockAll": "fn_80159C08",
+          "UnlockAll": "fn_80159C4C",
+          "AddReference": "fn_80159C74",
+          "RemoveReference": "fn_80159CF4",
+          "FIELD_OFF": "124"
+        }
+      },
+      "HkRefPtr_80227F54": {
+        "start": "0x80227F54",
+        "end": "0x80227FCC",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_80227F54",
+          "GetLockMode": "fn_80159BF8",
+          "LockAll": "fn_80159C08",
+          "UnlockAll": "fn_80159C4C",
+          "AddReference": "fn_80159C74",
+          "RemoveReference": "fn_80159CF4",
+          "FIELD_OFF": "96"
+        }
+      },
+      "HkRefPtr_80227FCC": {
+        "start": "0x80227FCC",
+        "end": "0x80228044",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_80227FCC",
+          "GetLockMode": "fn_80159BF8",
+          "LockAll": "fn_80159C08",
+          "UnlockAll": "fn_80159C4C",
+          "AddReference": "fn_80159C74",
+          "RemoveReference": "fn_80159CF4",
+          "FIELD_OFF": "92"
+        }
+      },
+      "HkRefPtr_80228044": {
+        "start": "0x80228044",
+        "end": "0x802280BC",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_80228044",
+          "GetLockMode": "fn_80159BF8",
+          "LockAll": "fn_80159C08",
+          "UnlockAll": "fn_80159C4C",
+          "AddReference": "fn_80159C74",
+          "RemoveReference": "fn_80159CF4",
+          "FIELD_OFF": "88"
+        }
+      }
+    }
+  }
+}

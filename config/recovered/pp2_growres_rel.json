@@ -1,0 +1,78 @@
+{
+  "Code/Engine/Containers/GrowableArrayReserve.cpp": {
+    "module": "rel",
+    "flags": [],
+    "units": {
+      "GrowRes_7E680": {
+        "start": "0x0007E680",
+        "end": "0x0007E758",
+        "defines": {
+          "Entry": "fn_1_7E680",
+          "ELEM_SIZE": "48",
+          "ReallocateElements": "fn_1_11F86C",
+          "AllocateBytes": "fn_1_11F968"
+        }
+      },
+      "GrowRes_85694": {
+        "start": "0x00085694",
+        "end": "0x0008576C",
+        "defines": {
+          "Entry": "fn_1_85694",
+          "ELEM_SIZE": "80",
+          "ReallocateElements": "fn_1_11E768",
+          "AllocateBytes": "fn_1_11ED54"
+        }
+      },
+      "GrowRes_18FBE4": {
+        "start": "0x0018FBE4",
+        "end": "0x0018FCBC",
+        "defines": {
+          "Entry": "fn_1_18FBE4",
+          "ELEM_SIZE": "24",
+          "ReallocateElements": "fn_1_29FAB0",
+          "AllocateBytes": "fn_1_29FB78"
+        }
+      },
+      "GrowRes_258D14": {
+        "start": "0x00258D14",
+        "end": "0x00258DEC",
+        "defines": {
+          "Entry": "fn_1_258D14",
+          "ELEM_SIZE": "96",
+          "ReallocateElements": "fn_1_2A0330",
+          "AllocateBytes": "fn_1_2A0534"
+        }
+      },
+      "GrowRes_276108": {
+        "start": "0x00276108",
+        "end": "0x002761E0",
+        "defines": {
+          "Entry": "fn_1_276108",
+          "ELEM_SIZE": "40",
+          "ReallocateElements": "fn_1_29FC80",
+          "AllocateBytes": "fn_1_29FDE4"
+        }
+      },
+      "GrowRes_3273EC": {
+        "start": "0x003273EC",
+        "end": "0x003274C4",
+        "defines": {
+          "Entry": "fn_1_3273EC",
+          "ELEM_SIZE": "28",
+          "ReallocateElements": "fn_1_32ED88",
+          "AllocateBytes": "fn_1_32EF4C"
+        }
+      },
+      "GrowRes_3B0F60": {
+        "start": "0x003B0F60",
+        "end": "0x003B1038",
+        "defines": {
+          "Entry": "fn_1_3B0F60",
+          "ELEM_SIZE": "20",
+          "ReallocateElements": "fn_1_3E1B48",
+          "AllocateBytes": "fn_1_3E1C0C"
+        }
+      }
+    }
+  }
+}

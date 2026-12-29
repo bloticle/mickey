@@ -1,0 +1,107 @@
+{
+  "Code/ThirdParty/Gamebryo/ObjectRefPtrDtor.cpp": {
+    "module": "rel",
+    "flags": [],
+    "units": {
+      "GbRefPtrDtor_118C48": {
+        "start": "0x00118C48",
+        "end": "0x00118D08",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_1_118C48",
+          "BaseDtor": "fn_1_198814",
+          "PTR_OFF": "80",
+          "OBJ_SIZE": "88"
+        }
+      },
+      "GbRefPtrDtor_118D08": {
+        "start": "0x00118D08",
+        "end": "0x00118DC8",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_1_118D08",
+          "BaseDtor": "fn_1_198814",
+          "PTR_OFF": "56",
+          "OBJ_SIZE": "116"
+        }
+      },
+      "GbRefPtrDtor_251FCC": {
+        "start": "0x00251FCC",
+        "end": "0x0025208C",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_1_251FCC",
+          "BaseDtor": "fn_1_251EB4",
+          "PTR_OFF": "8",
+          "OBJ_SIZE": "180"
+        }
+      },
+      "GbRefPtrDtor_29C8AC": {
+        "start": "0x0029C8AC",
+        "end": "0x0029C96C",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_1_29C8AC",
+          "BaseDtor": "fn_1_198814",
+          "PTR_OFF": "84",
+          "OBJ_SIZE": "88"
+        }
+      },
+      "GbRefPtrDtor_29CCA0": {
+        "start": "0x0029CCA0",
+        "end": "0x0029CD60",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_1_29CCA0",
+          "BaseDtor": "fn_1_198814",
+          "PTR_OFF": "56",
+          "OBJ_SIZE": "104"
+        }
+      },
+      "GbRefPtrDtor_29D574": {
+        "start": "0x0029D574",
+        "end": "0x0029D634",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_1_29D574",
+          "BaseDtor": "fn_1_198814",
+          "PTR_OFF": "64",
+          "OBJ_SIZE": "68"
+        }
+      },
+      "GbRefPtrDtor_3883E8": {
+        "start": "0x003883E8",
+        "end": "0x003884A8",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_1_3883E8",
+          "BaseDtor": "fn_1_143AC0",
+          "PTR_OFF": "76",
+          "OBJ_SIZE": "116"
+        }
+      },
+      "GbRefPtrDtor_38B31C": {
+        "start": "0x0038B31C",
+        "end": "0x0038B3DC",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_1_38B31C",
+          "BaseDtor": "fn_1_143AC0",
+          "PTR_OFF": "88",
+          "OBJ_SIZE": "104"
+        }
+      },
+      "GbRefPtrDtor_3C1BB0": {
+        "start": "0x003C1BB0",
+        "end": "0x003C1C70",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_1_3C1BB0",
+          "BaseDtor": "fn_1_143AC0",
+          "PTR_OFF": "56",
+          "OBJ_SIZE": "60"
+        }
+      }
+    }
+  }
+}

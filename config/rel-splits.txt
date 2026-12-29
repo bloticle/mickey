@@ -30339,3 +30339,1110 @@ Code/Engine/Events/InitScoreEventBase.cpp:
 
 Code/Engine/Events/EventManager_Dtor.cpp:
     .text start:0x001F4B98 end:0x001F4C00
+
+Code/Engine/Events/CancelQueuedEvents.cpp:
+    .text start:0x001F4870 end:0x001F4950
+
+Code/Game/AI/GuardianController_SetTargetDir.cpp:
+    .text start:0x0007E114 end:0x0007E128
+
+Code/Engine/Objects/FStrMember_57430.cpp:
+    .text start:0x00057430 end:0x00057484
+
+Code/ThirdParty/Gamebryo/ObjDtorMem_7485C.cpp:
+    .text start:0x0007485C end:0x000748C8
+
+Code/Engine/Components/VFltGet_9F2A8.cpp:
+    .text start:0x0009F2A8 end:0x0009F308
+
+Code/Engine/Components/VFltGet_9F308.cpp:
+    .text start:0x0009F308 end:0x0009F368
+
+Code/Engine/Components/VFltGet_9F368.cpp:
+    .text start:0x0009F368 end:0x0009F3C8
+
+Code/Engine/Components/VFltGet_9F3C8.cpp:
+    .text start:0x0009F3C8 end:0x0009F428
+
+Code/Engine/Components/VFltGet_9F428.cpp:
+    .text start:0x0009F428 end:0x0009F488
+
+Code/Engine/Components/VFltGet_9F488.cpp:
+    .text start:0x0009F488 end:0x0009F4E8
+
+Code/Engine/Components/PropClean1_A02C8.cpp:
+    .text start:0x000A02C8 end:0x000A0398
+
+Code/Engine/Objects/FStrGlobal_C9B4C.cpp:
+    .text start:0x000C9B4C end:0x000C9BA4
+
+Code/Engine/Objects/FStrGlobal_CA0C4.cpp:
+    .text start:0x000CA0C4 end:0x000CA11C
+
+Code/Engine/Objects/FStrGlobal_CB1C8.cpp:
+    .text start:0x000CB1C8 end:0x000CB220
+
+Code/Engine/Objects/FStrGlobal_CB978.cpp:
+    .text start:0x000CB978 end:0x000CB9D0
+
+Code/Engine/Objects/FStrGlobal_CBF44.cpp:
+    .text start:0x000CBF44 end:0x000CBF9C
+
+Code/Engine/Objects/FStrGlobal_CD070.cpp:
+    .text start:0x000CD070 end:0x000CD0C8
+
+Code/Engine/Objects/FStrGlobal_CDB20.cpp:
+    .text start:0x000CDB20 end:0x000CDB78
+
+Code/Engine/Objects/FStrGlobal_CF30C.cpp:
+    .text start:0x000CF30C end:0x000CF364
+
+Code/Engine/Objects/FStrGlobal_CF984.cpp:
+    .text start:0x000CF984 end:0x000CF9DC
+
+Code/Engine/Objects/FStrGlobal_EF3C4.cpp:
+    .text start:0x000EF3C4 end:0x000EF41C
+
+Code/Engine/Objects/FStrGlobal_F9F30.cpp:
+    .text start:0x000F9F30 end:0x000F9F88
+
+Code/Engine/Objects/FStrGlobal_FBB04.cpp:
+    .text start:0x000FBB04 end:0x000FBB5C
+
+Code/Engine/Objects/FStrGlobal_10DA98.cpp:
+    .text start:0x0010DA98 end:0x0010DAF0
+
+Code/Engine/Objects/FStrGlobal_1103DC.cpp:
+    .text start:0x001103DC end:0x00110434
+
+Code/Game/SceneApp/Script_SetUnlockedExtra.cpp:
+    .text start:0x0011307C end:0x00113210
+
+Code/ThirdParty/Gamebryo/GbRefPtrDtor_118C48.cpp:
+    .text start:0x00118C48 end:0x00118D08
+
+Code/ThirdParty/Gamebryo/GbRefPtrDtor_118D08.cpp:
+    .text start:0x00118D08 end:0x00118DC8
+
+Code/ThirdParty/Gamebryo/ObjClone_14E848.cpp:
+    .text start:0x0014E848 end:0x0014E8C0
+
+Code/ThirdParty/Gamebryo/GbCreateObj_14E9BC.cpp:
+    .text start:0x0014E9BC end:0x0014EAA8
+
+Code/ThirdParty/Gamebryo/ObjClone_151324.cpp:
+    .text start:0x00151324 end:0x0015139C
+
+Code/ThirdParty/Gamebryo/GbCreateObj_15144C.cpp:
+    .text start:0x0015144C end:0x00151538
+
+Code/ThirdParty/Gamebryo/ObjClone_152E84.cpp:
+    .text start:0x00152E84 end:0x00152EFC
+
+Code/ThirdParty/Gamebryo/GbCreateObj_152FA4.cpp:
+    .text start:0x00152FA4 end:0x00153090
+
+Code/ThirdParty/Gamebryo/ObjClone_153C58.cpp:
+    .text start:0x00153C58 end:0x00153CD0
+
+Code/ThirdParty/Gamebryo/GbCreateObj_153EF0.cpp:
+    .text start:0x00153EF0 end:0x00153FDC
+
+Code/ThirdParty/Gamebryo/ObjClone_1548A4.cpp:
+    .text start:0x001548A4 end:0x0015491C
+
+Code/ThirdParty/Gamebryo/GbCreateObj_1549C8.cpp:
+    .text start:0x001549C8 end:0x00154AB4
+
+Code/ThirdParty/Gamebryo/ObjClone_1E8908.cpp:
+    .text start:0x001E8908 end:0x001E8980
+
+Code/Engine/Objects/FStrMember_1F7ACC.cpp:
+    .text start:0x001F7ACC end:0x001F7B20
+
+Code/Engine/Objects/FStrMember_1F7B20.cpp:
+    .text start:0x001F7B20 end:0x001F7B74
+
+Code/Engine/Objects/FStrMember_1F7B74.cpp:
+    .text start:0x001F7B74 end:0x001F7BC8
+
+Code/Engine/Common/VReadWord_20D0EC.cpp:
+    .text start:0x0020D0EC end:0x0020D130
+
+Code/Engine/Objects/FStrMember_215BAC.cpp:
+    .text start:0x00215BAC end:0x00215C00
+
+Code/Engine/Objects/FStrMember_21EC48.cpp:
+    .text start:0x0021EC48 end:0x0021EC9C
+
+Code/Engine/Objects/FStrMember_21F7B0.cpp:
+    .text start:0x0021F7B0 end:0x0021F804
+
+Code/Engine/Objects/FStrMember_22388C.cpp:
+    .text start:0x0022388C end:0x002238E0
+
+Code/Engine/Objects/FStrMember_2238E0.cpp:
+    .text start:0x002238E0 end:0x00223934
+
+Code/ThirdParty/Havok/HkPushWord_242B24.cpp:
+    .text start:0x00242B24 end:0x00242B9C
+
+Code/ThirdParty/Gamebryo/GbCreateObj_24617C.cpp:
+    .text start:0x0024617C end:0x00246268
+
+Code/ThirdParty/Gamebryo/GbRefPtrDtor_251FCC.cpp:
+    .text start:0x00251FCC end:0x0025208C
+
+Code/ThirdParty/Gamebryo/GbRefPtrDtor_29C8AC.cpp:
+    .text start:0x0029C8AC end:0x0029C96C
+
+Code/ThirdParty/Gamebryo/GbRefPtrDtor_29CCA0.cpp:
+    .text start:0x0029CCA0 end:0x0029CD60
+
+Code/ThirdParty/Gamebryo/GbRefPtrDtor_29D574.cpp:
+    .text start:0x0029D574 end:0x0029D634
+
+Code/Engine/Components/PropClean1_2F8D24.cpp:
+    .text start:0x002F8D24 end:0x002F8DF4
+
+Code/Engine/Components/PropClean1_2F9620.cpp:
+    .text start:0x002F9620 end:0x002F96F0
+
+Code/ThirdParty/Gamebryo/ObjDtorMem_319C14.cpp:
+    .text start:0x00319C14 end:0x00319C80
+
+Code/ThirdParty/Gamebryo/ObjDtorMem_322210.cpp:
+    .text start:0x00322210 end:0x0032227C
+
+Code/ThirdParty/Gamebryo/ObjDtorMem_357BAC.cpp:
+    .text start:0x00357BAC end:0x00357C18
+
+Code/ThirdParty/Gamebryo/ObjDtorMem_358CC4.cpp:
+    .text start:0x00358CC4 end:0x00358D30
+
+Code/Engine/Components/PropClean1_359738.cpp:
+    .text start:0x00359738 end:0x00359808
+
+Code/Engine/Components/PropClean1_35A888.cpp:
+    .text start:0x0035A888 end:0x0035A958
+
+Code/Engine/Components/PropClean1_35B400.cpp:
+    .text start:0x0035B400 end:0x0035B4D0
+
+Code/Engine/Components/PropClean1_35F494.cpp:
+    .text start:0x0035F494 end:0x0035F564
+
+Code/ThirdParty/Gamebryo/ObjDtorMem_361FDC.cpp:
+    .text start:0x00361FDC end:0x00362048
+
+Code/Engine/Components/VFltGet_36CD50.cpp:
+    .text start:0x0036CD50 end:0x0036CDB0
+
+Code/Engine/Components/VFltGet_36D044.cpp:
+    .text start:0x0036D044 end:0x0036D0A4
+
+Code/Engine/Components/VFltGet_36D664.cpp:
+    .text start:0x0036D664 end:0x0036D6C4
+
+Code/Engine/Components/VFltGet_36D6C4.cpp:
+    .text start:0x0036D6C4 end:0x0036D724
+
+Code/ThirdParty/Gamebryo/GbRefPtrDtor_3883E8.cpp:
+    .text start:0x003883E8 end:0x003884A8
+
+Code/ThirdParty/Gamebryo/GbRefPtrDtor_38B31C.cpp:
+    .text start:0x0038B31C end:0x0038B3DC
+
+Code/Engine/Objects/FStrMember_39210C.cpp:
+    .text start:0x0039210C end:0x00392160
+
+Code/Engine/Components/PropClean1_3AF248.cpp:
+    .text start:0x003AF248 end:0x003AF318
+
+Code/ThirdParty/Gamebryo/ObjDtorMem_3B2708.cpp:
+    .text start:0x003B2708 end:0x003B2774
+
+Code/ThirdParty/Gamebryo/GbRefPtrDtor_3C1BB0.cpp:
+    .text start:0x003C1BB0 end:0x003C1C70
+
+Code/Engine/Components/PropClean1_3C517C.cpp:
+    .text start:0x003C517C end:0x003C524C
+
+Code/ThirdParty/Gamebryo/ObjDtorMem_3D2B60.cpp:
+    .text start:0x003D2B60 end:0x003D2BCC
+
+Code/ThirdParty/Gamebryo/ObjDtorMem_3D9C60.cpp:
+    .text start:0x003D9C60 end:0x003D9CCC
+
+Code/Engine/Objects/TwoNameDtor_50AC.cpp:
+    .text start:0x000050AC end:0x00005114
+
+Code/Engine/Objects/ViewerStr_4A7BC.cpp:
+    .text start:0x0004A7BC end:0x0004A870
+
+Code/Engine/Objects/ViewerStr_4CF28.cpp:
+    .text start:0x0004CF28 end:0x0004CFDC
+
+Code/Engine/Objects/ViewerStr_514F8.cpp:
+    .text start:0x000514F8 end:0x000515AC
+
+Code/Engine/Events/DualReg_53D44.cpp:
+    .text start:0x00053D44 end:0x00053D9C
+
+Code/Engine/Objects/ViewerStr_55A94.cpp:
+    .text start:0x00055A94 end:0x00055B48
+
+Code/ThirdParty/Gamebryo/RefPtr3Dtor_56B24.cpp:
+    .text start:0x00056B24 end:0x00056C84
+
+Code/Engine/Events/DualReg_5CE48.cpp:
+    .text start:0x0005CE48 end:0x0005CEA0
+
+Code/Engine/Events/DualReg_68750.cpp:
+    .text start:0x00068750 end:0x000687A8
+
+Code/Engine/Containers/GrowRes_7E680.cpp:
+    .text start:0x0007E680 end:0x0007E758
+
+Code/Engine/Containers/TypedIns_846C4.cpp:
+    .text start:0x000846C4 end:0x000847A4
+
+Code/Engine/Containers/GrowRes_85694.cpp:
+    .text start:0x00085694 end:0x0008576C
+
+Code/Engine/Components/VWordGet_9F4E8.cpp:
+    .text start:0x0009F4E8 end:0x0009F540
+
+Code/Engine/Components/VWordGet_9F5B4.cpp:
+    .text start:0x0009F5B4 end:0x0009F60C
+
+Code/Engine/Components/VWordGet_9F678.cpp:
+    .text start:0x0009F678 end:0x0009F6D0
+
+Code/Engine/Components/VWordGet_9F744.cpp:
+    .text start:0x0009F744 end:0x0009F79C
+
+Code/ThirdParty/Gamebryo/RefPtr3Dtor_EA140.cpp:
+    .text start:0x000EA140 end:0x000EA2A0
+
+Code/ThirdParty/Gamebryo/RefPtr2Dtor_11546C.cpp:
+    .text start:0x0011546C end:0x0011557C
+
+Code/ThirdParty/Gamebryo/RefPtr3Dtor_115F10.cpp:
+    .text start:0x00115F10 end:0x00116070
+
+Code/ThirdParty/Gamebryo/RefPtr3Dtor_116488.cpp:
+    .text start:0x00116488 end:0x001165E8
+
+Code/ThirdParty/Gamebryo/RefPtr2Dtor_118B38.cpp:
+    .text start:0x00118B38 end:0x00118C48
+
+Code/Engine/Objects/PoolAcq_125858.cpp:
+    .text start:0x00125858 end:0x00125920
+
+Code/Engine/Objects/PoolPre_125B5C.cpp:
+    .text start:0x00125B5C end:0x00125CB0
+
+Code/Engine/Objects/PoolAcq_125F08.cpp:
+    .text start:0x00125F08 end:0x00125FD0
+
+Code/Engine/Objects/PoolPre_12620C.cpp:
+    .text start:0x0012620C end:0x00126360
+
+Code/Engine/Objects/PoolAcq_126E64.cpp:
+    .text start:0x00126E64 end:0x00126F2C
+
+Code/Engine/Objects/PoolPre_127168.cpp:
+    .text start:0x00127168 end:0x001272BC
+
+Code/Engine/Objects/PoolAcq_127DF0.cpp:
+    .text start:0x00127DF0 end:0x00127EB8
+
+Code/Engine/Objects/PoolPre_1280F4.cpp:
+    .text start:0x001280F4 end:0x00128248
+
+Code/Engine/Objects/PoolAcq_1284A0.cpp:
+    .text start:0x001284A0 end:0x00128568
+
+Code/Engine/Objects/PoolPre_1287A4.cpp:
+    .text start:0x001287A4 end:0x001288F8
+
+Code/Engine/Objects/PoolAcq_128B50.cpp:
+    .text start:0x00128B50 end:0x00128C18
+
+Code/Engine/Objects/PoolPre_128E54.cpp:
+    .text start:0x00128E54 end:0x00128FA8
+
+Code/Engine/Objects/PoolAcq_129200.cpp:
+    .text start:0x00129200 end:0x001292C8
+
+Code/Engine/Objects/PoolPre_129504.cpp:
+    .text start:0x00129504 end:0x00129658
+
+Code/Engine/Containers/GrowRes_18FBE4.cpp:
+    .text start:0x0018FBE4 end:0x0018FCBC
+
+Code/ThirdParty/Kynapse/KaimReg1_190F7C.cpp:
+    .text start:0x00190F7C end:0x0019106C
+
+Code/ThirdParty/Kynapse/KaimReg1_196380.cpp:
+    .text start:0x00196380 end:0x00196470
+
+Code/ThirdParty/Kynapse/KaimReg1_196CEC.cpp:
+    .text start:0x00196CEC end:0x00196DDC
+
+Code/Engine/Objects/ViewerStr_19E170.cpp:
+    .text start:0x0019E170 end:0x0019E224
+
+Code/Engine/Objects/ViewerStr_1A9C8C.cpp:
+    .text start:0x001A9C8C end:0x001A9D40
+
+Code/Engine/Events/DualReg_1AB3F0.cpp:
+    .text start:0x001AB3F0 end:0x001AB448
+
+Code/Engine/Events/DualReg_1AEF0C.cpp:
+    .text start:0x001AEF0C end:0x001AEF64
+
+Code/Engine/Events/DualReg_1B0A60.cpp:
+    .text start:0x001B0A60 end:0x001B0AB8
+
+Code/Engine/Events/DualReg_1B3E14.cpp:
+    .text start:0x001B3E14 end:0x001B3E6C
+
+Code/ThirdParty/Kynapse/KaimReg1_1BE748.cpp:
+    .text start:0x001BE748 end:0x001BE838
+
+Code/ThirdParty/Kynapse/KaimReg1_1C02C0.cpp:
+    .text start:0x001C02C0 end:0x001C03B0
+
+Code/ThirdParty/Gamebryo/GbProcClone_1E8984.cpp:
+    .text start:0x001E8984 end:0x001E8A60
+
+Code/Engine/Objects/TwoNameDtor_1FECD4.cpp:
+    .text start:0x001FECD4 end:0x001FED3C
+
+Code/Engine/Objects/TwoNameDtor_2269B4.cpp:
+    .text start:0x002269B4 end:0x00226A1C
+
+Code/Engine/Containers/TypedIns_258A00.cpp:
+    .text start:0x00258A00 end:0x00258AE0
+
+Code/Engine/Containers/GrowRes_258D14.cpp:
+    .text start:0x00258D14 end:0x00258DEC
+
+Code/Engine/Containers/TypedIns_275FE0.cpp:
+    .text start:0x00275FE0 end:0x002760C0
+
+Code/Engine/Containers/GrowRes_276108.cpp:
+    .text start:0x00276108 end:0x002761E0
+
+Code/Engine/Objects/TwoNameDtor_27B968.cpp:
+    .text start:0x0027B968 end:0x0027B9D0
+
+Code/Engine/Containers/TypedIns_294838.cpp:
+    .text start:0x00294838 end:0x00294918
+
+Code/ThirdParty/Gamebryo/RefPtr3Dtor_29C96C.cpp:
+    .text start:0x0029C96C end:0x0029CACC
+
+Code/ThirdParty/Gamebryo/RefPtr2Dtor_29D3A4.cpp:
+    .text start:0x0029D3A4 end:0x0029D4B4
+
+Code/ThirdParty/Gamebryo/RefPtr2Dtor_29E254.cpp:
+    .text start:0x0029E254 end:0x0029E364
+
+Code/Engine/Entities/ValHandle_2E05D0.cpp:
+    .text start:0x002E05D0 end:0x002E0650
+
+Code/Engine/Containers/TypedIns_32716C.cpp:
+    .text start:0x0032716C end:0x0032724C
+
+Code/Engine/Containers/GrowRes_3273EC.cpp:
+    .text start:0x003273EC end:0x003274C4
+
+Code/Engine/Entities/ValHandle_3536E4.cpp:
+    .text start:0x003536E4 end:0x00353764
+
+Code/Engine/Entities/ValHandle_3661F4.cpp:
+    .text start:0x003661F4 end:0x00366274
+
+Code/ThirdParty/Gamebryo/RefPtr2Dtor_36BBB0.cpp:
+    .text start:0x0036BBB0 end:0x0036BCC0
+
+Code/Engine/Components/VWordGet_36D724.cpp:
+    .text start:0x0036D724 end:0x0036D77C
+
+Code/Engine/Components/VWordGet_36D77C.cpp:
+    .text start:0x0036D77C end:0x0036D7D4
+
+Code/Engine/Components/VWordGet_36D7D4.cpp:
+    .text start:0x0036D7D4 end:0x0036D82C
+
+Code/Engine/Containers/GrowRes_3B0F60.cpp:
+    .text start:0x003B0F60 end:0x003B1038
+
+Code/ThirdParty/Gamebryo/RefPtr2Dtor_3B5548.cpp:
+    .text start:0x003B5548 end:0x003B5658
+
+Code/Engine/Entities/ValHandle_3C0DFC.cpp:
+    .text start:0x003C0DFC end:0x003C0E7C
+
+Code/Engine/Entities/ValHandle_3C0F18.cpp:
+    .text start:0x003C0F18 end:0x003C0F98
+
+Code/Engine/Entities/ValHandle_3CEC20.cpp:
+    .text start:0x003CEC20 end:0x003CECA0
+
+Code/ThirdParty/Kynapse/KaimReg0_4183D4.cpp:
+    .text start:0x004183D4 end:0x004184B4
+
+Code/ThirdParty/Kynapse/KaimReg0_418DEC.cpp:
+    .text start:0x00418DEC end:0x00418ECC
+
+Code/ThirdParty/Kynapse/KaimReg0_41C0A4.cpp:
+    .text start:0x0041C0A4 end:0x0041C184
+
+Code/ThirdParty/Kynapse/KaimReg0_41E1D8.cpp:
+    .text start:0x0041E1D8 end:0x0041E2B8
+
+Code/ThirdParty/Kynapse/KaimReg1NS_420C68.cpp:
+    .text start:0x00420C68 end:0x00420D58
+
+Code/ThirdParty/Kynapse/KaimReg0_4218AC.cpp:
+    .text start:0x004218AC end:0x0042198C
+
+Code/ThirdParty/Kynapse/KaimReg0_430608.cpp:
+    .text start:0x00430608 end:0x004306E8
+
+Code/ThirdParty/Kynapse/KaimReg1NS_431CA0.cpp:
+    .text start:0x00431CA0 end:0x00431D90
+
+Code/ThirdParty/Kynapse/KaimReg1NS_432840.cpp:
+    .text start:0x00432840 end:0x00432930
+
+Code/ThirdParty/Kynapse/KaimReg0_43ED9C.cpp:
+    .text start:0x0043ED9C end:0x0043EE7C
+
+Code/ThirdParty/Kynapse/KaimReg0_453F20.cpp:
+    .text start:0x00453F20 end:0x00454000
+
+Code/ThirdParty/Kynapse/KaimReg0_460A48.cpp:
+    .text start:0x00460A48 end:0x00460B28
+
+Code/ThirdParty/Kynapse/KaimReg1NS_46A820.cpp:
+    .text start:0x0046A820 end:0x0046A910
+
+Code/ThirdParty/Kynapse/KaimReg0_470B98.cpp:
+    .text start:0x00470B98 end:0x00470C78
+
+Code/ThirdParty/Kynapse/KaimReg0_474BD8.cpp:
+    .text start:0x00474BD8 end:0x00474CB8
+
+Code/ThirdParty/Kynapse/KaimReg0_485D44.cpp:
+    .text start:0x00485D44 end:0x00485E24
+
+Code/ThirdParty/Kynapse/KaimReg1NS_4890A0.cpp:
+    .text start:0x004890A0 end:0x00489190
+
+Code/ThirdParty/Gamebryo/MultiDtor_197C.cpp:
+    .text start:0x0000197C end:0x00001BCC
+
+Code/ThirdParty/Gamebryo/MultiDtor_9E24.cpp:
+    .text start:0x00009E24 end:0x00009EC8
+
+Code/ThirdParty/Gamebryo/MultiDtor_1E6FC.cpp:
+    .text start:0x0001E6FC end:0x0001E844
+
+Code/ThirdParty/Gamebryo/MultiDtor_54D30.cpp:
+    .text start:0x00054D30 end:0x00054DA0
+
+Code/ThirdParty/Gamebryo/MultiDtor_57C9C.cpp:
+    .text start:0x00057C9C end:0x00057E08
+
+Code/ThirdParty/Gamebryo/MultiDtor_5FBB8.cpp:
+    .text start:0x0005FBB8 end:0x0005FEA8
+
+Code/Engine/Common/SimpDtor_B8FD0.cpp:
+    .text start:0x000B8FD0 end:0x000B9038
+
+Code/Engine/Common/SimpDtor_B9EE0.cpp:
+    .text start:0x000B9EE0 end:0x000B9F48
+
+Code/ThirdParty/Gamebryo/MultiDtor_CBA9C.cpp:
+    .text start:0x000CBA9C end:0x000CBD8C
+
+Code/ThirdParty/Gamebryo/MultiDtor_D07B4.cpp:
+    .text start:0x000D07B4 end:0x000D0938
+
+Code/ThirdParty/Gamebryo/MultiDtor_EB3C4.cpp:
+    .text start:0x000EB3C4 end:0x000EB598
+
+Code/ThirdParty/Gamebryo/MultiDtor_EE940.cpp:
+    .text start:0x000EE940 end:0x000EEA18
+
+Code/Engine/Common/SimpDtor_F50C8.cpp:
+    .text start:0x000F50C8 end:0x000F513C
+
+Code/Engine/Common/SimpDtor_10370C.cpp:
+    .text start:0x0010370C end:0x00103780
+
+Code/Engine/Common/SimpDtor_104B0C.cpp:
+    .text start:0x00104B0C end:0x00104B74
+
+Code/Engine/Common/SimpDtor_104DF4.cpp:
+    .text start:0x00104DF4 end:0x00104E5C
+
+Code/Engine/Common/SimpDtor_105514.cpp:
+    .text start:0x00105514 end:0x00105570
+
+Code/ThirdParty/Gamebryo/MultiDtor_1155D8.cpp:
+    .text start:0x001155D8 end:0x00115788
+
+Code/ThirdParty/Gamebryo/MultiDtor_116070.cpp:
+    .text start:0x00116070 end:0x001163B0
+
+Code/ThirdParty/Gamebryo/MultiDtor_117330.cpp:
+    .text start:0x00117330 end:0x0011749C
+
+Code/ThirdParty/Gamebryo/MultiDtor_1174F8.cpp:
+    .text start:0x001174F8 end:0x001176A8
+
+Code/Engine/Common/SimpDtor_11A2EC.cpp:
+    .text start:0x0011A2EC end:0x0011A348
+
+Code/ThirdParty/Gamebryo/MultiDtor_1264A8.cpp:
+    .text start:0x001264A8 end:0x0012662C
+
+Code/Engine/Common/SimpDtor_1483F4.cpp:
+    .text start:0x001483F4 end:0x0014845C
+
+Code/ThirdParty/Gamebryo/MultiDtor_1542A8.cpp:
+    .text start:0x001542A8 end:0x00154318
+
+Code/Engine/Components/VIntProp_186784.cpp:
+    .text start:0x00186784 end:0x0018680C
+
+Code/Engine/Components/VIntProp_18680C.cpp:
+    .text start:0x0018680C end:0x00186894
+
+Code/Engine/Components/VIntProp_187CF4.cpp:
+    .text start:0x00187CF4 end:0x00187D7C
+
+Code/Engine/Components/VIntProp_187D7C.cpp:
+    .text start:0x00187D7C end:0x00187E04
+
+Code/Engine/Components/VIntProp_187E04.cpp:
+    .text start:0x00187E04 end:0x00187E8C
+
+Code/Engine/Common/SimpDtor_1885A4.cpp:
+    .text start:0x001885A4 end:0x00188600
+
+Code/ThirdParty/Gamebryo/MultiDtor_18ACC4.cpp:
+    .text start:0x0018ACC4 end:0x0018AD6C
+
+Code/ThirdParty/Kynapse/KaimReg2_192DC8.cpp:
+    .text start:0x00192DC8 end:0x00192EC8
+
+Code/ThirdParty/Kynapse/KaimReg2_1939A4.cpp:
+    .text start:0x001939A4 end:0x00193AA4
+
+Code/ThirdParty/Gamebryo/MultiDtor_1B65F4.cpp:
+    .text start:0x001B65F4 end:0x001B676C
+
+Code/ThirdParty/Kynapse/KaimReg2_1C8C18.cpp:
+    .text start:0x001C8C18 end:0x001C8D18
+
+Code/ThirdParty/Kynapse/KaimReg2_1CA560.cpp:
+    .text start:0x001CA560 end:0x001CA660
+
+Code/ThirdParty/Kynapse/KaimReg2_1CB404.cpp:
+    .text start:0x001CB404 end:0x001CB504
+
+Code/ThirdParty/Gamebryo/MultiDtor_1D1D28.cpp:
+    .text start:0x001D1D28 end:0x001D1D94
+
+Code/ThirdParty/Gamebryo/MultiDtor_1DA828.cpp:
+    .text start:0x001DA828 end:0x001DA92C
+
+Code/ThirdParty/Gamebryo/MultiDtor_1DB1D4.cpp:
+    .text start:0x001DB1D4 end:0x001DB240
+
+Code/ThirdParty/Gamebryo/MultiDtor_1E440C.cpp:
+    .text start:0x001E440C end:0x001E44D8
+
+Code/ThirdParty/Scaleform/SfSvTail_1F732C.cpp:
+    .text start:0x001F732C end:0x001F733C
+
+Code/ThirdParty/Scaleform/SfSvTail_1F7EDC.cpp:
+    .text start:0x001F7EDC end:0x001F7EEC
+
+Code/ThirdParty/Scaleform/SfSvTail_1F7F74.cpp:
+    .text start:0x001F7F74 end:0x001F7F84
+
+Code/ThirdParty/Scaleform/SfSvTail_1F7F84.cpp:
+    .text start:0x001F7F84 end:0x001F7F94
+
+Code/Engine/Common/SimpDtor_20AC9C.cpp:
+    .text start:0x0020AC9C end:0x0020ACFC
+
+Code/ThirdParty/Gamebryo/MultiDtor_20D498.cpp:
+    .text start:0x0020D498 end:0x0020D510
+
+Code/Engine/Common/SimpDtor_2131A8.cpp:
+    .text start:0x002131A8 end:0x00213204
+
+Code/Engine/Common/SimpDtor_21E5EC.cpp:
+    .text start:0x0021E5EC end:0x0021E648
+
+Code/ThirdParty/Gamebryo/MultiDtor_232EB8.cpp:
+    .text start:0x00232EB8 end:0x00232F38
+
+Code/ThirdParty/Gamebryo/MultiDtor_233318.cpp:
+    .text start:0x00233318 end:0x00233410
+
+Code/Engine/Common/SimpDtor_244814.cpp:
+    .text start:0x00244814 end:0x00244894
+
+Code/Engine/Common/SimpDtor_244964.cpp:
+    .text start:0x00244964 end:0x002449E4
+
+Code/Engine/Common/SimpDtor_2617D0.cpp:
+    .text start:0x002617D0 end:0x0026183C
+
+Code/Engine/Common/SimpDtor_29B370.cpp:
+    .text start:0x0029B370 end:0x0029B42C
+
+Code/Engine/Common/SimpDtor_29B4EC.cpp:
+    .text start:0x0029B4EC end:0x0029B560
+
+Code/ThirdParty/Gamebryo/MultiDtor_29CFB8.cpp:
+    .text start:0x0029CFB8 end:0x0029D0E0
+
+Code/ThirdParty/Gamebryo/MultiDtor_29D1F4.cpp:
+    .text start:0x0029D1F4 end:0x0029D3A4
+
+Code/ThirdParty/Gamebryo/MultiDtor_29D690.cpp:
+    .text start:0x0029D690 end:0x0029DB10
+
+Code/ThirdParty/Gamebryo/MultiDtor_29E648.cpp:
+    .text start:0x0029E648 end:0x0029E6B4
+
+Code/Engine/Common/SimpDtor_2B7BC4.cpp:
+    .text start:0x002B7BC4 end:0x002B7C30
+
+Code/ThirdParty/Gamebryo/MultiDtor_2F62C0.cpp:
+    .text start:0x002F62C0 end:0x002F6364
+
+Code/ThirdParty/Gamebryo/MultiDtor_315D7C.cpp:
+    .text start:0x00315D7C end:0x00315DE8
+
+Code/ThirdParty/Gamebryo/MultiDtor_31B2F0.cpp:
+    .text start:0x0031B2F0 end:0x0031B360
+
+Code/Engine/Common/SimpDtor_3268D4.cpp:
+    .text start:0x003268D4 end:0x00326954
+
+Code/Engine/Components/DCastFlt_34B908.cpp:
+    .text start:0x0034B908 end:0x0034B9C8
+
+Code/Engine/Components/DCastFlt_34B9D0.cpp:
+    .text start:0x0034B9D0 end:0x0034BA90
+
+Code/Engine/Components/DCastFlt_34BA98.cpp:
+    .text start:0x0034BA98 end:0x0034BB58
+
+Code/Engine/Components/DCastFlt_34BF4C.cpp:
+    .text start:0x0034BF4C end:0x0034C00C
+
+Code/ThirdParty/Gamebryo/MultiDtor_366698.cpp:
+    .text start:0x00366698 end:0x003667C4
+
+Code/ThirdParty/Gamebryo/MultiDtor_36E608.cpp:
+    .text start:0x0036E608 end:0x0036E680
+
+Code/ThirdParty/Gamebryo/MultiDtor_3774D4.cpp:
+    .text start:0x003774D4 end:0x0037754C
+
+Code/ThirdParty/Gamebryo/MultiDtor_399888.cpp:
+    .text start:0x00399888 end:0x003998E8
+
+Code/ThirdParty/Gamebryo/MultiDtor_3AAAF8.cpp:
+    .text start:0x003AAAF8 end:0x003AAB64
+
+Code/ThirdParty/Gamebryo/MultiDtor_3B6A80.cpp:
+    .text start:0x003B6A80 end:0x003B6AEC
+
+Code/ThirdParty/Gamebryo/MultiDtor_3C79DC.cpp:
+    .text start:0x003C79DC end:0x003C7A4C
+
+Code/ThirdParty/Kynapse/KaimDual_4592FC.cpp:
+    .text start:0x004592FC end:0x004593A4
+
+Code/ThirdParty/Kynapse/KaimDual_459514.cpp:
+    .text start:0x00459514 end:0x004595BC
+
+Code/ThirdParty/Kynapse/KaimDual_4595C0.cpp:
+    .text start:0x004595C0 end:0x00459668
+
+Code/ThirdParty/Kynapse/KaimDual_45966C.cpp:
+    .text start:0x0045966C end:0x00459714
+
+Code/Engine/Containers/GrowRes_fn_1_1F894.cpp:
+    .text start:0x0001F894 end:0x0001F96C
+
+Code/ThirdParty/Gamebryo/Fac_fn_1_3E280.cpp:
+    .text start:0x0003E280 end:0x0003E2C4
+
+Code/Engine/Containers/GrowRes_fn_1_B05CC.cpp:
+    .text start:0x000B05CC end:0x000B06A4
+
+Code/Engine/Containers/GrowRes_fn_1_105960.cpp:
+    .text start:0x00105960 end:0x00105A38
+
+Code/ThirdParty/Havok/HkDtor_132E84.cpp:
+    .text start:0x00132E84 end:0x00132F40
+
+Code/Engine/Containers/GrowRes_fn_1_1489B0.cpp:
+    .text start:0x001489B0 end:0x00148A88
+
+Code/ThirdParty/Gamebryo/Fac_fn_1_1A9760.cpp:
+    .text start:0x001A9760 end:0x001A97A0
+
+Code/ThirdParty/Gamebryo/Fac_fn_1_1D06F8.cpp:
+    .text start:0x001D06F8 end:0x001D073C
+
+Code/ThirdParty/Gamebryo/Fac_fn_1_1D1B98.cpp:
+    .text start:0x001D1B98 end:0x001D1BDC
+
+Code/ThirdParty/Gamebryo/Fac_fn_1_1D2428.cpp:
+    .text start:0x001D2428 end:0x001D246C
+
+Code/ThirdParty/Havok/HkArrClr_1E021C.cpp:
+    .text start:0x001E021C end:0x001E0290
+
+Code/ThirdParty/Havok/HkDtor_1E0438.cpp:
+    .text start:0x001E0438 end:0x001E04F4
+
+Code/ThirdParty/Gamebryo/Fac_fn_1_201010.cpp:
+    .text start:0x00201010 end:0x00201050
+
+Code/ThirdParty/Gamebryo/Fac_fn_1_201070.cpp:
+    .text start:0x00201070 end:0x002010B0
+
+Code/ThirdParty/Gamebryo/Fac_fn_1_2010D0.cpp:
+    .text start:0x002010D0 end:0x00201110
+
+Code/ThirdParty/Gamebryo/Fac_fn_1_201244.cpp:
+    .text start:0x00201244 end:0x002012D4
+
+Code/ThirdParty/Gamebryo/Fac_fn_1_2013AC.cpp:
+    .text start:0x002013AC end:0x002013EC
+
+Code/ThirdParty/Gamebryo/Fac_fn_1_201884.cpp:
+    .text start:0x00201884 end:0x002018C4
+
+Code/ThirdParty/Havok/HkDtor_21E7EC.cpp:
+    .text start:0x0021E7EC end:0x0021E89C
+
+Code/ThirdParty/Havok/HkDtor_2242DC.cpp:
+    .text start:0x002242DC end:0x00224380
+
+Code/Engine/Containers/GrowRes_fn_1_2274DC.cpp:
+    .text start:0x002274DC end:0x002275B4
+
+Code/ThirdParty/Havok/HkArrClr_2290A0.cpp:
+    .text start:0x002290A0 end:0x00229114
+
+Code/ThirdParty/Havok/HkDtor_23AAB8.cpp:
+    .text start:0x0023AAB8 end:0x0023AB74
+
+Code/ThirdParty/Havok/HkDtor_23CC74.cpp:
+    .text start:0x0023CC74 end:0x0023CD30
+
+Code/ThirdParty/Havok/HkArrClr_23CD90.cpp:
+    .text start:0x0023CD90 end:0x0023CE04
+
+Code/ThirdParty/Havok/HkArrClr_23CFB4.cpp:
+    .text start:0x0023CFB4 end:0x0023D028
+
+Code/ThirdParty/Havok/HkArrClr_23DDDC.cpp:
+    .text start:0x0023DDDC end:0x0023DE50
+
+Code/ThirdParty/Havok/HkDtor_23DF0C.cpp:
+    .text start:0x0023DF0C end:0x0023DF98
+
+Code/ThirdParty/Havok/HkArrClr_23EFF0.cpp:
+    .text start:0x0023EFF0 end:0x0023F064
+
+Code/ThirdParty/Havok/HkDtor_23FF78.cpp:
+    .text start:0x0023FF78 end:0x00240034
+
+Code/ThirdParty/Havok/HkArrClr_2418F4.cpp:
+    .text start:0x002418F4 end:0x00241968
+
+Code/ThirdParty/Gamebryo/Fac_fn_1_24D458.cpp:
+    .text start:0x0024D458 end:0x0024D49C
+
+Code/Engine/Containers/GrowRes_fn_1_281920.cpp:
+    .text start:0x00281920 end:0x002819F8
+
+Code/Engine/Containers/GrowRes_fn_1_290670.cpp:
+    .text start:0x00290670 end:0x00290748
+
+Code/ThirdParty/Havok/HkDtor_29B738.cpp:
+    .text start:0x0029B738 end:0x0029B7C8
+
+Code/ThirdParty/Havok/HkDtor_29BFA4.cpp:
+    .text start:0x0029BFA4 end:0x0029C058
+
+Code/ThirdParty/Havok/HkDtor_29C30C.cpp:
+    .text start:0x0029C30C end:0x0029C380
+
+Code/ThirdParty/Havok/HkArrClr_37B024.cpp:
+    .text start:0x0037B024 end:0x0037B098
+
+Code/Engine/Containers/GrowRes_fn_1_3D1934.cpp:
+    .text start:0x003D1934 end:0x003D1A0C
+
+Code/ThirdParty/Gamebryo/ExtDtor_fn_1_24A48.cpp:
+    .text start:0x00024A48 end:0x00024AB0
+
+Code/ThirdParty/Gamebryo/ArrDelDtor_fn_1_24AB0.cpp:
+    .text start:0x00024AB0 end:0x00024B20
+
+Code/ThirdParty/Gamebryo/ExtDtor_fn_1_24C9C.cpp:
+    .text start:0x00024C9C end:0x00024D04
+
+Code/ThirdParty/Gamebryo/ArrDelDtor_fn_1_24D04.cpp:
+    .text start:0x00024D04 end:0x00024D74
+
+Code/ThirdParty/Gamebryo/ExtDtor_fn_1_7F848.cpp:
+    .text start:0x0007F848 end:0x0007F8C0
+
+Code/ThirdParty/Gamebryo/ExtDtor_fn_1_113890.cpp:
+    .text start:0x00113890 end:0x001138F0
+
+Code/ThirdParty/Gamebryo/ExtDtor_fn_1_115010.cpp:
+    .text start:0x00115010 end:0x00115174
+
+Code/ThirdParty/Gamebryo/ExtDtor_fn_1_115DF4.cpp:
+    .text start:0x00115DF4 end:0x00115F10
+
+Code/ThirdParty/Gamebryo/ExtDtor_fn_1_1163B0.cpp:
+    .text start:0x001163B0 end:0x00116488
+
+Code/ThirdParty/Gamebryo/ExtDtor_fn_1_118978.cpp:
+    .text start:0x00118978 end:0x00118ADC
+
+Code/ThirdParty/Gamebryo/ExtDtor_fn_1_1190F8.cpp:
+    .text start:0x001190F8 end:0x001191F4
+
+Code/ThirdParty/Gamebryo/ExtDtor_fn_1_1191F4.cpp:
+    .text start:0x001191F4 end:0x0011926C
+
+Code/ThirdParty/Gamebryo/ExtDtor_fn_1_11A11C.cpp:
+    .text start:0x0011A11C end:0x0011A1A4
+
+Code/ThirdParty/Gamebryo/ExtDtor_fn_1_11A1A4.cpp:
+    .text start:0x0011A1A4 end:0x0011A22C
+
+Code/ThirdParty/Gamebryo/ExtDtor_fn_1_11A348.cpp:
+    .text start:0x0011A348 end:0x0011A420
+
+Code/ThirdParty/Gamebryo/ExtDtor_fn_1_12E064.cpp:
+    .text start:0x0012E064 end:0x0012E0C4
+
+Code/ThirdParty/Gamebryo/ExtDtor_fn_1_14374C.cpp:
+    .text start:0x0014374C end:0x001437B4
+
+Code/ThirdParty/Gamebryo/ExtDtor_fn_1_14E508.cpp:
+    .text start:0x0014E508 end:0x0014E578
+
+Code/ThirdParty/Gamebryo/ExtDtor_fn_1_152A88.cpp:
+    .text start:0x00152A88 end:0x00152AFC
+
+Code/ThirdParty/Scaleform/PairDtorN_opdel_fn_1_1669DC.cpp:
+    .text start:0x001669DC end:0x00166A68
+
+Code/ThirdParty/Gamebryo/ExtDtor_fn_1_173BA8.cpp:
+    .text start:0x00173BA8 end:0x00173C1C
+
+Code/ThirdParty/Scaleform/PairDtorN_opdel_fn_1_1838E8.cpp:
+    .text start:0x001838E8 end:0x00183940
+
+Code/ThirdParty/Gamebryo/ExtDtor_fn_1_1977F8.cpp:
+    .text start:0x001977F8 end:0x00197858
+
+Code/ThirdParty/Gamebryo/ExtDtor_fn_1_1D5D5C.cpp:
+    .text start:0x001D5D5C end:0x001D5DC0
+
+Code/ThirdParty/Gamebryo/ExtDtor_fn_1_1D8668.cpp:
+    .text start:0x001D8668 end:0x001D86C8
+
+Code/ThirdParty/Gamebryo/ExtDtor_fn_1_1D982C.cpp:
+    .text start:0x001D982C end:0x001D98A4
+
+Code/ThirdParty/Gamebryo/ExtDtor_fn_1_1D9EF0.cpp:
+    .text start:0x001D9EF0 end:0x001D9F50
+
+Code/ThirdParty/Gamebryo/ExtDtor_fn_1_1DCF68.cpp:
+    .text start:0x001DCF68 end:0x001DCFD4
+
+Code/ThirdParty/Gamebryo/ExtDtor_fn_1_1F6740.cpp:
+    .text start:0x001F6740 end:0x001F67E8
+
+Code/ThirdParty/Gamebryo/ExtDtor_fn_1_202E1C.cpp:
+    .text start:0x00202E1C end:0x00202F98
+
+Code/ThirdParty/Scaleform/PairDtorN_opdel_fn_1_20D900.cpp:
+    .text start:0x0020D900 end:0x0020D964
+
+Code/ThirdParty/Gamebryo/ExtDtor_fn_1_21BB1C.cpp:
+    .text start:0x0021BB1C end:0x0021BC3C
+
+Code/ThirdParty/Havok/HkExtDtor_fn_1_22A4D0.cpp:
+    .text start:0x0022A4D0 end:0x0022A548
+
+Code/ThirdParty/Havok/HkExtDtor_fn_1_23DBFC.cpp:
+    .text start:0x0023DBFC end:0x0023DC78
+
+Code/ThirdParty/Havok/HkExtDtor_fn_1_23DC78.cpp:
+    .text start:0x0023DC78 end:0x0023DCF8
+
+Code/ThirdParty/Scaleform/PairDtorN_opdel_fn_1_26EC0C.cpp:
+    .text start:0x0026EC0C end:0x0026EC74
+
+Code/ThirdParty/Gamebryo/ExtDtor_fn_1_29B824.cpp:
+    .text start:0x0029B824 end:0x0029B894
+
+Code/ThirdParty/Gamebryo/ExtDtor_fn_1_29EE58.cpp:
+    .text start:0x0029EE58 end:0x0029EEF8
+
+Code/ThirdParty/Gamebryo/ExtDtor_fn_1_2DD994.cpp:
+    .text start:0x002DD994 end:0x002DD9F8
+
+Code/ThirdParty/Gamebryo/ExtDtor_fn_1_2DE1EC.cpp:
+    .text start:0x002DE1EC end:0x002DE348
+
+Code/ThirdParty/Gamebryo/ExtDtor_fn_1_2E3CD4.cpp:
+    .text start:0x002E3CD4 end:0x002E3DA0
+
+Code/ThirdParty/Gamebryo/ExtDtor_fn_1_2FBFA0.cpp:
+    .text start:0x002FBFA0 end:0x002FC018
+
+Code/ThirdParty/Gamebryo/ExtDtor_fn_1_2FE088.cpp:
+    .text start:0x002FE088 end:0x002FE100
+
+Code/ThirdParty/Gamebryo/ExtDtor_fn_1_3149F4.cpp:
+    .text start:0x003149F4 end:0x00314ACC
+
+Code/ThirdParty/Gamebryo/ExtDtor_fn_1_325D34.cpp:
+    .text start:0x00325D34 end:0x00325DB8
+
+Code/ThirdParty/Gamebryo/ExtDtor_fn_1_32B5EC.cpp:
+    .text start:0x0032B5EC end:0x0032B668
+
+Code/ThirdParty/Gamebryo/ExtDtor_fn_1_3329D8.cpp:
+    .text start:0x003329D8 end:0x00332ADC
+
+Code/ThirdParty/Gamebryo/ExtDtor_fn_1_38D1F4.cpp:
+    .text start:0x0038D1F4 end:0x0038D26C
+
+Code/ThirdParty/Havok/HkExtDtor_fn_1_392BC0.cpp:
+    .text start:0x00392BC0 end:0x00392C34
+
+Code/ThirdParty/Gamebryo/ExtDtor_fn_1_3CE440.cpp:
+    .text start:0x003CE440 end:0x003CE4A4
+
+Code/ThirdParty/Gamebryo/ExtDtor_fn_1_3D44AC.cpp:
+    .text start:0x003D44AC end:0x003D4530
+
+Code/ThirdParty/Gamebryo/ExtDtor_fn_1_3D7A60.cpp:
+    .text start:0x003D7A60 end:0x003D7AD8
+
+Code/ThirdParty/Scaleform/PairDtorN_opdel_fn_1_3F2C1C.cpp:
+    .text start:0x003F2C1C end:0x003F2C8C
+
+Code/ThirdParty/Scaleform/PairDtorN_opdel_fn_1_3F5380.cpp:
+    .text start:0x003F5380 end:0x003F53F4
+
+Code/Engine/Objects/CompFac_fn_1_69BE0.cpp:
+    .text start:0x00069BE0 end:0x00069C74
+
+Code/Engine/Objects/CompFac_fn_1_762D4.cpp:
+    .text start:0x000762D4 end:0x00076374
+
+Code/Engine/Objects/CompFac_fn_1_A0D68.cpp:
+    .text start:0x000A0D68 end:0x000A0DFC
+
+Code/Engine/Objects/CompFac_fn_1_C916C.cpp:
+    .text start:0x000C916C end:0x000C9208
+
+Code/Engine/Objects/CompFac_fn_1_201B0C.cpp:
+    .text start:0x00201B0C end:0x00201B9C
+
+Code/Engine/Objects/CompFac_fn_1_201CFC.cpp:
+    .text start:0x00201CFC end:0x00201D8C
+
+Code/Engine/Objects/CompFac_fn_1_201D8C.cpp:
+    .text start:0x00201D8C end:0x00201E2C
+
+Code/Engine/Objects/CompFac_fn_1_20225C.cpp:
+    .text start:0x0020225C end:0x002022EC
+
+Code/Engine/Objects/CompFac_fn_1_203854.cpp:
+    .text start:0x00203854 end:0x002038E4
+
+Code/Engine/Objects/CompFac_fn_1_203AE4.cpp:
+    .text start:0x00203AE4 end:0x00203B64
+
+Code/Engine/Objects/CompFac_fn_1_203C50.cpp:
+    .text start:0x00203C50 end:0x00203CE0
+
+Code/Engine/Objects/CompFac_fn_1_203CE0.cpp:
+    .text start:0x00203CE0 end:0x00203D7C
+
+Code/Engine/Objects/CompFac_fn_1_203D7C.cpp:
+    .text start:0x00203D7C end:0x00203E2C
+
+Code/Engine/Objects/CompFac_fn_1_204970.cpp:
+    .text start:0x00204970 end:0x00204A08
+
+Code/Engine/Objects/CompFac_fn_1_204A50.cpp:
+    .text start:0x00204A50 end:0x00204ADC
+
+Code/Engine/Objects/CompFac_fn_1_204ADC.cpp:
+    .text start:0x00204ADC end:0x00204B78
+
+Code/Engine/Objects/CompFac_fn_1_206070.cpp:
+    .text start:0x00206070 end:0x00206108
+
+Code/Engine/Objects/CompFac_fn_1_208124.cpp:
+    .text start:0x00208124 end:0x002081BC
+
+Code/Engine/Objects/CompFac_fn_1_2F8E10.cpp:
+    .text start:0x002F8E10 end:0x002F8EA4
+
+Code/Engine/Objects/CompFac_fn_1_31B25C.cpp:
+    .text start:0x0031B25C end:0x0031B2F0
+
+Code/Engine/Objects/CompFac_fn_1_342FA8.cpp:
+    .text start:0x00342FA8 end:0x00343048
+
+Code/Engine/Objects/CompFac_fn_1_34D3D4.cpp:
+    .text start:0x0034D3D4 end:0x0034D468
+
+Code/Engine/Objects/CompFac_fn_1_37025C.cpp:
+    .text start:0x0037025C end:0x003702F8
+
+Code/Engine/Objects/CompFac_fn_1_3AA46C.cpp:
+    .text start:0x003AA46C end:0x003AA508
+
+Code/Engine/Objects/CompFac_fn_1_3B07D4.cpp:
+    .text start:0x003B07D4 end:0x003B0858
+
+Code/Engine/Objects/CompFac_fn_1_3B3D00.cpp:
+    .text start:0x003B3D00 end:0x003B3D9C
+
+Code/Engine/Objects/CompFac_fn_1_3D5310.cpp:
+    .text start:0x003D5310 end:0x003D53A0

@@ -1,0 +1,207 @@
+{
+  "Code/ThirdParty/Scaleform/ArrayReserve.cpp": {
+    "module": "dol",
+    "flags": [
+      "-O4,s",
+      "-use_lmw_stmw",
+      "on"
+    ],
+    "units": {
+      "SfArrReserve_80054FB8": {
+        "start": "0x80054FB8",
+        "end": "0x80055054",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_80054FB8",
+          "FreeMem": "fn_80122080",
+          "ReallocMem": "fn_80121FE8",
+          "AllocMem": "fn_80122134",
+          "ELEM_SIZE": "12",
+          "STAT_ID": "2"
+        }
+      },
+      "SfArrReserve_8005B5AC": {
+        "start": "0x8005B5AC",
+        "end": "0x8005B648",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_8005B5AC",
+          "FreeMem": "fn_80122080",
+          "ReallocMem": "fn_80121FE8",
+          "AllocMem": "fn_80121F08",
+          "ELEM_SIZE": "84",
+          "STAT_ID": "2"
+        }
+      },
+      "SfArrReserve_8005BDA0": {
+        "start": "0x8005BDA0",
+        "end": "0x8005BE3C",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_8005BDA0",
+          "FreeMem": "fn_80122080",
+          "ReallocMem": "fn_80121FE8",
+          "AllocMem": "fn_80121F08",
+          "ELEM_SIZE": "44",
+          "STAT_ID": "2"
+        }
+      },
+      "SfArrReserve_800777B8": {
+        "start": "0x800777B8",
+        "end": "0x80077854",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_800777B8",
+          "FreeMem": "fn_80122080",
+          "ReallocMem": "fn_80121FE8",
+          "AllocMem": "fn_80122134",
+          "ELEM_SIZE": "40",
+          "STAT_ID": "2"
+        }
+      },
+      "SfArrReserve_800A1DBC": {
+        "start": "0x800A1DBC",
+        "end": "0x800A1E58",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_800A1DBC",
+          "FreeMem": "fn_80122080",
+          "ReallocMem": "fn_80121FE8",
+          "AllocMem": "fn_80122134",
+          "ELEM_SIZE": "76",
+          "STAT_ID": "258"
+        }
+      },
+      "SfArrReserve_800AD63C": {
+        "start": "0x800AD63C",
+        "end": "0x800AD6D8",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_800AD63C",
+          "FreeMem": "fn_80122080",
+          "ReallocMem": "fn_80121FE8",
+          "AllocMem": "fn_80122134",
+          "ELEM_SIZE": "24",
+          "STAT_ID": "259"
+        }
+      },
+      "SfArrReserve_800ADA4C": {
+        "start": "0x800ADA4C",
+        "end": "0x800ADAE8",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_800ADA4C",
+          "FreeMem": "fn_80122080",
+          "ReallocMem": "fn_80121FE8",
+          "AllocMem": "fn_80122134",
+          "ELEM_SIZE": "40",
+          "STAT_ID": "259"
+        }
+      },
+      "SfArrReserve_800B0778": {
+        "start": "0x800B0778",
+        "end": "0x800B0814",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_800B0778",
+          "FreeMem": "fn_80122080",
+          "ReallocMem": "fn_80121FE8",
+          "AllocMem": "fn_80122134",
+          "ELEM_SIZE": "40",
+          "STAT_ID": "131"
+        }
+      },
+      "SfArrReserve_800B3710": {
+        "start": "0x800B3710",
+        "end": "0x800B37AC",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_800B3710",
+          "FreeMem": "fn_80122080",
+          "ReallocMem": "fn_80121FE8",
+          "AllocMem": "fn_80122134",
+          "ELEM_SIZE": "28",
+          "STAT_ID": "194"
+        }
+      },
+      "SfArrReserve_800B3920": {
+        "start": "0x800B3920",
+        "end": "0x800B39BC",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_800B3920",
+          "FreeMem": "fn_80122080",
+          "ReallocMem": "fn_80121FE8",
+          "AllocMem": "fn_80122134",
+          "ELEM_SIZE": "36",
+          "STAT_ID": "194"
+        }
+      },
+      "SfArrReserve_800D351C": {
+        "start": "0x800D351C",
+        "end": "0x800D35B8",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_800D351C",
+          "FreeMem": "fn_80122080",
+          "ReallocMem": "fn_80121FE8",
+          "AllocMem": "fn_80122134",
+          "ELEM_SIZE": "20",
+          "STAT_ID": "2"
+        }
+      },
+      "SfArrReserve_800D36F8": {
+        "start": "0x800D36F8",
+        "end": "0x800D3794",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_800D36F8",
+          "FreeMem": "fn_80122080",
+          "ReallocMem": "fn_80121FE8",
+          "AllocMem": "fn_80122134",
+          "ELEM_SIZE": "88",
+          "STAT_ID": "132"
+        }
+      },
+      "SfArrReserve_800D3AD4": {
+        "start": "0x800D3AD4",
+        "end": "0x800D3B70",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_800D3AD4",
+          "FreeMem": "fn_80122080",
+          "ReallocMem": "fn_80121FE8",
+          "AllocMem": "fn_80122134",
+          "ELEM_SIZE": "340",
+          "STAT_ID": "2"
+        }
+      },
+      "SfArrReserve_800D3E7C": {
+        "start": "0x800D3E7C",
+        "end": "0x800D3F18",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_800D3E7C",
+          "FreeMem": "fn_80122080",
+          "ReallocMem": "fn_80121FE8",
+          "AllocMem": "fn_80122134",
+          "ELEM_SIZE": "24",
+          "STAT_ID": "2"
+        }
+      },
+      "SfArrReserve_800D7140": {
+        "start": "0x800D7140",
+        "end": "0x800D71DC",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_800D7140",
+          "FreeMem": "fn_80122080",
+          "ReallocMem": "fn_80121FE8",
+          "AllocMem": "fn_80122134",
+          "ELEM_SIZE": "36",
+          "STAT_ID": "2"
+        }
+      }
+    }
+  }
+}

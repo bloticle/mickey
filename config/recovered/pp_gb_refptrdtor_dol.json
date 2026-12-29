@@ -1,0 +1,96 @@
+{
+  "Code/ThirdParty/Gamebryo/ObjectRefPtrDtor.cpp": {
+    "module": "dol",
+    "flags": [],
+    "units": {
+      "GbRefPtrDtor_803D507C": {
+        "start": "0x803D507C",
+        "end": "0x803D513C",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_803D507C",
+          "BaseDtor": "fn_803F67D0",
+          "PTR_OFF": "36",
+          "OBJ_SIZE": "40"
+        }
+      },
+      "GbRefPtrDtor_803D5EDC": {
+        "start": "0x803D5EDC",
+        "end": "0x803D5F9C",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_803D5EDC",
+          "BaseDtor": "fn_803F6A8C",
+          "PTR_OFF": "16",
+          "OBJ_SIZE": "24"
+        }
+      },
+      "GbRefPtrDtor_803D95F4": {
+        "start": "0x803D95F4",
+        "end": "0x803D96B4",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_803D95F4",
+          "BaseDtor": "fn_803F6A8C",
+          "PTR_OFF": "28",
+          "OBJ_SIZE": "36"
+        }
+      },
+      "GbRefPtrDtor_80409F84": {
+        "start": "0x80409F84",
+        "end": "0x8040A044",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_80409F84",
+          "BaseDtor": "fn_803F6A8C",
+          "PTR_OFF": "24",
+          "OBJ_SIZE": "32"
+        }
+      },
+      "GbRefPtrDtor_80424C60": {
+        "start": "0x80424C60",
+        "end": "0x80424D20",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_80424C60",
+          "BaseDtor": "fn_803F6A8C",
+          "PTR_OFF": "44",
+          "OBJ_SIZE": "60"
+        }
+      },
+      "GbRefPtrDtor_80439654": {
+        "start": "0x80439654",
+        "end": "0x80439714",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_80439654",
+          "BaseDtor": "fn_80435D10",
+          "PTR_OFF": "12",
+          "OBJ_SIZE": "16"
+        }
+      },
+      "GbRefPtrDtor_80442730": {
+        "start": "0x80442730",
+        "end": "0x804427F0",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_80442730",
+          "BaseDtor": "fn_8047AF1C",
+          "PTR_OFF": "16",
+          "OBJ_SIZE": "20"
+        }
+      },
+      "GbRefPtrDtor_804BF0DC": {
+        "start": "0x804BF0DC",
+        "end": "0x804BF19C",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_804BF0DC",
+          "BaseDtor": "fn_8047AF1C",
+          "PTR_OFF": "48",
+          "OBJ_SIZE": "52"
+        }
+      }
+    }
+  }
+}

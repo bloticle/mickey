@@ -1,0 +1,387 @@
+{
+  "Code/ThirdParty/Gamebryo/RTTIInit.cpp": {
+    "module": "dol",
+    "flags": [
+      "-DVARIANT_RTTI_ONLY"
+    ],
+    "units": {
+      "RTTIInit_803C45DC": {
+        "start": "0x803C45DC",
+        "end": "0x803C45FC",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_803C45DC",
+          "rttiObj": "lbl_80717B38",
+          "rttiBase": "lbl_80765AF8",
+          "namePool": "lbl_80691278",
+          "NAME_OFF": "51",
+          "NiRTTI_Ctor": "fn_8048A274"
+        }
+      },
+      "RTTIInit_803C6234": {
+        "start": "0x803C6234",
+        "end": "0x803C6254",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_803C6234",
+          "rttiObj": "lbl_80717B70",
+          "rttiBase": "lbl_80717B78",
+          "namePool": "lbl_80691350",
+          "NAME_OFF": "31",
+          "NiRTTI_Ctor": "fn_8048A274"
+        }
+      },
+      "RTTIInit_803C9C9C": {
+        "start": "0x803C9C9C",
+        "end": "0x803C9CBC",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_803C9C9C",
+          "rttiObj": "lbl_80717BD8",
+          "rttiBase": "lbl_80717B78",
+          "namePool": "lbl_806914E0",
+          "NAME_OFF": "49",
+          "NiRTTI_Ctor": "fn_8048A274"
+        }
+      },
+      "RTTIInit_803CC34C": {
+        "start": "0x803CC34C",
+        "end": "0x803CC36C",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_803CC34C",
+          "rttiObj": "lbl_80717C10",
+          "rttiBase": "lbl_80717C28",
+          "namePool": "lbl_80691578",
+          "NAME_OFF": "13",
+          "NiRTTI_Ctor": "fn_8048A274"
+        }
+      },
+      "RTTIInit_803CEAC4": {
+        "start": "0x803CEAC4",
+        "end": "0x803CEAE4",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_803CEAC4",
+          "rttiObj": "lbl_80717C28",
+          "rttiBase": "lbl_80718028",
+          "namePool": "lbl_80691618",
+          "NAME_OFF": "122",
+          "NiRTTI_Ctor": "fn_8048A274"
+        }
+      },
+      "RTTIInit_803CF264": {
+        "start": "0x803CF264",
+        "end": "0x803CF284",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_803CF264",
+          "rttiObj": "lbl_80717C30",
+          "rttiBase": "lbl_80717C28",
+          "namePool": "lbl_806916B0",
+          "NAME_OFF": "15",
+          "NiRTTI_Ctor": "fn_8048A274"
+        }
+      },
+      "RTTIInit_803FCA4C": {
+        "start": "0x803FCA4C",
+        "end": "0x803FCA6C",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_803FCA4C",
+          "rttiObj": "lbl_80718158",
+          "rttiBase": "lbl_80718028",
+          "namePool": "lbl_806924B0",
+          "NAME_OFF": "11",
+          "NiRTTI_Ctor": "fn_8048A274"
+        }
+      },
+      "RTTIInit_80446FFC": {
+        "start": "0x80446FFC",
+        "end": "0x8044701C",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_80446FFC",
+          "rttiObj": "lbl_80719318",
+          "rttiBase": "lbl_80765AF8",
+          "namePool": "lbl_806953C0",
+          "NAME_OFF": "957",
+          "NiRTTI_Ctor": "fn_8048A274"
+        }
+      },
+      "RTTIInit_8044B878": {
+        "start": "0x8044B878",
+        "end": "0x8044B898",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_8044B878",
+          "rttiObj": "lbl_80719358",
+          "rttiBase": "lbl_80765AE0",
+          "namePool": "lbl_80695A34",
+          "NAME_OFF": "123",
+          "NiRTTI_Ctor": "fn_8048A274"
+        }
+      },
+      "RTTIInit_8044DB7C": {
+        "start": "0x8044DB7C",
+        "end": "0x8044DB9C",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_8044DB7C",
+          "rttiObj": "lbl_80719370",
+          "rttiBase": "lbl_807192E0",
+          "namePool": "lbl_80695B4C",
+          "NAME_OFF": "99",
+          "NiRTTI_Ctor": "fn_8048A274"
+        }
+      },
+      "RTTIInit_80468CBC": {
+        "start": "0x80468CBC",
+        "end": "0x80468CDC",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_80468CBC",
+          "rttiObj": "lbl_80719498",
+          "rttiBase": "lbl_80719538",
+          "namePool": "lbl_80695ED0",
+          "NAME_OFF": "531",
+          "NiRTTI_Ctor": "fn_8048A274"
+        }
+      },
+      "RTTIInit_8046C0AC": {
+        "start": "0x8046C0AC",
+        "end": "0x8046C0CC",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_8046C0AC",
+          "rttiObj": "lbl_80719538",
+          "rttiBase": "lbl_80765A28",
+          "namePool": "lbl_80696250",
+          "NAME_OFF": "256",
+          "NiRTTI_Ctor": "fn_8048A274"
+        }
+      },
+      "RTTIInit_80472574": {
+        "start": "0x80472574",
+        "end": "0x80472594",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_80472574",
+          "rttiObj": "lbl_80765600",
+          "rttiBase": "lbl_807194B8",
+          "namePool": "lbl_80696434",
+          "NAME_OFF": "33",
+          "NiRTTI_Ctor": "fn_8048A274"
+        }
+      },
+      "RTTIInit_8047D660": {
+        "start": "0x8047D660",
+        "end": "0x8047D680",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_8047D660",
+          "rttiObj": "lbl_80765B00",
+          "rttiBase": "lbl_80765AF8",
+          "namePool": "lbl_80696A10",
+          "NAME_OFF": "25",
+          "NiRTTI_Ctor": "fn_8048A274"
+        }
+      },
+      "RTTIInit_8048490C": {
+        "start": "0x8048490C",
+        "end": "0x8048492C",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_8048490C",
+          "rttiObj": "lbl_80765B88",
+          "rttiBase": "lbl_80765AF8",
+          "namePool": "lbl_80696B08",
+          "NAME_OFF": "155",
+          "NiRTTI_Ctor": "fn_8048A274"
+        }
+      },
+      "RTTIInit_80485B78": {
+        "start": "0x80485B78",
+        "end": "0x80485B98",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_80485B78",
+          "rttiObj": "lbl_80765B98",
+          "rttiBase": "lbl_80765AF8",
+          "namePool": "lbl_80696BC8",
+          "NAME_OFF": "73",
+          "NiRTTI_Ctor": "fn_8048A274"
+        }
+      },
+      "RTTIInit_8048AAD0": {
+        "start": "0x8048AAD0",
+        "end": "0x8048AAF0",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_8048AAD0",
+          "rttiObj": "lbl_807671A0",
+          "rttiBase": "lbl_807655F0",
+          "namePool": "lbl_80696D50",
+          "NAME_OFF": "45",
+          "NiRTTI_Ctor": "fn_8048A274"
+        }
+      },
+      "RTTIInit_8048CBE8": {
+        "start": "0x8048CBE8",
+        "end": "0x8048CC08",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_8048CBE8",
+          "rttiObj": "lbl_807671F0",
+          "rttiBase": "lbl_807192E0",
+          "namePool": "lbl_80696DE0",
+          "NAME_OFF": "40",
+          "NiRTTI_Ctor": "fn_8048A274"
+        }
+      },
+      "RTTIInit_8048D6B4": {
+        "start": "0x8048D6B4",
+        "end": "0x8048D6D4",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_8048D6B4",
+          "rttiObj": "lbl_80767230",
+          "rttiBase": "lbl_80765AF8",
+          "namePool": "lbl_80696E58",
+          "NAME_OFF": "44",
+          "NiRTTI_Ctor": "fn_8048A274"
+        }
+      },
+      "RTTIInit_804A9844": {
+        "start": "0x804A9844",
+        "end": "0x804A9864",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_804A9844",
+          "rttiObj": "lbl_807677D0",
+          "rttiBase": "lbl_80767180",
+          "namePool": "lbl_80698008",
+          "NAME_OFF": "64",
+          "NiRTTI_Ctor": "fn_8048A274"
+        }
+      },
+      "RTTIInit_804B5484": {
+        "start": "0x804B5484",
+        "end": "0x804B54A4",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_804B5484",
+          "rttiObj": "lbl_80767878",
+          "rttiBase": "lbl_80719508",
+          "namePool": "lbl_80698420",
+          "NAME_OFF": "10",
+          "NiRTTI_Ctor": "fn_8048A274"
+        }
+      },
+      "RTTIInit_804B6244": {
+        "start": "0x804B6244",
+        "end": "0x804B6264",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_804B6244",
+          "rttiObj": "lbl_80767890",
+          "rttiBase": "lbl_80719508",
+          "namePool": "lbl_80698488",
+          "NAME_OFF": "32",
+          "NiRTTI_Ctor": "fn_8048A274"
+        }
+      },
+      "RTTIInit_804C6800": {
+        "start": "0x804C6800",
+        "end": "0x804C6820",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_804C6800",
+          "rttiObj": "lbl_80767B98",
+          "rttiBase": "lbl_80765A28",
+          "namePool": "lbl_80698FB0",
+          "NAME_OFF": "20",
+          "NiRTTI_Ctor": "fn_8048A274"
+        }
+      },
+      "RTTIInit_804CD538": {
+        "start": "0x804CD538",
+        "end": "0x804CD558",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_804CD538",
+          "rttiObj": "lbl_80767C28",
+          "rttiBase": "lbl_80768100",
+          "namePool": "lbl_80699308",
+          "NAME_OFF": "43",
+          "NiRTTI_Ctor": "fn_8048A274"
+        }
+      },
+      "RTTIInit_804CDA54": {
+        "start": "0x804CDA54",
+        "end": "0x804CDA74",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_804CDA54",
+          "rttiObj": "lbl_80767C30",
+          "rttiBase": "lbl_80765AF8",
+          "namePool": "lbl_8069934C",
+          "NAME_OFF": "90",
+          "NiRTTI_Ctor": "fn_8048A274"
+        }
+      },
+      "RTTIInit_804D89EC": {
+        "start": "0x804D89EC",
+        "end": "0x804D8A0C",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_804D89EC",
+          "rttiObj": "lbl_80767E38",
+          "rttiBase": "lbl_80767E60",
+          "namePool": "lbl_8069998C",
+          "NAME_OFF": "62",
+          "NiRTTI_Ctor": "fn_8048A274"
+        }
+      },
+      "RTTIInit_804D937C": {
+        "start": "0x804D937C",
+        "end": "0x804D939C",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_804D937C",
+          "rttiObj": "lbl_80767E60",
+          "rttiBase": "lbl_80765AF8",
+          "namePool": "lbl_80699A20",
+          "NAME_OFF": "167",
+          "NiRTTI_Ctor": "fn_8048A274"
+        }
+      },
+      "RTTIInit_8051EDDC": {
+        "start": "0x8051EDDC",
+        "end": "0x8051EDFC",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_8051EDDC",
+          "rttiObj": "lbl_8076AF48",
+          "rttiBase": "lbl_8076AF50",
+          "namePool": "lbl_8069BCE0",
+          "NAME_OFF": "124",
+          "NiRTTI_Ctor": "fn_8048A274"
+        }
+      },
+      "RTTIInit_805356C4": {
+        "start": "0x805356C4",
+        "end": "0x805356E4",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_805356C4",
+          "rttiObj": "lbl_8076B148",
+          "rttiBase": "lbl_80765AF8",
+          "namePool": "lbl_8069C02C",
+          "NAME_OFF": "337",
+          "NiRTTI_Ctor": "fn_8048A274"
+        }
+      }
+    }
+  }
+}

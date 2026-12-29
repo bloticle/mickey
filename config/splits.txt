@@ -28318,3 +28318,2196 @@ Code/Engine/Common/c3o24_DOL_804C073C.cpp:
 
 Code/Engine/Common/c3o24_DOL_804C078C.cpp:
     .text start:0x804C078C end:0x804C07DC
+
+Code/ThirdParty/Gamebryo/ObjDtorSimple_8000D154.cpp:
+    .text start:0x8000D154 end:0x8000D198
+
+Code/ThirdParty/Scaleform/SfRegProto_8003C0D8.cpp:
+    .text start:0x8003C0D8 end:0x8003C1FC
+
+Code/ThirdParty/Scaleform/SfAllocPage_8003D030.cpp:
+    .text start:0x8003D030 end:0x8003D0E0
+
+Code/ThirdParty/Scaleform/SfRegProto_8003E2A0.cpp:
+    .text start:0x8003E2A0 end:0x8003E3C4
+
+Code/ThirdParty/Scaleform/SfRegProto_8003F5B8.cpp:
+    .text start:0x8003F5B8 end:0x8003F6DC
+
+Code/ThirdParty/Scaleform/SfRegProto_80040618.cpp:
+    .text start:0x80040618 end:0x8004073C
+
+Code/Engine/Common/VReadWord_8004144C.cpp:
+    .text start:0x8004144C end:0x80041490
+
+Code/ThirdParty/Scaleform/SfRegProto_80041E38.cpp:
+    .text start:0x80041E38 end:0x80041F5C
+
+Code/ThirdParty/Scaleform/SfRegProto_80045BBC.cpp:
+    .text start:0x80045BBC end:0x80045CE0
+
+Code/ThirdParty/Scaleform/SfRegProto_80046680.cpp:
+    .text start:0x80046680 end:0x800467A4
+
+Code/ThirdParty/Scaleform/SfRegProto_8004ED94.cpp:
+    .text start:0x8004ED94 end:0x8004EEB8
+
+Code/ThirdParty/Scaleform/SfRegProto_800543B4.cpp:
+    .text start:0x800543B4 end:0x800544D8
+
+Code/ThirdParty/Scaleform/SfArrReserve_80054FB8.cpp:
+    .text start:0x80054FB8 end:0x80055054
+
+Code/ThirdParty/Scaleform/SfArrReserve_8005B5AC.cpp:
+    .text start:0x8005B5AC end:0x8005B648
+
+Code/ThirdParty/Scaleform/SfArrReserve_8005BDA0.cpp:
+    .text start:0x8005BDA0 end:0x8005BE3C
+
+Code/Engine/Common/VReadWord_8006F818.cpp:
+    .text start:0x8006F818 end:0x8006F85C
+
+Code/ThirdParty/Scaleform/SfArrReserve_800777B8.cpp:
+    .text start:0x800777B8 end:0x80077854
+
+Code/Engine/Common/VReadWord_800795F8.cpp:
+    .text start:0x800795F8 end:0x8007963C
+
+Code/Engine/Common/VReadWord_8007C2A4.cpp:
+    .text start:0x8007C2A4 end:0x8007C2E8
+
+Code/Engine/Common/VReadWord_8007C2E8.cpp:
+    .text start:0x8007C2E8 end:0x8007C32C
+
+Code/Engine/Common/VReadWord_8008D9FC.cpp:
+    .text start:0x8008D9FC end:0x8008DA40
+
+Code/ThirdParty/Scaleform/SfRegMember_8009040C.cpp:
+    .text start:0x8009040C end:0x800904C4
+
+Code/ThirdParty/Scaleform/SfRegMember_800904C4.cpp:
+    .text start:0x800904C4 end:0x8009057C
+
+Code/ThirdParty/Scaleform/SfRegMember_8009057C.cpp:
+    .text start:0x8009057C end:0x80090634
+
+Code/ThirdParty/Scaleform/SfRegMember_80090634.cpp:
+    .text start:0x80090634 end:0x800906EC
+
+Code/ThirdParty/Scaleform/SfRegMember_800906EC.cpp:
+    .text start:0x800906EC end:0x800907A4
+
+Code/ThirdParty/Scaleform/SfRegMember_800907A4.cpp:
+    .text start:0x800907A4 end:0x8009085C
+
+Code/ThirdParty/Scaleform/SfRegMember_8009085C.cpp:
+    .text start:0x8009085C end:0x80090914
+
+Code/ThirdParty/Scaleform/SfRegMember_80090914.cpp:
+    .text start:0x80090914 end:0x800909CC
+
+Code/ThirdParty/Scaleform/SfRegMember_800909CC.cpp:
+    .text start:0x800909CC end:0x80090A84
+
+Code/ThirdParty/Scaleform/SfRegMember_80090A84.cpp:
+    .text start:0x80090A84 end:0x80090B3C
+
+Code/ThirdParty/Scaleform/SfRegMember_80090B3C.cpp:
+    .text start:0x80090B3C end:0x80090BF4
+
+Code/ThirdParty/Scaleform/SfRegMember_80090BF4.cpp:
+    .text start:0x80090BF4 end:0x80090CAC
+
+Code/ThirdParty/Scaleform/SfArrReserve_800A1DBC.cpp:
+    .text start:0x800A1DBC end:0x800A1E58
+
+Code/ThirdParty/Scaleform/SfArrReserve_800AD63C.cpp:
+    .text start:0x800AD63C end:0x800AD6D8
+
+Code/ThirdParty/Scaleform/SfArrReserve_800ADA4C.cpp:
+    .text start:0x800ADA4C end:0x800ADAE8
+
+Code/Engine/Common/VReadWord_800AE3F8.cpp:
+    .text start:0x800AE3F8 end:0x800AE43C
+
+Code/ThirdParty/Scaleform/SfArrReserve_800B0778.cpp:
+    .text start:0x800B0778 end:0x800B0814
+
+Code/ThirdParty/Scaleform/SfArrReserve_800B3710.cpp:
+    .text start:0x800B3710 end:0x800B37AC
+
+Code/ThirdParty/Scaleform/SfArrReserve_800B3920.cpp:
+    .text start:0x800B3920 end:0x800B39BC
+
+Code/ThirdParty/Scaleform/SfAllocPage_800B871C.cpp:
+    .text start:0x800B871C end:0x800B87CC
+
+Code/ThirdParty/Scaleform/SfAllocPage_800B882C.cpp:
+    .text start:0x800B882C end:0x800B88DC
+
+Code/Engine/Common/VReadWord_800B9C9C.cpp:
+    .text start:0x800B9C9C end:0x800B9CE0
+
+Code/Engine/Common/VReadWord_800B9CE0.cpp:
+    .text start:0x800B9CE0 end:0x800B9D24
+
+Code/Engine/Common/VReadWord_800B9D24.cpp:
+    .text start:0x800B9D24 end:0x800B9D68
+
+Code/Engine/Common/VReadWord_800B9D68.cpp:
+    .text start:0x800B9D68 end:0x800B9DAC
+
+Code/ThirdParty/Scaleform/SfAllocPage_800C8BB4.cpp:
+    .text start:0x800C8BB4 end:0x800C8C64
+
+Code/ThirdParty/Scaleform/SfAllocPage_800C9214.cpp:
+    .text start:0x800C9214 end:0x800C92C4
+
+Code/ThirdParty/Scaleform/SfAllocPage_800C9320.cpp:
+    .text start:0x800C9320 end:0x800C93D0
+
+Code/Engine/Common/VReadWord_800CC64C.cpp:
+    .text start:0x800CC64C end:0x800CC690
+
+Code/Engine/Common/VReadWord_800CE4F8.cpp:
+    .text start:0x800CE4F8 end:0x800CE53C
+
+Code/Engine/Common/VReadWord_800CE53C.cpp:
+    .text start:0x800CE53C end:0x800CE580
+
+Code/Engine/Common/VReadWord_800CE580.cpp:
+    .text start:0x800CE580 end:0x800CE5C4
+
+Code/ThirdParty/Scaleform/SfAllocPage_800D1EF4.cpp:
+    .text start:0x800D1EF4 end:0x800D1FA4
+
+Code/ThirdParty/Scaleform/SfArrReserve_800D351C.cpp:
+    .text start:0x800D351C end:0x800D35B8
+
+Code/ThirdParty/Scaleform/SfArrReserve_800D36F8.cpp:
+    .text start:0x800D36F8 end:0x800D3794
+
+Code/ThirdParty/Scaleform/SfArrReserve_800D3AD4.cpp:
+    .text start:0x800D3AD4 end:0x800D3B70
+
+Code/ThirdParty/Scaleform/SfArrReserve_800D3E7C.cpp:
+    .text start:0x800D3E7C end:0x800D3F18
+
+Code/ThirdParty/Scaleform/SfArrReserve_800D7140.cpp:
+    .text start:0x800D7140 end:0x800D71DC
+
+Code/Engine/Common/VReadWord_800E59C4.cpp:
+    .text start:0x800E59C4 end:0x800E5A08
+
+Code/ThirdParty/Scaleform/SfAllocPage_801225B0.cpp:
+    .text start:0x801225B0 end:0x80122660
+
+Code/ThirdParty/Scaleform/SfAllocPage_80123444.cpp:
+    .text start:0x80123444 end:0x801234F4
+
+Code/ThirdParty/Scaleform/SfAllocPage_80123720.cpp:
+    .text start:0x80123720 end:0x801237D0
+
+Code/ThirdParty/Scaleform/SfAllocPage_80123830.cpp:
+    .text start:0x80123830 end:0x801238E0
+
+Code/ThirdParty/Scaleform/SfAllocPage_80123FD4.cpp:
+    .text start:0x80123FD4 end:0x80124084
+
+Code/ThirdParty/Scaleform/SfAllocPage_80126E84.cpp:
+    .text start:0x80126E84 end:0x80126F34
+
+Code/ThirdParty/Scaleform/SfAllocPage_80127EB4.cpp:
+    .text start:0x80127EB4 end:0x80127F64
+
+Code/ThirdParty/Scaleform/SfAllocPage_801290C8.cpp:
+    .text start:0x801290C8 end:0x80129178
+
+Code/ThirdParty/Scaleform/SfAllocPage_8012A888.cpp:
+    .text start:0x8012A888 end:0x8012A938
+
+Code/ThirdParty/Scaleform/SfAllocPage_8012E28C.cpp:
+    .text start:0x8012E28C end:0x8012E33C
+
+Code/ThirdParty/Scaleform/SfAllocPage_8012E3D4.cpp:
+    .text start:0x8012E3D4 end:0x8012E484
+
+Code/ThirdParty/Scaleform/SfAllocPage_8012E634.cpp:
+    .text start:0x8012E634 end:0x8012E6E4
+
+Code/ThirdParty/Scaleform/SfAllocPage_8012E740.cpp:
+    .text start:0x8012E740 end:0x8012E7F0
+
+Code/ThirdParty/Scaleform/SfAllocPage_8012E84C.cpp:
+    .text start:0x8012E84C end:0x8012E8FC
+
+Code/ThirdParty/Scaleform/SfAllocPage_8012F618.cpp:
+    .text start:0x8012F618 end:0x8012F6C8
+
+Code/ThirdParty/Scaleform/SfAllocPage_8012F9BC.cpp:
+    .text start:0x8012F9BC end:0x8012FA6C
+
+Code/ThirdParty/Scaleform/SfAllocPage_80130058.cpp:
+    .text start:0x80130058 end:0x80130108
+
+Code/ThirdParty/Scaleform/SfAllocPage_801301C0.cpp:
+    .text start:0x801301C0 end:0x80130270
+
+Code/ThirdParty/Scaleform/SfAllocPage_80133FA4.cpp:
+    .text start:0x80133FA4 end:0x80134054
+
+Code/ThirdParty/Havok/HkPushWord_8015E5C0.cpp:
+    .text start:0x8015E5C0 end:0x8015E638
+
+Code/ThirdParty/Havok/HkPushWord_80180FA0.cpp:
+    .text start:0x80180FA0 end:0x80181018
+
+Code/ThirdParty/Havok/HkPushWord_801CE0F4.cpp:
+    .text start:0x801CE0F4 end:0x801CE16C
+
+Code/ThirdParty/Havok/HkRefPtr_801EBB84.cpp:
+    .text start:0x801EBB84 end:0x801EBBFC
+
+Code/ThirdParty/Havok/HkRefPtr_801ECA94.cpp:
+    .text start:0x801ECA94 end:0x801ECB0C
+
+Code/ThirdParty/Havok/HkRefPtr_801ECB0C.cpp:
+    .text start:0x801ECB0C end:0x801ECB84
+
+Code/ThirdParty/Havok/HkRefPtr_801ECB84.cpp:
+    .text start:0x801ECB84 end:0x801ECBFC
+
+Code/ThirdParty/Havok/HkRefPtr_801ECBFC.cpp:
+    .text start:0x801ECBFC end:0x801ECC74
+
+Code/ThirdParty/Havok/HkRefPtr_801ECC74.cpp:
+    .text start:0x801ECC74 end:0x801ECCEC
+
+Code/ThirdParty/Havok/HkRefPtr_801F18B4.cpp:
+    .text start:0x801F18B4 end:0x801F192C
+
+Code/ThirdParty/Havok/HkRefPtr_801F3A14.cpp:
+    .text start:0x801F3A14 end:0x801F3A8C
+
+Code/ThirdParty/Havok/HkRefPtr_801FD184.cpp:
+    .text start:0x801FD184 end:0x801FD1FC
+
+Code/ThirdParty/Havok/HkRefPtr_80227F54.cpp:
+    .text start:0x80227F54 end:0x80227FCC
+
+Code/ThirdParty/Havok/HkRefPtr_80227FCC.cpp:
+    .text start:0x80227FCC end:0x80228044
+
+Code/ThirdParty/Havok/HkRefPtr_80228044.cpp:
+    .text start:0x80228044 end:0x802280BC
+
+Code/ThirdParty/Havok/HkPushWord_802BE418.cpp:
+    .text start:0x802BE418 end:0x802BE490
+
+Code/ThirdParty/Havok/HkPushWord_802DDCA8.cpp:
+    .text start:0x802DDCA8 end:0x802DDD20
+
+Code/ThirdParty/Havok/HkPushWord_802DDD70.cpp:
+    .text start:0x802DDD70 end:0x802DDDE8
+
+Code/ThirdParty/Havok/HkPushWord_802DDE38.cpp:
+    .text start:0x802DDE38 end:0x802DDEB0
+
+Code/ThirdParty/Havok/HkPushWord_802DDF00.cpp:
+    .text start:0x802DDF00 end:0x802DDF78
+
+Code/ThirdParty/Havok/HkPushWord_802DDFC8.cpp:
+    .text start:0x802DDFC8 end:0x802DE040
+
+Code/ThirdParty/Gamebryo/ObjDtorSimple_803BCCAC.cpp:
+    .text start:0x803BCCAC end:0x803BCCF0
+
+Code/ThirdParty/Gamebryo/ObjDtorInl_803C0EC4.cpp:
+    .text start:0x803C0EC4 end:0x803C0F24
+
+Code/ThirdParty/Gamebryo/ObjClone_803C26F0.cpp:
+    .text start:0x803C26F0 end:0x803C2768
+
+Code/ThirdParty/Gamebryo/GbCreateObj_803C27D0.cpp:
+    .text start:0x803C27D0 end:0x803C28BC
+
+Code/ThirdParty/Gamebryo/ObjDtorInl_803C28BC.cpp:
+    .text start:0x803C28BC end:0x803C291C
+
+Code/ThirdParty/Gamebryo/ObjDtorInl_803C3048.cpp:
+    .text start:0x803C3048 end:0x803C30A8
+
+Code/ThirdParty/Gamebryo/RTTIInit_803C45DC.cpp:
+    .text start:0x803C45DC end:0x803C45FC
+
+Code/ThirdParty/Gamebryo/RTTIInit_803C6234.cpp:
+    .text start:0x803C6234 end:0x803C6254
+
+Code/ThirdParty/Gamebryo/RTTIInit_803C9C9C.cpp:
+    .text start:0x803C9C9C end:0x803C9CBC
+
+Code/ThirdParty/Gamebryo/ObjDtorSimple_803C9F88.cpp:
+    .text start:0x803C9F88 end:0x803C9FCC
+
+Code/ThirdParty/Gamebryo/ObjDtorSimple_803CA804.cpp:
+    .text start:0x803CA804 end:0x803CA848
+
+Code/ThirdParty/Gamebryo/ObjDtorSimple_803CB5B8.cpp:
+    .text start:0x803CB5B8 end:0x803CB5FC
+
+Code/ThirdParty/Gamebryo/RTTIInit_803CC34C.cpp:
+    .text start:0x803CC34C end:0x803CC36C
+
+Code/ThirdParty/Gamebryo/RTTIInit_803CEAC4.cpp:
+    .text start:0x803CEAC4 end:0x803CEAE4
+
+Code/ThirdParty/Gamebryo/RTTIInit_803CF264.cpp:
+    .text start:0x803CF264 end:0x803CF284
+
+Code/ThirdParty/Gamebryo/ObjDtorSimple_803D40D0.cpp:
+    .text start:0x803D40D0 end:0x803D4114
+
+Code/ThirdParty/Gamebryo/GbRefPtrDtor_803D507C.cpp:
+    .text start:0x803D507C end:0x803D513C
+
+Code/ThirdParty/Gamebryo/GbRefPtrDtor_803D5EDC.cpp:
+    .text start:0x803D5EDC end:0x803D5F9C
+
+Code/ThirdParty/Gamebryo/ObjDtorSimple_803D7B48.cpp:
+    .text start:0x803D7B48 end:0x803D7B8C
+
+Code/ThirdParty/Gamebryo/GbRefPtrDtor_803D95F4.cpp:
+    .text start:0x803D95F4 end:0x803D96B4
+
+Code/ThirdParty/Gamebryo/ObjClone_803E813C.cpp:
+    .text start:0x803E813C end:0x803E81B4
+
+Code/ThirdParty/Gamebryo/RTTIInit_803FCA4C.cpp:
+    .text start:0x803FCA4C end:0x803FCA6C
+
+Code/ThirdParty/Gamebryo/ObjClone_803FFD00.cpp:
+    .text start:0x803FFD00 end:0x803FFD78
+
+Code/ThirdParty/Gamebryo/GbRefPtrDtor_80409F84.cpp:
+    .text start:0x80409F84 end:0x8040A044
+
+Code/ThirdParty/Gamebryo/GbRegStream_8040A130.cpp:
+    .text start:0x8040A130 end:0x8040A19C
+
+Code/ThirdParty/Gamebryo/GbRegStream_80418E14.cpp:
+    .text start:0x80418E14 end:0x80418E80
+
+Code/ThirdParty/Gamebryo/ObjDtorSimple_8041D58C.cpp:
+    .text start:0x8041D58C end:0x8041D5D0
+
+Code/ThirdParty/Gamebryo/ObjDtorSimple_8041DF08.cpp:
+    .text start:0x8041DF08 end:0x8041DF4C
+
+Code/ThirdParty/Gamebryo/GbRegStream_804238EC.cpp:
+    .text start:0x804238EC end:0x80423958
+
+Code/ThirdParty/Gamebryo/GbRefPtrDtor_80424C60.cpp:
+    .text start:0x80424C60 end:0x80424D20
+
+Code/ThirdParty/Gamebryo/GbRegStream_80424E0C.cpp:
+    .text start:0x80424E0C end:0x80424E78
+
+Code/ThirdParty/Gamebryo/GbRefPtrDtor_80439654.cpp:
+    .text start:0x80439654 end:0x80439714
+
+Code/ThirdParty/Gamebryo/ObjDtorSimple_8043D2DC.cpp:
+    .text start:0x8043D2DC end:0x8043D320
+
+Code/ThirdParty/Gamebryo/ObjDtorBase_80440A4C.cpp:
+    .text start:0x80440A4C end:0x80440AA8
+
+Code/ThirdParty/Gamebryo/GbRefPtrDtor_80442730.cpp:
+    .text start:0x80442730 end:0x804427F0
+
+Code/ThirdParty/Gamebryo/RTTIInit_80446FFC.cpp:
+    .text start:0x80446FFC end:0x8044701C
+
+Code/ThirdParty/Gamebryo/ObjDtorInl_8044787C.cpp:
+    .text start:0x8044787C end:0x804478DC
+
+Code/ThirdParty/Gamebryo/ObjClone_80447C08.cpp:
+    .text start:0x80447C08 end:0x80447C80
+
+Code/ThirdParty/Gamebryo/GbCreateObj_80447C84.cpp:
+    .text start:0x80447C84 end:0x80447D70
+
+Code/ThirdParty/Gamebryo/ObjDtorBase_80447D70.cpp:
+    .text start:0x80447D70 end:0x80447DCC
+
+Code/ThirdParty/Gamebryo/ObjDtorSimple_80447F20.cpp:
+    .text start:0x80447F20 end:0x80447F64
+
+Code/ThirdParty/Gamebryo/ObjDtorBase_80449D5C.cpp:
+    .text start:0x80449D5C end:0x80449DB8
+
+Code/ThirdParty/Gamebryo/RTTIInit_8044B878.cpp:
+    .text start:0x8044B878 end:0x8044B898
+
+Code/ThirdParty/Gamebryo/ObjDtorBase_8044BE18.cpp:
+    .text start:0x8044BE18 end:0x8044BE74
+
+Code/ThirdParty/Gamebryo/ObjDtorBase_8044C8D4.cpp:
+    .text start:0x8044C8D4 end:0x8044C930
+
+Code/ThirdParty/Gamebryo/RTTIInit_8044DB7C.cpp:
+    .text start:0x8044DB7C end:0x8044DB9C
+
+Code/ThirdParty/Gamebryo/ObjDtorSimple_8044FD0C.cpp:
+    .text start:0x8044FD0C end:0x8044FD50
+
+Code/ThirdParty/Gamebryo/ObjDtorBase_80456730.cpp:
+    .text start:0x80456730 end:0x8045678C
+
+Code/ThirdParty/Gamebryo/ObjClone_80468A74.cpp:
+    .text start:0x80468A74 end:0x80468AEC
+
+Code/ThirdParty/Gamebryo/ObjDtorBase_80468C28.cpp:
+    .text start:0x80468C28 end:0x80468C84
+
+Code/ThirdParty/Gamebryo/RTTIInit_80468CBC.cpp:
+    .text start:0x80468CBC end:0x80468CDC
+
+Code/ThirdParty/Gamebryo/ObjDtorBase_8046ABEC.cpp:
+    .text start:0x8046ABEC end:0x8046AC48
+
+Code/ThirdParty/Gamebryo/GbCreateObj_8046AFF8.cpp:
+    .text start:0x8046AFF8 end:0x8046B0E4
+
+Code/ThirdParty/Gamebryo/RTTIInit_8046C0AC.cpp:
+    .text start:0x8046C0AC end:0x8046C0CC
+
+Code/ThirdParty/Gamebryo/ObjClone_80471E5C.cpp:
+    .text start:0x80471E5C end:0x80471ED4
+
+Code/ThirdParty/Gamebryo/GbCreateObj_80472034.cpp:
+    .text start:0x80472034 end:0x80472120
+
+Code/ThirdParty/Gamebryo/GbRegStream_8047223C.cpp:
+    .text start:0x8047223C end:0x804722A8
+
+Code/ThirdParty/Gamebryo/RTTIInit_80472574.cpp:
+    .text start:0x80472574 end:0x80472594
+
+Code/ThirdParty/Gamebryo/RTTIInit_8047D660.cpp:
+    .text start:0x8047D660 end:0x8047D680
+
+Code/ThirdParty/Gamebryo/GbCreateObj_8047EC90.cpp:
+    .text start:0x8047EC90 end:0x8047ED7C
+
+Code/ThirdParty/Gamebryo/ObjClone_80480318.cpp:
+    .text start:0x80480318 end:0x80480390
+
+Code/ThirdParty/Gamebryo/GbCreateObj_80481354.cpp:
+    .text start:0x80481354 end:0x80481440
+
+Code/ThirdParty/Gamebryo/GbCreateObj_804834F8.cpp:
+    .text start:0x804834F8 end:0x804835E4
+
+Code/ThirdParty/Gamebryo/ObjDtorBase_804835E4.cpp:
+    .text start:0x804835E4 end:0x80483640
+
+Code/ThirdParty/Gamebryo/GbCreateObj_804842FC.cpp:
+    .text start:0x804842FC end:0x804843E8
+
+Code/ThirdParty/Gamebryo/GbRegStream_804846E0.cpp:
+    .text start:0x804846E0 end:0x8048474C
+
+Code/ThirdParty/Gamebryo/RTTIInit_8048490C.cpp:
+    .text start:0x8048490C end:0x8048492C
+
+Code/ThirdParty/Gamebryo/RTTIInit_80485B78.cpp:
+    .text start:0x80485B78 end:0x80485B98
+
+Code/ThirdParty/Gamebryo/ObjClone_80488D50.cpp:
+    .text start:0x80488D50 end:0x80488DC8
+
+Code/ThirdParty/Gamebryo/RTTIInit_8048AAD0.cpp:
+    .text start:0x8048AAD0 end:0x8048AAF0
+
+Code/ThirdParty/Gamebryo/RTTIInit_8048CBE8.cpp:
+    .text start:0x8048CBE8 end:0x8048CC08
+
+Code/ThirdParty/Gamebryo/RTTIInit_8048D6B4.cpp:
+    .text start:0x8048D6B4 end:0x8048D6D4
+
+Code/ThirdParty/Gamebryo/ObjDtorInl_8048FC20.cpp:
+    .text start:0x8048FC20 end:0x8048FC80
+
+Code/ThirdParty/Gamebryo/ObjDtorSimple_80490150.cpp:
+    .text start:0x80490150 end:0x80490194
+
+Code/ThirdParty/Gamebryo/GbCreateObj_804A56E4.cpp:
+    .text start:0x804A56E4 end:0x804A57D0
+
+Code/ThirdParty/Gamebryo/ObjClone_804A5A98.cpp:
+    .text start:0x804A5A98 end:0x804A5B10
+
+Code/ThirdParty/Gamebryo/GbCreateObj_804A5B54.cpp:
+    .text start:0x804A5B54 end:0x804A5C40
+
+Code/ThirdParty/Gamebryo/GbCreateObj_804A79D0.cpp:
+    .text start:0x804A79D0 end:0x804A7ABC
+
+Code/ThirdParty/Gamebryo/ObjClone_804A94C0.cpp:
+    .text start:0x804A94C0 end:0x804A9538
+
+Code/ThirdParty/Gamebryo/GbCreateObj_804A95B0.cpp:
+    .text start:0x804A95B0 end:0x804A969C
+
+Code/ThirdParty/Gamebryo/ObjDtorInl_804A969C.cpp:
+    .text start:0x804A969C end:0x804A96FC
+
+Code/ThirdParty/Gamebryo/RTTIInit_804A9844.cpp:
+    .text start:0x804A9844 end:0x804A9864
+
+Code/ThirdParty/Gamebryo/ObjDtorInl_804A9A80.cpp:
+    .text start:0x804A9A80 end:0x804A9AE0
+
+Code/ThirdParty/Gamebryo/RTTIInit_804B5484.cpp:
+    .text start:0x804B5484 end:0x804B54A4
+
+Code/ThirdParty/Gamebryo/RTTIInit_804B6244.cpp:
+    .text start:0x804B6244 end:0x804B6264
+
+Code/ThirdParty/Gamebryo/ObjDtorSimple_804B93C4.cpp:
+    .text start:0x804B93C4 end:0x804B9408
+
+Code/ThirdParty/Gamebryo/ObjClone_804BA938.cpp:
+    .text start:0x804BA938 end:0x804BA9B0
+
+Code/ThirdParty/Gamebryo/GbCreateObj_804BAB4C.cpp:
+    .text start:0x804BAB4C end:0x804BAC38
+
+Code/ThirdParty/Gamebryo/GbRegStream_804BAE4C.cpp:
+    .text start:0x804BAE4C end:0x804BAEB8
+
+Code/ThirdParty/Gamebryo/ObjDtorBase_804BBB40.cpp:
+    .text start:0x804BBB40 end:0x804BBB9C
+
+Code/ThirdParty/Gamebryo/GbRefPtrDtor_804BF0DC.cpp:
+    .text start:0x804BF0DC end:0x804BF19C
+
+Code/ThirdParty/Gamebryo/GbRegStream_804BFC5C.cpp:
+    .text start:0x804BFC5C end:0x804BFCC8
+
+Code/ThirdParty/Gamebryo/ObjDtorBase_804C1414.cpp:
+    .text start:0x804C1414 end:0x804C1470
+
+Code/ThirdParty/Gamebryo/GbCreateObj_804C1FA4.cpp:
+    .text start:0x804C1FA4 end:0x804C2090
+
+Code/ThirdParty/Gamebryo/RTTIInit_804C6800.cpp:
+    .text start:0x804C6800 end:0x804C6820
+
+Code/ThirdParty/Gamebryo/ObjClone_804C71EC.cpp:
+    .text start:0x804C71EC end:0x804C7264
+
+Code/ThirdParty/Gamebryo/ObjClone_804C82C4.cpp:
+    .text start:0x804C82C4 end:0x804C833C
+
+Code/ThirdParty/Gamebryo/GbCreateObj_804C8504.cpp:
+    .text start:0x804C8504 end:0x804C85F0
+
+Code/ThirdParty/Gamebryo/ObjDtorInl_804C85F0.cpp:
+    .text start:0x804C85F0 end:0x804C8650
+
+Code/ThirdParty/Gamebryo/ObjClone_804CB2C4.cpp:
+    .text start:0x804CB2C4 end:0x804CB33C
+
+Code/ThirdParty/Gamebryo/GbCreateObj_804CB478.cpp:
+    .text start:0x804CB478 end:0x804CB564
+
+Code/ThirdParty/Gamebryo/ObjDtorBase_804CB564.cpp:
+    .text start:0x804CB564 end:0x804CB5C0
+
+Code/ThirdParty/Gamebryo/RTTIHelperInit_804CB95C.cpp:
+    .text start:0x804CB95C end:0x804CB9A4
+
+Code/ThirdParty/Gamebryo/RTTIHelperInit_804CC2EC.cpp:
+    .text start:0x804CC2EC end:0x804CC334
+
+Code/ThirdParty/Gamebryo/ObjClone_804CD258.cpp:
+    .text start:0x804CD258 end:0x804CD2D0
+
+Code/ThirdParty/Gamebryo/GbCreateObj_804CD320.cpp:
+    .text start:0x804CD320 end:0x804CD40C
+
+Code/ThirdParty/Gamebryo/ObjDtorInl_804CD40C.cpp:
+    .text start:0x804CD40C end:0x804CD46C
+
+Code/ThirdParty/Gamebryo/RTTIInit_804CD538.cpp:
+    .text start:0x804CD538 end:0x804CD558
+
+Code/ThirdParty/Gamebryo/RTTIInit_804CDA54.cpp:
+    .text start:0x804CDA54 end:0x804CDA74
+
+Code/ThirdParty/Gamebryo/ObjDtorInl_804CF84C.cpp:
+    .text start:0x804CF84C end:0x804CF8AC
+
+Code/ThirdParty/Gamebryo/ObjDtorInl_804D0064.cpp:
+    .text start:0x804D0064 end:0x804D00C4
+
+Code/ThirdParty/Gamebryo/RTTIHelperInit_804D0B28.cpp:
+    .text start:0x804D0B28 end:0x804D0B70
+
+Code/ThirdParty/Gamebryo/GbRegStream_804D35D8.cpp:
+    .text start:0x804D35D8 end:0x804D3644
+
+Code/ThirdParty/Gamebryo/RTTIHelperInit_804D4534.cpp:
+    .text start:0x804D4534 end:0x804D457C
+
+Code/ThirdParty/Gamebryo/RTTIInit_804D89EC.cpp:
+    .text start:0x804D89EC end:0x804D8A0C
+
+Code/ThirdParty/Gamebryo/RTTIInit_804D937C.cpp:
+    .text start:0x804D937C end:0x804D939C
+
+Code/ThirdParty/Gamebryo/ObjDtorInl_804DAC18.cpp:
+    .text start:0x804DAC18 end:0x804DAC78
+
+Code/ThirdParty/Gamebryo/ObjClone_804DB348.cpp:
+    .text start:0x804DB348 end:0x804DB3C0
+
+Code/ThirdParty/Gamebryo/GbCreateObj_804DB514.cpp:
+    .text start:0x804DB514 end:0x804DB600
+
+Code/ThirdParty/Gamebryo/RTTIHelperInit_804DB82C.cpp:
+    .text start:0x804DB82C end:0x804DB874
+
+Code/ThirdParty/Gamebryo/ObjClone_804DFD70.cpp:
+    .text start:0x804DFD70 end:0x804DFDE8
+
+Code/ThirdParty/Gamebryo/GbCreateObj_804E00F8.cpp:
+    .text start:0x804E00F8 end:0x804E01E4
+
+Code/ThirdParty/Gamebryo/ObjClone_804E2ABC.cpp:
+    .text start:0x804E2ABC end:0x804E2B34
+
+Code/ThirdParty/Gamebryo/GbCreateObj_804E36EC.cpp:
+    .text start:0x804E36EC end:0x804E37D8
+
+Code/ThirdParty/Gamebryo/RTTIHelperInit_804E423C.cpp:
+    .text start:0x804E423C end:0x804E4284
+
+Code/ThirdParty/Gamebryo/ObjClone_804E67D4.cpp:
+    .text start:0x804E67D4 end:0x804E684C
+
+Code/ThirdParty/Gamebryo/GbCreateObj_804E71C4.cpp:
+    .text start:0x804E71C4 end:0x804E72B0
+
+Code/ThirdParty/Gamebryo/RTTIHelperInit_804E84FC.cpp:
+    .text start:0x804E84FC end:0x804E8544
+
+Code/ThirdParty/Gamebryo/ObjDtorInl_804E9230.cpp:
+    .text start:0x804E9230 end:0x804E9290
+
+Code/ThirdParty/Gamebryo/RTTIHelperInit_804E9414.cpp:
+    .text start:0x804E9414 end:0x804E945C
+
+Code/ThirdParty/Gamebryo/ObjDtorInl_804E9A4C.cpp:
+    .text start:0x804E9A4C end:0x804E9AAC
+
+Code/ThirdParty/Gamebryo/RTTIHelperInit_804E9BEC.cpp:
+    .text start:0x804E9BEC end:0x804E9C34
+
+Code/ThirdParty/Gamebryo/RTTIHelperInit_804EAA0C.cpp:
+    .text start:0x804EAA0C end:0x804EAA54
+
+Code/ThirdParty/Gamebryo/ObjClone_804EB4F0.cpp:
+    .text start:0x804EB4F0 end:0x804EB568
+
+Code/ThirdParty/Gamebryo/GbCreateObj_804EB86C.cpp:
+    .text start:0x804EB86C end:0x804EB958
+
+Code/ThirdParty/Gamebryo/RTTIHelperInit_804EE2F8.cpp:
+    .text start:0x804EE2F8 end:0x804EE340
+
+Code/ThirdParty/Gamebryo/RTTIHelperInit_804F0538.cpp:
+    .text start:0x804F0538 end:0x804F0580
+
+Code/ThirdParty/Gamebryo/RTTIHelperInit_804F1E48.cpp:
+    .text start:0x804F1E48 end:0x804F1E90
+
+Code/ThirdParty/Gamebryo/ObjClone_804F217C.cpp:
+    .text start:0x804F217C end:0x804F21F4
+
+Code/ThirdParty/Gamebryo/GbCreateObj_804F2234.cpp:
+    .text start:0x804F2234 end:0x804F2320
+
+Code/ThirdParty/Gamebryo/ObjDtorInl_804F2320.cpp:
+    .text start:0x804F2320 end:0x804F2380
+
+Code/ThirdParty/Gamebryo/ObjClone_804F4B98.cpp:
+    .text start:0x804F4B98 end:0x804F4C10
+
+Code/ThirdParty/Gamebryo/ObjDtorInl_804F4D60.cpp:
+    .text start:0x804F4D60 end:0x804F4DC0
+
+Code/ThirdParty/Gamebryo/ObjDtorSimple_80500DE4.cpp:
+    .text start:0x80500DE4 end:0x80500E28
+
+Code/ThirdParty/Gamebryo/ObjDtorBase_805072A4.cpp:
+    .text start:0x805072A4 end:0x80507300
+
+Code/ThirdParty/Gamebryo/ObjDtorBase_80509E90.cpp:
+    .text start:0x80509E90 end:0x80509EEC
+
+Code/ThirdParty/Gamebryo/ObjDtorBase_80510B28.cpp:
+    .text start:0x80510B28 end:0x80510B84
+
+Code/ThirdParty/Gamebryo/RTTIInit_8051EDDC.cpp:
+    .text start:0x8051EDDC end:0x8051EDFC
+
+Code/ThirdParty/Gamebryo/RTTIInit_805356C4.cpp:
+    .text start:0x805356C4 end:0x805356E4
+
+Code/ThirdParty/Gamebryo/ObjDtorSimple_8053FAD0.cpp:
+    .text start:0x8053FAD0 end:0x8053FB14
+
+Code/ThirdParty/Gamebryo/ObjClone_80542014.cpp:
+    .text start:0x80542014 end:0x8054208C
+
+Code/ThirdParty/Gamebryo/GbCreateObj_805422E0.cpp:
+    .text start:0x805422E0 end:0x805423CC
+
+Code/ThirdParty/Gamebryo/RTTIHelperInit_8054268C.cpp:
+    .text start:0x8054268C end:0x805426D4
+
+Code/ThirdParty/Gamebryo/RTTIHelperInit_80548978.cpp:
+    .text start:0x80548978 end:0x805489C0
+
+Code/ThirdParty/Gamebryo/ObjClone_805490DC.cpp:
+    .text start:0x805490DC end:0x80549154
+
+Code/ThirdParty/Gamebryo/GbCreateObj_805492F8.cpp:
+    .text start:0x805492F8 end:0x805493E4
+
+Code/ThirdParty/Gamebryo/RTTIHelperInit_80549F6C.cpp:
+    .text start:0x80549F6C end:0x80549FB4
+
+Code/ThirdParty/Gamebryo/ObjClone_8054D0FC.cpp:
+    .text start:0x8054D0FC end:0x8054D174
+
+Code/ThirdParty/Gamebryo/GbCreateObj_8054D258.cpp:
+    .text start:0x8054D258 end:0x8054D344
+
+Code/ThirdParty/Gamebryo/RTTIHelperInit_8054DA5C.cpp:
+    .text start:0x8054DA5C end:0x8054DAA4
+
+Code/ThirdParty/Gamebryo/RTTIHelperInit_80561E18.cpp:
+    .text start:0x80561E18 end:0x80561E60
+
+Code/ThirdParty/Gamebryo/ObjClone_8057549C.cpp:
+    .text start:0x8057549C end:0x80575514
+
+Code/ThirdParty/Gamebryo/GbCreateObj_80575824.cpp:
+    .text start:0x80575824 end:0x80575910
+
+Code/ThirdParty/Gamebryo/RTTIHelperInit_80575C94.cpp:
+    .text start:0x80575C94 end:0x80575CDC
+
+Code/ThirdParty/Scaleform/SfResGlob_80050578.cpp:
+    .text start:0x80050578 end:0x80050614
+
+Code/ThirdParty/Scaleform/SfHashDtor_800725B0.cpp:
+    .text start:0x800725B0 end:0x80072650
+
+Code/ThirdParty/Scaleform/SfHashDtor_8009F9C4.cpp:
+    .text start:0x8009F9C4 end:0x8009FA64
+
+Code/ThirdParty/Scaleform/SfHashDtor_800B1F4C.cpp:
+    .text start:0x800B1F4C end:0x800B1FEC
+
+Code/ThirdParty/Scaleform/SfHashDtor_800B2714.cpp:
+    .text start:0x800B2714 end:0x800B27B4
+
+Code/ThirdParty/Scaleform/SfHashDtor_800B737C.cpp:
+    .text start:0x800B737C end:0x800B741C
+
+Code/ThirdParty/Scaleform/SfResGlob_800B7AF0.cpp:
+    .text start:0x800B7AF0 end:0x800B7B8C
+
+Code/ThirdParty/Scaleform/SfHashDtor_800BE1BC.cpp:
+    .text start:0x800BE1BC end:0x800BE25C
+
+Code/ThirdParty/Scaleform/SfResGlob_800D1CC0.cpp:
+    .text start:0x800D1CC0 end:0x800D1D5C
+
+Code/ThirdParty/Scaleform/SfResGlob_800F6D40.cpp:
+    .text start:0x800F6D40 end:0x800F6DDC
+
+Code/ThirdParty/Scaleform/SfResGlob_800F87D8.cpp:
+    .text start:0x800F87D8 end:0x800F8874
+
+Code/ThirdParty/Scaleform/SfResGlob_80111C58.cpp:
+    .text start:0x80111C58 end:0x80111CF4
+
+Code/ThirdParty/Havok/HkCls_80147F3C.cpp:
+    .text start:0x80147F3C end:0x80147FE4
+
+Code/ThirdParty/Havok/HkCls_8014DB5C.cpp:
+    .text start:0x8014DB5C end:0x8014DC00
+
+Code/ThirdParty/Havok/HkCls_8015A0AC.cpp:
+    .text start:0x8015A0AC end:0x8015A178
+
+Code/ThirdParty/Havok/HkCls_80160AF8.cpp:
+    .text start:0x80160AF8 end:0x80160B60
+
+Code/ThirdParty/Havok/HkCls_801622C8.cpp:
+    .text start:0x801622C8 end:0x80162330
+
+Code/ThirdParty/Havok/HkCls_80162970.cpp:
+    .text start:0x80162970 end:0x801629D8
+
+Code/ThirdParty/Havok/HkCls_80163A34.cpp:
+    .text start:0x80163A34 end:0x80163AA4
+
+Code/ThirdParty/Havok/HkCls_80165CB8.cpp:
+    .text start:0x80165CB8 end:0x80165D5C
+
+Code/ThirdParty/Havok/HkCls_80165F64.cpp:
+    .text start:0x80165F64 end:0x80166008
+
+Code/ThirdParty/Havok/HkCls_8016600C.cpp:
+    .text start:0x8016600C end:0x801660B4
+
+Code/ThirdParty/Havok/HkCls_8016613C.cpp:
+    .text start:0x8016613C end:0x801661E0
+
+Code/ThirdParty/Havok/HkCls_8016982C.cpp:
+    .text start:0x8016982C end:0x80169898
+
+Code/ThirdParty/Havok/HkCls_80198E3C.cpp:
+    .text start:0x80198E3C end:0x80198F14
+
+Code/ThirdParty/Havok/HkCls_80199CA8.cpp:
+    .text start:0x80199CA8 end:0x80199D78
+
+Code/ThirdParty/Havok/HkCls_8019A380.cpp:
+    .text start:0x8019A380 end:0x8019A450
+
+Code/ThirdParty/Havok/HkCls_8019A5B4.cpp:
+    .text start:0x8019A5B4 end:0x8019A680
+
+Code/ThirdParty/Havok/HkCls_8019A6B0.cpp:
+    .text start:0x8019A6B0 end:0x8019A780
+
+Code/ThirdParty/Havok/HkCls_8019BA74.cpp:
+    .text start:0x8019BA74 end:0x8019BB48
+
+Code/ThirdParty/Havok/HkCls_8019CD64.cpp:
+    .text start:0x8019CD64 end:0x8019CE34
+
+Code/ThirdParty/Havok/HkCls_8019DFA8.cpp:
+    .text start:0x8019DFA8 end:0x8019E078
+
+Code/ThirdParty/Havok/HkCls_801BC22C.cpp:
+    .text start:0x801BC22C end:0x801BC2D4
+
+Code/ThirdParty/Havok/HkCls_801BC4D8.cpp:
+    .text start:0x801BC4D8 end:0x801BC580
+
+Code/ThirdParty/Havok/HkCls_801E51A4.cpp:
+    .text start:0x801E51A4 end:0x801E5270
+
+Code/ThirdParty/Havok/HkCls_801E93E0.cpp:
+    .text start:0x801E93E0 end:0x801E94B0
+
+Code/ThirdParty/Havok/HkCls_801F1958.cpp:
+    .text start:0x801F1958 end:0x801F1A28
+
+Code/ThirdParty/Havok/HkCls_801F1CC4.cpp:
+    .text start:0x801F1CC4 end:0x801F1D94
+
+Code/ThirdParty/Havok/HkCls_801F2168.cpp:
+    .text start:0x801F2168 end:0x801F2234
+
+Code/ThirdParty/Havok/HkCls_801F246C.cpp:
+    .text start:0x801F246C end:0x801F2544
+
+Code/ThirdParty/Havok/HkCls_801F2974.cpp:
+    .text start:0x801F2974 end:0x801F2A4C
+
+Code/ThirdParty/Havok/HkCls_801F3B68.cpp:
+    .text start:0x801F3B68 end:0x801F3C0C
+
+Code/ThirdParty/Havok/HkCls_802019A4.cpp:
+    .text start:0x802019A4 end:0x80201A0C
+
+Code/ThirdParty/Havok/HkCls_802122BC.cpp:
+    .text start:0x802122BC end:0x80212388
+
+Code/ThirdParty/Havok/HkCls_802127F8.cpp:
+    .text start:0x802127F8 end:0x802128C4
+
+Code/ThirdParty/Havok/HkCls_80213C10.cpp:
+    .text start:0x80213C10 end:0x80213CDC
+
+Code/ThirdParty/Havok/HkCls_80223200.cpp:
+    .text start:0x80223200 end:0x802232D8
+
+Code/ThirdParty/Havok/HkCls_80226DCC.cpp:
+    .text start:0x80226DCC end:0x80226E98
+
+Code/ThirdParty/Havok/HkCls_8022A310.cpp:
+    .text start:0x8022A310 end:0x8022A3B8
+
+Code/ThirdParty/Havok/HkCls_80266274.cpp:
+    .text start:0x80266274 end:0x80266334
+
+Code/ThirdParty/Havok/HkCls_80267188.cpp:
+    .text start:0x80267188 end:0x802671F4
+
+Code/ThirdParty/Havok/HkCls_8027AABC.cpp:
+    .text start:0x8027AABC end:0x8027AB88
+
+Code/ThirdParty/Havok/HkCls_80285B04.cpp:
+    .text start:0x80285B04 end:0x80285B78
+
+Code/ThirdParty/Havok/HkCls_802864C0.cpp:
+    .text start:0x802864C0 end:0x8028658C
+
+Code/ThirdParty/Havok/HkCls_80288A5C.cpp:
+    .text start:0x80288A5C end:0x80288AF8
+
+Code/ThirdParty/Havok/HkCls_802A4750.cpp:
+    .text start:0x802A4750 end:0x802A47B8
+
+Code/ThirdParty/Havok/HkCls_802A9E88.cpp:
+    .text start:0x802A9E88 end:0x802A9F5C
+
+Code/ThirdParty/Havok/HkCls_802AC5DC.cpp:
+    .text start:0x802AC5DC end:0x802AC644
+
+Code/ThirdParty/Havok/HkCls_802ADEBC.cpp:
+    .text start:0x802ADEBC end:0x802ADF90
+
+Code/ThirdParty/Havok/HkCls_802AE24C.cpp:
+    .text start:0x802AE24C end:0x802AE318
+
+Code/ThirdParty/Havok/HkCls_802AE3F0.cpp:
+    .text start:0x802AE3F0 end:0x802AE4BC
+
+Code/ThirdParty/Havok/HkCls_802AE59C.cpp:
+    .text start:0x802AE59C end:0x802AE668
+
+Code/ThirdParty/Havok/HkCls_802AE6EC.cpp:
+    .text start:0x802AE6EC end:0x802AE760
+
+Code/ThirdParty/Havok/HkCls_802B1DBC.cpp:
+    .text start:0x802B1DBC end:0x802B1E34
+
+Code/ThirdParty/Havok/HkCls_802BEC28.cpp:
+    .text start:0x802BEC28 end:0x802BEC9C
+
+Code/ThirdParty/Havok/HkCls_802BF028.cpp:
+    .text start:0x802BF028 end:0x802BF09C
+
+Code/ThirdParty/Havok/HkCls_802C152C.cpp:
+    .text start:0x802C152C end:0x802C15F8
+
+Code/ThirdParty/Havok/HkCls_802C15F8.cpp:
+    .text start:0x802C15F8 end:0x802C1664
+
+Code/ThirdParty/Havok/HkCls_802D96F8.cpp:
+    .text start:0x802D96F8 end:0x802D9764
+
+Code/ThirdParty/Havok/HkCls_802E0C3C.cpp:
+    .text start:0x802E0C3C end:0x802E0D18
+
+Code/ThirdParty/Havok/HkCls_802E1388.cpp:
+    .text start:0x802E1388 end:0x802E1400
+
+Code/ThirdParty/Havok/HkCls_802FDF74.cpp:
+    .text start:0x802FDF74 end:0x802FE040
+
+Code/ThirdParty/Havok/HkCls_802FE170.cpp:
+    .text start:0x802FE170 end:0x802FE23C
+
+Code/ThirdParty/Havok/HkCls_802FEBD4.cpp:
+    .text start:0x802FEBD4 end:0x802FECA0
+
+Code/ThirdParty/Gamebryo/RefPtr2Dtor_803C46C0.cpp:
+    .text start:0x803C46C0 end:0x803C47D0
+
+Code/ThirdParty/Gamebryo/RefPtr2Dtor_803C6318.cpp:
+    .text start:0x803C6318 end:0x803C6428
+
+Code/ThirdParty/Gamebryo/GbProcClone_803FC574.cpp:
+    .text start:0x803FC574 end:0x803FC650
+
+Code/ThirdParty/Gamebryo/LinkObj1_80418D34.cpp:
+    .text start:0x80418D34 end:0x80418E10
+
+Code/ThirdParty/Gamebryo/LinkObj1_80472160.cpp:
+    .text start:0x80472160 end:0x8047223C
+
+Code/ThirdParty/Gamebryo/LinkObj1_80484604.cpp:
+    .text start:0x80484604 end:0x804846E0
+
+Code/ThirdParty/Gamebryo/LinkObj1_80492338.cpp:
+    .text start:0x80492338 end:0x80492414
+
+Code/ThirdParty/Gamebryo/LinkObj1_804BAD70.cpp:
+    .text start:0x804BAD70 end:0x804BAE4C
+
+Code/ThirdParty/Gamebryo/GbProcClone_804CBF10.cpp:
+    .text start:0x804CBF10 end:0x804CBFEC
+
+Code/ThirdParty/Gamebryo/GbProcClone_804CD6EC.cpp:
+    .text start:0x804CD6EC end:0x804CD7C8
+
+Code/ThirdParty/Gamebryo/GbProcClone_804D0794.cpp:
+    .text start:0x804D0794 end:0x804D0870
+
+Code/ThirdParty/Gamebryo/LinkObj1_804D34F8.cpp:
+    .text start:0x804D34F8 end:0x804D35D4
+
+Code/ThirdParty/Gamebryo/GbProcClone_804D86EC.cpp:
+    .text start:0x804D86EC end:0x804D87C8
+
+Code/ThirdParty/Gamebryo/GbProcClone_804DB438.cpp:
+    .text start:0x804DB438 end:0x804DB514
+
+Code/ThirdParty/Gamebryo/GbProcClone_804E9008.cpp:
+    .text start:0x804E9008 end:0x804E90E4
+
+Code/ThirdParty/Gamebryo/GbProcClone_804F4484.cpp:
+    .text start:0x804F4484 end:0x804F4560
+
+Code/ThirdParty/Gamebryo/MultiDtor_80008128.cpp:
+    .text start:0x80008128 end:0x80008270
+
+Code/ThirdParty/Gamebryo/MultiDtor_80008620.cpp:
+    .text start:0x80008620 end:0x800086B8
+
+Code/Engine/Common/SimpDtor_8003B3C0.cpp:
+    .text start:0x8003B3C0 end:0x8003B428
+
+Code/Engine/Common/SimpDtor_8003F168.cpp:
+    .text start:0x8003F168 end:0x8003F1CC
+
+Code/Engine/Common/SimpDtor_80043D68.cpp:
+    .text start:0x80043D68 end:0x80043DD4
+
+Code/Engine/Common/SimpDtor_80046204.cpp:
+    .text start:0x80046204 end:0x80046264
+
+Code/Engine/Common/SimpDtor_8004BB9C.cpp:
+    .text start:0x8004BB9C end:0x8004BBFC
+
+Code/Engine/Common/SimpDtor_80053F4C.cpp:
+    .text start:0x80053F4C end:0x80053FAC
+
+Code/Engine/Common/SimpDtor_8005B890.cpp:
+    .text start:0x8005B890 end:0x8005B8F0
+
+Code/Engine/Common/SimpDtor_80062A58.cpp:
+    .text start:0x80062A58 end:0x80062AAC
+
+Code/Engine/Common/SimpDtor_80065864.cpp:
+    .text start:0x80065864 end:0x800658C4
+
+Code/Engine/Common/SimpDtor_80073824.cpp:
+    .text start:0x80073824 end:0x80073884
+
+Code/Engine/Common/SimpDtor_80078070.cpp:
+    .text start:0x80078070 end:0x800780D0
+
+Code/Engine/Common/SimpDtor_8007E738.cpp:
+    .text start:0x8007E738 end:0x8007E798
+
+Code/Engine/Common/SimpDtor_800867D4.cpp:
+    .text start:0x800867D4 end:0x8008682C
+
+Code/Engine/Common/SimpDtor_80089970.cpp:
+    .text start:0x80089970 end:0x800899E8
+
+Code/Engine/Common/SimpDtor_8008D5E0.cpp:
+    .text start:0x8008D5E0 end:0x8008D644
+
+Code/Engine/Common/SimpDtor_8008D73C.cpp:
+    .text start:0x8008D73C end:0x8008D79C
+
+Code/Engine/Common/SimpDtor_80098A48.cpp:
+    .text start:0x80098A48 end:0x80098AA4
+
+Code/Engine/Common/SimpDtor_8009E6A8.cpp:
+    .text start:0x8009E6A8 end:0x8009E720
+
+Code/Engine/Common/SimpDtor_800A5BE8.cpp:
+    .text start:0x800A5BE8 end:0x800A5C54
+
+Code/ThirdParty/Scaleform/SfMvTail_800B0E28.cpp:
+    .text start:0x800B0E28 end:0x800B0E48
+
+Code/Engine/Common/SimpDtor_800B9780.cpp:
+    .text start:0x800B9780 end:0x800B97E8
+
+Code/Engine/Common/SimpDtor_800C1C50.cpp:
+    .text start:0x800C1C50 end:0x800C1CB0
+
+Code/Engine/Common/SimpDtor_800CAC2C.cpp:
+    .text start:0x800CAC2C end:0x800CACA4
+
+Code/Engine/Common/SimpDtor_800CC068.cpp:
+    .text start:0x800CC068 end:0x800CC0BC
+
+Code/Engine/Common/SimpDtor_800CC0BC.cpp:
+    .text start:0x800CC0BC end:0x800CC11C
+
+Code/Engine/Common/SimpDtor_800CC238.cpp:
+    .text start:0x800CC238 end:0x800CC298
+
+Code/Engine/Common/SimpDtor_800CE058.cpp:
+    .text start:0x800CE058 end:0x800CE0DC
+
+Code/ThirdParty/Scaleform/SfSvTail_800D7510.cpp:
+    .text start:0x800D7510 end:0x800D7520
+
+Code/ThirdParty/Scaleform/SfSvTail_800D7538.cpp:
+    .text start:0x800D7538 end:0x800D7548
+
+Code/ThirdParty/Scaleform/SfSvTail_800D7550.cpp:
+    .text start:0x800D7550 end:0x800D7560
+
+Code/ThirdParty/Scaleform/SfSvTail_800D7564.cpp:
+    .text start:0x800D7564 end:0x800D7574
+
+Code/Engine/Common/SimpDtor_800E16C4.cpp:
+    .text start:0x800E16C4 end:0x800E173C
+
+Code/Engine/Common/SimpDtor_800E22E4.cpp:
+    .text start:0x800E22E4 end:0x800E2350
+
+Code/Engine/Common/SimpDtor_800F20F8.cpp:
+    .text start:0x800F20F8 end:0x800F2150
+
+Code/Engine/Common/SimpDtor_800F6E8C.cpp:
+    .text start:0x800F6E8C end:0x800F6EE4
+
+Code/ThirdParty/Scaleform/SfSvTail_800FE2A4.cpp:
+    .text start:0x800FE2A4 end:0x800FE2B4
+
+Code/ThirdParty/Scaleform/SfSvTail_800FE6E8.cpp:
+    .text start:0x800FE6E8 end:0x800FE6F8
+
+Code/Engine/Common/SimpDtor_800FFF58.cpp:
+    .text start:0x800FFF58 end:0x800FFFAC
+
+Code/Engine/Common/SimpDtor_8010D540.cpp:
+    .text start:0x8010D540 end:0x8010D594
+
+Code/ThirdParty/Scaleform/SfSvTail_80115108.cpp:
+    .text start:0x80115108 end:0x80115118
+
+Code/ThirdParty/Scaleform/SfSvTail_80115118.cpp:
+    .text start:0x80115118 end:0x80115128
+
+Code/ThirdParty/Scaleform/SfSvTail_80115128.cpp:
+    .text start:0x80115128 end:0x80115138
+
+Code/ThirdParty/Scaleform/SfSvTail_80115138.cpp:
+    .text start:0x80115138 end:0x80115148
+
+Code/Engine/Common/SimpDtor_80115F18.cpp:
+    .text start:0x80115F18 end:0x80115F84
+
+Code/Engine/Common/SimpDtor_80116E6C.cpp:
+    .text start:0x80116E6C end:0x80116EE0
+
+Code/Engine/Common/SimpDtor_8012606C.cpp:
+    .text start:0x8012606C end:0x801260CC
+
+Code/ThirdParty/Scaleform/SfSvTail_80157F10.cpp:
+    .text start:0x80157F10 end:0x80157F20
+
+Code/ThirdParty/Havok/HkClsExt_80199660.cpp:
+    .text start:0x80199660 end:0x80199710
+
+Code/ThirdParty/Havok/HkSlot_801AF214.cpp:
+    .text start:0x801AF214 end:0x801AF2F8
+
+Code/ThirdParty/Havok/HkSlot_801AF2F8.cpp:
+    .text start:0x801AF2F8 end:0x801AF3DC
+
+Code/ThirdParty/Havok/HkSlot_801AF3DC.cpp:
+    .text start:0x801AF3DC end:0x801AF4C0
+
+Code/ThirdParty/Havok/HkSlot_801AF5AC.cpp:
+    .text start:0x801AF5AC end:0x801AF690
+
+Code/ThirdParty/Havok/HkSlot_801AF690.cpp:
+    .text start:0x801AF690 end:0x801AF774
+
+Code/ThirdParty/Havok/HkSlot_801AF774.cpp:
+    .text start:0x801AF774 end:0x801AF858
+
+Code/ThirdParty/Scaleform/SfMvTail_801D590C.cpp:
+    .text start:0x801D590C end:0x801D592C
+
+Code/ThirdParty/Havok/HkClsExt_80222A64.cpp:
+    .text start:0x80222A64 end:0x80222B04
+
+Code/ThirdParty/Scaleform/SfMvTail_80240660.cpp:
+    .text start:0x80240660 end:0x80240680
+
+Code/ThirdParty/Scaleform/SfMvTail_80240680.cpp:
+    .text start:0x80240680 end:0x802406A0
+
+Code/ThirdParty/Scaleform/SfMvTail_802406A0.cpp:
+    .text start:0x802406A0 end:0x802406C0
+
+Code/ThirdParty/Havok/HkClsExt_8024E9B8.cpp:
+    .text start:0x8024E9B8 end:0x8024EA64
+
+Code/ThirdParty/Havok/HkClsExt_80251128.cpp:
+    .text start:0x80251128 end:0x802511D8
+
+Code/ThirdParty/Havok/HkClsExt_8026387C.cpp:
+    .text start:0x8026387C end:0x80263928
+
+Code/ThirdParty/Havok/HkClsExt_80264518.cpp:
+    .text start:0x80264518 end:0x802645C8
+
+Code/ThirdParty/Havok/HkClsExt_802731A0.cpp:
+    .text start:0x802731A0 end:0x80273250
+
+Code/ThirdParty/Scaleform/SfSvTail_802A432C.cpp:
+    .text start:0x802A432C end:0x802A433C
+
+Code/ThirdParty/Scaleform/SfSvTail_802A433C.cpp:
+    .text start:0x802A433C end:0x802A434C
+
+Code/ThirdParty/Havok/HkClsExt_802AD948.cpp:
+    .text start:0x802AD948 end:0x802AD9F4
+
+Code/ThirdParty/Scaleform/SfSvTail_802B7C18.cpp:
+    .text start:0x802B7C18 end:0x802B7C28
+
+Code/ThirdParty/Scaleform/SfSvTail_802B7C38.cpp:
+    .text start:0x802B7C38 end:0x802B7C48
+
+Code/ThirdParty/Scaleform/SfSvTail_802B7C48.cpp:
+    .text start:0x802B7C48 end:0x802B7C58
+
+Code/ThirdParty/Havok/HkClsExt_802FD66C.cpp:
+    .text start:0x802FD66C end:0x802FD718
+
+Code/Engine/Common/SimpDtor_80302FB0.cpp:
+    .text start:0x80302FB0 end:0x80303018
+
+Code/Engine/Common/SimpDtor_80331EE0.cpp:
+    .text start:0x80331EE0 end:0x80331F48
+
+Code/Engine/Common/SimpDtor_803416A0.cpp:
+    .text start:0x803416A0 end:0x80341708
+
+Code/Engine/Common/SimpDtor_8036C0A0.cpp:
+    .text start:0x8036C0A0 end:0x8036C0FC
+
+Code/Engine/Common/SimpDtor_80380CD0.cpp:
+    .text start:0x80380CD0 end:0x80380D40
+
+Code/ThirdParty/Gamebryo/MultiDtor_803B6BB4.cpp:
+    .text start:0x803B6BB4 end:0x803B6C58
+
+Code/ThirdParty/Gamebryo/MultiDtor_803B7434.cpp:
+    .text start:0x803B7434 end:0x803B74E8
+
+Code/ThirdParty/Gamebryo/SeqInterp_803D423C.cpp:
+    .text start:0x803D423C end:0x803D4360
+
+Code/ThirdParty/Gamebryo/GetSeqInterp_803D5A1C.cpp:
+    .text start:0x803D5A1C end:0x803D5B6C
+
+Code/ThirdParty/Gamebryo/SeqInterp_803D74A8.cpp:
+    .text start:0x803D74A8 end:0x803D75CC
+
+Code/ThirdParty/Gamebryo/SeqInterp_803E8CC8.cpp:
+    .text start:0x803E8CC8 end:0x803E8DEC
+
+Code/ThirdParty/Gamebryo/GetSeqInterp_803EA820.cpp:
+    .text start:0x803EA820 end:0x803EA970
+
+Code/ThirdParty/Gamebryo/MultiDtor_80401908.cpp:
+    .text start:0x80401908 end:0x804019E4
+
+Code/ThirdParty/Gamebryo/GetSeqInterp_80407C68.cpp:
+    .text start:0x80407C68 end:0x80407DB8
+
+Code/ThirdParty/Gamebryo/GetSeqInterp_80409A50.cpp:
+    .text start:0x80409A50 end:0x80409BA0
+
+Code/ThirdParty/Gamebryo/SeqInterp_8040A410.cpp:
+    .text start:0x8040A410 end:0x8040A534
+
+Code/ThirdParty/Gamebryo/MultiDtor_8040B2CC.cpp:
+    .text start:0x8040B2CC end:0x8040B348
+
+Code/ThirdParty/Gamebryo/MultiDtor_8040D968.cpp:
+    .text start:0x8040D968 end:0x8040DA38
+
+Code/ThirdParty/Gamebryo/MultiDtor_8040F3A4.cpp:
+    .text start:0x8040F3A4 end:0x8040F474
+
+Code/ThirdParty/Gamebryo/SeqInterp_80412BF8.cpp:
+    .text start:0x80412BF8 end:0x80412D1C
+
+Code/ThirdParty/Gamebryo/MultiDtor_80413C5C.cpp:
+    .text start:0x80413C5C end:0x80413CCC
+
+Code/ThirdParty/Scaleform/SfMvTail_80418B80.cpp:
+    .text start:0x80418B80 end:0x80418BA0
+
+Code/ThirdParty/Gamebryo/MultiDtor_80426394.cpp:
+    .text start:0x80426394 end:0x80426448
+
+Code/ThirdParty/Gamebryo/MultiDtor_80427760.cpp:
+    .text start:0x80427760 end:0x8042780C
+
+Code/ThirdParty/Gamebryo/MultiDtor_8042780C.cpp:
+    .text start:0x8042780C end:0x804278C8
+
+Code/ThirdParty/Gamebryo/MultiDtor_8046AEDC.cpp:
+    .text start:0x8046AEDC end:0x8046AF48
+
+Code/ThirdParty/Gamebryo/MultiDtor_80472398.cpp:
+    .text start:0x80472398 end:0x80472408
+
+Code/ThirdParty/Gamebryo/MultiDtor_80474524.cpp:
+    .text start:0x80474524 end:0x804745CC
+
+Code/ThirdParty/Gamebryo/MultiDtor_8047B84C.cpp:
+    .text start:0x8047B84C end:0x8047B928
+
+Code/ThirdParty/Gamebryo/MultiDtor_80482450.cpp:
+    .text start:0x80482450 end:0x804824B0
+
+Code/ThirdParty/Gamebryo/MultiDtor_8048FA38.cpp:
+    .text start:0x8048FA38 end:0x8048FA98
+
+Code/ThirdParty/Gamebryo/MultiDtor_80494578.cpp:
+    .text start:0x80494578 end:0x804945D8
+
+Code/ThirdParty/Gamebryo/MultiDtor_8049B7AC.cpp:
+    .text start:0x8049B7AC end:0x8049B854
+
+Code/ThirdParty/Gamebryo/MultiDtor_804A0420.cpp:
+    .text start:0x804A0420 end:0x804A0524
+
+Code/ThirdParty/Gamebryo/MultiDtor_804A2E6C.cpp:
+    .text start:0x804A2E6C end:0x804A2F38
+
+Code/ThirdParty/Gamebryo/MultiDtor_804B52F8.cpp:
+    .text start:0x804B52F8 end:0x804B5364
+
+Code/ThirdParty/Gamebryo/MultiDtor_804BA158.cpp:
+    .text start:0x804BA158 end:0x804BA228
+
+Code/ThirdParty/Gamebryo/MultiDtor_804C6438.cpp:
+    .text start:0x804C6438 end:0x804C6504
+
+Code/ThirdParty/Gamebryo/MultiDtor_804C7B9C.cpp:
+    .text start:0x804C7B9C end:0x804C7C08
+
+Code/ThirdParty/Gamebryo/MultiDtor_804CCF34.cpp:
+    .text start:0x804CCF34 end:0x804CCFA0
+
+Code/ThirdParty/Gamebryo/MultiDtor_804EA228.cpp:
+    .text start:0x804EA228 end:0x804EA298
+
+Code/Engine/Common/SimpDtor_804FF590.cpp:
+    .text start:0x804FF590 end:0x804FF5F8
+
+Code/ThirdParty/Gamebryo/MultiDtor_80527418.cpp:
+    .text start:0x80527418 end:0x805274B4
+
+Code/ThirdParty/Scaleform/SfMvTail_80533F3C.cpp:
+    .text start:0x80533F3C end:0x80533F5C
+
+Code/ThirdParty/Gamebryo/PackRGBA8_80537EF4.cpp:
+    .text start:0x80537EF4 end:0x80538268
+
+Code/ThirdParty/Gamebryo/PackRGBA8_80538268.cpp:
+    .text start:0x80538268 end:0x805385DC
+
+Code/ThirdParty/Gamebryo/PackRGBA8_805385DC.cpp:
+    .text start:0x805385DC end:0x80538950
+
+Code/ThirdParty/Gamebryo/PackRGBA8_80538950.cpp:
+    .text start:0x80538950 end:0x80538CC4
+
+Code/ThirdParty/Gamebryo/PackRGBA8_80538E64.cpp:
+    .text start:0x80538E64 end:0x805391D8
+
+Code/Engine/Common/SimpDtor_80593A1C.cpp:
+    .text start:0x80593A1C end:0x80593A94
+
+Code/ThirdParty/Scaleform/SfMvTail_80626D70.cpp:
+    .text start:0x80626D70 end:0x80626D90
+
+Code/Engine/Common/SimpDtor_8062AAC0.cpp:
+    .text start:0x8062AAC0 end:0x8062AB2C
+
+Code/ThirdParty/Scaleform/SfMvTail_80635980.cpp:
+    .text start:0x80635980 end:0x806359A0
+
+Code/ThirdParty/Scaleform/SfMvTail_806359A0.cpp:
+    .text start:0x806359A0 end:0x806359C0
+
+Code/ThirdParty/Scaleform/SfMvTail_806359C0.cpp:
+    .text start:0x806359C0 end:0x806359E0
+
+Code/Engine/Containers/RevDtor_fn_8005029C.cpp:
+    .text start:0x8005029C end:0x800502F4
+
+Code/Engine/Containers/RevDtor_fn_80054D18.cpp:
+    .text start:0x80054D18 end:0x80054D70
+
+Code/Engine/Containers/RevDtor_fn_8005B2F4.cpp:
+    .text start:0x8005B2F4 end:0x8005B34C
+
+Code/Engine/Containers/RevDtor_fn_8005BE3C.cpp:
+    .text start:0x8005BE3C end:0x8005BE94
+
+Code/Engine/Containers/RevDtor_fn_80062A00.cpp:
+    .text start:0x80062A00 end:0x80062A58
+
+Code/Engine/Containers/RevDtor_fn_800ADAE8.cpp:
+    .text start:0x800ADAE8 end:0x800ADB40
+
+Code/Engine/Containers/RevDtor_fn_800B0938.cpp:
+    .text start:0x800B0938 end:0x800B0990
+
+Code/Engine/Containers/RevDtor_fn_800D22F4.cpp:
+    .text start:0x800D22F4 end:0x800D234C
+
+Code/Engine/Containers/RevDtor_fn_800D5068.cpp:
+    .text start:0x800D5068 end:0x800D50C0
+
+Code/ThirdParty/Havok/HkArrDtor_8013F170.cpp:
+    .text start:0x8013F170 end:0x8013F1F0
+
+Code/ThirdParty/Havok/HkDtor_80149394.cpp:
+    .text start:0x80149394 end:0x80149458
+
+Code/ThirdParty/Havok/HkDtor_8014BD14.cpp:
+    .text start:0x8014BD14 end:0x8014BDD4
+
+Code/ThirdParty/Havok/HkDtor_8015A6E0.cpp:
+    .text start:0x8015A6E0 end:0x8015A758
+
+Code/ThirdParty/Havok/HkDtor_8015AA6C.cpp:
+    .text start:0x8015AA6C end:0x8015AAE8
+
+Code/ThirdParty/Havok/HkDtor_8015AD48.cpp:
+    .text start:0x8015AD48 end:0x8015ADC0
+
+Code/ThirdParty/Havok/HkDtor_80165A04.cpp:
+    .text start:0x80165A04 end:0x80165A78
+
+Code/ThirdParty/Havok/HkDtor_80166400.cpp:
+    .text start:0x80166400 end:0x801664C0
+
+Code/ThirdParty/Havok/HkDtor_80168910.cpp:
+    .text start:0x80168910 end:0x801689CC
+
+Code/ThirdParty/Havok/HkDtor_801689CC.cpp:
+    .text start:0x801689CC end:0x80168A88
+
+Code/ThirdParty/Havok/HkDtor_80168A88.cpp:
+    .text start:0x80168A88 end:0x80168BA0
+
+Code/ThirdParty/Havok/HkDtor_801826EC.cpp:
+    .text start:0x801826EC end:0x801827AC
+
+Code/ThirdParty/Havok/HkDtor_80182C6C.cpp:
+    .text start:0x80182C6C end:0x80182D28
+
+Code/ThirdParty/Havok/HkDtor_80185B2C.cpp:
+    .text start:0x80185B2C end:0x80185BE8
+
+Code/ThirdParty/Havok/HkDtor_80185C7C.cpp:
+    .text start:0x80185C7C end:0x80185D38
+
+Code/ThirdParty/Havok/HkArrClr_80190084.cpp:
+    .text start:0x80190084 end:0x801900F8
+
+Code/ThirdParty/Havok/HkDtor_80198D84.cpp:
+    .text start:0x80198D84 end:0x80198DF8
+
+Code/ThirdParty/Havok/HkDtor_80198F40.cpp:
+    .text start:0x80198F40 end:0x80199004
+
+Code/ThirdParty/Havok/HkDtor_80199114.cpp:
+    .text start:0x80199114 end:0x801991D8
+
+Code/ThirdParty/Havok/HkDtor_801992E8.cpp:
+    .text start:0x801992E8 end:0x801993AC
+
+Code/ThirdParty/Havok/HkDtor_80199B90.cpp:
+    .text start:0x80199B90 end:0x80199CA8
+
+Code/ThirdParty/Havok/HkDtor_80199EF4.cpp:
+    .text start:0x80199EF4 end:0x8019A00C
+
+Code/ThirdParty/Havok/HkDtor_8019B494.cpp:
+    .text start:0x8019B494 end:0x8019B564
+
+Code/ThirdParty/Havok/HkDtor_8019B6F8.cpp:
+    .text start:0x8019B6F8 end:0x8019B7EC
+
+Code/ThirdParty/Havok/HkDtor_8019BBD4.cpp:
+    .text start:0x8019BBD4 end:0x8019BC60
+
+Code/ThirdParty/Havok/HkDtor_8019BDF8.cpp:
+    .text start:0x8019BDF8 end:0x8019BED4
+
+Code/ThirdParty/Havok/HkDtor_8019CABC.cpp:
+    .text start:0x8019CABC end:0x8019CB48
+
+Code/ThirdParty/Havok/HkDtor_8019CE34.cpp:
+    .text start:0x8019CE34 end:0x8019CEF0
+
+Code/ThirdParty/Havok/HkArrDtor_8019D370.cpp:
+    .text start:0x8019D370 end:0x8019D3F0
+
+Code/ThirdParty/Havok/HkDtor_801A2280.cpp:
+    .text start:0x801A2280 end:0x801A2344
+
+Code/ThirdParty/Havok/HkDtor_801A234C.cpp:
+    .text start:0x801A234C end:0x801A2410
+
+Code/ThirdParty/Havok/HkDtor_801A2410.cpp:
+    .text start:0x801A2410 end:0x801A24D4
+
+Code/ThirdParty/Havok/HkDtor_801A3AEC.cpp:
+    .text start:0x801A3AEC end:0x801A3BA8
+
+Code/ThirdParty/Havok/HkDtor_801A66EC.cpp:
+    .text start:0x801A66EC end:0x801A67B8
+
+Code/ThirdParty/Havok/HkDtor_801A94B0.cpp:
+    .text start:0x801A94B0 end:0x801A9578
+
+Code/ThirdParty/Havok/HkDtor_801A9578.cpp:
+    .text start:0x801A9578 end:0x801A9640
+
+Code/ThirdParty/Havok/HkDtor_801A9640.cpp:
+    .text start:0x801A9640 end:0x801A9708
+
+Code/ThirdParty/Havok/HkDtor_801CC18C.cpp:
+    .text start:0x801CC18C end:0x801CC248
+
+Code/ThirdParty/Havok/HkDtor_801CC660.cpp:
+    .text start:0x801CC660 end:0x801CC724
+
+Code/ThirdParty/Havok/HkDtor_801CE424.cpp:
+    .text start:0x801CE424 end:0x801CE498
+
+Code/ThirdParty/Havok/HkDtor_801CF998.cpp:
+    .text start:0x801CF998 end:0x801CFA38
+
+Code/ThirdParty/Havok/HkDtor_801DED64.cpp:
+    .text start:0x801DED64 end:0x801DEF2C
+
+Code/ThirdParty/Havok/HkDtor_801E19D0.cpp:
+    .text start:0x801E19D0 end:0x801E1A94
+
+Code/ThirdParty/Havok/HkArrDtor_801E24E0.cpp:
+    .text start:0x801E24E0 end:0x801E2560
+
+Code/ThirdParty/Havok/HkDtor_801E3024.cpp:
+    .text start:0x801E3024 end:0x801E3098
+
+Code/ThirdParty/Havok/HkDtor_801E50B4.cpp:
+    .text start:0x801E50B4 end:0x801E5178
+
+Code/ThirdParty/Havok/HkDtor_801E5AE8.cpp:
+    .text start:0x801E5AE8 end:0x801E5C68
+
+Code/ThirdParty/Havok/HkDtor_801EAEAC.cpp:
+    .text start:0x801EAEAC end:0x801EAF2C
+
+Code/ThirdParty/Havok/HkDtor_801EB9A8.cpp:
+    .text start:0x801EB9A8 end:0x801EBAC0
+
+Code/ThirdParty/Havok/HkDtor_801EBAC0.cpp:
+    .text start:0x801EBAC0 end:0x801EBB7C
+
+Code/ThirdParty/Havok/HkDtor_801F1EB8.cpp:
+    .text start:0x801F1EB8 end:0x801F1F88
+
+Code/ThirdParty/Havok/HkDtor_801F2098.cpp:
+    .text start:0x801F2098 end:0x801F2168
+
+Code/ThirdParty/Havok/HkDtor_801F3040.cpp:
+    .text start:0x801F3040 end:0x801F3104
+
+Code/ThirdParty/Havok/HkDtor_801F3238.cpp:
+    .text start:0x801F3238 end:0x801F32C0
+
+Code/ThirdParty/Havok/HkDtor_801F410C.cpp:
+    .text start:0x801F410C end:0x801F4184
+
+Code/ThirdParty/Havok/HkDtor_80205770.cpp:
+    .text start:0x80205770 end:0x802057F4
+
+Code/ThirdParty/Havok/HkDtor_80214D7C.cpp:
+    .text start:0x80214D7C end:0x80214E40
+
+Code/ThirdParty/Havok/HkDtor_80214E40.cpp:
+    .text start:0x80214E40 end:0x80214F04
+
+Code/ThirdParty/Havok/HkDtor_8022A8D4.cpp:
+    .text start:0x8022A8D4 end:0x8022A998
+
+Code/ThirdParty/Havok/HkDtor_8022A998.cpp:
+    .text start:0x8022A998 end:0x8022AA60
+
+Code/ThirdParty/Havok/HkDtor_8022AF20.cpp:
+    .text start:0x8022AF20 end:0x8022AFE0
+
+Code/ThirdParty/Havok/HkDtor_80273770.cpp:
+    .text start:0x80273770 end:0x802738DC
+
+Code/ThirdParty/Havok/HkDtor_80275208.cpp:
+    .text start:0x80275208 end:0x80275374
+
+Code/ThirdParty/Havok/HkDtor_802766CC.cpp:
+    .text start:0x802766CC end:0x80276748
+
+Code/ThirdParty/Havok/HkDtor_8027A978.cpp:
+    .text start:0x8027A978 end:0x8027AA90
+
+Code/ThirdParty/Havok/HkDtor_80281A78.cpp:
+    .text start:0x80281A78 end:0x80281B90
+
+Code/ThirdParty/Havok/HkDtor_802834D8.cpp:
+    .text start:0x802834D8 end:0x80283740
+
+Code/ThirdParty/Havok/HkDtor_802A0BF8.cpp:
+    .text start:0x802A0BF8 end:0x802A0D64
+
+Code/ThirdParty/Havok/HkDtor_802A9700.cpp:
+    .text start:0x802A9700 end:0x802A977C
+
+Code/ThirdParty/Havok/HkDtor_802A9FD0.cpp:
+    .text start:0x802A9FD0 end:0x802AA094
+
+Code/ThirdParty/Havok/HkDtor_802AB620.cpp:
+    .text start:0x802AB620 end:0x802AB6E0
+
+Code/ThirdParty/Havok/HkDtor_802ABDA4.cpp:
+    .text start:0x802ABDA4 end:0x802ABE68
+
+Code/ThirdParty/Havok/HkDtor_802AC9C0.cpp:
+    .text start:0x802AC9C0 end:0x802ACA38
+
+Code/ThirdParty/Havok/HkDtor_802BC370.cpp:
+    .text start:0x802BC370 end:0x802BC440
+
+Code/ThirdParty/Havok/HkDtor_802C53DC.cpp:
+    .text start:0x802C53DC end:0x802C549C
+
+Code/ThirdParty/Havok/HkDtor_802C7F5C.cpp:
+    .text start:0x802C7F5C end:0x802C801C
+
+Code/ThirdParty/Havok/HkDtor_802C8208.cpp:
+    .text start:0x802C8208 end:0x802C82C8
+
+Code/ThirdParty/Havok/HkDtor_802D4294.cpp:
+    .text start:0x802D4294 end:0x802D4354
+
+Code/ThirdParty/Havok/HkDtor_802D807C.cpp:
+    .text start:0x802D807C end:0x802D8258
+
+Code/ThirdParty/Havok/HkDtor_802E142C.cpp:
+    .text start:0x802E142C end:0x802E1598
+
+Code/ThirdParty/Havok/HkDtor_802EDB8C.cpp:
+    .text start:0x802EDB8C end:0x802EDC50
+
+Code/ThirdParty/Havok/HkDtor_802FACAC.cpp:
+    .text start:0x802FACAC end:0x802FAD6C
+
+Code/ThirdParty/Havok/HkDtor_802FC200.cpp:
+    .text start:0x802FC200 end:0x802FC2C0
+
+Code/ThirdParty/Gamebryo/BSplineCtor_803C45FC.cpp:
+    .text start:0x803C45FC end:0x803C46C0
+
+Code/ThirdParty/Gamebryo/Fac_fn_803D541C.cpp:
+    .text start:0x803D541C end:0x803D5470
+
+Code/ThirdParty/Gamebryo/Fac_fn_80470228.cpp:
+    .text start:0x80470228 end:0x8047026C
+
+Code/ThirdParty/Gamebryo/Fac_fn_804A3928.cpp:
+    .text start:0x804A3928 end:0x804A396C
+
+Code/ThirdParty/Gamebryo/Fac_fn_804D9690.cpp:
+    .text start:0x804D9690 end:0x804D96E4
+
+Code/ThirdParty/Gamebryo/Fac_fn_805039B4.cpp:
+    .text start:0x805039B4 end:0x805039F8
+
+Code/ThirdParty/Gamebryo/Fac_fn_80509AC0.cpp:
+    .text start:0x80509AC0 end:0x80509B04
+
+Code/ThirdParty/Gamebryo/Fac_fn_805231E4.cpp:
+    .text start:0x805231E4 end:0x80523228
+
+Code/ThirdParty/Gamebryo/Fac_fn_8055DCA4.cpp:
+    .text start:0x8055DCA4 end:0x8055DCE8
+
+Code/ThirdParty/Gamebryo/ExtDtor_fn_800085B0.cpp:
+    .text start:0x800085B0 end:0x80008620
+
+Code/ThirdParty/Scaleform/SfHashClr_8003C7C4.cpp:
+    .text start:0x8003C7C4 end:0x8003C870
+
+Code/ThirdParty/Scaleform/SfHashClr_8003CA10.cpp:
+    .text start:0x8003CA10 end:0x8003CA9C
+
+Code/ThirdParty/Scaleform/PairDtorS_opdel_fn_8004017C.cpp:
+    .text start:0x8004017C end:0x800401D8
+
+Code/ThirdParty/Scaleform/SfHashClr_80044320.cpp:
+    .text start:0x80044320 end:0x800443D8
+
+Code/ThirdParty/Scaleform/SfHashClr_800451A0.cpp:
+    .text start:0x800451A0 end:0x80045238
+
+Code/ThirdParty/Scaleform/PairDtorS_sf_fn_80046264.cpp:
+    .text start:0x80046264 end:0x800462CC
+
+Code/ThirdParty/Scaleform/SfHashClr_80049244.cpp:
+    .text start:0x80049244 end:0x800492D0
+
+Code/ThirdParty/Scaleform/SfHashClr_8004A7C4.cpp:
+    .text start:0x8004A7C4 end:0x8004A850
+
+Code/ThirdParty/Scaleform/PairDtorS_sf_fn_8005334C.cpp:
+    .text start:0x8005334C end:0x800533A0
+
+Code/ThirdParty/Scaleform/SfArrClr_fn_80054A54.cpp:
+    .text start:0x80054A54 end:0x80054A94
+
+Code/ThirdParty/Scaleform/PairDtorS_opdel_fn_8005B39C.cpp:
+    .text start:0x8005B39C end:0x8005B3EC
+
+Code/ThirdParty/Scaleform/PairDtorS_sf_fn_8005BB84.cpp:
+    .text start:0x8005BB84 end:0x8005BC00
+
+Code/ThirdParty/Scaleform/PairDtorS_sf_fn_8005C1FC.cpp:
+    .text start:0x8005C1FC end:0x8005C278
+
+Code/ThirdParty/Scaleform/PairDtorS_opdel_fn_8007131C.cpp:
+    .text start:0x8007131C end:0x80071374
+
+Code/ThirdParty/Scaleform/SfHashClr_80077390.cpp:
+    .text start:0x80077390 end:0x8007743C
+
+Code/ThirdParty/Scaleform/PairDtorS_opdel_fn_8007743C.cpp:
+    .text start:0x8007743C end:0x80077494
+
+Code/ThirdParty/Scaleform/PairDtorS_sf_fn_80078260.cpp:
+    .text start:0x80078260 end:0x800782E0
+
+Code/ThirdParty/Scaleform/SfHashClr_8007C000.cpp:
+    .text start:0x8007C000 end:0x8007C0AC
+
+Code/ThirdParty/Scaleform/PairDtorS_opdel_fn_80088E7C.cpp:
+    .text start:0x80088E7C end:0x80088F00
+
+Code/ThirdParty/Scaleform/SfHashClr_8008FC48.cpp:
+    .text start:0x8008FC48 end:0x8008FCF4
+
+Code/ThirdParty/Scaleform/SfHashClr_80091000.cpp:
+    .text start:0x80091000 end:0x8009108C
+
+Code/ThirdParty/Scaleform/SfHashClr_8009BBA8.cpp:
+    .text start:0x8009BBA8 end:0x8009BC34
+
+Code/ThirdParty/Scaleform/SfHashClr_800A6EA4.cpp:
+    .text start:0x800A6EA4 end:0x800A6F30
+
+Code/ThirdParty/Scaleform/PairDtorS_opdel_fn_800AB9BC.cpp:
+    .text start:0x800AB9BC end:0x800ABA58
+
+Code/ThirdParty/Scaleform/PairDtorS_opdel_fn_800BBCE4.cpp:
+    .text start:0x800BBCE4 end:0x800BBD48
+
+Code/ThirdParty/Scaleform/SfHashClr_800BBD48.cpp:
+    .text start:0x800BBD48 end:0x800BBDF4
+
+Code/ThirdParty/Scaleform/SfHashClr_800BC8B8.cpp:
+    .text start:0x800BC8B8 end:0x800BC964
+
+Code/ThirdParty/Scaleform/SfHashClr_800BD27C.cpp:
+    .text start:0x800BD27C end:0x800BD308
+
+Code/ThirdParty/Scaleform/PairDtorS_opdel_fn_800CC008.cpp:
+    .text start:0x800CC008 end:0x800CC068
+
+Code/ThirdParty/Scaleform/PairDtorS_opdel_fn_800D7A90.cpp:
+    .text start:0x800D7A90 end:0x800D7AF8
+
+Code/ThirdParty/Scaleform/SfHashClr_800D80E4.cpp:
+    .text start:0x800D80E4 end:0x800D819C
+
+Code/ThirdParty/Scaleform/SfHashClr_800D82E8.cpp:
+    .text start:0x800D82E8 end:0x800D8394
+
+Code/ThirdParty/Scaleform/PairDtorS_opdel_fn_800D8394.cpp:
+    .text start:0x800D8394 end:0x800D83F0
+
+Code/ThirdParty/Scaleform/SfHashClr_800D84E0.cpp:
+    .text start:0x800D84E0 end:0x800D858C
+
+Code/ThirdParty/Scaleform/SfHashClr_800DAB28.cpp:
+    .text start:0x800DAB28 end:0x800DABC0
+
+Code/ThirdParty/Scaleform/SfHashClr_800DEF48.cpp:
+    .text start:0x800DEF48 end:0x800DEFFC
+
+Code/ThirdParty/Scaleform/SfHashClr_800DF75C.cpp:
+    .text start:0x800DF75C end:0x800DF7F0
+
+Code/ThirdParty/Scaleform/SfHashClr_800E072C.cpp:
+    .text start:0x800E072C end:0x800E07B8
+
+Code/ThirdParty/Scaleform/PairDtorS_sf_fn_800E1404.cpp:
+    .text start:0x800E1404 end:0x800E1488
+
+Code/ThirdParty/Scaleform/PairDtorS_opdel_fn_800E1488.cpp:
+    .text start:0x800E1488 end:0x800E14E8
+
+Code/ThirdParty/Scaleform/SfHashClr_800E3318.cpp:
+    .text start:0x800E3318 end:0x800E33C4
+
+Code/ThirdParty/Scaleform/PairDtorS_opdel_fn_800E3428.cpp:
+    .text start:0x800E3428 end:0x800E3494
+
+Code/ThirdParty/Scaleform/SfHashClr_800ECAD0.cpp:
+    .text start:0x800ECAD0 end:0x800ECB5C
+
+Code/ThirdParty/Scaleform/PairDtorS_sf_fn_800FFF04.cpp:
+    .text start:0x800FFF04 end:0x800FFF58
+
+Code/ThirdParty/Scaleform/PairDtorS_opdel_fn_8010D6F0.cpp:
+    .text start:0x8010D6F0 end:0x8010D758
+
+Code/ThirdParty/Havok/HkExtDtor_fn_801A3D4C.cpp:
+    .text start:0x801A3D4C end:0x801A3DCC
+
+Code/ThirdParty/Havok/HkExtDtor_fn_801A524C.cpp:
+    .text start:0x801A524C end:0x801A52F8
+
+Code/ThirdParty/Havok/HkExtDtor_fn_801D3BFC.cpp:
+    .text start:0x801D3BFC end:0x801D3C84
+
+Code/ThirdParty/Havok/HkExtDtor_fn_801D5848.cpp:
+    .text start:0x801D5848 end:0x801D58E0
+
+Code/ThirdParty/Havok/HkExtDtor_fn_801E53E0.cpp:
+    .text start:0x801E53E0 end:0x801E54D0
+
+Code/ThirdParty/Havok/HkExtDtor_fn_801F9BEC.cpp:
+    .text start:0x801F9BEC end:0x801F9D20
+
+Code/ThirdParty/Havok/HkExtDtor_fn_80200FF8.cpp:
+    .text start:0x80200FF8 end:0x8020108C
+
+Code/ThirdParty/Havok/HkExtDtor_fn_802016E4.cpp:
+    .text start:0x802016E4 end:0x8020176C
+
+Code/ThirdParty/Havok/HkExtDtor_fn_80206FC0.cpp:
+    .text start:0x80206FC0 end:0x802070A8
+
+Code/ThirdParty/Havok/HkExtDtor_fn_80208344.cpp:
+    .text start:0x80208344 end:0x80208454
+
+Code/ThirdParty/Havok/HkExtDtor_fn_80211730.cpp:
+    .text start:0x80211730 end:0x802117DC
+
+Code/ThirdParty/Havok/HkExtDtor_fn_8021C300.cpp:
+    .text start:0x8021C300 end:0x8021C38C
+
+Code/ThirdParty/Havok/HkExtDtor_fn_8022D954.cpp:
+    .text start:0x8022D954 end:0x8022DA20
+
+Code/ThirdParty/Havok/HkExtDtor_fn_8022E3C0.cpp:
+    .text start:0x8022E3C0 end:0x8022E490
+
+Code/ThirdParty/Havok/HkExtDtor_fn_8027040C.cpp:
+    .text start:0x8027040C end:0x80270498
+
+Code/ThirdParty/Havok/HkExtDtor_fn_80279C50.cpp:
+    .text start:0x80279C50 end:0x80279CE0
+
+Code/ThirdParty/Havok/HkExtDtor_fn_8027AEB4.cpp:
+    .text start:0x8027AEB4 end:0x8027AFEC
+
+Code/ThirdParty/Havok/HkExtDtor_fn_80280A50.cpp:
+    .text start:0x80280A50 end:0x80280ADC
+
+Code/ThirdParty/Havok/HkExtDtor_fn_80283A20.cpp:
+    .text start:0x80283A20 end:0x80283AC0
+
+Code/ThirdParty/Havok/HkExtDtor_fn_80285470.cpp:
+    .text start:0x80285470 end:0x802854FC
+
+Code/ThirdParty/Havok/HkExtDtor_fn_8028853C.cpp:
+    .text start:0x8028853C end:0x802885E8
+
+Code/ThirdParty/Havok/HkExtDtor_fn_802B943C.cpp:
+    .text start:0x802B943C end:0x802B94C4
+
+Code/ThirdParty/Havok/HkExtDtor_fn_802FD978.cpp:
+    .text start:0x802FD978 end:0x802FDB20
+
+Code/ThirdParty/Gamebryo/ExtDtor_fn_803C31B8.cpp:
+    .text start:0x803C31B8 end:0x803C3234
+
+Code/ThirdParty/Gamebryo/ArrDelDtor_fn_803D4048.cpp:
+    .text start:0x803D4048 end:0x803D40D0
+
+Code/ThirdParty/Gamebryo/ExtDtor_fn_803D6C9C.cpp:
+    .text start:0x803D6C9C end:0x803D6D60
+
+Code/ThirdParty/Gamebryo/ExtDtor_fn_803D71C0.cpp:
+    .text start:0x803D71C0 end:0x803D7284
+
+Code/ThirdParty/Gamebryo/ArrDelDtor_fn_803FD5E0.cpp:
+    .text start:0x803FD5E0 end:0x803FD668
+
+Code/ThirdParty/Gamebryo/ExtDtor_fn_8041D0F8.cpp:
+    .text start:0x8041D0F8 end:0x8041D16C
+
+Code/ThirdParty/Gamebryo/ArrDelDtor_fn_8041FC74.cpp:
+    .text start:0x8041FC74 end:0x8041FCFC
+
+Code/ThirdParty/Scaleform/PairDtorN_opdel_fn_804259C0.cpp:
+    .text start:0x804259C0 end:0x80425A20
+
+Code/ThirdParty/Gamebryo/ExtDtor_fn_8044BABC.cpp:
+    .text start:0x8044BABC end:0x8044BB38
+
+Code/ThirdParty/Gamebryo/ExtDtor_fn_80472810.cpp:
+    .text start:0x80472810 end:0x80472884
+
+Code/ThirdParty/Gamebryo/ExtDtor_fn_80475BCC.cpp:
+    .text start:0x80475BCC end:0x80475C2C
+
+Code/ThirdParty/Gamebryo/ExtDtor_fn_8048A3B4.cpp:
+    .text start:0x8048A3B4 end:0x8048A428
+
+Code/ThirdParty/Gamebryo/ExtDtor_fn_80490F3C.cpp:
+    .text start:0x80490F3C end:0x80490FB8
+
+Code/ThirdParty/Gamebryo/ExtDtor_fn_80491614.cpp:
+    .text start:0x80491614 end:0x80491688
+
+Code/ThirdParty/Gamebryo/ExtDtor_fn_80499378.cpp:
+    .text start:0x80499378 end:0x80499420
+
+Code/ThirdParty/Gamebryo/ExtDtor_fn_8049C1EC.cpp:
+    .text start:0x8049C1EC end:0x8049C274
+
+Code/ThirdParty/Gamebryo/ExtDtor_fn_804A4EC4.cpp:
+    .text start:0x804A4EC4 end:0x804A4FE8
+
+Code/ThirdParty/Gamebryo/ExtDtor_fn_804A5100.cpp:
+    .text start:0x804A5100 end:0x804A5190
+
+Code/ThirdParty/Gamebryo/ArrDelDtor_fn_804A565C.cpp:
+    .text start:0x804A565C end:0x804A56E4
+
+Code/ThirdParty/Gamebryo/ExtDtor_fn_804AB5F8.cpp:
+    .text start:0x804AB5F8 end:0x804AB664
+
+Code/ThirdParty/Gamebryo/ExtDtor_fn_804AB664.cpp:
+    .text start:0x804AB664 end:0x804AB6CC
+
+Code/ThirdParty/Gamebryo/ExtDtor_fn_804AE34C.cpp:
+    .text start:0x804AE34C end:0x804AE3A8
+
+Code/ThirdParty/Gamebryo/ExtDtor_fn_804B3790.cpp:
+    .text start:0x804B3790 end:0x804B37EC
+
+Code/ThirdParty/Gamebryo/ExtDtor_fn_804C75D0.cpp:
+    .text start:0x804C75D0 end:0x804C7640
+
+Code/ThirdParty/Gamebryo/ExtDtor_fn_804C7B2C.cpp:
+    .text start:0x804C7B2C end:0x804C7B9C
+
+Code/ThirdParty/Gamebryo/ExtDtor_fn_804CC0D8.cpp:
+    .text start:0x804CC0D8 end:0x804CC148
+
+Code/ThirdParty/Gamebryo/ExtDtor_fn_804CCEC4.cpp:
+    .text start:0x804CCEC4 end:0x804CCF34
+
+Code/ThirdParty/Gamebryo/ExtDtor_fn_804D095C.cpp:
+    .text start:0x804D095C end:0x804D09CC
+
+Code/ThirdParty/Gamebryo/ExtDtor_fn_804DB600.cpp:
+    .text start:0x804DB600 end:0x804DB670
+
+Code/ThirdParty/Gamebryo/ExtDtor_fn_805042C8.cpp:
+    .text start:0x805042C8 end:0x80504320
+
+Code/ThirdParty/Gamebryo/ExtDtor_fn_80505594.cpp:
+    .text start:0x80505594 end:0x805055F8
+
+Code/ThirdParty/Gamebryo/ExtDtor_fn_80510688.cpp:
+    .text start:0x80510688 end:0x805106F0
+
+Code/ThirdParty/Scaleform/PairDtorN_opdel_fn_80525F30.cpp:
+    .text start:0x80525F30 end:0x80525F8C
+
+Code/ThirdParty/Scaleform/PairDtorN_sf_fn_80529284.cpp:
+    .text start:0x80529284 end:0x805292F0
+
+Code/ThirdParty/Gamebryo/ExtDtor_fn_8052B47C.cpp:
+    .text start:0x8052B47C end:0x8052B504
+
+Code/ThirdParty/Scaleform/PairDtorN_sf_fn_8052BA4C.cpp:
+    .text start:0x8052BA4C end:0x8052BAAC
+
+Code/ThirdParty/Gamebryo/ExtDtor_fn_8053F6B8.cpp:
+    .text start:0x8053F6B8 end:0x8053F724
+
+Code/ThirdParty/Gamebryo/ExtDtor_fn_8053F724.cpp:
+    .text start:0x8053F724 end:0x8053F78C
+
+Code/ThirdParty/Gamebryo/ExtDtor_fn_8054B210.cpp:
+    .text start:0x8054B210 end:0x8054B294
+
+Code/ThirdParty/Gamebryo/ExtDtor_fn_8058E994.cpp:
+    .text start:0x8058E994 end:0x8058EA4C
+
+Code/ThirdParty/Scaleform/SfArrRes_fn_8004D174.cpp:
+    .text start:0x8004D174 end:0x8004D210
+
+Code/ThirdParty/Scaleform/SfArrRes_fn_80053120.cpp:
+    .text start:0x80053120 end:0x800531BC
+
+Code/ThirdParty/Scaleform/SfArrRes_fn_800532B4.cpp:
+    .text start:0x800532B4 end:0x8005334C
+
+Code/ThirdParty/Scaleform/SfHashClr_fn_80064118.cpp:
+    .text start:0x80064118 end:0x80064194
+
+Code/ThirdParty/Scaleform/SfArrRes_fn_800746B0.cpp:
+    .text start:0x800746B0 end:0x8007474C
+
+Code/ThirdParty/Scaleform/SfArrRes_fn_800841F0.cpp:
+    .text start:0x800841F0 end:0x80084288
+
+Code/ThirdParty/Scaleform/SfArrRes_fn_8008788C.cpp:
+    .text start:0x8008788C end:0x80087924
+
+Code/ThirdParty/Scaleform/SfArrRes_fn_800884E0.cpp:
+    .text start:0x800884E0 end:0x80088578
+
+Code/ThirdParty/Scaleform/SfArrRes_fn_800A1020.cpp:
+    .text start:0x800A1020 end:0x800A10B8
+
+Code/ThirdParty/Scaleform/SfArrRes_fn_800A1AE0.cpp:
+    .text start:0x800A1AE0 end:0x800A1B78
+
+Code/ThirdParty/Scaleform/SfArrRes_fn_800A69B4.cpp:
+    .text start:0x800A69B4 end:0x800A6A4C
+
+Code/ThirdParty/Scaleform/SfArrRes_fn_800AF5B0.cpp:
+    .text start:0x800AF5B0 end:0x800AF648
+
+Code/ThirdParty/Scaleform/SfArrRes_fn_800DDCF0.cpp:
+    .text start:0x800DDCF0 end:0x800DDD88
+
+Code/ThirdParty/Scaleform/SfArrRes_fn_800DE900.cpp:
+    .text start:0x800DE900 end:0x800DE99C
+
+Code/ThirdParty/Scaleform/SfArrRes_fn_800E3610.cpp:
+    .text start:0x800E3610 end:0x800E36A8
+
+Code/ThirdParty/Scaleform/SfArrRes_fn_800E80D4.cpp:
+    .text start:0x800E80D4 end:0x800E816C
+
+Code/ThirdParty/Scaleform/SfArrRes_fn_800F0E94.cpp:
+    .text start:0x800F0E94 end:0x800F0F2C
+
+Code/ThirdParty/Scaleform/SfArrRes_fn_800FF564.cpp:
+    .text start:0x800FF564 end:0x800FF5FC
+
+Code/ThirdParty/Scaleform/SfArrRes_fn_800FFA68.cpp:
+    .text start:0x800FFA68 end:0x800FFB00
+
+Code/ThirdParty/Havok/HkArrRes_fn_80169C80.cpp:
+    .text start:0x80169C80 end:0x80169CF0
+
+Code/ThirdParty/Havok/HkArrRes_fn_801862AC.cpp:
+    .text start:0x801862AC end:0x8018631C
+
+Code/ThirdParty/Havok/HkArrRes_fn_80186538.cpp:
+    .text start:0x80186538 end:0x80186594
+
+Code/ThirdParty/Havok/HkArrRes_fn_801A9C78.cpp:
+    .text start:0x801A9C78 end:0x801A9CE4
+
+Code/ThirdParty/Havok/HkArrRes_fn_801A9EA0.cpp:
+    .text start:0x801A9EA0 end:0x801A9F0C
+
+Code/ThirdParty/Havok/HkArrRes_fn_801AA070.cpp:
+    .text start:0x801AA070 end:0x801AA0DC
+
+Code/ThirdParty/Havok/HkArrRes_fn_801CC11C.cpp:
+    .text start:0x801CC11C end:0x801CC18C
+
+Code/ThirdParty/Havok/HkArrRes_fn_801CC254.cpp:
+    .text start:0x801CC254 end:0x801CC2C0
+
+Code/ThirdParty/Havok/HkArrRes_fn_8025D7A8.cpp:
+    .text start:0x8025D7A8 end:0x8025D818
+
+Code/ThirdParty/Havok/HkArrRes_fn_802AB6E0.cpp:
+    .text start:0x802AB6E0 end:0x802AB750
+
+Code/ThirdParty/Havok/HkArrRes_fn_802C819C.cpp:
+    .text start:0x802C819C end:0x802C8208
+
+Code/ThirdParty/Havok/HkArrRes_fn_802D5994.cpp:
+    .text start:0x802D5994 end:0x802D59F0
+
+Code/ThirdParty/Gamebryo/Clone_fn_80403954.cpp:
+    .text start:0x80403954 end:0x804039D4
+
+Code/ThirdParty/Gamebryo/Clone_fn_8041F990.cpp:
+    .text start:0x8041F990 end:0x8041FA20
+
+Code/ThirdParty/Gamebryo/Clone_fn_8044BC3C.cpp:
+    .text start:0x8044BC3C end:0x8044BCC8
+
+Code/ThirdParty/Gamebryo/Clone_fn_8046B300.cpp:
+    .text start:0x8046B300 end:0x8046B38C
+
+Code/ThirdParty/Gamebryo/Clone_fn_80471440.cpp:
+    .text start:0x80471440 end:0x804714CC
+
+Code/ThirdParty/Gamebryo/Clone_fn_8048FC80.cpp:
+    .text start:0x8048FC80 end:0x8048FD00
+
+Code/ThirdParty/Gamebryo/Clone_fn_804B5D2C.cpp:
+    .text start:0x804B5D2C end:0x804B5DC4
+
+Code/ThirdParty/Gamebryo/Clone_fn_804C2198.cpp:
+    .text start:0x804C2198 end:0x804C2218

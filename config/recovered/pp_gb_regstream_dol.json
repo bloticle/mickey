@@ -1,0 +1,98 @@
+{
+  "Code/ThirdParty/Gamebryo/RegisterStreamables.cpp": {
+    "module": "dol",
+    "flags": [],
+    "units": {
+      "GbRegStream_8040A130": {
+        "start": "0x8040A130",
+        "end": "0x8040A19C",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_8040A130",
+          "BaseRegister": "fn_803F6C98",
+          "MEMBER_OFF": "24"
+        }
+      },
+      "GbRegStream_80418E14": {
+        "start": "0x80418E14",
+        "end": "0x80418E80",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_80418E14",
+          "BaseRegister": "fn_803EF114",
+          "MEMBER_OFF": "52"
+        }
+      },
+      "GbRegStream_804238EC": {
+        "start": "0x804238EC",
+        "end": "0x80423958",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_804238EC",
+          "BaseRegister": "fn_803F69E0",
+          "MEMBER_OFF": "68"
+        }
+      },
+      "GbRegStream_80424E0C": {
+        "start": "0x80424E0C",
+        "end": "0x80424E78",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_80424E0C",
+          "BaseRegister": "fn_803F6C98",
+          "MEMBER_OFF": "44"
+        }
+      },
+      "GbRegStream_8047223C": {
+        "start": "0x8047223C",
+        "end": "0x804722A8",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_8047223C",
+          "BaseRegister": "fn_804B5CAC",
+          "MEMBER_OFF": "228"
+        }
+      },
+      "GbRegStream_804846E0": {
+        "start": "0x804846E0",
+        "end": "0x8048474C",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_804846E0",
+          "BaseRegister": "fn_8047B520",
+          "MEMBER_OFF": "136"
+        }
+      },
+      "GbRegStream_804BAE4C": {
+        "start": "0x804BAE4C",
+        "end": "0x804BAEB8",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_804BAE4C",
+          "BaseRegister": "fn_80469FC4",
+          "MEMBER_OFF": "320"
+        }
+      },
+      "GbRegStream_804BFC5C": {
+        "start": "0x804BFC5C",
+        "end": "0x804BFCC8",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_804BFC5C",
+          "BaseRegister": "fn_8047B520",
+          "MEMBER_OFF": "48"
+        }
+      },
+      "GbRegStream_804D35D8": {
+        "start": "0x804D35D8",
+        "end": "0x804D3644",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_804D35D8",
+          "BaseRegister": "fn_804D48A8",
+          "MEMBER_OFF": "64"
+        }
+      }
+    }
+  }
+}

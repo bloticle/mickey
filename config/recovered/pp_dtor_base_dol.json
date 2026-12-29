@@ -1,0 +1,175 @@
+{
+  "Code/ThirdParty/Gamebryo/ObjectDeletingDtor.cpp": {
+    "module": "dol",
+    "flags": [
+      "-DVARIANT_BASE"
+    ],
+    "units": {
+      "ObjDtorBase_80440A4C": {
+        "start": "0x80440A4C",
+        "end": "0x80440AA8",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_80440A4C",
+          "BASE_DTOR": "1",
+          "BaseDtor": "fn_8043D37C",
+          "OBJ_SIZE": "148"
+        }
+      },
+      "ObjDtorBase_80447D70": {
+        "start": "0x80447D70",
+        "end": "0x80447DCC",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_80447D70",
+          "BASE_DTOR": "1",
+          "BaseDtor": "fn_80472398",
+          "OBJ_SIZE": "268"
+        }
+      },
+      "ObjDtorBase_80449D5C": {
+        "start": "0x80449D5C",
+        "end": "0x80449DB8",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_80449D5C",
+          "BASE_DTOR": "1",
+          "BaseDtor": "fn_80476A2C",
+          "OBJ_SIZE": "252"
+        }
+      },
+      "ObjDtorBase_8044BE18": {
+        "start": "0x8044BE18",
+        "end": "0x8044BE74",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_8044BE18",
+          "BASE_DTOR": "1",
+          "BaseDtor": "fn_8046AEDC",
+          "OBJ_SIZE": "16"
+        }
+      },
+      "ObjDtorBase_8044C8D4": {
+        "start": "0x8044C8D4",
+        "end": "0x8044C930",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_8044C8D4",
+          "BASE_DTOR": "1",
+          "BaseDtor": "fn_80443174",
+          "OBJ_SIZE": "292"
+        }
+      },
+      "ObjDtorBase_80456730": {
+        "start": "0x80456730",
+        "end": "0x8045678C",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_80456730",
+          "BASE_DTOR": "1",
+          "BaseDtor": "fn_80442730",
+          "OBJ_SIZE": "20"
+        }
+      },
+      "ObjDtorBase_80468C28": {
+        "start": "0x80468C28",
+        "end": "0x80468C84",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_80468C28",
+          "BASE_DTOR": "1",
+          "BaseDtor": "fn_80472398",
+          "OBJ_SIZE": "280"
+        }
+      },
+      "ObjDtorBase_8046ABEC": {
+        "start": "0x8046ABEC",
+        "end": "0x8046AC48",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_8046ABEC",
+          "BASE_DTOR": "1",
+          "BaseDtor": "fn_8047AF1C",
+          "OBJ_SIZE": "88"
+        }
+      },
+      "ObjDtorBase_804835E4": {
+        "start": "0x804835E4",
+        "end": "0x80483640",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_804835E4",
+          "BASE_DTOR": "1",
+          "BaseDtor": "fn_8046CA04",
+          "OBJ_SIZE": "232"
+        }
+      },
+      "ObjDtorBase_804BBB40": {
+        "start": "0x804BBB40",
+        "end": "0x804BBB9C",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_804BBB40",
+          "BASE_DTOR": "1",
+          "BaseDtor": "fn_804BE95C",
+          "OBJ_SIZE": "24"
+        }
+      },
+      "ObjDtorBase_804C1414": {
+        "start": "0x804C1414",
+        "end": "0x804C1470",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_804C1414",
+          "BASE_DTOR": "1",
+          "BaseDtor": "fn_804C0CA8",
+          "OBJ_SIZE": "84"
+        }
+      },
+      "ObjDtorBase_804CB564": {
+        "start": "0x804CB564",
+        "end": "0x804CB5C0",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_804CB564",
+          "BASE_DTOR": "1",
+          "BaseDtor": "fn_805496C0",
+          "OBJ_SIZE": "272"
+        }
+      },
+      "ObjDtorBase_805072A4": {
+        "start": "0x805072A4",
+        "end": "0x80507300",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_805072A4",
+          "BASE_DTOR": "1",
+          "BaseDtor": "fn_8051EF1C",
+          "OBJ_SIZE": "116"
+        }
+      },
+      "ObjDtorBase_80509E90": {
+        "start": "0x80509E90",
+        "end": "0x80509EEC",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_80509E90",
+          "BASE_DTOR": "1",
+          "BaseDtor": "fn_8051EF1C",
+          "OBJ_SIZE": "112"
+        }
+      },
+      "ObjDtorBase_80510B28": {
+        "start": "0x80510B28",
+        "end": "0x80510B84",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_80510B28",
+          "BASE_DTOR": "1",
+          "BaseDtor": "fn_8051EF1C",
+          "OBJ_SIZE": "120"
+        }
+      }
+    }
+  }
+}

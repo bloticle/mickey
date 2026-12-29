@@ -1,0 +1,143 @@
+{
+  "Code/Engine/Components/SinglePropertyCleanup.cpp": {
+    "module": "rel",
+    "flags": [],
+    "units": {
+      "PropClean1_A02C8": {
+        "start": "0x000A02C8",
+        "end": "0x000A0398",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_1_A02C8",
+          "bssBase": "lbl_1_bss_10",
+          "ClearName": "fn_1_69824",
+          "InternName": "fn_8046F6C0",
+          "ReleaseName": "fn_1_ABC",
+          "DESC_OFF": "3468",
+          "NAME1_OFF": "3500",
+          "NAME2_OFF": "3484"
+        }
+      },
+      "PropClean1_2F8D24": {
+        "start": "0x002F8D24",
+        "end": "0x002F8DF4",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_1_2F8D24",
+          "bssBase": "lbl_1_bss_26C60",
+          "ClearName": "fn_1_69824",
+          "InternName": "fn_8046F6C0",
+          "ReleaseName": "fn_1_ABC",
+          "DESC_OFF": "3304",
+          "NAME1_OFF": "3320",
+          "NAME2_OFF": "3336"
+        }
+      },
+      "PropClean1_2F9620": {
+        "start": "0x002F9620",
+        "end": "0x002F96F0",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_1_2F9620",
+          "bssBase": "lbl_1_bss_26C60",
+          "ClearName": "fn_1_69824",
+          "InternName": "fn_8046F6C0",
+          "ReleaseName": "fn_1_ABC",
+          "DESC_OFF": "3360",
+          "NAME1_OFF": "3380",
+          "NAME2_OFF": "3396"
+        }
+      },
+      "PropClean1_359738": {
+        "start": "0x00359738",
+        "end": "0x00359808",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_1_359738",
+          "bssBase": "lbl_1_bss_2C0F0",
+          "ClearName": "fn_1_69824",
+          "InternName": "fn_8046F6C0",
+          "ReleaseName": "fn_1_ABC",
+          "DESC_OFF": "2116",
+          "NAME1_OFF": "2136",
+          "NAME2_OFF": "2152"
+        }
+      },
+      "PropClean1_35A888": {
+        "start": "0x0035A888",
+        "end": "0x0035A958",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_1_35A888",
+          "bssBase": "lbl_1_bss_2C0F0",
+          "ClearName": "fn_1_69824",
+          "InternName": "fn_8046F6C0",
+          "ReleaseName": "fn_1_ABC",
+          "DESC_OFF": "2176",
+          "NAME1_OFF": "2196",
+          "NAME2_OFF": "2212"
+        }
+      },
+      "PropClean1_35B400": {
+        "start": "0x0035B400",
+        "end": "0x0035B4D0",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_1_35B400",
+          "bssBase": "lbl_1_bss_2C0F0",
+          "ClearName": "fn_1_69824",
+          "InternName": "fn_8046F6C0",
+          "ReleaseName": "fn_1_ABC",
+          "DESC_OFF": "2232",
+          "NAME1_OFF": "2252",
+          "NAME2_OFF": "2268"
+        }
+      },
+      "PropClean1_35F494": {
+        "start": "0x0035F494",
+        "end": "0x0035F564",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_1_35F494",
+          "bssBase": "lbl_1_bss_2C0F0",
+          "ClearName": "fn_1_69824",
+          "InternName": "fn_8046F6C0",
+          "ReleaseName": "fn_1_ABC",
+          "DESC_OFF": "2432",
+          "NAME1_OFF": "2452",
+          "NAME2_OFF": "2468"
+        }
+      },
+      "PropClean1_3AF248": {
+        "start": "0x003AF248",
+        "end": "0x003AF318",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_1_3AF248",
+          "bssBase": "lbl_1_bss_31290",
+          "ClearName": "fn_1_69824",
+          "InternName": "fn_8046F6C0",
+          "ReleaseName": "fn_1_ABC",
+          "DESC_OFF": "416",
+          "NAME1_OFF": "432",
+          "NAME2_OFF": "448"
+        }
+      },
+      "PropClean1_3C517C": {
+        "start": "0x003C517C",
+        "end": "0x003C524C",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_1_3C517C",
+          "bssBase": "lbl_1_bss_31290",
+          "ClearName": "fn_1_69824",
+          "InternName": "fn_8046F6C0",
+          "ReleaseName": "fn_1_ABC",
+          "DESC_OFF": "1828",
+          "NAME1_OFF": "1860",
+          "NAME2_OFF": "1844"
+        }
+      }
+    }
+  }
+}

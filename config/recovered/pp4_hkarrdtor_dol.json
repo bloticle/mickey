@@ -1,0 +1,38 @@
+{
+  "Code/ThirdParty/Havok/ArrayClearDealloc.cpp": {
+    "module": "dol",
+    "flags": [],
+    "units": {
+      "HkArrDtor_8013F170": {
+        "start": "0x8013f170",
+        "end": "0x8013f1f0",
+        "defines": {
+          "Entry": "fn_8013F170",
+          "HkGetMemory": "fn_801567A8",
+          "ELEM_SIZE": "4",
+          "DOUBLE_NULL_CHECK": "1"
+        }
+      },
+      "HkArrDtor_8019D370": {
+        "start": "0x8019d370",
+        "end": "0x8019d3f0",
+        "defines": {
+          "Entry": "fn_8019D370",
+          "HkGetMemory": "fn_801567A8",
+          "ELEM_SIZE": "12",
+          "DOUBLE_NULL_CHECK": "1"
+        }
+      },
+      "HkArrDtor_801E24E0": {
+        "start": "0x801e24e0",
+        "end": "0x801e2560",
+        "defines": {
+          "Entry": "fn_801E24E0",
+          "HkGetMemory": "fn_801567A8",
+          "ELEM_SIZE": "2",
+          "DOUBLE_NULL_CHECK": "1"
+        }
+      }
+    }
+  }
+}

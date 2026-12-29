@@ -1,0 +1,33 @@
+{
+  "Code/ThirdParty/Scaleform/PairMemberDeletingDtor.cpp": {
+    "module": "dol",
+    "flags": [],
+    "units": {
+      "PairDtorN_opdel_fn_804259C0": {
+        "start": "0x804259c0",
+        "end": "0x80425a20",
+        "defines": {
+          "Entry": "fn_804259C0",
+          "FreeMem": "fn_8000B8A4",
+          "IF_DEPTH": "2",
+          "S0_UCALL2": "8",
+          "D0_FN2": "fn_800086B8",
+          "D0_ARG2": "-1",
+          "UNIQ_FN2_0": "fn_800086B8"
+        }
+      },
+      "PairDtorN_opdel_fn_80525F30": {
+        "start": "0x80525f30",
+        "end": "0x80525f8c",
+        "defines": {
+          "Entry": "fn_80525F30",
+          "FreeMem": "fn_8000B8A4",
+          "IF_DEPTH": "2",
+          "S0_UFREE1": "0",
+          "D0_FN1": "fn_80122080",
+          "UNIQ_FN1_0": "fn_80122080"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "Code/ThirdParty/Gamebryo/PackColorRGBA8.cpp": {
+    "module": "dol",
+    "flags": [],
+    "units": {
+      "PackRGBA8_80537EF4": {
+        "start": "0x80537EF4",
+        "end": "0x80538268",
+        "defines": {
+          "Entry": "fn_80537EF4",
+          "kScale255": "lbl_8069C548",
+          "OUT_FMT": "0x40110",
+          "IDX_HI24": "0",
+          "IDX_HI16": "1",
+          "IDX_LO8": "2",
+          "IDX_LO0": "3"
+        }
+      },
+      "PackRGBA8_80538268": {
+        "start": "0x80538268",
+        "end": "0x805385DC",
+        "defines": {
+          "Entry": "fn_80538268",
+          "kScale255": "lbl_8069C548",
+          "OUT_FMT": "0x40110",
+          "IDX_HI24": "0",
+          "IDX_HI16": "1",
+          "IDX_LO8": "2",
+          "IDX_LO0": "3"
+        }
+      },
+      "PackRGBA8_805385DC": {
+        "start": "0x805385DC",
+        "end": "0x80538950",
+        "defines": {
+          "Entry": "fn_805385DC",
+          "kScale255": "lbl_8069C548",
+          "OUT_FMT": "0x40110",
+          "IDX_HI24": "3",
+          "IDX_HI16": "2",
+          "IDX_LO8": "1",
+          "IDX_LO0": "0"
+        }
+      },
+      "PackRGBA8_80538950": {
+        "start": "0x80538950",
+        "end": "0x80538CC4",
+        "defines": {
+          "Entry": "fn_80538950",
+          "kScale255": "lbl_8069C548",
+          "OUT_FMT": "0x40110",
+          "IDX_HI24": "0",
+          "IDX_HI16": "1",
+          "IDX_LO8": "2",
+          "IDX_LO0": "3"
+        }
+      },
+      "PackRGBA8_80538E64": {
+        "start": "0x80538E64",
+        "end": "0x805391D8",
+        "defines": {
+          "Entry": "fn_80538E64",
+          "kScale255": "lbl_8069C548",
+          "OUT_FMT": "0x40110",
+          "IDX_HI24": "3",
+          "IDX_HI16": "2",
+          "IDX_LO8": "1",
+          "IDX_LO0": "0"
+        }
+      }
+    }
+  }
+}

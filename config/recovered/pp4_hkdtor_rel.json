@@ -1,0 +1,176 @@
+{
+  "Code/ThirdParty/Havok/ObjectDeletingDtor.cpp": {
+    "module": "rel",
+    "flags": [],
+    "units": {
+      "HkDtor_132E84": {
+        "start": "0x00132E84",
+        "end": "0x00132F40",
+        "defines": {
+          "Entry": "fn_1_132E84",
+          "HkGetMemory": "fn_801567A8",
+          "OBJ_SIZE": "12",
+          "S0_UARRAY": "0",
+          "A0_ESZ": "4"
+        }
+      },
+      "HkDtor_1E0438": {
+        "start": "0x001E0438",
+        "end": "0x001E04F4",
+        "defines": {
+          "Entry": "fn_1_1E0438",
+          "HkGetMemory": "fn_801567A8",
+          "OBJ_SIZE": "12",
+          "S0_UARRAY": "0",
+          "A0_ESZ": "1"
+        }
+      },
+      "HkDtor_21E7EC": {
+        "start": "0x0021E7EC",
+        "end": "0x0021E89C",
+        "defines": {
+          "Entry": "fn_1_21E7EC",
+          "HkGetMemory": "fn_801567A8",
+          "S0_CALL1": "28",
+          "D0_FN1": "fn_1_ABC",
+          "S1_CALL1": "24",
+          "D1_FN1": "fn_1_ABC",
+          "S2_CALL1": "20",
+          "D2_FN1": "fn_1_ABC",
+          "S3_CALL1": "16",
+          "D3_FN1": "fn_1_ABC",
+          "S4_CALL1": "12",
+          "D4_FN1": "fn_1_ABC",
+          "S5_CALL1": "8",
+          "D5_FN1": "fn_1_ABC",
+          "UNIQ_FN1_0": "fn_1_ABC"
+        }
+      },
+      "HkDtor_2242DC": {
+        "start": "0x002242DC",
+        "end": "0x00224380",
+        "defines": {
+          "Entry": "fn_1_2242DC",
+          "HkGetMemory": "fn_801567A8",
+          "S0_CALL1": "24",
+          "D0_FN1": "fn_1_ABC",
+          "S1_CALL1": "20",
+          "D1_FN1": "fn_1_ABC",
+          "S2_CALL1": "16",
+          "D2_FN1": "fn_1_ABC",
+          "S3_CALL1": "12",
+          "D3_FN1": "fn_1_ABC",
+          "S4_CALL1": "8",
+          "D4_FN1": "fn_1_ABC",
+          "UNIQ_FN1_0": "fn_1_ABC"
+        }
+      },
+      "HkDtor_23AAB8": {
+        "start": "0x0023AAB8",
+        "end": "0x0023AB74",
+        "defines": {
+          "Entry": "fn_1_23AAB8",
+          "HkGetMemory": "fn_801567A8",
+          "OBJ_SIZE": "12",
+          "S0_UARRAY": "0",
+          "A0_ESZ": "64"
+        }
+      },
+      "HkDtor_23CC74": {
+        "start": "0x0023CC74",
+        "end": "0x0023CD30",
+        "defines": {
+          "Entry": "fn_1_23CC74",
+          "HkGetMemory": "fn_801567A8",
+          "OBJ_SIZE": "12",
+          "S0_UARRAY": "0",
+          "A0_ESZ": "80"
+        }
+      },
+      "HkDtor_23DF0C": {
+        "start": "0x0023DF0C",
+        "end": "0x0023DF98",
+        "defines": {
+          "Entry": "fn_1_23DF0C",
+          "HkGetMemory": "fn_801567A8",
+          "OBJ_SIZE": "416",
+          "HAS_BASE": "1",
+          "BaseDtor": "fn_1_1E2010",
+          "HAS_DOUBLE_IF": "1",
+          "S0_UCALL2": "16",
+          "D0_FN2": "fn_1_23DCF8",
+          "D0_ARG2": "-1",
+          "UNIQ_FN2_0": "fn_1_23DCF8"
+        }
+      },
+      "HkDtor_23FF78": {
+        "start": "0x0023FF78",
+        "end": "0x00240034",
+        "defines": {
+          "Entry": "fn_1_23FF78",
+          "HkGetMemory": "fn_801567A8",
+          "OBJ_SIZE": "12",
+          "S0_UARRAY": "0",
+          "A0_ESZ": "4"
+        }
+      },
+      "HkDtor_29B738": {
+        "start": "0x0029B738",
+        "end": "0x0029B7C8",
+        "defines": {
+          "Entry": "fn_1_29B738",
+          "HkGetMemory": "fn_801567A8",
+          "HAS_BASE": "1",
+          "BaseDtor": "fn_1_23FE88",
+          "HAS_DOUBLE_IF": "1",
+          "S0_UCALL2": "20",
+          "D0_FN2": "fn_1_23FF78",
+          "D0_ARG2": "-1",
+          "S1_UCALL2": "8",
+          "D1_FN2": "fn_1_23FEE4",
+          "D1_ARG2": "-1",
+          "UNIQ_FN2_0": "fn_1_23FF78",
+          "UNIQ_FN2_1": "fn_1_23FEE4"
+        }
+      },
+      "HkDtor_29BFA4": {
+        "start": "0x0029BFA4",
+        "end": "0x0029C058",
+        "defines": {
+          "Entry": "fn_1_29BFA4",
+          "HkGetMemory": "fn_801567A8",
+          "HAS_BASE": "1",
+          "BaseDtor": "fn_1_21E89C",
+          "HAS_DOUBLE_IF": "1",
+          "S0_UCALL2": "24",
+          "D0_FN2": "fn_1_714",
+          "D0_ARG2": "-1",
+          "S1_UCALL2": "20",
+          "D1_FN2": "fn_1_714",
+          "D1_ARG2": "-1",
+          "S2_UCALL2": "16",
+          "D2_FN2": "fn_1_714",
+          "D2_ARG2": "-1",
+          "S3_UCALL2": "12",
+          "D3_FN2": "fn_1_714",
+          "D3_ARG2": "-1",
+          "S4_UCALL2": "8",
+          "D4_FN2": "fn_1_714",
+          "D4_ARG2": "-1",
+          "UNIQ_FN2_0": "fn_1_714"
+        }
+      },
+      "HkDtor_29C30C": {
+        "start": "0x0029C30C",
+        "end": "0x0029C380",
+        "defines": {
+          "Entry": "fn_1_29C30C",
+          "HkGetMemory": "fn_801567A8",
+          "S0_CALL1": "156",
+          "D0_FN1": "fn_1_ABC",
+          "UNIQ_FN1_0": "fn_1_ABC"
+        }
+      }
+    }
+  }
+}

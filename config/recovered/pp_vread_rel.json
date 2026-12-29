@@ -1,0 +1,17 @@
+{
+  "Code/Engine/Common/VirtualReadWord.cpp": {
+    "module": "rel",
+    "flags": [],
+    "units": {
+      "VReadWord_20D0EC": {
+        "start": "0x0020D0EC",
+        "end": "0x0020D130",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_1_20D0EC",
+          "READ_ARG": "16"
+        }
+      }
+    }
+  }
+}

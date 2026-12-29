@@ -1,0 +1,86 @@
+{
+  "Code/Engine/Entities/ValidateEntityHandle.cpp": {
+    "module": "rel",
+    "flags": [],
+    "units": {
+      "ValHandle_2E05D0": {
+        "start": "0x002E05D0",
+        "end": "0x002E0650",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_1_2E05D0",
+          "GetHolder": "fn_1_124424",
+          "world": "lbl_1_bss_111C0",
+          "MakeHandle": "fn_1_12397C",
+          "GetFallback": "fn_1_1436A0",
+          "FIELD_OFF": "64"
+        }
+      },
+      "ValHandle_3536E4": {
+        "start": "0x003536E4",
+        "end": "0x00353764",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_1_3536E4",
+          "GetHolder": "fn_1_124424",
+          "world": "lbl_1_bss_111C0",
+          "MakeHandle": "fn_1_12397C",
+          "GetFallback": "fn_1_1436A0",
+          "FIELD_OFF": "176"
+        }
+      },
+      "ValHandle_3661F4": {
+        "start": "0x003661F4",
+        "end": "0x00366274",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_1_3661F4",
+          "GetHolder": "fn_1_124424",
+          "world": "lbl_1_bss_111C0",
+          "MakeHandle": "fn_1_12397C",
+          "GetFallback": "fn_1_1436A0",
+          "FIELD_OFF": "48"
+        }
+      },
+      "ValHandle_3C0DFC": {
+        "start": "0x003C0DFC",
+        "end": "0x003C0E7C",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_1_3C0DFC",
+          "GetHolder": "fn_1_124424",
+          "world": "lbl_1_bss_111C0",
+          "MakeHandle": "fn_1_12397C",
+          "GetFallback": "fn_1_1436A0",
+          "FIELD_OFF": "84"
+        }
+      },
+      "ValHandle_3C0F18": {
+        "start": "0x003C0F18",
+        "end": "0x003C0F98",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_1_3C0F18",
+          "GetHolder": "fn_1_124424",
+          "world": "lbl_1_bss_111C0",
+          "MakeHandle": "fn_1_12397C",
+          "GetFallback": "fn_1_1436A0",
+          "FIELD_OFF": "92"
+        }
+      },
+      "ValHandle_3CEC20": {
+        "start": "0x003CEC20",
+        "end": "0x003CECA0",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_1_3CEC20",
+          "GetHolder": "fn_1_124424",
+          "world": "lbl_1_bss_111C0",
+          "MakeHandle": "fn_1_12397C",
+          "GetFallback": "fn_1_1436A0",
+          "FIELD_OFF": "136"
+        }
+      }
+    }
+  }
+}

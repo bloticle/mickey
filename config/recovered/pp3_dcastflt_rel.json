@@ -1,0 +1,56 @@
+{
+  "Code/Engine/Components/DynamicCastFloatSetter.cpp": {
+    "module": "rel",
+    "flags": [],
+    "units": {
+      "DCastFlt_34B908": {
+        "start": "0x0034B908",
+        "end": "0x0034B9C8",
+        "defines": {
+          "Entry": "fn_1_34B908",
+          "NODE_OFF": "116",
+          "FIELD_OFF": "268",
+          "REV_OFF": "184",
+          "SetProperty": "fn_1_123D80",
+          "gTargetRTTI": "lbl_80767180"
+        }
+      },
+      "DCastFlt_34B9D0": {
+        "start": "0x0034B9D0",
+        "end": "0x0034BA90",
+        "defines": {
+          "Entry": "fn_1_34B9D0",
+          "NODE_OFF": "116",
+          "FIELD_OFF": "272",
+          "REV_OFF": "184",
+          "SetProperty": "fn_1_123D80",
+          "gTargetRTTI": "lbl_80767180"
+        }
+      },
+      "DCastFlt_34BA98": {
+        "start": "0x0034BA98",
+        "end": "0x0034BB58",
+        "defines": {
+          "Entry": "fn_1_34BA98",
+          "NODE_OFF": "116",
+          "FIELD_OFF": "276",
+          "REV_OFF": "184",
+          "SetProperty": "fn_1_123D80",
+          "gTargetRTTI": "lbl_80767180"
+        }
+      },
+      "DCastFlt_34BF4C": {
+        "start": "0x0034BF4C",
+        "end": "0x0034C00C",
+        "defines": {
+          "Entry": "fn_1_34BF4C",
+          "NODE_OFF": "116",
+          "FIELD_OFF": "300",
+          "REV_OFF": "184",
+          "SetProperty": "fn_1_123D80",
+          "gTargetRTTI": "lbl_807677D0"
+        }
+      }
+    }
+  }
+}

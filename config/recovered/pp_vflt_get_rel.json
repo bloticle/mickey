@@ -1,0 +1,118 @@
+{
+  "Code/Engine/Components/VirtualFloatGetter.cpp": {
+    "module": "rel",
+    "flags": [],
+    "units": {
+      "VFltGet_9F2A8": {
+        "start": "0x0009F2A8",
+        "end": "0x0009F308",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_1_9F2A8",
+          "defaultVal": "lbl_1_rodata_8",
+          "GetPropertyName": "fn_1_9E418",
+          "PROP_IDX": "0"
+        }
+      },
+      "VFltGet_9F308": {
+        "start": "0x0009F308",
+        "end": "0x0009F368",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_1_9F308",
+          "defaultVal": "lbl_1_rodata_8",
+          "GetPropertyName": "fn_1_9E418",
+          "PROP_IDX": "1"
+        }
+      },
+      "VFltGet_9F368": {
+        "start": "0x0009F368",
+        "end": "0x0009F3C8",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_1_9F368",
+          "defaultVal": "lbl_1_rodata_8",
+          "GetPropertyName": "fn_1_9E418",
+          "PROP_IDX": "2"
+        }
+      },
+      "VFltGet_9F3C8": {
+        "start": "0x0009F3C8",
+        "end": "0x0009F428",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_1_9F3C8",
+          "defaultVal": "lbl_1_rodata_8",
+          "GetPropertyName": "fn_1_9E418",
+          "PROP_IDX": "3"
+        }
+      },
+      "VFltGet_9F428": {
+        "start": "0x0009F428",
+        "end": "0x0009F488",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_1_9F428",
+          "defaultVal": "lbl_1_rodata_8",
+          "GetPropertyName": "fn_1_9E418",
+          "PROP_IDX": "4"
+        }
+      },
+      "VFltGet_9F488": {
+        "start": "0x0009F488",
+        "end": "0x0009F4E8",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_1_9F488",
+          "defaultVal": "lbl_1_rodata_8",
+          "GetPropertyName": "fn_1_9E418",
+          "PROP_IDX": "5"
+        }
+      },
+      "VFltGet_36CD50": {
+        "start": "0x0036CD50",
+        "end": "0x0036CDB0",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_1_36CD50",
+          "defaultVal": "lbl_1_rodata_21348",
+          "GetPropertyName": "fn_1_36CA40",
+          "PROP_IDX": "2"
+        }
+      },
+      "VFltGet_36D044": {
+        "start": "0x0036D044",
+        "end": "0x0036D0A4",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_1_36D044",
+          "defaultVal": "lbl_1_rodata_21368",
+          "GetPropertyName": "fn_1_36CA40",
+          "PROP_IDX": "13"
+        }
+      },
+      "VFltGet_36D664": {
+        "start": "0x0036D664",
+        "end": "0x0036D6C4",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_1_36D664",
+          "defaultVal": "lbl_1_rodata_21348",
+          "GetPropertyName": "fn_1_36CA40",
+          "PROP_IDX": "5"
+        }
+      },
+      "VFltGet_36D6C4": {
+        "start": "0x0036D6C4",
+        "end": "0x0036D724",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_1_36D6C4",
+          "defaultVal": "lbl_1_rodata_21348",
+          "GetPropertyName": "fn_1_36CA40",
+          "PROP_IDX": "6"
+        }
+      }
+    }
+  }
+}

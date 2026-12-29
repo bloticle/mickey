@@ -1,0 +1,154 @@
+{
+  "Code/ThirdParty/Gamebryo/ObjectDeletingDtor.cpp": {
+    "module": "dol",
+    "flags": [
+      "-DVARIANT_SIMPLE"
+    ],
+    "units": {
+      "ObjDtorSimple_8000D154": {
+        "start": "0x8000D154",
+        "end": "0x8000D198",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_8000D154",
+          "OBJ_SIZE": "44"
+        }
+      },
+      "ObjDtorSimple_803BCCAC": {
+        "start": "0x803BCCAC",
+        "end": "0x803BCCF0",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_803BCCAC",
+          "OBJ_SIZE": "72"
+        }
+      },
+      "ObjDtorSimple_803C9F88": {
+        "start": "0x803C9F88",
+        "end": "0x803C9FCC",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_803C9F88",
+          "OBJ_SIZE": "16"
+        }
+      },
+      "ObjDtorSimple_803CA804": {
+        "start": "0x803CA804",
+        "end": "0x803CA848",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_803CA804",
+          "OBJ_SIZE": "64"
+        }
+      },
+      "ObjDtorSimple_803CB5B8": {
+        "start": "0x803CB5B8",
+        "end": "0x803CB5FC",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_803CB5B8",
+          "OBJ_SIZE": "36"
+        }
+      },
+      "ObjDtorSimple_803D40D0": {
+        "start": "0x803D40D0",
+        "end": "0x803D4114",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_803D40D0",
+          "OBJ_SIZE": "8"
+        }
+      },
+      "ObjDtorSimple_803D7B48": {
+        "start": "0x803D7B48",
+        "end": "0x803D7B8C",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_803D7B48",
+          "OBJ_SIZE": "20"
+        }
+      },
+      "ObjDtorSimple_8041D58C": {
+        "start": "0x8041D58C",
+        "end": "0x8041D5D0",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_8041D58C",
+          "OBJ_SIZE": "28"
+        }
+      },
+      "ObjDtorSimple_8041DF08": {
+        "start": "0x8041DF08",
+        "end": "0x8041DF4C",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_8041DF08",
+          "OBJ_SIZE": "76"
+        }
+      },
+      "ObjDtorSimple_8043D2DC": {
+        "start": "0x8043D2DC",
+        "end": "0x8043D320",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_8043D2DC",
+          "OBJ_SIZE": "32"
+        }
+      },
+      "ObjDtorSimple_80447F20": {
+        "start": "0x80447F20",
+        "end": "0x80447F64",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_80447F20",
+          "OBJ_SIZE": "120"
+        }
+      },
+      "ObjDtorSimple_8044FD0C": {
+        "start": "0x8044FD0C",
+        "end": "0x8044FD50",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_8044FD0C",
+          "OBJ_SIZE": "108"
+        }
+      },
+      "ObjDtorSimple_80490150": {
+        "start": "0x80490150",
+        "end": "0x80490194",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_80490150",
+          "OBJ_SIZE": "104"
+        }
+      },
+      "ObjDtorSimple_804B93C4": {
+        "start": "0x804B93C4",
+        "end": "0x804B9408",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_804B93C4",
+          "OBJ_SIZE": "544"
+        }
+      },
+      "ObjDtorSimple_80500DE4": {
+        "start": "0x80500DE4",
+        "end": "0x80500E28",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_80500DE4",
+          "OBJ_SIZE": "2056"
+        }
+      },
+      "ObjDtorSimple_8053FAD0": {
+        "start": "0x8053FAD0",
+        "end": "0x8053FB14",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_8053FAD0",
+          "OBJ_SIZE": "4"
+        }
+      }
+    }
+  }
+}

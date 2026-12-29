@@ -1,0 +1,78 @@
+{
+  "Code/Engine/Components/VirtualWordGetter.cpp": {
+    "module": "rel",
+    "flags": [],
+    "units": {
+      "VWordGet_9F4E8": {
+        "start": "0x0009F4E8",
+        "end": "0x0009F540",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_1_9F4E8",
+          "GetPropertyName": "fn_1_9E418",
+          "PROP_IDX": "6"
+        }
+      },
+      "VWordGet_9F5B4": {
+        "start": "0x0009F5B4",
+        "end": "0x0009F60C",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_1_9F5B4",
+          "GetPropertyName": "fn_1_9E418",
+          "PROP_IDX": "7"
+        }
+      },
+      "VWordGet_9F678": {
+        "start": "0x0009F678",
+        "end": "0x0009F6D0",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_1_9F678",
+          "GetPropertyName": "fn_1_9E418",
+          "PROP_IDX": "8"
+        }
+      },
+      "VWordGet_9F744": {
+        "start": "0x0009F744",
+        "end": "0x0009F79C",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_1_9F744",
+          "GetPropertyName": "fn_1_9E418",
+          "PROP_IDX": "9"
+        }
+      },
+      "VWordGet_36D724": {
+        "start": "0x0036D724",
+        "end": "0x0036D77C",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_1_36D724",
+          "GetPropertyName": "fn_1_36CA40",
+          "PROP_IDX": "7"
+        }
+      },
+      "VWordGet_36D77C": {
+        "start": "0x0036D77C",
+        "end": "0x0036D7D4",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_1_36D77C",
+          "GetPropertyName": "fn_1_36CA40",
+          "PROP_IDX": "8"
+        }
+      },
+      "VWordGet_36D7D4": {
+        "start": "0x0036D7D4",
+        "end": "0x0036D82C",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_1_36D7D4",
+          "GetPropertyName": "fn_1_36CA40",
+          "PROP_IDX": "9"
+        }
+      }
+    }
+  }
+}

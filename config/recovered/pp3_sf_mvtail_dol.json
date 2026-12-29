@@ -1,0 +1,109 @@
+{
+  "Code/ThirdParty/Scaleform/MemberVirtualTailCall.cpp": {
+    "module": "dol",
+    "flags": [
+      "-O4,s"
+    ],
+    "units": {
+      "SfMvTail_800B0E28": {
+        "start": "0x800B0E28",
+        "end": "0x800B0E48",
+        "defines": {
+          "Entry": "fn_800B0E28",
+          "MEMBER_OFF": "8",
+          "VFN": "Pad0C"
+        }
+      },
+      "SfMvTail_801D590C": {
+        "start": "0x801D590C",
+        "end": "0x801D592C",
+        "defines": {
+          "Entry": "fn_801D590C",
+          "MEMBER_OFF": "24",
+          "VFN": "Pad14"
+        }
+      },
+      "SfMvTail_80240660": {
+        "start": "0x80240660",
+        "end": "0x80240680",
+        "defines": {
+          "Entry": "fn_80240660",
+          "MEMBER_OFF": "16",
+          "VFN": "Pad2C"
+        }
+      },
+      "SfMvTail_80240680": {
+        "start": "0x80240680",
+        "end": "0x802406A0",
+        "defines": {
+          "Entry": "fn_80240680",
+          "MEMBER_OFF": "16",
+          "VFN": "Pad30"
+        }
+      },
+      "SfMvTail_802406A0": {
+        "start": "0x802406A0",
+        "end": "0x802406C0",
+        "defines": {
+          "Entry": "fn_802406A0",
+          "MEMBER_OFF": "16",
+          "VFN": "Pad34"
+        }
+      },
+      "SfMvTail_80418B80": {
+        "start": "0x80418B80",
+        "end": "0x80418BA0",
+        "defines": {
+          "Entry": "fn_80418B80",
+          "MEMBER_OFF": "52",
+          "VFN": "Pad78"
+        }
+      },
+      "SfMvTail_80533F3C": {
+        "start": "0x80533F3C",
+        "end": "0x80533F5C",
+        "defines": {
+          "Entry": "fn_80533F3C",
+          "MEMBER_OFF": "296",
+          "VFN": "Pad04"
+        }
+      },
+      "SfMvTail_80626D70": {
+        "start": "0x80626D70",
+        "end": "0x80626D90",
+        "defines": {
+          "Entry": "fn_80626D70",
+          "MEMBER_OFF": "4",
+          "VFN": "Pad00"
+        }
+      },
+      "SfMvTail_80635980": {
+        "start": "0x80635980",
+        "end": "0x806359A0",
+        "defines": {
+          "Entry": "fn_80635980",
+          "MEMBER_OFF": "16",
+          "VFN": "Pad08"
+        }
+      },
+      "SfMvTail_806359A0": {
+        "start": "0x806359A0",
+        "end": "0x806359C0",
+        "defines": {
+          "Entry": "fn_806359A0",
+          "MEMBER_OFF": "16",
+          "VFN": "Pad0C"
+        }
+      },
+      "SfMvTail_806359C0": {
+        "start": "0x806359C0",
+        "end": "0x806359E0",
+        "defines": {
+          "Entry": "fn_806359C0",
+          "MEMBER_OFF": "16",
+          "VFN": "Pad14"
+        }
+      }
+    }
+  }
+}

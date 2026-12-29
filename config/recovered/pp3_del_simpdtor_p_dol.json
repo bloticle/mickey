@@ -1,0 +1,124 @@
+{
+  "Code/Engine/Common/SimpleDeletingDtor.cpp": {
+    "module": "dol",
+    "flags": [],
+    "units": {
+      "SimpDtor_80302FB0": {
+        "start": "0x80302FB0",
+        "end": "0x80303018",
+        "defines": {
+          "Entry": "fn_80302FB0",
+          "FreeFn": "fn_8000B8A4",
+          "BaseDtor": "fn_803582B0",
+          "S0_UCALL2": "344",
+          "D0_FN2": "fn_80302EA0",
+          "D0_ARG2": "0",
+          "UNIQ_FN2_0": "fn_80302EA0"
+        }
+      },
+      "SimpDtor_80331EE0": {
+        "start": "0x80331EE0",
+        "end": "0x80331F48",
+        "defines": {
+          "Entry": "fn_80331EE0",
+          "FreeFn": "fn_8000B8A4",
+          "BaseDtor": "fn_80332460",
+          "S0_UCALL2": "136",
+          "D0_FN2": "fn_80332D60",
+          "D0_ARG2": "-1",
+          "UNIQ_FN2_0": "fn_80332D60"
+        }
+      },
+      "SimpDtor_803416A0": {
+        "start": "0x803416A0",
+        "end": "0x80341708",
+        "defines": {
+          "Entry": "fn_803416A0",
+          "FreeFn": "fn_8000B8A4",
+          "NO_BASE": "1",
+          "S0_UCALL2": "1184",
+          "D0_FN2": "fn_8034A870",
+          "D0_ARG2": "-1",
+          "S1_UCALL2": "4",
+          "D1_FN2": "fn_8034B0B0",
+          "D1_ARG2": "-1",
+          "UNIQ_FN2_0": "fn_8034A870",
+          "UNIQ_FN2_1": "fn_8034B0B0"
+        }
+      },
+      "SimpDtor_8036C0A0": {
+        "start": "0x8036C0A0",
+        "end": "0x8036C0FC",
+        "defines": {
+          "Entry": "fn_8036C0A0",
+          "FreeFn": "fn_8000B8A4",
+          "NO_BASE": "1",
+          "S0_UCALL2": "152",
+          "D0_FN2": "fn_803718E0",
+          "D0_ARG2": "-1",
+          "UNIQ_FN2_0": "fn_803718E0"
+        }
+      },
+      "SimpDtor_80380CD0": {
+        "start": "0x80380CD0",
+        "end": "0x80380D40",
+        "defines": {
+          "Entry": "fn_80380CD0",
+          "FreeFn": "fn_8000B8A4",
+          "BaseDtor": "fn_8038CFD0",
+          "GUARDED_BASE": "1",
+          "S0_UCALL2": "188",
+          "D0_FN2": "fn_80380910",
+          "D0_ARG2": "-1",
+          "UNIQ_FN2_0": "fn_80380910"
+        }
+      },
+      "SimpDtor_804FF590": {
+        "start": "0x804FF590",
+        "end": "0x804FF5F8",
+        "defines": {
+          "Entry": "fn_804FF590",
+          "FreeFn": "fn_8000B8A4",
+          "NO_BASE": "1",
+          "S0_UCALL2": "4168",
+          "D0_FN2": "fn_80501B3C",
+          "D0_ARG2": "-1",
+          "S1_UCALL2": "4",
+          "D1_FN2": "fn_80501B3C",
+          "D1_ARG2": "-1",
+          "UNIQ_FN2_0": "fn_80501B3C"
+        }
+      },
+      "SimpDtor_80593A1C": {
+        "start": "0x80593A1C",
+        "end": "0x80593A94",
+        "defines": {
+          "Entry": "fn_80593A1C",
+          "FreeFn": "fn_8000B8A4",
+          "BaseDtor": "fn_8059340C",
+          "HAS_VTABLE": "1",
+          "gVtable": "lbl_806D8EE0",
+          "HAS_PRECALL": "1",
+          "PreCall": "fn_80593A94",
+          "S0_UCALL2": "44",
+          "D0_FN2": "fn_80595044",
+          "D0_ARG2": "-1",
+          "UNIQ_FN2_0": "fn_80595044"
+        }
+      },
+      "SimpDtor_8062AAC0": {
+        "start": "0x8062AAC0",
+        "end": "0x8062AB2C",
+        "defines": {
+          "Entry": "fn_8062AAC0",
+          "FreeFn": "fn_8000B8A4",
+          "BaseDtor": "fn_8063A720",
+          "S0_CALL2": "36",
+          "D0_FN2": "fn_806400D0",
+          "D0_ARG2": "0",
+          "UNIQ_FN2_0": "fn_806400D0"
+        }
+      }
+    }
+  }
+}

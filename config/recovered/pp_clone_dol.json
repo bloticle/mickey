@@ -1,0 +1,294 @@
+{
+  "Code/ThirdParty/Gamebryo/ObjectClone.cpp": {
+    "module": "dol",
+    "flags": [],
+    "units": {
+      "ObjClone_803C26F0": {
+        "start": "0x803C26F0",
+        "end": "0x803C2768",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_803C26F0",
+          "OBJ_SIZE": "120",
+          "Ctor": "fn_803C1EE0",
+          "CopyMembers": "fn_803C2768"
+        }
+      },
+      "ObjClone_803E813C": {
+        "start": "0x803E813C",
+        "end": "0x803E81B4",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_803E813C",
+          "OBJ_SIZE": "84",
+          "Ctor": "fn_803E6D4C",
+          "CopyMembers": "fn_803E81B4"
+        }
+      },
+      "ObjClone_803FFD00": {
+        "start": "0x803FFD00",
+        "end": "0x803FFD78",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_803FFD00",
+          "OBJ_SIZE": "108",
+          "Ctor": "fn_803FE3B4",
+          "CopyMembers": "fn_803FFD78"
+        }
+      },
+      "ObjClone_80447C08": {
+        "start": "0x80447C08",
+        "end": "0x80447C80",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_80447C08",
+          "OBJ_SIZE": "268",
+          "Ctor": "fn_80447BC4",
+          "CopyMembers": "fn_80447C80"
+        }
+      },
+      "ObjClone_80468A74": {
+        "start": "0x80468A74",
+        "end": "0x80468AEC",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_80468A74",
+          "OBJ_SIZE": "280",
+          "Ctor": "fn_804689B8",
+          "CopyMembers": "fn_80468AEC"
+        }
+      },
+      "ObjClone_80471E5C": {
+        "start": "0x80471E5C",
+        "end": "0x80471ED4",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_80471E5C",
+          "OBJ_SIZE": "236",
+          "Ctor": "fn_80471B9C",
+          "CopyMembers": "fn_80471ED4"
+        }
+      },
+      "ObjClone_80480318": {
+        "start": "0x80480318",
+        "end": "0x80480390",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_80480318",
+          "OBJ_SIZE": "324",
+          "Ctor": "fn_8047F26C",
+          "CopyMembers": "fn_80480390"
+        }
+      },
+      "ObjClone_80488D50": {
+        "start": "0x80488D50",
+        "end": "0x80488DC8",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_80488D50",
+          "OBJ_SIZE": "280",
+          "Ctor": "fn_80488CB8",
+          "CopyMembers": "fn_80488DC8"
+        }
+      },
+      "ObjClone_804A5A98": {
+        "start": "0x804A5A98",
+        "end": "0x804A5B10",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_804A5A98",
+          "OBJ_SIZE": "224",
+          "Ctor": "fn_804A5944",
+          "CopyMembers": "fn_804A5B10"
+        }
+      },
+      "ObjClone_804A94C0": {
+        "start": "0x804A94C0",
+        "end": "0x804A9538",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_804A94C0",
+          "OBJ_SIZE": "312",
+          "Ctor": "fn_804A93F0",
+          "CopyMembers": "fn_804A9538"
+        }
+      },
+      "ObjClone_804BA938": {
+        "start": "0x804BA938",
+        "end": "0x804BA9B0",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_804BA938",
+          "OBJ_SIZE": "376",
+          "Ctor": "fn_804B9FD0",
+          "CopyMembers": "fn_804BA9B0"
+        }
+      },
+      "ObjClone_804C71EC": {
+        "start": "0x804C71EC",
+        "end": "0x804C7264",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_804C71EC",
+          "OBJ_SIZE": "20",
+          "Ctor": "fn_804C6BC4",
+          "CopyMembers": "fn_804C7264"
+        }
+      },
+      "ObjClone_804C82C4": {
+        "start": "0x804C82C4",
+        "end": "0x804C833C",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_804C82C4",
+          "OBJ_SIZE": "148",
+          "Ctor": "fn_804C7C08",
+          "CopyMembers": "fn_804C833C"
+        }
+      },
+      "ObjClone_804CB2C4": {
+        "start": "0x804CB2C4",
+        "end": "0x804CB33C",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_804CB2C4",
+          "OBJ_SIZE": "272",
+          "Ctor": "fn_804C9110",
+          "CopyMembers": "fn_804CB33C"
+        }
+      },
+      "ObjClone_804CD258": {
+        "start": "0x804CD258",
+        "end": "0x804CD2D0",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_804CD258",
+          "OBJ_SIZE": "164",
+          "Ctor": "fn_804CCFA0",
+          "CopyMembers": "fn_804CD2D0"
+        }
+      },
+      "ObjClone_804DB348": {
+        "start": "0x804DB348",
+        "end": "0x804DB3C0",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_804DB348",
+          "OBJ_SIZE": "80",
+          "Ctor": "fn_804DAEC4",
+          "CopyMembers": "fn_804DB3C0"
+        }
+      },
+      "ObjClone_804DFD70": {
+        "start": "0x804DFD70",
+        "end": "0x804DFDE8",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_804DFD70",
+          "OBJ_SIZE": "116",
+          "Ctor": "fn_804DBBF8",
+          "CopyMembers": "fn_804DFDE8"
+        }
+      },
+      "ObjClone_804E2ABC": {
+        "start": "0x804E2ABC",
+        "end": "0x804E2B34",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_804E2ABC",
+          "OBJ_SIZE": "764",
+          "Ctor": "fn_804E0E08",
+          "CopyMembers": "fn_804E2B34"
+        }
+      },
+      "ObjClone_804E67D4": {
+        "start": "0x804E67D4",
+        "end": "0x804E684C",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_804E67D4",
+          "OBJ_SIZE": "712",
+          "Ctor": "fn_804E47BC",
+          "CopyMembers": "fn_804E684C"
+        }
+      },
+      "ObjClone_804EB4F0": {
+        "start": "0x804EB4F0",
+        "end": "0x804EB568",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_804EB4F0",
+          "OBJ_SIZE": "100",
+          "Ctor": "fn_804EAA54",
+          "CopyMembers": "fn_804EB568"
+        }
+      },
+      "ObjClone_804F217C": {
+        "start": "0x804F217C",
+        "end": "0x804F21F4",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_804F217C",
+          "OBJ_SIZE": "156",
+          "Ctor": "fn_804F1E90",
+          "CopyMembers": "fn_804F21F4"
+        }
+      },
+      "ObjClone_804F4B98": {
+        "start": "0x804F4B98",
+        "end": "0x804F4C10",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_804F4B98",
+          "OBJ_SIZE": "84",
+          "Ctor": "fn_804F46BC",
+          "CopyMembers": "fn_804F4C10"
+        }
+      },
+      "ObjClone_80542014": {
+        "start": "0x80542014",
+        "end": "0x8054208C",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_80542014",
+          "OBJ_SIZE": "816",
+          "Ctor": "fn_8053F31C",
+          "CopyMembers": "fn_8054208C"
+        }
+      },
+      "ObjClone_805490DC": {
+        "start": "0x805490DC",
+        "end": "0x80549154",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_805490DC",
+          "OBJ_SIZE": "180",
+          "Ctor": "fn_80548E0C",
+          "CopyMembers": "fn_80549154"
+        }
+      },
+      "ObjClone_8054D0FC": {
+        "start": "0x8054D0FC",
+        "end": "0x8054D174",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_8054D0FC",
+          "OBJ_SIZE": "532",
+          "Ctor": "fn_8054B164",
+          "CopyMembers": "fn_8054D174"
+        }
+      },
+      "ObjClone_8057549C": {
+        "start": "0x8057549C",
+        "end": "0x80575514",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_8057549C",
+          "OBJ_SIZE": "972",
+          "Ctor": "fn_80562870",
+          "CopyMembers": "fn_80575514"
+        }
+      }
+    }
+  }
+}

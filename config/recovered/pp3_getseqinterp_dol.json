@@ -1,0 +1,52 @@
+{
+  "Code/ThirdParty/Gamebryo/GetSequenceInterpolator.cpp": {
+    "module": "dol",
+    "flags": [],
+    "units": {
+      "GetSeqInterp_803D5A1C": {
+        "start": "0x803D5A1C",
+        "end": "0x803D5B6C",
+        "defines": {
+          "Entry": "fn_803D5A1C",
+          "BaseClone": "fn_803EF36C",
+          "CreateSubData": "fn_803D423C",
+          "DATA_OFF": "16",
+          "LAST_OFF": "20"
+        }
+      },
+      "GetSeqInterp_803EA820": {
+        "start": "0x803EA820",
+        "end": "0x803EA970",
+        "defines": {
+          "Entry": "fn_803EA820",
+          "BaseClone": "fn_803EF36C",
+          "CreateSubData": "fn_803E8CC8",
+          "DATA_OFF": "16",
+          "LAST_OFF": "20"
+        }
+      },
+      "GetSeqInterp_80407C68": {
+        "start": "0x80407C68",
+        "end": "0x80407DB8",
+        "defines": {
+          "Entry": "fn_80407C68",
+          "BaseClone": "fn_803EF36C",
+          "CreateSubData": "fn_803E8CC8",
+          "DATA_OFF": "28",
+          "LAST_OFF": "20"
+        }
+      },
+      "GetSeqInterp_80409A50": {
+        "start": "0x80409A50",
+        "end": "0x80409BA0",
+        "defines": {
+          "Entry": "fn_80409A50",
+          "BaseClone": "fn_803EF36C",
+          "CreateSubData": "fn_8040A410",
+          "DATA_OFF": "24",
+          "LAST_OFF": "28"
+        }
+      }
+    }
+  }
+}

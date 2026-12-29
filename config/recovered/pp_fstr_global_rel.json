@@ -1,0 +1,192 @@
+{
+  "Code/Engine/Objects/FixedStringSetters.cpp": {
+    "module": "rel",
+    "flags": [
+      "-DVARIANT_GLOBAL"
+    ],
+    "units": {
+      "FStrGlobal_C9B4C": {
+        "start": "0x000C9B4C",
+        "end": "0x000C9BA4",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_1_C9B4C",
+          "namePool": "lbl_1_rodata_780",
+          "targetGlobal": "lbl_1_bss_EA0",
+          "InternName": "fn_8046F6C0",
+          "ReleaseName": "fn_1_ABC",
+          "NAME_OFF": "42370"
+        }
+      },
+      "FStrGlobal_CA0C4": {
+        "start": "0x000CA0C4",
+        "end": "0x000CA11C",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_1_CA0C4",
+          "namePool": "lbl_1_rodata_780",
+          "targetGlobal": "lbl_1_bss_EB0",
+          "InternName": "fn_8046F6C0",
+          "ReleaseName": "fn_1_ABC",
+          "NAME_OFF": "42377"
+        }
+      },
+      "FStrGlobal_CB1C8": {
+        "start": "0x000CB1C8",
+        "end": "0x000CB220",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_1_CB1C8",
+          "namePool": "lbl_1_rodata_780",
+          "targetGlobal": "lbl_1_bss_EC0",
+          "InternName": "fn_8046F6C0",
+          "ReleaseName": "fn_1_ABC",
+          "NAME_OFF": "42448"
+        }
+      },
+      "FStrGlobal_CB978": {
+        "start": "0x000CB978",
+        "end": "0x000CB9D0",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_1_CB978",
+          "namePool": "lbl_1_rodata_780",
+          "targetGlobal": "lbl_1_bss_ED0",
+          "InternName": "fn_8046F6C0",
+          "ReleaseName": "fn_1_ABC",
+          "NAME_OFF": "42506"
+        }
+      },
+      "FStrGlobal_CBF44": {
+        "start": "0x000CBF44",
+        "end": "0x000CBF9C",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_1_CBF44",
+          "namePool": "lbl_1_rodata_780",
+          "targetGlobal": "lbl_1_bss_EE0",
+          "InternName": "fn_8046F6C0",
+          "ReleaseName": "fn_1_ABC",
+          "NAME_OFF": "42568"
+        }
+      },
+      "FStrGlobal_CD070": {
+        "start": "0x000CD070",
+        "end": "0x000CD0C8",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_1_CD070",
+          "namePool": "lbl_1_rodata_780",
+          "targetGlobal": "lbl_1_bss_EF0",
+          "InternName": "fn_8046F6C0",
+          "ReleaseName": "fn_1_ABC",
+          "NAME_OFF": "42695"
+        }
+      },
+      "FStrGlobal_CDB20": {
+        "start": "0x000CDB20",
+        "end": "0x000CDB78",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_1_CDB20",
+          "namePool": "lbl_1_rodata_780",
+          "targetGlobal": "lbl_1_bss_F00",
+          "InternName": "fn_8046F6C0",
+          "ReleaseName": "fn_1_ABC",
+          "NAME_OFF": "42782"
+        }
+      },
+      "FStrGlobal_CF30C": {
+        "start": "0x000CF30C",
+        "end": "0x000CF364",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_1_CF30C",
+          "namePool": "lbl_1_rodata_780",
+          "targetGlobal": "lbl_1_bss_F10",
+          "InternName": "fn_8046F6C0",
+          "ReleaseName": "fn_1_ABC",
+          "NAME_OFF": "43017"
+        }
+      },
+      "FStrGlobal_CF984": {
+        "start": "0x000CF984",
+        "end": "0x000CF9DC",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_1_CF984",
+          "namePool": "lbl_1_rodata_780",
+          "targetGlobal": "lbl_1_bss_F20",
+          "InternName": "fn_8046F6C0",
+          "ReleaseName": "fn_1_ABC",
+          "NAME_OFF": "43062"
+        }
+      },
+      "FStrGlobal_EF3C4": {
+        "start": "0x000EF3C4",
+        "end": "0x000EF41C",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_1_EF3C4",
+          "namePool": "lbl_1_rodata_780",
+          "targetGlobal": "lbl_1_bss_F90",
+          "InternName": "fn_8046F6C0",
+          "ReleaseName": "fn_1_ABC",
+          "NAME_OFF": "50319"
+        }
+      },
+      "FStrGlobal_F9F30": {
+        "start": "0x000F9F30",
+        "end": "0x000F9F88",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_1_F9F30",
+          "namePool": "lbl_1_rodata_780",
+          "targetGlobal": "lbl_1_bss_10EC",
+          "InternName": "fn_8046F6C0",
+          "ReleaseName": "fn_1_ABC",
+          "NAME_OFF": "52876"
+        }
+      },
+      "FStrGlobal_FBB04": {
+        "start": "0x000FBB04",
+        "end": "0x000FBB5C",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_1_FBB04",
+          "namePool": "lbl_1_rodata_780",
+          "targetGlobal": "lbl_1_bss_110C",
+          "InternName": "fn_8046F6C0",
+          "ReleaseName": "fn_1_ABC",
+          "NAME_OFF": "53069"
+        }
+      },
+      "FStrGlobal_10DA98": {
+        "start": "0x0010DA98",
+        "end": "0x0010DAF0",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_1_10DA98",
+          "namePool": "lbl_1_rodata_780",
+          "targetGlobal": "lbl_1_bss_1194",
+          "InternName": "fn_8046F6C0",
+          "ReleaseName": "fn_1_ABC",
+          "NAME_OFF": "58737"
+        }
+      },
+      "FStrGlobal_1103DC": {
+        "start": "0x001103DC",
+        "end": "0x00110434",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_1_1103DC",
+          "namePool": "lbl_1_rodata_780",
+          "targetGlobal": "lbl_1_bss_11A4",
+          "InternName": "fn_8046F6C0",
+          "ReleaseName": "fn_1_ABC",
+          "NAME_OFF": "58909"
+        }
+      }
+    }
+  }
+}

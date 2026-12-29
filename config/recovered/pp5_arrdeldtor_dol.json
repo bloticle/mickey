@@ -1,0 +1,64 @@
+{
+  "Code/ThirdParty/Gamebryo/ArrayMemberDeletingDtor.cpp": {
+    "module": "dol",
+    "flags": [],
+    "units": {
+      "ArrDelDtor_fn_803D4048": {
+        "start": "0x803d4048",
+        "end": "0x803d40d0",
+        "defines": {
+          "Entry": "fn_803D4048",
+          "DestroyNewArray2": "fn_8000D664",
+          "ARR0_OFF": "12",
+          "ElemDtor0": "fn_803D40D0",
+          "OBJ_SIZE": "24",
+          "HAS_VTABLE": "1",
+          "gVtable": "lbl_806CCC50",
+          "BaseDtor": "fn_8047AF1C"
+        }
+      },
+      "ArrDelDtor_fn_803FD5E0": {
+        "start": "0x803fd5e0",
+        "end": "0x803fd668",
+        "defines": {
+          "Entry": "fn_803FD5E0",
+          "DestroyNewArray2": "fn_8000D664",
+          "ARR0_OFF": "16",
+          "ElemDtor0": "fn_803FD260",
+          "OBJ_SIZE": "24",
+          "HAS_VTABLE": "1",
+          "gVtable": "lbl_806CE3F0",
+          "BaseDtor": "fn_8047AF1C"
+        }
+      },
+      "ArrDelDtor_fn_8041FC74": {
+        "start": "0x8041fc74",
+        "end": "0x8041fcfc",
+        "defines": {
+          "Entry": "fn_8041FC74",
+          "DestroyNewArray2": "fn_8000D664",
+          "ARR0_OFF": "16",
+          "ElemDtor0": "fn_8041F804",
+          "OBJ_SIZE": "20",
+          "HAS_VTABLE": "1",
+          "gVtable": "lbl_806CEE98",
+          "BaseDtor": "fn_8046AEDC"
+        }
+      },
+      "ArrDelDtor_fn_804A565C": {
+        "start": "0x804a565c",
+        "end": "0x804a56e4",
+        "defines": {
+          "Entry": "fn_804A565C",
+          "DestroyNewArray2": "fn_8000D664",
+          "ARR0_OFF": "12",
+          "ElemDtor0": "fn_804A5100",
+          "OBJ_SIZE": "16",
+          "HAS_VTABLE": "1",
+          "gVtable": "lbl_806D2918",
+          "BaseDtor": "fn_8047AF1C"
+        }
+      }
+    }
+  }
+}

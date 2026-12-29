@@ -1,0 +1,426 @@
+{
+  "Code/ThirdParty/Gamebryo/ObjectMultiMemberDtor.cpp": {
+    "module": "dol",
+    "flags": [],
+    "units": {
+      "MultiDtor_80008128": {
+        "start": "0x80008128",
+        "end": "0x80008270",
+        "defines": {
+          "Entry": "fn_80008128",
+          "OBJ_SIZE": "80",
+          "INLINED_NIREF_BASE": "1",
+          "gNiRefVtable": "lbl_8069EC98",
+          "gNiRefCount": "lbl_807671A8",
+          "S0_CALL1": "76",
+          "D0_FN1": "fn_80009214",
+          "S1_SMART": "16",
+          "S2_SMART": "12",
+          "UNIQ_FN1_0": "fn_80009214"
+        }
+      },
+      "MultiDtor_80008620": {
+        "start": "0x80008620",
+        "end": "0x800086B8",
+        "defines": {
+          "Entry": "fn_80008620",
+          "OBJ_SIZE": "32",
+          "INLINED_NIREF_BASE": "1",
+          "gNiRefVtable": "lbl_8069EC98",
+          "gNiRefCount": "lbl_807671A8",
+          "S0_CALL1": "24",
+          "D0_FN1": "fn_80009214",
+          "UNIQ_FN1_0": "fn_80009214"
+        }
+      },
+      "MultiDtor_803B6BB4": {
+        "start": "0x803B6BB4",
+        "end": "0x803B6C58",
+        "defines": {
+          "Entry": "fn_803B6BB4",
+          "OBJ_SIZE": "16",
+          "INLINED_NIREF_BASE": "1",
+          "gNiRefVtable": "lbl_8069EC98",
+          "gNiRefCount": "lbl_807671A8",
+          "S0_CALL1": "12",
+          "D0_FN1": "fn_80009214",
+          "S1_CALL1": "8",
+          "D1_FN1": "fn_80009214",
+          "UNIQ_FN1_0": "fn_80009214"
+        }
+      },
+      "MultiDtor_803B7434": {
+        "start": "0x803B7434",
+        "end": "0x803B74E8",
+        "defines": {
+          "Entry": "fn_803B7434",
+          "OBJ_SIZE": "8",
+          "NO_BASE": "1",
+          "S0_SMART": "4"
+        }
+      },
+      "MultiDtor_80401908": {
+        "start": "0x80401908",
+        "end": "0x804019E4",
+        "defines": {
+          "Entry": "fn_80401908",
+          "OBJ_SIZE": "148",
+          "BaseDtor": "fn_8047AF1C",
+          "HAS_VTABLE": "1",
+          "gVtable": "lbl_806CE528",
+          "HAS_PRECALL": "1",
+          "PreCall": "fn_80402FC8",
+          "S0_SMART": "124",
+          "S1_CALL1": "16",
+          "D1_FN1": "fn_80009214",
+          "UNIQ_FN1_0": "fn_80009214"
+        }
+      },
+      "MultiDtor_8040B2CC": {
+        "start": "0x8040B2CC",
+        "end": "0x8040B348",
+        "defines": {
+          "Entry": "fn_8040B2CC",
+          "OBJ_SIZE": "60",
+          "BaseDtor": "fn_8047AF1C",
+          "HAS_VTABLE": "1",
+          "gVtable": "lbl_806CEA28",
+          "HAS_PRECALL": "1",
+          "PreCall": "fn_8040C1A4",
+          "S0_CALL1": "8",
+          "D0_FN1": "fn_80009214",
+          "UNIQ_FN1_0": "fn_80009214"
+        }
+      },
+      "MultiDtor_8040D968": {
+        "start": "0x8040D968",
+        "end": "0x8040DA38",
+        "defines": {
+          "Entry": "fn_8040D968",
+          "OBJ_SIZE": "172",
+          "BaseDtor": "fn_8047AF1C",
+          "HAS_VTABLE": "1",
+          "gVtable": "lbl_806CEA70",
+          "HAS_PRECALL": "1",
+          "PreCall": "fn_8040F0AC",
+          "S0_SMART": "12"
+        }
+      },
+      "MultiDtor_8040F3A4": {
+        "start": "0x8040F3A4",
+        "end": "0x8040F474",
+        "defines": {
+          "Entry": "fn_8040F3A4",
+          "OBJ_SIZE": "76",
+          "BaseDtor": "fn_8047AF1C",
+          "HAS_VTABLE": "1",
+          "gVtable": "lbl_806CEAB8",
+          "HAS_PRECALL": "1",
+          "PreCall": "fn_8040FFF8",
+          "S0_SMART": "8"
+        }
+      },
+      "MultiDtor_80413C5C": {
+        "start": "0x80413C5C",
+        "end": "0x80413CCC",
+        "defines": {
+          "Entry": "fn_80413C5C",
+          "OBJ_SIZE": "284",
+          "BaseDtor": "fn_8047AF1C",
+          "HAS_VTABLE": "1",
+          "gVtable": "lbl_806CEC78",
+          "HAS_PRECALL": "1",
+          "PreCall": "fn_80414E48"
+        }
+      },
+      "MultiDtor_80426394": {
+        "start": "0x80426394",
+        "end": "0x80426448",
+        "defines": {
+          "Entry": "fn_80426394",
+          "OBJ_SIZE": "32",
+          "INLINED_NIREF_BASE": "1",
+          "gNiRefVtable": "lbl_8069EC98",
+          "gNiRefCount": "lbl_807671A8",
+          "HAS_VTABLE": "1",
+          "gVtable": "lbl_806CF2B8",
+          "HAS_PRECALL": "1",
+          "PreCall": "fn_80426560",
+          "S0_CALL1": "20",
+          "D0_FN1": "fn_80009214",
+          "S1_CALL1": "16",
+          "D1_FN1": "fn_80009214",
+          "UNIQ_FN1_0": "fn_80009214"
+        }
+      },
+      "MultiDtor_80427760": {
+        "start": "0x80427760",
+        "end": "0x8042780C",
+        "defines": {
+          "Entry": "fn_80427760",
+          "OBJ_SIZE": "36",
+          "INLINED_NIREF_BASE": "1",
+          "gNiRefVtable": "lbl_8069EC98",
+          "gNiRefCount": "lbl_807671A8",
+          "S0_CALL2": "24",
+          "D0_FN2": "fn_80426B70",
+          "D0_ARG2": "0",
+          "S1_CALL2": "12",
+          "D1_FN2": "fn_80426C8C",
+          "D1_ARG2": "0",
+          "UNIQ_FN2_0": "fn_80426B70",
+          "UNIQ_FN2_1": "fn_80426C8C"
+        }
+      },
+      "MultiDtor_8042780C": {
+        "start": "0x8042780C",
+        "end": "0x804278C8",
+        "defines": {
+          "Entry": "fn_8042780C",
+          "OBJ_SIZE": "24",
+          "INLINED_NIREF_BASE": "1",
+          "gNiRefVtable": "lbl_8069EC98",
+          "gNiRefCount": "lbl_807671A8",
+          "S0_CALL1": "20",
+          "D0_FN1": "fn_80009214",
+          "S1_CALL1": "16",
+          "D1_FN1": "fn_80009214",
+          "S2_CALL1": "12",
+          "D2_FN1": "fn_80009214",
+          "S3_CALL1": "8",
+          "D3_FN1": "fn_80009214",
+          "UNIQ_FN1_0": "fn_80009214"
+        }
+      },
+      "MultiDtor_8046AEDC": {
+        "start": "0x8046AEDC",
+        "end": "0x8046AF48",
+        "defines": {
+          "Entry": "fn_8046AEDC",
+          "OBJ_SIZE": "12",
+          "BaseDtor": "fn_8047AF1C",
+          "S0_CALL1": "8",
+          "D0_FN1": "fn_80009214",
+          "UNIQ_FN1_0": "fn_80009214"
+        }
+      },
+      "MultiDtor_80472398": {
+        "start": "0x80472398",
+        "end": "0x80472408",
+        "defines": {
+          "Entry": "fn_80472398",
+          "OBJ_SIZE": "268",
+          "BaseDtor": "fn_80469654",
+          "HAS_VTABLE": "1",
+          "gVtable": "lbl_806D10D0",
+          "HAS_PRECALL": "1",
+          "PreCall": "fn_8048E77C"
+        }
+      },
+      "MultiDtor_80474524": {
+        "start": "0x80474524",
+        "end": "0x804745CC",
+        "defines": {
+          "Entry": "fn_80474524",
+          "OBJ_SIZE": "12",
+          "INLINED_NIREF_BASE": "1",
+          "gNiRefVtable": "lbl_8069EC98",
+          "gNiRefCount": "lbl_807671A8",
+          "HAS_VTABLE": "1",
+          "gVtable": "lbl_806D1304",
+          "HAS_PRECALL": "1",
+          "PreCall": "fn_80474898",
+          "S0_CALL1": "8",
+          "D0_FN1": "fn_80009214",
+          "UNIQ_FN1_0": "fn_80009214"
+        }
+      },
+      "MultiDtor_8047B84C": {
+        "start": "0x8047B84C",
+        "end": "0x8047B928",
+        "defines": {
+          "Entry": "fn_8047B84C",
+          "OBJ_SIZE": "24",
+          "BaseDtor": "fn_8047AF1C",
+          "HAS_VTABLE": "1",
+          "gVtable": "lbl_806D1518",
+          "HAS_PRECALL": "1",
+          "PreCall": "fn_8047C318",
+          "S0_SMART": "12",
+          "S1_CALL1": "8",
+          "D1_FN1": "fn_80009214",
+          "UNIQ_FN1_0": "fn_80009214"
+        }
+      },
+      "MultiDtor_80482450": {
+        "start": "0x80482450",
+        "end": "0x804824B0",
+        "defines": {
+          "Entry": "fn_80482450",
+          "OBJ_SIZE": "16",
+          "NO_BASE": "1",
+          "S0_CALL1": "8",
+          "D0_FN1": "fn_80009214",
+          "UNIQ_FN1_0": "fn_80009214"
+        }
+      },
+      "MultiDtor_8048FA38": {
+        "start": "0x8048FA38",
+        "end": "0x8048FA98",
+        "defines": {
+          "Entry": "fn_8048FA38",
+          "OBJ_SIZE": "12",
+          "NO_BASE": "1",
+          "S0_CALL1": "8",
+          "D0_FN1": "fn_80009214",
+          "UNIQ_FN1_0": "fn_80009214"
+        }
+      },
+      "MultiDtor_80494578": {
+        "start": "0x80494578",
+        "end": "0x804945D8",
+        "defines": {
+          "Entry": "fn_80494578",
+          "OBJ_SIZE": "24",
+          "NO_BASE": "1",
+          "S0_CALL1": "12",
+          "D0_FN1": "fn_80009214",
+          "UNIQ_FN1_0": "fn_80009214"
+        }
+      },
+      "MultiDtor_8049B7AC": {
+        "start": "0x8049B7AC",
+        "end": "0x8049B854",
+        "defines": {
+          "Entry": "fn_8049B7AC",
+          "OBJ_SIZE": "28",
+          "INLINED_NIREF_BASE": "1",
+          "gNiRefVtable": "lbl_8069EC98",
+          "gNiRefCount": "lbl_807671A8",
+          "S0_CALL1": "24",
+          "D0_FN1": "fn_80009214",
+          "S1_CALL2": "8",
+          "D1_FN2": "fn_80453CF4",
+          "D1_ARG2": "0",
+          "UNIQ_FN1_0": "fn_80009214",
+          "UNIQ_FN2_0": "fn_80453CF4"
+        }
+      },
+      "MultiDtor_804A0420": {
+        "start": "0x804A0420",
+        "end": "0x804A0524",
+        "defines": {
+          "Entry": "fn_804A0420",
+          "OBJ_SIZE": "20",
+          "NO_BASE": "1",
+          "S0_SMART": "16",
+          "S1_SMART": "12"
+        }
+      },
+      "MultiDtor_804A2E6C": {
+        "start": "0x804A2E6C",
+        "end": "0x804A2F38",
+        "defines": {
+          "Entry": "fn_804A2E6C",
+          "OBJ_SIZE": "24",
+          "BaseDtor": "fn_80473738",
+          "S0_SMART": "16",
+          "S1_CALL1": "12",
+          "D1_FN1": "fn_80009214",
+          "UNIQ_FN1_0": "fn_80009214"
+        }
+      },
+      "MultiDtor_804B52F8": {
+        "start": "0x804B52F8",
+        "end": "0x804B5364",
+        "defines": {
+          "Entry": "fn_804B52F8",
+          "OBJ_SIZE": "16",
+          "BaseDtor": "fn_8046AEDC",
+          "S0_CALL1": "12",
+          "D0_FN1": "fn_80009214",
+          "UNIQ_FN1_0": "fn_80009214"
+        }
+      },
+      "MultiDtor_804BA158": {
+        "start": "0x804BA158",
+        "end": "0x804BA228",
+        "defines": {
+          "Entry": "fn_804BA158",
+          "OBJ_SIZE": "376",
+          "BaseDtor": "fn_80469654",
+          "HAS_VTABLE": "1",
+          "gVtable": "lbl_806D3268",
+          "HAS_PRECALL": "1",
+          "PreCall": "fn_8048E77C",
+          "S0_SMART": "320"
+        }
+      },
+      "MultiDtor_804C6438": {
+        "start": "0x804C6438",
+        "end": "0x804C6504",
+        "defines": {
+          "Entry": "fn_804C6438",
+          "OBJ_SIZE": "20",
+          "BaseDtor": "fn_80473738",
+          "S0_SMART": "16",
+          "S1_CALL1": "12",
+          "D1_FN1": "fn_80009214",
+          "UNIQ_FN1_0": "fn_80009214"
+        }
+      },
+      "MultiDtor_804C7B9C": {
+        "start": "0x804C7B9C",
+        "end": "0x804C7C08",
+        "defines": {
+          "Entry": "fn_804C7B9C",
+          "OBJ_SIZE": "20",
+          "BaseDtor": "fn_8047AF1C",
+          "S0_CALL1": "8",
+          "D0_FN1": "fn_80009214",
+          "UNIQ_FN1_0": "fn_80009214"
+        }
+      },
+      "MultiDtor_804CCF34": {
+        "start": "0x804CCF34",
+        "end": "0x804CCFA0",
+        "defines": {
+          "Entry": "fn_804CCF34",
+          "OBJ_SIZE": "92",
+          "BaseDtor": "fn_8047AF1C",
+          "S0_CALL1": "8",
+          "D0_FN1": "fn_80009214",
+          "UNIQ_FN1_0": "fn_80009214"
+        }
+      },
+      "MultiDtor_804EA228": {
+        "start": "0x804EA228",
+        "end": "0x804EA298",
+        "defines": {
+          "Entry": "fn_804EA228",
+          "OBJ_SIZE": "60",
+          "BaseDtor": "fn_805496C0",
+          "S0_CALL2": "32",
+          "D0_FN2": "fn_804EA080",
+          "D0_ARG2": "0",
+          "UNIQ_FN2_0": "fn_804EA080"
+        }
+      },
+      "MultiDtor_80527418": {
+        "start": "0x80527418",
+        "end": "0x805274B4",
+        "defines": {
+          "Entry": "fn_80527418",
+          "OBJ_SIZE": "20",
+          "INLINED_NIREF_BASE": "1",
+          "gNiRefVtable": "lbl_8069EC98",
+          "gNiRefCount": "lbl_807671A8",
+          "HAS_VTABLE": "1",
+          "gVtable": "lbl_806D7A60",
+          "HAS_PRECALL": "1",
+          "PreCall": "fn_805274B4"
+        }
+      }
+    }
+  }
+}

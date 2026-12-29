@@ -1,0 +1,17 @@
+{
+  "Code/Game/AI/GuardianController.cpp": {
+    "module": "rel",
+    "units": {
+      "GuardianController_SetTargetDir": {
+        "start": "0x0007E114",
+        "end": "0x0007E128",
+        "flags": [
+          "-DRANGE_GuardianController_SetTargetDir"
+        ],
+        "defines": {
+          "GuardianController_SetTargetDir": "fn_1_7E114"
+        }
+      }
+    }
+  }
+}

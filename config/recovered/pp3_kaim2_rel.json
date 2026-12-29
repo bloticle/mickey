@@ -1,0 +1,80 @@
+{
+  "Code/ThirdParty/Kynapse/ClassFactoryRegister.cpp": {
+    "module": "rel",
+    "flags": [
+      "-DVARIANT_2ARG"
+    ],
+    "units": {
+      "KaimReg2_192DC8": {
+        "start": "0x00192DC8",
+        "end": "0x00192EC8",
+        "defines": {
+          "Entry": "fn_1_192DC8",
+          "OBJ_SIZE": "136",
+          "kaimAllocator": "lbl_1_bss_4E1BC",
+          "kaimAllocHook": "lbl_1_bss_4E1C0",
+          "ObjCtor": "fn_1_192EC8",
+          "classMeta": "lbl_1_bss_113A4",
+          "registryInitFlag": "lbl_1_bss_11E2",
+          "registryList": "lbl_1_bss_11E4"
+        }
+      },
+      "KaimReg2_1939A4": {
+        "start": "0x001939A4",
+        "end": "0x00193AA4",
+        "defines": {
+          "Entry": "fn_1_1939A4",
+          "OBJ_SIZE": "88",
+          "kaimAllocator": "lbl_1_bss_4E1BC",
+          "kaimAllocHook": "lbl_1_bss_4E1C0",
+          "ObjCtor": "fn_1_193AA4",
+          "classMeta": "lbl_1_bss_113CC",
+          "registryInitFlag": "lbl_1_bss_11E2",
+          "registryList": "lbl_1_bss_11E4"
+        }
+      },
+      "KaimReg2_1C8C18": {
+        "start": "0x001C8C18",
+        "end": "0x001C8D18",
+        "defines": {
+          "Entry": "fn_1_1C8C18",
+          "OBJ_SIZE": "232",
+          "kaimAllocator": "lbl_1_bss_4E1BC",
+          "kaimAllocHook": "lbl_1_bss_4E1C0",
+          "ObjCtor": "fn_1_1C8EF4",
+          "classMeta": "lbl_1_bss_119F8",
+          "registryInitFlag": "lbl_1_bss_11E2",
+          "registryList": "lbl_1_bss_11E4"
+        }
+      },
+      "KaimReg2_1CA560": {
+        "start": "0x001CA560",
+        "end": "0x001CA660",
+        "defines": {
+          "Entry": "fn_1_1CA560",
+          "OBJ_SIZE": "36",
+          "kaimAllocator": "lbl_1_bss_4E1BC",
+          "kaimAllocHook": "lbl_1_bss_4E1C0",
+          "ObjCtor": "fn_1_1CA660",
+          "classMeta": "lbl_1_bss_11A48",
+          "registryInitFlag": "lbl_1_bss_11E2",
+          "registryList": "lbl_1_bss_11E4"
+        }
+      },
+      "KaimReg2_1CB404": {
+        "start": "0x001CB404",
+        "end": "0x001CB504",
+        "defines": {
+          "Entry": "fn_1_1CB404",
+          "OBJ_SIZE": "40",
+          "kaimAllocator": "lbl_1_bss_4E1BC",
+          "kaimAllocHook": "lbl_1_bss_4E1C0",
+          "ObjCtor": "fn_1_1CB504",
+          "classMeta": "lbl_1_bss_11A98",
+          "registryInitFlag": "lbl_1_bss_11E2",
+          "registryList": "lbl_1_bss_11E4"
+        }
+      }
+    }
+  }
+}

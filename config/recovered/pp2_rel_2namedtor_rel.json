@@ -1,0 +1,56 @@
+{
+  "Code/Engine/Objects/TwoNameDeletingDtor.cpp": {
+    "module": "rel",
+    "flags": [],
+    "units": {
+      "TwoNameDtor_50AC": {
+        "start": "0x000050AC",
+        "end": "0x00005114",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_1_50AC",
+          "ReleaseName": "fn_1_ABC",
+          "FreeMem": "fn_8000B8A4",
+          "OFF1": "28",
+          "OFF2": "24"
+        }
+      },
+      "TwoNameDtor_1FECD4": {
+        "start": "0x001FECD4",
+        "end": "0x001FED3C",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_1_1FECD4",
+          "ReleaseName": "fn_1_ABC",
+          "FreeMem": "fn_8000B8A4",
+          "OFF1": "12",
+          "OFF2": "8"
+        }
+      },
+      "TwoNameDtor_2269B4": {
+        "start": "0x002269B4",
+        "end": "0x00226A1C",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_1_2269B4",
+          "ReleaseName": "fn_1_ABC",
+          "FreeMem": "fn_8000B8A4",
+          "OFF1": "508",
+          "OFF2": "480"
+        }
+      },
+      "TwoNameDtor_27B968": {
+        "start": "0x0027B968",
+        "end": "0x0027B9D0",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_1_27B968",
+          "ReleaseName": "fn_1_ABC",
+          "FreeMem": "fn_8000B8A4",
+          "OFF1": "20",
+          "OFF2": "16"
+        }
+      }
+    }
+  }
+}

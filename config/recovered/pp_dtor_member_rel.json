@@ -1,0 +1,136 @@
+{
+  "Code/ThirdParty/Gamebryo/ObjectDeletingDtor.cpp": {
+    "module": "rel",
+    "flags": [
+      "-DVARIANT_MEMBER_BASE"
+    ],
+    "units": {
+      "ObjDtorMem_7485C": {
+        "start": "0x0007485C",
+        "end": "0x000748C8",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_1_7485C",
+          "MEMBER_DTOR": "1",
+          "MemberDtor": "fn_1_1F4B98",
+          "MEMBER_OFF": "44",
+          "BASE_DTOR": "1",
+          "BaseDtor": "fn_1_143AC0",
+          "OBJ_SIZE": "56"
+        }
+      },
+      "ObjDtorMem_319C14": {
+        "start": "0x00319C14",
+        "end": "0x00319C80",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_1_319C14",
+          "MEMBER_DTOR": "1",
+          "MemberDtor": "fn_1_1F4B98",
+          "MEMBER_OFF": "44",
+          "BASE_DTOR": "1",
+          "BaseDtor": "fn_1_143AC0",
+          "OBJ_SIZE": "60"
+        }
+      },
+      "ObjDtorMem_322210": {
+        "start": "0x00322210",
+        "end": "0x0032227C",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_1_322210",
+          "MEMBER_DTOR": "1",
+          "MemberDtor": "fn_1_1F4B98",
+          "MEMBER_OFF": "44",
+          "BASE_DTOR": "1",
+          "BaseDtor": "fn_1_143AC0",
+          "OBJ_SIZE": "132"
+        }
+      },
+      "ObjDtorMem_357BAC": {
+        "start": "0x00357BAC",
+        "end": "0x00357C18",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_1_357BAC",
+          "MEMBER_DTOR": "1",
+          "MemberDtor": "fn_1_1F4B98",
+          "MEMBER_OFF": "44",
+          "BASE_DTOR": "1",
+          "BaseDtor": "fn_1_143AC0",
+          "OBJ_SIZE": "96"
+        }
+      },
+      "ObjDtorMem_358CC4": {
+        "start": "0x00358CC4",
+        "end": "0x00358D30",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_1_358CC4",
+          "MEMBER_DTOR": "1",
+          "MemberDtor": "fn_1_1F4B98",
+          "MEMBER_OFF": "44",
+          "BASE_DTOR": "1",
+          "BaseDtor": "fn_1_143AC0",
+          "OBJ_SIZE": "84"
+        }
+      },
+      "ObjDtorMem_361FDC": {
+        "start": "0x00361FDC",
+        "end": "0x00362048",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_1_361FDC",
+          "MEMBER_DTOR": "1",
+          "MemberDtor": "fn_1_1F4B98",
+          "MEMBER_OFF": "44",
+          "BASE_DTOR": "1",
+          "BaseDtor": "fn_1_143AC0",
+          "OBJ_SIZE": "172"
+        }
+      },
+      "ObjDtorMem_3B2708": {
+        "start": "0x003B2708",
+        "end": "0x003B2774",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_1_3B2708",
+          "MEMBER_DTOR": "1",
+          "MemberDtor": "fn_1_1F4B98",
+          "MEMBER_OFF": "44",
+          "BASE_DTOR": "1",
+          "BaseDtor": "fn_1_143AC0",
+          "OBJ_SIZE": "88"
+        }
+      },
+      "ObjDtorMem_3D2B60": {
+        "start": "0x003D2B60",
+        "end": "0x003D2BCC",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_1_3D2B60",
+          "MEMBER_DTOR": "1",
+          "MemberDtor": "fn_1_1F4B98",
+          "MEMBER_OFF": "44",
+          "BASE_DTOR": "1",
+          "BaseDtor": "fn_1_143AC0",
+          "OBJ_SIZE": "144"
+        }
+      },
+      "ObjDtorMem_3D9C60": {
+        "start": "0x003D9C60",
+        "end": "0x003D9CCC",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_1_3D9C60",
+          "MEMBER_DTOR": "1",
+          "MemberDtor": "fn_1_1F4B98",
+          "MEMBER_OFF": "44",
+          "BASE_DTOR": "1",
+          "BaseDtor": "fn_1_143AC0",
+          "OBJ_SIZE": "60"
+        }
+      }
+    }
+  }
+}

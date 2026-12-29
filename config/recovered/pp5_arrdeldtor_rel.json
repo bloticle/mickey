@@ -1,0 +1,32 @@
+{
+  "Code/ThirdParty/Gamebryo/ArrayMemberDeletingDtor.cpp": {
+    "module": "rel",
+    "flags": [],
+    "units": {
+      "ArrDelDtor_fn_1_24AB0": {
+        "start": "0x24ab0",
+        "end": "0x24b20",
+        "defines": {
+          "Entry": "fn_1_24AB0",
+          "DestroyNewArray2": "fn_8000D664",
+          "ARR0_OFF": "0",
+          "ElemDtor0": "fn_1_24B20",
+          "OBJ_SIZE": "12",
+          "NO_BASE": "1"
+        }
+      },
+      "ArrDelDtor_fn_1_24D04": {
+        "start": "0x24d04",
+        "end": "0x24d74",
+        "defines": {
+          "Entry": "fn_1_24D04",
+          "DestroyNewArray2": "fn_8000D664",
+          "ARR0_OFF": "0",
+          "ElemDtor0": "fn_1_24D74",
+          "OBJ_SIZE": "12",
+          "NO_BASE": "1"
+        }
+      }
+    }
+  }
+}

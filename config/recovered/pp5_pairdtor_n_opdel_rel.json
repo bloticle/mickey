@@ -1,0 +1,110 @@
+{
+  "Code/ThirdParty/Scaleform/PairMemberDeletingDtor.cpp": {
+    "module": "rel",
+    "flags": [],
+    "units": {
+      "PairDtorN_opdel_fn_1_1669DC": {
+        "start": "0x1669dc",
+        "end": "0x166a68",
+        "defines": {
+          "Entry": "fn_1_1669DC",
+          "FreeMem": "fn_8000B8A4",
+          "IF_DEPTH": "1",
+          "HAS_BASE": "1",
+          "BaseDtor": "fn_1_166790",
+          "BASE_ARG": "-1",
+          "S0_UCALL2": "32",
+          "D0_FN2": "fn_1_166790",
+          "D0_ARG2": "-1",
+          "S1_UCALL2": "24",
+          "D1_FN2": "fn_1_166790",
+          "D1_ARG2": "-1",
+          "S2_UCALL2": "16",
+          "D2_FN2": "fn_1_166790",
+          "D2_ARG2": "-1",
+          "S3_UCALL2": "8",
+          "D3_FN2": "fn_1_166790",
+          "D3_ARG2": "-1"
+        }
+      },
+      "PairDtorN_opdel_fn_1_1838E8": {
+        "start": "0x1838e8",
+        "end": "0x183940",
+        "defines": {
+          "Entry": "fn_1_1838E8",
+          "FreeMem": "fn_8000B8A4",
+          "IF_DEPTH": "1",
+          "HAS_BASE": "1",
+          "BaseDtor": "fn_1_2A5BE8",
+          "BASE_ARG": "-1"
+        }
+      },
+      "PairDtorN_opdel_fn_1_20D900": {
+        "start": "0x20d900",
+        "end": "0x20d964",
+        "defines": {
+          "Entry": "fn_1_20D900",
+          "FreeMem": "fn_8000B8A4",
+          "IF_DEPTH": "1",
+          "HAS_DESTROY_ARR": "1",
+          "DestroyArr": "fn_8000D5EC",
+          "S0_DARR": "0",
+          "D0_FN2": "fn_1_20B0DC",
+          "D0_ESZ": "16",
+          "D0_CNT": "4",
+          "UNIQ_FN2_0": "fn_1_20B0DC"
+        }
+      },
+      "PairDtorN_opdel_fn_1_26EC0C": {
+        "start": "0x26ec0c",
+        "end": "0x26ec74",
+        "defines": {
+          "Entry": "fn_1_26EC0C",
+          "FreeMem": "fn_8000B8A4",
+          "IF_DEPTH": "1",
+          "HAS_BASE": "1",
+          "BaseDtor": "fn_1_277AEC",
+          "BASE_ARG": "-1",
+          "S0_CALL1": "16",
+          "D0_FN1": "fn_1_ABC",
+          "UNIQ_FN1_0": "fn_1_ABC"
+        }
+      },
+      "PairDtorN_opdel_fn_1_3F2C1C": {
+        "start": "0x3f2c1c",
+        "end": "0x3f2c8c",
+        "defines": {
+          "Entry": "fn_1_3F2C1C",
+          "FreeMem": "fn_8000B8A4",
+          "IF_DEPTH": "1",
+          "HAS_VTABLE": "1",
+          "gVtable": "lbl_1_data_400F8",
+          "HAS_BASE": "1",
+          "BaseDtor": "fn_1_3F3354",
+          "BASE_ARG": "0",
+          "S0_UFREE1": "12",
+          "D0_FN1": "fn_8000B8B4",
+          "UNIQ_FN1_0": "fn_8000B8B4"
+        }
+      },
+      "PairDtorN_opdel_fn_1_3F5380": {
+        "start": "0x3f5380",
+        "end": "0x3f53f4",
+        "defines": {
+          "Entry": "fn_1_3F5380",
+          "FreeMem": "fn_8000B8A4",
+          "IF_DEPTH": "1",
+          "HAS_BASE": "1",
+          "BaseDtor": "fn_1_3F1CC0",
+          "BASE_ARG": "-1",
+          "S0_UCALL2": "64",
+          "D0_FN2": "fn_1_3F1CC0",
+          "D0_ARG2": "-1",
+          "S1_UCALL2": "32",
+          "D1_FN2": "fn_1_3F1CC0",
+          "D1_ARG2": "-1"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,185 @@
+{
+  "Code/ThirdParty/Havok/ClassTypeInfoInit.cpp": {
+    "module": "dol",
+    "flags": [],
+    "units": {
+      "HkClsExt_80199660": {
+        "start": "0x80199660",
+        "end": "0x80199710",
+        "defines": {
+          "Entry": "fn_80199660",
+          "HkClassCtor": "fn_8015B1A4",
+          "gClass": "lbl_8070F190",
+          "gName": "lbl_8065EE68",
+          "OBJ_SIZE": "8",
+          "HAS_ENUMS": "1",
+          "gEnums": "lbl_8065EE10",
+          "NUM_ENUMS": "1",
+          "HAS_MEMBERS": "1",
+          "gMembers": "lbl_8065EE38",
+          "NUM_MEMBERS": "2",
+          "NO_DUMMY": "1",
+          "HAS_FINISH": "1",
+          "gTypeInfo": "lbl_8070F1C0",
+          "FinishFn": "fn_801995C8",
+          "CleanupFn": "fn_801995F8"
+        }
+      },
+      "HkClsExt_80222A64": {
+        "start": "0x80222A64",
+        "end": "0x80222B04",
+        "defines": {
+          "Entry": "fn_80222A64",
+          "HkClassCtor": "fn_8015B1A4",
+          "gClass": "lbl_80712458",
+          "gName": "lbl_80670430",
+          "OBJ_SIZE": "1",
+          "NO_DUMMY": "1",
+          "HAS_FINISH": "1",
+          "gTypeInfo": "lbl_80712488",
+          "FinishFn": "fn_80222A5C",
+          "CleanupFn": "fn_80222A60"
+        }
+      },
+      "HkClsExt_8024E9B8": {
+        "start": "0x8024E9B8",
+        "end": "0x8024EA64",
+        "defines": {
+          "Entry": "fn_8024E9B8",
+          "HkClassCtor": "fn_8015B1A4",
+          "gClass": "lbl_80712860",
+          "gName": "lbl_806716A0",
+          "OBJ_SIZE": "512",
+          "HAS_MEMBERS": "1",
+          "gMembers": "lbl_80671628",
+          "NUM_MEMBERS": "5",
+          "NO_DUMMY": "1",
+          "HAS_FINISH": "1",
+          "gTypeInfo": "lbl_80712890",
+          "FinishFn": "fn_8024E9B0",
+          "CleanupFn": "fn_8024E9B4"
+        }
+      },
+      "HkClsExt_80251128": {
+        "start": "0x80251128",
+        "end": "0x802511D8",
+        "defines": {
+          "Entry": "fn_80251128",
+          "HkClassCtor": "fn_8015B1A4",
+          "gClass": "lbl_807128B0",
+          "gName": "lbl_80671720",
+          "OBJ_SIZE": "92",
+          "HAS_PARENT": "1",
+          "gParent": "lbl_807126E8",
+          "HAS_MEMBERS": "1",
+          "gMembers": "lbl_80671708",
+          "NUM_MEMBERS": "1",
+          "NO_DUMMY": "1",
+          "HAS_FINISH": "1",
+          "gTypeInfo": "lbl_807128E0",
+          "FinishFn": "fn_8025104C",
+          "CleanupFn": "fn_802510A8"
+        }
+      },
+      "HkClsExt_8026387C": {
+        "start": "0x8026387C",
+        "end": "0x80263928",
+        "defines": {
+          "Entry": "fn_8026387C",
+          "HkClassCtor": "fn_8015B1A4",
+          "gClass": "lbl_80712958",
+          "gName": "lbl_806719F0",
+          "OBJ_SIZE": "4",
+          "HAS_MEMBERS": "1",
+          "gMembers": "lbl_806719D8",
+          "NUM_MEMBERS": "1",
+          "NO_DUMMY": "1",
+          "HAS_FINISH": "1",
+          "gTypeInfo": "lbl_80712988",
+          "FinishFn": "fn_80263874",
+          "CleanupFn": "fn_80263878"
+        }
+      },
+      "HkClsExt_80264518": {
+        "start": "0x80264518",
+        "end": "0x802645C8",
+        "defines": {
+          "Entry": "fn_80264518",
+          "HkClassCtor": "fn_8015B1A4",
+          "gClass": "lbl_80712998",
+          "gName": "lbl_80671AB8",
+          "OBJ_SIZE": "12",
+          "HAS_PARENT": "1",
+          "gParent": "lbl_80712958",
+          "HAS_MEMBERS": "1",
+          "gMembers": "lbl_80671A58",
+          "NUM_MEMBERS": "4",
+          "NO_DUMMY": "1",
+          "HAS_FINISH": "1",
+          "gTypeInfo": "lbl_807129C8",
+          "FinishFn": "fn_80264510",
+          "CleanupFn": "fn_80264514"
+        }
+      },
+      "HkClsExt_802731A0": {
+        "start": "0x802731A0",
+        "end": "0x80273250",
+        "defines": {
+          "Entry": "fn_802731A0",
+          "HkClassCtor": "fn_8015B1A4",
+          "gClass": "lbl_80713060",
+          "gName": "lbl_80672D60",
+          "OBJ_SIZE": "8",
+          "HAS_PARENT": "1",
+          "gParent": "lbl_80713020",
+          "HAS_MEMBERS": "1",
+          "gMembers": "lbl_80672D48",
+          "NUM_MEMBERS": "1",
+          "NO_DUMMY": "1",
+          "HAS_FINISH": "1",
+          "gTypeInfo": "lbl_80713090",
+          "FinishFn": "fn_80273154",
+          "CleanupFn": "fn_80273188"
+        }
+      },
+      "HkClsExt_802AD948": {
+        "start": "0x802AD948",
+        "end": "0x802AD9F4",
+        "defines": {
+          "Entry": "fn_802AD948",
+          "HkClassCtor": "fn_8015B1A4",
+          "gClass": "lbl_80714E10",
+          "gName": "lbl_80677D88",
+          "OBJ_SIZE": "32",
+          "HAS_MEMBERS": "1",
+          "gMembers": "lbl_80677D40",
+          "NUM_MEMBERS": "3",
+          "NO_DUMMY": "1",
+          "HAS_FINISH": "1",
+          "gTypeInfo": "lbl_80714E40",
+          "FinishFn": "fn_802AD940",
+          "CleanupFn": "fn_802AD944"
+        }
+      },
+      "HkClsExt_802FD66C": {
+        "start": "0x802FD66C",
+        "end": "0x802FD718",
+        "defines": {
+          "Entry": "fn_802FD66C",
+          "HkClassCtor": "fn_8015B1A4",
+          "gClass": "lbl_80715AB0",
+          "gName": "lbl_8067D410",
+          "OBJ_SIZE": "80",
+          "HAS_MEMBERS": "1",
+          "gMembers": "lbl_8067D3B0",
+          "NUM_MEMBERS": "4",
+          "NO_DUMMY": "1",
+          "HAS_FINISH": "1",
+          "gTypeInfo": "lbl_80715AE0",
+          "FinishFn": "fn_802FD664",
+          "CleanupFn": "fn_802FD668"
+        }
+      }
+    }
+  }
+}

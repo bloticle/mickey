@@ -1,0 +1,120 @@
+{
+  "Code/Engine/Objects/FixedStringSetters.cpp": {
+    "module": "rel",
+    "flags": [
+      "-DVARIANT_MEMBER"
+    ],
+    "units": {
+      "FStrMember_57430": {
+        "start": "0x00057430",
+        "end": "0x00057484",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_1_57430",
+          "RetainName": "fn_1_1128",
+          "ReleaseName": "fn_1_ABC",
+          "FIELD_OFF": "116"
+        }
+      },
+      "FStrMember_1F7ACC": {
+        "start": "0x001F7ACC",
+        "end": "0x001F7B20",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_1_1F7ACC",
+          "RetainName": "fn_1_1128",
+          "ReleaseName": "fn_1_ABC",
+          "FIELD_OFF": "132"
+        }
+      },
+      "FStrMember_1F7B20": {
+        "start": "0x001F7B20",
+        "end": "0x001F7B74",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_1_1F7B20",
+          "RetainName": "fn_1_1128",
+          "ReleaseName": "fn_1_ABC",
+          "FIELD_OFF": "88"
+        }
+      },
+      "FStrMember_1F7B74": {
+        "start": "0x001F7B74",
+        "end": "0x001F7BC8",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_1_1F7B74",
+          "RetainName": "fn_1_1128",
+          "ReleaseName": "fn_1_ABC",
+          "FIELD_OFF": "92"
+        }
+      },
+      "FStrMember_215BAC": {
+        "start": "0x00215BAC",
+        "end": "0x00215C00",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_1_215BAC",
+          "RetainName": "fn_1_1128",
+          "ReleaseName": "fn_1_ABC",
+          "FIELD_OFF": "180"
+        }
+      },
+      "FStrMember_21EC48": {
+        "start": "0x0021EC48",
+        "end": "0x0021EC9C",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_1_21EC48",
+          "RetainName": "fn_1_1128",
+          "ReleaseName": "fn_1_ABC",
+          "FIELD_OFF": "68"
+        }
+      },
+      "FStrMember_21F7B0": {
+        "start": "0x0021F7B0",
+        "end": "0x0021F804",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_1_21F7B0",
+          "RetainName": "fn_1_1128",
+          "ReleaseName": "fn_1_ABC",
+          "FIELD_OFF": "28"
+        }
+      },
+      "FStrMember_22388C": {
+        "start": "0x0022388C",
+        "end": "0x002238E0",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_1_22388C",
+          "RetainName": "fn_1_1128",
+          "ReleaseName": "fn_1_ABC",
+          "FIELD_OFF": "52"
+        }
+      },
+      "FStrMember_2238E0": {
+        "start": "0x002238E0",
+        "end": "0x00223934",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_1_2238E0",
+          "RetainName": "fn_1_1128",
+          "ReleaseName": "fn_1_ABC",
+          "FIELD_OFF": "56"
+        }
+      },
+      "FStrMember_39210C": {
+        "start": "0x0039210C",
+        "end": "0x00392160",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_1_39210C",
+          "RetainName": "fn_1_1128",
+          "ReleaseName": "fn_1_ABC",
+          "FIELD_OFF": "80"
+        }
+      }
+    }
+  }
+}

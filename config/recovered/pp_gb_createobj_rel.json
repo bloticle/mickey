@@ -1,0 +1,68 @@
+{
+  "Code/ThirdParty/Gamebryo/ObjectCreateFactory.cpp": {
+    "module": "rel",
+    "flags": [],
+    "units": {
+      "GbCreateObj_14E9BC": {
+        "start": "0x0014E9BC",
+        "end": "0x0014EAA8",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_1_14E9BC",
+          "Ctor": "fn_1_14E578",
+          "OBJ_SIZE": "768"
+        }
+      },
+      "GbCreateObj_15144C": {
+        "start": "0x0015144C",
+        "end": "0x00151538",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_1_15144C",
+          "Ctor": "fn_1_14EEFC",
+          "OBJ_SIZE": "260"
+        }
+      },
+      "GbCreateObj_152FA4": {
+        "start": "0x00152FA4",
+        "end": "0x00153090",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_1_152FA4",
+          "Ctor": "fn_1_152A38",
+          "OBJ_SIZE": "112"
+        }
+      },
+      "GbCreateObj_153EF0": {
+        "start": "0x00153EF0",
+        "end": "0x00153FDC",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_1_153EF0",
+          "Ctor": "fn_1_1532A0",
+          "OBJ_SIZE": "136"
+        }
+      },
+      "GbCreateObj_1549C8": {
+        "start": "0x001549C8",
+        "end": "0x00154AB4",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_1_1549C8",
+          "Ctor": "fn_1_15423C",
+          "OBJ_SIZE": "740"
+        }
+      },
+      "GbCreateObj_24617C": {
+        "start": "0x0024617C",
+        "end": "0x00246268",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_1_24617C",
+          "Ctor": "fn_1_247690",
+          "OBJ_SIZE": "480"
+        }
+      }
+    }
+  }
+}

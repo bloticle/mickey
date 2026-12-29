@@ -1,0 +1,324 @@
+{
+  "Code/ThirdParty/Scaleform/HashTableClearDtor.cpp": {
+    "module": "dol",
+    "flags": [
+      "-O4,s",
+      "-use_lmw_stmw",
+      "on"
+    ],
+    "units": {
+      "SfHashClr_8003C7C4": {
+        "start": "0x8003c7c4",
+        "end": "0x8003c870",
+        "defines": {
+          "Entry": "fn_8003C7C4",
+          "FreeMem": "fn_80122080",
+          "ENTRY_STRIDE": "12",
+          "VAL_OFF": "12",
+          "IS_DTOR": "1",
+          "ELEM_CALL2": "1",
+          "ElemDtor2": "fn_8009036C"
+        }
+      },
+      "SfHashClr_8003CA10": {
+        "start": "0x8003ca10",
+        "end": "0x8003ca9c",
+        "defines": {
+          "Entry": "fn_8003CA10",
+          "FreeMem": "fn_80122080",
+          "ENTRY_STRIDE": "12",
+          "VAL_OFF": "12",
+          "ELEM_CALL2": "1",
+          "ElemDtor2": "fn_8009036C"
+        }
+      },
+      "SfHashClr_80044320": {
+        "start": "0x80044320",
+        "end": "0x800443d8",
+        "defines": {
+          "Entry": "fn_80044320",
+          "FreeMem": "fn_80122080",
+          "ENTRY_STRIDE": "20",
+          "VAL_OFF": "16",
+          "IS_DTOR": "1",
+          "ELEM_PAIR1": "1",
+          "ElemFnA": "fn_80041398",
+          "ElemFnB": "fn_8004133C",
+          "NULL_DEPTH": "3"
+        }
+      },
+      "SfHashClr_800451A0": {
+        "start": "0x800451a0",
+        "end": "0x80045238",
+        "defines": {
+          "Entry": "fn_800451A0",
+          "FreeMem": "fn_80122080",
+          "ENTRY_STRIDE": "20",
+          "VAL_OFF": "16",
+          "ELEM_PAIR1": "1",
+          "ElemFnA": "fn_80041398",
+          "ElemFnB": "fn_8004133C",
+          "NULL_DEPTH": "3"
+        }
+      },
+      "SfHashClr_80049244": {
+        "start": "0x80049244",
+        "end": "0x800492d0",
+        "defines": {
+          "Entry": "fn_80049244",
+          "FreeMem": "fn_80122080",
+          "ENTRY_STRIDE": "32",
+          "VAL_OFF": "16",
+          "ELEM_CALL2": "1",
+          "ElemDtor2": "fn_80048D38"
+        }
+      },
+      "SfHashClr_8004A7C4": {
+        "start": "0x8004a7c4",
+        "end": "0x8004a850",
+        "defines": {
+          "Entry": "fn_8004A7C4",
+          "FreeMem": "fn_80122080",
+          "ENTRY_STRIDE": "48",
+          "VAL_OFF": "16",
+          "ELEM_CALL2": "1",
+          "ElemDtor2": "fn_8004A24C"
+        }
+      },
+      "SfHashClr_80077390": {
+        "start": "0x80077390",
+        "end": "0x8007743c",
+        "defines": {
+          "Entry": "fn_80077390",
+          "FreeMem": "fn_80122080",
+          "ENTRY_STRIDE": "20",
+          "VAL_OFF": "16",
+          "IS_DTOR": "1",
+          "ELEM_CALL2": "1",
+          "ElemDtor2": "fn_8007743C"
+        }
+      },
+      "SfHashClr_8007C000": {
+        "start": "0x8007c000",
+        "end": "0x8007c0ac",
+        "defines": {
+          "Entry": "fn_8007C000",
+          "FreeMem": "fn_80122080",
+          "ENTRY_STRIDE": "16",
+          "VAL_OFF": "16",
+          "IS_DTOR": "1",
+          "ELEM_CALL2": "1",
+          "ElemDtor2": "fn_8007C0AC"
+        }
+      },
+      "SfHashClr_8008FC48": {
+        "start": "0x8008fc48",
+        "end": "0x8008fcf4",
+        "defines": {
+          "Entry": "fn_8008FC48",
+          "FreeMem": "fn_80122080",
+          "ENTRY_STRIDE": "20",
+          "VAL_OFF": "12",
+          "IS_DTOR": "1",
+          "ELEM_CALL2": "1",
+          "ElemDtor2": "fn_8008FCF4"
+        }
+      },
+      "SfHashClr_80091000": {
+        "start": "0x80091000",
+        "end": "0x8009108c",
+        "defines": {
+          "Entry": "fn_80091000",
+          "FreeMem": "fn_80122080",
+          "ENTRY_STRIDE": "20",
+          "VAL_OFF": "12",
+          "ELEM_CALL2": "1",
+          "ElemDtor2": "fn_8008FCF4"
+        }
+      },
+      "SfHashClr_8009BBA8": {
+        "start": "0x8009bba8",
+        "end": "0x8009bc34",
+        "defines": {
+          "Entry": "fn_8009BBA8",
+          "FreeMem": "fn_80122080",
+          "ENTRY_STRIDE": "32",
+          "VAL_OFF": "16",
+          "ELEM_CALL2": "1",
+          "ElemDtor2": "fn_8009B6F8"
+        }
+      },
+      "SfHashClr_800A6EA4": {
+        "start": "0x800a6ea4",
+        "end": "0x800a6f30",
+        "defines": {
+          "Entry": "fn_800A6EA4",
+          "FreeMem": "fn_80122080",
+          "ENTRY_STRIDE": "36",
+          "VAL_OFF": "16",
+          "ELEM_CALL2": "1",
+          "ElemDtor2": "fn_800A6004"
+        }
+      },
+      "SfHashClr_800BBD48": {
+        "start": "0x800bbd48",
+        "end": "0x800bbdf4",
+        "defines": {
+          "Entry": "fn_800BBD48",
+          "FreeMem": "fn_80122080",
+          "ENTRY_STRIDE": "12",
+          "VAL_OFF": "16",
+          "IS_DTOR": "1",
+          "ELEM_CALL2": "1",
+          "ElemDtor2": "fn_800412EC"
+        }
+      },
+      "SfHashClr_800BC8B8": {
+        "start": "0x800bc8b8",
+        "end": "0x800bc964",
+        "defines": {
+          "Entry": "fn_800BC8B8",
+          "FreeMem": "fn_80122080",
+          "ENTRY_STRIDE": "24",
+          "VAL_OFF": "16",
+          "IS_DTOR": "1",
+          "ELEM_CALL2": "1",
+          "ElemDtor2": "fn_800BC964"
+        }
+      },
+      "SfHashClr_800BD27C": {
+        "start": "0x800bd27c",
+        "end": "0x800bd308",
+        "defines": {
+          "Entry": "fn_800BD27C",
+          "FreeMem": "fn_80122080",
+          "ENTRY_STRIDE": "24",
+          "VAL_OFF": "16",
+          "ELEM_CALL2": "1",
+          "ElemDtor2": "fn_800BC964"
+        }
+      },
+      "SfHashClr_800D80E4": {
+        "start": "0x800d80e4",
+        "end": "0x800d819c",
+        "defines": {
+          "Entry": "fn_800D80E4",
+          "FreeMem": "fn_80122080",
+          "ENTRY_STRIDE": "16",
+          "VAL_OFF": "16",
+          "IS_DTOR": "1",
+          "ELEM_PAIR1": "1",
+          "ElemFnA": "fn_80041398",
+          "ElemFnB": "fn_8004133C",
+          "NULL_DEPTH": "3"
+        }
+      },
+      "SfHashClr_800D82E8": {
+        "start": "0x800d82e8",
+        "end": "0x800d8394",
+        "defines": {
+          "Entry": "fn_800D82E8",
+          "FreeMem": "fn_80122080",
+          "ENTRY_STRIDE": "16",
+          "VAL_OFF": "16",
+          "IS_DTOR": "1",
+          "ELEM_CALL2": "1",
+          "ElemDtor2": "fn_800D8394"
+        }
+      },
+      "SfHashClr_800D84E0": {
+        "start": "0x800d84e0",
+        "end": "0x800d858c",
+        "defines": {
+          "Entry": "fn_800D84E0",
+          "FreeMem": "fn_80122080",
+          "ENTRY_STRIDE": "20",
+          "VAL_OFF": "16",
+          "IS_DTOR": "1",
+          "ELEM_CALL2": "1",
+          "ElemDtor2": "fn_800D858C"
+        }
+      },
+      "SfHashClr_800DAB28": {
+        "start": "0x800dab28",
+        "end": "0x800dabc0",
+        "defines": {
+          "Entry": "fn_800DAB28",
+          "FreeMem": "fn_80122080",
+          "ENTRY_STRIDE": "16",
+          "VAL_OFF": "16",
+          "ELEM_PAIR1": "1",
+          "ElemFnA": "fn_80041398",
+          "ElemFnB": "fn_8004133C",
+          "NULL_DEPTH": "3"
+        }
+      },
+      "SfHashClr_800DEF48": {
+        "start": "0x800def48",
+        "end": "0x800deffc",
+        "defines": {
+          "Entry": "fn_800DEF48",
+          "FreeMem": "fn_80122080",
+          "ENTRY_STRIDE": "16",
+          "VAL_OFF": "16",
+          "IS_DTOR": "1",
+          "ELEM_PAIR1": "1",
+          "ElemFnA": "fn_80041398",
+          "ElemFnB": "fn_8004133C",
+          "NULL_DEPTH": "2"
+        }
+      },
+      "SfHashClr_800DF75C": {
+        "start": "0x800df75c",
+        "end": "0x800df7f0",
+        "defines": {
+          "Entry": "fn_800DF75C",
+          "FreeMem": "fn_80122080",
+          "ENTRY_STRIDE": "16",
+          "VAL_OFF": "16",
+          "ELEM_PAIR1": "1",
+          "ElemFnA": "fn_80041398",
+          "ElemFnB": "fn_8004133C",
+          "NULL_DEPTH": "2"
+        }
+      },
+      "SfHashClr_800E072C": {
+        "start": "0x800e072c",
+        "end": "0x800e07b8",
+        "defines": {
+          "Entry": "fn_800E072C",
+          "FreeMem": "fn_80122080",
+          "ENTRY_STRIDE": "12",
+          "VAL_OFF": "16",
+          "ELEM_CALL2": "1",
+          "ElemDtor2": "fn_800412EC"
+        }
+      },
+      "SfHashClr_800E3318": {
+        "start": "0x800e3318",
+        "end": "0x800e33c4",
+        "defines": {
+          "Entry": "fn_800E3318",
+          "FreeMem": "fn_80122080",
+          "ENTRY_STRIDE": "28",
+          "VAL_OFF": "12",
+          "IS_DTOR": "1",
+          "ELEM_CALL2": "1",
+          "ElemDtor2": "fn_800E33C4"
+        }
+      },
+      "SfHashClr_800ECAD0": {
+        "start": "0x800ecad0",
+        "end": "0x800ecb5c",
+        "defines": {
+          "Entry": "fn_800ECAD0",
+          "FreeMem": "fn_80122080",
+          "ENTRY_STRIDE": "28",
+          "VAL_OFF": "12",
+          "ELEM_CALL2": "1",
+          "ElemDtor2": "fn_800E33C4"
+        }
+      }
+    }
+  }
+}

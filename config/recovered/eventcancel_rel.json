@@ -1,0 +1,17 @@
+{
+  "Code/Engine/Events/EventCancel.cpp": {
+    "module": "rel",
+    "units": {
+      "CancelQueuedEvents": {
+        "start": "0x001F4870",
+        "end": "0x001F4950",
+        "flags": [
+          "-DRANGE_CancelQueuedEvents"
+        ],
+        "defines": {
+          "CancelQueuedEvents": "fn_1_1F4870"
+        }
+      }
+    }
+  }
+}

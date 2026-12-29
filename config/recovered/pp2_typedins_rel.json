@@ -1,0 +1,71 @@
+{
+  "Code/Engine/Containers/TypedArrayInsert.cpp": {
+    "module": "rel",
+    "flags": [
+      "-use_lmw_stmw",
+      "on"
+    ],
+    "units": {
+      "TypedIns_846C4": {
+        "start": "0x000846C4",
+        "end": "0x000847A4",
+        "defines": {
+          "Entry": "fn_1_846C4",
+          "ELEM_SIZE": "80",
+          "Reserve": "fn_1_85694",
+          "ConstructRange": "fn_1_8529C",
+          "DestroyRange": "fn_1_8523C",
+          "AssignElem": "fn_1_847A4"
+        }
+      },
+      "TypedIns_258A00": {
+        "start": "0x00258A00",
+        "end": "0x00258AE0",
+        "defines": {
+          "Entry": "fn_1_258A00",
+          "ELEM_SIZE": "96",
+          "Reserve": "fn_1_258D14",
+          "ConstructRange": "fn_1_2583A4",
+          "DestroyRange": "fn_1_2581F4",
+          "AssignElem": "fn_1_258AE0"
+        }
+      },
+      "TypedIns_275FE0": {
+        "start": "0x00275FE0",
+        "end": "0x002760C0",
+        "defines": {
+          "Entry": "fn_1_275FE0",
+          "ELEM_SIZE": "40",
+          "Reserve": "fn_1_276108",
+          "ConstructRange": "fn_1_2760C0",
+          "DestroyRange": "fn_1_26EBAC",
+          "AssignElem": "fn_1_275CE0"
+        }
+      },
+      "TypedIns_294838": {
+        "start": "0x00294838",
+        "end": "0x00294918",
+        "defines": {
+          "Entry": "fn_1_294838",
+          "ELEM_SIZE": "12",
+          "Reserve": "fn_1_294998",
+          "ConstructRange": "fn_1_294964",
+          "DestroyRange": "fn_1_294334",
+          "AssignElem": "fn_1_294918"
+        }
+      },
+      "TypedIns_32716C": {
+        "start": "0x0032716C",
+        "end": "0x0032724C",
+        "defines": {
+          "Entry": "fn_1_32716C",
+          "ELEM_SIZE": "28",
+          "Reserve": "fn_1_3273EC",
+          "ConstructRange": "fn_1_3273AC",
+          "DestroyRange": "fn_1_32734C",
+          "AssignElem": "fn_1_32724C"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,129 @@
+{
+  "Code/ThirdParty/Gamebryo/ObjectCreateClone.cpp": {
+    "module": "dol",
+    "flags": [],
+    "units": {
+      "Clone_fn_80403954": {
+        "start": "0x80403954",
+        "end": "0x804039d4",
+        "defines": {
+          "Entry": "fn_80403954",
+          "OBJ_SIZE": "52",
+          "CopyMembers": "fn_804039D4",
+          "HAS_CTOR": "1",
+          "BaseCtor": "fn_803EF05C",
+          "HAS_VTABLE": "1",
+          "gVtable": "lbl_806CE570"
+        }
+      },
+      "Clone_fn_8041F990": {
+        "start": "0x8041f990",
+        "end": "0x8041fa20",
+        "defines": {
+          "Entry": "fn_8041F990",
+          "OBJ_SIZE": "20",
+          "CopyMembers": "fn_8041FA20",
+          "HAS_CTOR": "1",
+          "BaseCtor": "fn_8046AE34",
+          "HAS_VTABLE": "1",
+          "gVtable": "lbl_806CEE98",
+          "Z0_W": "12",
+          "Z0_VAL": "0",
+          "Z1_W": "16",
+          "Z1_VAL": "0"
+        }
+      },
+      "Clone_fn_8044BC3C": {
+        "start": "0x8044bc3c",
+        "end": "0x8044bcc8",
+        "defines": {
+          "Entry": "fn_8044BC3C",
+          "OBJ_SIZE": "16",
+          "CopyMembers": "fn_8044BCC8",
+          "HAS_CTOR": "1",
+          "BaseCtor": "fn_8046AE34",
+          "HAS_VTABLE": "1",
+          "gVtable": "lbl_806D05E8",
+          "Z0_B": "12",
+          "Z0_VAL": "0"
+        }
+      },
+      "Clone_fn_8046B300": {
+        "start": "0x8046b300",
+        "end": "0x8046b38c",
+        "defines": {
+          "Entry": "fn_8046B300",
+          "OBJ_SIZE": "16",
+          "CopyMembers": "fn_8046B38C",
+          "HAS_CTOR": "1",
+          "BaseCtor": "fn_8046AE34",
+          "HAS_VTABLE": "1",
+          "gVtable": "lbl_806D0D20",
+          "HAS_FLOAT0": "1",
+          "gFloat0": "lbl_80696190",
+          "Z0_F": "12"
+        }
+      },
+      "Clone_fn_80471440": {
+        "start": "0x80471440",
+        "end": "0x804714cc",
+        "defines": {
+          "Entry": "fn_80471440",
+          "OBJ_SIZE": "16",
+          "CopyMembers": "fn_804714CC",
+          "HAS_CTOR": "1",
+          "BaseCtor": "fn_8046AE34",
+          "HAS_VTABLE": "1",
+          "gVtable": "lbl_806D0F30",
+          "Z0_W": "12",
+          "Z0_VAL": "0"
+        }
+      },
+      "Clone_fn_8048FC80": {
+        "start": "0x8048fc80",
+        "end": "0x8048fd00",
+        "defines": {
+          "Entry": "fn_8048FC80",
+          "OBJ_SIZE": "24",
+          "CopyMembers": "fn_8048FD00",
+          "HAS_CTOR": "1",
+          "BaseCtor": "fn_8047B7C8",
+          "HAS_VTABLE": "1",
+          "gVtable": "lbl_806D1E50"
+        }
+      },
+      "Clone_fn_804B5D2C": {
+        "start": "0x804b5d2c",
+        "end": "0x804b5dc4",
+        "defines": {
+          "Entry": "fn_804B5D2C",
+          "OBJ_SIZE": "24",
+          "CopyMembers": "fn_804B5DC4",
+          "HAS_CTOR": "1",
+          "BaseCtor": "fn_8046AE34",
+          "HAS_VTABLE": "1",
+          "gVtable": "lbl_806D30B8",
+          "Z0_W": "16",
+          "Z0_VAL": "0",
+          "Z1_W": "12",
+          "Z1_VAL": "0",
+          "Z2_W": "20",
+          "Z2_VAL": "-1"
+        }
+      },
+      "Clone_fn_804C2198": {
+        "start": "0x804c2198",
+        "end": "0x804c2218",
+        "defines": {
+          "Entry": "fn_804C2198",
+          "OBJ_SIZE": "12",
+          "CopyMembers": "fn_804C2218",
+          "HAS_CTOR": "1",
+          "BaseCtor": "fn_8046AE34",
+          "HAS_VTABLE": "1",
+          "gVtable": "lbl_806D3800"
+        }
+      }
+    }
+  }
+}

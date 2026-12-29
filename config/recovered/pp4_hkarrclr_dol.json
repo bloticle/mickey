@@ -1,0 +1,17 @@
+{
+  "Code/ThirdParty/Havok/ArrayClearDealloc.cpp": {
+    "module": "dol",
+    "flags": [],
+    "units": {
+      "HkArrClr_80190084": {
+        "start": "0x80190084",
+        "end": "0x801900F8",
+        "defines": {
+          "Entry": "fn_80190084",
+          "HkGetMemory": "fn_801567A8",
+          "ELEM_SIZE": "64"
+        }
+      }
+    }
+  }
+}

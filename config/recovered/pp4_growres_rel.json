@@ -1,0 +1,88 @@
+{
+  "Code/Engine/Containers/GrowableArrayReserve.cpp": {
+    "module": "rel",
+    "flags": [],
+    "units": {
+      "GrowRes_fn_1_1F894": {
+        "start": "0x1f894",
+        "end": "0x1f96c",
+        "defines": {
+          "Entry": "fn_1_1F894",
+          "ReallocateElements": "fn_1_11F4A0",
+          "AllocateBytes": "fn_1_11F594",
+          "ELEM_SIZE": "64"
+        }
+      },
+      "GrowRes_fn_1_B05CC": {
+        "start": "0xb05cc",
+        "end": "0xb06a4",
+        "defines": {
+          "Entry": "fn_1_B05CC",
+          "ReallocateElements": "fn_1_11EEAC",
+          "AllocateBytes": "fn_1_11F2B4",
+          "ELEM_SIZE": "32"
+        }
+      },
+      "GrowRes_fn_1_105960": {
+        "start": "0x105960",
+        "end": "0x105a38",
+        "defines": {
+          "Entry": "fn_1_105960",
+          "ReallocateElements": "fn_1_11F740",
+          "AllocateBytes": "fn_1_11F82C",
+          "ELEM_SIZE": "64"
+        }
+      },
+      "GrowRes_fn_1_1489B0": {
+        "start": "0x1489b0",
+        "end": "0x148a88",
+        "defines": {
+          "Entry": "fn_1_1489B0",
+          "ReallocateElements": "fn_1_14BD34",
+          "AllocateBytes": "fn_1_14BEE8",
+          "ELEM_SIZE": "16"
+        }
+      },
+      "GrowRes_fn_1_2274DC": {
+        "start": "0x2274dc",
+        "end": "0x2275b4",
+        "defines": {
+          "Entry": "fn_1_2274DC",
+          "ReallocateElements": "fn_1_2A0E90",
+          "AllocateBytes": "fn_1_2A0F4C",
+          "ELEM_SIZE": "16"
+        }
+      },
+      "GrowRes_fn_1_281920": {
+        "start": "0x281920",
+        "end": "0x2819f8",
+        "defines": {
+          "Entry": "fn_1_281920",
+          "ReallocateElements": "fn_1_2A01D4",
+          "AllocateBytes": "fn_1_2A02F8",
+          "ELEM_SIZE": "8"
+        }
+      },
+      "GrowRes_fn_1_290670": {
+        "start": "0x290670",
+        "end": "0x290748",
+        "defines": {
+          "Entry": "fn_1_290670",
+          "ReallocateElements": "fn_1_2A11EC",
+          "AllocateBytes": "fn_1_2A12B8",
+          "ELEM_SIZE": "8"
+        }
+      },
+      "GrowRes_fn_1_3D1934": {
+        "start": "0x3d1934",
+        "end": "0x3d1a0c",
+        "defines": {
+          "Entry": "fn_1_3D1934",
+          "ReallocateElements": "fn_1_3E1C3C",
+          "AllocateBytes": "fn_1_3E1D14",
+          "ELEM_SIZE": "32"
+        }
+      }
+    }
+  }
+}

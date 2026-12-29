@@ -1,0 +1,219 @@
+{
+  "Code/ThirdParty/Scaleform/RegisterClassProto.cpp": {
+    "module": "dol",
+    "flags": [
+      "-O4,s",
+      "-use_lmw_stmw",
+      "on"
+    ],
+    "units": {
+      "SfRegProto_8003C0D8": {
+        "start": "0x8003C0D8",
+        "end": "0x8003C1FC",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_8003C0D8",
+          "AllocObj": "fn_80121F08",
+          "CtorA": "fn_8003B6C8",
+          "GetProtoBase": "fn_80091154",
+          "CtorB": "fn_8003B34C",
+          "CopyPtr": "fn_8003CAD0",
+          "SetProto": "fn_8003C1FC",
+          "ReleasePtr": "fn_8003B8EC",
+          "MakeVal": "fn_8008AA84",
+          "DestroyVal": "fn_8008AB30",
+          "SIZE_A": "52",
+          "SIZE_B": "80",
+          "PROTO_BASE_IDX": "1",
+          "PROTO_SLOT": "19",
+          "NAME_OFF": "84",
+          "GLOBAL_OFF": "672"
+        }
+      },
+      "SfRegProto_8003E2A0": {
+        "start": "0x8003E2A0",
+        "end": "0x8003E3C4",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_8003E2A0",
+          "AllocObj": "fn_80121F08",
+          "CtorA": "fn_8003E0A8",
+          "GetProtoBase": "fn_80091154",
+          "CtorB": "fn_8003DF4C",
+          "CopyPtr": "fn_8003CAD0",
+          "SetProto": "fn_8003C1FC",
+          "ReleasePtr": "fn_8003B8EC",
+          "MakeVal": "fn_8008AA84",
+          "DestroyVal": "fn_8008AB30",
+          "SIZE_A": "52",
+          "SIZE_B": "80",
+          "PROTO_BASE_IDX": "1",
+          "PROTO_SLOT": "5",
+          "NAME_OFF": "28",
+          "GLOBAL_OFF": "672"
+        }
+      },
+      "SfRegProto_8003F5B8": {
+        "start": "0x8003F5B8",
+        "end": "0x8003F6DC",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_8003F5B8",
+          "AllocObj": "fn_80121F08",
+          "CtorA": "fn_8003F6DC",
+          "GetProtoBase": "fn_80091154",
+          "CtorB": "fn_8003F094",
+          "CopyPtr": "fn_8003CAD0",
+          "SetProto": "fn_8003C1FC",
+          "ReleasePtr": "fn_8003B8EC",
+          "MakeVal": "fn_8008AA84",
+          "DestroyVal": "fn_8008AB30",
+          "SIZE_A": "52",
+          "SIZE_B": "84",
+          "PROTO_BASE_IDX": "1",
+          "PROTO_SLOT": "11",
+          "NAME_OFF": "52",
+          "GLOBAL_OFF": "672"
+        }
+      },
+      "SfRegProto_80040618": {
+        "start": "0x80040618",
+        "end": "0x8004073C",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_80040618",
+          "AllocObj": "fn_80121F08",
+          "CtorA": "fn_8003FDF4",
+          "GetProtoBase": "fn_80091154",
+          "CtorB": "fn_8003FCA0",
+          "CopyPtr": "fn_8003CAD0",
+          "SetProto": "fn_8003C1FC",
+          "ReleasePtr": "fn_8003B8EC",
+          "MakeVal": "fn_8008AA84",
+          "DestroyVal": "fn_8008AB30",
+          "SIZE_A": "52",
+          "SIZE_B": "80",
+          "PROTO_BASE_IDX": "1",
+          "PROTO_SLOT": "28",
+          "NAME_OFF": "120",
+          "GLOBAL_OFF": "660"
+        }
+      },
+      "SfRegProto_80041E38": {
+        "start": "0x80041E38",
+        "end": "0x80041F5C",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_80041E38",
+          "AllocObj": "fn_80121F08",
+          "CtorA": "fn_80041B4C",
+          "GetProtoBase": "fn_80091154",
+          "CtorB": "fn_800414F0",
+          "CopyPtr": "fn_8003CAD0",
+          "SetProto": "fn_8003C1FC",
+          "ReleasePtr": "fn_8003B8EC",
+          "MakeVal": "fn_8008AA84",
+          "DestroyVal": "fn_8008AB30",
+          "SIZE_A": "52",
+          "SIZE_B": "80",
+          "PROTO_BASE_IDX": "1",
+          "PROTO_SLOT": "25",
+          "NAME_OFF": "108",
+          "GLOBAL_OFF": "672"
+        }
+      },
+      "SfRegProto_80045BBC": {
+        "start": "0x80045BBC",
+        "end": "0x80045CE0",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_80045BBC",
+          "AllocObj": "fn_80121F08",
+          "CtorA": "fn_80045A5C",
+          "GetProtoBase": "fn_80091154",
+          "CtorB": "fn_80045848",
+          "CopyPtr": "fn_8003CAD0",
+          "SetProto": "fn_8003C1FC",
+          "ReleasePtr": "fn_8003B8EC",
+          "MakeVal": "fn_8008AA84",
+          "DestroyVal": "fn_8008AB30",
+          "SIZE_A": "52",
+          "SIZE_B": "84",
+          "PROTO_BASE_IDX": "1",
+          "PROTO_SLOT": "29",
+          "NAME_OFF": "124",
+          "GLOBAL_OFF": "672"
+        }
+      },
+      "SfRegProto_80046680": {
+        "start": "0x80046680",
+        "end": "0x800467A4",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_80046680",
+          "AllocObj": "fn_80121F08",
+          "CtorA": "fn_800463B8",
+          "GetProtoBase": "fn_80091154",
+          "CtorB": "fn_80046190",
+          "CopyPtr": "fn_8003CAD0",
+          "SetProto": "fn_8003C1FC",
+          "ReleasePtr": "fn_8003B8EC",
+          "MakeVal": "fn_8008AA84",
+          "DestroyVal": "fn_8008AB30",
+          "SIZE_A": "52",
+          "SIZE_B": "96",
+          "PROTO_BASE_IDX": "1",
+          "PROTO_SLOT": "4",
+          "NAME_OFF": "24",
+          "GLOBAL_OFF": "672"
+        }
+      },
+      "SfRegProto_8004ED94": {
+        "start": "0x8004ED94",
+        "end": "0x8004EEB8",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_8004ED94",
+          "AllocObj": "fn_80121F08",
+          "CtorA": "fn_8004EA60",
+          "GetProtoBase": "fn_80091154",
+          "CtorB": "fn_8004E81C",
+          "CopyPtr": "fn_8003CAD0",
+          "SetProto": "fn_8003C1FC",
+          "ReleasePtr": "fn_8003B8EC",
+          "MakeVal": "fn_8008AA84",
+          "DestroyVal": "fn_8008AB30",
+          "SIZE_A": "52",
+          "SIZE_B": "84",
+          "PROTO_BASE_IDX": "1",
+          "PROTO_SLOT": "3",
+          "NAME_OFF": "20",
+          "GLOBAL_OFF": "672"
+        }
+      },
+      "SfRegProto_800543B4": {
+        "start": "0x800543B4",
+        "end": "0x800544D8",
+        "flags": [],
+        "defines": {
+          "Entry": "fn_800543B4",
+          "AllocObj": "fn_80121F08",
+          "CtorA": "fn_8005401C",
+          "GetProtoBase": "fn_80091154",
+          "CtorB": "fn_80053ED8",
+          "CopyPtr": "fn_8003CAD0",
+          "SetProto": "fn_8003C1FC",
+          "ReleasePtr": "fn_8003B8EC",
+          "MakeVal": "fn_8008AA84",
+          "DestroyVal": "fn_8008AB30",
+          "SIZE_A": "52",
+          "SIZE_B": "104",
+          "PROTO_BASE_IDX": "1",
+          "PROTO_SLOT": "2",
+          "NAME_OFF": "16",
+          "GLOBAL_OFF": "672"
+        }
+      }
+    }
+  }
+}
