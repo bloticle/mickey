@@ -1,5 +1,6 @@
-#include "Components/ComponentProperties.h"
+#include "Components/InventoryComponent.h"
 #include "Entities/GeneralEntityView.h"
+#include "Entities/EntityLookup.h"
 
 struct Vending : ComponentProperties {};
 struct VendingProperties {
@@ -172,4 +173,41 @@ void VendingRelease() {
 }
 #endif
 
+#ifdef RANGE_BuyVendingItem
+float ItemCount(Inventory*, const Name&);
+void SpawnVendingItem(VendingSpawner*, unsigned, EntityView*);
+extern const char failureSounds[];
+void PlaySound(const char*, EntityView*, int, int);
+bool BuyVendingItem(Vending* self, unsigned index) {
+    unsigned count;
+    self->GetElementCount(&properties.items->fields[0], &count);
+    World* manager = world;
+    Handle player = manager->player;
+    EntityView* buyer = player.id == 0 ? 0 : Resolve(manager, player);
+    if (index < count) {
+        unsigned item;
+        self->ReadUnsigned(&properties.items->fields[0], &item, index);
+        Inventory* inventory = GetInventory(buyer);
+        if (inventory) {
+            float tickets = ItemCount(inventory, inventoryProperties.tickets->fields[0]);
+            unsigned cost = VendingCost(self, index);
+            unsigned quantity = VendingQuantity(self, index);
+            if (static_cast<float>(cost) <= tickets && quantity) {
+                self->WriteUnsigned(&properties.quantity->fields[0], quantity - 1, index);
+                SetItemCount(inventory, inventoryProperties.tickets->fields[0], tickets - static_cast<float>(cost));
+                VendingSpawner* spawner = GetVendingSpawner(self->owner);
+                if (spawner)
+                    SpawnVendingItem(spawner, item, buyer);
+            } else {
+                PlaySound(failureSounds, buyer, 0, 0);
+                return false;
+            }
+        }
+    } else {
+        PlaySound(failureSounds + 0x2E, buyer, 0, 0);
+        return false;
+    }
+    return true;
+}
+#endif
 }

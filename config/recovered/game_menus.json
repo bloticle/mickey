@@ -1,0 +1,277 @@
+{
+  "Code/Game/SceneApp/GameMenus.cpp": {
+    "module": "rel",
+    "defines": {
+      "ui": "lbl_1_bss_1CFDC",
+      "CallMovie": "fn_1_20B7F4",
+      "errorTable": "lbl_1_data_12580",
+      "gameClock": "lbl_1_bss_FFB8",
+      "IsPaused": "fn_1_14B93C",
+      "SetPaused": "fn_1_14B934",
+      "Suspend": "fn_1_1D9580",
+      "PauseAudio": "fn_1_1D9338",
+      "Resume": "fn_1_1D9468",
+      "Unpause": "fn_1_1D9630",
+      "effects": "lbl_1_bss_1CFE8",
+      "FreezeEffects": "fn_1_20FF34",
+      "RestoreEffects": "fn_1_210140",
+      "directory": "lbl_1_bss_1CFC8",
+      "eventTable": "lbl_1_data_9510",
+      "resultTable": "lbl_1_data_125B8",
+      "Broadcast": "fn_1_1F3FCC",
+      "gameState": "lbl_1_bss_1CFCC",
+      "GetState": "fn_1_1F7EDC",
+      "CanPause": "fn_1_1F7F94",
+      "SwitchImmediate": "fn_1_1F7EEC",
+      "SetHUD": "fn_1_1F7734",
+      "SetReticles": "fn_1_1F84F4",
+      "IsLocked": "fn_1_1F8640",
+      "HUDVisible": "fn_1_1F8630",
+      "ReticlesVisible": "fn_1_1F8628",
+      "Intern": "fn_8046F6C0",
+      "ReleaseName": "fn_1_ABC",
+      "RegisterMenu": "fn_1_20ABF4",
+      "GetInput": "fn_1_214F34",
+      "GetContext": "fn_1_215D28",
+      "SetContext": "fn_1_215BAC",
+      "RetainName": "fn_1_1128",
+      "RegisterHandlers": "fn_1_1F69A4",
+      "UpdateInput": "fn_1_1F733C",
+      "LoadSettings": "fn_1_1F74AC",
+      "SyncSettings": "fn_1_1F74D0",
+      "NextDialog": "fn_1_1FA714",
+      "InitError": "fn_1_1FAE2C",
+      "EnterError": "fn_1_1FAE94",
+      "LeaveError": "fn_1_1FAF28",
+      "ConfigureError": "fn_1_1FAFCC",
+      "ErrorMessage": "fn_1_1FB0F0",
+      "ErrorEvent": "fn_1_1FB1E8",
+      "ErrorInput": "fn_1_1FB288",
+      "FadeIn": "fn_1_1FB3FC",
+      "FadeOut": "fn_1_1FB464",
+      "EnterFlyCamera": "fn_1_1FB4DC",
+      "FlyCameraInput": "fn_1_1FB510",
+      "EnterCutscene": "fn_1_1FB64C",
+      "LeaveCutscene": "fn_1_1FB70C",
+      "CutsceneMessage": "fn_1_1FB82C",
+      "CutsceneInput": "fn_1_1FB83C",
+      "world": "lbl_1_bss_111C0",
+      "ReleaseArgs": "fn_1_277AEC",
+      "PopBool": "fn_1_27853C",
+      "PopHandle": "fn_1_278AA8",
+      "expectedArgs": "lbl_1_data_FE18",
+      "RegisterEvent": "fn_1_1F2D74",
+      "SwitchState": "fn_1_1F7F5C",
+      "PlayPendingMovie": "fn_1_1F86BC",
+      "StateEvent": "fn_1_1F80B0",
+      "ShowWatchParticle": "fn_1_1F912C",
+      "dialogTable": "lbl_1_data_125E8",
+      "metrics": "lbl_1_rodata_10B90",
+      "SendDialogButton": "fn_1_20A6EC",
+      "UpdateCursor": "fn_1_20B6F0",
+      "SelectCursor": "fn_1_20A5C0",
+      "InitDialog": "fn_1_1F9B18",
+      "DialogInput": "fn_1_1FAA38",
+      "settings": "lbl_1_bss_FFA8",
+      "lower": "lbl_1_rodata_10BDC",
+      "upper": "lbl_1_rodata_10BE0",
+      "GetSetting": "fn_1_149F94",
+      "ReadTimeout": "fn_1_1FCC64",
+      "SetMovieData": "fn_1_20B064",
+      "Count": "fn_1_278298",
+      "ScriptError": "fn_1_2782A0",
+      "InitMessage": "fn_1_146020",
+      "AppendString": "fn_1_146B50",
+      "AppendInt": "fn_1_1471D4",
+      "GetMessage": "fn_1_146AAC",
+      "ReleaseMessage": "fn_1_146064"
+    },
+    "units": {
+      "MenuUIRegisterHandlers": {
+        "start": "0x1f69a4",
+        "end": "0x1f732c",
+        "defines": {
+          "RANGE_MenuUIRegisterHandlers": "1"
+        },
+        "flags": []
+      },
+      "MenuUIUpdateInput": {
+        "start": "0x1f733c",
+        "end": "0x1f7410",
+        "defines": {
+          "RANGE_MenuUIUpdateInput": "1"
+        },
+        "flags": []
+      },
+      "MenuUISyncSettings": {
+        "start": "0x1f74d0",
+        "end": "0x1f7560",
+        "defines": {
+          "RANGE_MenuUISyncSettings": "1"
+        },
+        "flags": []
+      },
+      "MenuUINextDialog": {
+        "start": "0x1fa714",
+        "end": "0x1fa748",
+        "defines": {
+          "RANGE_MenuUINextDialog": "1"
+        },
+        "flags": []
+      },
+      "MenuUIInitError": {
+        "start": "0x1fae2c",
+        "end": "0x1fae54",
+        "defines": {
+          "RANGE_MenuUIInitError": "1"
+        },
+        "flags": []
+      },
+      "MenuUIEnterError": {
+        "start": "0x1fae94",
+        "end": "0x1faf28",
+        "defines": {
+          "RANGE_MenuUIEnterError": "1"
+        },
+        "flags": []
+      },
+      "MenuUILeaveError": {
+        "start": "0x1faf28",
+        "end": "0x1faf94",
+        "defines": {
+          "RANGE_MenuUILeaveError": "1"
+        },
+        "flags": []
+      },
+      "MenuUIConfigureError": {
+        "start": "0x1fafcc",
+        "end": "0x1fb0b0",
+        "defines": {
+          "RANGE_MenuUIConfigureError": "1"
+        },
+        "flags": []
+      },
+      "MenuUIErrorMessage": {
+        "start": "0x1fb0f0",
+        "end": "0x1fb1e8",
+        "defines": {
+          "RANGE_MenuUIErrorMessage": "1"
+        },
+        "flags": []
+      },
+      "MenuUIErrorEvent": {
+        "start": "0x1fb1e8",
+        "end": "0x1fb288",
+        "defines": {
+          "RANGE_MenuUIErrorEvent": "1"
+        },
+        "flags": []
+      },
+      "MenuUIErrorInput": {
+        "start": "0x1fb288",
+        "end": "0x1fb3fc",
+        "defines": {
+          "RANGE_MenuUIErrorInput": "1"
+        },
+        "flags": []
+      },
+      "MenuUIFadeIn": {
+        "start": "0x1fb3fc",
+        "end": "0x1fb464",
+        "defines": {
+          "RANGE_MenuUIFadeIn": "1"
+        },
+        "flags": []
+      },
+      "MenuUIEnterFlyCamera": {
+        "start": "0x1fb4dc",
+        "end": "0x1fb4f0",
+        "defines": {
+          "RANGE_MenuUIEnterFlyCamera": "1"
+        },
+        "flags": []
+      },
+      "MenuUIFlyCameraInput": {
+        "start": "0x1fb510",
+        "end": "0x1fb5f4",
+        "defines": {
+          "RANGE_MenuUIFlyCameraInput": "1"
+        },
+        "flags": []
+      },
+      "MenuUIEnterCutscene": {
+        "start": "0x1fb64c",
+        "end": "0x1fb70c",
+        "defines": {
+          "RANGE_MenuUIEnterCutscene": "1"
+        },
+        "flags": []
+      },
+      "MenuUILeaveCutscene": {
+        "start": "0x1fb70c",
+        "end": "0x1fb7d8",
+        "defines": {
+          "RANGE_MenuUILeaveCutscene": "1"
+        },
+        "flags": []
+      },
+      "MenuUICutsceneMessage": {
+        "start": "0x1fb82c",
+        "end": "0x1fb83c",
+        "defines": {
+          "RANGE_MenuUICutsceneMessage": "1"
+        },
+        "flags": []
+      },
+      "MenuUICutsceneInput": {
+        "start": "0x1fb83c",
+        "end": "0x1fb978",
+        "defines": {
+          "RANGE_MenuUICutsceneInput": "1"
+        },
+        "flags": []
+      },
+      "MenuUIStateEvent": {
+        "start": "0x1f80b0",
+        "end": "0x1f8358",
+        "defines": {
+          "RANGE_MenuUIStateEvent": "1"
+        },
+        "flags": []
+      },
+      "MenuUIShowWatchParticle": {
+        "start": "0x1f912c",
+        "end": "0x1f9288",
+        "defines": {
+          "RANGE_MenuUIShowWatchParticle": "1"
+        },
+        "flags": []
+      },
+      "MenuUIInitDialog": {
+        "start": "0x1f9b18",
+        "end": "0x1f9b38",
+        "defines": {
+          "RANGE_MenuUIInitDialog": "1"
+        },
+        "flags": []
+      },
+      "MenuUIDialogInput": {
+        "start": "0x1faa38",
+        "end": "0x1fae2c",
+        "defines": {
+          "RANGE_MenuUIDialogInput": "1"
+        },
+        "flags": []
+      },
+      "MenuUIReadTimeout": {
+        "start": "0x1fcc64",
+        "end": "0x1fccc0",
+        "defines": {
+          "RANGE_MenuUIReadTimeout": "1"
+        },
+        "flags": []
+      }
+    },
+    "pool": "lbl_1_rodata_115AC"
+  }
+}

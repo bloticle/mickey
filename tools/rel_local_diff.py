@@ -8,37 +8,7 @@ word differences.
 import argparse
 from pathlib import Path
 import re
-from struct import unpack_from
-
-from check_rel import section
-from tools import rel_diff
-
-
-def local_text_symbols(obj, start):
-    """Return defined object symbols mapped into the retail .text interval."""
-    names = section(obj, b'.strtab')
-    table = section(obj, b'.symtab')
-    result = {}
-    for offset in range(0, len(table), 16):
-        name_offset, value, _, _, _, area = unpack_from('>IIIBBH', table, offset)
-        if name_offset and area == 1:
-            name = names[name_offset:].split(b'\0', 1)[0].decode(errors='replace')
-            if name:
-                result[name] = (rel_diff.reference()[0], 1, start + value)
-    return result
-
-
-def compare(obj, start, end):
-    """Compare code with local .text branch targets resolved, then restore refs."""
-    original = rel_diff.reference
-    module, retail, refs, symbols = original()
-    mapped = symbols.copy()
-    mapped.update(local_text_symbols(obj, start))
-    rel_diff.reference = lambda: (module, retail, refs, mapped)
-    try:
-        return rel_diff.compare(obj, start, end)
-    finally:
-        rel_diff.reference = original
+from tools.rel_diff import compare
 
 
 def lua_ranges():

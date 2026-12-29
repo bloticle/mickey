@@ -1,0 +1,301 @@
+{
+  "Code/Game/AI/BehaviorManager.cpp": {
+    "module": "rel",
+    "defines": {
+      "zero": "lbl_1_rodata_10B90",
+      "registry": "lbl_1_bss_11504",
+      "behaviorType": "lbl_1_data_14B4C",
+      "completionType": "lbl_1_data_14BB0",
+      "emptyText": "lbl_1_data_1845C",
+      "Intern": "fn_8046F6C0",
+      "DestroyName": "fn_1_714",
+      "AssignInternedName": "fn_1_30F4",
+      "ReleaseEvents": "fn_1_1838E8",
+      "GetTaskStatus": "fn_1_19790C",
+      "AcceptEvent": "fn_1_183A48",
+      "Reevaluate": "fn_1_199028",
+      "Insert": "fn_1_199C00",
+      "GetActor": "fn_1_19900C",
+      "GetOwner": "fn_1_199020",
+      "InitContext": "fn_1_199018",
+      "InitHandle": "fn_1_1A58C",
+      "GetWorld": "fn_1_77ADC",
+      "GetDirectory": "fn_1_198F84",
+      "SendEvent": "fn_1_1F3FCC",
+      "DestroyCompletion": "fn_1_198F28",
+      "Begin": "fn_1_2A27DC",
+      "End": "fn_1_2A2798",
+      "Current": "fn_1_2A28D8",
+      "Advance": "fn_1_2A28FC",
+      "Different": "fn_1_2A28E0",
+      "AppendName": "fn_804B4900",
+      "AppendText": "fn_804B48D0",
+      "ReleaseName": "fn_1_ABC",
+      "NotifyTask": "fn_1_1978A0",
+      "DestroyBehavior": "fn_1_198814",
+      "StartTask": "fn_1_198910",
+      "UpdateBehavior": "fn_1_1989F8",
+      "InitManager": "fn_1_198C18",
+      "NotifyBehaviors": "fn_1_1999C4",
+      "AddBehavior": "fn_1_199AF4",
+      "ConfigureBehaviors": "fn_1_199DD4",
+      "FindFactory": "fn_1_19A160",
+      "ActorHandle": "fn_1_198FF0",
+      "InitCompletion": "fn_1_198F90",
+      "UpdateManager": "fn_1_198CD4",
+      "ClearManager": "fn_1_199E48",
+      "NotifyBegin": "fn_1_19A010",
+      "NotifyEnd": "fn_1_19A0B8",
+      "DescribeBehavior": "fn_1_198B6C"
+    },
+    "flags": [],
+    "units": {
+      "NotifyTask": {
+        "start": "0x1978a0",
+        "end": "0x197908",
+        "defines": {
+          "RANGE_NotifyTask": "1"
+        }
+      },
+      "DestroyBehavior": {
+        "start": "0x198814",
+        "end": "0x1988b0",
+        "defines": {
+          "RANGE_DestroyBehavior": "1"
+        }
+      },
+      "StartTask": {
+        "start": "0x198910",
+        "end": "0x1989f0",
+        "defines": {
+          "RANGE_StartTask": "1"
+        }
+      },
+      "UpdateBehavior": {
+        "start": "0x1989f8",
+        "end": "0x198b64",
+        "defines": {
+          "RANGE_UpdateBehavior": "1"
+        }
+      },
+      "InitManager": {
+        "start": "0x198c18",
+        "end": "0x198c48",
+        "defines": {
+          "RANGE_InitManager": "1"
+        }
+      },
+      "NotifyBehaviors": {
+        "start": "0x1999c4",
+        "end": "0x199af4",
+        "defines": {
+          "RANGE_NotifyBehaviors": "1"
+        },
+        "flags": [
+          "-use_lmw_stmw",
+          "on"
+        ]
+      },
+      "AddBehavior": {
+        "start": "0x199af4",
+        "end": "0x199c00",
+        "defines": {
+          "RANGE_AddBehavior": "1"
+        }
+      },
+      "ConfigureBehaviors": {
+        "start": "0x199dd4",
+        "end": "0x199e48",
+        "defines": {
+          "RANGE_ConfigureBehaviors": "1"
+        }
+      },
+      "InitCompletion": {
+        "start": "0x198f90",
+        "end": "0x198ff0",
+        "defines": {
+          "RANGE_InitCompletion": "1"
+        }
+      },
+      "ClearManager": {
+        "start": "0x199e48",
+        "end": "0x19a010",
+        "defines": {
+          "RANGE_ClearManager": "1"
+        },
+        "flags": [
+          "-use_lmw_stmw",
+          "on"
+        ]
+      },
+      "NotifyBegin": {
+        "start": "0x19a010",
+        "end": "0x19a0b8",
+        "defines": {
+          "RANGE_NotifyBegin": "1"
+        }
+      },
+      "NotifyEnd": {
+        "start": "0x19a0b8",
+        "end": "0x19a160",
+        "defines": {
+          "RANGE_NotifyEnd": "1"
+        }
+      },
+      "DescribeBehavior": {
+        "start": "0x198b6c",
+        "end": "0x198c18",
+        "defines": {
+          "RANGE_DescribeBehavior": "1"
+        }
+      }
+    },
+    "pool": "lbl_1_rodata_115AC"
+  },
+  "Code/Game/AI/AttackBehavior.cpp": {
+    "module": "rel",
+    "defines": {
+      "world": "lbl_1_bss_111C0",
+      "Resolve": "fn_1_1238F4",
+      "zero": "lbl_1_rodata_10B90",
+      "invalid": "lbl_1_rodata_10BD0",
+      "permissions": "lbl_1_bss_1173C",
+      "choiceType": "lbl_1_data_1F298",
+      "attackType": "lbl_1_data_1456C",
+      "InitTaskGroup": "fn_1_1988B0",
+      "CheckBase": "fn_1_19F034",
+      "IsControllable": "fn_1_18B070",
+      "IsAlly": "fn_1_18C87C",
+      "HasMovement": "fn_1_18AFEC",
+      "RequestPermission": "fn_1_1BCC78",
+      "SetAttacking": "fn_1_1BD7C4",
+      "FindController": "fn_1_4B750",
+      "GetControllerState": "fn_1_2FC610",
+      "AllowState": "fn_1_19EB74",
+      "GetArsenal": "fn_1_40FFC",
+      "SelectWeapon": "fn_1_2FA6C8",
+      "ChooseBestWeapon": "fn_1_2FA8D4",
+      "SetWeapon": "fn_1_2FAA70",
+      "GetWeapon": "fn_1_40F54",
+      "StopFiringWeapon": "fn_1_3DB0D4",
+      "WeaponRange": "fn_1_3DA6BC",
+      "Listen": "fn_1_198B64",
+      "CheckAttraction": "fn_1_19E018",
+      "CheckNewTarget": "fn_1_19E084",
+      "CheckAttackTarget": "fn_1_19E100",
+      "SelectAttackWeapon": "fn_1_19E378",
+      "InitAttack": "fn_1_19EB88",
+      "CanStartAttack": "fn_1_19ED90",
+      "CheckHostility": "fn_1_19EEB4",
+      "CheckPermission": "fn_1_19EF38",
+      "ChooseAttackWeapon": "fn_1_19F080",
+      "BeginAttack": "fn_1_19F110",
+      "ReleasePermission": "fn_1_19F21C",
+      "EndAttack": "fn_1_19F274",
+      "GetAttackRange": "fn_1_19F4B8",
+      "CurrentWeapon": "fn_1_19F528"
+    },
+    "flags": [],
+    "units": {
+      "CheckAttraction": {
+        "start": "0x19e018",
+        "end": "0x19e074",
+        "defines": {
+          "RANGE_CheckAttraction": "1"
+        }
+      },
+      "CheckAttackTarget": {
+        "start": "0x19e100",
+        "end": "0x19e170",
+        "defines": {
+          "RANGE_CheckAttackTarget": "1"
+        }
+      },
+      "SelectAttackWeapon": {
+        "start": "0x19e378",
+        "end": "0x19e3f0",
+        "defines": {
+          "RANGE_SelectAttackWeapon": "1"
+        }
+      },
+      "InitAttack": {
+        "start": "0x19eb88",
+        "end": "0x19ec04",
+        "defines": {
+          "RANGE_InitAttack": "1"
+        }
+      },
+      "CanStartAttack": {
+        "start": "0x19ed90",
+        "end": "0x19eeb4",
+        "defines": {
+          "RANGE_CanStartAttack": "1"
+        }
+      },
+      "CheckHostility": {
+        "start": "0x19eeb4",
+        "end": "0x19ef30",
+        "defines": {
+          "RANGE_CheckHostility": "1"
+        }
+      },
+      "CheckPermission": {
+        "start": "0x19ef38",
+        "end": "0x19f034",
+        "defines": {
+          "RANGE_CheckPermission": "1"
+        }
+      },
+      "ChooseAttackWeapon": {
+        "start": "0x19f080",
+        "end": "0x19f100",
+        "defines": {
+          "RANGE_ChooseAttackWeapon": "1"
+        }
+      },
+      "BeginAttack": {
+        "start": "0x19f110",
+        "end": "0x19f21c",
+        "defines": {
+          "RANGE_BeginAttack": "1"
+        }
+      },
+      "ReleasePermission": {
+        "start": "0x19f21c",
+        "end": "0x19f274",
+        "defines": {
+          "RANGE_ReleasePermission": "1"
+        }
+      },
+      "EndAttack": {
+        "start": "0x19f274",
+        "end": "0x19f32c",
+        "defines": {
+          "RANGE_EndAttack": "1"
+        }
+      },
+      "GetAttackRange": {
+        "start": "0x19f4b8",
+        "end": "0x19f528",
+        "defines": {
+          "RANGE_GetAttackRange": "1"
+        }
+      },
+      "CurrentWeapon": {
+        "start": "0x19f528",
+        "end": "0x19f58c",
+        "defines": {
+          "RANGE_CurrentWeapon": "1"
+        }
+      },
+      "CheckAttackTargetAlt": {
+        "start": "0x1a12c4",
+        "end": "0x1a1334",
+        "defines": {
+          "RANGE_CheckAttackTarget": "1",
+          "CheckAttackTarget": "fn_1_1A12C4"
+        }
+      }
+    }
+  }
+}

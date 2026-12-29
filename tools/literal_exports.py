@@ -7,9 +7,18 @@ from pathlib import Path
 from struct import pack_into, unpack_from, iter_unpack
 
 # Unit, section-relative address in the REL, size of the compiler literal.
-EXPORTS = {'SetNewInterval': (0x21360, 8), 'AnimationTick': (0x1A678, 8),
-           'WorldTimeScale': (0x10BA0, 8), 'WeaponRefire': (0x24988, 8),
-           'LobjectPart1': (0x28428, 0x100)}
+EXPORTS = {
+    'RandomIndex': (0xC8, 8),
+    'CursorInput': (0xD8, 8),
+    'WorldTimeScale': (0x10BA0, 8),
+    'MovieVariableCalls': (0x10C48, 8),
+    'AnimationTick': (0x1A678, 8),
+    'SetNewInterval': (0x21360, 8),
+    'BuyVendingItem': (0x24920, 8),
+    'WeaponRefire': (0x24988, 8),
+    'LuaPushInteger': (0x26D78, 8),
+    'LobjectPart1': (0x28428, 0x100),
+}
 LOCAL_POOLS = {'ClockConversions': (0xF068, 16)}
 
 

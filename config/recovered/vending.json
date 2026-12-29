@@ -74,6 +74,23 @@
         "defines": {
           "RANGE_VendingQuantity": "1"
         }
+      },
+      "BuyVendingItem": {
+        "start": "0x3d5a24",
+        "end": "0x3d5c28",
+        "defines": {
+          "world": "lbl_1_bss_111C0",
+          "Resolve": "fn_1_1238F4",
+          "GetInventory": "fn_1_13D64",
+          "inventoryProperties": "lbl_1_bss_2C108",
+          "ItemCount": "fn_1_344AB0",
+          "SetItemCount": "fn_1_344724",
+          "SpawnVendingItem": "fn_1_3CBA7C",
+          "failureSounds": "lbl_1_data_40088",
+          "PlaySound": "fn_1_31C320",
+          "BuyVendingItem": "fn_1_3D5A24",
+          "RANGE_BuyVendingItem": "1"
+        }
       }
     },
     "pool": "lbl_1_rodata_24A38"

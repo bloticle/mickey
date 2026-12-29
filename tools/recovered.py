@@ -14,7 +14,7 @@ independent recovery work never edits the shared split or binding files by hand:
 
 "module" is "rel" (.text offsets) or "dol" (addresses).  "flags" and "pool" are
 optional.  Unit names must be unique across the project.  A source may emit only
-.text: constants and strings must refer to their retail labels.
+.text unless a compiler constant is registered in tools.literal_exports.
 
     python -m tools.recovered check config/recovered/foo.json    compile and compare
     python -m tools.recovered check config/recovered/foo.json --unit FooInsert_1234
@@ -197,10 +197,16 @@ def compare_unit(item):
         return unit, False, (result.stdout + result.stderr).strip()[-900:]
     if not has_code(out):
         return unit, False, 'emits no code'
+    from tools.literal_exports import EXPORTS
     stray = stray_sections(out, row['start'])
+    if row['module'] == 'rel' and unit in EXPORTS and '.rodata' in stray:
+        stray.remove('.rodata')
     if stray:
         return unit, False, 'emits ' + ', '.join(stray)
-    size, diff, issues = (compare if row['module'] == 'rel' else compare_dol)(out, row['start'], row['end'])
+    if row['module'] == 'rel':
+        size, diff, issues = compare(out, row['start'], row['end'], staged=True)
+    else:
+        size, diff, issues = compare_dol(out, row['start'], row['end'])
     if size != row['end'] - row['start'] or diff or issues:
         detail = f"{size}/{row['end'] - row['start']} bytes, {len(diff)} different words, {len(issues)} relocation issues"
         return unit, False, '; '.join([detail, *(f'word at {pc:X}' for pc in diff[:4]), *issues[:3]])
@@ -296,6 +302,7 @@ def rel_export_errors(units, directory=Path('build/recovered')):
 
 
 def integrate(paths=None, workers=4):
+    from tools.literal_exports import EXPORTS
     all_units = load()
     units, passed = check(paths, workers=workers)
     if len(passed) != len(units):
@@ -312,6 +319,9 @@ def integrate(paths=None, workers=4):
         body = ''.join(blocks).rstrip('\n') + '\n'
         for name, row in sorted(own.items(), key=lambda item: item[1]['start']):
             body += f"\n{name}:\n    .text start:0x{row['start']:08X} end:0x{row['end']:08X}\n"
+            if module == 'rel' and Path(name).stem in EXPORTS:
+                address, size = EXPORTS[Path(name).stem]
+                body += f"    .rodata start:0x{address:08X} end:0x{address + size:08X}\n"
         if body != text:
             path.write_text(body, newline='\n')
     print('Registered. Run python rebuild.py to link and verify.')

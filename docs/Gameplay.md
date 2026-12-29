@@ -138,6 +138,12 @@ For example, changing the thinner balance to 25 sends `"UPDATE", "Player01", "Th
 
 [VendingListItems](../Code/Engine/Components/VendingComponent.cpp) always appends twelve rows to three parallel lists. It reads the item, price and quantity for each occupied slot. Remaining slots get an empty name and the default cost and quantity. Items past the twelfth slot never enter this list.
 
+### What happens when Mickey buys an item?
+
+[BuyVendingItem](../Code/Engine/Components/VendingComponent.cpp) at 0x3D5A24 checks the requested index against the actual item count. An invalid index plays a different sound from an empty slot or an unaffordable item. With sufficient tickets and stock, the routine decrements quantity, deducts the price and then looks up the spawner.
+
+The order matters. A missing spawner leaves both deductions in place. A missing inventory skips the transaction entirely. Both paths return true, so the return value alone cannot establish whether the player received an item.
+
 ### How does the game calculate damage?
 
 [CalculateDamage](../Code/Engine/Components/VulnerabilityComponent.cpp) returns zero if the initial threshold test rejects the hit. Otherwise it scales the amount by direction, then by the response multiplier. A non-player source gets another scale factor unless the damage type is 3. In mode 1 the game subtracts the response threshold **after** all of those multiplications.
@@ -189,6 +195,8 @@ The three adjacent fields starting at 0x78 use floating-point loads and stores. 
 The [brain](../Code/Game/AI/Brain.h) stores a behavior array at offset `0x94` and its count at `0x98`. The [lookup](../Code/Game/AI/BehaviorLookup.cpp) compares each behavior's factory with the factory at `0x5C9B8`. The same loop serves [eleven behaviors](BehaviorNames.md#brain-behavior-lookups), including the Shadow Blot's ground and inhale behaviors.
 
 ## Choosing a weapon
+
+[AttackBehavior.cpp](../Code/Game/AI/AttackBehavior.cpp) tracks the selected target and weapon separately. When an attack requires permission and targets the player, the attacker registers with the permission manager. Ending the attack stops the weapon if it still exists, clears the weapon handle and releases permission. The range query uses the fallback distance if the weapon reports a negative range.
 
 The [arsenal](../Code/Engine/Components/ArsenalComponent.cpp) looks for weapons on the owner's children. At `0x2FA6C8`, the selection loop calls a scoring function for each weapon. A score must be positive and strictly greater than the best score seen. A tie keeps the first candidate. If no candidate qualifies, the result is an empty handle.
 
@@ -364,6 +372,8 @@ The bridge changes how scripts interpret some values. Lua treats numeric zero as
 An entity argument can be a name or a pointer value. For a name, the engine looks up a handle in the entity directory and releases the temporary name. For a pointer, it uses the raw 32-bit value as the handle ID. An empty handle produces a null entity.
 
 ## How does the scripted reticle work?
+
+The [3D cursor input handler](../Code/Engine/Components/Cursor3DComponent.cpp) at 0x72E60 converts normalized input into pixel coordinates while the cursor is active. It clamps each coordinate to the inclusive range from zero to the corresponding screen dimension. An axis whose dimension is zero keeps its previous coordinate.
 
 [The HUD handlers](../Code/Game/SceneApp/Hud.cpp) write three integers to `_global.P1_CURSOR_DATA`. The first is the type value 7, followed by X and Y. Omitted coordinates default to zero. The two position commands use the same data but invoke different methods on `Cursor`.
 

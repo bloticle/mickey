@@ -6,7 +6,7 @@ from functools import cache
 from pathlib import Path
 from struct import iter_unpack, unpack_from
 
-from check_rel import section
+from check_rel import section, section_info
 from retail import root, manifest, sha
 from tools.component_index import sections
 
@@ -33,20 +33,28 @@ def relocation_offsets():
     return sorted(reference()[2])
 
 
-def compare(obj, start, end):
+def compare(obj, start, end, *, staged=False):
     module, retail, refs, symbols = reference()
     if not 0 <= start < end <= len(retail) or (start | end) & 3:
         raise ValueError('Expected aligned REL text offsets with an exclusive end')
     expected = retail[start:end]
-    actual = bytearray(section(obj, b'.text'))
+    text_index, code = section_info(obj, b'.text')
+    actual = bytearray(code)
     from tools.literal_exports import EXPORTS, LOCAL_POOLS, literal_table
     pools = EXPORTS | LOCAL_POOLS
     if Path(obj).stem in pools:
         address, size = pools[Path(obj).stem]
-        from tools.rel_batch import ranges
-        owned, = [spans for name, spans in ranges('.rodata') if Path(name).stem == Path(obj).stem]
-        if owned != [(address, address + size)]:
+        from tools.rel_batch import ranges, literal_data
+        owned = []
+        for name, spans in ranges('.rodata'):
+            if Path(name).stem == Path(obj).stem:
+                owned.extend(spans)
+            elif any(lo < address + size and address < hi for lo, hi in spans):
+                raise ValueError(f'Literal for {obj} overlaps {name}')
+        if (owned or not staged) and owned != [(address, address + size)]:
             raise ValueError(f'Incorrect literal split for {obj}')
+        if section(obj, b'.rodata') != literal_data('.rodata')[address:address + size]:
+            raise ValueError(f'Wrong compiler literal at .rodata+{address:X} in {obj}')
         literals, *_ = literal_table(obj, size)
         symbols = symbols.copy()
         for name, (offset, _) in literals.items():
@@ -87,13 +95,19 @@ def compare(obj, start, end):
         names = section(obj, b'.strtab')
         table = section(obj, b'.symtab')
     for off, info, addend in iter_unpack('>IIi', records):
-        index = unpack_from('>I', table, (info >> 8) * 16)[0]
+        index, offset, length, binding, _, area = unpack_from('>IIIBBH', table, (info >> 8) * 16)
         label = names[index:].split(b'\0', 1)[0].decode()
         pc, kind = start + off, info & 255
-        if label not in symbols:
+        if area == text_index and binding == 2 and kind == 10:  # STB_LOCAL, STT_FUNC, REL24
+            if offset + length > len(code) or not 0 <= offset + addend < len(code):
+                errors.append(f'{pc:X} local branch target {label} outside .text')
+                continue
+            mod, slot, value = module, 1, start + offset
+        elif label in symbols:
+            mod, slot, value = symbols[label]
+        else:
             errors.append(f'{pc:X} unknown target {label}')
             continue
-        mod, slot, value = symbols[label]
         value += addend
         if mod == module and slot == 1 and kind == 10 and pc not in refs:
             displacement = value - pc

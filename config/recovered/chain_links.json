@@ -1,0 +1,52 @@
+{
+  "Code/Engine/Components/Chain.cpp": {
+    "module": "rel",
+    "defines": {
+      "CreateLink": "fn_1_3C3A44",
+      "Resize": "fn_1_3E1D44",
+      "Allocate": "fn_1_3E1D78",
+      "EndChain": "fn_1_3C3ED8",
+      "ClearChains": "fn_1_3C390C",
+      "ResizeChains": "fn_1_3C3D70",
+      "AppendLink": "fn_1_3C3E64"
+    },
+    "units": {
+      "EndChain": {
+        "start": "0x3c3ed8",
+        "end": "0x3c3ef4",
+        "defines": {
+          "RANGE_EndChain": "1"
+        }
+      },
+      "ClearChains": {
+        "start": "0x3c390c",
+        "end": "0x3c3a44",
+        "defines": {
+          "RANGE_ClearChains": "1"
+        },
+        "flags": [
+          "-use_lmw_stmw",
+          "on"
+        ]
+      },
+      "ResizeChains": {
+        "start": "0x3c3d70",
+        "end": "0x3c3e64",
+        "defines": {
+          "RANGE_ResizeChains": "1"
+        },
+        "flags": [
+          "-opt",
+          "nodead"
+        ]
+      },
+      "AppendLink": {
+        "start": "0x3c3e64",
+        "end": "0x3c3ed8",
+        "defines": {
+          "RANGE_AppendLink": "1"
+        }
+      }
+    }
+  }
+}

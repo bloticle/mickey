@@ -15475,9 +15475,6 @@ Code/AutoRecovered/TrivialREL_00209704.cpp:
 Code/AutoRecovered/TrivialREL_0020A3DC.cpp:
     .text start:0x0020A3DC end:0x0020A3E0
 
-Code/AutoRecovered/TrivialREL_0020B024.cpp:
-    .text start:0x0020B024 end:0x0020B028
-
 Code/AutoRecovered/TrivialREL_0020BDFC.cpp:
     .text start:0x0020BDFC end:0x0020BE04
 
@@ -32242,42 +32239,6 @@ Code/Game/SceneApp/Script_GetGlobal.cpp:
 Code/Game/SceneApp/Script_SaveQuestGlobal.cpp:
     .text start:0x00209D38 end:0x00209ED8
 
-Code/Game/SceneApp/SetMovieArray3.cpp:
-    .text start:0x0020B028 end:0x0020B064
-
-Code/Game/SceneApp/SetMovieArray0.cpp:
-    .text start:0x0020B064 end:0x0020B0A0
-
-Code/Game/SceneApp/SetMovieArray2.cpp:
-    .text start:0x0020B0A0 end:0x0020B0DC
-
-Code/Game/SceneApp/ReleaseMovieValue.cpp:
-    .text start:0x0020B0DC end:0x0020B150
-
-Code/Game/SceneApp/SetMovieText.cpp:
-    .text start:0x0020B150 end:0x0020B1E0
-
-Code/Game/SceneApp/SetMovieNumber.cpp:
-    .text start:0x0020B28C end:0x0020B318
-
-Code/Game/SceneApp/SetMovieFlag.cpp:
-    .text start:0x0020B318 end:0x0020B3A4
-
-Code/Game/SceneApp/MovieCall.cpp:
-    .text start:0x0020B450 end:0x0020B4C8
-
-Code/Game/SceneApp/CallMovieNumber.cpp:
-    .text start:0x0020B5EC end:0x0020B6F0
-
-Code/Game/SceneApp/CallMovieFlag.cpp:
-    .text start:0x0020B6F0 end:0x0020B7F4
-
-Code/Game/SceneApp/CallMovieText.cpp:
-    .text start:0x0020B7F4 end:0x0020B8F8
-
-Code/Game/SceneApp/MovieUpdate.cpp:
-    .text start:0x0020B8F8 end:0x0020B924
-
 Code/Game/SceneApp/PlayerUpdateInit.cpp:
     .text start:0x0020D8A8 end:0x0020D8F0
 
@@ -32850,9 +32811,6 @@ Code/Engine/Objects/CompFac_fn_1_2081D0.cpp:
 
 Code/Engine/Objects/CompFac_fn_1_20832C.cpp:
     .text start:0x0020832C end:0x002083AC
-
-Code/Game/SceneApp/GetMovieInteger.cpp:
-    .text start:0x0020B3A4 end:0x0020B450
 
 Code/Game/SceneApp/AssignMovie.cpp:
     .text start:0x0020BE04 end:0x0020BE60
@@ -33480,3 +33438,230 @@ Code/Engine/Components/ApplyModifier.cpp:
 
 Code/Engine/Components/RevokeModifier.cpp:
     .text start:0x003D8B24 end:0x003D8B74
+
+Code/Game/AI/RandomIndex.cpp:
+    .text start:0x0005C818 end:0x0005C890
+    .rodata start:0x000000C8 end:0x000000D0
+
+Code/Engine/Components/CursorInput.cpp:
+    .text start:0x00072E60 end:0x00072FA4
+    .rodata start:0x000000D8 end:0x000000E0
+
+Code/Game/AI/NotifyTask.cpp:
+    .text start:0x001978A0 end:0x00197908
+
+Code/Game/AI/DestroyBehavior.cpp:
+    .text start:0x00198814 end:0x001988B0
+
+Code/Game/AI/StartTask.cpp:
+    .text start:0x00198910 end:0x001989F0
+
+Code/Game/AI/UpdateBehavior.cpp:
+    .text start:0x001989F8 end:0x00198B64
+
+Code/Game/AI/DescribeBehavior.cpp:
+    .text start:0x00198B6C end:0x00198C18
+
+Code/Game/AI/InitManager.cpp:
+    .text start:0x00198C18 end:0x00198C48
+
+Code/Game/AI/InitCompletion.cpp:
+    .text start:0x00198F90 end:0x00198FF0
+
+Code/Game/AI/NotifyBehaviors.cpp:
+    .text start:0x001999C4 end:0x00199AF4
+
+Code/Game/AI/AddBehavior.cpp:
+    .text start:0x00199AF4 end:0x00199C00
+
+Code/Game/AI/ConfigureBehaviors.cpp:
+    .text start:0x00199DD4 end:0x00199E48
+
+Code/Game/AI/ClearManager.cpp:
+    .text start:0x00199E48 end:0x0019A010
+
+Code/Game/AI/NotifyBegin.cpp:
+    .text start:0x0019A010 end:0x0019A0B8
+
+Code/Game/AI/NotifyEnd.cpp:
+    .text start:0x0019A0B8 end:0x0019A160
+
+Code/Game/AI/CheckAttraction.cpp:
+    .text start:0x0019E018 end:0x0019E074
+
+Code/Game/AI/CheckAttackTarget.cpp:
+    .text start:0x0019E100 end:0x0019E170
+
+Code/Game/AI/SelectAttackWeapon.cpp:
+    .text start:0x0019E378 end:0x0019E3F0
+
+Code/Game/AI/InitAttack.cpp:
+    .text start:0x0019EB88 end:0x0019EC04
+
+Code/Game/AI/CanStartAttack.cpp:
+    .text start:0x0019ED90 end:0x0019EEB4
+
+Code/Game/AI/CheckHostility.cpp:
+    .text start:0x0019EEB4 end:0x0019EF30
+
+Code/Game/AI/CheckPermission.cpp:
+    .text start:0x0019EF38 end:0x0019F034
+
+Code/Game/AI/ChooseAttackWeapon.cpp:
+    .text start:0x0019F080 end:0x0019F100
+
+Code/Game/AI/BeginAttack.cpp:
+    .text start:0x0019F110 end:0x0019F21C
+
+Code/Game/AI/ReleasePermission.cpp:
+    .text start:0x0019F21C end:0x0019F274
+
+Code/Game/AI/EndAttack.cpp:
+    .text start:0x0019F274 end:0x0019F32C
+
+Code/Game/AI/GetAttackRange.cpp:
+    .text start:0x0019F4B8 end:0x0019F528
+
+Code/Game/AI/CurrentWeapon.cpp:
+    .text start:0x0019F528 end:0x0019F58C
+
+Code/Game/AI/CheckAttackTargetAlt.cpp:
+    .text start:0x001A12C4 end:0x001A1334
+
+Code/Game/SceneApp/MenuUIRegisterHandlers.cpp:
+    .text start:0x001F69A4 end:0x001F732C
+
+Code/Game/SceneApp/MenuUIUpdateInput.cpp:
+    .text start:0x001F733C end:0x001F7410
+
+Code/Game/SceneApp/MenuUISyncSettings.cpp:
+    .text start:0x001F74D0 end:0x001F7560
+
+Code/Game/SceneApp/MenuUIStateEvent.cpp:
+    .text start:0x001F80B0 end:0x001F8358
+
+Code/Game/SceneApp/MenuUIShowWatchParticle.cpp:
+    .text start:0x001F912C end:0x001F9288
+
+Code/Game/SceneApp/MenuUIInitDialog.cpp:
+    .text start:0x001F9B18 end:0x001F9B38
+
+Code/Game/SceneApp/MenuUINextDialog.cpp:
+    .text start:0x001FA714 end:0x001FA748
+
+Code/Game/SceneApp/MenuUIDialogInput.cpp:
+    .text start:0x001FAA38 end:0x001FAE2C
+
+Code/Game/SceneApp/MenuUIInitError.cpp:
+    .text start:0x001FAE2C end:0x001FAE54
+
+Code/Game/SceneApp/MenuUIEnterError.cpp:
+    .text start:0x001FAE94 end:0x001FAF28
+
+Code/Game/SceneApp/MenuUILeaveError.cpp:
+    .text start:0x001FAF28 end:0x001FAF94
+
+Code/Game/SceneApp/MenuUIConfigureError.cpp:
+    .text start:0x001FAFCC end:0x001FB0B0
+
+Code/Game/SceneApp/MenuUIErrorMessage.cpp:
+    .text start:0x001FB0F0 end:0x001FB1E8
+
+Code/Game/SceneApp/MenuUIErrorEvent.cpp:
+    .text start:0x001FB1E8 end:0x001FB288
+
+Code/Game/SceneApp/MenuUIErrorInput.cpp:
+    .text start:0x001FB288 end:0x001FB3FC
+
+Code/Game/SceneApp/MenuUIFadeIn.cpp:
+    .text start:0x001FB3FC end:0x001FB464
+
+Code/Game/SceneApp/MenuUIEnterFlyCamera.cpp:
+    .text start:0x001FB4DC end:0x001FB4F0
+
+Code/Game/SceneApp/MenuUIFlyCameraInput.cpp:
+    .text start:0x001FB510 end:0x001FB5F4
+
+Code/Game/SceneApp/MenuUIEnterCutscene.cpp:
+    .text start:0x001FB64C end:0x001FB70C
+
+Code/Game/SceneApp/MenuUILeaveCutscene.cpp:
+    .text start:0x001FB70C end:0x001FB7D8
+
+Code/Game/SceneApp/MenuUICutsceneMessage.cpp:
+    .text start:0x001FB82C end:0x001FB83C
+
+Code/Game/SceneApp/MenuUICutsceneInput.cpp:
+    .text start:0x001FB83C end:0x001FB978
+
+Code/Game/SceneApp/MenuUIReadTimeout.cpp:
+    .text start:0x001FCC64 end:0x001FCCC0
+
+Code/Game/SceneApp/MovieVariableCalls.cpp:
+    .text start:0x0020AFEC end:0x0020B924
+    .rodata start:0x00010C48 end:0x00010C50
+
+Code/Engine/Components/RegisterAnimationSyncComponent.cpp:
+    .text start:0x002F8BA4 end:0x002F8D24
+
+Code/Engine/Components/RegisterArsenalComponent.cpp:
+    .text start:0x002F94A0 end:0x002F9620
+
+Code/Engine/Components/RegisterLogicBranchComponent.cpp:
+    .text start:0x003595B8 end:0x00359738
+
+Code/Engine/Components/RegisterLogicBranchListenerComponent.cpp:
+    .text start:0x0035A708 end:0x0035A888
+
+Code/Engine/Components/RegisterLogicCaseComponent.cpp:
+    .text start:0x0035B280 end:0x0035B400
+
+Code/Engine/Components/RegisterLogicRelayComponent.cpp:
+    .text start:0x0035F314 end:0x0035F494
+
+Code/Engine/Components/RegisterPhysicsConstraintBallAndSocketComponent.cpp:
+    .text start:0x0036D99C end:0x0036DAA0
+
+Code/Engine/Components/RegisterSkyboxComponent.cpp:
+    .text start:0x003B9E24 end:0x003B9F14
+
+Code/Engine/Components/InitTracker.cpp:
+    .text start:0x003C25B4 end:0x003C26A4
+
+Code/Engine/Components/ConfigureTracker.cpp:
+    .text start:0x003C26F0 end:0x003C2760
+
+Code/Engine/Components/EvaluatePath.cpp:
+    .text start:0x003C36CC end:0x003C3800
+
+Code/Engine/Components/PathDistance.cpp:
+    .text start:0x003C3800 end:0x003C38B0
+
+Code/Engine/Components/ClearChains.cpp:
+    .text start:0x003C390C end:0x003C3A44
+
+Code/Engine/Components/ResizeChains.cpp:
+    .text start:0x003C3D70 end:0x003C3E64
+
+Code/Engine/Components/AppendLink.cpp:
+    .text start:0x003C3E64 end:0x003C3ED8
+
+Code/Engine/Components/EndChain.cpp:
+    .text start:0x003C3ED8 end:0x003C3EF4
+
+Code/Engine/Components/RegisterStatusComponent.cpp:
+    .text start:0x003C4FFC end:0x003C517C
+
+Code/Engine/Components/RegisterTriggerPlaneProxyComponent.cpp:
+    .text start:0x003CF0A4 end:0x003CF1B4
+
+Code/Engine/Components/RegisterTriggerVolumeProxyComponent.cpp:
+    .text start:0x003D1DB4 end:0x003D1EC4
+
+Code/Engine/Components/BuyVendingItem.cpp:
+    .text start:0x003D5A24 end:0x003D5C28
+    .rodata start:0x00024920 end:0x00024928
+
+Code/Engine/Scripting/Lua/LuaPushInteger.cpp:
+    .text start:0x003F6674 end:0x003F66BC
+    .rodata start:0x00026D78 end:0x00026D80

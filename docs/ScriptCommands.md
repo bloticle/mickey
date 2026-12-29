@@ -517,7 +517,7 @@ Offsets are hexadecimal and relative to the indicated REL section. Regenerate wi
 | `ShowDropdownCounter` | [EE4EC](../Code/Game/SceneApp/DropdownCounter.cpp) | EE7F4 | CB3F |
 | `ShowHud` | [74C8](../Code/Game/SceneApp/Hud.cpp) | 81E4 | CD8 |
 | `ShowReticleOnly` | [77E8](../Code/Game/SceneApp/Hud.cpp) | 8324 | CED |
-| `ShowWatchParticle` | 1F912C | 1F99C0 | 14BCB |
+| `ShowWatchParticle` | [1F912C](../Code/Game/SceneApp/GameMenus.cpp) | 1F99C0 | 14BCB |
 | `SplineFollower_ClearDeadEndFlag` | [3BE198](../Code/Engine/Scripting/SplineScripts.cpp) | 3BE8C4 | 257AD |
 | `SplineFollower_ClearStopPosition` | [3BE598](../Code/Engine/Scripting/SplineScripts.cpp) | 3BE964 | 257EB |
 | `SplineFollower_HasSplinePath` | [3BE028](../Code/Engine/Scripting/SplineScripts.cpp) | 3BE784 | 25790 |

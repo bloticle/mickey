@@ -1,0 +1,45 @@
+{
+  "Code/Engine/Scripting/Lua/lapi.cpp": {
+    "module": "rel",
+    "units": {
+      "LuaPushInteger": {
+        "start": "0x3f6674",
+        "end": "0x3f66bc",
+        "defines": {
+          "lua_pushinteger": "fn_1_3F6674",
+          "RANGE_LuaPushInteger": "1"
+        }
+      }
+    }
+  },
+  "Code/Game/AI/RandomIndex.cpp": {
+    "module": "rel",
+    "units": {
+      "RandomIndex": {
+        "start": "0x5c818",
+        "end": "0x5c890",
+        "defines": {
+          "RandomIndex": "fn_1_5C818",
+          "RandomInt": "fn_80017940",
+          "randomMax": "lbl_1_rodata_388",
+          "choiceCount": "lbl_1_rodata_2D0"
+        }
+      }
+    }
+  },
+  "Code/Engine/Components/Cursor3DComponent.cpp": {
+    "module": "rel",
+    "units": {
+      "CursorInput": {
+        "start": "0x72e60",
+        "end": "0x72fa4",
+        "defines": {
+          "CursorInput": "fn_1_72E60",
+          "screen": "lbl_806FF568",
+          "zero": "lbl_1_rodata_8",
+          "one": "lbl_1_rodata_0"
+        }
+      }
+    }
+  }
+}

@@ -265,8 +265,6 @@ def module(split):
                             '-DluaC_barrierf=fn_1_402DCC',
                             '-DluaD_call=fn_1_400324',
                             '-DluaD_pcall=fn_1_4006BC']
-            elif key == 'LuaPushInteger':
-                aliases += ['-sdata', '0', '-sdata2', '0', '-DluaC_step=fn_1_402C2C']
             elif source.endswith(('/loslib.c', '/lobject_part1.c', '/lobject_part2.c', '/linit.c')):
                 aliases += ['-use_lmw_stmw', 'on', '-inline', 'noauto', '-str', 'pool,readonly', '-enum', 'int', '-sdata', '0', '-sdata2', '0',
                             '-Dluaopen_os=fn_1_409168', '-DluaO_int2fb=fn_1_408170', '-DluaO_fb2int=fn_1_4081B0',

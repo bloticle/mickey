@@ -38,6 +38,14 @@ Run `python -m tools.rel_diff build/BrushOrigin.o 0xA8188 0xA83A8` after buildin
 
 After a successful build, use `python -m tools.rel_batch --all` to check the text and relocations of every object listed in `config/rel-splits.txt`. To check related methods together, pass one or more source paths, for example `python -m tools.rel_batch Code/Engine/Containers/HashTable.cpp Code/Engine/Containers/Array.cpp`. The command follows the source mappings used by the progress report. It reads existing objects, so rebuild after source or compiler changes. Use full binary verification for module startup code outside the explicit splits, data, padding and relocation stream encoding.
 
+### Integer conversion constants
+
+CodeWarrior emits an eight-byte double in `.rodata` for some PowerPC integer conversions. The vending purchase routine at 0x3D5A24 uses the unsigned conversion constant at 0x24920. The integer movie setter and call share the signed constant at 0x10C48. Keeping the adjacent movie methods in one compilation unit lets the compiler emit that constant once.
+
+[The export table](../tools/literal_exports.py) records the owner, offset and size. The [registry checker](../tools/recovered.py) verifies the emitted bytes and instruction relocations before adding the read-only range to the split. The linker copy exposes the compiler-local symbol for other objects. The original compiler output remains available for independent comparison.
+
+After a rebuild, run `python -m tools.rel_batch Code/Engine/Components/VendingComponent.cpp Code/Game/SceneApp/MovieVariables.cpp Code/Engine/Scripting/Lua/lapi.cpp` to compare the code and read-only data. Run `python -m unittest tests.rel_local_diff` to check that changing just the conversion constant fails verification.
+
 ## Middleware references
 
 Gamebryo 2.6 and Havok 2012.2 are comparison sources. Neither version is established as the exact revision used by the game.

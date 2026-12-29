@@ -1,0 +1,57 @@
+{
+  "Code/Engine/Components/SplineTrackerComponent.cpp": {
+    "module": "rel",
+    "defines": {
+      "world": "lbl_1_bss_111C0",
+      "Resolve": "fn_1_1238F4",
+      "zero": "lbl_1_rodata_24908",
+      "one": "lbl_1_rodata_2490C",
+      "properties": "lbl_1_bss_31968",
+      "accuracyMin": "lbl_1_rodata_24974",
+      "accuracyMax": "lbl_1_rodata_24964",
+      "settings": "lbl_1_bss_FFA8",
+      "InitComponent": "fn_1_1440B0",
+      "FindSetting": "fn_1_149F94",
+      "GetKnot": "fn_1_EC068",
+      "NextKnot": "fn_1_3C0DFC",
+      "EvaluateKnot": "fn_1_3C10BC",
+      "GetPosition": "fn_1_296B00",
+      "PartialLength": "fn_1_3C145C",
+      "InitTracker": "fn_1_3C25B4",
+      "ConfigureTracker": "fn_1_3C26F0",
+      "EvaluatePath": "fn_1_3C36CC",
+      "PathDistance": "fn_1_3C3800"
+    },
+    "units": {
+      "InitTracker": {
+        "start": "0x3c25b4",
+        "end": "0x3c26a4",
+        "defines": {
+          "RANGE_InitTracker": "1"
+        }
+      },
+      "ConfigureTracker": {
+        "start": "0x3c26f0",
+        "end": "0x3c2760",
+        "defines": {
+          "RANGE_ConfigureTracker": "1"
+        }
+      },
+      "EvaluatePath": {
+        "start": "0x3c36cc",
+        "end": "0x3c3800",
+        "defines": {
+          "RANGE_EvaluatePath": "1"
+        }
+      },
+      "PathDistance": {
+        "start": "0x3c3800",
+        "end": "0x3c38b0",
+        "defines": {
+          "RANGE_PathDistance": "1"
+        }
+      }
+    },
+    "pool": "lbl_1_rodata_24A38"
+  }
+}

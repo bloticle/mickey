@@ -517,7 +517,7 @@ Run `python -m tools.script_arguments` after rebuilding the engine index to refr
 | `ShowDropdownCounter` | 2 | `DropDownCounter_ShowDropdownCounter` | `0EE4EC` | [DropdownCounter.cpp](../Code/Game/SceneApp/DropdownCounter.cpp) |
 | `ShowHud` | 0 |  | `0074C8` | [Hud.cpp](../Code/Game/SceneApp/Hud.cpp) |
 | `ShowReticleOnly` | 0 |  | `0077E8` | [Hud.cpp](../Code/Game/SceneApp/Hud.cpp) |
-| `ShowWatchParticle` | 2 | `GameState::ShowWatchParticle` | `1F912C` |  |
+| `ShowWatchParticle` | 2 | `GameState::ShowWatchParticle` | `1F912C` | [GameMenus.cpp](../Code/Game/SceneApp/GameMenus.cpp) |
 | `SplineFollower_ClearDeadEndFlag` | 1 |  | `3BE198` | [SplineScripts.cpp](../Code/Engine/Scripting/SplineScripts.cpp) |
 | `SplineFollower_ClearStopPosition` | 1 |  | `3BE598` | [SplineScripts.cpp](../Code/Engine/Scripting/SplineScripts.cpp) |
 | `SplineFollower_HasSplinePath` | 1 |  | `3BE028` | [SplineScripts.cpp](../Code/Engine/Scripting/SplineScripts.cpp) |

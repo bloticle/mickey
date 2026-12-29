@@ -1,0 +1,168 @@
+{
+  "Code/Engine/Components/AnimationRegistration.cpp": {
+    "module": "rel",
+    "defines": {
+      "Register": "fn_1_1EC2C8",
+      "CopyName": "fn_1_30F4",
+      "Intern": "fn_8046F6C0",
+      "ReleaseName": "fn_1_ABC"
+    },
+    "units": {
+      "RegisterAnimationSyncComponent": {
+        "start": "0x2f8ba4",
+        "end": "0x2f8d24",
+        "defines": {
+          "RANGE_RegisterAnimationSyncComponent": "1",
+          "registry": "lbl_1_bss_26C60",
+          "InitDescriptor": "fn_1_6E71C",
+          "descriptorTable": "lbl_1_data_1B770",
+          "propertyType": "lbl_807187CC",
+          "RegisterAnimationSyncComponent": "fn_1_2F8BA4"
+        }
+      },
+      "RegisterArsenalComponent": {
+        "start": "0x2f94a0",
+        "end": "0x2f9620",
+        "defines": {
+          "RANGE_RegisterArsenalComponent": "1",
+          "registry": "lbl_1_bss_26C60",
+          "InitDescriptor": "fn_1_6E664",
+          "descriptorTable": "lbl_1_data_1F2A8",
+          "propertyType": "lbl_807188AC",
+          "RegisterArsenalComponent": "fn_1_2F94A0"
+        }
+      }
+    },
+    "pool": "lbl_1_rodata_1A814"
+  },
+  "Code/Engine/Components/LogicRegistration.cpp": {
+    "module": "rel",
+    "defines": {
+      "Register": "fn_1_1EC2C8",
+      "CopyName": "fn_1_30F4",
+      "Intern": "fn_8046F6C0",
+      "ReleaseName": "fn_1_ABC"
+    },
+    "units": {
+      "RegisterLogicBranchComponent": {
+        "start": "0x3595b8",
+        "end": "0x359738",
+        "defines": {
+          "RANGE_RegisterLogicBranchComponent": "1",
+          "registry": "lbl_1_bss_2C0F0",
+          "InitDescriptor": "fn_1_6E71C",
+          "descriptorTable": "lbl_1_data_29BB0",
+          "propertyType": "lbl_807187DC",
+          "RegisterLogicBranchComponent": "fn_1_3595B8"
+        }
+      },
+      "RegisterLogicBranchListenerComponent": {
+        "start": "0x35a708",
+        "end": "0x35a888",
+        "defines": {
+          "RANGE_RegisterLogicBranchListenerComponent": "1",
+          "registry": "lbl_1_bss_2C0F0",
+          "InitDescriptor": "fn_1_2FDDD0",
+          "descriptorTable": "lbl_1_data_29868",
+          "propertyType": "lbl_807188AC",
+          "RegisterLogicBranchListenerComponent": "fn_1_35A708"
+        }
+      },
+      "RegisterLogicCaseComponent": {
+        "start": "0x35b280",
+        "end": "0x35b400",
+        "defines": {
+          "RANGE_RegisterLogicCaseComponent": "1",
+          "registry": "lbl_1_bss_2C0F0",
+          "InitDescriptor": "fn_1_75E60",
+          "descriptorTable": "lbl_1_data_29508",
+          "propertyType": "lbl_807187EC",
+          "RegisterLogicCaseComponent": "fn_1_35B280"
+        }
+      },
+      "RegisterLogicRelayComponent": {
+        "start": "0x35f314",
+        "end": "0x35f494",
+        "defines": {
+          "RANGE_RegisterLogicRelayComponent": "1",
+          "registry": "lbl_1_bss_2C0F0",
+          "InitDescriptor": "fn_1_6E71C",
+          "descriptorTable": "lbl_1_data_28AB8",
+          "propertyType": "lbl_807187DC",
+          "RegisterLogicRelayComponent": "fn_1_35F314"
+        }
+      },
+      "RegisterPhysicsConstraintBallAndSocketComponent": {
+        "start": "0x36d99c",
+        "end": "0x36daa0",
+        "defines": {
+          "RANGE_RegisterPhysicsConstraintBallAndSocketComponent": "1",
+          "registry": "lbl_1_bss_2C0F0",
+          "RegisterPhysicsConstraintBallAndSocketComponent": "fn_1_36D99C",
+          "taskManager": "lbl_1_bss_FF7C",
+          "Task": "fn_1_36DD88",
+          "AddTask": "fn_1_148714"
+        },
+        "flags": [
+          "-use_lmw_stmw",
+          "on"
+        ]
+      }
+    },
+    "pool": "lbl_1_rodata_21628"
+  },
+  "Code/Engine/Components/StatusRegistration.cpp": {
+    "module": "rel",
+    "defines": {
+      "Register": "fn_1_1EC2C8",
+      "CopyName": "fn_1_30F4",
+      "Intern": "fn_8046F6C0",
+      "ReleaseName": "fn_1_ABC"
+    },
+    "units": {
+      "RegisterStatusComponent": {
+        "start": "0x3c4ffc",
+        "end": "0x3c517c",
+        "defines": {
+          "RANGE_RegisterStatusComponent": "1",
+          "registry": "lbl_1_bss_31290",
+          "InitDescriptor": "fn_1_6E71C",
+          "descriptorTable": "lbl_1_data_374E0",
+          "propertyType": "lbl_807187DC",
+          "RegisterStatusComponent": "fn_1_3C4FFC"
+        }
+      },
+      "RegisterTriggerPlaneProxyComponent": {
+        "start": "0x3cf0a4",
+        "end": "0x3cf1b4",
+        "defines": {
+          "RANGE_RegisterTriggerPlaneProxyComponent": "1",
+          "registry": "lbl_1_bss_31290",
+          "RegisterTriggerPlaneProxyComponent": "fn_1_3CF0A4"
+        }
+      },
+      "RegisterTriggerVolumeProxyComponent": {
+        "start": "0x3d1db4",
+        "end": "0x3d1ec4",
+        "defines": {
+          "RANGE_RegisterTriggerVolumeProxyComponent": "1",
+          "registry": "lbl_1_bss_31290",
+          "RegisterTriggerVolumeProxyComponent": "fn_1_3D1DB4"
+        }
+      },
+      "RegisterSkyboxComponent": {
+        "start": "0x3b9e24",
+        "end": "0x3b9f14",
+        "defines": {
+          "RANGE_RegisterSkyboxComponent": "1",
+          "registry": "lbl_1_bss_31290",
+          "RegisterSkyboxComponent": "fn_1_3B9E24",
+          "taskManager": "lbl_1_bss_FF7C",
+          "Task": "fn_1_3BA224",
+          "AddTask": "fn_1_148714"
+        }
+      }
+    },
+    "pool": "lbl_1_rodata_24A38"
+  }
+}

@@ -2,12 +2,12 @@
 
 Counts cover linked source ranges in the mixed build. The REL exception index remains unrecovered. Offsets and addresses are hexadecimal. BSS occupies no file bytes.
 
-**2,892,137 of 14,124,120 file bytes** are attributed to linked source (20.4766%). Both binaries still depend on retail objects.
+**2,911,145 of 14,124,120 file bytes** are attributed to linked source (20.6112%). Both binaries still depend on retail objects.
 
 | Target | Recovered | Remaining |
 |---|---:|---:|
 | sys/main.dol | 881,809 | 6,436,687 |
-| files/MickeyF213923.213924.rel | 2,010,328 | 4,795,296 |
+| files/MickeyF213923.213924.rel | 2,029,336 | 4,776,288 |
 
 ## DOL initialized data
 
@@ -31,7 +31,7 @@ The DOL startup table lists three regions cleared at boot. Its outer span also c
 | DOL | `.bss` | 0x806FF4C0 | 64 | 862,616 | 25,768 | 836,848 |
 | REL | `.bss` | +0x00000000 | 32 | 461,836 | 3,132 | 458,704 |
 
-Named source files account for 1,374,332 REL code bytes. Another 290,384 bytes come from shared implementations whose class identities are unresolved.
+Named source files account for 1,393,300 REL code bytes. Another 290,384 bytes come from shared implementations whose class identities are unresolved.
 
 ## Unidentified REL classes
 
@@ -70,16 +70,17 @@ Named source files account for 1,374,332 REL code bytes. Another 290,384 bytes c
 | [AnimationNames.cpp](Code/Engine/Animation/AnimationNames.cpp) | 10,192 |
 | [SceneScripts.cpp](Code/Game/SceneApp/SceneScripts.cpp) | 9,976 |
 | [lvm_full.cpp](Code/Engine/Scripting/Lua/lvm_full.cpp) | 9,652 |
-| [LinkedTrivial_REL.cpp](Code/AutoRecovered/LinkedTrivial_REL.cpp) | 9,376 |
+| [LinkedTrivial_REL.cpp](Code/AutoRecovered/LinkedTrivial_REL.cpp) | 9,372 |
 | [ClassRegistration.cpp](Code/ThirdParty/Kynapse/ClassRegistration.cpp) | 9,064 |
 | [PointerMap.cpp](Code/Engine/Containers/PointerMap.cpp) | 8,380 |
-| [lapi.cpp](Code/Engine/Scripting/Lua/lapi.cpp) | 8,180 |
+| [lapi.cpp](Code/Engine/Scripting/Lua/lapi.cpp) | 8,252 |
 | [lcode.c](Code/Engine/Scripting/Lua/lcode.c) | 8,004 |
 | [lstr_rest.cpp](Code/Engine/Scripting/Lua/lstr_rest.cpp) | 7,828 |
 | [HashQuery.cpp](Code/Engine/Containers/HashQuery.cpp) | 7,660 |
 | [JPSGeneralEntity.cpp](Code/Engine/Entities/JPSGeneralEntity.cpp) | 7,496 |
 | [llex.c](Code/Engine/Scripting/Lua/llex.c) | 7,496 |
 | [ScalarProperty.cpp](Code/Engine/Components/ScalarProperty.cpp) | 7,404 |
+| [GameMenus.cpp](Code/Game/SceneApp/GameMenus.cpp) | 7,396 |
 | [NamedObjectLookup.cpp](Code/Engine/NamedObjectLookup.cpp) | 7,320 |
 | [PropertyDefaults.cpp](Code/Engine/Components/PropertyDefaults.cpp) | 7,088 |
 | [InputNames.cpp](Code/Engine/Input/InputNames.cpp) | 7,076 |
@@ -148,6 +149,7 @@ Named source files account for 1,374,332 REL code bytes. Another 290,384 bytes c
 | [RenderScripts.cpp](Code/Engine/Scripting/RenderScripts.cpp) | 3,180 |
 | [InventoryComponent.cpp](Code/Engine/Components/InventoryComponent.cpp) | 3,120 |
 | [ContainerDestructors.cpp](Code/Engine/Containers/ContainerDestructors.cpp) | 3,096 |
+| [MovieVariables.cpp](Code/Game/SceneApp/MovieVariables.cpp) | 3,044 |
 | [MovementQueries.cpp](Code/Game/AI/MovementQueries.cpp) | 3,028 |
 | [InventoryUpdates.cpp](Code/Engine/Components/InventoryUpdates.cpp) | 3,016 |
 | [ComponentInitialization.cpp](Code/Engine/Components/ComponentInitialization.cpp) | 2,972 |
@@ -168,12 +170,12 @@ Named source files account for 1,374,332 REL code bytes. Another 290,384 bytes c
 | [SplineScripts.cpp](Code/Engine/Scripting/SplineScripts.cpp) | 2,684 |
 | [GameClock.cpp](Code/Engine/GameClock.cpp) | 2,680 |
 | [BufferRelease.cpp](Code/Engine/Containers/BufferRelease.cpp) | 2,672 |
+| [BehaviorManager.cpp](Code/Game/AI/BehaviorManager.cpp) | 2,644 |
 | [SketchScripts.cpp](Code/Engine/Scripting/SketchScripts.cpp) | 2,596 |
 | [DeletingDestructors.cpp](Code/Engine/Objects/DeletingDestructors.cpp) | 2,588 |
 | [InputQueries.cpp](Code/Engine/Input/InputQueries.cpp) | 2,572 |
 | [EntityEffectScripts.cpp](Code/Engine/Scripting/EntityEffectScripts.cpp) | 2,568 |
 | [SceneTraversal.cpp](Code/Engine/Scene/SceneTraversal.cpp) | 2,544 |
-| [MovieVariables.cpp](Code/Game/SceneApp/MovieVariables.cpp) | 2,520 |
 | [SplineFollowerComponent.cpp](Code/Engine/Components/SplineFollowerComponent.cpp) | 2,516 |
 | [MemberDestructors.cpp](Code/Engine/NiSystem/MemberDestructors.cpp) | 2,496 |
 | [CreateManager.cpp](Code/Engine/Objects/CreateManager.cpp) | 2,484 |
@@ -200,6 +202,7 @@ Named source files account for 1,374,332 REL code bytes. Another 290,384 bytes c
 | [RetainedPushBack.cpp](Code/Engine/Containers/RetainedPushBack.cpp) | 2,160 |
 | [GlobalDataManager.cpp](Code/Game/SceneApp/GlobalDataManager.cpp) | 2,116 |
 | [PaintThinnerScripts.cpp](Code/Engine/Scripting/PaintThinnerScripts.cpp) | 2,116 |
+| [AttackBehavior.cpp](Code/Game/AI/AttackBehavior.cpp) | 2,108 |
 | [AnimationPose.cpp](Code/Engine/Animation/AnimationPose.cpp) | 2,104 |
 | [SharedNodePool.cpp](Code/Engine/Containers/SharedNodePool.cpp) | 2,100 |
 | [FixedStringSetters.cpp](Code/Engine/Objects/FixedStringSetters.cpp) | 2,072 |
@@ -213,6 +216,7 @@ Named source files account for 1,374,332 REL code bytes. Another 290,384 bytes c
 | [SmallHelpers.cpp](Code/Engine/Containers/SmallHelpers.cpp) | 1,976 |
 | [PropertyValue.cpp](Code/Engine/Components/PropertyValue.cpp) | 1,968 |
 | [PatrolCommands.cpp](Code/Game/AI/PatrolCommands.cpp) | 1,948 |
+| [VendingComponent.cpp](Code/Engine/Components/VendingComponent.cpp) | 1,948 |
 | [lmathlib.cpp](Code/Engine/Scripting/Lua/lmathlib.cpp) | 1,944 |
 | [NiTArraySetAtGrow.cpp](Code/Engine/Common/NiTArraySetAtGrow.cpp) | 1,920 |
 | [TeamComponent.cpp](Code/Engine/Components/TeamComponent.cpp) | 1,896 |
@@ -221,6 +225,7 @@ Named source files account for 1,374,332 REL code bytes. Another 290,384 bytes c
 | [PressurePlateComponent.cpp](Code/Engine/Components/PressurePlateComponent.cpp) | 1,848 |
 | [ReferenceVector.cpp](Code/Engine/Containers/ReferenceVector.cpp) | 1,836 |
 | [lstrlib.cpp](Code/Engine/Scripting/Lua/lstrlib.cpp) | 1,800 |
+| [LogicRegistration.cpp](Code/Engine/Components/LogicRegistration.cpp) | 1,796 |
 | [ProjectileComponent.cpp](Code/Engine/Components/ProjectileComponent.cpp) | 1,784 |
 | [PaintThinnerCounterComponent.cpp](Code/Engine/Components/PaintThinnerCounterComponent.cpp) | 1,764 |
 | [ComponentScripts.cpp](Code/Engine/Scripting/ComponentScripts.cpp) | 1,752 |
@@ -245,7 +250,6 @@ Named source files account for 1,374,332 REL code bytes. Another 290,384 bytes c
 | [BoneScaleComponent.cpp](Code/Engine/Components/BoneScaleComponent.cpp) | 1,484 |
 | [Name.cpp](Code/Engine/Name.cpp) | 1,440 |
 | [ResourceArray.cpp](Code/Engine/Containers/ResourceArray.cpp) | 1,440 |
-| [VendingComponent.cpp](Code/Engine/Components/VendingComponent.cpp) | 1,432 |
 | [AISystemScripts.cpp](Code/Game/AI/AISystemScripts.cpp) | 1,428 |
 | [ObjectCreateFactory.cpp](Code/ThirdParty/Gamebryo/ObjectCreateFactory.cpp) | 1,416 |
 | [QuestGiverScripts.cpp](Code/Game/SceneApp/QuestGiverScripts.cpp) | 1,408 |
@@ -272,6 +276,7 @@ Named source files account for 1,374,332 REL code bytes. Another 290,384 bytes c
 | [ComponentUpdate.cpp](Code/Engine/Components/ComponentUpdate.cpp) | 1,220 |
 | [ReferenceItems.cpp](Code/Engine/Containers/ReferenceItems.cpp) | 1,192 |
 | [AttractRepelComponent.cpp](Code/Engine/Components/AttractRepelComponent.cpp) | 1,176 |
+| [StatusRegistration.cpp](Code/Engine/Components/StatusRegistration.cpp) | 1,168 |
 | [EntityCollision.cpp](Code/Engine/Entities/EntityCollision.cpp) | 1,164 |
 | [SplineKnotComponent.cpp](Code/Engine/Components/SplineKnotComponent.cpp) | 1,160 |
 | [lauxlib_loadfile.c](Code/Engine/Scripting/Lua/lauxlib_loadfile.c) | 1,156 |
@@ -324,6 +329,7 @@ Named source files account for 1,374,332 REL code bytes. Another 290,384 bytes c
 | [lstring.cpp](Code/Engine/Scripting/Lua/lstring.cpp) | 852 |
 | [ReferenceSetters.cpp](Code/Engine/ReferenceSetters.cpp) | 840 |
 | [StreamArrays.cpp](Code/Engine/Streams/StreamArrays.cpp) | 840 |
+| [SplineTrackerComponent.cpp](Code/Engine/Components/SplineTrackerComponent.cpp) | 836 |
 | [HealthComponent.cpp](Code/Engine/Components/HealthComponent.cpp) | 824 |
 | [lstrlib_match.c](Code/Engine/Scripting/Lua/lstrlib_match.c) | 816 |
 | [HeapBackedArray.cpp](Code/Engine/Memory/HeapBackedArray.cpp) | 812 |
@@ -334,6 +340,7 @@ Named source files account for 1,374,332 REL code bytes. Another 290,384 bytes c
 | [TeamScripts.cpp](Code/Engine/Scripting/TeamScripts.cpp) | 776 |
 | [lstrlib_match_class.c](Code/Engine/Scripting/Lua/lstrlib_match_class.c) | 772 |
 | [ValidateEntityHandle.cpp](Code/Engine/Entities/ValidateEntityHandle.cpp) | 768 |
+| [AnimationRegistration.cpp](Code/Engine/Components/AnimationRegistration.cpp) | 768 |
 | [DynamicCastFloatSetter.cpp](Code/Engine/Components/DynamicCastFloatSetter.cpp) | 768 |
 | [ConstructNodeObj.cpp](Code/Engine/Common/ConstructNodeObj.cpp) | 732 |
 | [MemberTeardown.cpp](Code/Engine/Objects/MemberTeardown.cpp) | 728 |
@@ -341,6 +348,7 @@ Named source files account for 1,374,332 REL code bytes. Another 290,384 bytes c
 | [ObjectClone.cpp](Code/ThirdParty/Gamebryo/ObjectClone.cpp) | 720 |
 | [MemberSteps.cpp](Code/Engine/Objects/MemberSteps.cpp) | 700 |
 | [TypeQueries.cpp](Code/Engine/TypeQueries.cpp) | 700 |
+| [Chain.cpp](Code/Engine/Components/Chain.cpp) | 700 |
 | [ElementLoops.cpp](Code/Engine/Containers/ElementLoops.cpp) | 692 |
 | [SharedLinkSetAt.cpp](Code/Engine/Containers/SharedLinkSetAt.cpp) | 688 |
 | [VirtualIntPropGetter.cpp](Code/Engine/Components/VirtualIntPropGetter.cpp) | 680 |
@@ -412,6 +420,7 @@ Named source files account for 1,374,332 REL code bytes. Another 290,384 bytes c
 | [StreamedLoad.cpp](Code/Engine/StreamedLoad.cpp) | 336 |
 | [DamageReaction.cpp](Code/Game/AI/DamageReaction.cpp) | 328 |
 | [CameraGroundPlane.cpp](Code/Game/SceneApp/CameraGroundPlane.cpp) | 324 |
+| [Cursor3DComponent.cpp](Code/Engine/Components/Cursor3DComponent.cpp) | 324 |
 | [lobject.cpp](Code/Engine/Scripting/Lua/lobject.cpp) | 308 |
 | [ObjectDestructors.cpp](Code/Engine/Containers/ObjectDestructors.cpp) | 304 |
 | [Kaim_4171B0.cpp](Code/ThirdParty/Kynapse/Kaim_4171B0.cpp) | 304 |
@@ -479,6 +488,7 @@ Named source files account for 1,374,332 REL code bytes. Another 290,384 bytes c
 | [Brain.cpp](Code/Game/AI/Brain.cpp) | 124 |
 | [linit.c](Code/Engine/Scripting/Lua/linit.c) | 124 |
 | [ForwardGlobalPtr.cpp](Code/Engine/Objects/ForwardGlobalPtr.cpp) | 120 |
+| [RandomIndex.cpp](Code/Game/AI/RandomIndex.cpp) | 120 |
 | [PopLinkedPtr4.cpp](Code/Engine/Common/PopLinkedPtr4.cpp) | 120 |
 | [InitThreeFieldsSelf4.cpp](Code/Engine/Common/InitThreeFieldsSelf4.cpp) | 120 |
 | [CallIsZero.cpp](Code/Engine/Common/CallIsZero.cpp) | 120 |
@@ -585,6 +595,11 @@ Named source files account for 1,374,332 REL code bytes. Another 290,384 bytes c
 | [ldo_rest.c](Code/Engine/Scripting/Lua/ldo_rest.c) | 8 |
 | [ltablib_iter.c](Code/Engine/Scripting/Lua/ltablib_iter.c) | 8 |
 | [lobject_str2d.c](Code/Engine/Scripting/Lua/lobject_str2d.c) | 8 |
+| [RandomIndex.cpp](Code/Game/AI/RandomIndex.cpp) | 8 |
+| [Cursor3DComponent.cpp](Code/Engine/Components/Cursor3DComponent.cpp) | 8 |
+| [MovieVariables.cpp](Code/Game/SceneApp/MovieVariables.cpp) | 8 |
+| [VendingComponent.cpp](Code/Engine/Components/VendingComponent.cpp) | 8 |
+| [lapi.cpp](Code/Engine/Scripting/Lua/lapi.cpp) | 8 |
 
 ## Named REL writable data
 
@@ -607,8 +622,8 @@ Named source files account for 1,374,332 REL code bytes. Another 290,384 bytes c
 | Region | File offset | Address | Bytes | Recovered |
 |---|---:|---:|---:|---:|
 | header + table | 00000000 |  | 324 | 0 |
-| section 1 (code) | 00000144 |  | 4899484 | 1666176 |
-| section 2 | 004AC3E0 |  | 170712 | 153752 |
+| section 1 (code) | 00000144 |  | 4899484 | 1685144 |
+| section 2 | 004AC3E0 |  | 170712 | 153792 |
 | section 3 | 004D5EB8 |  | 276 | 4 |
 | section 4 | 004D5FCC |  | 12 | 8 |
 | section 7 | 004D5FD8 |  | 309600 | 190388 |

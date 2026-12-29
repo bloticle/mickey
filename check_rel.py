@@ -4,6 +4,10 @@ from retail import root, manifest
 from rebuild import compile_unit
 
 def section(obj, name):
+    return section_info(obj, name)[1]
+
+def section_info(obj, name):
+    """Return the ELF section index and bytes, independent of section ordering."""
     buf = Path(obj).read_bytes()
     table = unpack_from('>I',buf,32)[0]
     stride, count, strings = unpack_from('>HHH',buf,46)
@@ -14,7 +18,7 @@ def section(obj, name):
         header = entry(i)
         if buf[names+header[0]:].split(b'\0',1)[0] == name:
             start, size = header[4:6]
-            return buf[start:start+size]
+            return i, buf[start:start+size]
     raise ValueError(name)
 
 if __name__ == '__main__':
