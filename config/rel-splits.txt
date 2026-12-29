@@ -31764,3 +31764,27 @@ Code/Engine/Scripting/Script_GetChildEntityByName.cpp:
 
 Code/Engine/Scripting/Script_GetChildEntityByIndex.cpp:
     .text start:0x00311BB0 end:0x00311D50
+
+Code/Engine/Components/ChildLookup.cpp:
+    .text start:0x00311E18 end:0x0031203C
+
+Code/Engine/Components/ChildSpawn.cpp:
+    .text start:0x0031203C end:0x003120B0
+
+Code/Engine/Components/ChildTemplates.cpp:
+    .text start:0x003120B0 end:0x003122E0
+
+Code/Engine/Components/ChildInitialize.cpp:
+    .text start:0x003122E0 end:0x00312360
+
+Code/Engine/Components/ChildPrepare.cpp:
+    .text start:0x0031269C end:0x00312704
+
+Code/Engine/Components/ChildAdded.cpp:
+    .text start:0x00312860 end:0x0031295C
+
+Code/Engine/Components/ChildCreate.cpp:
+    .text start:0x0031295C end:0x00312AB0
+
+Code/Engine/Components/ChildMembership.cpp:
+    .text start:0x00312AB0 end:0x00312C30

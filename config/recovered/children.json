@@ -1,0 +1,123 @@
+{
+  "Code/Engine/Components/ChildComponent.cpp": {
+    "module": "rel",
+    "defines": {
+      "FindChild": "fn_1_311E18",
+      "ChildAt": "fn_1_311F74",
+      "CountChildren": "fn_1_311FF8",
+      "SpawnChild": "fn_1_31203C",
+      "InitializeChild": "fn_1_3122E0",
+      "InsertChild": "fn_1_312360",
+      "properties": "lbl_1_bss_27EEC",
+      "world": "lbl_1_bss_111C0",
+      "CreateChildEntity": "fn_1_31295C",
+      "RegisterChild": "fn_1_18254C",
+      "strrchr": "fn_80019950",
+      "CompareNames": "fn_8050388C",
+      "InitializeChildren": "fn_1_3120B0",
+      "managerRegistry": "lbl_1_bss_1D484",
+      "FindManager": "fn_1_24F4C0",
+      "FindStreamTemplate": "fn_1_182864",
+      "emptyName": "lbl_80696390",
+      "ReleaseName": "fn_1_ABC",
+      "PrepareChildComponent": "fn_1_31269C",
+      "InitComponent": "fn_1_1440B0",
+      "PrepareChildren": "fn_1_312704",
+      "FinishManager": "fn_1_24F52C",
+      "ClearPending": "fn_1_31162C",
+      "NotifyChildrenAdded": "fn_1_312860",
+      "GetPosition": "fn_1_296B00",
+      "GetRotation": "fn_1_2970D0",
+      "OwnerGroup": "fn_1_1EDCE4",
+      "CloneEntity": "fn_1_182638",
+      "GetParentLink": "fn_1_54988",
+      "SetParent": "fn_1_353764",
+      "AddChild": "fn_1_312AB0",
+      "RemoveChild": "fn_1_312B84"
+    },
+    "units": {
+      "ChildLookup": {
+        "start": "0x311e18",
+        "end": "0x31203c",
+        "defines": {
+          "RANGE_ChildLookup": "1"
+        },
+        "flags": [
+          "-use_lmw_stmw",
+          "on",
+          "-inline",
+          "noauto"
+        ]
+      },
+      "ChildSpawn": {
+        "start": "0x31203c",
+        "end": "0x3120b0",
+        "defines": {
+          "RANGE_ChildSpawn": "1"
+        }
+      },
+      "ChildInitialize": {
+        "start": "0x3122e0",
+        "end": "0x312360",
+        "defines": {
+          "RANGE_ChildInitialize": "1"
+        }
+      },
+      "ChildTemplates": {
+        "start": "0x3120b0",
+        "end": "0x3122e0",
+        "defines": {
+          "RANGE_ChildTemplates": "1"
+        },
+        "flags": [
+          "-use_lmw_stmw",
+          "on",
+          "-inline",
+          "noauto"
+        ]
+      },
+      "ChildPrepare": {
+        "start": "0x31269c",
+        "end": "0x312704",
+        "defines": {
+          "RANGE_ChildPrepare": "1"
+        },
+        "flags": []
+      },
+      "ChildAdded": {
+        "start": "0x312860",
+        "end": "0x31295c",
+        "defines": {
+          "RANGE_ChildAdded": "1"
+        },
+        "flags": [
+          "-use_lmw_stmw",
+          "on",
+          "-inline",
+          "noauto"
+        ]
+      },
+      "ChildCreate": {
+        "start": "0x31295c",
+        "end": "0x312ab0",
+        "defines": {
+          "RANGE_ChildCreate": "1"
+        },
+        "flags": [
+          "-use_lmw_stmw",
+          "on",
+          "-inline",
+          "noauto"
+        ]
+      },
+      "ChildMembership": {
+        "start": "0x312ab0",
+        "end": "0x312c30",
+        "defines": {
+          "RANGE_ChildMembership": "1"
+        },
+        "flags": []
+      }
+    }
+  }
+}

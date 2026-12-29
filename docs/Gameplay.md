@@ -13,6 +13,15 @@ All offsets below refer to the USA Wii release, SEME4Q revision 0, REL 1 `.text`
 
 Both functions compare the read iterator with the table's end position. The owner must match the table, the bucket index must equal its 16-bit bucket count, and the current node must be null. A successful read takes the value from offset 4 in the node. The [hash table implementation](../Code/Engine/Containers/HashTable.cpp) shows how the read follows a bucket chain.
 
+## How child entities are created and found
+
+The [child script handlers](../Code/Engine/Scripting/ChildEntityScripts.cpp) resolve the owner and return a handle. The [ChildComponent implementation](../Code/Engine/Components/ChildComponent.cpp) does the search and manages the slots.
+
+* **Lookup by name** at 0x311E18 rejects an empty name. When a name begins with `[`, it skips through `]` and takes the last dot-separated segment of the remainder. A plain name containing dots stays intact. The search returns the first matching child.
+* **Lookup by index** at 0x311F74 checks the property array's length. Removal at 0x312B84 clears every matching slot without shrinking the array. Insertion at 0x312AB0 fills the first hole before appending. An index below the count can therefore return a null child.
+* **Creation** at 0x31295C starts from the owner's position and rotation. A child with a parent component gets its parent set through that component. The detach branch sets the parent and then immediately clears it. A child without a parent component is added directly to the list only when detachment is off.
+* **Initialization** at 0x3120B0 reads template names one at a time and skips missing templates. The pending list keeps children until the notification pass at 0x312860. The intermediate event loop at 0x312704 remains a draft.
+
 ## Interned names
 
 [Name.h](../Code/Engine/Name.h) shares the one-pointer name type across gameplay, scripting and the component registry.

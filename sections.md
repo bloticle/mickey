@@ -2,12 +2,12 @@
 
 Counts cover linked source ranges in the mixed build. The REL exception index remains unrecovered. Offsets and addresses are hexadecimal. BSS occupies no file bytes.
 
-**2,781,673 of 14,124,120 file bytes** are attributed to linked source (19.6945%). Both binaries still depend on retail objects.
+**2,784,105 of 14,124,120 file bytes** are attributed to linked source (19.7117%). Both binaries still depend on retail objects.
 
 | Target | Recovered | Remaining |
 |---|---:|---:|
 | sys/main.dol | 881,809 | 6,436,687 |
-| files/MickeyF213923.213924.rel | 1,899,864 | 4,905,760 |
+| files/MickeyF213923.213924.rel | 1,902,296 | 4,903,328 |
 
 ## DOL initialized data
 
@@ -31,7 +31,7 @@ The DOL startup table lists three regions cleared at boot. Its outer span also c
 | DOL | `.bss` | 0x806FF4C0 | 64 | 862,616 | 25,768 | 836,848 |
 | REL | `.bss` | +0x00000000 | 32 | 461,836 | 3,132 | 458,704 |
 
-Named source files account for 1,263,868 REL code bytes. Another 290,384 bytes come from shared implementations whose class identities are unresolved.
+Named source files account for 1,266,300 REL code bytes. Another 290,384 bytes come from shared implementations whose class identities are unresolved.
 
 ## Unidentified REL classes
 
@@ -163,6 +163,7 @@ Named source files account for 1,263,868 REL code bytes. Another 290,384 bytes c
 | [Objectives.cpp](Code/Game/SceneApp/Objectives.cpp) | 2,472 |
 | [SharedLinkArray.cpp](Code/Engine/Containers/SharedLinkArray.cpp) | 2,440 |
 | [WrapperFunctions.cpp](Code/Engine/Containers/WrapperFunctions.cpp) | 2,440 |
+| [ChildComponent.cpp](Code/Engine/Components/ChildComponent.cpp) | 2,432 |
 | [ReferenceCount.cpp](Code/Engine/ReferenceCount.cpp) | 2,400 |
 | [VectorStorage.cpp](Code/Engine/Containers/VectorStorage.cpp) | 2,396 |
 | [PoolPreallocate.cpp](Code/Engine/Objects/PoolPreallocate.cpp) | 2,380 |
@@ -556,7 +557,7 @@ Named source files account for 1,263,868 REL code bytes. Another 290,384 bytes c
 | Region | File offset | Address | Bytes | Recovered |
 |---|---:|---:|---:|---:|
 | header + table | 00000000 |  | 324 | 0 |
-| section 1 (code) | 00000144 |  | 4899484 | 1555712 |
+| section 1 (code) | 00000144 |  | 4899484 | 1558144 |
 | section 2 | 004AC3E0 |  | 170712 | 153752 |
 | section 3 | 004D5EB8 |  | 276 | 4 |
 | section 4 | 004D5FCC |  | 12 | 8 |
