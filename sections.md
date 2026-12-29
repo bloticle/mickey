@@ -2,12 +2,23 @@
 
 Counts cover linked source ranges in the mixed build. Eight bytes of DOL zero-initialized arena state are excluded from file totals. The REL exception index remains unrecovered. Offsets and addresses are hexadecimal. BSS occupies no file bytes.
 
-**2,724,028 of 14,124,120 file bytes** are attributed to linked source (19.2864%). Both binaries still depend on retail objects.
+**2,746,773 of 14,124,120 file bytes** are attributed to linked source (19.4474%). Both binaries still depend on retail objects.
 
 | Target | Recovered | Remaining |
 |---|---:|---:|
-| sys/main.dol | 859,064 | 6,459,432 |
+| sys/main.dol | 881,809 | 6,436,687 |
 | files/MickeyF213923.213924.rel | 1,864,964 | 4,940,660 |
+
+## DOL initialized data
+
+The audit checks both linker response files for extracted objects in source ranges. For the sections below it compares relocation-free compiler output with retail at the split address. It excludes trailing linker padding and counts relocated interface tables separately.
+
+| Section | Directly matched bytes |
+|---|---:|
+| `.data` | 4,013 |
+| `.rodata` | 16,819 |
+| `.sdata` | 93 |
+| `.sdata2` | 1,832 |
 
 Named source files account for 1,228,968 REL code bytes. Another 290,384 bytes come from shared implementations whose class identities are unresolved.
 
@@ -537,8 +548,8 @@ Named source files account for 1,228,968 REL code bytes. Another 290,384 bytes c
 | slot 8 | 00646480 | 800068C0 | 544 | 0 |
 | slot 9 | 006466A0 | 8064A5A0 | 3424 | 4 |
 | slot 10 | 00647400 | 8064B300 | 32 | 8 |
-| slot 11 | 00647420 | 8064B340 | 342112 | 0 |
-| slot 12 | 0069AC80 | 8069EBA0 | 383360 | 344 |
-| slot 13 | 006F8600 | 806FC520 | 3264 | 12 |
-| slot 14 | 006F92C0 | 806FDB60 | 6432 | 0 |
+| slot 11 | 00647420 | 8064B340 | 342112 | 16819 |
+| slot 12 | 0069AC80 | 8069EBA0 | 383360 | 4357 |
+| slot 13 | 006F8600 | 806FC520 | 3264 | 93 |
+| slot 14 | 006F92C0 | 806FDB60 | 6432 | 1832 |
 | BSS range |  | 806FD1E0 | 871544 | 0 |
