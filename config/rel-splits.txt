@@ -31464,3 +31464,33 @@ Code/Engine/Events/CloneNamedEvent_12DE24.cpp:
 
 Code/Engine/Events/CloneNamedEvent_2B749C.cpp:
     .text start:0x002B749C end:0x002B750C
+
+Code/Engine/Scripting/Script_PaintThinnerCounterReset.cpp:
+    .text start:0x00365340 end:0x0036548C
+
+Code/Engine/Scripting/Script_PaintThinnerCounter_GetPaintedPercentage.cpp:
+    .text start:0x0036548C end:0x003655F4
+
+Code/Engine/Scripting/Script_PaintThinnerCounter_GetThinnedPercentage.cpp:
+    .text start:0x003655F4 end:0x0036575C
+
+Code/Engine/Scripting/Script_PaintThinnerCounter_GetStatus.cpp:
+    .text start:0x0036575C end:0x003658B4
+
+Code/Engine/Scripting/Script_ForcePainted.cpp:
+    .text start:0x00276578 end:0x002766E8
+
+Code/Engine/Scripting/Script_ForceSketched.cpp:
+    .text start:0x002766E8 end:0x00276858
+
+Code/Engine/Scripting/Script_ForcePaintedPop.cpp:
+    .text start:0x00276858 end:0x002769B0
+
+Code/Engine/Scripting/Script_ForceSketchedPop.cpp:
+    .text start:0x002769B0 end:0x00276B08
+
+Code/Engine/Scripting/Script_CSGOnPhantom.cpp:
+    .text start:0x00277020 end:0x00277130
+
+Code/Engine/Scripting/Script_CSGOperation.cpp:
+    .text start:0x00277130 end:0x0027726C

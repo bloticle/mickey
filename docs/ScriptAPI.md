@@ -36,7 +36,7 @@ Run `python -m tools.script_arguments` after rebuilding the engine index to refr
 | `AI_GetBehaviorAttribute_Float` | 3 |  | `2D8C00` | [BrainScripts.cpp](../Code/Game/AI/BrainScripts.cpp) |
 | `AI_GetBehaviorAttribute_Int` | 3 |  | `2D9038` | [BrainScripts.cpp](../Code/Game/AI/BrainScripts.cpp) |
 | `AI_GetBehaviorAttribute_String` | 3 |  | `2D8E1C` | [BrainScripts.cpp](../Code/Game/AI/BrainScripts.cpp) |
-| `AI_SetDisabled` | 2 |  | `184730` |  |
+| `AI_SetDisabled` | 2 |  | `184730` | [AISystemScripts.cpp](../Code/Game/AI/AISystemScripts.cpp) |
 | `AI_SetLookAtRadius` | 2 | `BasicAIControllerComponent::AI_SetLookAtRadius` | `300E2C` |  |
 | `AI_SetPermanentTarget` | 2 |  | `2D47F0` | [BrainScripts.cpp](../Code/Game/AI/BrainScripts.cpp) |
 | `AI_SetSeeThroughDynamic` | 2 |  | `2D49A0` | [BrainScripts.cpp](../Code/Game/AI/BrainScripts.cpp) |
@@ -145,8 +145,8 @@ Run `python -m tools.script_arguments` after rebuilding the engine index to refr
 | `CounterSubtract` | 2 | `Script_CounterSubtract` | `35DFB0` | [LogicScripts.cpp](../Code/Engine/Scripting/LogicScripts.cpp) |
 | `CreateEntity` | 3+ | `Call_CreateEntity` | `26965C` |  |
 | `CreateMetric` | 1 | `SceneApp::IScriptCreateMetric` | `0300BC` | [SceneScripts.cpp](../Code/Game/SceneApp/SceneScripts.cpp) |
-| `CSGOnPhantom` | 2 |  | `277020` |  |
-| `CSGOperation` | 5 |  | `277130` |  |
+| `CSGOnPhantom` | 2 |  | `277020` | [PaintThinnerScripts.cpp](../Code/Engine/Scripting/PaintThinnerScripts.cpp) |
+| `CSGOperation` | 5 |  | `277130` | [PaintThinnerScripts.cpp](../Code/Engine/Scripting/PaintThinnerScripts.cpp) |
 | `Damage` | 2 | `Script_Damage` | `32227C` | [HealthScripts.cpp](../Code/Engine/Scripting/HealthScripts.cpp) |
 | `DamageEvent_EffectiveAmount` | 2 |  | `322FB4` |  |
 | `DamageEvent_HasStimulusType` | 2 |  | `323128` | [GameplayEvents.cpp](../Code/Engine/Scripting/GameplayEvents.cpp) |
@@ -174,7 +174,7 @@ Run `python -m tools.script_arguments` after rebuilding the engine index to refr
 | `DisableMotion_Player` | 1 | `DisableMotion` | `263C10` | [EntityScripts.cpp](../Code/Engine/Scripting/EntityScripts.cpp) |
 | `DisableMovementInput` | 1 | `Script_DisableMovementInput` | `30B62C` | [MotionScripts.cpp](../Code/Engine/Components/MotionScripts.cpp) |
 | `Display` | 2 or 3 |  | `26DB8C` |  |
-| `DisplayLevelScore` | 2 |  | `01CD9C` |  |
+| `DisplayLevelScore` | 2 |  | `01CD9C` | [DisplayLevelScore.cpp](../Code/Game/SceneApp/DisplayLevelScore.cpp) |
 | `DriveMotionWithPhysics` | 1 | `Script_DriveMotionWithPhysics` | `30AE90` | [MotionScripts.cpp](../Code/Engine/Components/MotionScripts.cpp) |
 | `Enable` | 1 |  | `263908` | [EntityScripts.cpp](../Code/Engine/Scripting/EntityScripts.cpp) |
 | `EnableAbilities_Player` | 1 | `EnableAllAbilities` | `091444` | [MickeyPlayerControllerComponent.cpp](../Code/Engine/Components/MickeyPlayerControllerComponent.cpp) |
@@ -208,11 +208,11 @@ Run `python -m tools.script_arguments` after rebuilding the engine index to refr
 | `FireUser4` | 1 |  | `26D004` | [WorldScripts.cpp](../Code/Engine/Scripting/WorldScripts.cpp) |
 | `FireWeapon` | 1 | `Script_FireWeapon` | `3DB1D8` | [WeaponComponent.cpp](../Code/Engine/Components/WeaponComponent.cpp) |
 | `ForceKamikaze` | 1 | `Script_ForceKamikaze` | `2D4D68` |  |
-| `ForcePainted` | 1+ |  | `276578` |  |
-| `ForcePaintedPop` | 1+ |  | `276858` |  |
+| `ForcePainted` | 1+ |  | `276578` | [PaintThinnerScripts.cpp](../Code/Engine/Scripting/PaintThinnerScripts.cpp) |
+| `ForcePaintedPop` | 1+ |  | `276858` | [PaintThinnerScripts.cpp](../Code/Engine/Scripting/PaintThinnerScripts.cpp) |
 | `ForceSequence` | 2 | `Script_ForceSequence` | `283270` |  |
-| `ForceSketched` | 1+ |  | `2766E8` |  |
-| `ForceSketchedPop` | 1+ |  | `2769B0` |  |
+| `ForceSketched` | 1+ |  | `2766E8` | [PaintThinnerScripts.cpp](../Code/Engine/Scripting/PaintThinnerScripts.cpp) |
+| `ForceSketchedPop` | 1+ |  | `2769B0` | [PaintThinnerScripts.cpp](../Code/Engine/Scripting/PaintThinnerScripts.cpp) |
 | `ForceSpawn` | 2 | `TemplateSpawner_ForceSpawn` | `3C98F0` |  |
 | `ForceSpawnThenParent` | 1 | `TemplateSpawner_ForceSpawnThenParent` | `3C9B54` |  |
 | `ForEachEntityInGroup` | - |  | `26D828` |  |
@@ -291,7 +291,7 @@ Run `python -m tools.script_arguments` after rebuilding the engine index to refr
 | `HasCollectible` | 1 | `PlayerHasCollectible` | `111C10` | [Collectibles.cpp](../Code/Game/SceneApp/Collectibles.cpp) |
 | `HasItem` | 3 | `Script_HasItem` | `345780` | [InventoryScripts.cpp](../Code/Engine/Scripting/InventoryScripts.cpp) |
 | `Hide` | 1 |  | `263D34` | [EntityScripts.cpp](../Code/Engine/Scripting/EntityScripts.cpp) |
-| `HideDropdownCounter` | 0 | `DropDownCounter_HideDropdownCounter` | `0EE640` |  |
+| `HideDropdownCounter` | 0 | `DropDownCounter_HideDropdownCounter` | `0EE640` | [DropdownCounter.cpp](../Code/Game/SceneApp/DropdownCounter.cpp) |
 | `HideHud` | 0 |  | `0073BC` | [Hud.cpp](../Code/Game/SceneApp/Hud.cpp) |
 | `HideReticleOnly` | 0 |  | `007900` | [Hud.cpp](../Code/Game/SceneApp/Hud.cpp) |
 | `IncrementCollectibleCount` | 1 | `IncrementCollectible` | `111D3C` | [Collectibles.cpp](../Code/Game/SceneApp/Collectibles.cpp) |
@@ -336,10 +336,10 @@ Run `python -m tools.script_arguments` after rebuilding the engine index to refr
 | `ObjectiveNew` | 3 | `ScriptAddNewObjective` | `2382C4` | [Objectives.cpp](../Code/Game/SceneApp/Objectives.cpp) |
 | `Openfile` | 1 | `ScriptManager::Openfile` | `26D4D4` |  |
 | `PaintExplode` | 2 |  | `276B08` |  |
-| `PaintThinnerCounter_GetPaintedPercentage` | 1 | `ScriptGetPaintedPercentage` | `36548C` |  |
-| `PaintThinnerCounter_GetStatus` | 1 | `ScriptGetStatus` | `36575C` |  |
-| `PaintThinnerCounter_GetThinnedPercentage` | 1 | `ScriptGetThinnedPercentage` | `3655F4` |  |
-| `PaintThinnerCounterReset` | 1 | `ScriptPaintThinnerCounterReset` | `365340` |  |
+| `PaintThinnerCounter_GetPaintedPercentage` | 1 | `ScriptGetPaintedPercentage` | `36548C` | [PaintThinnerCounterScripts.cpp](../Code/Engine/Scripting/PaintThinnerCounterScripts.cpp) |
+| `PaintThinnerCounter_GetStatus` | 1 | `ScriptGetStatus` | `36575C` | [PaintThinnerCounterScripts.cpp](../Code/Engine/Scripting/PaintThinnerCounterScripts.cpp) |
+| `PaintThinnerCounter_GetThinnedPercentage` | 1 | `ScriptGetThinnedPercentage` | `3655F4` | [PaintThinnerCounterScripts.cpp](../Code/Engine/Scripting/PaintThinnerCounterScripts.cpp) |
+| `PaintThinnerCounterReset` | 1 | `ScriptPaintThinnerCounterReset` | `365340` | [PaintThinnerCounterScripts.cpp](../Code/Engine/Scripting/PaintThinnerCounterScripts.cpp) |
 | `PauseAllAI` | - |  | `1848C4` |  |
 | `PauseGame` | 1 | `Call_PauseGame` | `26909C` | [WorldScripts.cpp](../Code/Engine/Scripting/WorldScripts.cpp) |
 | `PauseMenuObjectives` | 2 | `GameState::SetPauseObjectives` | `1F9288` |  |
@@ -360,9 +360,9 @@ Run `python -m tools.script_arguments` after rebuilding the engine index to refr
 | `ProjectileComponent_CalculateLobVelocity` | 3 |  | `392160` |  |
 | `ProjectileComponent_CalculateLobVelocityTimed` | 3+ |  | `392354` |  |
 | `QueueBrainEvent` | 2+ | `Script_QueueBrainEvent` | `2D4B18` | [BrainMovement.cpp](../Code/Game/AI/BrainMovement.cpp) |
-| `QueueDropdownCounter` | 2 | `DropDownCounter_QueueDropdownCounter` | `0EE398` |  |
+| `QueueDropdownCounter` | 2 | `DropDownCounter_QueueDropdownCounter` | `0EE398` | [DropdownCounter.cpp](../Code/Game/SceneApp/DropdownCounter.cpp) |
 | `RaiseCrushedByAnvilEvent` | 2 |  | `03BD00` | [SketchScripts.cpp](../Code/Engine/Scripting/SketchScripts.cpp) |
-| `RaiseDeathEvent` | 2 | `RaiseDeathEventScript` | `077B94` |  |
+| `RaiseDeathEvent` | 2 | `RaiseDeathEventScript` | `077B94` | [RaiseDeathEvent.cpp](../Code/Game/SceneApp/RaiseDeathEvent.cpp) |
 | `RelayDisable` | 1 | `Script_RelayDisable` | `35F928` | [LogicScripts.cpp](../Code/Engine/Scripting/LogicScripts.cpp) |
 | `RelayEnable` | 1 | `Script_RelayEnable` | `35F7D4` | [LogicScripts.cpp](../Code/Engine/Scripting/LogicScripts.cpp) |
 | `RelayToggle` | 1 | `Script_RelayToggle` | `35FA7C` | [LogicScripts.cpp](../Code/Engine/Scripting/LogicScripts.cpp) |
@@ -396,10 +396,10 @@ Run `python -m tools.script_arguments` after rebuilding the engine index to refr
 | `SetActiveWeapon` | 2 | `Script_SetActiveWeapon` | `2FB224` | [ArsenalComponent.cpp](../Code/Engine/Components/ArsenalComponent.cpp) |
 | `SetActiveWeaponByName` | 2 | `Script_SetActiveWeaponByName` | `2FB370` | [ArsenalComponent.cpp](../Code/Engine/Components/ArsenalComponent.cpp) |
 | `SetAppCulled` | 1 |  | `267870` | [EntityScripts.cpp](../Code/Engine/Scripting/EntityScripts.cpp) |
-| `SetBlotTentacleThreeBlockerInfo` | 2 |  | `067240` |  |
-| `SetBlotTentacleThreeStayHiddenTime` | 2 |  | `067014` |  |
-| `SetBoneScale` | 3 | `Script_SetBoneScale` | `06A378` |  |
-| `SetBoneScaleAll` | 2 | `Script_SetBoneScaleAll` | `06A5EC` |  |
+| `SetBlotTentacleThreeBlockerInfo` | 2 |  | `067240` | [BlotTentacleThreeBehavior.cpp](../Code/Game/AI/BlotTentacleThreeBehavior.cpp) |
+| `SetBlotTentacleThreeStayHiddenTime` | 2 |  | `067014` | [BlotTentacleThreeBehavior.cpp](../Code/Game/AI/BlotTentacleThreeBehavior.cpp) |
+| `SetBoneScale` | 3 | `Script_SetBoneScale` | `06A378` | [BoneScaleComponent.cpp](../Code/Engine/Components/BoneScaleComponent.cpp) |
+| `SetBoneScaleAll` | 2 | `Script_SetBoneScaleAll` | `06A5EC` | [BoneScaleComponent.cpp](../Code/Engine/Components/BoneScaleComponent.cpp) |
 | `SetBoolValue` | 2 | `Script_SetBoolValue` | `359BCC` | [LogicScripts.cpp](../Code/Engine/Scripting/LogicScripts.cpp) |
 | `SetBoolValueThenTest` | 2 | `Script_SetBoolValueThenTest` | `359D2C` | [LogicScripts.cpp](../Code/Engine/Scripting/LogicScripts.cpp) |
 | `SetCameraAttributes` | 1 | `MickeyCameraController_ActivateCameraOverride` | `010224` | [CameraController.cpp](../Code/Game/SceneApp/CameraController.cpp) |
@@ -409,7 +409,7 @@ Run `python -m tools.script_arguments` after rebuilding the engine index to refr
 | `SetCameraHintPitch` | 2 | `MickeyCameraController_SetHintPitch` | `00DFF8` | [CameraController.cpp](../Code/Game/SceneApp/CameraController.cpp) |
 | `SetCameraHintSide` | 2 | `MickeyCameraController_SetHintSide` | `00E2B0` | [CameraController.cpp](../Code/Game/SceneApp/CameraController.cpp) |
 | `SetCameraHintYaw` | 2 | `MickeyCameraController_SetHintYaw` | `00DE9C` | [CameraController.cpp](../Code/Game/SceneApp/CameraController.cpp) |
-| `SetCannonFleeEnabled` | 2 |  | `0429B4` |  |
+| `SetCannonFleeEnabled` | 2 |  | `0429B4` | [BeetleworxCannonScripts.cpp](../Code/Game/AI/BeetleworxCannonScripts.cpp) |
 | `SetCharacterInConversation` | 2 | `Script_BlockingConvoEvent` | `283544` |  |
 | `SetCharacterWantsCollisionEventsSet` | 2 | `CharacterRigidBody_SetWantsCollisionEventsSet` | `37B30C` |  |
 | `SetCombatCameraValues` | 3 | `MickeyCameraController_SetCombatCamera` | `010C9C` | [CameraController.cpp](../Code/Game/SceneApp/CameraController.cpp) |
@@ -436,7 +436,7 @@ Run `python -m tools.script_arguments` after rebuilding the engine index to refr
 | `SetFogStart` | 1 | `Script_SetFogStart` | `3AF8A0` | [EnvironmentScripts.cpp](../Code/Engine/Scripting/EnvironmentScripts.cpp) |
 | `SetFogType` | 1 | `Script_SetFogType` | `3AFA90` | [EnvironmentScripts.cpp](../Code/Engine/Scripting/EnvironmentScripts.cpp) |
 | `SetGlobal` | 2+ | `ScriptSetGlobal` | `2099EC` |  |
-| `SetGroundPlaneActive` | 1 | `MickeyCameraController_SetGroundPlaneActive` | `0116FC` |  |
+| `SetGroundPlaneActive` | 1 | `MickeyCameraController_SetGroundPlaneActive` | `0116FC` | [CameraGroundPlane.cpp](../Code/Game/SceneApp/CameraGroundPlane.cpp) |
 | `SetGuardianSystemVisible` | 2 | `MickeyPlaystyleManager_SetGuardianSystemVisible` | `015DB4` | [PlayerScore.cpp](../Code/Game/SceneApp/PlayerScore.cpp) |
 | `SetHeading` | 2 | `Call_SetHeading` | `26C3B0` |  |
 | `SetHealth` | 2 | `Script_SetHealth` | `3224D4` | [HealthScripts.cpp](../Code/Engine/Scripting/HealthScripts.cpp) |
@@ -447,7 +447,7 @@ Run `python -m tools.script_arguments` after rebuilding the engine index to refr
 | `SetLedgeGrabEnabled` | 2 | `MMC_SetLedgeGrabEnabled` | `09C5E4` | [MickeyPlayerMotionControllerComponent.cpp](../Code/Engine/Components/MickeyPlayerMotionControllerComponent.cpp) |
 | `SetLetterbox` | 1 | `MickeyCameraController_SetLetterbox` | `00D9C4` | [CameraController.cpp](../Code/Game/SceneApp/CameraController.cpp) |
 | `SetLives` | 2 | `Script_SetLives` | `3228E8` | [HealthScripts.cpp](../Code/Engine/Scripting/HealthScripts.cpp) |
-| `SetLookAtTarget` | 2 | `AI_SetLookAtTarget` | `18518C` |  |
+| `SetLookAtTarget` | 2 | `AI_SetLookAtTarget` | `18518C` | [AISystemScripts.cpp](../Code/Game/AI/AISystemScripts.cpp) |
 | `SetMap` | 3 | `GameState::SetMapInfo` | `1F94D4` |  |
 | `SetNextPatrolNode` | 2 |  | `301200` |  |
 | `SetNIFLoaded` | 2 |  | `039C18` | [SceneScripts.cpp](../Code/Game/SceneApp/SceneScripts.cpp) |
@@ -502,7 +502,7 @@ Run `python -m tools.script_arguments` after rebuilding the engine index to refr
 | `SetTicketsVisible` | 1 |  | `1F9628` |  |
 | `SetTransformation` | 3 | `Call_SetTransformation` | `26B29C` |  |
 | `SetTravelCameraValues` | 3 | `MickeyCameraController_SetTravelCamera` | `010EC4` | [CameraController.cpp](../Code/Game/SceneApp/CameraController.cpp) |
-| `SetUnlockedExtra` | 1+ |  | `11307C` |  |
+| `SetUnlockedExtra` | 1+ |  | `11307C` | [SetUnlockedExtra.cpp](../Code/Game/SceneApp/SetUnlockedExtra.cpp) |
 | `SetVisualScale` | 2 | `Call_SetVisualScale` | `26C120` | [WorldScripts.cpp](../Code/Engine/Scripting/WorldScripts.cpp) |
 | `SetVulnerability` | 3 |  | `264088` | [EntityScripts.cpp](../Code/Engine/Scripting/EntityScripts.cpp) |
 | `SetWallPushingEnabled` | 2 | `MMC_SetWallPushingEnabled` | `09C754` | [MickeyPlayerMotionControllerComponent.cpp](../Code/Engine/Components/MickeyPlayerMotionControllerComponent.cpp) |
@@ -514,7 +514,7 @@ Run `python -m tools.script_arguments` after rebuilding the engine index to refr
 | `Shooter_RemoveProjectiles` | 1 |  | `3B97C4` | [ShooterComponent.cpp](../Code/Engine/Components/ShooterComponent.cpp) |
 | `Shooter_SetTargetPoint` | 2 |  | `3B992C` | [ShooterComponent.cpp](../Code/Engine/Components/ShooterComponent.cpp) |
 | `Show` | 1 | `Unhide` | `263E38` | [EntityScripts.cpp](../Code/Engine/Scripting/EntityScripts.cpp) |
-| `ShowDropdownCounter` | 2 | `DropDownCounter_ShowDropdownCounter` | `0EE4EC` |  |
+| `ShowDropdownCounter` | 2 | `DropDownCounter_ShowDropdownCounter` | `0EE4EC` | [DropdownCounter.cpp](../Code/Game/SceneApp/DropdownCounter.cpp) |
 | `ShowHud` | 0 |  | `0074C8` | [Hud.cpp](../Code/Game/SceneApp/Hud.cpp) |
 | `ShowReticleOnly` | 0 |  | `0077E8` | [Hud.cpp](../Code/Game/SceneApp/Hud.cpp) |
 | `ShowWatchParticle` | 2 | `GameState::ShowWatchParticle` | `1F912C` |  |

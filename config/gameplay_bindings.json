@@ -8888,5 +8888,70 @@
     "SetLookAtTarget": "fn_1_300FB0",
     "expectedArgs": "lbl_1_data_FBD4",
     "$engine": "world Resolve Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopHandle"
+  },
+  "Script_PaintThinnerCounterReset": {
+    "Script_PaintThinnerCounterReset": "fn_1_365340",
+    "$argument": "ScriptPaintThinnerCounterResetArgs",
+    "GetCounterComponent": "fn_1_62994",
+    "$engine": "Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs world Resolve PopHandle"
+  },
+  "Script_PaintThinnerCounter_GetPaintedPercentage": {
+    "Script_PaintThinnerCounter_GetPaintedPercentage": "fn_1_36548C",
+    "$argument": "ScriptGetPaintedPercentageArgs",
+    "FindCounter": "fn_1_2989B4",
+    "zero": "lbl_1_rodata_21348",
+    "$engine": "Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs world Resolve PopHandle PushFloat"
+  },
+  "Script_PaintThinnerCounter_GetThinnedPercentage": {
+    "Script_PaintThinnerCounter_GetThinnedPercentage": "fn_1_3655F4",
+    "$argument": "ScriptGetThinnedPercentageArgs",
+    "FindCounter": "fn_1_2989B4",
+    "zero": "lbl_1_rodata_21348",
+    "$engine": "Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs world Resolve PopHandle PushFloat"
+  },
+  "Script_PaintThinnerCounter_GetStatus": {
+    "Script_PaintThinnerCounter_GetStatus": "fn_1_36575C",
+    "$argument": "ScriptGetStatusArgs",
+    "FindCounter": "fn_1_2989B4",
+    "$engine": "Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs world Resolve PopHandle PushInt"
+  },
+  "Script_ForcePainted": {
+    "Script_ForcePainted": "fn_1_276578",
+    "$argument": "ForcePaintedMinimumArgs",
+    "AppendUnsigned": "fn_1_147508",
+    "ForceCoverage": "fn_1_276400",
+    "$engine": "Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopHandle world Resolve"
+  },
+  "Script_ForceSketched": {
+    "Script_ForceSketched": "fn_1_2766E8",
+    "$argument": "ForceSketchedMinimumArgs",
+    "AppendUnsigned": "fn_1_147508",
+    "ForceCoverage": "fn_1_276400",
+    "$engine": "Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopHandle world Resolve"
+  },
+  "Script_ForcePaintedPop": {
+    "Script_ForcePaintedPop": "fn_1_276858",
+    "$argument": "ForcePaintedPopMinimumArgs",
+    "AppendUnsigned": "fn_1_147508",
+    "ForceCoverage": "fn_1_276400",
+    "$engine": "Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopHandle PopEntityPointer"
+  },
+  "Script_ForceSketchedPop": {
+    "Script_ForceSketchedPop": "fn_1_2769B0",
+    "$argument": "ForceSketchedPopMinimumArgs",
+    "AppendUnsigned": "fn_1_147508",
+    "ForceCoverage": "fn_1_276400",
+    "$engine": "Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopHandle PopEntityPointer"
+  },
+  "Script_CSGOnPhantom": {
+    "Script_CSGOnPhantom": "fn_1_277020",
+    "$argument": "CSGOnPhantomArgs",
+    "$engine": "Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopBool PopHandle"
+  },
+  "Script_CSGOperation": {
+    "Script_CSGOperation": "fn_1_277130",
+    "$argument": "CSGOperationArgs",
+    "PopVector": "fn_1_278A00",
+    "$engine": "Count ScriptError InitMessage AppendString AppendInt GetMessage ReleaseMessage ReleaseArgs PopBool PopFloat PopInt"
   }
 }

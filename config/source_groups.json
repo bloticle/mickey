@@ -1989,5 +1989,19 @@
   "Code/Game/AI/AISystemScripts.cpp": [
     "Script_AI_SetDisabled",
     "Script_AI_SetLookAtTarget"
+  ],
+  "Code/Engine/Scripting/PaintThinnerCounterScripts.cpp": [
+    "Script_PaintThinnerCounterReset",
+    "Script_PaintThinnerCounter_GetPaintedPercentage",
+    "Script_PaintThinnerCounter_GetThinnedPercentage",
+    "Script_PaintThinnerCounter_GetStatus"
+  ],
+  "Code/Engine/Scripting/PaintThinnerScripts.cpp": [
+    "Script_ForcePainted",
+    "Script_ForceSketched",
+    "Script_ForcePaintedPop",
+    "Script_ForceSketchedPop",
+    "Script_CSGOnPhantom",
+    "Script_CSGOperation"
   ]
 }

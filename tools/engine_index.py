@@ -102,7 +102,7 @@ def ownership():
                 name = interface_source
             if name.startswith('math_'):
                 name = 'math_group.cpp'
-            path = name if name.startswith('Code/') else 'src/' + name
+            path = owner_path(name).as_posix()
         m = re.fullmatch(r'\s*(\S+)\s+start:0x(\w+) end:0x(\w+)', line)
         if m:
             spans['DOL', m[1]].append((int(m[2], 16), int(m[3], 16), path))

@@ -2,12 +2,12 @@
 
 Counts cover linked source ranges in the mixed build. Eight bytes of DOL zero-initialized arena state are excluded from file totals. The REL exception index remains unrecovered. Offsets and addresses are hexadecimal. BSS occupies no file bytes.
 
-**2,746,773 of 14,124,120 file bytes** are attributed to linked source (19.4474%). Both binaries still depend on retail objects.
+**2,750,181 of 14,124,120 file bytes** are attributed to linked source (19.4715%). Both binaries still depend on retail objects.
 
 | Target | Recovered | Remaining |
 |---|---:|---:|
 | sys/main.dol | 881,809 | 6,436,687 |
-| files/MickeyF213923.213924.rel | 1,864,964 | 4,940,660 |
+| files/MickeyF213923.213924.rel | 1,868,372 | 4,937,252 |
 
 ## DOL initialized data
 
@@ -20,7 +20,7 @@ The audit checks both linker response files for extracted objects in source rang
 | `.sdata` | 93 |
 | `.sdata2` | 1,832 |
 
-Named source files account for 1,228,968 REL code bytes. Another 290,384 bytes come from shared implementations whose class identities are unresolved.
+Named source files account for 1,232,376 REL code bytes. Another 290,384 bytes come from shared implementations whose class identities are unresolved.
 
 ## Unidentified REL classes
 
@@ -166,6 +166,7 @@ Named source files account for 1,228,968 REL code bytes. Another 290,384 bytes c
 | [StringMapSet.cpp](Code/Engine/Containers/StringMapSet.cpp) | 2,064 |
 | [ldo.cpp](Code/Engine/Scripting/Lua/ldo.cpp) | 2,044 |
 | [EngineAllocation.cpp](Code/Engine/Containers/EngineAllocation.cpp) | 2,040 |
+| [PaintThinnerScripts.cpp](Code/Engine/Scripting/PaintThinnerScripts.cpp) | 2,012 |
 | [lgc.cpp](Code/Engine/Scripting/Lua/lgc.cpp) | 1,988 |
 | [SmallHelpers.cpp](Code/Engine/Containers/SmallHelpers.cpp) | 1,976 |
 | [PropertyValue.cpp](Code/Engine/Components/PropertyValue.cpp) | 1,968 |
@@ -196,6 +197,7 @@ Named source files account for 1,228,968 REL code bytes. Another 290,384 bytes c
 | [ResourceArray.cpp](Code/Engine/Containers/ResourceArray.cpp) | 1,440 |
 | [ObjectCreateFactory.cpp](Code/ThirdParty/Gamebryo/ObjectCreateFactory.cpp) | 1,416 |
 | [PoolAcquire.cpp](Code/Engine/Objects/PoolAcquire.cpp) | 1,400 |
+| [PaintThinnerCounterScripts.cpp](Code/Engine/Scripting/PaintThinnerCounterScripts.cpp) | 1,396 |
 | [ForwardThunk.cpp](Code/Engine/Objects/ForwardThunk.cpp) | 1,372 |
 | [ArrayReset.cpp](Code/Engine/Containers/ArrayReset.cpp) | 1,344 |
 | [SizedDestructors.cpp](Code/Engine/Objects/SizedDestructors.cpp) | 1,344 |
@@ -528,7 +530,7 @@ Named source files account for 1,228,968 REL code bytes. Another 290,384 bytes c
 | Region | File offset | Address | Bytes | Recovered |
 |---|---:|---:|---:|---:|
 | header + table | 00000000 |  | 324 | 0 |
-| section 1 (code) | 00000144 |  | 4899484 | 1520812 |
+| section 1 (code) | 00000144 |  | 4899484 | 1524220 |
 | section 2 | 004AC3E0 |  | 170712 | 153752 |
 | section 3 | 004D5EB8 |  | 276 | 4 |
 | section 4 | 004D5FCC |  | 12 | 8 |

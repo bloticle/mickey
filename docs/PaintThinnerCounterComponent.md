@@ -4,6 +4,14 @@ Start with [the percentage calculation](../Code/Engine/Components/PaintThinnerCo
 
 EM1 clamps the counter, subtracts the thinner threshold and divides by the distance between thresholds. It computes the thinned fraction by subtracting the painted fraction from 1.0. The retail function has no separate check for equal thresholds. The reconstruction preserves that behavior.
 
+## Script behavior
+
+The [counter callbacks](../Code/Engine/Scripting/PaintThinnerCounterScripts.cpp) resolve the owner from a handle. Both percentage queries return one number, defaulting to zero if the owner or counter is missing. The status query returns no Lua values when the lookup fails. A script can therefore distinguish a missing status from status zero. Reset calls `ResetCounter` before `ResetStatus` and returns no values.
+
+[ForcePainted and ForceSketched](../Code/Engine/Scripting/PaintThinnerScripts.cpp) take a target and an optional source handle. The ordinary forms resolve the target through the world. The `Pop` forms read an entity pointer directly. Both paths skip the operation for a null target. All four call the same helper at REL text offset `0x276400`.
+
+The adjacent `CSGOnPhantom` and `CSGOperation` handlers check the argument count and consume their inputs. Neither issues a geometry operation in this build.
+
 ## How the names were recovered
 
 The EM1 module registers the string PaintThinnerCounterComponent. At text offset 0x3620F0 it adds 0x167A to the string pool at read-only data offset 0x21628. The result, 0x22CA2, points to the component name. The adjacent strings include CounterStart, PaintThreshold, ThinnerThreshold, InvulnerableDuration, PreserveStatus and PaintThinnerEffect.
