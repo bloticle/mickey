@@ -1,0 +1,205 @@
+{
+  "Code/ThirdParty/Havok/MemoryOperations.cpp": {
+    "module": "dol",
+    "flags": [],
+    "units": {
+      "BlockFree_80146648": {
+        "start": "0x80146648",
+        "end": "0x80146698",
+        "defines": {
+          "Entry": "fn_80146648",
+          "HkGetMemory": "fn_801567A8",
+          "ARR_ROUTER": "heap",
+          "MODE_BLOCK_FREE": "1",
+          "OBJ_SIZE": "16"
+        }
+      },
+      "BlockFree_80183388": {
+        "start": "0x80183388",
+        "end": "0x801833d8",
+        "defines": {
+          "Entry": "fn_80183388",
+          "HkGetMemory": "fn_801567A8",
+          "ARR_ROUTER": "heap",
+          "MODE_BLOCK_FREE": "1",
+          "OBJ_SIZE": "448"
+        }
+      },
+      "LifoAlloc_801A6650": {
+        "start": "0x801a6650",
+        "end": "0x801a6698",
+        "defines": {
+          "Entry": "fn_801A6650",
+          "HkGetMemory": "fn_801567A8",
+          "ELEM_SIZE": "4",
+          "ALIGN_BYTES": "128",
+          "MODE_LIFO_ALLOC": "1"
+        }
+      },
+      "DelDtor_801B5454": {
+        "start": "0x801b5454",
+        "end": "0x801b54b4",
+        "defines": {
+          "Entry": "fn_801B5454",
+          "HkGetMemory": "fn_801567A8",
+          "ARR_ROUTER": "heap",
+          "MODE_DEL_DTOR": "1",
+          "OBJ_SIZE": "4"
+        }
+      },
+      "LifoCtor_801E37A8": {
+        "start": "0x801e37a8",
+        "end": "0x801e3800",
+        "defines": {
+          "Entry": "fn_801E37A8",
+          "HkGetMemory": "fn_801567A8",
+          "ELEM_SIZE": "48",
+          "ALIGN_BYTES": "128",
+          "MODE_LIFO_CTOR": "1"
+        }
+      },
+      "LifoCtor_801E6720": {
+        "start": "0x801e6720",
+        "end": "0x801e6778",
+        "defines": {
+          "Entry": "fn_801E6720",
+          "HkGetMemory": "fn_801567A8",
+          "ELEM_SIZE": "4",
+          "ALIGN_BYTES": "128",
+          "MODE_LIFO_CTOR": "1"
+        }
+      },
+      "BlockAlloc_8021C6D4": {
+        "start": "0x8021c6d4",
+        "end": "0x8021c718",
+        "defines": {
+          "Entry": "fn_8021C6D4",
+          "HkGetMemory": "fn_801567A8",
+          "ARR_ROUTER": "heap",
+          "MODE_BLOCK_ALLOC": "1"
+        }
+      },
+      "DelDtor_80244D34": {
+        "start": "0x80244d34",
+        "end": "0x80244d94",
+        "defines": {
+          "Entry": "fn_80244D34",
+          "HkGetMemory": "fn_801567A8",
+          "ARR_ROUTER": "heap",
+          "MODE_DEL_DTOR": "1",
+          "OBJ_SIZE": "48"
+        }
+      },
+      "LifoAlloc_802491E8": {
+        "start": "0x802491e8",
+        "end": "0x80249230",
+        "defines": {
+          "Entry": "fn_802491E8",
+          "HkGetMemory": "fn_801567A8",
+          "ELEM_SIZE": "32",
+          "ALIGN_BYTES": "128",
+          "MODE_LIFO_ALLOC": "1"
+        }
+      },
+      "LifoAlloc_80249230": {
+        "start": "0x80249230",
+        "end": "0x80249278",
+        "defines": {
+          "Entry": "fn_80249230",
+          "HkGetMemory": "fn_801567A8",
+          "ELEM_SIZE": "8",
+          "ALIGN_BYTES": "128",
+          "MODE_LIFO_ALLOC": "1"
+        }
+      },
+      "LifoCtor_8025D750": {
+        "start": "0x8025d750",
+        "end": "0x8025d7a8",
+        "defines": {
+          "Entry": "fn_8025D750",
+          "HkGetMemory": "fn_801567A8",
+          "ELEM_SIZE": "16",
+          "ALIGN_BYTES": "128",
+          "MODE_LIFO_CTOR": "1"
+        }
+      },
+      "DelDtor_80263CE0": {
+        "start": "0x80263ce0",
+        "end": "0x80263d40",
+        "defines": {
+          "Entry": "fn_80263CE0",
+          "HkGetMemory": "fn_801567A8",
+          "ARR_ROUTER": "heap",
+          "MODE_DEL_DTOR": "1",
+          "OBJ_SIZE": "268"
+        }
+      },
+      "DelDtor_80268A48": {
+        "start": "0x80268a48",
+        "end": "0x80268aa8",
+        "defines": {
+          "Entry": "fn_80268A48",
+          "HkGetMemory": "fn_801567A8",
+          "ARR_ROUTER": "heap",
+          "MODE_DEL_DTOR": "1",
+          "OBJ_SIZE": "24"
+        }
+      },
+      "DelDtor_80268EFC": {
+        "start": "0x80268efc",
+        "end": "0x80268f5c",
+        "defines": {
+          "Entry": "fn_80268EFC",
+          "HkGetMemory": "fn_801567A8",
+          "ARR_ROUTER": "heap",
+          "MODE_DEL_DTOR": "1",
+          "OBJ_SIZE": "64"
+        }
+      },
+      "DelDtor_802697C0": {
+        "start": "0x802697c0",
+        "end": "0x80269820",
+        "defines": {
+          "Entry": "fn_802697C0",
+          "HkGetMemory": "fn_801567A8",
+          "ARR_ROUTER": "heap",
+          "MODE_DEL_DTOR": "1",
+          "OBJ_SIZE": "28"
+        }
+      },
+      "DelDtor_80269D4C": {
+        "start": "0x80269d4c",
+        "end": "0x80269dac",
+        "defines": {
+          "Entry": "fn_80269D4C",
+          "HkGetMemory": "fn_801567A8",
+          "ARR_ROUTER": "heap",
+          "MODE_DEL_DTOR": "1",
+          "OBJ_SIZE": "144"
+        }
+      },
+      "LifoCtor_802B367C": {
+        "start": "0x802b367c",
+        "end": "0x802b36d4",
+        "defines": {
+          "Entry": "fn_802B367C",
+          "HkGetMemory": "fn_801567A8",
+          "ELEM_SIZE": "32",
+          "ALIGN_BYTES": "128",
+          "MODE_LIFO_CTOR": "1"
+        }
+      },
+      "LifoCtor_802B36D4": {
+        "start": "0x802b36d4",
+        "end": "0x802b372c",
+        "defines": {
+          "Entry": "fn_802B36D4",
+          "HkGetMemory": "fn_801567A8",
+          "ELEM_SIZE": "8",
+          "ALIGN_BYTES": "128",
+          "MODE_LIFO_CTOR": "1"
+        }
+      }
+    }
+  }
+}

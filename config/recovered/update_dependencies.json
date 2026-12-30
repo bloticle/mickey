@@ -1,0 +1,26 @@
+{
+  "Code/Game/SceneApp/TaskDependencies.cpp": {
+    "module": "rel",
+    "defines": {
+      "Intern": "fn_8046F6C0",
+      "ReleaseName": "fn_1_ABC",
+      "AddDependency": "fn_1_148A88",
+      "taskManager": "lbl_1_bss_FF7C",
+      "RegisterUpdateDependencies": "fn_1_31690"
+    },
+    "flags": [
+      "-opt",
+      "nolifetimes"
+    ],
+    "units": {
+      "RegisterUpdateDependencies": {
+        "start": "0x31690",
+        "end": "0x345ac",
+        "defines": {
+          "RANGE_RegisterUpdateDependencies": "1"
+        }
+      }
+    },
+    "pool": "lbl_1_rodata_780"
+  }
+}

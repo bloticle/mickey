@@ -1,0 +1,25 @@
+{
+  "Code/Engine/Components/PaintThinnerSettings.cpp": {
+    "module": "rel",
+    "defines": {
+      "registry": "lbl_1_bss_2C0F0",
+      "SetField": "fn_1_69824",
+      "Intern": "fn_8046F6C0",
+      "ReleaseName": "fn_1_ABC",
+      "ReleaseCounterSettings": "fn_1_362B60"
+    },
+    "units": {
+      "ReleaseCounterSettings": {
+        "start": "0x362b60",
+        "end": "0x363360",
+        "defines": {
+          "RANGE_ReleaseCounterSettings": "1"
+        },
+        "flags": [
+          "-opt",
+          "noprop"
+        ]
+      }
+    }
+  }
+}

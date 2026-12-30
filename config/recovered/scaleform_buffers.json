@@ -1,0 +1,166 @@
+{
+  "Code/ThirdParty/Scaleform/BufferStorage.cpp": {
+    "module": "dol",
+    "flags": [
+      "-O4,s",
+      "-use_lmw_stmw",
+      "on"
+    ],
+    "units": {
+      "ReserveAndClear_800C188C": {
+        "start": "0x800c188c",
+        "end": "0x800c1904",
+        "defines": {
+          "Entry": "fn_800C188C",
+          "GFree": "fn_80122080",
+          "GAlloc": "fn_80122134",
+          "STAT_ID": "261",
+          "ELEM_SIZE": "1"
+        }
+      },
+      "ReserveAndClear_800C4400": {
+        "start": "0x800c4400",
+        "end": "0x800c447c",
+        "defines": {
+          "Entry": "fn_800C4400",
+          "GFree": "fn_80122080",
+          "GAlloc": "fn_80122134",
+          "STAT_ID": "195",
+          "ELEM_SIZE": "48"
+        }
+      },
+      "ReserveAndClear_800C6E84": {
+        "start": "0x800c6e84",
+        "end": "0x800c6efc",
+        "defines": {
+          "Entry": "fn_800C6E84",
+          "GFree": "fn_80122080",
+          "GAlloc": "fn_80122134",
+          "STAT_ID": "195",
+          "ELEM_SIZE": "1"
+        }
+      },
+      "ReserveAndClear_800C74B0": {
+        "start": "0x800c74b0",
+        "end": "0x800c752c",
+        "defines": {
+          "Entry": "fn_800C74B0",
+          "GFree": "fn_80122080",
+          "GAlloc": "fn_80122134",
+          "STAT_ID": "195",
+          "ELEM_SIZE": "4"
+        }
+      },
+      "ReserveAndClear_800C8F78": {
+        "start": "0x800c8f78",
+        "end": "0x800c8ff4",
+        "defines": {
+          "Entry": "fn_800C8F78",
+          "GFree": "fn_80122080",
+          "GAlloc": "fn_80122134",
+          "STAT_ID": "195",
+          "ELEM_SIZE": "24"
+        }
+      },
+      "ReserveAndClear_800C9968": {
+        "start": "0x800c9968",
+        "end": "0x800c99e0",
+        "defines": {
+          "Entry": "fn_800C9968",
+          "GFree": "fn_80122080",
+          "GAlloc": "fn_80122134",
+          "STAT_ID": "2",
+          "ELEM_SIZE": "1"
+        }
+      },
+      "ReserveAndClear_800C9DAC": {
+        "start": "0x800c9dac",
+        "end": "0x800c9e28",
+        "defines": {
+          "Entry": "fn_800C9DAC",
+          "GFree": "fn_80122080",
+          "GAlloc": "fn_80122134",
+          "STAT_ID": "2",
+          "ELEM_SIZE": "2"
+        }
+      },
+      "ReserveAndClear_80123CD4": {
+        "start": "0x80123cd4",
+        "end": "0x80123d50",
+        "defines": {
+          "Entry": "fn_80123CD4",
+          "GFree": "fn_80122080",
+          "GAlloc": "fn_80122134",
+          "STAT_ID": "136",
+          "ELEM_SIZE": "4"
+        }
+      },
+      "ReserveAndClear_801251DC": {
+        "start": "0x801251dc",
+        "end": "0x80125258",
+        "defines": {
+          "Entry": "fn_801251DC",
+          "GFree": "fn_80122080",
+          "GAlloc": "fn_80122134",
+          "STAT_ID": "2",
+          "ELEM_SIZE": "4"
+        }
+      },
+      "ReserveAndClear_801267FC": {
+        "start": "0x801267fc",
+        "end": "0x80126878",
+        "defines": {
+          "Entry": "fn_801267FC",
+          "GFree": "fn_80122080",
+          "GAlloc": "fn_80122134",
+          "STAT_ID": "134",
+          "ELEM_SIZE": "4"
+        }
+      },
+      "ReserveAndClear_801276C0": {
+        "start": "0x801276c0",
+        "end": "0x8012773c",
+        "defines": {
+          "Entry": "fn_801276C0",
+          "GFree": "fn_80122080",
+          "GAlloc": "fn_80122134",
+          "STAT_ID": "134",
+          "ELEM_SIZE": "8"
+        }
+      },
+      "ReserveAndClear_8012DF4C": {
+        "start": "0x8012df4c",
+        "end": "0x8012dfc4",
+        "defines": {
+          "Entry": "fn_8012DF4C",
+          "GFree": "fn_80122080",
+          "GAlloc": "fn_80122134",
+          "STAT_ID": "133",
+          "ELEM_SIZE": "1"
+        }
+      },
+      "ReserveAndClear_8012EEF8": {
+        "start": "0x8012eef8",
+        "end": "0x8012ef74",
+        "defines": {
+          "Entry": "fn_8012EEF8",
+          "GFree": "fn_80122080",
+          "GAlloc": "fn_80122134",
+          "STAT_ID": "133",
+          "ELEM_SIZE": "4"
+        }
+      },
+      "ReserveAndClear_80131934": {
+        "start": "0x80131934",
+        "end": "0x801319b0",
+        "defines": {
+          "Entry": "fn_80131934",
+          "GFree": "fn_80122080",
+          "GAlloc": "fn_80122134",
+          "STAT_ID": "133",
+          "ELEM_SIZE": "12"
+        }
+      }
+    }
+  }
+}

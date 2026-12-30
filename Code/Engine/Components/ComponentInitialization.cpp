@@ -32,7 +32,44 @@ inline void InstallListener(ListenerHeader* self) {
     self->listener = componentDispatch + 0x318;
 }
 
-#if defined(RANGE_CreatePlayerPickup) || defined(RANGE_CreatePlayerPickupWithContext)
+#if defined(RANGE_CreateGuardianHint)
+// This registration has an additional interface before ComponentHeader.
+// The registration at .text+0xC8348 binds it to GuardianHintComponent.
+struct Component {
+    const char* dispatch;
+    unsigned unknown04[2];
+    ListenerHeader base;
+    unsigned unknown3C;
+    unsigned handles[2];
+    unsigned state[6];
+    float frame[4];
+    unsigned unknown70[4];
+};
+void InitPrefix(void*);
+void InitState(void*);
+void InitFrame(void*);
+void* CreateComponent() {
+    unsigned tag = 0;
+    Component* self = static_cast<Component*>(NiNewObject(sizeof(Component), &tag));
+    if (self) {
+        InitPrefix(self);
+        InitBase(&self->base, &componentType, baseType, 7);
+        InitListener(&self->base.listener);
+        self->dispatch = componentDispatch;
+        self->base.dispatch = componentDispatch + 0x0C;
+        self->base.secondary.dispatch = componentDispatch + 0x1C;
+        self->base.listener = componentDispatch + 0x324;
+        InitHandle(&self->handles[0]);
+        InitHandle(&self->handles[1]);
+        InitState(self->state);
+        InitFrame(self->frame);
+    }
+    void* result = self;
+    if (result)
+        result = static_cast<char*>(result) + 0x14;
+    return result;
+}
+#elif defined(RANGE_CreatePlayerPickup) || defined(RANGE_CreatePlayerPickupWithContext)
 enum { BASE_ARGUMENT = 8 };
 typedef struct PlayerPickupStorage Component;
 struct PlayerPickupStorage : ComponentHeader {
@@ -244,8 +281,205 @@ inline void Initialize(Component* self) {
     InitFrame(self->frames[1]);
     InitFrame(self->frames[2]);
 }
+
+#elif defined(RANGE_CreateStimulusReflect) || defined(RANGE_CreateStimulusReflectWithContext)
+enum { BASE_ARGUMENT = 17 };
+struct Component : ListenerHeader {
+    unsigned state[4];
+    PropertyArray<void*> sources, targets;
+    unsigned handle, unknown54;
+};
+void InitState(void*);
+void InitSources(void*, unsigned);
+void InitTargets(void*, unsigned);
+inline void Initialize(Component* self) {
+    InstallListener(self);
+    InitState(self->state);
+    InitSources(&self->sources, 0);
+    InitTargets(&self->targets, 0);
+    InitHandle(&self->handle);
+}
+
+#elif defined(RANGE_CreateTurret) || defined(RANGE_CreateTurretWithContext)
+enum { BASE_ARGUMENT = 10 };
+struct Component : ListenerHeader {
+    bool active;
+    char unknown31[15];
+    float frame[4];
+    unsigned handles[3];
+    char unknown5C[16];
+    unsigned state[5];
+    float targetFrame[4];
+};
+void InitFrame(void*);
+void InitState(void*);
+inline void Initialize(Component* self) {
+    InstallListener(self);
+    self->active = false;
+    InitFrame(self->frame);
+    InitHandle(&self->handles[0]);
+    InitHandle(&self->handles[1]);
+    InitHandle(&self->handles[2]);
+    InitState(self->state);
+    InitFrame(self->targetFrame);
+}
+
+#elif defined(RANGE_CreateGameEvents) || defined(RANGE_CreateGameEventsWithContext)
+enum { BASE_ARGUMENT = 12 };
+struct Component : ListenerHeader {
+    unsigned unknown30;
+    PropertyArray<void*> events;
+    bool pending, unknown3D, enabled;
+    unsigned index;
+    PropertyArray<void*> listeners;
+    unsigned handle;
+    bool flags[2];
+};
+void InitEvents(void*, unsigned);
+void InitListeners(void*, unsigned);
+inline void Initialize(Component* self) {
+    InstallListener(self);
+    InitEvents(&self->events, 0);
+    self->pending = false;
+    self->enabled = true;
+    self->index = 0;
+    InitListeners(&self->listeners, 0);
+    InitHandle(&self->handle);
+    self->flags[0] = false;
+    self->flags[1] = false;
+}
+
+#elif defined(RANGE_CreateWeapon) || defined(RANGE_CreateWeaponWithContext)
+enum { BASE_ARGUMENT = 17 };
+struct Component : ListenerHeader {
+    bool unknown30, active;
+    unsigned handle;
+    float time;
+};
+inline void Initialize(Component* self) {
+    InstallListener(self);
+    self->active = false;
+    InitHandle(&self->handle);
+    self->time = zero;
+}
+
+#elif defined(RANGE_CreateChild) || defined(RANGE_CreateChildWithContext)
+enum { BASE_ARGUMENT = 3 };
+struct Component : ComponentHeader {
+    bool active;
+    PropertyArray<void*> links;
+    unsigned unknown38;
+};
+void InitLinks(void*, unsigned);
+inline void Initialize(Component* self) {
+    Install(self);
+    self->active = false;
+    InitLinks(&self->links, 0);
+    self->unknown38 = 0;
+}
+
+#elif defined(RANGE_CreateCameraControlPoint) || defined(RANGE_CreateCameraControlPointWithContext)
+enum { BASE_ARGUMENT = 2 };
+struct Component : ComponentHeader {
+    bool active;
+    float position[3];
+    bool flags[2];
+    float frame[4];
+    unsigned unknown50;
+    float values[2];
+    unsigned unknown5C;
+};
+void InitFrame(void*);
+inline void Initialize(Component* self) {
+    Install(self);
+    self->active = false;
+    self->position[0] = zero;
+    self->position[1] = zero;
+    self->position[2] = zero;
+    self->flags[0] = false;
+    self->flags[1] = false;
+    InitFrame(self->frame);
+    self->unknown50 = 0;
+    self->values[0] = zero;
+    self->values[1] = zero;
+}
+
+#elif defined(RANGE_CreateShooter) || defined(RANGE_CreateShooterWithContext)
+enum { BASE_ARGUMENT = 12 };
+struct Component : ComponentHeader {
+    bool active;
+    unsigned unknown30, unknown34;
+    bool flags[3];
+    PropertyArray<void*> link;
+    char unknown44[12];
+    float frame[4];
+    bool unknown60;
+    char unknown61[15];
+    float targetFrame[4];
+};
+void InitFrame(void*);
+inline void Initialize(Component* self) {
+    Install(self);
+    self->active = false;
+    self->unknown30 = 0;
+    self->unknown34 = 0;
+    self->flags[0] = false;
+    self->flags[1] = false;
+    self->flags[2] = false;
+    InitAudioLink(&self->link, 0);
+    InitFrame(self->frame);
+    self->unknown60 = false;
+    InitFrame(self->targetFrame);
+}
+
+#elif defined(RANGE_CreatePhysicsConstraint) || defined(RANGE_CreatePhysicsConstraintWithContext)
+enum { BASE_ARGUMENT = 6 };
+struct Component : ComponentHeader {
+    unsigned state[8];
+    unsigned endpoints[2];
+};
+void InitEndpoint(unsigned*);
+inline void Initialize(Component* self) {
+    Install(self);
+    self->state[0] = 0;
+    self->state[1] = 0;
+    self->state[2] = 0;
+    self->state[3] = 0;
+    self->state[4] = 0;
+    self->state[5] = 0;
+    self->state[6] = 0;
+    self->state[7] = 0;
+    InitEndpoint(&self->endpoints[0]);
+    InitEndpoint(&self->endpoints[1]);
+}
+
+#elif defined(RANGE_CreatePhysicsPhantom) || defined(RANGE_CreatePhysicsPhantomWithContext)
+enum { BASE_ARGUMENT = 5 };
+struct Component : ComponentHeader {
+    bool active;
+    unsigned state[3];
+    unsigned endpoints[2];
+    float vector[3];
+    unsigned unknown50;
+    bool unknown54;
+};
+void InitEndpoint(unsigned*);
+void InitVector(void*);
+inline void Initialize(Component* self) {
+    Install(self);
+    self->active = false;
+    self->state[0] = 0;
+    self->state[1] = 0;
+    self->state[2] = 0;
+    InitEndpoint(&self->endpoints[0]);
+    InitEndpoint(&self->endpoints[1]);
+    InitVector(self->vector);
+    self->unknown50 = 0;
+    self->unknown54 = false;
+}
 #endif
 
+#ifndef RANGE_CreateGuardianHint
 #ifdef CreateWithContext
 Component* CreateWithContext(void* factory, void* context) {
     unsigned tag = 0;
@@ -269,5 +503,6 @@ void* CreateComponent() {
         result = static_cast<char*>(result) + 8;
     return result;
 }
+#endif
 #endif
 }

@@ -1,0 +1,288 @@
+{
+  "Code/Engine/Components/ComponentInitialization.cpp": {
+    "module": "rel",
+    "units": {
+      "CreateStimulusReflect": {
+        "start": "0x20199c",
+        "end": "0x201a54",
+        "defines": {
+          "RANGE_CreateStimulusReflect": "1",
+          "CreateComponent": "fn_1_20199C",
+          "InitBase": "fn_1_C84B4",
+          "componentType": "lbl_1_bss_31A54",
+          "baseType": "lbl_1_bss_31A34",
+          "componentDispatch": "lbl_1_data_36BE0",
+          "InitListener": "fn_1_69C74",
+          "InitState": "fn_1_79074",
+          "InitHandle": "fn_1_1A54C",
+          "InitSources": "fn_1_201A68",
+          "InitTargets": "fn_1_201A54"
+        }
+      },
+      "CreateTurret": {
+        "start": "0x201be4",
+        "end": "0x201cb0",
+        "defines": {
+          "RANGE_CreateTurret": "1",
+          "CreateComponent": "fn_1_201BE4",
+          "InitBase": "fn_1_C84B4",
+          "componentType": "lbl_1_bss_31F00",
+          "baseType": "lbl_1_bss_31F04",
+          "componentDispatch": "lbl_1_data_346D0",
+          "InitListener": "fn_1_69C74",
+          "InitFrame": "fn_1_7904C",
+          "InitHandle": "fn_1_1A54C",
+          "InitState": "fn_1_201CB0"
+        }
+      },
+      "CreateGameEvents": {
+        "start": "0x20375c",
+        "end": "0x20382c",
+        "defines": {
+          "RANGE_CreateGameEvents": "1",
+          "CreateComponent": "fn_1_20375C",
+          "InitBase": "fn_1_C84B4",
+          "componentType": "lbl_1_bss_28214",
+          "baseType": "lbl_1_bss_28218",
+          "componentDispatch": "lbl_1_data_1CAE8",
+          "InitListener": "fn_1_69C74",
+          "InitHandle": "fn_1_1A54C",
+          "InitEvents": "fn_1_203840",
+          "InitListeners": "fn_1_20382C"
+        }
+      },
+      "CreateWeapon": {
+        "start": "0x203eac",
+        "end": "0x203f5c",
+        "defines": {
+          "RANGE_CreateWeapon": "1",
+          "CreateComponent": "fn_1_203EAC",
+          "InitBase": "fn_1_C84B4",
+          "componentType": "lbl_1_bss_321FC",
+          "baseType": "lbl_1_bss_32200",
+          "componentDispatch": "lbl_1_data_35658",
+          "InitListener": "fn_1_69C74",
+          "zero": "lbl_1_rodata_10B90",
+          "InitHandle": "fn_1_1A54C"
+        }
+      },
+      "CreateChild": {
+        "start": "0x203f5c",
+        "end": "0x203ff8",
+        "defines": {
+          "RANGE_CreateChild": "1",
+          "CreateComponent": "fn_1_203F5C",
+          "InitBase": "fn_1_C84B4",
+          "componentType": "lbl_1_bss_27F14",
+          "baseType": "lbl_1_bss_27F18",
+          "componentDispatch": "lbl_1_data_1B098",
+          "InitLinks": "fn_1_2040DC"
+        }
+      },
+      "CreateCameraControlPoint": {
+        "start": "0x204494",
+        "end": "0x20455c",
+        "defines": {
+          "RANGE_CreateCameraControlPoint": "1",
+          "CreateComponent": "fn_1_204494",
+          "InitBase": "fn_1_C84B4",
+          "componentType": "lbl_1_bss_27ED0",
+          "baseType": "lbl_1_bss_27EB0",
+          "componentDispatch": "lbl_1_data_19870",
+          "zero": "lbl_1_rodata_10B90",
+          "InitFrame": "fn_1_7904C"
+        }
+      },
+      "CreateShooter": {
+        "start": "0x2048b0",
+        "end": "0x204970",
+        "defines": {
+          "RANGE_CreateShooter": "1",
+          "CreateComponent": "fn_1_2048B0",
+          "InitBase": "fn_1_C84B4",
+          "componentType": "lbl_1_bss_3176C",
+          "baseType": "lbl_1_bss_31770",
+          "componentDispatch": "lbl_1_data_38D08",
+          "InitFrame": "fn_1_7904C",
+          "InitAudioLink": "fn_1_418CC"
+        }
+      },
+      "CreatePhysicsConstraint": {
+        "start": "0x2083ac",
+        "end": "0x208464",
+        "defines": {
+          "RANGE_CreatePhysicsConstraint": "1",
+          "CreateComponent": "fn_1_2083AC",
+          "InitBase": "fn_1_C84B4",
+          "componentType": "lbl_1_bss_2CEEC",
+          "baseType": "lbl_1_bss_2CEF0",
+          "componentDispatch": "lbl_1_data_267AC",
+          "InitEndpoint": "fn_1_1A558"
+        }
+      },
+      "CreatePhysicsPhantom": {
+        "start": "0x208464",
+        "end": "0x20851c",
+        "defines": {
+          "RANGE_CreatePhysicsPhantom": "1",
+          "CreateComponent": "fn_1_208464",
+          "InitBase": "fn_1_C84B4",
+          "componentType": "lbl_1_bss_2D088",
+          "baseType": "lbl_1_bss_2D08C",
+          "componentDispatch": "lbl_1_data_2E7D8",
+          "InitEndpoint": "fn_1_1A558",
+          "InitVector": "fn_1_15A450"
+        }
+      },
+      "CreateCameraControlPointWithContext": {
+        "start": "0x3102b0",
+        "end": "0x310374",
+        "defines": {
+          "RANGE_CreateCameraControlPointWithContext": "1",
+          "CreateWithContext": "fn_1_3102B0",
+          "InitWithContext": "fn_1_69C84",
+          "componentType": "lbl_1_bss_27ED0",
+          "baseType": "lbl_1_bss_27EB0",
+          "componentDispatch": "lbl_1_data_19870",
+          "zero": "lbl_1_rodata_1A648",
+          "InitFrame": "fn_1_7904C"
+        }
+      },
+      "CreateChildWithContext": {
+        "start": "0x3114a4",
+        "end": "0x311544",
+        "defines": {
+          "RANGE_CreateChildWithContext": "1",
+          "CreateWithContext": "fn_1_3114A4",
+          "InitWithContext": "fn_1_69C84",
+          "componentType": "lbl_1_bss_27F14",
+          "baseType": "lbl_1_bss_27F18",
+          "componentDispatch": "lbl_1_data_1B098",
+          "InitLinks": "fn_1_2040DC"
+        }
+      },
+      "CreateGameEventsWithContext": {
+        "start": "0x320a00",
+        "end": "0x320ad4",
+        "defines": {
+          "RANGE_CreateGameEventsWithContext": "1",
+          "CreateWithContext": "fn_1_320A00",
+          "InitWithContext": "fn_1_69C84",
+          "componentType": "lbl_1_bss_28214",
+          "baseType": "lbl_1_bss_28218",
+          "componentDispatch": "lbl_1_data_1CAE8",
+          "InitListener": "fn_1_69C74",
+          "InitHandle": "fn_1_1A54C",
+          "InitEvents": "fn_1_203840",
+          "InitListeners": "fn_1_20382C"
+        }
+      },
+      "CreatePhysicsConstraintWithContext": {
+        "start": "0x36e54c",
+        "end": "0x36e608",
+        "defines": {
+          "RANGE_CreatePhysicsConstraintWithContext": "1",
+          "CreateWithContext": "fn_1_36E54C",
+          "InitWithContext": "fn_1_69C84",
+          "componentType": "lbl_1_bss_2CEEC",
+          "baseType": "lbl_1_bss_2CEF0",
+          "componentDispatch": "lbl_1_data_267AC",
+          "InitEndpoint": "fn_1_1A558"
+        }
+      },
+      "CreatePhysicsPhantomWithContext": {
+        "start": "0x377364",
+        "end": "0x377420",
+        "defines": {
+          "RANGE_CreatePhysicsPhantomWithContext": "1",
+          "CreateWithContext": "fn_1_377364",
+          "InitWithContext": "fn_1_69C84",
+          "componentType": "lbl_1_bss_2D088",
+          "baseType": "lbl_1_bss_2D08C",
+          "componentDispatch": "lbl_1_data_2E7D8",
+          "InitEndpoint": "fn_1_1A558",
+          "InitVector": "fn_1_15A450"
+        }
+      },
+      "CreateShooterWithContext": {
+        "start": "0x3b69bc",
+        "end": "0x3b6a80",
+        "defines": {
+          "RANGE_CreateShooterWithContext": "1",
+          "CreateWithContext": "fn_1_3B69BC",
+          "InitWithContext": "fn_1_69C84",
+          "componentType": "lbl_1_bss_3176C",
+          "baseType": "lbl_1_bss_31770",
+          "componentDispatch": "lbl_1_data_38D08",
+          "InitFrame": "fn_1_7904C",
+          "InitAudioLink": "fn_1_418CC"
+        }
+      },
+      "CreateStimulusReflectWithContext": {
+        "start": "0x3c63c0",
+        "end": "0x3c647c",
+        "defines": {
+          "RANGE_CreateStimulusReflectWithContext": "1",
+          "CreateWithContext": "fn_1_3C63C0",
+          "InitWithContext": "fn_1_69C84",
+          "componentType": "lbl_1_bss_31A54",
+          "baseType": "lbl_1_bss_31A34",
+          "componentDispatch": "lbl_1_data_36BE0",
+          "InitListener": "fn_1_69C74",
+          "InitState": "fn_1_79074",
+          "InitHandle": "fn_1_1A54C",
+          "InitSources": "fn_1_201A68",
+          "InitTargets": "fn_1_201A54"
+        }
+      },
+      "CreateTurretWithContext": {
+        "start": "0x3d2a90",
+        "end": "0x3d2b60",
+        "defines": {
+          "RANGE_CreateTurretWithContext": "1",
+          "CreateWithContext": "fn_1_3D2A90",
+          "InitWithContext": "fn_1_69C84",
+          "componentType": "lbl_1_bss_31F00",
+          "baseType": "lbl_1_bss_31F04",
+          "componentDispatch": "lbl_1_data_346D0",
+          "InitListener": "fn_1_69C74",
+          "InitFrame": "fn_1_7904C",
+          "InitHandle": "fn_1_1A54C",
+          "InitState": "fn_1_201CB0"
+        }
+      },
+      "CreateWeaponWithContext": {
+        "start": "0x3d9bac",
+        "end": "0x3d9c60",
+        "defines": {
+          "RANGE_CreateWeaponWithContext": "1",
+          "CreateWithContext": "fn_1_3D9BAC",
+          "InitWithContext": "fn_1_69C84",
+          "componentType": "lbl_1_bss_321FC",
+          "baseType": "lbl_1_bss_32200",
+          "componentDispatch": "lbl_1_data_35658",
+          "InitListener": "fn_1_69C74",
+          "zero": "lbl_1_rodata_24908",
+          "InitHandle": "fn_1_1A54C"
+        }
+      },
+      "CreateGuardianHint": {
+        "start": "0xc8610",
+        "end": "0xc86d0",
+        "defines": {
+          "RANGE_CreateGuardianHint": "1",
+          "CreateComponent": "fn_1_C8610",
+          "InitBase": "fn_1_C84B4",
+          "componentType": "lbl_1_bss_970",
+          "baseType": "lbl_1_bss_950",
+          "componentDispatch": "lbl_1_data_1B10",
+          "InitPrefix": "fn_1_125608",
+          "InitListener": "fn_1_69C74",
+          "InitHandle": "fn_1_1A54C",
+          "InitState": "fn_1_79074",
+          "InitFrame": "fn_1_7904C"
+        }
+      }
+    }
+  }
+}

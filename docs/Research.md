@@ -169,3 +169,13 @@ Run `python -m tools.rel_batch Code/Engine/Components/ComponentDispatch.cpp` aft
 [BehaviorDispatch.cpp](../Code/Game/AI/BehaviorDispatch.cpp) describes the common 23 methods after the two header words. The [bindings](../config/behavior_dispatch.json) cover 77 named tables from paired accessors and 13 more from the virtual getter and name initializer. The latter include the three Shadow Blot tables independently traced through factory lookups. Shared defaults compress repeated bindings and do not establish inheritance. Adjacent interfaces and aligned neighbors share link ranges. The 57 ranges occupy 11,024 bytes of REL `.data`. Run `python -m tools.rel_batch Code/Game/AI/BehaviorDispatch.cpp` after rebuilding to check symbol placement and relocation targets.
 
 The ScriptedIdle table at `.data+0x13CCC` references `.text+0x1B8924` at slot `0x24`. The branch at `0x1B8920` and this second entry both land at `0x1B8928`. Separate labels preserve the two entry addresses.
+
+## Scene registration and update dependencies
+
+The USA REL routine at `.text+0x31690` produces 12,060 bytes with `-opt nolifetimes` for this unit. [TaskDependencies.cpp](../Code/Game/SceneApp/TaskDependencies.cpp) retains a separate declaration order for the first pair. Recheck all instruction and relocation sites with `python -m tools.recovered check config/recovered/update_dependencies.json`.
+
+Nine asset deleters in [AssetRegistry.cpp](../Code/Game/SceneApp/AssetRegistry.cpp) use the same virtual delete expression. CodeWarrior emits a trailing return after the indirect tail call. Each 32-byte function previously ended four bytes early in the symbol map. No REL relocation points to any of those nine final words. The corrected ranges replace nine empty functions, so their combined net gain is 252 bytes.
+
+## Main executable reflection
+
+[ClassRegistration.cpp](../Code/ThirdParty/Havok/ClassRegistration.cpp) binds 28 Havok class names from the retail DOL to their reflection initializers. The class descriptor records the parent, object size, enums, members and defaults. The parallel type descriptor holds the finish and cleanup callbacks and the primary dispatch pointer. The temporary object models only the fields needed to obtain this pointer. The [registry](../config/recovered/havok_reflection.json) names each specialization after its own retail string.

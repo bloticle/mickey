@@ -2,12 +2,12 @@
 
 Counts cover linked source ranges in the mixed build. The REL exception index remains unrecovered. Offsets and addresses are hexadecimal. BSS occupies no file bytes.
 
-**3,027,565 of 14,124,120 file bytes** are attributed to linked source (21.4354%). Both binaries still depend on retail objects.
+**3,077,309 of 14,124,120 file bytes** are attributed to linked source (21.7876%). Both binaries still depend on retail objects.
 
 | Target | Recovered | Remaining |
 |---|---:|---:|
-| sys/main.dol | 881,809 | 6,436,687 |
-| files/MickeyF213923.213924.rel | 2,145,756 | 4,659,868 |
+| sys/main.dol | 892,225 | 6,426,271 |
+| files/MickeyF213923.213924.rel | 2,185,084 | 4,620,540 |
 
 ## DOL initialized data
 
@@ -31,7 +31,7 @@ The DOL startup table lists three regions cleared at boot. Its outer span also c
 | DOL | `.bss` | 0x806FF4C0 | 64 | 862,616 | 25,768 | 836,848 |
 | REL | `.bss` | +0x00000000 | 32 | 461,836 | 3,132 | 458,704 |
 
-Named source files account for 1,498,696 REL code bytes. Another 290,384 bytes come from shared implementations whose class identities are unresolved.
+Named source files account for 1,538,024 REL code bytes. Another 290,384 bytes come from shared implementations whose class identities are unresolved.
 
 ## Unidentified REL classes
 
@@ -65,6 +65,7 @@ Named source files account for 1,498,696 REL code bytes. Another 290,384 bytes c
 | [lparser.c](Code/Engine/Scripting/Lua/lparser.c) | 12,968 |
 | [NamedEntrySort.cpp](Code/Engine/Containers/NamedEntrySort.cpp) | 12,720 |
 | [FloatFactories.cpp](Code/Engine/Components/FloatFactories.cpp) | 12,204 |
+| [TaskDependencies.cpp](Code/Game/SceneApp/TaskDependencies.cpp) | 12,060 |
 | [ObjectMultiMemberDtor.cpp](Code/ThirdParty/Gamebryo/ObjectMultiMemberDtor.cpp) | 11,752 |
 | [EntityScripts.cpp](Code/Engine/Scripting/EntityScripts.cpp) | 10,924 |
 | [PropertyBindings.cpp](Code/Engine/Components/PropertyBindings.cpp) | 10,920 |
@@ -73,7 +74,7 @@ Named source files account for 1,498,696 REL code bytes. Another 290,384 bytes c
 | [AnimationNames.cpp](Code/Engine/Animation/AnimationNames.cpp) | 10,192 |
 | [SceneScripts.cpp](Code/Game/SceneApp/SceneScripts.cpp) | 9,976 |
 | [lvm_full.cpp](Code/Engine/Scripting/Lua/lvm_full.cpp) | 9,652 |
-| [LinkedTrivial_REL.cpp](Code/AutoRecovered/LinkedTrivial_REL.cpp) | 9,372 |
+| [LinkedTrivial_REL.cpp](Code/AutoRecovered/LinkedTrivial_REL.cpp) | 9,336 |
 | [ClassRegistration.cpp](Code/ThirdParty/Kynapse/ClassRegistration.cpp) | 9,064 |
 | [PointerMap.cpp](Code/Engine/Containers/PointerMap.cpp) | 8,380 |
 | [lapi.cpp](Code/Engine/Scripting/Lua/lapi.cpp) | 8,252 |
@@ -92,8 +93,10 @@ Named source files account for 1,498,696 REL code bytes. Another 290,384 bytes c
 | [PropertyScripts.cpp](Code/Engine/Scripting/PropertyScripts.cpp) | 7,016 |
 | [ObjectLifetime.cpp](Code/Engine/Objects/ObjectLifetime.cpp) | 7,008 |
 | [ObjectArray.cpp](Code/Engine/Containers/ObjectArray.cpp) | 6,956 |
+| [SceneTypes.cpp](Code/Game/SceneApp/SceneTypes.cpp) | 6,900 |
 | [ComponentConstruction.cpp](Code/Engine/Components/ComponentConstruction.cpp) | 6,872 |
 | [ObjectExtendedDtor.cpp](Code/ThirdParty/Gamebryo/ObjectExtendedDtor.cpp) | 6,860 |
+| [ComponentInitialization.cpp](Code/Engine/Components/ComponentInitialization.cpp) | 6,568 |
 | [ClassFactoryRegister.cpp](Code/ThirdParty/Kynapse/ClassFactoryRegister.cpp) | 6,368 |
 | [RelAccessors.cpp](Code/AutoRecovered/RelAccessors.cpp) | 6,364 |
 | [AdjusterThunk.cpp](Code/Engine/Objects/AdjusterThunk.cpp) | 6,296 |
@@ -118,6 +121,7 @@ Named source files account for 1,498,696 REL code bytes. Another 290,384 bytes c
 | [loadlib.c](Code/Engine/Scripting/Lua/loadlib.c) | 4,600 |
 | [ComponentFactoryCreate.cpp](Code/Engine/Objects/ComponentFactoryCreate.cpp) | 4,572 |
 | [ldebug_rest.cpp](Code/Engine/Scripting/Lua/ldebug_rest.cpp) | 4,568 |
+| [NavigationSettings.cpp](Code/Game/AI/NavigationSettings.cpp) | 4,556 |
 | [CountdownTimer.cpp](Code/Game/SceneApp/CountdownTimer.cpp) | 4,348 |
 | [SceneSettings.cpp](Code/Game/SceneApp/SceneSettings.cpp) | 4,340 |
 | [DescriptorAccessors.cpp](Code/Engine/Components/DescriptorAccessors.cpp) | 4,304 |
@@ -148,6 +152,7 @@ Named source files account for 1,498,696 REL code bytes. Another 290,384 bytes c
 | [lstr_pat.cpp](Code/Engine/Scripting/Lua/lstr_pat.cpp) | 3,336 |
 | [CameraPass.cpp](Code/Game/SceneApp/CameraPass.cpp) | 3,328 |
 | [DescriptorMethods.cpp](Code/Engine/Components/DescriptorMethods.cpp) | 3,308 |
+| [PostProcessPass.cpp](Code/Engine/Components/PostProcessPass.cpp) | 3,308 |
 | [ShooterComponent.cpp](Code/Engine/Components/ShooterComponent.cpp) | 3,276 |
 | [GameStateScripts.cpp](Code/Game/SceneApp/GameStateScripts.cpp) | 3,264 |
 | [GrowableArrayReserve.cpp](Code/Engine/Containers/GrowableArrayReserve.cpp) | 3,240 |
@@ -159,7 +164,6 @@ Named source files account for 1,498,696 REL code bytes. Another 290,384 bytes c
 | [MovieVariables.cpp](Code/Game/SceneApp/MovieVariables.cpp) | 3,044 |
 | [MovementQueries.cpp](Code/Game/AI/MovementQueries.cpp) | 3,028 |
 | [InventoryUpdates.cpp](Code/Engine/Components/InventoryUpdates.cpp) | 3,016 |
-| [ComponentInitialization.cpp](Code/Engine/Components/ComponentInitialization.cpp) | 2,972 |
 | [OwnedObjectArray.cpp](Code/Engine/Containers/OwnedObjectArray.cpp) | 2,952 |
 | [CollectByType.cpp](Code/Engine/Objects/CollectByType.cpp) | 2,928 |
 | [CombatEvents.cpp](Code/Game/AI/CombatEvents.cpp) | 2,916 |
@@ -179,6 +183,7 @@ Named source files account for 1,498,696 REL code bytes. Another 290,384 bytes c
 | [SplineScripts.cpp](Code/Engine/Scripting/SplineScripts.cpp) | 2,684 |
 | [GameClock.cpp](Code/Engine/GameClock.cpp) | 2,680 |
 | [BufferRelease.cpp](Code/Engine/Containers/BufferRelease.cpp) | 2,672 |
+| [ParticleSystemController.cpp](Code/Engine/Components/ParticleSystemController.cpp) | 2,672 |
 | [BehaviorManager.cpp](Code/Game/AI/BehaviorManager.cpp) | 2,644 |
 | [SketchScripts.cpp](Code/Engine/Scripting/SketchScripts.cpp) | 2,596 |
 | [DeletingDestructors.cpp](Code/Engine/Objects/DeletingDestructors.cpp) | 2,588 |
@@ -218,6 +223,7 @@ Named source files account for 1,498,696 REL code bytes. Another 290,384 bytes c
 | [MenuEffects.cpp](Code/Game/SceneApp/MenuEffects.cpp) | 2,068 |
 | [StringMapSet.cpp](Code/Engine/Containers/StringMapSet.cpp) | 2,064 |
 | [ConversationComponent.cpp](Code/Engine/Components/ConversationComponent.cpp) | 2,064 |
+| [PaintThinnerSettings.cpp](Code/Engine/Components/PaintThinnerSettings.cpp) | 2,048 |
 | [ldo.cpp](Code/Engine/Scripting/Lua/ldo.cpp) | 2,044 |
 | [EngineAllocation.cpp](Code/Engine/Containers/EngineAllocation.cpp) | 2,040 |
 | [lgc.cpp](Code/Engine/Scripting/Lua/lgc.cpp) | 1,988 |
@@ -267,12 +273,14 @@ Named source files account for 1,498,696 REL code bytes. Another 290,384 bytes c
 | [PoolAcquire.cpp](Code/Engine/Objects/PoolAcquire.cpp) | 1,400 |
 | [PaintThinnerCounterScripts.cpp](Code/Engine/Scripting/PaintThinnerCounterScripts.cpp) | 1,396 |
 | [RigidBodyScripts.cpp](Code/Engine/Scripting/RigidBodyScripts.cpp) | 1,396 |
+| [PhysicsFactories.cpp](Code/Engine/Components/PhysicsFactories.cpp) | 1,384 |
 | [ForwardThunk.cpp](Code/Engine/Objects/ForwardThunk.cpp) | 1,372 |
 | [AmmoRechargeComponent.cpp](Code/Engine/Components/AmmoRechargeComponent.cpp) | 1,360 |
 | [ArrayReset.cpp](Code/Engine/Containers/ArrayReset.cpp) | 1,344 |
 | [SizedDestructors.cpp](Code/Engine/Objects/SizedDestructors.cpp) | 1,344 |
 | [PointerArray.cpp](Code/Engine/Containers/PointerArray.cpp) | 1,336 |
 | [ForceScripts.cpp](Code/Engine/Scripting/ForceScripts.cpp) | 1,336 |
+| [CloneEvent.cpp](Code/Engine/Events/CloneEvent.cpp) | 1,332 |
 | [SmallQueries.cpp](Code/Engine/SmallQueries.cpp) | 1,316 |
 | [TableOperations.cpp](Code/Engine/Containers/TableOperations.cpp) | 1,300 |
 | [TextDictionary.cpp](Code/Engine/Localization/TextDictionary.cpp) | 1,296 |
@@ -334,6 +342,7 @@ Named source files account for 1,498,696 REL code bytes. Another 290,384 bytes c
 | [BlotTentacleThreeBehavior.cpp](Code/Game/AI/BlotTentacleThreeBehavior.cpp) | 888 |
 | [FindSafePlace.cpp](Code/Game/AI/FindSafePlace.cpp) | 888 |
 | [HealthValues.cpp](Code/Engine/Components/HealthValues.cpp) | 880 |
+| [AssetRegistry.cpp](Code/Game/SceneApp/AssetRegistry.cpp) | 872 |
 | [ObjectFactoryCreate.cpp](Code/ThirdParty/Gamebryo/ObjectFactoryCreate.cpp) | 868 |
 | [ScriptValueOwner.cpp](Code/Engine/ScriptValueOwner.cpp) | 868 |
 | [ArrayReserve.cpp](Code/Engine/Containers/ArrayReserve.cpp) | 864 |
@@ -372,9 +381,10 @@ Named source files account for 1,498,696 REL code bytes. Another 290,384 bytes c
 | [DualArrayVirtualDispatch.cpp](Code/ThirdParty/Kynapse/DualArrayVirtualDispatch.cpp) | 672 |
 | [PairMemberDeletingDtor.cpp](Code/ThirdParty/Scaleform/PairMemberDeletingDtor.cpp) | 660 |
 | [PairSet.cpp](Code/Engine/Containers/PairSet.cpp) | 656 |
-| [CloneEvent.cpp](Code/Engine/Events/CloneEvent.cpp) | 652 |
 | [ArrayReserve12.cpp](Code/Engine/Containers/ArrayReserve12.cpp) | 648 |
+| [CameraSettings.cpp](Code/Engine/Components/CameraSettings.cpp) | 648 |
 | [ComponentHeader.cpp](Code/Engine/Components/ComponentHeader.cpp) | 644 |
+| [CameraGroundPlane.cpp](Code/Engine/Components/CameraGroundPlane.cpp) | 640 |
 | [ldebug.cpp](Code/Engine/Scripting/Lua/ldebug.cpp) | 632 |
 | [PooledPair.cpp](Code/Engine/Objects/PooledPair.cpp) | 632 |
 | [PointerArrayReserve.cpp](Code/Engine/Containers/PointerArrayReserve.cpp) | 624 |
@@ -641,7 +651,7 @@ Named source files account for 1,498,696 REL code bytes. Another 290,384 bytes c
 | Region | File offset | Address | Bytes | Recovered |
 |---|---:|---:|---:|---:|
 | header + table | 00000000 |  | 324 | 0 |
-| section 1 (code) | 00000144 |  | 4899484 | 1790540 |
+| section 1 (code) | 00000144 |  | 4899484 | 1829868 |
 | section 2 | 004AC3E0 |  | 170712 | 153792 |
 | section 3 | 004D5EB8 |  | 276 | 4 |
 | section 4 | 004D5FCC |  | 12 | 8 |
@@ -656,7 +666,7 @@ Named source files account for 1,498,696 REL code bytes. Another 290,384 bytes c
 |---|---:|---:|---:|---:|
 | header | 00000000 |  | 256 | 0 |
 | slot 0 | 00000100 | 80004000 | 10048 | 228 |
-| slot 1 | 00002840 | 80006AE0 | 6568640 | 858468 |
+| slot 1 | 00002840 | 80006AE0 | 6568640 | 868884 |
 | slot 7 | 00646300 | 80006740 | 384 | 0 |
 | slot 8 | 00646480 | 800068C0 | 544 | 0 |
 | slot 9 | 006466A0 | 8064A5A0 | 3424 | 4 |

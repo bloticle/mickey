@@ -1,0 +1,61 @@
+{
+  "Code/Game/AI/NavigationSettings.cpp": {
+    "module": "rel",
+    "defines": {
+      "CreateManager": "fn_1_470A74",
+      "AddChild": "fn_1_4708DC",
+      "SetString": "fn_1_4708F0",
+      "CollectMeshes": "fn_1_188738",
+      "AddMesh": "fn_1_189E30",
+      "FreeNode": "fn_1_2A16F0",
+      "Intern": "fn_8046F6C0",
+      "ReleaseName": "fn_1_ABC",
+      "ReadProperty": "fn_1_2DF160",
+      "ReadSetting": "fn_1_18AB28",
+      "SetPoolSize": "fn_1_470904",
+      "ConfigureObstaclePools": "fn_1_189300",
+      "CombatRequiresKynapse": "fn_1_1A64B4",
+      "LoadCombatTransitions": "fn_1_1A65C0",
+      "ConfigureObstacleLayers": "fn_1_189844"
+    },
+    "flags": [
+      "-i",
+      "Code/Game/AI"
+    ],
+    "units": {
+      "ConfigureObstaclePools": {
+        "start": "0x189300",
+        "end": "0x189844",
+        "defines": {
+          "RANGE_ConfigureObstaclePools": "1"
+        }
+      },
+      "CombatRequiresKynapse": {
+        "start": "0x1a64b4",
+        "end": "0x1a6598",
+        "defines": {
+          "RANGE_CombatRequiresKynapse": "1"
+        }
+      },
+      "LoadCombatTransitions": {
+        "start": "0x1a65c0",
+        "end": "0x1a6b78",
+        "defines": {
+          "RANGE_LoadCombatTransitions": "1"
+        }
+      },
+      "ConfigureObstacleLayers": {
+        "start": "0x189844",
+        "end": "0x189e30",
+        "defines": {
+          "RANGE_ConfigureObstacleLayers": "1"
+        },
+        "flags": [
+          "-use_lmw_stmw",
+          "on"
+        ]
+      }
+    },
+    "pool": "lbl_1_rodata_115AC"
+  }
+}

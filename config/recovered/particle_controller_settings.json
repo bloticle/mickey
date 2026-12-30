@@ -1,0 +1,83 @@
+{
+  "Code/Engine/Components/ParticleSystemController.cpp": {
+    "module": "rel",
+    "defines": {
+      "registry": "lbl_1_bss_2C0F0",
+      "SetField": "fn_1_69824",
+      "Intern": "fn_8046F6C0",
+      "ReleaseName": "fn_1_ABC",
+      "tuning": "lbl_1_rodata_21348",
+      "settings": "lbl_1_bss_FFA8",
+      "FindSetting": "fn_1_149F94",
+      "AddCollider": "fn_1_369390",
+      "CollectEmitters": "fn_1_369FC8",
+      "modelName": "lbl_1_bss_111BC",
+      "GetTransform": "fn_1_296A48",
+      "ResetTransform": "fn_1_15B4DC",
+      "GetModel": "fn_1_1DA4C0",
+      "GetAnimation": "fn_1_18EB04",
+      "RefreshModel": "fn_1_35172C",
+      "ReleaseParticleSettings": "fn_1_368880",
+      "BindParticleModel": "fn_1_3690B0",
+      "AddParticleCollider": "fn_1_369998",
+      "definitions": "lbl_1_bss_2CD20",
+      "className": "lbl_1_bss_2CD1C",
+      "particleTable": "lbl_1_data_274E0",
+      "defaultMultiplier": "lbl_1_rodata_21368",
+      "FreeEmitters": "fn_1_2A1BA0",
+      "DestroyComponent": "fn_1_143AC0",
+      "InitBase": "fn_1_69C84",
+      "InitEmitters": "fn_1_203AD0",
+      "InitModel": "fn_1_203A6C",
+      "InitAnimation": "fn_1_203418",
+      "CreateParticleController": "fn_1_368B74",
+      "DestroyParticleController": "fn_1_368C5C"
+    },
+    "units": {
+      "ReleaseParticleSettings": {
+        "start": "0x368880",
+        "end": "0x368b58",
+        "defines": {
+          "RANGE_ReleaseParticleSettings": "1"
+        },
+        "flags": [
+          "-opt",
+          "noprop"
+        ]
+      },
+      "BindParticleModel": {
+        "start": "0x3690b0",
+        "end": "0x369258",
+        "defines": {
+          "RANGE_BindParticleModel": "1"
+        },
+        "flags": [
+          "-use_lmw_stmw",
+          "on"
+        ]
+      },
+      "AddParticleCollider": {
+        "start": "0x369998",
+        "end": "0x369d60",
+        "defines": {
+          "RANGE_AddParticleCollider": "1"
+        }
+      },
+      "CreateParticleController": {
+        "start": "0x368b74",
+        "end": "0x368c5c",
+        "defines": {
+          "RANGE_CreateParticleController": "1"
+        }
+      },
+      "DestroyParticleController": {
+        "start": "0x368c5c",
+        "end": "0x368d9c",
+        "defines": {
+          "RANGE_DestroyParticleController": "1"
+        }
+      }
+    },
+    "pool": "lbl_1_rodata_21628"
+  }
+}

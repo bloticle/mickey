@@ -1,0 +1,39 @@
+{
+  "Code/Engine/Components/CameraSettings.cpp": {
+    "module": "rel",
+    "defines": {
+      "DestroyCamera": "fn_1_1DA640",
+      "DestroyName": "fn_1_5A4",
+      "DestroyArray": "fn_8000D5EC",
+      "ReleaseName": "fn_1_ABC",
+      "Lookup": "fn_1_14A454",
+      "settings": "lbl_1_bss_FFA8",
+      "DestroyCameraSettings": "fn_1_1DF42C",
+      "GetCameraValue": "fn_1_1DF5B0",
+      "GetCameraSetting": "fn_1_1DF600"
+    },
+    "units": {
+      "DestroyCameraSettings": {
+        "start": "0x1df42c",
+        "end": "0x1df5b0",
+        "defines": {
+          "RANGE_DestroyCameraSettings": "1"
+        }
+      },
+      "GetCameraValue": {
+        "start": "0x1df5b0",
+        "end": "0x1df600",
+        "defines": {
+          "RANGE_GetCameraValue": "1"
+        }
+      },
+      "GetCameraSetting": {
+        "start": "0x1df600",
+        "end": "0x1df6b4",
+        "defines": {
+          "RANGE_GetCameraSetting": "1"
+        }
+      }
+    }
+  }
+}

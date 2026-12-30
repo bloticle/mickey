@@ -1,0 +1,19 @@
+{
+  "Code/Engine/Components/CameraGroundPlane.cpp": {
+    "module": "rel",
+    "defines": {
+      "Free": "fn_1_2A1434",
+      "DestroyComponent": "fn_1_143AC0",
+      "DestroyGroundPlane": "fn_1_3180C4"
+    },
+    "units": {
+      "DestroyGroundPlane": {
+        "start": "0x3180c4",
+        "end": "0x318344",
+        "defines": {
+          "RANGE_DestroyGroundPlane": "1"
+        }
+      }
+    }
+  }
+}

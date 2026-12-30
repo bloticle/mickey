@@ -427,16 +427,7 @@ extern "C" void fn_1_1FAF94(void) {}
 extern "C" void fn_1_1FB4F0(void) {}
 extern "C" void fn_1_1FB4F4(void) {}
 extern "C" void fn_1_1FB828(void) {}
-extern "C" void fn_1_200FB0(void) {}
-extern "C" void fn_1_20100C(void) {}
-extern "C" void fn_1_20106C(void) {}
-extern "C" void fn_1_2010CC(void) {}
-extern "C" void fn_1_20112C(void) {}
-extern "C" void fn_1_2012F0(void) {}
-extern "C" void fn_1_20134C(void) {}
-extern "C" void fn_1_2013A8(void) {}
 extern "C" void fn_1_201698(void) {}
-extern "C" void fn_1_201880(void) {}
 extern "C" void fn_1_201CB0(void) {}
 extern "C" void fn_1_202984(void) {}
 extern "C" void fn_1_206F2C(unsigned char* self, unsigned char v) { *(unsigned char*)(self + 0x0) = v; }

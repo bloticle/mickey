@@ -1,0 +1,33 @@
+{
+  "Code/Engine/Components/PostProcessPass.cpp": {
+    "module": "rel",
+    "defines": {
+      "cache": "lbl_1_bss_11120",
+      "passTable": "lbl_1_data_110C8",
+      "arrayTable": "lbl_1_data_11114",
+      "DestroyEntry": "fn_1_253C50",
+      "ReleaseEntries": "fn_8000D664",
+      "DestroyName": "fn_1_714",
+      "DestroySecond": "fn_1_1E844",
+      "DestroyFirst": "fn_1_1E8F0",
+      "DestroyBase": "fn_1_1E99C",
+      "ReleaseName": "fn_1_ABC",
+      "DestroyPostProcessPass": "fn_1_252E68"
+    },
+    "units": {
+      "DestroyPostProcessPass": {
+        "start": "0x252e68",
+        "end": "0x253b54",
+        "defines": {
+          "RANGE_DestroyPostProcessPass": "1"
+        },
+        "flags": [
+          "-opt",
+          "noprop",
+          "-use_lmw_stmw",
+          "on"
+        ]
+      }
+    }
+  }
+}

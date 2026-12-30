@@ -2,6 +2,14 @@
 
 All offsets below refer to the USA Wii release, SEME4Q revision 0, REL 1 `.text` unless noted. The source groups related functions for reading. Names and partial class layouts remain provisional.
 
+## From scene startup to the update loop
+
+[StartSceneTypes](../Code/Game/SceneApp/SceneTypes.cpp) registers 92 component factories and nine asset types. Follow the weapon registration into [ComponentInitialization.cpp](../Code/Engine/Components/ComponentInitialization.cpp) to see why the two creation paths return different pointers. The registration callback returns the secondary interface eight bytes into the object. The context factory returns the object itself. GuardianHint has another interface in front, putting its secondary interface at offset `0x14`.
+
+[RegisterUpdateDependencies](../Code/Game/SceneApp/TaskDependencies.cpp) connects 34 task callbacks. It registers each of 125 distinct pairs for phases 0 through 5. For example, the Mickey motion controller pairs with both the Mickey player controller and the basic motion controller. The pickup component has 12 pairs, including dynamic rigid bodies, animation transforms and the scene graph. The pairs show scheduling constraints. They do not give a complete frame trace.
+
+[NavigationSettings.cpp](../Code/Game/AI/NavigationSettings.cpp) shows how the game sizes the obstacle system's pools and populates mesh layers. Start at `ConfigureObstacleLayers` and follow `SetLimit` to see how each named setting becomes a pool size.
+
 ## How the world finds an entity
 
 [World](../Code/Engine/Entities/EntityHandle.h) holds two [hash tables](../Code/Engine/Containers/HashTable.h). The first maps an unsigned ID to an entity interface. The second maps an interface back to its ID. The player handle sits at offset 0x68.

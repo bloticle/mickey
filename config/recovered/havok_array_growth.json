@@ -1,0 +1,59 @@
+{
+  "Code/ThirdParty/Havok/ArrayGrowth.cpp": {
+    "module": "dol",
+    "flags": [],
+    "units": {
+      "PushU16_80181904": {
+        "start": "0x80181904",
+        "end": "0x8018197c",
+        "defines": {
+          "Entry": "fn_80181904",
+          "HkGetMemory": "fn_801567A8",
+          "HkReserveMore": "fn_8013EE5C",
+          "ELEM_SIZE": "2",
+          "ARR_ROUTER": "heap",
+          "ARR_OFF": "12",
+          "MODE_PUSH_U16": "1"
+        }
+      },
+      "ExpandOne_80185DF8": {
+        "start": "0x80185df8",
+        "end": "0x80185e60",
+        "defines": {
+          "Entry": "fn_80185DF8",
+          "HkGetMemory": "fn_801567A8",
+          "HkReserveMore": "fn_8013EE5C",
+          "ELEM_SIZE": "16",
+          "ARR_ROUTER": "heap",
+          "MODE_EXPAND_ONE": "1"
+        }
+      },
+      "PushPair_801C2038": {
+        "start": "0x801c2038",
+        "end": "0x801c20c0",
+        "defines": {
+          "Entry": "fn_801C2038",
+          "HkGetMemory": "fn_801567A8",
+          "HkReserveMore": "fn_8013EE5C",
+          "ELEM_SIZE": "8",
+          "ARR_ROUTER": "heap",
+          "ARR_OFF": "76",
+          "MODE_PUSH_PAIR": "1"
+        }
+      },
+      "PushPair_801C20C0": {
+        "start": "0x801c20c0",
+        "end": "0x801c2148",
+        "defines": {
+          "Entry": "fn_801C20C0",
+          "HkGetMemory": "fn_801567A8",
+          "HkReserveMore": "fn_8013EE5C",
+          "ELEM_SIZE": "8",
+          "ARR_ROUTER": "heap",
+          "ARR_OFF": "88",
+          "MODE_PUSH_PAIR": "1"
+        }
+      }
+    }
+  }
+}

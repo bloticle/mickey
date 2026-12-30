@@ -30511,3 +30511,195 @@ Code/ThirdParty/Gamebryo/Clone_fn_804B5D2C.cpp:
 
 Code/ThirdParty/Gamebryo/Clone_fn_804C2198.cpp:
     .text start:0x804C2198 end:0x804C2218
+
+Code/ThirdParty/Scaleform/ReserveAndClear_800C188C.cpp:
+    .text start:0x800C188C end:0x800C1904
+
+Code/ThirdParty/Scaleform/ReserveAndClear_800C4400.cpp:
+    .text start:0x800C4400 end:0x800C447C
+
+Code/ThirdParty/Scaleform/ReserveAndClear_800C6E84.cpp:
+    .text start:0x800C6E84 end:0x800C6EFC
+
+Code/ThirdParty/Scaleform/ReserveAndClear_800C74B0.cpp:
+    .text start:0x800C74B0 end:0x800C752C
+
+Code/ThirdParty/Scaleform/ReserveAndClear_800C8F78.cpp:
+    .text start:0x800C8F78 end:0x800C8FF4
+
+Code/ThirdParty/Scaleform/ReserveAndClear_800C9968.cpp:
+    .text start:0x800C9968 end:0x800C99E0
+
+Code/ThirdParty/Scaleform/ReserveAndClear_800C9DAC.cpp:
+    .text start:0x800C9DAC end:0x800C9E28
+
+Code/ThirdParty/Scaleform/ReserveAndClear_80123CD4.cpp:
+    .text start:0x80123CD4 end:0x80123D50
+
+Code/ThirdParty/Scaleform/ReserveAndClear_801251DC.cpp:
+    .text start:0x801251DC end:0x80125258
+
+Code/ThirdParty/Scaleform/ReserveAndClear_801267FC.cpp:
+    .text start:0x801267FC end:0x80126878
+
+Code/ThirdParty/Scaleform/ReserveAndClear_801276C0.cpp:
+    .text start:0x801276C0 end:0x8012773C
+
+Code/ThirdParty/Scaleform/ReserveAndClear_8012DF4C.cpp:
+    .text start:0x8012DF4C end:0x8012DFC4
+
+Code/ThirdParty/Scaleform/ReserveAndClear_8012EEF8.cpp:
+    .text start:0x8012EEF8 end:0x8012EF74
+
+Code/ThirdParty/Scaleform/ReserveAndClear_80131934.cpp:
+    .text start:0x80131934 end:0x801319B0
+
+Code/ThirdParty/Havok/BlockFree_80146648.cpp:
+    .text start:0x80146648 end:0x80146698
+
+Code/ThirdParty/Havok/Register_hkOstream.cpp:
+    .text start:0x80160B94 end:0x80160C6C
+
+Code/ThirdParty/Havok/Register_hkMemoryMeshShape.cpp:
+    .text start:0x80169540 end:0x80169624
+
+Code/ThirdParty/Havok/PushU16_80181904.cpp:
+    .text start:0x80181904 end:0x8018197C
+
+Code/ThirdParty/Havok/BlockFree_80183388.cpp:
+    .text start:0x80183388 end:0x801833D8
+
+Code/ThirdParty/Havok/ExpandOne_80185DF8.cpp:
+    .text start:0x80185DF8 end:0x80185E60
+
+Code/ThirdParty/Havok/Register_hkxNodeSelectionSet.cpp:
+    .text start:0x8019DD60 end:0x8019DE44
+
+Code/ThirdParty/Havok/LifoAlloc_801A6650.cpp:
+    .text start:0x801A6650 end:0x801A6698
+
+Code/ThirdParty/Havok/DelDtor_801B5454.cpp:
+    .text start:0x801B5454 end:0x801B54B4
+
+Code/ThirdParty/Havok/PushPair_801C2038.cpp:
+    .text start:0x801C2038 end:0x801C20C0
+
+Code/ThirdParty/Havok/PushPair_801C20C0.cpp:
+    .text start:0x801C20C0 end:0x801C2148
+
+Code/ThirdParty/Havok/LifoCtor_801E37A8.cpp:
+    .text start:0x801E37A8 end:0x801E3800
+
+Code/ThirdParty/Havok/Register_hkaSkeletonMapper.cpp:
+    .text start:0x801E48F8 end:0x801E49E0
+
+Code/ThirdParty/Havok/LifoCtor_801E6720.cpp:
+    .text start:0x801E6720 end:0x801E6778
+
+Code/ThirdParty/Havok/Register_hkbExpressionCondition.cpp:
+    .text start:0x801F35D8 end:0x801F36BC
+
+Code/ThirdParty/Havok/Register_hkbStringCondition.cpp:
+    .text start:0x801F3744 end:0x801F3828
+
+Code/ThirdParty/Havok/Register_hkbManualSelectorGenerator.cpp:
+    .text start:0x801FE5E0 end:0x801FE6D0
+
+Code/ThirdParty/Havok/Register_hkbModifierGenerator.cpp:
+    .text start:0x801FEE74 end:0x801FEF64
+
+Code/ThirdParty/Havok/Register_hkbReferencePoseGenerator.cpp:
+    .text start:0x802017D8 end:0x802018C8
+
+Code/ThirdParty/Havok/Register_hkbModifierList.cpp:
+    .text start:0x8020BFCC end:0x8020C0BC
+
+Code/ThirdParty/Havok/Register_hkbMirrorModifier.cpp:
+    .text start:0x8020D6AC end:0x8020D79C
+
+Code/ThirdParty/Havok/Register_hkbModifierWrapper.cpp:
+    .text start:0x8021192C end:0x80211A1C
+
+Code/ThirdParty/Havok/Register_hkbModifier.cpp:
+    .text start:0x80211A88 end:0x80211B80
+
+Code/ThirdParty/Havok/BlockAlloc_8021C6D4.cpp:
+    .text start:0x8021C6D4 end:0x8021C718
+
+Code/ThirdParty/Havok/Register_hkbExtrapolatingTransitionEffect.cpp:
+    .text start:0x8021D298 end:0x8021D388
+
+Code/ThirdParty/Havok/DelDtor_80244D34.cpp:
+    .text start:0x80244D34 end:0x80244D94
+
+Code/ThirdParty/Havok/LifoAlloc_802491E8.cpp:
+    .text start:0x802491E8 end:0x80249230
+
+Code/ThirdParty/Havok/LifoAlloc_80249230.cpp:
+    .text start:0x80249230 end:0x80249278
+
+Code/ThirdParty/Havok/LifoCtor_8025D750.cpp:
+    .text start:0x8025D750 end:0x8025D7A8
+
+Code/ThirdParty/Havok/DelDtor_80263CE0.cpp:
+    .text start:0x80263CE0 end:0x80263D40
+
+Code/ThirdParty/Havok/DelDtor_80268A48.cpp:
+    .text start:0x80268A48 end:0x80268AA8
+
+Code/ThirdParty/Havok/DelDtor_80268EFC.cpp:
+    .text start:0x80268EFC end:0x80268F5C
+
+Code/ThirdParty/Havok/DelDtor_802697C0.cpp:
+    .text start:0x802697C0 end:0x80269820
+
+Code/ThirdParty/Havok/DelDtor_80269D4C.cpp:
+    .text start:0x80269D4C end:0x80269DAC
+
+Code/ThirdParty/Havok/Register_hkpBoxShape.cpp:
+    .text start:0x80277DB4 end:0x80277EA8
+
+Code/ThirdParty/Havok/Register_hkpCapsuleShape.cpp:
+    .text start:0x80278C48 end:0x80278D40
+
+Code/ThirdParty/Havok/Register_hkpSphereShape.cpp:
+    .text start:0x8027E960 end:0x8027EA54
+
+Code/ThirdParty/Havok/Register_hkpBvShape.cpp:
+    .text start:0x80283D84 end:0x80283E84
+
+Code/ThirdParty/Havok/Register_hkpTransformShape.cpp:
+    .text start:0x80285558 end:0x80285658
+
+Code/ThirdParty/Havok/Register_hkpConstraintChainInstanceAction.cpp:
+    .text start:0x802ACAA4 end:0x802ACB94
+
+Code/ThirdParty/Havok/LifoCtor_802B367C.cpp:
+    .text start:0x802B367C end:0x802B36D4
+
+Code/ThirdParty/Havok/LifoCtor_802B36D4.cpp:
+    .text start:0x802B36D4 end:0x802B372C
+
+Code/ThirdParty/Havok/Register_hkpRigidBody.cpp:
+    .text start:0x802B7E24 end:0x802B7EF8
+
+Code/ThirdParty/Havok/Register_hkpThinBoxMotion.cpp:
+    .text start:0x802B7F8C end:0x802B8078
+
+Code/ThirdParty/Havok/Register_hkpBoxMotion.cpp:
+    .text start:0x802B89E4 end:0x802B8AD0
+
+Code/ThirdParty/Havok/Register_hkpCharacterMotion.cpp:
+    .text start:0x802B9034 end:0x802B9120
+
+Code/ThirdParty/Havok/Register_hkpFixedRigidMotion.cpp:
+    .text start:0x802B92E8 end:0x802B93D4
+
+Code/ThirdParty/Havok/Register_hkpSphereMotion.cpp:
+    .text start:0x802B9F30 end:0x802BA01C
+
+Code/ThirdParty/Havok/Register_hkpPhysicsSystem.cpp:
+    .text start:0x802D8A3C end:0x802D8B28
+
+Code/ThirdParty/Havok/Register_hkpPhysicsSystemWithContacts.cpp:
+    .text start:0x802FD888 end:0x802FD978

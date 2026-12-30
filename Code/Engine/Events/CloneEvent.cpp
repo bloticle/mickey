@@ -7,6 +7,11 @@ struct Event {
     const void* dispatch;
 #ifdef NAMED_EVENT
     Name name;
+#elif defined(PAYLOAD_EVENT)
+    unsigned payload;
+#ifdef EVENT_FLAG
+    unsigned char flag;
+#endif
 #endif
 };
 
@@ -24,6 +29,19 @@ Event* CloneEvent(const Event* source) {
         InitEvent(copy, EVENT_TYPE, &source->instigator, &source->activator);
         copy->dispatch = eventTable;
         CopyName(&copy->name, &source->name);
+#elif defined(PAYLOAD_EVENT)
+        copy->dispatch = baseTable;
+        unsigned instigator = source->instigator;
+        copy->type = EVENT_TYPE;
+        unsigned activator = source->activator;
+        copy->instigator = instigator;
+        unsigned payload = source->payload;
+        copy->activator = activator;
+        copy->dispatch = eventTable;
+        copy->payload = payload;
+#ifdef EVENT_FLAG
+        copy->flag = source->flag;
+#endif
 #else
         copy->dispatch = baseTable;
         copy->type = source->type;

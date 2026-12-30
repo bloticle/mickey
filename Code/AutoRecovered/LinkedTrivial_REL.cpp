@@ -3542,54 +3542,9 @@ extern "C" void fn_1_1FB4F4(void) {}
 extern "C" void fn_1_1FB828(void) {}
 #endif
 
-#if TRIVIAL_START == 0x00200FB0
-// REL .text 0x00200FB0, 4 bytes, empty_blr.
-extern "C" void fn_1_200FB0(void) {}
-#endif
-
-#if TRIVIAL_START == 0x0020100C
-// REL .text 0x0020100C, 4 bytes, empty_blr.
-extern "C" void fn_1_20100C(void) {}
-#endif
-
-#if TRIVIAL_START == 0x0020106C
-// REL .text 0x0020106C, 4 bytes, empty_blr.
-extern "C" void fn_1_20106C(void) {}
-#endif
-
-#if TRIVIAL_START == 0x002010CC
-// REL .text 0x002010CC, 4 bytes, empty_blr.
-extern "C" void fn_1_2010CC(void) {}
-#endif
-
-#if TRIVIAL_START == 0x0020112C
-// REL .text 0x0020112C, 4 bytes, empty_blr.
-extern "C" void fn_1_20112C(void) {}
-#endif
-
-#if TRIVIAL_START == 0x002012F0
-// REL .text 0x002012F0, 4 bytes, empty_blr.
-extern "C" void fn_1_2012F0(void) {}
-#endif
-
-#if TRIVIAL_START == 0x0020134C
-// REL .text 0x0020134C, 4 bytes, empty_blr.
-extern "C" void fn_1_20134C(void) {}
-#endif
-
-#if TRIVIAL_START == 0x002013A8
-// REL .text 0x002013A8, 4 bytes, empty_blr.
-extern "C" void fn_1_2013A8(void) {}
-#endif
-
 #if TRIVIAL_START == 0x00201698
 // REL .text 0x00201698, 4 bytes, empty_blr.
 extern "C" void fn_1_201698(void) {}
-#endif
-
-#if TRIVIAL_START == 0x00201880
-// REL .text 0x00201880, 4 bytes, empty_blr.
-extern "C" void fn_1_201880(void) {}
 #endif
 
 #if TRIVIAL_START == 0x00201CB0

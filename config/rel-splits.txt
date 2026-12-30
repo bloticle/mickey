@@ -15427,35 +15427,8 @@ Code/AutoRecovered/TrivialREL_001FB4F0.cpp:
 Code/AutoRecovered/TrivialREL_001FB828.cpp:
     .text start:0x001FB828 end:0x001FB82C
 
-Code/AutoRecovered/TrivialREL_00200FB0.cpp:
-    .text start:0x00200FB0 end:0x00200FB4
-
-Code/AutoRecovered/TrivialREL_0020100C.cpp:
-    .text start:0x0020100C end:0x00201010
-
-Code/AutoRecovered/TrivialREL_0020106C.cpp:
-    .text start:0x0020106C end:0x00201070
-
-Code/AutoRecovered/TrivialREL_002010CC.cpp:
-    .text start:0x002010CC end:0x002010D0
-
-Code/AutoRecovered/TrivialREL_0020112C.cpp:
-    .text start:0x0020112C end:0x00201130
-
-Code/AutoRecovered/TrivialREL_002012F0.cpp:
-    .text start:0x002012F0 end:0x002012F4
-
-Code/AutoRecovered/TrivialREL_0020134C.cpp:
-    .text start:0x0020134C end:0x00201350
-
-Code/AutoRecovered/TrivialREL_002013A8.cpp:
-    .text start:0x002013A8 end:0x002013AC
-
 Code/AutoRecovered/TrivialREL_00201698.cpp:
     .text start:0x00201698 end:0x0020169C
-
-Code/AutoRecovered/TrivialREL_00201880.cpp:
-    .text start:0x00201880 end:0x00201884
 
 Code/AutoRecovered/TrivialREL_00201CB0.cpp:
     .text start:0x00201CB0 end:0x00201CB4
@@ -34406,3 +34379,183 @@ Code/Game/SceneApp/InitSamples.cpp:
 
 Code/Game/SceneApp/GrowSamples.cpp:
     .text start:0x00318B9C end:0x00318C38
+
+Code/Game/SceneApp/RegisterUpdateDependencies.cpp:
+    .text start:0x00031690 end:0x000345AC
+
+Code/Engine/Components/CreateGuardianHint.cpp:
+    .text start:0x000C8610 end:0x000C86D0
+
+Code/Engine/Events/CloneEvent_126.cpp:
+    .text start:0x0012A458 end:0x0012A4C8
+
+Code/Game/AI/ConfigureObstaclePools.cpp:
+    .text start:0x00189300 end:0x00189844
+
+Code/Game/AI/ConfigureObstacleLayers.cpp:
+    .text start:0x00189844 end:0x00189E30
+
+Code/Game/AI/CombatRequiresKynapse.cpp:
+    .text start:0x001A64B4 end:0x001A6598
+
+Code/Game/AI/LoadCombatTransitions.cpp:
+    .text start:0x001A65C0 end:0x001A6B78
+
+Code/Engine/Components/DestroyCameraSettings.cpp:
+    .text start:0x001DF42C end:0x001DF5B0
+
+Code/Engine/Components/GetCameraValue.cpp:
+    .text start:0x001DF5B0 end:0x001DF600
+
+Code/Engine/Components/GetCameraSetting.cpp:
+    .text start:0x001DF600 end:0x001DF6B4
+
+Code/Game/SceneApp/SceneTypeStartup.cpp:
+    .text start:0x001FF698 end:0x00200F4C
+
+Code/Game/SceneApp/SceneTypeDestroyHKW.cpp:
+    .text start:0x00200F94 end:0x00200FB4
+
+Code/Game/SceneApp/SceneTypeDestroyLIT.cpp:
+    .text start:0x00200FF0 end:0x00201010
+
+Code/Game/SceneApp/SceneTypeDestroyKF.cpp:
+    .text start:0x00201050 end:0x00201070
+
+Code/Game/SceneApp/SceneTypeDestroyKFM.cpp:
+    .text start:0x002010B0 end:0x002010D0
+
+Code/Game/SceneApp/SceneTypeDestroyBehaviorResource.cpp:
+    .text start:0x00201110 end:0x00201130
+
+Code/Game/SceneApp/SceneTypeDestroyHKXBehaviorData.cpp:
+    .text start:0x002012D4 end:0x002012F4
+
+Code/Game/SceneApp/SceneTypeDestroyHKXBehavior.cpp:
+    .text start:0x00201330 end:0x00201350
+
+Code/Game/SceneApp/SceneTypeDestroyHKX.cpp:
+    .text start:0x0020138C end:0x002013AC
+
+Code/Game/SceneApp/SceneTypeRegisterAsset.cpp:
+    .text start:0x002013EC end:0x00201634
+
+Code/Game/SceneApp/SceneTypeDestroyNIF.cpp:
+    .text start:0x00201864 end:0x00201884
+
+Code/Engine/Components/CreateStimulusReflect.cpp:
+    .text start:0x0020199C end:0x00201A54
+
+Code/Engine/Components/CreateTurret.cpp:
+    .text start:0x00201BE4 end:0x00201CB0
+
+Code/Engine/Components/CreateGameEvents.cpp:
+    .text start:0x0020375C end:0x0020382C
+
+Code/Engine/Components/CreateWeapon.cpp:
+    .text start:0x00203EAC end:0x00203F5C
+
+Code/Engine/Components/CreateChild.cpp:
+    .text start:0x00203F5C end:0x00203FF8
+
+Code/Engine/Components/CreateCameraControlPoint.cpp:
+    .text start:0x00204494 end:0x0020455C
+
+Code/Engine/Components/CreateShooter.cpp:
+    .text start:0x002048B0 end:0x00204970
+
+Code/Engine/Components/SceneTypeCreateTriggerDamage.cpp:
+    .text start:0x00206460 end:0x002064FC
+
+Code/Engine/Components/SceneTypeInitTrigger.cpp:
+    .text start:0x002064FC end:0x00206660
+
+Code/Engine/Components/SceneTypeCreateTriggerPlane.cpp:
+    .text start:0x00206748 end:0x002067F0
+
+Code/Engine/Components/CreatePhysicsConstraint.cpp:
+    .text start:0x002083AC end:0x00208464
+
+Code/Engine/Components/CreatePhysicsPhantom.cpp:
+    .text start:0x00208464 end:0x0020851C
+
+Code/Engine/Components/SceneTypeCreatePhantomShape.cpp:
+    .text start:0x0020851C end:0x002085BC
+
+Code/Engine/Components/SceneTypeCreateCharacterBody.cpp:
+    .text start:0x002087FC end:0x002088B0
+
+Code/Engine/Components/SceneTypeCreateDynamicBody.cpp:
+    .text start:0x00208930 end:0x002089EC
+
+Code/Engine/Components/SceneTypeCreateStaticBody.cpp:
+    .text start:0x00208B7C end:0x00208C2C
+
+Code/Game/SceneApp/SceneTypeShutdown.cpp:
+    .text start:0x00208C2C end:0x00208E6C
+
+Code/Engine/Components/DestroyPostProcessPass.cpp:
+    .text start:0x00252E68 end:0x00253B54
+
+Code/Engine/Events/CloneEvent_159.cpp:
+    .text start:0x002B7524 end:0x002B7594
+
+Code/Engine/Events/CloneEvent_160.cpp:
+    .text start:0x002B759C end:0x002B7614
+
+Code/Engine/Events/CloneEvent_152.cpp:
+    .text start:0x002B8524 end:0x002B8594
+
+Code/Engine/Components/CreateCameraControlPointWithContext.cpp:
+    .text start:0x003102B0 end:0x00310374
+
+Code/Engine/Components/CreateChildWithContext.cpp:
+    .text start:0x003114A4 end:0x00311544
+
+Code/Engine/Components/DestroyGroundPlane.cpp:
+    .text start:0x003180C4 end:0x00318344
+
+Code/Engine/Components/CreateGameEventsWithContext.cpp:
+    .text start:0x00320A00 end:0x00320AD4
+
+Code/Engine/Events/CloneEvent_149.cpp:
+    .text start:0x003353AC end:0x0033541C
+
+Code/Engine/Components/ReleaseCounterSettings.cpp:
+    .text start:0x00362B60 end:0x00363360
+
+Code/Engine/Components/ReleaseParticleSettings.cpp:
+    .text start:0x00368880 end:0x00368B58
+
+Code/Engine/Components/CreateParticleController.cpp:
+    .text start:0x00368B74 end:0x00368C5C
+
+Code/Engine/Components/DestroyParticleController.cpp:
+    .text start:0x00368C5C end:0x00368D9C
+
+Code/Engine/Components/BindParticleModel.cpp:
+    .text start:0x003690B0 end:0x00369258
+
+Code/Engine/Components/AddParticleCollider.cpp:
+    .text start:0x00369998 end:0x00369D60
+
+Code/Engine/Components/CreatePhysicsConstraintWithContext.cpp:
+    .text start:0x0036E54C end:0x0036E608
+
+Code/Engine/Components/CreatePhysicsPhantomWithContext.cpp:
+    .text start:0x00377364 end:0x00377420
+
+Code/Engine/Events/CloneEvent_52.cpp:
+    .text start:0x0039AC38 end:0x0039ACA8
+
+Code/Engine/Components/CreateShooterWithContext.cpp:
+    .text start:0x003B69BC end:0x003B6A80
+
+Code/Engine/Components/CreateStimulusReflectWithContext.cpp:
+    .text start:0x003C63C0 end:0x003C647C
+
+Code/Engine/Components/CreateTurretWithContext.cpp:
+    .text start:0x003D2A90 end:0x003D2B60
+
+Code/Engine/Components/CreateWeaponWithContext.cpp:
+    .text start:0x003D9BAC end:0x003D9C60
