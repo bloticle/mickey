@@ -202,6 +202,12 @@ The three adjacent fields starting at 0x78 use floating-point loads and stores. 
 
 The [brain](../Code/Game/AI/Brain.h) stores a behavior array at offset `0x94` and its count at `0x98`. The [lookup](../Code/Game/AI/BehaviorLookup.cpp) compares each behavior's factory with the factory at `0x5C9B8`. The same loop serves [eleven behaviors](BehaviorNames.md#brain-behavior-lookups), including the Shadow Blot's ground and inhale behaviors.
 
+## What enemies can see and hear
+
+[SightSettings.cpp](../Code/Game/AI/SightSettings.cpp) loads three sets of cone angles and distances for vision. It also reads an optional eye offset. Attraction uses a separate loader with one cone and an explicit visibility switch. The hearing loaders distinguish alarms, footsteps and barks. These readers describe what can be configured. The decision to react happens elsewhere.
+
+[AttackStates.cpp](../Code/Game/AI/AttackStates.cpp) shows how an event changes a melee attack. After calling the shared event processor, `MeleeEvent` checks for event kind 9. Action `0x1DA` sets phase 4 and action `0x7B` sets phase 7. Action `0x7A` is handled without assigning a new phase in that branch.
+
 ## How enemies read attack settings
 
 Start with the [behavior index](BehaviorNames.md). Each settings link follows the retail dispatch table at offset `0x10`. Several enemies share a loader. For example, MeleeAttack and TheBlobMeleeAttack both call `LoadMelee`. The [shared property readers](../Code/Game/AI/BehaviorSettings.h) use the name returned by slot `0x30` for behavior properties and slot `0x34` for configuration values.
@@ -209,6 +215,12 @@ Start with the [behavior index](BehaviorNames.md). Each settings link follows th
 * [Charge attacks](../Code/Game/AI/BehaviorSettings.cpp#L85) can change how vulnerable the attacker is to paint, thinner and knockback during a charge. The loader also sets the fallback time for relinquishing the attack slot to `5000.f`.
 * [Crawler spin](../Code/Game/AI/EnemySettings.cpp#L173) starts with the common attack settings. It reads the paint-in effects when the shared list is empty and binds the spin's speed and distance settings.
 * [Kamikaze chase](../Code/Game/AI/BlotlingSettings.cpp#L203) loads ordinary chase settings first. Its bomb timer defaults to `6.f`. Two blend stages start at `0.3f` and `0.7f`, with target blends of `0.5f` and `1.0f`. These are fallback values and individual encounters can override them.
+
+### Following a behavior through cleanup
+
+The named tables also identify [seven destructors](../Code/Game/AI/BehaviorDestruction.cpp) through slot `0x40`. For example, `DeleteBeetleworxCrawlerSpin` releases cached settings, tears down the listener and frees storage only when the deletion argument is positive. The common chase storage describes fields shared by Melee Spatter and Kamikaze. Their inheritance relationship is still provisional.
+
+[GuardianSettings.cpp](../Code/Game/AI/GuardianSettings.cpp) shows the difference between retaining a setting and copying its current value. The controller keeps the movement speed setting and copies its number into the runtime's normal speed.
 
 ## Conversation cameras
 

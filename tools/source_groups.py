@@ -63,6 +63,9 @@ def source_for(name):
         return recovered()[key]['source']
     if key.startswith('Forward_'):
         return 'Code/Engine/Components/InterfaceForwarding.cpp'
+    if key.startswith('HkReflection_'):
+        from tools.havok_reflection import source
+        return source(key)
     if key.startswith('BehaviorTable_'):
         return 'Code/Game/AI/BehaviorDispatch.cpp'
     if key.startswith('Dispatch_'):

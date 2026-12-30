@@ -1,7 +1,9 @@
 // Static registration of Havok class metadata and serialization callbacks.
-struct HkClass;
-struct HkClassMember;
-struct HkClassEnum;
+#include "Reflection/Reflection.h"
+
+typedef Reflection::Class HkClass;
+typedef Reflection::ClassMember HkClassMember;
+typedef Reflection::ClassEnum HkClassEnum;
 
 struct HkTypeInfo {
     const char* name;

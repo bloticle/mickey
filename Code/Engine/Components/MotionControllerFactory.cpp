@@ -1,0 +1,211 @@
+#include "Components/ComponentHeader.h"
+#include "Components/PropertyStorage.h"
+#include "NiSystem/NiMemObject.h"
+
+typedef ValueStorage<float> Number;
+typedef ValueStorage<int> Integer;
+typedef ValueStorage<PropertyByte> Flag;
+struct Vector { float x, y, z, w; } __attribute__((aligned(16)));
+struct MotionConstants {
+    float zero;
+    char unknown04[0x38];
+    float one, negativeOne;
+    char unknown44[12];
+    float maximum;
+};
+struct ControllerState {
+    char unknown00[8];
+    unsigned mode;
+    char unknown0C[0x24];
+    unsigned previousMode;
+    char unknown34[0x0C];
+    unsigned flags;
+    char unknown44[0x5C];
+    Vector velocity;
+    char unknownB0[0x20];
+};
+struct MotionHistory {
+    void* frames;
+    unsigned capacity, first, next, count;
+};
+struct MotionController : ComponentHeader {
+    const char* listener;
+    bool active;
+    unsigned state[18];
+    char unknown7C[0x14];
+    ControllerState controller;
+    Vector previousVelocity;
+    unsigned indices[4];
+    Vector direction, rotation, velocity, acceleration;
+    unsigned unknown1C0[2];
+    float minDistance, maxDistance;
+    MotionHistory history;
+    unsigned unknown1E4;
+    float elapsed;
+    Vector previousRotation;
+    int index;
+    PropertyArray<void*> contacts;
+    float time;
+    bool unknown210, unknown211, sliding, grounded;
+    int mode, previousMode;
+    unsigned flags;
+    Number maxSpeed, gravity, groundAccel, groundStop;
+    Flag allowTurnRate;
+    Number groundDistance;
+    Integer filterType;
+    Number inputLinear, inputLength, inputRotation;
+    Flag fixedSpeeds;
+    Number slideSpeed;
+    Flag externalVelocity;
+    char unknown288[8];
+    char filter[0x60];
+    unsigned first, last;
+    unsigned short count;
+    PropertyTriple position;
+    PropertyMatrix matrix, inverse;
+    char unknown350[8];
+    float scale;
+    bool falling, jumping;
+    unsigned unknown360;
+    float factor;
+    PropertyTriple offset;
+    float minimum, maximum;
+    Vector input;
+    float speed, distance;
+    unsigned target;
+};
+extern "C" {
+extern Name componentType;
+extern char baseType[];
+extern const char motionDispatch[];
+extern const MotionConstants constants;
+void InitController(ControllerState*);
+void InitStorage(Vector*);
+void InitVector(Vector*, float, float, float, float);
+void InitRotation(Vector*);
+void InitHistory(MotionHistory*, unsigned);
+void InitContacts(PropertyArray<void*>*, unsigned);
+void InitMaxSpeed(Number*);
+void InitGravity(Number*);
+void InitGroundAccel(Number*);
+void InitGroundStop(Number*);
+void InitTurnRate(Flag*);
+void InitGroundDistance(Number*);
+void InitFilterType(Integer*);
+void InitLinearVelocity(Number*);
+void InitLengthVelocity(Number*);
+void InitRotationVelocity(Number*);
+void InitFixedSpeeds(Flag*);
+void InitSlideSpeed(Number*);
+void InitExternalVelocity(Flag*);
+void InitFilter(void*);
+void InitPoint(PropertyTriple*);
+void InitMatrix(PropertyMatrix*);
+void SetMode(unsigned*, unsigned);
+Vector* MakeVector(Vector*, float, float, float, float);
+void SetVector(Vector*, const Vector*);
+
+inline void ZeroVector(Vector* v) {
+    const MotionConstants* values = &constants;
+    InitVector(v, values->zero, values->zero, values->zero, values->zero);
+}
+
+#ifdef RANGE_CreateMotion
+void* CreateMotion() {
+    const MotionConstants* values = &constants;
+    unsigned tag = 0;
+    MotionController* self = static_cast<MotionController*>(NiNewObject(sizeof(MotionController), &tag));
+    if (self) {
+        InitBase(self, &componentType, baseType, 47);
+        InitListener(&self->listener);
+        self->dispatch = motionDispatch;
+        self->secondary.dispatch = motionDispatch + 0x10;
+        self->listener = motionDispatch + 0x318;
+        self->active = false;
+        self->state[0] = 0;
+        self->state[1] = 0;
+        self->state[2] = 0;
+        self->state[3] = 0;
+        self->state[4] = 0;
+        self->state[5] = 0;
+        self->state[6] = 0;
+        self->state[7] = 0;
+        self->state[8] = 0;
+        self->state[9] = 0;
+        self->state[10] = 0;
+        self->state[11] = 0;
+        self->state[12] = 0;
+        self->state[13] = 0;
+        self->state[14] = 0;
+        self->state[15] = 0;
+        self->state[16] = 0;
+        self->state[17] = 0;
+        InitController(&self->controller);
+        InitStorage(&self->previousVelocity);
+        self->indices[0] = 0;
+        self->indices[1] = 0;
+        self->indices[2] = 0;
+        self->indices[3] = 0;
+        ZeroVector(&self->direction);
+        InitRotation(&self->rotation);
+        ZeroVector(&self->velocity);
+        ZeroVector(&self->acceleration);
+        self->minDistance = values->maximum;
+        self->maxDistance = values->maximum;
+        InitHistory(&self->history, 2);
+        self->elapsed = values->zero;
+        InitRotation(&self->previousRotation);
+        self->index = -1;
+        InitContacts(&self->contacts, 0);
+        self->time = values->zero;
+        self->sliding = false;
+        self->grounded = false;
+        self->mode = 3;
+        self->previousMode = 3;
+        self->flags = 0;
+        InitMaxSpeed(&self->maxSpeed);
+        InitGravity(&self->gravity);
+        InitGroundAccel(&self->groundAccel);
+        InitGroundStop(&self->groundStop);
+        InitTurnRate(&self->allowTurnRate);
+        InitGroundDistance(&self->groundDistance);
+        InitFilterType(&self->filterType);
+        InitLinearVelocity(&self->inputLinear);
+        InitLengthVelocity(&self->inputLength);
+        InitRotationVelocity(&self->inputRotation);
+        InitFixedSpeeds(&self->fixedSpeeds);
+        InitSlideSpeed(&self->slideSpeed);
+        InitExternalVelocity(&self->externalVelocity);
+        InitFilter(self->filter);
+        self->last = 0;
+        self->first = 0;
+        self->count = 0;
+        InitPoint(&self->position);
+        InitMatrix(&self->matrix);
+        InitMatrix(&self->inverse);
+        self->scale = values->one;
+        self->falling = false;
+        self->jumping = false;
+        self->factor = values->one;
+        self->offset.x = values->zero;
+        self->offset.y = values->zero;
+        self->offset.z = values->zero;
+        self->minimum = values->negativeOne;
+        self->maximum = values->one;
+        ZeroVector(&self->input);
+        self->speed = values->zero;
+        self->distance = values->zero;
+        self->target = 0;
+        SetMode(&self->controller.mode, 0);
+        SetMode(&self->controller.previousMode, 0);
+        self->controller.flags = 0;
+        Vector previous, initial;
+        SetVector(&self->controller.velocity, MakeVector(&initial, values->zero, values->zero, values->zero, values->zero));
+        SetVector(&self->previousVelocity, MakeVector(&previous, values->zero, values->zero, values->zero, values->zero));
+    }
+    void* result = self;
+    if (result) result = &self->secondary;
+    return result;
+}
+#endif
+}

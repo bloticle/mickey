@@ -1,0 +1,78 @@
+{
+  "Code/Engine/Components/OverShoulderCamera.cpp": {
+    "module": "rel",
+    "defines": {
+      "ConstructCamera": "fn_1_1DF6B4",
+      "DestroyCamera": "fn_1_1E0690",
+      "cameraTable": "lbl_1_data_7B40",
+      "limits": "lbl_1_rodata_0",
+      "settings": "lbl_1_bss_FFA8",
+      "FindSetting": "fn_1_149F94",
+      "Intern": "fn_8046F6C0",
+      "ReleaseName": "fn_1_ABC",
+      "InitOverShoulderCamera": "fn_1_E71D4",
+      "DestroyOverShoulderCamera": "fn_1_E8728",
+      "ConstructCameraMode": "fn_1_1DB064",
+      "sideScrollTable": "lbl_1_data_7D30",
+      "splineTable": "lbl_1_data_7D88",
+      "emptyName": "lbl_80696390",
+      "UpdateCamera": "fn_1_1E0EEC",
+      "eventType": "lbl_1_data_9510",
+      "eventSystem": "lbl_1_bss_1CFC8",
+      "SendEvent": "fn_1_1F3FCC",
+      "InitSideScrollCamera": "fn_1_E9E34",
+      "InitSplineCamera": "fn_1_EAF30",
+      "NotifyShoulderCamera": "fn_1_E8F80"
+    },
+    "units": {
+      "InitOverShoulderCamera": {
+        "start": "0xe71d4",
+        "end": "0xe8728",
+        "defines": {
+          "RANGE_InitOverShoulderCamera": "1"
+        },
+        "flags": [
+          "-opt",
+          "noprop"
+        ]
+      },
+      "DestroyOverShoulderCamera": {
+        "start": "0xe8728",
+        "end": "0xe8f80",
+        "defines": {
+          "RANGE_DestroyOverShoulderCamera": "1"
+        }
+      },
+      "InitSideScrollCamera": {
+        "start": "0xe9e34",
+        "end": "0xea140",
+        "defines": {
+          "RANGE_InitSideScrollCamera": "1"
+        },
+        "flags": [
+          "-opt",
+          "noprop"
+        ]
+      },
+      "InitSplineCamera": {
+        "start": "0xeaf30",
+        "end": "0xeb3c4",
+        "defines": {
+          "RANGE_InitSplineCamera": "1"
+        },
+        "flags": [
+          "-opt",
+          "noprop"
+        ]
+      },
+      "NotifyShoulderCamera": {
+        "start": "0xe8f80",
+        "end": "0xe8fd4",
+        "defines": {
+          "RANGE_NotifyShoulderCamera": "1"
+        }
+      }
+    },
+    "pool": "lbl_1_rodata_780"
+  }
+}

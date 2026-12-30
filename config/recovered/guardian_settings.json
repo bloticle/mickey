@@ -1,0 +1,45 @@
+{
+  "Code/Game/AI/GuardianSettings.cpp": {
+    "module": "rel",
+    "defines": {
+      "DestroyState": "fn_1_7976C",
+      "DestroyListener": "fn_1_1F4B98",
+      "DestroyComponent": "fn_1_143AC0",
+      "Free": "fn_8000B8A4",
+      "CopyGuardianSettings": "fn_1_847A4",
+      "ApplyGuardianSettings": "fn_1_7D668",
+      "DestroyGuardianSettings": "fn_1_7AB44",
+      "DestroyGuardianController": "fn_1_79144"
+    },
+    "units": {
+      "CopyGuardianSettings": {
+        "start": "0x847a4",
+        "end": "0x8523c",
+        "defines": {
+          "RANGE_CopyGuardianSettings": "1"
+        }
+      },
+      "ApplyGuardianSettings": {
+        "start": "0x7d668",
+        "end": "0x7dfe4",
+        "defines": {
+          "RANGE_ApplyGuardianSettings": "1"
+        }
+      },
+      "DestroyGuardianSettings": {
+        "start": "0x7ab44",
+        "end": "0x7b1e4",
+        "defines": {
+          "RANGE_DestroyGuardianSettings": "1"
+        }
+      },
+      "DestroyGuardianController": {
+        "start": "0x79144",
+        "end": "0x7976c",
+        "defines": {
+          "RANGE_DestroyGuardianController": "1"
+        }
+      }
+    }
+  }
+}

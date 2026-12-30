@@ -255,6 +255,11 @@ def link(split):
                     startup_names.append(entry[-1].split('=')[1])
                     objects.append(out)
                     out=entry[1]
+            elif Path(name).stem.startswith('HkReflection_'):
+                from tools import havok_reflection
+                key = Path(name).stem
+                compile_unit(havok_reflection.source(key), out, *havok_reflection.flags(key))
+                recovered_objects.append(out)
             elif name.startswith('Code/AutoRecovered/TrivialDOL_'):
                 compile_unit('Code/AutoRecovered/LinkedTrivial_DOL.cpp',out,
                              '-DTRIVIAL_START=0x'+Path(name).stem.split('_')[-1],

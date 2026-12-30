@@ -34559,3 +34559,276 @@ Code/Engine/Components/CreateTurretWithContext.cpp:
 
 Code/Engine/Components/CreateWeaponWithContext.cpp:
     .text start:0x003D9BAC end:0x003D9C60
+
+Code/Game/AI/DestroyGuardianController.cpp:
+    .text start:0x00079144 end:0x0007976C
+
+Code/Game/AI/DestroyGuardianSettings.cpp:
+    .text start:0x0007AB44 end:0x0007B1E4
+
+Code/Game/AI/ApplyGuardianSettings.cpp:
+    .text start:0x0007D668 end:0x0007DFE4
+
+Code/Game/AI/CopyGuardianSettings.cpp:
+    .text start:0x000847A4 end:0x0008523C
+
+Code/Engine/Components/InitOverShoulderCamera.cpp:
+    .text start:0x000E71D4 end:0x000E8728
+
+Code/Engine/Components/DestroyOverShoulderCamera.cpp:
+    .text start:0x000E8728 end:0x000E8F80
+
+Code/Engine/Components/NotifyShoulderCamera.cpp:
+    .text start:0x000E8F80 end:0x000E8FD4
+
+Code/Engine/Components/InitSideScrollCamera.cpp:
+    .text start:0x000E9E34 end:0x000EA140
+
+Code/Engine/Components/InitSplineCamera.cpp:
+    .text start:0x000EAF30 end:0x000EB3C4
+
+Code/Game/AI/InitAttackState5.cpp:
+    .text start:0x000F5064 end:0x000F50C8
+
+Code/Game/AI/InitAttackState9.cpp:
+    .text start:0x000F79F8 end:0x000F7A74
+
+Code/Game/AI/InitAttackState10.cpp:
+    .text start:0x000F9304 end:0x000F9370
+
+Code/Game/AI/InitAttackState2.cpp:
+    .text start:0x000F9AF4 end:0x000F9B48
+
+Code/Game/AI/InitAttackState3.cpp:
+    .text start:0x000FB884 end:0x000FB8D8
+
+Code/Game/AI/SpawnedBlotlingCount.cpp:
+    .text start:0x00103230 end:0x00103284
+
+Code/Game/AI/InitMeleeState.cpp:
+    .text start:0x001036A4 end:0x0010370C
+
+Code/Game/AI/MeleeEvent.cpp:
+    .text start:0x00103BBC end:0x00103C50
+
+Code/Game/AI/MeleeAttackName.cpp:
+    .text start:0x00103FF4 end:0x00104044
+
+Code/Game/AI/InitDirectionalAttack.cpp:
+    .text start:0x00104708 end:0x00104758
+
+Code/Game/AI/InitMeleeAttack.cpp:
+    .text start:0x00104AA4 end:0x00104B0C
+
+Code/Game/AI/StartMeleeAttack.cpp:
+    .text start:0x00104D4C end:0x00104D88
+
+Code/Game/AI/InitThrowAttack.cpp:
+    .text start:0x00104D90 end:0x00104DF4
+
+Code/Game/AI/QueueThrow.cpp:
+    .text start:0x00104E5C end:0x00104E8C
+
+Code/Game/AI/ConfigureThrow.cpp:
+    .text start:0x00104E8C end:0x00104EEC
+
+Code/Game/AI/FindAttackEntry.cpp:
+    .text start:0x00105E4C end:0x00105E90
+
+Code/Game/AI/InitAttackState4.cpp:
+    .text start:0x001064CC end:0x00106524
+
+Code/Game/AI/InitAttackState7.cpp:
+    .text start:0x001068F8 end:0x00106950
+
+Code/Game/AI/InitState.cpp:
+    .text start:0x00106CA8 end:0x00106CBC
+
+Code/Game/AI/ResetAttackOwner.cpp:
+    .text start:0x00106F78 end:0x00106FAC
+
+Code/Game/AI/RegisterAttackHandler.cpp:
+    .text start:0x0010733C end:0x00107374
+
+Code/Game/AI/BeginHandlers.cpp:
+    .text start:0x001075B0 end:0x00107638
+
+Code/Game/AI/EndHandlers.cpp:
+    .text start:0x00107638 end:0x001076D4
+
+Code/Game/AI/EnterHandlers.cpp:
+    .text start:0x001076D4 end:0x0010775C
+
+Code/Game/AI/ExitHandlers.cpp:
+    .text start:0x0010775C end:0x001077E4
+
+Code/Game/AI/FindHandlerById.cpp:
+    .text start:0x001077E4 end:0x00107834
+
+Code/Game/AI/FindHandlerByEvent.cpp:
+    .text start:0x00107834 end:0x001078BC
+
+Code/Game/AI/InitAttackState6.cpp:
+    .text start:0x00108480 end:0x001084D8
+
+Code/Game/AI/InitAttackState1.cpp:
+    .text start:0x00109980 end:0x001099E0
+
+Code/Game/AI/DeleteBeetleworxCannonRangedAttack.cpp:
+    .text start:0x00115788 end:0x00115DF4
+
+Code/Game/AI/DeleteKamikazeChase.cpp:
+    .text start:0x001165E8 end:0x00116B60
+
+Code/Game/AI/DeleteFodderBlotlingWander.cpp:
+    .text start:0x00116C18 end:0x00116F0C
+
+Code/Game/AI/DeleteMeleeSpatterChaseTarget.cpp:
+    .text start:0x00116F0C end:0x00117200
+
+Code/Game/AI/DeleteBeetleworxCrawlerSpin.cpp:
+    .text start:0x001194DC end:0x00119AD4
+
+Code/Game/AI/DeleteBeetleworxCannonBerserk.cpp:
+    .text start:0x00119C90 end:0x0011A11C
+
+Code/Game/AI/LoadAttractionSight.cpp:
+    .text start:0x001CF8B4 end:0x001D01E4
+
+Code/Game/AI/LoadLongFactDefaults.cpp:
+    .text start:0x001D08E0 end:0x001D0A5C
+
+Code/Game/AI/LoadShortFactDefaults.cpp:
+    .text start:0x001D0CD8 end:0x001D0E54
+
+Code/Game/AI/LoadHearAlarmDefaults.cpp:
+    .text start:0x001D1E00 end:0x001D2088
+
+Code/Game/AI/LoadHearFootstepDefaults.cpp:
+    .text start:0x001D26D0 end:0x001D2958
+
+Code/Game/AI/LoadHearBarkDefaults.cpp:
+    .text start:0x001D30B8 end:0x001D3340
+
+Code/Game/AI/LoadVisionSettings.cpp:
+    .text start:0x001D43A0 end:0x001D5378
+
+Code/Engine/Components/SceneInitEntityTracker.cpp:
+    .text start:0x00201F2C end:0x00202070
+
+Code/Engine/Components/SceneInitSceneGraph.cpp:
+    .text start:0x002032A4 end:0x002033B4
+
+Code/Engine/Components/SceneInitParticles.cpp:
+    .text start:0x00203988 end:0x00203A6C
+
+Code/Engine/Components/SceneInitSplineKnot.cpp:
+    .text start:0x00204FDC end:0x00205120
+
+Code/Engine/Components/SceneInitPlaneProxy.cpp:
+    .text start:0x002058EC end:0x00205984
+
+Code/Engine/Components/SceneInitVolumeProxy.cpp:
+    .text start:0x00205984 end:0x00205A2C
+
+Code/Engine/Components/SceneInitInputOutput.cpp:
+    .text start:0x00205F84 end:0x00206070
+
+Code/Engine/Components/SceneInitBrain.cpp:
+    .text start:0x00206150 end:0x00206284
+
+Code/Engine/Components/SceneInitBrainIndices.cpp:
+    .text start:0x002062C8 end:0x002062FC
+
+Code/Engine/Components/SceneInitBrainSettings.cpp:
+    .text start:0x002063DC end:0x00206424
+
+Code/Engine/Components/SceneInitTriggerVolume.cpp:
+    .text start:0x00206978 end:0x00206A74
+
+Code/Engine/Components/SceneInitAIController.cpp:
+    .text start:0x00206B2C end:0x00206BE8
+
+Code/Engine/Components/SceneInitCreateMotion.cpp:
+    .text start:0x00206BE8 end:0x00206F04
+
+Code/Engine/Components/SceneInitPlayerController.cpp:
+    .text start:0x00207398 end:0x002074E0
+
+Code/Engine/Components/SceneInitPair.cpp:
+    .text start:0x002074E0 end:0x002074EC
+
+Code/Engine/Components/SceneInitAnimationGB.cpp:
+    .text start:0x002074FC end:0x002075FC
+
+Code/Engine/Components/SceneInitAnimation.cpp:
+    .text start:0x00207AB4 end:0x00207C2C
+
+Code/Engine/Components/SceneInitParent.cpp:
+    .text start:0x00207D9C end:0x00207EC0
+
+Code/Game/SceneApp/SceneInitBehaviorDataNames.cpp:
+    .text start:0x00227A90 end:0x00227B14
+
+Code/Game/SceneApp/SceneInitAddData.cpp:
+    .text start:0x00227C10 end:0x00227D20
+
+Code/Game/SceneApp/SceneInitHasData.cpp:
+    .text start:0x00227FD0 end:0x002280C8
+
+Code/Game/SceneApp/SceneInitEraseData.cpp:
+    .text start:0x002280C8 end:0x0022818C
+
+Code/Game/SceneApp/SceneInitAddHKX.cpp:
+    .text start:0x00228F20 end:0x00229040
+
+Code/Game/SceneApp/SceneInitGetHKX.cpp:
+    .text start:0x0022AC38 end:0x0022AD50
+
+Code/Game/SceneApp/SceneInitReleaseHKX.cpp:
+    .text start:0x0022AF80 end:0x0022AFFC
+
+Code/Game/SceneApp/SceneInitBehaviorNames.cpp:
+    .text start:0x0022B1B8 end:0x0022B23C
+
+Code/Game/SceneApp/SceneInitReleaseBehavior.cpp:
+    .text start:0x0022C76C end:0x0022C7E8
+
+Code/Game/SceneApp/SceneInitHKXNames.cpp:
+    .text start:0x0022D068 end:0x0022D0EC
+
+Code/Game/SceneApp/SceneInitLoadLighting.cpp:
+    .text start:0x00231104 end:0x00231178
+
+Code/Game/SceneApp/SceneInitLightingName.cpp:
+    .text start:0x00231178 end:0x002311CC
+
+Code/Game/SceneApp/SceneInitFreeLighting.cpp:
+    .text start:0x00231238 end:0x00231288
+
+Code/Game/SceneApp/SceneInitReadLighting.cpp:
+    .text start:0x00231CCC end:0x00231D44
+
+Code/Game/SceneApp/SceneInitCreateFile.cpp:
+    .text start:0x00232154 end:0x002321B0
+
+Code/Game/SceneApp/SceneInitDestroyFile.cpp:
+    .text start:0x002321B0 end:0x00232234
+
+Code/Game/SceneApp/SceneInitRemoveFile.cpp:
+    .text start:0x0023273C end:0x00232830
+
+Code/Game/SceneApp/SceneInitAddWhitelist.cpp:
+    .text start:0x00232ACC end:0x00232BB8
+
+Code/Game/SceneApp/SceneInitAttachWhitelist.cpp:
+    .text start:0x00232BB8 end:0x00232CF8
+
+Code/Game/SceneApp/SceneInitHasWhitelist.cpp:
+    .text start:0x00232D00 end:0x00232DC0
+
+Code/Game/SceneApp/SceneInitWhitelistNames.cpp:
+    .text start:0x00232DC0 end:0x00232E44
+
+Code/Game/AI/DeleteChargeAttack.cpp:
+    .text start:0x0029DB10 end:0x0029E19C

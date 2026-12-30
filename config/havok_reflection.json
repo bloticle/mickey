@@ -1,0 +1,2897 @@
+{
+  "HkReflection_TYPE_VOID": {
+    "group": "Base",
+    "symbols": {
+      "Name_TYPE_VOID": "lbl_8065AFF0",
+      "Name_TYPE_BOOL": "lbl_8065AFFC",
+      "Name_TYPE_CHAR": "lbl_8065B008",
+      "Name_TYPE_INT8": "lbl_8065B014",
+      "Name_TYPE_UINT8": "lbl_8065B020",
+      "Name_TYPE_INT16": "lbl_8065B02C",
+      "Name_TYPE_UINT16": "lbl_8065B038",
+      "Name_TYPE_INT32": "lbl_8065B044",
+      "Name_TYPE_UINT32": "lbl_8065B050",
+      "Name_TYPE_INT64": "lbl_8065B05C",
+      "Name_TYPE_UINT64": "lbl_8065B068",
+      "Name_TYPE_REAL": "lbl_8065B074",
+      "Name_TYPE_VECTOR4": "lbl_8065B080",
+      "Name_TYPE_QUATERNION": "lbl_8065B090",
+      "Name_TYPE_MATRIX3": "lbl_8065B0A0",
+      "Name_TYPE_ROTATION": "lbl_8065B0B0",
+      "Name_TYPE_QSTRANSFORM": "lbl_8065B0C0",
+      "Name_TYPE_MATRIX4": "lbl_8065B0D4",
+      "Name_TYPE_TRANSFORM": "lbl_8065B0E4",
+      "Name_TYPE_ZERO": "lbl_8065B0F4",
+      "Name_TYPE_POINTER": "lbl_8065B100",
+      "Name_TYPE_FUNCTIONPOINTER": "lbl_8065B110",
+      "Name_TYPE_ARRAY": "lbl_8065B128",
+      "Name_TYPE_INPLACEARRAY": "lbl_8065B134",
+      "Name_TYPE_ENUM": "lbl_8065B148",
+      "Name_TYPE_STRUCT": "lbl_8065B154",
+      "Name_TYPE_SIMPLEARRAY": "lbl_8065B160",
+      "Name_TYPE_HOMOGENEOUSARRAY": "lbl_8065B174",
+      "Name_TYPE_VARIANT": "lbl_8065B18C",
+      "Name_TYPE_CSTRING": "lbl_8065B19C",
+      "Name_TYPE_ULONG": "lbl_8065B1AC",
+      "Name_TYPE_FLAGS": "lbl_8065B1B8",
+      "Name_TYPE_HALF": "lbl_8065B1C4",
+      "Name_TYPE_STRINGPTR": "lbl_8065B1D0",
+      "Name_TYPE_MAX": "lbl_8065B1E0",
+      "Items_TYPE_VOID": "lbl_8065B1F0",
+      "Name_FLAGS_NONE": "lbl_8065B308",
+      "Name_ALIGN_8": "lbl_8065B318",
+      "Name_ALIGN_16": "lbl_8065B320",
+      "Name_NOT_OWNED": "lbl_8065B32C",
+      "Name_SERIALIZE_IGNORED": "lbl_8065B338",
+      "Items_FLAGS_NONE": "lbl_8065B350",
+      "Name_DEPRECATED_SIZE_8": "lbl_8065B378",
+      "Name_DEPRECATED_ENUM_8": "lbl_8065B38C",
+      "Name_DEPRECATED_SIZE_16": "lbl_8065B3A0",
+      "Name_DEPRECATED_ENUM_16": "lbl_8065B3B4",
+      "Name_DEPRECATED_SIZE_32": "lbl_8065B3C8",
+      "Name_DEPRECATED_ENUM_32": "lbl_8065B3DC",
+      "Items_DEPRECATED_SIZE_8": "lbl_8065B3F0",
+      "Name_Type": "lbl_8065B420",
+      "Name_FlagValues": "lbl_8065B428",
+      "Name_DeprecatedFlagValues": "lbl_8065B434",
+      "Enum_Type": "lbl_8065B44C",
+      "Enum_FlagValues": "lbl_8065B460",
+      "Enum_DeprecatedFlagValues": "lbl_8065B474"
+    }
+  },
+  "HkReflection_TYPE_VOID_8065B6F8": {
+    "group": "Base",
+    "symbols": {
+      "Name_TYPE_VOID": "lbl_8065B6F8",
+      "Name_TYPE_BOOL": "lbl_8065B704",
+      "Name_TYPE_CHAR": "lbl_8065B710",
+      "Name_TYPE_INT8": "lbl_8065B71C",
+      "Name_TYPE_UINT8": "lbl_8065B728",
+      "Name_TYPE_INT16": "lbl_8065B734",
+      "Name_TYPE_UINT16": "lbl_8065B740",
+      "Name_TYPE_INT32": "lbl_8065B74C",
+      "Name_TYPE_UINT32": "lbl_8065B758",
+      "Name_TYPE_INT64": "lbl_8065B764",
+      "Name_TYPE_UINT64": "lbl_8065B770",
+      "Name_TYPE_REAL": "lbl_8065B77C",
+      "Name_TYPE_VECTOR4": "lbl_8065B788",
+      "Name_TYPE_QUATERNION": "lbl_8065B798",
+      "Name_TYPE_MATRIX3": "lbl_8065B7A8",
+      "Name_TYPE_ROTATION": "lbl_8065B7B8",
+      "Name_TYPE_QSTRANSFORM": "lbl_8065B7C8",
+      "Name_TYPE_MATRIX4": "lbl_8065B7DC",
+      "Name_TYPE_TRANSFORM": "lbl_8065B7EC",
+      "Name_TYPE_ZERO": "lbl_8065B7FC",
+      "Name_TYPE_POINTER": "lbl_8065B808",
+      "Name_TYPE_FUNCTIONPOINTER": "lbl_8065B818",
+      "Name_TYPE_ARRAY": "lbl_8065B830",
+      "Name_TYPE_INPLACEARRAY": "lbl_8065B83C",
+      "Name_TYPE_ENUM": "lbl_8065B850",
+      "Name_TYPE_STRUCT": "lbl_8065B85C",
+      "Name_TYPE_SIMPLEARRAY": "lbl_8065B868",
+      "Name_TYPE_HOMOGENEOUSARRAY": "lbl_8065B87C",
+      "Name_TYPE_VARIANT": "lbl_8065B894",
+      "Name_TYPE_CSTRING": "lbl_8065B8A4",
+      "Name_TYPE_ULONG": "lbl_8065B8B4",
+      "Name_TYPE_FLAGS": "lbl_8065B8C0",
+      "Name_TYPE_MAX": "lbl_8065B8CC",
+      "Items_TYPE_VOID": "lbl_8065B8D8",
+      "Name_POINTER_OPTIONAL": "lbl_8065B9E0",
+      "Name_POINTER_VOIDSTAR": "lbl_8065B9F4",
+      "Name_ENUM_8": "lbl_8065BA08",
+      "Name_ENUM_16": "lbl_8065BA10",
+      "Name_ENUM_32": "lbl_8065BA18",
+      "Name_ARRAY_RAWDATA": "lbl_8065BA20",
+      "Items_POINTER_OPTIONAL": "lbl_8065BA30",
+      "Name_INVALID": "lbl_8065BA60",
+      "Name_DEFAULT": "lbl_8065BA68",
+      "Name_ABS_MIN": "lbl_8065BA70",
+      "Name_ABS_MAX": "lbl_8065BA78",
+      "Name_SOFT_MIN": "lbl_8065BA80",
+      "Name_SOFT_MAX": "lbl_8065BA8C",
+      "Name_RANGE_MAX": "lbl_8065BA98",
+      "Items_INVALID": "lbl_8065BAA8",
+      "Name_Type": "lbl_8065BAE0",
+      "Name_Flags": "lbl_8065BAE8",
+      "Name_Range": "lbl_8065BAF0"
+    }
+  },
+  "HkReflection_TYPE_VOID_8065BEA8": {
+    "group": "Base",
+    "symbols": {
+      "Name_TYPE_VOID": "lbl_8065BEA8",
+      "Name_TYPE_BOOL": "lbl_8065BEB4",
+      "Name_TYPE_CHAR": "lbl_8065BEC0",
+      "Name_TYPE_INT8": "lbl_8065BECC",
+      "Name_TYPE_UINT8": "lbl_8065BED8",
+      "Name_TYPE_INT16": "lbl_8065BEE4",
+      "Name_TYPE_UINT16": "lbl_8065BEF0",
+      "Name_TYPE_INT32": "lbl_8065BEFC",
+      "Name_TYPE_UINT32": "lbl_8065BF08",
+      "Name_TYPE_INT64": "lbl_8065BF14",
+      "Name_TYPE_UINT64": "lbl_8065BF20",
+      "Name_TYPE_REAL": "lbl_8065BF2C",
+      "Name_TYPE_VECTOR4": "lbl_8065BF38",
+      "Name_TYPE_QUATERNION": "lbl_8065BF48",
+      "Name_TYPE_MATRIX3": "lbl_8065BF58",
+      "Name_TYPE_ROTATION": "lbl_8065BF68",
+      "Name_TYPE_QSTRANSFORM": "lbl_8065BF78",
+      "Name_TYPE_MATRIX4": "lbl_8065BF8C",
+      "Name_TYPE_TRANSFORM": "lbl_8065BF9C",
+      "Name_TYPE_ZERO": "lbl_8065BFAC",
+      "Name_TYPE_POINTER": "lbl_8065BFB8",
+      "Name_TYPE_FUNCTIONPOINTER": "lbl_8065BFC8",
+      "Name_TYPE_ARRAY": "lbl_8065BFE0",
+      "Name_TYPE_INPLACEARRAY": "lbl_8065BFEC",
+      "Name_TYPE_ENUM": "lbl_8065C000",
+      "Name_TYPE_STRUCT": "lbl_8065C00C",
+      "Name_TYPE_SIMPLEARRAY": "lbl_8065C018",
+      "Name_TYPE_HOMOGENEOUSARRAY": "lbl_8065C02C",
+      "Name_TYPE_VARIANT": "lbl_8065C044",
+      "Name_TYPE_CSTRING": "lbl_8065C054",
+      "Name_TYPE_ULONG": "lbl_8065C064",
+      "Name_TYPE_FLAGS": "lbl_8065C070",
+      "Name_TYPE_MAX": "lbl_8065C07C",
+      "Items_TYPE_VOID": "lbl_8065C088",
+      "Name_POINTER_OPTIONAL": "lbl_8065C190",
+      "Name_POINTER_VOIDSTAR": "lbl_8065C1A4",
+      "Name_ENUM_8": "lbl_8065C1B8",
+      "Name_ENUM_16": "lbl_8065C1C0",
+      "Name_ENUM_32": "lbl_8065C1C8",
+      "Name_ARRAY_RAWDATA": "lbl_8065C1D0",
+      "Items_POINTER_OPTIONAL": "lbl_8065C1E0",
+      "Name_INVALID": "lbl_8065C210",
+      "Name_DEFAULT": "lbl_8065C218",
+      "Name_ABS_MIN": "lbl_8065C220",
+      "Name_ABS_MAX": "lbl_8065C228",
+      "Name_SOFT_MIN": "lbl_8065C230",
+      "Name_SOFT_MAX": "lbl_8065C23C",
+      "Name_RANGE_MAX": "lbl_8065C248",
+      "Items_INVALID": "lbl_8065C258",
+      "Name_Type": "lbl_8065C290",
+      "Name_Flags": "lbl_8065C298",
+      "Name_Range": "lbl_8065C2A0"
+    }
+  },
+  "HkReflection_nameMembers": {
+    "group": "Base",
+    "symbols": {
+      "Name_name": "lbl_8065C408",
+      "Name_value": "lbl_8065C410",
+      "Members_hkCustomAttributesAttribute": "lbl_8065C418",
+      "Name_attributes": "lbl_8065C448",
+      "Members_attributes": "lbl_8065C458",
+      "Class_hkCustomAttributesAttribute": "lbl_8070E8F0"
+    }
+  },
+  "HkReflection_hkOstream": {
+    "group": "Base",
+    "symbols": {
+      "Name_writer": "lbl_8065C6D8",
+      "Members_hkOstream": "lbl_8065C6E0",
+      "Class_hkStreamWriter": "lbl_8070EA80",
+      "Name_hkOstream": "lbl_8065C6F8"
+    }
+  },
+  "HkReflection_hkStreamWriter": {
+    "group": "Base",
+    "symbols": {
+      "Name_STREAM_SET": "lbl_8065C7A0",
+      "Name_STREAM_CUR": "lbl_8065C7AC",
+      "Name_STREAM_END": "lbl_8065C7B8",
+      "Items_STREAM_SET": "lbl_8065C7C8",
+      "Name_SeekWhence": "lbl_8065C7E0",
+      "Enum_SeekWhence": "lbl_8065C7EC",
+      "Name_hkStreamWriter": "lbl_8065C800"
+    }
+  },
+  "HkReflection_hkColor": {
+    "group": "Base",
+    "symbols": {
+      "Name_hkColor": "lbl_8065D370",
+      "Name_min": "lbl_8065D378",
+      "Name_max": "lbl_8065D37C",
+      "Members_hkAabb": "lbl_8065D380",
+      "Name_expansionMin": "lbl_8065D3B0",
+      "Name_expansionShift": "lbl_8065D3C0",
+      "Name_expansionMax": "lbl_8065D3D0",
+      "Name_shapeKeyByte": "lbl_8065D3E0",
+      "Members_min": "lbl_8065D3F0"
+    }
+  },
+  "HkReflection_nameMembers_8065D4F0": {
+    "group": "Base",
+    "symbols": {
+      "Name_name": "lbl_8065D4F0",
+      "Members_name": "lbl_8065D4F8",
+      "Name_transform": "lbl_8065D510",
+      "Name_children": "lbl_8065D51C",
+      "Name_parentFrame": "lbl_8065D528",
+      "Name_group": "lbl_8065D534",
+      "Members_transform": "lbl_8065D540",
+      "Class_hkLocalFrame": "lbl_8070EBC0",
+      "Class_8070EBF0": "lbl_8070EBF0"
+    }
+  },
+  "HkReflection_hkSphere": {
+    "group": "Base",
+    "symbols": {
+      "Name_pos": "lbl_8065D5F0",
+      "Members_hkSphere": "lbl_8065D5F8",
+      "Name_hkSphere": "lbl_8065D610",
+      "Name_a": "lbl_8065D620",
+      "Name_b": "lbl_8065D624",
+      "Name_c": "lbl_8065D628",
+      "Name_material": "lbl_8065D62C",
+      "Members_hkGeometryTriangle": "lbl_8065D638",
+      "Name_vertices": "lbl_8065D698",
+      "Name_triangles": "lbl_8065D6A4",
+      "Members_vertices": "lbl_8065D6B0",
+      "Class_hkGeometryTriangle": "lbl_8070ECB0"
+    }
+  },
+  "HkReflection_hkContactPoint": {
+    "group": "Base",
+    "symbols": {
+      "Name_position": "lbl_8065D700",
+      "Name_separatingNormal": "lbl_8065D70C",
+      "Members_hkContactPoint": "lbl_8065D720",
+      "Name_hkContactPoint": "lbl_8065D750",
+      "Name_CONTACT_IS_NEW": "lbl_8065D760",
+      "Name_CONTACT_USES_SOLVER_PATH2": "lbl_8065D770",
+      "Name_CONTACT_BREAKOFF_OBJECT_ID": "lbl_8065D78C",
+      "Name_CONTACT_IS_DISABLED": "lbl_8065D7A8",
+      "Items_CONTACT_IS_NEW": "lbl_8065D7C0",
+      "Name_FlagEnum": "lbl_8065D7E0",
+      "Enum_FlagEnum": "lbl_8065D7EC",
+      "Name_userData": "lbl_8065D800",
+      "Name_friction": "lbl_8065D80C",
+      "Name_restitution": "lbl_8065D818",
+      "Name_maxImpulse": "lbl_8065D824",
+      "Name_flags": "lbl_8065D830",
+      "Members_hkContactPointMaterial": "lbl_8065D838",
+      "Name_hkContactPointMaterial": "lbl_8065D8B0"
+    }
+  },
+  "HkReflection_hkMotionState": {
+    "group": "Base",
+    "symbols": {
+      "Name_transform": "lbl_8065D8D8",
+      "Name_sweptTransform": "lbl_8065D8E4",
+      "Name_deltaAngle": "lbl_8065D8F4",
+      "Name_objectRadius": "lbl_8065D900",
+      "Name_linearDamping": "lbl_8065D910",
+      "Name_angularDamping": "lbl_8065D920",
+      "Name_maxLinearVelocity": "lbl_8065D930",
+      "Name_maxAngularVelocity": "lbl_8065D944",
+      "Name_deactivationClass": "lbl_8065D958",
+      "Members_hkMotionState": "lbl_8065D970",
+      "Class_hkSweptTransform": "lbl_8070B050",
+      "Name_hkMotionState": "lbl_8065DA48"
+    }
+  },
+  "HkReflection_hkMemoryMeshShape": {
+    "group": "Base",
+    "symbols": {
+      "Name_sections": "lbl_8065E0E8",
+      "Name_indices16": "lbl_8065E0F4",
+      "Name_indices32": "lbl_8065E100",
+      "Name_name": "lbl_8065E10C",
+      "Members_hkMemoryMeshShape": "lbl_8065E118",
+      "Class_8070EF00": "lbl_8070EF00",
+      "Name_hkMemoryMeshShape": "lbl_8065E178",
+      "Name_INDEX_TYPE_NONE": "lbl_8065E190",
+      "Name_INDEX_TYPE_UINT16": "lbl_8065E1A0",
+      "Name_INDEX_TYPE_UINT32": "lbl_8065E1B4",
+      "Items_INDEX_TYPE_NONE": "lbl_8065E1C8",
+      "Name_PRIMITIVE_TYPE_UNKNOWN": "lbl_8065E1E0",
+      "Name_PRIMITIVE_TYPE_POINT_LIST": "lbl_8065E1F8",
+      "Name_PRIMITIVE_TYPE_LINE_LIST": "lbl_8065E214",
+      "Name_PRIMITIVE_TYPE_TRIANGLE_LIST": "lbl_8065E230",
+      "Name_PRIMITIVE_TYPE_TRIANGLE_STRIP": "lbl_8065E250",
+      "Items_PRIMITIVE_TYPE_UNKNOWN": "lbl_8065E270",
+      "Name_MeshSectionIndexType": "lbl_8065E298",
+      "Name_PrimitiveType": "lbl_8065E2B0",
+      "Enum_MeshSectionIndexType": "lbl_8065E2C0",
+      "Enum_PrimitiveType": "lbl_8065E2D4"
+    }
+  },
+  "HkReflection_ACCESS_INDICES": {
+    "group": "Base",
+    "symbols": {
+      "Items_ACCESS_INDICES": "lbl_8065E3A8",
+      "Name_ACCESS_INDICES": "lbl_8065E37C",
+      "Name_ACCESS_VERTEX_BUFFER": "lbl_8065E38C",
+      "Name_AccessFlags": "lbl_8065E3B8",
+      "Enum_AccessFlags": "lbl_8065E3C4"
+    }
+  },
+  "HkReflection_hkMeshVertexBuffer": {
+    "group": "Base",
+    "symbols": {
+      "Name_ACCESS_READ": "lbl_8065E418",
+      "Name_ACCESS_WRITE": "lbl_8065E424",
+      "Name_ACCESS_READ_WRITE": "lbl_8065E434",
+      "Name_ACCESS_WRITE_DISCARD": "lbl_8065E448",
+      "Name_ACCESS_ELEMENT_ARRAY": "lbl_8065E460",
+      "Items_ACCESS_READ": "lbl_8065E478",
+      "Name_RESULT_FAILURE": "lbl_8065E4A0",
+      "Name_RESULT_SUCCESS": "lbl_8065E4B0",
+      "Name_RESULT_IN_USE": "lbl_8065E4C0",
+      "Items_RESULT_FAILURE": "lbl_8065E4D0",
+      "Name_Flags": "lbl_8065E4E8",
+      "Name_LockResult": "lbl_8065E4F0",
+      "Enum_Flags": "lbl_8065E500",
+      "Name_hkMeshVertexBuffer": "lbl_8065E528"
+    }
+  },
+  "HkReflection_hkAlignSceneToNodeOptions": {
+    "group": "Scene",
+    "symbols": {
+      "Name_invert": "lbl_8065EB38",
+      "Name_transformPositionX": "lbl_8065EB40",
+      "Name_transformPositionY": "lbl_8065EB54",
+      "Name_transformPositionZ": "lbl_8065EB68",
+      "Name_transformRotation": "lbl_8065EB7C",
+      "Name_transformScale": "lbl_8065EB90",
+      "Name_transformSkew": "lbl_8065EBA0",
+      "Name_keyframe": "lbl_8065EBB0",
+      "Name_nodeName": "lbl_8065EBBC",
+      "Members_hkAlignSceneToNodeOptions": "lbl_8065EBC8",
+      "Name_hkAlignSceneToNodeOptions": "lbl_8065ECA0"
+    }
+  },
+  "HkReflection_hkxAnimatedQuaternion": {
+    "group": "Scene",
+    "symbols": {
+      "Name_quaternions": "lbl_8065ED10",
+      "Members_hkxAnimatedQuaternion": "lbl_8065ED20",
+      "Name_hkxAnimatedQuaternion": "lbl_8065ED38"
+    }
+  },
+  "HkReflection_hkxAnimatedVector": {
+    "group": "Scene",
+    "symbols": {
+      "Name_hkxAnimatedVector": "lbl_8065ED60",
+      "Name_HINT_NONE": "lbl_8065ED78",
+      "Name_HINT_IGNORE": "lbl_8065ED84",
+      "Name_HINT_TRANSFORM": "lbl_8065ED90",
+      "Name_HINT_SCALE": "lbl_8065EDA0",
+      "Name_HINT_TRANSFORM_AND_SCALE": "lbl_8065EDAC",
+      "Name_HINT_FLIP": "lbl_8065EDC8",
+      "Items_HINT_NONE": "lbl_8065EDD8",
+      "Name_Hint": "lbl_8065EE08",
+      "Enum_Hint": "lbl_8065EE10",
+      "Name_name": "lbl_8065EE24",
+      "Name_value": "lbl_8065EE2C",
+      "Members_hkxAttribute": "lbl_8065EE38",
+      "Class_hkReferencedObject": "lbl_8070E2C0",
+      "Name_hkxAttribute": "lbl_8065EE68",
+      "Name_name_8065EE78": "lbl_8065EE78",
+      "Name_attributes": "lbl_8065EE80",
+      "Members_hkxAttributeGroup": "lbl_8065EE90",
+      "Class_hkxAttribute": "lbl_8070F190",
+      "Name_hkxAttributeGroup": "lbl_8065EEC0",
+      "Name_attributeGroups": "lbl_8065EED8",
+      "Members_hkxAttributeHolder": "lbl_8065EEE8",
+      "Class_hkxAttributeGroup": "lbl_8070F1D0",
+      "Name_hkxAttributeHolder": "lbl_8065EF00",
+      "Name_bools": "lbl_8065EF18",
+      "Name_times": "lbl_8065EF20",
+      "Members_hkxSparselyAnimatedBool": "lbl_8065EF28",
+      "Name_hkxSparselyAnimatedBool": "lbl_8065EF58"
+    }
+  },
+  "HkReflection_hkxSparselyAnimatedInt": {
+    "group": "Scene",
+    "symbols": {
+      "Name_ints": "lbl_8065F020",
+      "Name_times": "lbl_8065F028",
+      "Members_hkxSparselyAnimatedInt": "lbl_8065F030",
+      "Name_hkxSparselyAnimatedInt": "lbl_8065F060",
+      "Name_strings": "lbl_8065F078",
+      "Name_times_8065F080": "lbl_8065F080",
+      "Members_hkxSparselyAnimatedString": "lbl_8065F088",
+      "Name_hkxSparselyAnimatedString": "lbl_8065F0B8",
+      "Name_from": "lbl_8065F0D8",
+      "Name_focus": "lbl_8065F0E0",
+      "Name_up": "lbl_8065F0E8",
+      "Name_fov": "lbl_8065F0EC",
+      "Name_far": "lbl_8065F0F0",
+      "Name_near": "lbl_8065F0F4",
+      "Name_leftHanded": "lbl_8065F0FC",
+      "Members_hkxCamera": "lbl_8065F108",
+      "Name_hkxCamera": "lbl_8065F1B0",
+      "Name_name": "lbl_8065F1C0",
+      "Name_value": "lbl_8065F1C8",
+      "Members_hkxEnvironmentVariable": "lbl_8065F1D0",
+      "Name_variables": "lbl_8065F200",
+      "Members_variables": "lbl_8065F210",
+      "Class_hkxEnvironmentVariable": "lbl_8070F410"
+    }
+  },
+  "HkReflection_timeMembers": {
+    "group": "Scene",
+    "symbols": {
+      "Name_time": "lbl_8065F250",
+      "Name_description": "lbl_8065F258",
+      "Members_hkxNodeAnnotationData": "lbl_8065F268",
+      "Name_name": "lbl_8065F298",
+      "Name_object": "lbl_8065F2A0",
+      "Name_keyFrames": "lbl_8065F2A8",
+      "Name_children": "lbl_8065F2B4",
+      "Name_annotations": "lbl_8065F2C0",
+      "Name_userProperties": "lbl_8065F2CC",
+      "Name_selected": "lbl_8065F2DC",
+      "Members_name": "lbl_8065F2E8",
+      "Class_hkReferencedObject": "lbl_8070E2C0",
+      "Class_8070F4D0": "lbl_8070F4D0",
+      "Class_hkxNodeAnnotationData": "lbl_8070F490"
+    }
+  },
+  "HkReflection_POINT_LIGHT": {
+    "group": "Scene",
+    "symbols": {
+      "Name_POINT_LIGHT": "lbl_8065F3B0",
+      "Name_DIRECTIONAL_LIGHT": "lbl_8065F3BC",
+      "Name_SPOT_LIGHT": "lbl_8065F3D0",
+      "Items_POINT_LIGHT": "lbl_8065F3E0",
+      "Name_LightType": "lbl_8065F3F8",
+      "Enum_LightType": "lbl_8065F404"
+    }
+  },
+  "HkReflection_hkxLight": {
+    "group": "Scene",
+    "symbols": {
+      "Name_hkxLight": "lbl_8065F448",
+      "Name_TEX_UNKNOWN": "lbl_8065F458",
+      "Name_TEX_DIFFUSE": "lbl_8065F464",
+      "Name_TEX_REFLECTION": "lbl_8065F470",
+      "Name_TEX_BUMP": "lbl_8065F480",
+      "Name_TEX_NORMAL": "lbl_8065F48C",
+      "Name_TEX_DISPLACEMENT": "lbl_8065F498",
+      "Name_TEX_SPECULAR": "lbl_8065F4AC",
+      "Name_TEX_SPECULARANDGLOSS": "lbl_8065F4BC",
+      "Name_TEX_OPACITY": "lbl_8065F4D4",
+      "Name_TEX_EMISSIVE": "lbl_8065F4E0",
+      "Name_TEX_REFRACTION": "lbl_8065F4F0",
+      "Name_TEX_GLOSS": "lbl_8065F500",
+      "Name_TEX_NOTEXPORTED": "lbl_8065F510",
+      "Items_TEX_UNKNOWN": "lbl_8065F520",
+      "Name_TextureType": "lbl_8065F588",
+      "Enum_TextureType": "lbl_8065F594"
+    }
+  },
+  "HkReflection_EFFECT_TYPE_INVALID": {
+    "group": "Scene",
+    "symbols": {
+      "Name_EFFECT_TYPE_INVALID": "lbl_8065F738",
+      "Name_EFFECT_TYPE_UNKNOWN": "lbl_8065F74C",
+      "Name_EFFECT_TYPE_HLSL_FX_INLINE": "lbl_8065F760",
+      "Name_EFFECT_TYPE_CG_FX_INLINE": "lbl_8065F77C",
+      "Name_EFFECT_TYPE_HLSL_FX_FILENAME": "lbl_8065F798",
+      "Name_EFFECT_TYPE_CG_FX_FILENAME": "lbl_8065F7B8",
+      "Name_EFFECT_TYPE_MAX_ID": "lbl_8065F7D4",
+      "Items_EFFECT_TYPE_INVALID": "lbl_8065F7E8",
+      "Name_EffectType": "lbl_8065F820",
+      "Enum_EffectType": "lbl_8065F82C"
+    }
+  },
+  "HkReflection_hkxMaterialEffect": {
+    "group": "Scene",
+    "symbols": {
+      "Name_hkxMaterialEffect": "lbl_8065F858",
+      "Name_EFFECT_TYPE_INVALID": "lbl_8065F870",
+      "Name_EFFECT_TYPE_UNKNOWN": "lbl_8065F884",
+      "Name_EFFECT_TYPE_HLSL_INLINE": "lbl_8065F898",
+      "Name_EFFECT_TYPE_CG_INLINE": "lbl_8065F8B0",
+      "Name_EFFECT_TYPE_HLSL_FILENAME": "lbl_8065F8C8",
+      "Name_EFFECT_TYPE_CG_FILENAME": "lbl_8065F8E8",
+      "Name_EFFECT_TYPE_MAX_ID": "lbl_8065F900",
+      "Items_EFFECT_TYPE_INVALID": "lbl_8065F918",
+      "Name_ShaderType": "lbl_8065F950",
+      "Enum_ShaderType": "lbl_8065F95C"
+    }
+  },
+  "HkReflection_hkxMaterialShader": {
+    "group": "Scene",
+    "symbols": {
+      "Name_hkxMaterialShader": "lbl_8065F9B8",
+      "Name_shaders": "lbl_8065F9D0",
+      "Members_hkxMaterialShaderSet": "lbl_8065F9D8",
+      "Class_hkxMaterialShader": "lbl_8070F610",
+      "Name_hkxMaterialShaderSet": "lbl_8065F9F0",
+      "Name_filename": "lbl_8065FA08",
+      "Name_name": "lbl_8065FA14",
+      "Name_originalFilename": "lbl_8065FA1C",
+      "Members_hkxTextureFile": "lbl_8065FA30",
+      "Name_hkxTextureFile": "lbl_8065FA78",
+      "Name_fileType": "lbl_8065FA88",
+      "Name_data": "lbl_8065FA94",
+      "Name_name_8065FA9C": "lbl_8065FA9C",
+      "Name_originalFilename_8065FAA4": "lbl_8065FAA4",
+      "Members_hkxTextureInplace": "lbl_8065FAB8",
+      "Name_hkxTextureInplace": "lbl_8065FB18",
+      "Name_selectedEdges": "lbl_8065FB30",
+      "Members_hkxEdgeSelectionChannel": "lbl_8065FB40",
+      "Name_hkxEdgeSelectionChannel": "lbl_8065FB58",
+      "Name_selectedTriangles": "lbl_8065FB70",
+      "Members_hkxTriangleSelectionChannel": "lbl_8065FB88",
+      "Name_hkxTriangleSelectionChannel": "lbl_8065FBA0"
+    }
+  },
+  "HkReflection_hkxVertexIntDataChannel": {
+    "group": "Scene",
+    "symbols": {
+      "Name_perVertexInts": "lbl_8065FC60",
+      "Members_hkxVertexIntDataChannel": "lbl_8065FC70",
+      "Name_hkxVertexIntDataChannel": "lbl_8065FC88",
+      "Name_selectedVertices": "lbl_8065FCA0",
+      "Members_hkxVertexSelectionChannel": "lbl_8065FCB8",
+      "Name_hkxVertexSelectionChannel": "lbl_8065FCD0",
+      "Name_perVertexVectors": "lbl_8065FCF0",
+      "Members_hkxVertexVectorDataChannel": "lbl_8065FD08",
+      "Name_hkxVertexVectorDataChannel": "lbl_8065FD20",
+      "Name_INDEX_TYPE_INVALID": "lbl_8065FD40",
+      "Name_INDEX_TYPE_TRI_LIST": "lbl_8065FD54",
+      "Name_INDEX_TYPE_TRI_STRIP": "lbl_8065FD68",
+      "Name_INDEX_TYPE_TRI_FAN": "lbl_8065FD80",
+      "Name_INDEX_TYPE_MAX_ID": "lbl_8065FD94",
+      "Items_INDEX_TYPE_INVALID": "lbl_8065FDA8",
+      "Name_IndexType": "lbl_8065FDD0",
+      "Enum_IndexType": "lbl_8065FDDC"
+    }
+  },
+  "HkReflection_hkxIndexBuffer": {
+    "group": "Scene",
+    "symbols": {
+      "Name_hkxIndexBuffer": "lbl_8065FE30",
+      "Name_name": "lbl_8065FE40",
+      "Name_className": "lbl_8065FE48",
+      "Members_hkxMeshUserChannelInfo": "lbl_8065FE58",
+      "Name_sections": "lbl_8065FE88",
+      "Name_userChannelInfos": "lbl_8065FE94",
+      "Members_sections": "lbl_8065FEA8",
+      "Class_hkxMeshSection": "lbl_8070F950",
+      "Class_hkxMeshUserChannelInfo": "lbl_8070F8D0"
+    }
+  },
+  "HkReflection_hkxMeshSection": {
+    "group": "Scene",
+    "symbols": {
+      "Name_vertexBuffer": "lbl_8065FEF8",
+      "Name_indexBuffers": "lbl_8065FF08",
+      "Name_material": "lbl_8065FF18",
+      "Name_userChannels": "lbl_8065FF24",
+      "Members_hkxMeshSection": "lbl_8065FF38",
+      "Class_8070F9D0": "lbl_8070F9D0",
+      "Class_hkxIndexBuffer": "lbl_8070F890",
+      "Class_8070F590": "lbl_8070F590",
+      "Class_hkReferencedObject": "lbl_8070E2C0",
+      "Name_hkxMeshSection": "lbl_8065FF98",
+      "Name_vectorData": "lbl_8065FFA8",
+      "Name_floatData": "lbl_8065FFB4",
+      "Name_uint32Data": "lbl_8065FFC0",
+      "Name_uint16Data": "lbl_8065FFCC",
+      "Name_uint8Data": "lbl_8065FFD8",
+      "Name_numVerts": "lbl_8065FFE4",
+      "Name_vectorStride": "lbl_8065FFF0",
+      "Name_floatStride": "lbl_80660000",
+      "Name_uint32Stride": "lbl_8066000C",
+      "Name_uint16Stride": "lbl_8066001C",
+      "Name_uint8Stride": "lbl_8066002C",
+      "Members_hkxVertexBufferVertexData": "lbl_80660038",
+      "Name_data": "lbl_80660140",
+      "Name_desc": "lbl_80660148",
+      "Members_data": "lbl_80660150",
+      "Class_hkxVertexBufferVertexData": "lbl_8070F990",
+      "Class_8070FA50": "lbl_8070FA50"
+    }
+  },
+  "HkReflection_HKX_DT_NONE": {
+    "group": "Scene",
+    "symbols": {
+      "Name_HKX_DT_NONE": "lbl_806601B0",
+      "Name_HKX_DT_UINT8": "lbl_806601BC",
+      "Name_HKX_DT_INT16": "lbl_806601CC",
+      "Name_HKX_DT_UINT32": "lbl_806601DC",
+      "Name_HKX_DT_FLOAT": "lbl_806601EC",
+      "Name_HKX_DT_FLOAT2": "lbl_806601FC",
+      "Name_HKX_DT_FLOAT3": "lbl_8066020C",
+      "Name_HKX_DT_FLOAT4": "lbl_8066021C",
+      "Items_HKX_DT_NONE": "lbl_80660230",
+      "Name_HKX_DU_NONE": "lbl_80660270",
+      "Name_HKX_DU_POSITION": "lbl_80660280",
+      "Name_HKX_DU_COLOR": "lbl_80660290",
+      "Name_HKX_DU_NORMAL": "lbl_806602A0",
+      "Name_HKX_DU_TANGENT": "lbl_806602B0",
+      "Name_HKX_DU_BINORMAL": "lbl_806602C0",
+      "Name_HKX_DU_TEXCOORD": "lbl_806602D0",
+      "Name_HKX_DU_BLENDWEIGHTS": "lbl_806602E0",
+      "Name_HKX_DU_BLENDINDICES": "lbl_806602F4",
+      "Name_HKX_DU_USERDATA": "lbl_80660308",
+      "Items_HKX_DU_NONE": "lbl_80660318",
+      "Name_DataType": "lbl_80660368",
+      "Name_DataUsage": "lbl_80660374",
+      "Enum_DataType": "lbl_80660380",
+      "Enum_DataUsage": "lbl_80660394"
+    }
+  },
+  "HkReflection_declsMembers": {
+    "group": "Scene",
+    "symbols": {
+      "Name_decls": "lbl_806603D0",
+      "Members_decls": "lbl_806603D8",
+      "Class_hkxVertexDescriptionElementDecl": "lbl_8070FA10"
+    }
+  },
+  "HkReflection_modellerMembers": {
+    "group": "Scene",
+    "symbols": {
+      "Name_modeller": "lbl_80660428",
+      "Name_asset": "lbl_80660434",
+      "Name_sceneLength": "lbl_8066043C",
+      "Name_rootNode": "lbl_80660448",
+      "Name_selectionSets": "lbl_80660454",
+      "Name_cameras": "lbl_80660468",
+      "Name_lights": "lbl_80660470",
+      "Name_meshes": "lbl_80660478",
+      "Name_materials": "lbl_80660480",
+      "Name_inplaceTextures": "lbl_80660490",
+      "Name_externalTextures": "lbl_806604A0",
+      "Name_skinBindings": "lbl_806604B4",
+      "Name_appliedTransform": "lbl_806604C4",
+      "Members_hkxScene": "lbl_806604D8",
+      "Class_8070F4D0": "lbl_8070F4D0",
+      "Class_hkxNodeSelectionSet": "lbl_8070FAD0",
+      "Class_hkxCamera": "lbl_8070F3D0",
+      "Class_hkxLight": "lbl_8070F510",
+      "Class_8070F910": "lbl_8070F910",
+      "Class_8070F590": "lbl_8070F590",
+      "Class_hkxTextureInplace": "lbl_8070F6D0",
+      "Class_hkxTextureFile": "lbl_8070F690",
+      "Class_hkxSkinBinding": "lbl_8070FB10"
+    }
+  },
+  "HkReflection_hkxNodeSelectionSet": {
+    "group": "Scene",
+    "symbols": {
+      "Name_selectedNodes": "lbl_80660680",
+      "Name_name": "lbl_80660690",
+      "Members_hkxNodeSelectionSet": "lbl_80660698",
+      "Class_8070F4D0": "lbl_8070F4D0",
+      "Name_hkxNodeSelectionSet": "lbl_806606C8",
+      "Name_mesh": "lbl_806606E0",
+      "Name_mapping": "lbl_806606E8",
+      "Name_bindPose": "lbl_806606F0",
+      "Name_initSkinTransform": "lbl_806606FC",
+      "Members_hkxSkinBinding": "lbl_80660710",
+      "Class_8070F910": "lbl_8070F910",
+      "Name_hkxSkinBinding": "lbl_80660770",
+      "Name_hkObjectCopier": "lbl_80660780"
+    }
+  },
+  "HkReflection_hkStreamWriter_806610B8": {
+    "group": "Scene",
+    "symbols": {
+      "Name_hkStreamWriter": "lbl_806610B8",
+      "Members_magic": "lbl_806610C8",
+      "Name_magic": "lbl_806611D0",
+      "Name_userTag": "lbl_806611D6",
+      "Name_fileVersion": "lbl_806611DE",
+      "Name_layoutRules": "lbl_806611EA",
+      "Name_numSections": "lbl_806611F6",
+      "Name_contentsSectionIndex": "lbl_80661202",
+      "Name_contentsSectionOffset": "lbl_80661217",
+      "Name_contentsClassNameSectionIndex": "lbl_8066122D",
+      "Name_contentsClassNameSectionOffset": "lbl_8066124B",
+      "Name_contentsVersion": "lbl_8066126A",
+      "Name_pad": "lbl_8066127A"
+    }
+  },
+  "HkReflection_sectionTagMembers": {
+    "group": "Scene",
+    "symbols": {
+      "Members_sectionTag": "lbl_80661290",
+      "Name_sectionTag": "lbl_80661368",
+      "Name_nullByte": "lbl_80661373",
+      "Name_absoluteDataStart": "lbl_8066137C",
+      "Name_localFixupsOffset": "lbl_8066138E",
+      "Name_globalFixupsOffset": "lbl_806613A0",
+      "Name_virtualFixupsOffset": "lbl_806613B3",
+      "Name_exportsOffset": "lbl_806613C7",
+      "Name_importsOffset": "lbl_806613D5",
+      "Name_endOffset": "lbl_806613E3"
+    }
+  },
+  "HkReflection_nameMembers_80662250": {
+    "group": "Scene",
+    "symbols": {
+      "Members_name": "lbl_80662250",
+      "Name_name": "lbl_806622B0",
+      "Name_className": "lbl_806622B5",
+      "Name_variant": "lbl_806622BF",
+      "Class_hkReferencedObject": "lbl_8070E2C0",
+      "Members_namedVariants": "lbl_80662298",
+      "Name_namedVariants": "lbl_806622C7",
+      "Class_8070FE40": "lbl_8070FE40"
+    }
+  },
+  "HkReflection_POLAR32": {
+    "group": "Scene",
+    "symbols": {
+      "Name_POLAR32": "lbl_80662DB8",
+      "Name_THREECOMP40": "lbl_80662DC0",
+      "Name_THREECOMP48": "lbl_80662DCC",
+      "Name_THREECOMP24": "lbl_80662DD8",
+      "Name_STRAIGHT16": "lbl_80662DE4",
+      "Name_UNCOMPRESSED": "lbl_80662DF0",
+      "Items_POLAR32": "lbl_80662E00",
+      "Name_BITS8": "lbl_80662E30",
+      "Name_BITS16": "lbl_80662E38",
+      "Items_BITS8": "lbl_80662E40",
+      "Name_RotationQuantization": "lbl_80662E50",
+      "Name_ScalarQuantization": "lbl_80662E68",
+      "Enum_RotationQuantization": "lbl_80662E80",
+      "Enum_ScalarQuantization": "lbl_80662E94"
+    }
+  },
+  "HkReflection_hkaAnimationPreviewColorContainer": {
+    "group": "Animation",
+    "symbols": {
+      "Name_previewColor": "lbl_80663280",
+      "Members_hkaAnimationPreviewColorContainer": "lbl_80663290",
+      "Name_hkaAnimationPreviewColorContainer": "lbl_806632A8"
+    }
+  },
+  "HkReflection_NORMAL": {
+    "group": "Animation",
+    "symbols": {
+      "Name_NORMAL": "lbl_806632D8",
+      "Name_ADDITIVE": "lbl_806632E0",
+      "Items_NORMAL": "lbl_806632F0",
+      "Name_BlendHint": "lbl_80663300",
+      "Enum_BlendHint": "lbl_8066330C"
+    }
+  },
+  "HkReflection_HK_UNKNOWN_ANIMATION": {
+    "group": "Animation",
+    "symbols": {
+      "Name_HK_UNKNOWN_ANIMATION": "lbl_806633A0",
+      "Name_HK_INTERLEAVED_ANIMATION": "lbl_806633B8",
+      "Name_HK_DELTA_COMPRESSED_ANIMATION": "lbl_806633D4",
+      "Name_HK_WAVELET_COMPRESSED_ANIMATION": "lbl_806633F8",
+      "Name_HK_MIRRORED_ANIMATION": "lbl_80663418",
+      "Name_HK_SPLINE_COMPRESSED_ANIMATION": "lbl_80663430",
+      "Items_HK_UNKNOWN_ANIMATION": "lbl_80663450",
+      "Name_AnimationType": "lbl_80663480"
+    }
+  },
+  "HkReflection_timeMembers_80663520": {
+    "group": "Animation",
+    "symbols": {
+      "Name_time": "lbl_80663520",
+      "Name_text": "lbl_80663528",
+      "Members_hkaAnnotationTrackAnnotation": "lbl_80663530",
+      "Name_trackName": "lbl_80663560",
+      "Name_annotations": "lbl_8066356C",
+      "Members_trackName": "lbl_80663578",
+      "Class_hkaAnnotationTrackAnnotation": "lbl_807101F0"
+    }
+  },
+  "HkReflection_mappingMembers": {
+    "group": "Animation",
+    "symbols": {
+      "Name_mapping": "lbl_806635D8",
+      "Members_hkaMeshBindingMapping": "lbl_806635E0",
+      "Name_mesh": "lbl_806635F8",
+      "Name_originalSkeletonName": "lbl_80663600",
+      "Name_skeleton": "lbl_80663618",
+      "Name_mappings": "lbl_80663624",
+      "Name_boneFromSkinMeshTransforms": "lbl_80663630",
+      "Members_mesh": "lbl_80663650",
+      "Class_8070F910": "lbl_8070F910",
+      "Class_80710530": "lbl_80710530",
+      "Class_hkaMeshBindingMapping": "lbl_80710270"
+    }
+  },
+  "HkReflection_hkaSkeletonMapper": {
+    "group": "Animation",
+    "symbols": {
+      "Name_NO_CONSTRAINTS": "lbl_80663950",
+      "Name_REFERENCE_POSE": "lbl_80663960",
+      "Name_CURRENT_POSE": "lbl_80663970",
+      "Items_NO_CONSTRAINTS": "lbl_80663980",
+      "Name_ConstraintSource": "lbl_80663998",
+      "Enum_ConstraintSource": "lbl_806639AC",
+      "Name_mapping": "lbl_806639C0",
+      "Members_hkaSkeletonMapper": "lbl_806639C8",
+      "Class_807103C0": "lbl_807103C0",
+      "Name_hkaSkeletonMapper": "lbl_806639E0",
+      "Name_HK_RAGDOLL_MAPPING": "lbl_806639F8",
+      "Name_HK_RETARGETING_MAPPING": "lbl_80663A0C",
+      "Items_HK_RAGDOLL_MAPPING": "lbl_80663A28",
+      "Name_MappingType": "lbl_80663A38",
+      "Enum_MappingType": "lbl_80663A44"
+    }
+  },
+  "HkReflection_hkaDefaultAnimatedReferenceFrame": {
+    "group": "Animation",
+    "symbols": {
+      "Name_up": "lbl_80663DF0",
+      "Name_forward": "lbl_80663DF8",
+      "Name_duration": "lbl_80663E00",
+      "Name_referenceFrameSamples": "lbl_80663E0C",
+      "Members_hkaDefaultAnimatedReferenceFrame": "lbl_80663E28",
+      "Name_hkaDefaultAnimatedReferenceFrame": "lbl_80663E88",
+      "Name_hkaAnimatedReferenceFrame": "lbl_80663EB0"
+    }
+  },
+  "HkReflection_hkaBoneAttachment": {
+    "group": "Animation",
+    "symbols": {
+      "Name_originalSkeletonName": "lbl_80663F10",
+      "Name_boneFromAttachment": "lbl_80663F28",
+      "Name_attachment": "lbl_80663F3C",
+      "Name_name": "lbl_80663F48",
+      "Name_boneIndex": "lbl_80663F50",
+      "Members_hkaBoneAttachment": "lbl_80663F60",
+      "Class_hkReferencedObject": "lbl_8070E2C0",
+      "Name_hkaBoneAttachment": "lbl_80663FD8",
+      "Name_name_80663FF0": "lbl_80663FF0",
+      "Name_lockTranslation": "lbl_80663FF8",
+      "Members_hkaBone": "lbl_80664008",
+      "Name_hkaBone": "lbl_80664038"
+    }
+  },
+  "HkReflection_localFrameMembers": {
+    "group": "Animation",
+    "symbols": {
+      "Name_localFrame": "lbl_80664070",
+      "Name_boneIndex": "lbl_8066407C",
+      "Members_hkaSkeletonLocalFrameOnBone": "lbl_80664088",
+      "Class_hkLocalFrame": "lbl_8070EBC0",
+      "Name_name": "lbl_806640B8",
+      "Name_parentIndices": "lbl_806640C0",
+      "Name_bones": "lbl_806640D0",
+      "Name_referencePose": "lbl_806640D8",
+      "Name_floatSlots": "lbl_806640E8",
+      "Name_localFrames": "lbl_806640F4",
+      "Members_name": "lbl_80664100",
+      "Class_hkaBone": "lbl_807104B0",
+      "Class_hkaSkeletonLocalFrameOnBone": "lbl_807104F0"
+    }
+  },
+  "HkReflection_hkaAnimationContainer": {
+    "group": "Animation",
+    "symbols": {
+      "Name_skeletons": "lbl_80664268",
+      "Name_animations": "lbl_80664274",
+      "Name_bindings": "lbl_80664280",
+      "Name_attachments": "lbl_8066428C",
+      "Name_skins": "lbl_80664298",
+      "Members_hkaAnimationContainer": "lbl_806642A0",
+      "Class_80710530": "lbl_80710530",
+      "Class_hkaAnimation": "lbl_807101C0",
+      "Class_hkaAnimationBinding": "lbl_80710180",
+      "Class_hkaBoneAttachment": "lbl_80710470",
+      "Class_807102B0": "lbl_807102B0",
+      "Name_hkaAnimationContainer": "lbl_80664318"
+    }
+  },
+  "HkReflection_ATTACHMENT_TYPE_KEYFRAME_RIGID_BODY": {
+    "group": "Animation",
+    "symbols": {
+      "Name_ATTACHMENT_TYPE_KEYFRAME_RIGID_BODY": "lbl_80664488",
+      "Name_ATTACHMENT_TYPE_BALL_SOCKET_CONSTRAINT": "lbl_806644AC",
+      "Name_ATTACHMENT_TYPE_RAGDOLL_CONSTRAINT": "lbl_806644D4",
+      "Name_ATTACHMENT_TYPE_SET_WORLD_FROM_MODEL": "lbl_806644F8",
+      "Name_ATTACHMENT_TYPE_NONE": "lbl_80664520",
+      "Items_ATTACHMENT_TYPE_KEYFRAME_RIGID_BODY": "lbl_80664538",
+      "Name_AttachmentType": "lbl_80664560"
+    }
+  },
+  "HkReflection_ROLE_DEFAULT": {
+    "group": "Animation",
+    "symbols": {
+      "Name_ROLE_DEFAULT": "lbl_80664CD0",
+      "Name_ROLE_FILE_NAME": "lbl_80664CE0",
+      "Name_ROLE_BONE_INDEX": "lbl_80664CF0",
+      "Name_ROLE_BONE_INDEX_MAP": "lbl_80664D00",
+      "Name_ROLE_EVENT_ID": "lbl_80664D14",
+      "Name_ROLE_VARIABLE_INDEX": "lbl_80664D24",
+      "Name_ROLE_ATTRIBUTE_INDEX": "lbl_80664D38",
+      "Name_ROLE_TIME": "lbl_80664D50",
+      "Items_ROLE_DEFAULT": "lbl_80664D60",
+      "Name_FLAG_NONE": "lbl_80664DA0",
+      "Name_FLAG_RAGDOLL": "lbl_80664DAC",
+      "Name_FLAG_NORMALIZED": "lbl_80664DC0",
+      "Name_FLAG_NOT_VARIABLE": "lbl_80664DD0",
+      "Name_FLAG_HIDDEN": "lbl_80664DE4",
+      "Name_FLAG_OUTPUT": "lbl_80664DF0",
+      "Name_FLAG_NOT_CHARACTER_PROPERTY": "lbl_80664DFC",
+      "Items_FLAG_NONE": "lbl_80664E18",
+      "Name_Role": "lbl_80664E50",
+      "Name_RoleFlags": "lbl_80664E58",
+      "Enum_Role": "lbl_80664E68",
+      "Enum_RoleFlags": "lbl_80664E7C"
+    }
+  },
+  "HkReflection_VARIABLE_MODE_DISCARD_WHEN_INACTIVE": {
+    "group": "Animation",
+    "symbols": {
+      "Name_VARIABLE_MODE_DISCARD_WHEN_INACTIVE": "lbl_806651A0",
+      "Name_VARIABLE_MODE_MAINTAIN_MEMORY_WHEN_INACTIVE": "lbl_806651C4",
+      "Name_VARIABLE_MODE_MAINTAIN_VALUES_WHEN_INACTIVE": "lbl_806651F0",
+      "Items_VARIABLE_MODE_DISCARD_WHEN_INACTIVE": "lbl_80665220",
+      "Name_VariableMode": "lbl_80665238"
+    }
+  },
+  "HkReflection_hkbBehaviorGraph": {
+    "group": "Animation",
+    "symbols": {
+      "Name_hkbBehaviorGraph": "lbl_80665418",
+      "Name_attributeDefaults": "lbl_80665430",
+      "Name_variableInfos": "lbl_80665444",
+      "Name_characterPropertyInfos": "lbl_80665454",
+      "Name_eventInfos": "lbl_8066546C",
+      "Name_wordMinVariableValues": "lbl_80665478",
+      "Name_wordMaxVariableValues": "lbl_80665490",
+      "Name_variableInitialValues": "lbl_806654A8",
+      "Name_stringData": "lbl_806654C0",
+      "Members_hkbBehaviorGraphData": "lbl_806654D0",
+      "Class_hkbVariableInfo": "lbl_807125A0",
+      "Class_hkbEventInfo": "lbl_80710A90",
+      "Class_hkbVariableValue": "lbl_807125E0",
+      "Class_hkbVariableValueSet": "lbl_80712620",
+      "Class_hkbBehaviorGraphStringData": "lbl_80710710",
+      "Name_hkbBehaviorGraphData": "lbl_80665590",
+      "Name_eventNames": "lbl_806655A8",
+      "Name_attributeNames": "lbl_806655B4",
+      "Name_variableNames": "lbl_806655C4",
+      "Name_characterPropertyNames": "lbl_806655D4",
+      "Members_hkbBehaviorGraphStringData": "lbl_806655F0",
+      "Name_hkbBehaviorGraphStringData": "lbl_80665650"
+    }
+  },
+  "HkReflection_hkbBoneIndexArray": {
+    "group": "Behavior",
+    "symbols": {
+      "Name_boneIndices": "lbl_806656D0",
+      "Members_hkbBoneIndexArray": "lbl_806656E0",
+      "Attributes_806656C8": "lbl_806656C8",
+      "Name_hkbBoneIndexArray": "lbl_806656F8"
+    }
+  },
+  "HkReflection_hkbBoneWeightArray": {
+    "group": "Behavior",
+    "symbols": {
+      "Name_boneWeights": "lbl_80665798",
+      "Members_hkbBoneWeightArray": "lbl_806657A8",
+      "Attributes_80665790": "lbl_80665790",
+      "Name_hkbBoneWeightArray": "lbl_806657C0",
+      "Name_hkbCharacter": "lbl_806657D8",
+      "Name_modelUpMS": "lbl_806657E8",
+      "Name_modelForwardMS": "lbl_806657F4",
+      "Name_modelRightMS": "lbl_80665804",
+      "Name_characterPropertyInfos": "lbl_80665814",
+      "Name_numBonesPerLod": "lbl_8066582C",
+      "Name_characterPropertyValues": "lbl_80665840",
+      "Name_scale": "lbl_80665858",
+      "Name_stringData": "lbl_80665860",
+      "Name_mirroredSkeletonInfo": "lbl_8066586C",
+      "Members_hkbCharacterData": "lbl_80665888",
+      "Class_hkbVariableInfo": "lbl_807125A0",
+      "Class_hkbVariableValueSet": "lbl_80712620",
+      "Class_hkbCharacterStringData": "lbl_80710888",
+      "Class_hkbMirroredSkeletonInfo": "lbl_807108D0"
+    }
+  },
+  "HkReflection_hkbCharacterSetup": {
+    "group": "Behavior",
+    "symbols": {
+      "Name_retargetingSkeletonMappers": "lbl_806659A8",
+      "Name_animationSkeleton": "lbl_806659C4",
+      "Name_ragdollSkeleton": "lbl_806659D8",
+      "Name_ragdollToAnimationSkeletonMapper": "lbl_806659E8",
+      "Name_animationToRagdollSkeletonMapper": "lbl_80665A0C",
+      "Name_data": "lbl_80665A30",
+      "Name_mirroredSkeleton": "lbl_80665A38",
+      "Members_hkbCharacterSetup": "lbl_80665A50",
+      "Class_hkaSkeletonMapper": "lbl_80710300",
+      "Class_80710530": "lbl_80710530",
+      "Class_hkbCharacterData": "lbl_80710808",
+      "Name_hkbCharacterSetup": "lbl_80665AF8",
+      "Name_deformableSkinNames": "lbl_80665B10",
+      "Name_rigidSkinNames": "lbl_80665B24",
+      "Name_animationNames": "lbl_80665B34",
+      "Name_animationFilenames": "lbl_80665B44",
+      "Name_characterPropertyNames": "lbl_80665B58",
+      "Name_retargetingSkeletonMapperFilenames": "lbl_80665B70",
+      "Name_lodNames": "lbl_80665B94",
+      "Name_name": "lbl_80665BA0",
+      "Name_rigName": "lbl_80665BA8",
+      "Name_ragdollName": "lbl_80665BB0",
+      "Name_behaviorFilename": "lbl_80665BBC",
+      "Members_hkbCharacterStringData": "lbl_80665BD0",
+      "Name_hkbCharacterStringData": "lbl_80665CD8"
+    }
+  },
+  "HkReflection_mirrorAxisMembers": {
+    "group": "Behavior",
+    "symbols": {
+      "Name_mirrorAxis": "lbl_80665D30",
+      "Name_bonePairMap": "lbl_80665D3C",
+      "Members_hkbMirroredSkeletonInfo": "lbl_80665D48",
+      "Attributes_80665D10": "lbl_80665D10",
+      "Attributes_80665D28": "lbl_80665D28"
+    }
+  },
+  "HkReflection_hkbExpressionCondition": {
+    "group": "Behavior",
+    "symbols": {
+      "Name_expression": "lbl_80665E08",
+      "Name_compiledExpressionSet": "lbl_80665E14",
+      "Name_compileExpression": "lbl_80665E2C",
+      "Members_hkbExpressionCondition": "lbl_80665E40",
+      "Attributes_80665E00": "lbl_80665E00",
+      "Class_80712418": "lbl_80712418",
+      "Name_hkbExpressionCondition": "lbl_80665E88"
+    }
+  },
+  "HkReflection_hkbStringCondition": {
+    "group": "Behavior",
+    "symbols": {
+      "Name_conditionString": "lbl_80665F08",
+      "Members_hkbStringCondition": "lbl_80665F18",
+      "Attributes_80665F00": "lbl_80665F00",
+      "Name_hkbStringCondition": "lbl_80665F30",
+      "Name_hkbCondition": "lbl_80665F48",
+      "Name_character": "lbl_80665F58",
+      "Name_behavior": "lbl_80665F64",
+      "Name_nodeToIndexMap": "lbl_80665F70",
+      "Name_eventQueue": "lbl_80665F80",
+      "Name_generatorOutputListener": "lbl_80665F90",
+      "Name_updateActiveNodes": "lbl_80665FA8",
+      "Name_eventTriggeredTransition": "lbl_80665FBC",
+      "Name_optimizeUpdateActiveNodes": "lbl_80665FD8",
+      "Name_projectData": "lbl_80665FF4",
+      "Name_world": "lbl_80666000",
+      "Name_attachmentManager": "lbl_80666008",
+      "Name_animationCache": "lbl_8066601C",
+      "Members_hkbContext": "lbl_80666030",
+      "Class_hkbGeneratorOutputListener": "lbl_80711060",
+      "Class_hkbProjectData": "lbl_80711CD8",
+      "Name_hkbContext": "lbl_80666150"
+    }
+  },
+  "HkReflection_FLAG_SILENT": {
+    "group": "Behavior",
+    "symbols": {
+      "Name_FLAG_SILENT": "lbl_80666230",
+      "Name_FLAG_SYNC_POINT": "lbl_80666240",
+      "Items_FLAG_SILENT": "lbl_80666250",
+      "Name_Flags": "lbl_80666260"
+    }
+  },
+  "HkReflection_hkbBehaviorReferenceGenerator": {
+    "group": "Behavior",
+    "symbols": {
+      "Name_behaviorName": "lbl_80666618",
+      "Name_behavior": "lbl_80666628",
+      "Members_hkbBehaviorReferenceGenerator": "lbl_80666638",
+      "Attributes_80666610": "lbl_80666610",
+      "Name_hkbBehaviorReferenceGenerator": "lbl_80666668"
+    }
+  },
+  "HkReflection_MODE_SINGLE_PLAY": {
+    "group": "Behavior",
+    "symbols": {
+      "Name_MODE_SINGLE_PLAY": "lbl_80667008",
+      "Name_MODE_LOOPING": "lbl_8066701C",
+      "Name_MODE_USER_CONTROLLED": "lbl_8066702C",
+      "Name_MODE_PING_PONG": "lbl_80667044",
+      "Name_MODE_COUNT": "lbl_80667054",
+      "Items_MODE_SINGLE_PLAY": "lbl_80667060",
+      "Name_FLAG_CONTINUE_MOTION_AT_END": "lbl_80667088",
+      "Name_FLAG_SYNC_HALF_CYCLE_IN_PING_PONG_MODE": "lbl_806670A4",
+      "Name_FLAG_MIRROR": "lbl_806670CC",
+      "Name_FLAG_FORCE_DENSE_POSE": "lbl_806670D8",
+      "Name_FLAG_DONT_CONVERT_ANNOTATIONS_TO_TRIGGERS": "lbl_806670F0",
+      "Name_FLAG_IGNORE_MOTION": "lbl_8066711C",
+      "Items_FLAG_CONTINUE_MOTION_AT_END": "lbl_80667130",
+      "Name_PlaybackMode": "lbl_80667160",
+      "Name_ClipFlags": "lbl_80667170",
+      "Enum_PlaybackMode": "lbl_80667180"
+    }
+  },
+  "HkReflection_hkbManualSelectorGenerator": {
+    "group": "Behavior",
+    "symbols": {
+      "Name_generators": "lbl_80667508",
+      "Name_selectedGeneratorIndex": "lbl_80667514",
+      "Name_currentGeneratorIndex": "lbl_8066752C",
+      "Members_hkbManualSelectorGenerator": "lbl_80667548",
+      "Class_hkbGenerator": "lbl_80711030",
+      "Attributes_806674B8": "lbl_806674B8",
+      "Attributes_80667500": "lbl_80667500",
+      "Name_hkbManualSelectorGenerator": "lbl_80667590"
+    }
+  },
+  "HkReflection_hkbModifierGenerator": {
+    "group": "Behavior",
+    "symbols": {
+      "Name_modifier": "lbl_80667618",
+      "Name_generator": "lbl_80667624",
+      "Members_hkbModifierGenerator": "lbl_80667630",
+      "Class_hkbModifier": "lbl_80711C10",
+      "Class_hkbGenerator": "lbl_80711030",
+      "Name_hkbModifierGenerator": "lbl_80667660"
+    }
+  },
+  "HkReflection_registeredGeneratorsMembers": {
+    "group": "Behavior",
+    "symbols": {
+      "Name_registeredGenerators": "lbl_80668110",
+      "Name_blendToFixPositionGenerator": "lbl_80668128",
+      "Name_autoComputeEntryPoints": "lbl_80668144",
+      "Name_transitionTime": "lbl_8066815C",
+      "Name_useCharacterForward": "lbl_8066816C",
+      "Name_characterForward": "lbl_80668180",
+      "Name_targetPosition": "lbl_80668194",
+      "Name_targetRotation": "lbl_806681A4",
+      "Name_positionTolerance": "lbl_806681B4",
+      "Name_fixPositionTolerance": "lbl_806681C8",
+      "Name_fixPositionEvent": "lbl_806681E0",
+      "Name_endFixPositionEventId": "lbl_806681F4",
+      "Name_useManualSelection": "lbl_8066820C",
+      "Name_selectedGeneratorIndex": "lbl_80668220",
+      "Name_entryPosition": "lbl_80668238",
+      "Name_entryForward": "lbl_80668248",
+      "Name_currentGeneratorIndex": "lbl_80668258",
+      "Name_doLeadInFixup": "lbl_80668270",
+      "Name_lastTargetPos": "lbl_80668280",
+      "Name_lastTargetRot": "lbl_80668290",
+      "Name_targetLinearDisp": "lbl_806682A0",
+      "Name_targetAngularDisp": "lbl_806682B4",
+      "Name_clipTime": "lbl_806682C8",
+      "Name_usingBlendToFixPositionGenerator": "lbl_806682D4",
+      "Members_registeredGenerators": "lbl_806682F8",
+      "Class_hkbRegisteredGenerator": "lbl_80710FB0",
+      "Attributes_806679F8": "lbl_806679F8",
+      "Class_hkbGenerator": "lbl_80711030",
+      "Attributes_80667AA0": "lbl_80667AA0",
+      "Attributes_80667B38": "lbl_80667B38",
+      "Attributes_80667BA8": "lbl_80667BA8",
+      "Attributes_80667C38": "lbl_80667C38",
+      "Attributes_80667C90": "lbl_80667C90",
+      "Attributes_80667D08": "lbl_80667D08",
+      "Attributes_80667D60": "lbl_80667D60",
+      "Attributes_80667DE0": "lbl_80667DE0",
+      "Attributes_80667E40": "lbl_80667E40",
+      "Class_80710A50": "lbl_80710A50",
+      "Attributes_80667ED0": "lbl_80667ED0",
+      "Attributes_80667F38": "lbl_80667F38",
+      "Attributes_80667FD8": "lbl_80667FD8",
+      "Attributes_80668048": "lbl_80668048",
+      "Attributes_806680A8": "lbl_806680A8",
+      "Attributes_80668108": "lbl_80668108"
+    }
+  },
+  "HkReflection_generatorMembers": {
+    "group": "Behavior",
+    "symbols": {
+      "Name_generator": "lbl_806686E0",
+      "Name_relativePosition": "lbl_806686EC",
+      "Name_relativeDirection": "lbl_80668700",
+      "Members_hkbRegisteredGenerator": "lbl_80668718",
+      "Class_hkbGenerator": "lbl_80711030",
+      "Attributes_80668668": "lbl_80668668",
+      "Attributes_806686A0": "lbl_806686A0",
+      "Attributes_806686D8": "lbl_806686D8"
+    }
+  },
+  "HkReflection_hkbReferencePoseGenerator": {
+    "group": "Behavior",
+    "symbols": {
+      "Name_skeleton": "lbl_806687C8",
+      "Members_hkbReferencePoseGenerator": "lbl_806687D8",
+      "Name_hkbReferencePoseGenerator": "lbl_806687F0"
+    }
+  },
+  "HkReflection_sendToAttacherOnAttachMembers": {
+    "group": "Behavior",
+    "symbols": {
+      "Name_sendToAttacherOnAttach": "lbl_80668BB8",
+      "Name_sendToAttacheeOnAttach": "lbl_80668BD0",
+      "Name_sendToAttacherOnDetach": "lbl_80668BE8",
+      "Name_sendToAttacheeOnDetach": "lbl_80668C00",
+      "Name_attachmentSetup": "lbl_80668C18",
+      "Name_attacherHandle": "lbl_80668C28",
+      "Name_attacheeHandle": "lbl_80668C38",
+      "Name_attacheeLayer": "lbl_80668C48",
+      "Name_attacheeRB": "lbl_80668C58",
+      "Name_oldMotionType": "lbl_80668C64",
+      "Name_oldFilterInfo": "lbl_80668C74",
+      "Name_attachment": "lbl_80668C84",
+      "Members_sendToAttacherOnAttach": "lbl_80668C90",
+      "Class_80710A50": "lbl_80710A50",
+      "Attributes_80668918": "lbl_80668918",
+      "Attributes_80668978": "lbl_80668978",
+      "Attributes_806689D8": "lbl_806689D8",
+      "Attributes_80668A38": "lbl_80668A38",
+      "Class_80710610": "lbl_80710610",
+      "Attributes_80668AA8": "lbl_80668AA8",
+      "Class_hkbHandle": "lbl_80712498",
+      "Attributes_80668B00": "lbl_80668B00",
+      "Attributes_80668B58": "lbl_80668B58",
+      "Attributes_80668BB0": "lbl_80668BB0"
+    }
+  },
+  "HkReflection_translationOutMembers": {
+    "group": "Behavior",
+    "symbols": {
+      "Name_translationOut": "lbl_80669218",
+      "Name_rotationOut": "lbl_80669228",
+      "Name_leftTranslation": "lbl_80669238",
+      "Name_leftRotation": "lbl_80669248",
+      "Name_rightTranslation": "lbl_80669258",
+      "Name_rightRotation": "lbl_8066926C",
+      "Name_invertLeftTransform": "lbl_8066927C",
+      "Name_invertRightTransform": "lbl_80669290",
+      "Name_invertResult": "lbl_806692A8",
+      "Members_hkbCombineTransformsModifier": "lbl_806692B8",
+      "Attributes_80668F60": "lbl_80668F60",
+      "Attributes_80668FB0": "lbl_80668FB0",
+      "Attributes_80669000": "lbl_80669000",
+      "Attributes_80669050": "lbl_80669050",
+      "Attributes_806690A0": "lbl_806690A0",
+      "Attributes_806690F0": "lbl_806690F0",
+      "Attributes_80669150": "lbl_80669150",
+      "Attributes_806691B0": "lbl_806691B0",
+      "Attributes_80669210": "lbl_80669210"
+    }
+  },
+  "HkReflection_EVENT_MODE_SEND_ONCE": {
+    "group": "Behavior",
+    "symbols": {
+      "Name_EVENT_MODE_SEND_ONCE": "lbl_806699C0",
+      "Name_EVENT_MODE_SEND_ON_TRUE": "lbl_806699D8",
+      "Name_EVENT_MODE_SEND_ON_FALSE_TO_TRUE": "lbl_806699F0",
+      "Name_EVENT_MODE_SEND_EVERY_FRAME_ONCE_TRUE": "lbl_80669A14",
+      "Items_EVENT_MODE_SEND_ONCE": "lbl_80669A40",
+      "Name_ExpressionEventMode": "lbl_80669A60",
+      "Enum_ExpressionEventMode": "lbl_80669A74"
+    }
+  },
+  "HkReflection_HANDLE_CHANGE_MODE_ABRUPT": {
+    "group": "Behavior",
+    "symbols": {
+      "Name_HANDLE_CHANGE_MODE_ABRUPT": "lbl_80669DA8",
+      "Name_HANDLE_CHANGE_MODE_CONSTANT_VELOCITY": "lbl_80669DC4",
+      "Items_HANDLE_CHANGE_MODE_ABRUPT": "lbl_80669DF0",
+      "Name_HandleChangeMode": "lbl_80669E00",
+      "Enum_HandleChangeMode": "lbl_80669E14"
+    }
+  },
+  "HkReflection_activateEventIdMembers": {
+    "group": "Behavior",
+    "symbols": {
+      "Name_activateEventId": "lbl_8066A3C8",
+      "Name_deactivateEventId": "lbl_8066A3D8",
+      "Name_activeByDefault": "lbl_8066A3F0",
+      "Name_isActive": "lbl_8066A400",
+      "Members_hkbEventDrivenModifier": "lbl_8066A410",
+      "Attributes_8066A2F8": "lbl_8066A2F8",
+      "Attributes_8066A350": "lbl_8066A350",
+      "Attributes_8066A3C0": "lbl_8066A3C0"
+    }
+  },
+  "HkReflection_EVENT_MODE_SEND_ON_ENTER_RANGE": {
+    "group": "Behavior",
+    "symbols": {
+      "Name_EVENT_MODE_SEND_ON_ENTER_RANGE": "lbl_8066A528",
+      "Name_EVENT_MODE_SEND_WHEN_IN_RANGE": "lbl_8066A548",
+      "Items_EVENT_MODE_SEND_ON_ENTER_RANGE": "lbl_8066A568",
+      "Name_EventRangeMode": "lbl_8066A578"
+    }
+  },
+  "HkReflection_hkbModifierList": {
+    "group": "Behavior",
+    "symbols": {
+      "Name_modifiers": "lbl_8066A9A8",
+      "Members_hkbModifierList": "lbl_8066A9B8",
+      "Class_hkbModifier": "lbl_80711C10",
+      "Attributes_8066A9A0": "lbl_8066A9A0",
+      "Name_hkbModifierList": "lbl_8066A9D0"
+    }
+  },
+  "HkReflection_hkbMirrorModifier": {
+    "group": "Behavior",
+    "symbols": {
+      "Name_isAdditive": "lbl_8066B380",
+      "Members_hkbMirrorModifier": "lbl_8066B390",
+      "Attributes_8066B378": "lbl_8066B378",
+      "Name_hkbMirrorModifier": "lbl_8066B3A8"
+    }
+  },
+  "HkReflection_SCENE_MODIFIER_ATTACHMENT": {
+    "group": "Behavior",
+    "symbols": {
+      "Name_SCENE_MODIFIER_ATTACHMENT": "lbl_8066B400",
+      "Name_SCENE_MODIFIER_PHYSICS": "lbl_8066B41C",
+      "Name_SCENE_MODIFIER_ATTACHMENT_FIXUP": "lbl_8066B438",
+      "Items_SCENE_MODIFIER_ATTACHMENT": "lbl_8066B458",
+      "Name_SceneModifier": "lbl_8066B470"
+    }
+  },
+  "HkReflection_sceneModifierEntriesMembers": {
+    "group": "Behavior",
+    "symbols": {
+      "Name_sceneModifierEntries": "lbl_8066B5A0",
+      "Members_sceneModifierEntries": "lbl_8066B5B8",
+      "Class_hkbSceneModifierListSceneModifierEntry": "lbl_80711970",
+      "Attributes_8066B598": "lbl_8066B598"
+    }
+  },
+  "HkReflection_SENSE_IN_NEARBY_RIGID_BODIES": {
+    "group": "Behavior",
+    "symbols": {
+      "Name_SENSE_IN_NEARBY_RIGID_BODIES": "lbl_8066B7A8",
+      "Name_SENSE_IN_RIGID_BODIES_OUTSIDE_THIS_CHARACTER": "lbl_8066B7C8",
+      "Name_SENSE_IN_OTHER_CHARACTER_RIGID_BODIES": "lbl_8066B7F8",
+      "Name_SENSE_IN_THIS_CHARACTER_RIGID_BODIES": "lbl_8066B820",
+      "Name_SENSE_IN_GIVEN_CHARACTER_RIGID_BODIES": "lbl_8066B848",
+      "Name_SENSE_IN_GIVEN_RIGID_BODY": "lbl_8066B870",
+      "Name_SENSE_IN_OTHER_CHARACTER_SKELETON": "lbl_8066B88C",
+      "Name_SENSE_IN_THIS_CHARACTER_SKELETON": "lbl_8066B8B0",
+      "Name_SENSE_IN_GIVEN_CHARACTER_SKELETON": "lbl_8066B8D4",
+      "Name_SENSE_IN_GIVEN_LOCAL_FRAME_GROUP": "lbl_8066B8F8",
+      "Items_SENSE_IN_NEARBY_RIGID_BODIES": "lbl_8066B920",
+      "Name_SensingMode": "lbl_8066B970",
+      "Enum_SensingMode": "lbl_8066B97C"
+    }
+  },
+  "HkReflection_rotationMembers": {
+    "group": "Behavior",
+    "symbols": {
+      "Name_rotation": "lbl_8066C8E0",
+      "Name_translation": "lbl_8066C8EC",
+      "Name_vectorIn": "lbl_8066C8F8",
+      "Name_vectorOut": "lbl_8066C904",
+      "Name_rotateOnly": "lbl_8066C910",
+      "Name_inverse": "lbl_8066C920",
+      "Name_computeOnActivate": "lbl_8066C928",
+      "Name_computeOnModify": "lbl_8066C940",
+      "Members_hkbTransformVectorModifier": "lbl_8066C950",
+      "Attributes_8066C6C8": "lbl_8066C6C8",
+      "Attributes_8066C718": "lbl_8066C718",
+      "Attributes_8066C750": "lbl_8066C750",
+      "Attributes_8066C7A0": "lbl_8066C7A0",
+      "Attributes_8066C7F0": "lbl_8066C7F0",
+      "Attributes_8066C838": "lbl_8066C838",
+      "Attributes_8066C888": "lbl_8066C888",
+      "Attributes_8066C8D8": "lbl_8066C8D8"
+    }
+  },
+  "HkReflection_hkbModifierWrapper": {
+    "group": "Behavior",
+    "symbols": {
+      "Name_modifier": "lbl_8066CEC0",
+      "Members_hkbModifierWrapper": "lbl_8066CED0",
+      "Class_hkbModifier": "lbl_80711C10",
+      "Attributes_8066CEB8": "lbl_8066CEB8",
+      "Name_hkbModifierWrapper": "lbl_8066CEE8"
+    }
+  },
+  "HkReflection_enableMembers": {
+    "group": "Behavior",
+    "symbols": {
+      "Name_enable": "lbl_8066CF58",
+      "Name_padModifier": "lbl_8066CF60",
+      "Members_hkbModifier": "lbl_8066CF70",
+      "Attributes_8066CF50": "lbl_8066CF50"
+    }
+  },
+  "HkReflection_hkbBindable": {
+    "group": "Behavior",
+    "symbols": {
+      "Name_variableBindingSet": "lbl_8066CFB8",
+      "Members_hkbBindable": "lbl_8066CFD0",
+      "Class_80712560": "lbl_80712560",
+      "Name_hkbBindable": "lbl_8066CFE8",
+      "Name_FLAG_ACTIVE_ONLY": "lbl_8066CFF8",
+      "Name_FLAG_GENERATORS_ONLY": "lbl_8066D00C",
+      "Name_FLAG_IGNORE_REFERENCED_BEHAVIORS": "lbl_8066D024",
+      "Items_FLAG_ACTIVE_ONLY": "lbl_8066D048",
+      "Name_CLONE_STATE_DEFAULT": "lbl_8066D060",
+      "Name_CLONE_STATE_TEMPLATE": "lbl_8066D074",
+      "Name_CLONE_STATE_CLONE": "lbl_8066D08C",
+      "Name_CLONE_STATE_SHARABLE": "lbl_8066D0A0",
+      "Items_CLONE_STATE_DEFAULT": "lbl_8066D0B8",
+      "Name_GetChildrenFlagBits": "lbl_8066D0D8",
+      "Name_CloneState": "lbl_8066D0EC",
+      "Enum_GetChildrenFlagBits": "lbl_8066D0F8"
+    }
+  },
+  "HkReflection_hkbNode": {
+    "group": "Behavior",
+    "symbols": {
+      "Name_userData": "lbl_8066D160",
+      "Name_name": "lbl_8066D16C",
+      "Name_cloneState": "lbl_8066D174",
+      "Name_padNode": "lbl_8066D180",
+      "Members_hkbNode": "lbl_8066D188",
+      "Attributes_8066D140": "lbl_8066D140",
+      "Attributes_8066D158": "lbl_8066D158",
+      "Name_hkbNode": "lbl_8066D1E8",
+      "Name_attachmentSetups": "lbl_8066D1F0",
+      "Name_worldUpWS": "lbl_8066D204",
+      "Name_stringData": "lbl_8066D210",
+      "Members_hkbProjectData": "lbl_8066D220",
+      "Class_80710610": "lbl_80710610",
+      "Class_hkbProjectStringData": "lbl_80711D18",
+      "Name_hkbProjectData": "lbl_8066D268",
+      "Name_animationPath": "lbl_8066D278",
+      "Name_behaviorPath": "lbl_8066D288",
+      "Name_characterPath": "lbl_8066D298",
+      "Name_animationFilenames": "lbl_8066D2A8",
+      "Name_behaviorFilenames": "lbl_8066D2BC",
+      "Name_characterFilenames": "lbl_8066D2D0",
+      "Name_eventNames": "lbl_8066D2E4",
+      "Members_hkbProjectStringData": "lbl_8066D2F0",
+      "Name_hkbProjectStringData": "lbl_8066D398"
+    }
+  },
+  "HkReflection_eventSequencedDataMembers": {
+    "group": "Behavior",
+    "symbols": {
+      "Name_eventSequencedData": "lbl_8066D5F0",
+      "Name_realVariableSequencedData": "lbl_8066D604",
+      "Name_boolVariableSequencedData": "lbl_8066D620",
+      "Name_intVariableSequencedData": "lbl_8066D63C",
+      "Name_enableEventId": "lbl_8066D658",
+      "Name_disableEventId": "lbl_8066D668",
+      "Name_stringData": "lbl_8066D678",
+      "Name_variableIdMap": "lbl_8066D684",
+      "Name_eventIdMap": "lbl_8066D694",
+      "Name_time": "lbl_8066D6A0",
+      "Name_isEnabled": "lbl_8066D6A8",
+      "Members_eventSequencedData": "lbl_8066D6B8",
+      "Class_80711E78": "lbl_80711E78",
+      "Attributes_8066D428": "lbl_8066D428",
+      "Class_80711F18": "lbl_80711F18",
+      "Attributes_8066D468": "lbl_8066D468",
+      "Class_80711FB8": "lbl_80711FB8",
+      "Attributes_8066D4A8": "lbl_8066D4A8",
+      "Class_80712058": "lbl_80712058",
+      "Attributes_8066D4E8": "lbl_8066D4E8",
+      "Attributes_8066D588": "lbl_8066D588",
+      "Attributes_8066D5E8": "lbl_8066D5E8",
+      "Class_hkbSequenceStringData": "lbl_80711DB0"
+    }
+  },
+  "HkReflection_hkbSequenceStringData": {
+    "group": "Behavior",
+    "symbols": {
+      "Name_eventNames": "lbl_8066D800",
+      "Name_variableNames": "lbl_8066D80C",
+      "Members_hkbSequenceStringData": "lbl_8066D820",
+      "Name_hkbSequenceStringData": "lbl_8066D850"
+    }
+  },
+  "HkReflection_START_STATE_MODE_SET_ON_ACTIVATE": {
+    "group": "Behavior",
+    "symbols": {
+      "Name_START_STATE_MODE_SET_ON_ACTIVATE": "lbl_8066E028",
+      "Name_START_STATE_MODE_SET_ONCE": "lbl_8066E04C",
+      "Name_START_STATE_MODE_SYNC": "lbl_8066E068",
+      "Name_START_STATE_MODE_RANDOM": "lbl_8066E080",
+      "Items_START_STATE_MODE_SET_ON_ACTIVATE": "lbl_8066E098",
+      "Name_SELF_TRANSITION_MODE_NO_TRANSITION": "lbl_8066E0B8",
+      "Name_SELF_TRANSITION_MODE_TRANSITION_TO_START_STATE": "lbl_8066E0DC",
+      "Name_SELF_TRANSITION_MODE_FORCE_TRANSITION_TO_START_STATE": "lbl_8066E10C",
+      "Items_SELF_TRANSITION_MODE_NO_TRANSITION": "lbl_8066E148",
+      "Name_StartStateMode": "lbl_8066E160",
+      "Name_StateMachineSelfTransitionMode": "lbl_8066E170",
+      "Enum_StartStateMode": "lbl_8066E190",
+      "Enum_StateMachineSelfTransitionMode": "lbl_8066E1A4"
+    }
+  },
+  "HkReflection_FLAG_USE_TRIGGER_INTERVAL": {
+    "group": "Behavior",
+    "symbols": {
+      "Name_FLAG_USE_TRIGGER_INTERVAL": "lbl_8066E2C0",
+      "Name_FLAG_USE_INITIATE_INTERVAL": "lbl_8066E2DC",
+      "Name_FLAG_UNINTERRUPTIBLE_WHILE_PLAYING": "lbl_8066E2F8",
+      "Name_FLAG_UNINTERRUPTIBLE_WHILE_DELAYED": "lbl_8066E31C",
+      "Name_FLAG_DELAY_STATE_CHANGE": "lbl_8066E340",
+      "Name_FLAG_DISABLED": "lbl_8066E358",
+      "Name_FLAG_DISALLOW_RETURN_TO_PREVIOUS_STATE": "lbl_8066E368",
+      "Name_FLAG_DISALLOW_RANDOM_TRANSITION": "lbl_8066E390",
+      "Name_FLAG_DISABLE_CONDITION": "lbl_8066E3B0",
+      "Name_FLAG_ALLOW_SELF_TRANSITION_BY_TRANSITION_FROM_ANY_STATE": "lbl_8066E3C8",
+      "Name_FLAG_IS_GLOBAL_WILDCARD": "lbl_8066E400",
+      "Name_FLAG_IS_LOCAL_WILDCARD": "lbl_8066E418",
+      "Name_FLAG_FROM_NESTED_STATE_ID_IS_VALID": "lbl_8066E430",
+      "Name_FLAG_TO_NESTED_STATE_ID_IS_VALID": "lbl_8066E454",
+      "Name_FLAG_ABUT_AT_END_OF_FROM_GENERATOR": "lbl_8066E478",
+      "Items_FLAG_USE_TRIGGER_INTERVAL": "lbl_8066E4A0",
+      "Name_FLAG_INTERNAL_IN_TRIGGER_INTERVAL": "lbl_8066E518",
+      "Name_FLAG_INTERNAL_IN_INITIATE_INTERVAL": "lbl_8066E53C",
+      "Items_FLAG_INTERNAL_IN_TRIGGER_INTERVAL": "lbl_8066E560",
+      "Name_TransitionFlags": "lbl_8066E570",
+      "Name_InternalFlagBits": "lbl_8066E580",
+      "Enum_TransitionFlags": "lbl_8066E598",
+      "Enum_InternalFlagBits": "lbl_8066E5AC"
+    }
+  },
+  "HkReflection_hkbExtrapolatingTransitionEffect": {
+    "group": "Behavior",
+    "symbols": {
+      "Name_fromGeneratorOutput": "lbl_8066ED10",
+      "Name_fromGeneratorSyncInfo": "lbl_8066ED24",
+      "Name_additivePose": "lbl_8066ED3C",
+      "Name_motion": "lbl_8066ED4C",
+      "Name_toGeneratorDuration": "lbl_8066ED54",
+      "Name_isFromGeneratorActive": "lbl_8066ED68",
+      "Members_hkbExtrapolatingTransitionEffect": "lbl_8066ED80",
+      "Name_hkbExtrapolatingTransitionEffect": "lbl_8066EE10"
+    }
+  },
+  "HkReflection_FLAG_NONE": {
+    "group": "Behavior",
+    "symbols": {
+      "Name_FLAG_NONE": "lbl_8066EE48",
+      "Name_FLAG_IGNORE_FROM_WORLD_FROM_MODEL": "lbl_8066EE54",
+      "Name_FLAG_SYNC": "lbl_8066EE78",
+      "Items_FLAG_NONE": "lbl_8066EE88",
+      "Name_END_MODE_NONE": "lbl_8066EEA0",
+      "Name_END_MODE_TRANSITION_UNTIL_END_OF_FROM_GENERATOR": "lbl_8066EEB0",
+      "Name_END_MODE_CAP_DURATION_AT_END_OF_FROM_GENERATOR": "lbl_8066EEE0",
+      "Items_END_MODE_NONE": "lbl_8066EF10",
+      "Name_FlagBits": "lbl_8066EF28",
+      "Name_EndMode": "lbl_8066EF38",
+      "Enum_FlagBits": "lbl_8066EF40",
+      "Enum_EndMode": "lbl_8066EF54"
+    }
+  },
+  "HkReflection_SELF_TRANSITION_MODE_CONTINUE_IF_CYCLIC_BLEND_IF_ACYCLIC": {
+    "group": "Behavior",
+    "symbols": {
+      "Name_SELF_TRANSITION_MODE_CONTINUE_IF_CYCLIC_BLEND_IF_ACYCLIC": "lbl_8066F848",
+      "Name_SELF_TRANSITION_MODE_CONTINUE": "lbl_8066F884",
+      "Name_SELF_TRANSITION_MODE_RESET": "lbl_8066F8A4",
+      "Name_SELF_TRANSITION_MODE_BLEND": "lbl_8066F8C0",
+      "Items_SELF_TRANSITION_MODE_CONTINUE_IF_CYCLIC_BLEND_IF_ACYCLIC": "lbl_8066F8E0",
+      "Name_EVENT_MODE_DEFAULT": "lbl_8066F900",
+      "Name_EVENT_MODE_PROCESS_ALL": "lbl_8066F914",
+      "Name_EVENT_MODE_IGNORE_FROM_GENERATOR": "lbl_8066F92C",
+      "Name_EVENT_MODE_IGNORE_TO_GENERATOR": "lbl_8066F950",
+      "Items_EVENT_MODE_DEFAULT": "lbl_8066F970",
+      "Name_SelfTransitionMode": "lbl_8066F990",
+      "Name_EventMode": "lbl_8066F9A4",
+      "Enum_SelfTransitionMode": "lbl_8066F9B0",
+      "Enum_EventMode": "lbl_8066F9C4"
+    }
+  },
+  "HkReflection_hkbBlendCurveUtils": {
+    "group": "Behavior",
+    "symbols": {
+      "Name_BLEND_CURVE_SMOOTH": "lbl_8066FB10",
+      "Name_BLEND_CURVE_LINEAR": "lbl_8066FB24",
+      "Name_BLEND_CURVE_LINEAR_TO_SMOOTH": "lbl_8066FB38",
+      "Name_BLEND_CURVE_SMOOTH_TO_LINEAR": "lbl_8066FB58",
+      "Items_BLEND_CURVE_SMOOTH": "lbl_8066FB78",
+      "Name_BlendCurve": "lbl_8066FB98",
+      "Enum_BlendCurve": "lbl_8066FBA4",
+      "Name_hkbBlendCurveUtils": "lbl_8066FBB8"
+    }
+  },
+  "HkReflection_TOKEN_TYPE_NONE": {
+    "group": "Behavior",
+    "symbols": {
+      "Name_TOKEN_TYPE_NONE": "lbl_8066FF20",
+      "Name_TOKEN_TYPE_OPERATOR": "lbl_8066FF30",
+      "Name_TOKEN_TYPE_NUMBER": "lbl_8066FF44",
+      "Name_TOKEN_TYPE_VARIABLE_INDEX": "lbl_8066FF58",
+      "Name_TOKEN_TYPE_OPENING_PAREN": "lbl_8066FF74",
+      "Name_TOKEN_TYPE_CLOSING_PAREN": "lbl_8066FF90",
+      "Name_TOKEN_TYPE_COMMA": "lbl_8066FFAC",
+      "Items_TOKEN_TYPE_NONE": "lbl_8066FFC0",
+      "Name_OP_NOP": "lbl_8066FFF8",
+      "Name_OP_RAND01": "lbl_80670000",
+      "Name_OP_LOGICAL_NOT": "lbl_8067000C",
+      "Name_OP_UNARY_MINUS": "lbl_8067001C",
+      "Name_OP_UNARY_PLUS": "lbl_8067002C",
+      "Name_OP_SIN": "lbl_8067003C",
+      "Name_OP_COS": "lbl_80670044",
+      "Name_OP_ASIN": "lbl_80670050",
+      "Name_OP_ACOS": "lbl_80670058",
+      "Name_OP_SQRT": "lbl_80670060",
+      "Name_OP_FABS": "lbl_80670068",
+      "Name_OP_CEIL": "lbl_80670070",
+      "Name_OP_FLOOR": "lbl_80670078",
+      "Name_OP_SQRTINV": "lbl_80670084",
+      "Name_OP_MUL": "lbl_80670090",
+      "Name_OP_DIV": "lbl_80670098",
+      "Name_OP_ADD": "lbl_806700A0",
+      "Name_OP_SUB": "lbl_806700A8",
+      "Name_OP_LOGICAL_OR": "lbl_806700B0",
+      "Name_OP_LOGICAL_AND": "lbl_806700C0",
+      "Name_OP_EQ": "lbl_806700D0",
+      "Name_OP_NEQ": "lbl_806700D8",
+      "Name_OP_LT": "lbl_806700E0",
+      "Name_OP_GT": "lbl_806700E8",
+      "Name_OP_LEQ": "lbl_806700F0",
+      "Name_OP_GEQ": "lbl_806700F8",
+      "Name_OP_POW": "lbl_80670100",
+      "Name_OP_MAX2": "lbl_80670108",
+      "Name_OP_MIN2": "lbl_80670110",
+      "Name_OP_RANDRANGE": "lbl_80670118",
+      "Name_OP_ATAN2APPROX": "lbl_80670128",
+      "Name_OP_CLAMP": "lbl_80670138",
+      "Name_OP_MOD": "lbl_80670144",
+      "Name_OP_DEG2RAD": "lbl_8067014C",
+      "Name_OP_RAD2DEG": "lbl_80670158",
+      "Name_OP_COSD": "lbl_80670168",
+      "Name_OP_SIND": "lbl_80670170",
+      "Name_OP_ACOSD": "lbl_80670178",
+      "Name_OP_ASIND": "lbl_80670184",
+      "Name_OP_ATAN2APPROXD": "lbl_80670190",
+      "Name_OP_SIGN": "lbl_806701A0",
+      "Name_OP_LERP": "lbl_806701A8",
+      "Name_OP_CLERP": "lbl_806701B0",
+      "Name_OP_COND": "lbl_806701C0",
+      "Items_OP_NOP": "lbl_806701C8",
+      "Name_TokenType": "lbl_80670328",
+      "Name_Operator": "lbl_80670334",
+      "Enum_TokenType": "lbl_80670340",
+      "Enum_Operator": "lbl_80670354"
+    }
+  },
+  "HkReflection_rpnMembers": {
+    "group": "Behavior",
+    "symbols": {
+      "Name_expressionToRpnIndex": "lbl_80670388",
+      "Name_numExpressions": "lbl_806703A0",
+      "Members_rpn": "lbl_806703B0",
+      "Name_rpn": "lbl_80670384",
+      "Class_hkbCompiledExpressionSetToken": "lbl_807123D8"
+    }
+  },
+  "HkReflection_frameMembers": {
+    "group": "Behavior",
+    "symbols": {
+      "Name_frame": "lbl_806706A0",
+      "Name_rigidBody": "lbl_806706A8",
+      "Name_character": "lbl_806706B4",
+      "Name_animationBoneIndex": "lbl_806706C0",
+      "Members_hkbHandle": "lbl_806706D8",
+      "Class_hkLocalFrame": "lbl_8070EBC0",
+      "Attributes_80670508": "lbl_80670508",
+      "Class_hkpRigidBody": "lbl_80715280",
+      "Attributes_80670598": "lbl_80670598",
+      "Class_hkbCharacter": "lbl_807107D8",
+      "Attributes_80670630": "lbl_80670630",
+      "Attributes_80670698": "lbl_80670698"
+    }
+  },
+  "HkReflection_hkbMessageLog": {
+    "group": "Behavior",
+    "symbols": {
+      "Name_messages": "lbl_80670760",
+      "Name_maxMessages": "lbl_8067076C",
+      "Members_hkbMessageLog": "lbl_80670778",
+      "Name_hkbMessageLog": "lbl_806707A8"
+    }
+  },
+  "HkReflection_BINDING_TYPE_VARIABLE": {
+    "group": "Behavior",
+    "symbols": {
+      "Name_BINDING_TYPE_VARIABLE": "lbl_806707E0",
+      "Name_BINDING_TYPE_CHARACTER_PROPERTY": "lbl_806707F8",
+      "Items_BINDING_TYPE_VARIABLE": "lbl_80670818",
+      "Name_FLAG_NONE": "lbl_80670828",
+      "Name_FLAG_OUTPUT": "lbl_80670834",
+      "Items_FLAG_NONE": "lbl_80670840",
+      "Name_BindingType": "lbl_80670850",
+      "Name_InternalBindingFlags": "lbl_8067085C",
+      "Enum_BindingType": "lbl_80670878"
+    }
+  },
+  "HkReflection_VARIABLE_TYPE_INVALID": {
+    "group": "Behavior",
+    "symbols": {
+      "Name_VARIABLE_TYPE_INVALID": "lbl_806709E8",
+      "Name_VARIABLE_TYPE_BOOL": "lbl_80670A00",
+      "Name_VARIABLE_TYPE_INT8": "lbl_80670A14",
+      "Name_VARIABLE_TYPE_INT16": "lbl_80670A28",
+      "Name_VARIABLE_TYPE_INT32": "lbl_80670A3C",
+      "Name_VARIABLE_TYPE_REAL": "lbl_80670A50",
+      "Name_VARIABLE_TYPE_POINTER": "lbl_80670A64",
+      "Name_VARIABLE_TYPE_VECTOR3": "lbl_80670A7C",
+      "Name_VARIABLE_TYPE_VECTOR4": "lbl_80670A94",
+      "Name_VARIABLE_TYPE_QUATERNION": "lbl_80670AAC",
+      "Items_VARIABLE_TYPE_INVALID": "lbl_80670AC8",
+      "Name_VariableType": "lbl_80670B18"
+    }
+  },
+  "HkReflection_hkbVariableInfo": {
+    "group": "Behavior",
+    "symbols": {
+      "Name_hkbVariableInfo": "lbl_80670B50",
+      "Name_value": "lbl_80670B60",
+      "Members_hkbVariableValue": "lbl_80670B68",
+      "Name_hkbVariableValue": "lbl_80670B80",
+      "Name_wordVariableValues": "lbl_80670B98",
+      "Name_quadVariableValues": "lbl_80670BAC",
+      "Name_variantVariableValues": "lbl_80670BC0",
+      "Members_hkbVariableValueSet": "lbl_80670BD8",
+      "Class_hkbVariableValue": "lbl_807125E0",
+      "Class_hkReferencedObject": "lbl_8070E2C0",
+      "Name_hkbVariableValueSet": "lbl_80670C20"
+    }
+  },
+  "HkReflection_hkpCdBody": {
+    "group": "Behavior",
+    "symbols": {
+      "Name_shape": "lbl_80670D30",
+      "Name_shapeKey": "lbl_80670D38",
+      "Name_motion": "lbl_80670D44",
+      "Name_parent": "lbl_80670D4C",
+      "Members_hkpCdBody": "lbl_80670D58",
+      "Class_hkpShape": "lbl_807138B0",
+      "Class_hkpCdBody": "lbl_80712668",
+      "Name_hkpCdBody": "lbl_80670DB8"
+    }
+  },
+  "HkReflection_hkpAgent1nSector": {
+    "group": "Collision",
+    "symbols": {
+      "Name_bytesAllocated": "lbl_806715F8",
+      "Name_pad0": "lbl_80671608",
+      "Name_pad1": "lbl_80671610",
+      "Name_pad2": "lbl_80671618",
+      "Name_data": "lbl_80671620",
+      "Members_hkpAgent1nSector": "lbl_80671628",
+      "Name_hkpAgent1nSector": "lbl_806716A0"
+    }
+  },
+  "HkReflection_hkpLinkedCollidable": {
+    "group": "Collision",
+    "symbols": {
+      "Name_collisionEntries": "lbl_806716F0",
+      "Members_hkpLinkedCollidable": "lbl_80671708",
+      "Name_hkpLinkedCollidable": "lbl_80671720"
+    }
+  },
+  "HkReflection_hkpBroadPhaseHandle": {
+    "group": "Collision",
+    "symbols": {
+      "Name_id": "lbl_806719D0",
+      "Members_hkpBroadPhaseHandle": "lbl_806719D8",
+      "Name_hkpBroadPhaseHandle": "lbl_806719F0"
+    }
+  },
+  "HkReflection_hkpTypedBroadPhaseHandle": {
+    "group": "Collision",
+    "symbols": {
+      "Name_type": "lbl_80671A18",
+      "Name_ownerOffset": "lbl_80671A20",
+      "Name_objectQualityType": "lbl_80671A2C",
+      "Name_collisionFilterInfo": "lbl_80671A40",
+      "Members_hkpTypedBroadPhaseHandle": "lbl_80671A58",
+      "Name_hkpTypedBroadPhaseHandle": "lbl_80671AB8"
+    }
+  },
+  "HkReflection_hkpDefaultConvexListFilter": {
+    "group": "Collision",
+    "symbols": {
+      "Name_hkpDefaultConvexListFilter": "lbl_80671C98",
+      "Name_nextFreeSystemGroup": "lbl_80671CB8",
+      "Name_collisionLookupTable": "lbl_80671CCC",
+      "Name_pad256": "lbl_80671CE4",
+      "Members_hkpGroupFilter": "lbl_80671CF0",
+      "Name_hkpGroupFilter": "lbl_80671D38",
+      "Name_collisionFilters": "lbl_80671D48",
+      "Members_hkpCollisionFilterList": "lbl_80671D60",
+      "Class_hkpCollisionFilter": "lbl_80712B20",
+      "Name_hkpCollisionFilterList": "lbl_80671D78",
+      "Name_hkpNullCollisionFilter": "lbl_80671D90",
+      "Name_hkpCollidableCollidableFilter": "lbl_80671DA8",
+      "Name_HK_FILTER_UNKNOWN": "lbl_80671DC8",
+      "Name_HK_FILTER_NULL": "lbl_80671DDC",
+      "Name_HK_FILTER_GROUP": "lbl_80671DF0",
+      "Name_HK_FILTER_LIST": "lbl_80671E00",
+      "Name_HK_FILTER_CUSTOM": "lbl_80671E10",
+      "Name_HK_FILTER_PAIR": "lbl_80671E24",
+      "Name_HK_FILTER_CONSTRAINT": "lbl_80671E34",
+      "Items_HK_FILTER_UNKNOWN": "lbl_80671E50",
+      "Name_hkpFilterType": "lbl_80671E88"
+    }
+  },
+  "HkReflection_hkpCollisionFilter": {
+    "group": "Collision",
+    "symbols": {
+      "Name_hkpCollisionFilter": "lbl_80671EC8",
+      "Name_TREAT_CONVEX_LIST_AS_NORMAL": "lbl_80671EE0",
+      "Name_TREAT_CONVEX_LIST_AS_LIST": "lbl_80671EFC",
+      "Name_TREAT_CONVEX_LIST_AS_CONVEX": "lbl_80671F18",
+      "Items_TREAT_CONVEX_LIST_AS_NORMAL": "lbl_80671F38",
+      "Name_ConvexListCollisionType": "lbl_80671F50",
+      "Enum_ConvexListCollisionType": "lbl_80671F68",
+      "Name_hkpConvexListFilter": "lbl_80671F7C",
+      "Name_hkpShapeCollectionFilter": "lbl_80671F90"
+    }
+  },
+  "HkReflection_MATERIAL_NONE": {
+    "group": "Collision",
+    "symbols": {
+      "Name_MATERIAL_NONE": "lbl_80672060",
+      "Name_MATERIAL_SINGLE_VALUE_PER_CHUNK": "lbl_80672070",
+      "Name_MATERIAL_ONE_BYTE_PER_TRIANGLE": "lbl_80672090",
+      "Name_MATERIAL_TWO_BYTES_PER_TRIANGLE": "lbl_806720B0",
+      "Name_MATERIAL_FOUR_BYTES_PER_TRIANGLE": "lbl_806720D0",
+      "Items_MATERIAL_NONE": "lbl_806720F8",
+      "Name_MaterialType": "lbl_80672120"
+    }
+  },
+  "HkReflection_INDICES_INVALID": {
+    "group": "Collision",
+    "symbols": {
+      "Name_INDICES_INVALID": "lbl_806725D0",
+      "Name_INDICES_INT8": "lbl_806725E0",
+      "Name_INDICES_INT16": "lbl_806725F0",
+      "Name_INDICES_INT32": "lbl_80672600",
+      "Name_INDICES_MAX_ID": "lbl_80672610",
+      "Items_INDICES_INVALID": "lbl_80672620",
+      "Name_MATERIAL_INDICES_INVALID": "lbl_80672648",
+      "Name_MATERIAL_INDICES_INT8": "lbl_80672664",
+      "Name_MATERIAL_INDICES_INT16": "lbl_8067267C",
+      "Name_MATERIAL_INDICES_MAX_ID": "lbl_80672698",
+      "Items_MATERIAL_INDICES_INVALID": "lbl_806726B0",
+      "Name_SUBPART_TRIANGLES": "lbl_806726D0",
+      "Name_SUBPART_SHAPE": "lbl_806726E4",
+      "Items_SUBPART_TRIANGLES": "lbl_806726F8",
+      "Name_IndexStridingType": "lbl_80672708",
+      "Name_MaterialIndexStridingType": "lbl_8067271C",
+      "Name_SubpartType": "lbl_80672738",
+      "Enum_IndexStridingType": "lbl_80672744",
+      "Enum_MaterialIndexStridingType": "lbl_80672758",
+      "Enum_SubpartType": "lbl_8067276C"
+    }
+  },
+  "HkReflection_hkpMeshMaterial": {
+    "group": "Collision",
+    "symbols": {
+      "Name_filterInfo": "lbl_80672D08",
+      "Members_hkpMeshMaterial": "lbl_80672D18",
+      "Name_hkpMeshMaterial": "lbl_80672D30",
+      "Name_name": "lbl_80672D40",
+      "Members_hkpNamedMeshMaterial": "lbl_80672D48",
+      "Name_hkpNamedMeshMaterial": "lbl_80672D60"
+    }
+  },
+  "HkReflection_aMembers": {
+    "group": "Collision",
+    "symbols": {
+      "Name_a": "lbl_80672DB0",
+      "Name_b": "lbl_80672DB4",
+      "Name_c": "lbl_80672DB8",
+      "Name_weldingInfo": "lbl_80672DBC",
+      "Members_hkpSimpleMeshShapeTriangle": "lbl_80672DC8"
+    }
+  },
+  "HkReflection_COLLECTION_LIST": {
+    "group": "Collision",
+    "symbols": {
+      "Name_COLLECTION_LIST": "lbl_80673200",
+      "Name_COLLECTION_EXTENDED_MESH": "lbl_80673210",
+      "Name_COLLECTION_TRISAMPLED_HEIGHTFIELD": "lbl_8067322C",
+      "Name_COLLECTION_USER": "lbl_80673250",
+      "Name_COLLECTION_SIMPLE_MESH": "lbl_80673260",
+      "Name_COLLECTION_MESH_SHAPE": "lbl_80673278",
+      "Name_COLLECTION_COMPRESSED_MESH": "lbl_80673290",
+      "Name_COLLECTION_MAX": "lbl_806732AC",
+      "Items_COLLECTION_LIST": "lbl_806732C0",
+      "Name_CollectionType": "lbl_80673300"
+    }
+  },
+  "HkReflection_codeMembers": {
+    "group": "Collision",
+    "symbols": {
+      "Name_code": "lbl_80673398",
+      "Name_moppData": "lbl_806733A0",
+      "Name_moppDataSize": "lbl_806733AC",
+      "Name_codeInfoCopy": "lbl_806733BC",
+      "Members_hkMoppBvTreeShapeBase": "lbl_806733D0",
+      "Class_80715950": "lbl_80715950",
+      "Name_child": "lbl_80673430",
+      "Name_childSize": "lbl_80673438",
+      "Members_child": "lbl_80673448",
+      "Class_80713910": "lbl_80713910"
+    }
+  },
+  "HkReflection_BVTREE_MOPP": {
+    "group": "Collision",
+    "symbols": {
+      "Name_BVTREE_MOPP": "lbl_806734A8",
+      "Name_BVTREE_TRISAMPLED_HEIGHTFIELD": "lbl_806734B4",
+      "Name_BVTREE_USER": "lbl_806734D4",
+      "Name_BVTREE_MAX": "lbl_806734E0",
+      "Items_BVTREE_MOPP": "lbl_806734F0",
+      "Name_BvTreeType": "lbl_80673510",
+      "Enum_BvTreeType": "lbl_8067351C"
+    }
+  },
+  "HkReflection_hkpBoxShape": {
+    "group": "Collision",
+    "symbols": {
+      "Name_halfExtents": "lbl_80673610",
+      "Members_hkpBoxShape": "lbl_80673620",
+      "Name_hkpBoxShape": "lbl_80673638"
+    }
+  },
+  "HkReflection_hkpCapsuleShape": {
+    "group": "Collision",
+    "symbols": {
+      "Name_HIT_CAP0": "lbl_80673680",
+      "Name_HIT_CAP1": "lbl_8067368C",
+      "Name_HIT_BODY": "lbl_80673698",
+      "Items_HIT_CAP0": "lbl_806736A8",
+      "Name_RayHitType": "lbl_806736C0",
+      "Enum_RayHitType": "lbl_806736CC",
+      "Name_vertexA": "lbl_806736E0",
+      "Name_vertexB": "lbl_806736E8",
+      "Members_hkpCapsuleShape": "lbl_806736F0",
+      "Name_hkpCapsuleShape": "lbl_80673720"
+    }
+  },
+  "HkReflection_hkpConvexTransformShape": {
+    "group": "Collision",
+    "symbols": {
+      "Name_transform": "lbl_80673758",
+      "Members_hkpConvexTransformShape": "lbl_80673768",
+      "Name_hkpConvexTransformShape": "lbl_80673780"
+    }
+  },
+  "HkReflection_hkpConvexTranslateShape": {
+    "group": "Collision",
+    "symbols": {
+      "Name_translation": "lbl_806737C0",
+      "Members_hkpConvexTranslateShape": "lbl_806737D0",
+      "Name_hkpConvexTranslateShape": "lbl_806737E8",
+      "Name_vertexIndices": "lbl_80673800",
+      "Name_numVerticesPerFace": "lbl_80673810",
+      "Members_hkpConvexVerticesConnectivity": "lbl_80673828",
+      "Name_hkpConvexVerticesConnectivity": "lbl_80673858"
+    }
+  },
+  "HkReflection_xMembers": {
+    "group": "Collision",
+    "symbols": {
+      "Name_x": "lbl_806738C0",
+      "Name_y": "lbl_806738C4",
+      "Name_z": "lbl_806738C8",
+      "Members_hkpConvexVerticesShapeFourVectors": "lbl_806738D0",
+      "Name_aabbHalfExtents": "lbl_80673918",
+      "Name_aabbCenter": "lbl_80673928",
+      "Name_rotatedVertices": "lbl_80673938",
+      "Name_numVertices": "lbl_80673948",
+      "Name_convexPiece": "lbl_80673954",
+      "Name_planeEquations": "lbl_80673960",
+      "Name_connectivity": "lbl_80673970",
+      "Members_aabbHalfExtents": "lbl_80673980",
+      "Class_hkpConvexVerticesShapeFourVectors": "lbl_80713490",
+      "Class_80712E10": "lbl_80712E10",
+      "Class_hkpConvexVerticesConnectivity": "lbl_80713430"
+    }
+  },
+  "HkReflection_hkpSphereShape": {
+    "group": "Collision",
+    "symbols": {
+      "Name_pad16": "lbl_80673D68",
+      "Members_hkpSphereShape": "lbl_80673D70",
+      "Name_hkpSphereShape": "lbl_80673D88"
+    }
+  },
+  "HkReflection_hkpConvexPieceMeshShape": {
+    "group": "Collision",
+    "symbols": {
+      "Name_convexPieceStream": "lbl_80674020",
+      "Name_displayMesh": "lbl_80674034",
+      "Name_radius": "lbl_80674040",
+      "Members_hkpConvexPieceMeshShape": "lbl_80674048",
+      "Class_80715808": "lbl_80715808",
+      "Class_hkpShapeCollection": "lbl_80713230",
+      "Name_hkpConvexPieceMeshShape": "lbl_80674090"
+    }
+  },
+  "HkReflection_INDICES_INVALID_80674100": {
+    "group": "Collision",
+    "symbols": {
+      "Name_INDICES_INVALID": "lbl_80674100",
+      "Name_INDICES_INT16": "lbl_80674110",
+      "Name_INDICES_INT32": "lbl_80674120",
+      "Name_INDICES_MAX_ID": "lbl_80674130",
+      "Items_INDICES_INVALID": "lbl_80674140",
+      "Name_MATERIAL_INDICES_INVALID": "lbl_80674160",
+      "Name_MATERIAL_INDICES_INT8": "lbl_8067417C",
+      "Name_MATERIAL_INDICES_INT16": "lbl_80674194",
+      "Name_MATERIAL_INDICES_MAX_ID": "lbl_806741B0",
+      "Items_MATERIAL_INDICES_INVALID": "lbl_806741C8",
+      "Name_MeshShapeIndexStridingType": "lbl_806741E8",
+      "Name_MeshShapeMaterialIndexStridingType": "lbl_80674204",
+      "Enum_MeshShapeIndexStridingType": "lbl_80674228",
+      "Enum_MeshShapeMaterialIndexStridingType": "lbl_8067423C"
+    }
+  },
+  "HkReflection_verticesMembers": {
+    "group": "Collision",
+    "symbols": {
+      "Name_vertices": "lbl_80674430",
+      "Name_indices16": "lbl_8067443C",
+      "Name_indices32": "lbl_80674448",
+      "Name_materialIndices": "lbl_80674458",
+      "Name_materials": "lbl_80674468",
+      "Name_materialIndices16": "lbl_80674474",
+      "Members_hkpStorageMeshShapeSubpartStorage": "lbl_80674488",
+      "Name_storage": "lbl_80674518",
+      "Members_storage": "lbl_80674520",
+      "Class_hkpStorageMeshShapeSubpartStorage": "lbl_80713728"
+    }
+  },
+  "HkReflection_hkpBvShape": {
+    "group": "Collision",
+    "symbols": {
+      "Name_boundingVolumeShape": "lbl_806745A0",
+      "Name_childShape": "lbl_806745B4",
+      "Members_hkpBvShape": "lbl_806745C0",
+      "Class_hkpShape": "lbl_807138B0",
+      "Class_80713910": "lbl_80713910",
+      "Name_hkpBvShape": "lbl_806745F0"
+    }
+  },
+  "HkReflection_hkpConvexListShape": {
+    "group": "Collision",
+    "symbols": {
+      "Name_minDistanceToUseConvexHullForGetClosestPoints": "lbl_80674628",
+      "Name_aabbHalfExtents": "lbl_80674658",
+      "Name_aabbCenter": "lbl_80674668",
+      "Name_useCachedAabb": "lbl_80674674",
+      "Name_childShapes": "lbl_80674684",
+      "Members_hkpConvexListShape": "lbl_80674690",
+      "Class_hkpConvexShape": "lbl_80713608",
+      "Name_hkpConvexListShape": "lbl_80674708"
+    }
+  },
+  "HkReflection_hkpTransformShape": {
+    "group": "Collision",
+    "symbols": {
+      "Name_childShape": "lbl_80674748",
+      "Name_childShapeSize": "lbl_80674754",
+      "Name_rotation": "lbl_80674764",
+      "Name_transform": "lbl_80674770",
+      "Members_hkpTransformShape": "lbl_80674780",
+      "Class_80713910": "lbl_80713910",
+      "Name_hkpTransformShape": "lbl_806747E0"
+    }
+  },
+  "HkReflection_hkpShape": {
+    "group": "Collision",
+    "symbols": {
+      "Name_userData": "lbl_80674808",
+      "Name_type": "lbl_80674814",
+      "Members_hkpShape": "lbl_80674820",
+      "Name_hkpShape": "lbl_80674850",
+      "Name_childShape": "lbl_80674860",
+      "Members_childShape": "lbl_80674870",
+      "Class_hkpShape": "lbl_807138B0"
+    }
+  },
+  "HkReflection_hkdShapesCollected": {
+    "group": "Collision",
+    "symbols": {
+      "Name_shape": "lbl_80674B70",
+      "Name_isHierarchicalCompound": "lbl_80674B78",
+      "Name_hkdShapesCollected": "lbl_80674B90",
+      "Name_childShapeNames": "lbl_80674BA8",
+      "Name_childTransforms": "lbl_80674BB8",
+      "Name_transform": "lbl_80674BC8",
+      "Members_hkpShapeInfo": "lbl_80674BD8",
+      "Class_hkpShape": "lbl_807138B0",
+      "Name_hkpShapeInfo": "lbl_80674C68"
+    }
+  },
+  "HkReflection_hkpWeldingUtility": {
+    "group": "Collision",
+    "symbols": {
+      "Name_WELDING_TYPE_ANTICLOCKWISE": "lbl_80674DD0",
+      "Name_WELDING_TYPE_CLOCKWISE": "lbl_80674DEC",
+      "Name_WELDING_TYPE_TWO_SIDED": "lbl_80674E04",
+      "Name_WELDING_TYPE_NONE": "lbl_80674E1C",
+      "Items_WELDING_TYPE_ANTICLOCKWISE": "lbl_80674E30",
+      "Name_ACCEPT_0": "lbl_80674E50",
+      "Name_SNAP_0": "lbl_80674E5C",
+      "Name_REJECT": "lbl_80674E64",
+      "Name_SNAP_1": "lbl_80674E6C",
+      "Name_ACCEPT_1": "lbl_80674E74",
+      "Items_ACCEPT_0": "lbl_80674E80",
+      "Name_NUM_ANGLES": "lbl_80674EA8",
+      "Items_NUM_ANGLES": "lbl_80674EB8",
+      "Name_WeldingType": "lbl_80674EC0",
+      "Name_SectorType": "lbl_80674ECC",
+      "Name_NumAngles": "lbl_80674ED8",
+      "Enum_WeldingType": "lbl_80674EE4",
+      "Name_hkpWeldingUtility": "lbl_80674F20"
+    }
+  },
+  "HkReflection_hkpAction": {
+    "group": "Collision",
+    "symbols": {
+      "Name_world": "lbl_806752F0",
+      "Name_island": "lbl_806752F8",
+      "Name_userData": "lbl_80675300",
+      "Name_name": "lbl_8067530C",
+      "Members_hkpAction": "lbl_80675318",
+      "Name_hkpAction": "lbl_80675378"
+    }
+  },
+  "HkReflection_RESPONSE_INVALID": {
+    "group": "Collision",
+    "symbols": {
+      "Name_RESPONSE_INVALID": "lbl_806754C0",
+      "Name_RESPONSE_SIMPLE_CONTACT": "lbl_806754D8",
+      "Name_RESPONSE_REPORTING": "lbl_806754F0",
+      "Name_RESPONSE_NONE": "lbl_80675504",
+      "Name_RESPONSE_MAX_ID": "lbl_80675518",
+      "Items_RESPONSE_INVALID": "lbl_80675528",
+      "Name_ResponseType": "lbl_80675550"
+    }
+  },
+  "HkReflection_dataMembers": {
+    "group": "Collision",
+    "symbols": {
+      "Name_data": "lbl_806755A8",
+      "Members_hkpPropertyValue": "lbl_806755B0",
+      "Name_key": "lbl_806755C8",
+      "Name_alignmentPadding": "lbl_806755CC",
+      "Name_value": "lbl_806755E0",
+      "Members_key": "lbl_806755E8",
+      "Class_hkpPropertyValue": "lbl_80713E78"
+    }
+  },
+  "HkReflection_TYPE_INVALID": {
+    "group": "Collision",
+    "symbols": {
+      "Name_TYPE_INVALID": "lbl_80675658",
+      "Name_TYPE_BRIDGE": "lbl_80675668",
+      "Name_TYPE_SET_LOCAL_TRANSFORMS": "lbl_80675674",
+      "Name_TYPE_SET_LOCAL_TRANSLATIONS": "lbl_80675690",
+      "Name_TYPE_SET_LOCAL_ROTATIONS": "lbl_806756AC",
+      "Name_TYPE_BALL_SOCKET": "lbl_806756C8",
+      "Name_TYPE_STIFF_SPRING": "lbl_806756DC",
+      "Name_TYPE_LIN": "lbl_806756F0",
+      "Name_TYPE_LIN_SOFT": "lbl_806756FC",
+      "Name_TYPE_LIN_LIMIT": "lbl_8067570C",
+      "Name_TYPE_LIN_FRICTION": "lbl_8067571C",
+      "Name_TYPE_LIN_MOTOR": "lbl_80675730",
+      "Name_TYPE_2D_ANG": "lbl_80675740",
+      "Name_TYPE_ANG": "lbl_8067574C",
+      "Name_TYPE_ANG_LIMIT": "lbl_80675758",
+      "Name_TYPE_TWIST_LIMIT": "lbl_80675768",
+      "Name_TYPE_CONE_LIMIT": "lbl_80675780",
+      "Name_TYPE_ANG_FRICTION": "lbl_80675790",
+      "Name_TYPE_ANG_MOTOR": "lbl_806757A4",
+      "Name_TYPE_RAGDOLL_MOTOR": "lbl_806757B4",
+      "Name_TYPE_PULLEY": "lbl_806757C8",
+      "Name_TYPE_OVERWRITE_PIVOT": "lbl_806757D4",
+      "Name_TYPE_CONTACT": "lbl_806757EC",
+      "Name_TYPE_MODIFIER_SOFT_CONTACT": "lbl_806757FC",
+      "Name_TYPE_MODIFIER_MASS_CHANGER": "lbl_80675818",
+      "Name_TYPE_MODIFIER_VISCOUS_SURFACE": "lbl_80675834",
+      "Name_TYPE_MODIFIER_MOVING_SURFACE": "lbl_80675854",
+      "Name_TYPE_MODIFIER_IGNORE_CONSTRAINT": "lbl_80675878",
+      "Name_TYPE_MODIFIER_CENTER_OF_MASS_CHANGER": "lbl_80675898",
+      "Name_TYPE_MAX": "lbl_806758C0",
+      "Items_TYPE_INVALID": "lbl_806758D0",
+      "Name_CALLBACK_REQUEST_NONE": "lbl_806759C0",
+      "Name_CALLBACK_REQUEST_NEW_CONTACT_POINT": "lbl_806759D8",
+      "Name_CALLBACK_REQUEST_SETUP_PPU_ONLY": "lbl_80675A00",
+      "Name_CALLBACK_REQUEST_SETUP_CALLBACK": "lbl_80675A20",
+      "Name_CALLBACK_REQUEST_CONTACT_POINT_CALLBACK": "lbl_80675A40",
+      "Items_CALLBACK_REQUEST_NONE": "lbl_80675A68",
+      "Name_AtomType": "lbl_80675A90",
+      "Name_CallbackRequest": "lbl_80675AA0",
+      "Enum_AtomType": "lbl_80675AB0",
+      "Enum_CallbackRequest": "lbl_80675AC4"
+    }
+  },
+  "HkReflection_ZERO_WHEN_VECTORS_ALIGNED": {
+    "group": "Collision",
+    "symbols": {
+      "Name_ZERO_WHEN_VECTORS_PERPENDICULAR": "lbl_80676190",
+      "Items_ZERO_WHEN_VECTORS_ALIGNED": "lbl_806761B0",
+      "Name_ZERO_WHEN_VECTORS_ALIGNED": "lbl_80676174",
+      "Name_MeasurementMode": "lbl_806761C0"
+    }
+  },
+  "HkReflection_pivotsMembers": {
+    "group": "Collision",
+    "symbols": {
+      "Name_pivots": "lbl_80676BC8",
+      "Name_ballSocket": "lbl_80676BD0",
+      "Members_hkpBallAndSocketConstraintDataAtoms": "lbl_80676BE0",
+      "Class_80714108": "lbl_80714108",
+      "Class_80714048": "lbl_80714048",
+      "Name_atoms": "lbl_80676C10",
+      "Members_atoms": "lbl_80676C18",
+      "Class_hkpBallAndSocketConstraintDataAtoms": "lbl_80714708"
+    }
+  },
+  "HkReflection_transformsMembers": {
+    "group": "Collision",
+    "symbols": {
+      "Name_transforms": "lbl_80676F88",
+      "Name_lin": "lbl_80676F94",
+      "Members_hkpPointToPlaneConstraintDataAtoms": "lbl_80676F98",
+      "Class_807140C8": "lbl_807140C8",
+      "Class_807141C8": "lbl_807141C8",
+      "Name_atoms": "lbl_80676FC8",
+      "Members_atoms": "lbl_80676FD0",
+      "Class_hkpPointToPlaneConstraintDataAtoms": "lbl_807148D0"
+    }
+  },
+  "HkReflection_pivotsMembers_80677250": {
+    "group": "Constraints",
+    "symbols": {
+      "Name_pivots": "lbl_80677250",
+      "Name_spring": "lbl_80677258",
+      "Members_hkpStiffSpringConstraintDataAtoms": "lbl_80677260",
+      "Class_80714108": "lbl_80714108",
+      "Class_80714088": "lbl_80714088",
+      "Name_atoms": "lbl_80677290",
+      "Members_atoms": "lbl_80677298",
+      "Class_hkpStiffSpringConstraintDataAtoms": "lbl_807149F0"
+    }
+  },
+  "HkReflection_rotationsMembers": {
+    "group": "Constraints",
+    "symbols": {
+      "Name_rotations": "lbl_80677328",
+      "Name_ang": "lbl_80677334",
+      "Members_hkpRotationalConstraintDataAtoms": "lbl_80677338",
+      "Class_80714148": "lbl_80714148",
+      "Class_807142C8": "lbl_807142C8",
+      "Name_atoms": "lbl_80677368",
+      "Members_atoms": "lbl_80677370",
+      "Class_hkpRotationalConstraintDataAtoms": "lbl_80714A80"
+    }
+  },
+  "HkReflection_hkpBreakableConstraintData": {
+    "group": "Constraints",
+    "symbols": {
+      "Name_atoms": "lbl_806773E8",
+      "Name_constraintData": "lbl_806773F0",
+      "Name_childRuntimeSize": "lbl_80677400",
+      "Name_childNumSolverResults": "lbl_80677414",
+      "Name_solverResultLimit": "lbl_8067742C",
+      "Name_removeWhenBroken": "lbl_80677440",
+      "Name_revertBackVelocityOnBreak": "lbl_80677454",
+      "Members_hkpBreakableConstraintData": "lbl_80677470",
+      "Class_80713FC8": "lbl_80713FC8",
+      "Class_hkpConstraintData": "lbl_80715080",
+      "Name_hkpBreakableConstraintData": "lbl_80677518"
+    }
+  },
+  "HkReflection_pivotInAMembers": {
+    "group": "Constraints",
+    "symbols": {
+      "Name_pivotInA": "lbl_80677540",
+      "Name_pivotInB": "lbl_8067754C",
+      "Members_hkpBallSocketChainDataConstraintInfo": "lbl_80677558",
+      "Name_atoms": "lbl_80677588",
+      "Name_infos": "lbl_80677590",
+      "Name_tau": "lbl_80677598",
+      "Name_damping": "lbl_806775A0",
+      "Name_cfm": "lbl_806775A8",
+      "Name_maxErrorDistance": "lbl_806775AC",
+      "Members_atoms": "lbl_806775C0",
+      "Class_80713FC8": "lbl_80713FC8",
+      "Class_hkpBallSocketChainDataConstraintInfo": "lbl_80714B40"
+    }
+  },
+  "HkReflection_pivotInAMembers_80677AC8": {
+    "group": "Constraints",
+    "symbols": {
+      "Name_pivotInA": "lbl_80677AC8",
+      "Name_pivotInB": "lbl_80677AD4",
+      "Name_springLength": "lbl_80677AE0",
+      "Members_hkpStiffSpringChainDataConstraintInfo": "lbl_80677AF0",
+      "Name_atoms": "lbl_80677B38",
+      "Name_infos": "lbl_80677B40",
+      "Name_tau": "lbl_80677B48",
+      "Name_damping": "lbl_80677B50",
+      "Name_cfm": "lbl_80677B58",
+      "Members_atoms": "lbl_80677B60",
+      "Class_80713FC8": "lbl_80713FC8",
+      "Class_hkpStiffSpringChainDataConstraintInfo": "lbl_80714CE0"
+    }
+  },
+  "HkReflection_hkpConstraintChainData": {
+    "group": "Constraints",
+    "symbols": {
+      "Name_hkpConstraintChainData": "lbl_80677C18",
+      "Name_constraintInstance": "lbl_80677C30",
+      "Members_hkpConstraintChainInstanceAction": "lbl_80677C48",
+      "Class_hkpConstraintChainInstance": "lbl_80714DD0",
+      "Name_hkpConstraintChainInstanceAction": "lbl_80677C60",
+      "Name_chainedEntities": "lbl_80677C88",
+      "Name_action": "lbl_80677C98",
+      "Members_hkpConstraintChainInstance": "lbl_80677CA0",
+      "Class_80715230": "lbl_80715230",
+      "Class_hkpConstraintChainInstanceAction": "lbl_80714D90",
+      "Name_hkpConstraintChainInstance": "lbl_80677CD0"
+    }
+  },
+  "HkReflection_hkpSimpleContactConstraintDataInfo": {
+    "group": "Constraints",
+    "symbols": {
+      "Name_flags": "lbl_80677D28",
+      "Name_index": "lbl_80677D30",
+      "Name_data": "lbl_80677D38",
+      "Members_hkpSimpleContactConstraintDataInfo": "lbl_80677D40",
+      "Name_hkpSimpleContactConstraintDataInfo": "lbl_80677D88"
+    }
+  },
+  "HkReflection_hkpMalleableConstraintData": {
+    "group": "Constraints",
+    "symbols": {
+      "Name_constraintData": "lbl_80677DB8",
+      "Name_atoms": "lbl_80677DC8",
+      "Name_strength": "lbl_80677DD0",
+      "Members_hkpMalleableConstraintData": "lbl_80677DE0",
+      "Class_hkpConstraintData": "lbl_80715080",
+      "Class_80713FC8": "lbl_80713FC8",
+      "Name_hkpMalleableConstraintData": "lbl_80677E28",
+      "Name_CALLBACK_MOTOR_TYPE_HAVOK_DEMO_SPRING_DAMPER": "lbl_80677E48",
+      "Name_CALLBACK_MOTOR_TYPE_USER_0": "lbl_80677E78",
+      "Name_CALLBACK_MOTOR_TYPE_USER_1": "lbl_80677E94",
+      "Name_CALLBACK_MOTOR_TYPE_USER_2": "lbl_80677EB0",
+      "Name_CALLBACK_MOTOR_TYPE_USER_3": "lbl_80677ECC",
+      "Items_CALLBACK_MOTOR_TYPE_HAVOK_DEMO_SPRING_DAMPER": "lbl_80677EE8",
+      "Name_CallbackType": "lbl_80677F10"
+    }
+  },
+  "HkReflection_hkpCallbackConstraintMotor": {
+    "group": "Constraints",
+    "symbols": {
+      "Name_hkpCallbackConstraintMotor": "lbl_80677F78",
+      "Name_tau": "lbl_80677F98",
+      "Name_damping": "lbl_80677FA0",
+      "Name_proportionalRecoveryVelocity": "lbl_80677FA8",
+      "Name_constantRecoveryVelocity": "lbl_80677FC8",
+      "Members_hkpPositionConstraintMotor": "lbl_80677FE8",
+      "Name_hkpPositionConstraintMotor": "lbl_80678048",
+      "Name_springConstant": "lbl_80678068",
+      "Name_springDamping": "lbl_80678078",
+      "Members_hkpSpringDamperConstraintMotor": "lbl_80678088",
+      "Name_hkpSpringDamperConstraintMotor": "lbl_806780B8",
+      "Name_tau_806780D8": "lbl_806780D8",
+      "Name_velocityTarget": "lbl_806780DC",
+      "Name_useVelocityTargetFromConstraintTargets": "lbl_806780EC",
+      "Members_hkpVelocityConstraintMotor": "lbl_80678118",
+      "Name_hkpVelocityConstraintMotor": "lbl_80678160",
+      "Name_TYPE_INVALID": "lbl_80678180",
+      "Name_TYPE_POSITION": "lbl_80678190",
+      "Name_TYPE_VELOCITY": "lbl_806781A0",
+      "Name_TYPE_SPRING_DAMPER": "lbl_806781B0",
+      "Name_TYPE_CALLBACK": "lbl_806781C4",
+      "Name_TYPE_MAX": "lbl_806781D4",
+      "Items_TYPE_INVALID": "lbl_806781E0",
+      "Name_MotorType": "lbl_80678210",
+      "Enum_MotorType": "lbl_8067821C"
+    }
+  },
+  "HkReflection_hkpConstraintMotor": {
+    "group": "Constraints",
+    "symbols": {
+      "Name_hkpConstraintMotor": "lbl_80678238",
+      "Name_minForce": "lbl_80678250",
+      "Name_maxForce": "lbl_8067825C",
+      "Members_hkpLimitedForceConstraintMotor": "lbl_80678268",
+      "Name_hkpLimitedForceConstraintMotor": "lbl_80678298"
+    }
+  },
+  "HkReflection_translationsMembers": {
+    "group": "Constraints",
+    "symbols": {
+      "Name_translations": "lbl_806782D0",
+      "Name_pulley": "lbl_806782E0",
+      "Members_hkpPulleyConstraintDataAtoms": "lbl_806782E8",
+      "Class_80714108": "lbl_80714108",
+      "Class_80714508": "lbl_80714508",
+      "Name_atoms": "lbl_80678318",
+      "Members_atoms": "lbl_80678320",
+      "Class_hkpPulleyConstraintDataAtoms": "lbl_80714FF0"
+    }
+  },
+  "HkReflection_hkpConstraintData": {
+    "group": "Constraints",
+    "symbols": {
+      "Name_CONSTRAINT_TYPE_BALLANDSOCKET": "lbl_80678430",
+      "Name_CONSTRAINT_TYPE_HINGE": "lbl_80678450",
+      "Name_CONSTRAINT_TYPE_LIMITEDHINGE": "lbl_80678468",
+      "Name_CONSTRAINT_TYPE_POINTTOPATH": "lbl_80678488",
+      "Name_CONSTRAINT_TYPE_PRISMATIC": "lbl_806784A4",
+      "Name_CONSTRAINT_TYPE_RAGDOLL": "lbl_806784C0",
+      "Name_CONSTRAINT_TYPE_STIFFSPRING": "lbl_806784D8",
+      "Name_CONSTRAINT_TYPE_WHEEL": "lbl_806784F4",
+      "Name_CONSTRAINT_TYPE_GENERIC": "lbl_80678510",
+      "Name_CONSTRAINT_TYPE_CONTACT": "lbl_80678528",
+      "Name_CONSTRAINT_TYPE_BREAKABLE": "lbl_80678540",
+      "Name_CONSTRAINT_TYPE_MALLEABLE": "lbl_8067855C",
+      "Name_CONSTRAINT_TYPE_POINTTOPLANE": "lbl_80678578",
+      "Name_CONSTRAINT_TYPE_PULLEY": "lbl_80678598",
+      "Name_CONSTRAINT_TYPE_ROTATIONAL": "lbl_806785B0",
+      "Name_CONSTRAINT_TYPE_HINGE_LIMITS": "lbl_806785CC",
+      "Name_CONSTRAINT_TYPE_RAGDOLL_LIMITS": "lbl_806785EC",
+      "Name_CONSTRAINT_TYPE_CUSTOM": "lbl_8067860C",
+      "Name_BEGIN_CONSTRAINT_CHAIN_TYPES": "lbl_80678624",
+      "Name_CONSTRAINT_TYPE_STIFF_SPRING_CHAIN": "lbl_80678644",
+      "Name_CONSTRAINT_TYPE_BALL_SOCKET_CHAIN": "lbl_80678668",
+      "Name_CONSTRAINT_TYPE_POWERED_CHAIN": "lbl_8067868C",
+      "Items_CONSTRAINT_TYPE_BALLANDSOCKET": "lbl_806786B0",
+      "Name_ConstraintType": "lbl_80678760",
+      "Enum_ConstraintType": "lbl_80678770",
+      "Name_userData": "lbl_80678784",
+      "Members_hkpConstraintData": "lbl_80678790",
+      "Name_hkpConstraintData": "lbl_806787A8",
+      "Name_PRIORITY_INVALID": "lbl_806787C0",
+      "Name_PRIORITY_PSI": "lbl_806787D4",
+      "Name_PRIORITY_SIMPLIFIED_TOI_UNUSED": "lbl_806787E4",
+      "Name_PRIORITY_TOI": "lbl_80678804",
+      "Name_PRIORITY_TOI_HIGHER": "lbl_80678814",
+      "Name_PRIORITY_TOI_FORCED": "lbl_80678828",
+      "Items_PRIORITY_INVALID": "lbl_80678840",
+      "Name_TYPE_NORMAL": "lbl_80678870",
+      "Name_TYPE_CHAIN": "lbl_8067887C",
+      "Items_TYPE_NORMAL": "lbl_80678888",
+      "Name_DO_NOT_ADD_REFERENCES": "lbl_80678898",
+      "Name_DO_ADD_REFERENCES": "lbl_806788B0",
+      "Items_DO_NOT_ADD_REFERENCES": "lbl_806788C8",
+      "Name_CLONE_INSTANCES_ONLY": "lbl_806788D8",
+      "Name_CLONE_DATAS_WITH_MOTORS": "lbl_806788F0",
+      "Name_CLONE_FORCE_SHALLOW": "lbl_80678908",
+      "Items_CLONE_INSTANCES_ONLY": "lbl_80678920",
+      "Name_ON_DESTRUCTION_REMAP": "lbl_80678938",
+      "Name_ON_DESTRUCTION_REMOVE": "lbl_80678950",
+      "Name_ON_DESTRUCTION_RESET_REMOVE": "lbl_80678968",
+      "Items_ON_DESTRUCTION_REMAP": "lbl_80678988",
+      "Name_ConstraintPriority": "lbl_806789A0",
+      "Name_InstanceType": "lbl_806789B4",
+      "Name_AddReferences": "lbl_806789C4",
+      "Name_CloningMode": "lbl_806789D4",
+      "Name_OnDestructionRemapInfo": "lbl_806789E0",
+      "Enum_ConstraintPriority": "lbl_806789F8",
+      "Enum_InstanceType": "lbl_80678A0C",
+      "Enum_AddReferences": "lbl_80678A20",
+      "Enum_CloningMode": "lbl_80678A34",
+      "Enum_OnDestructionRemapInfo": "lbl_80678A48",
+      "Name_data": "lbl_80678A5C",
+      "Name_size": "lbl_80678A64",
+      "Name_capacityAndFlags": "lbl_80678A6C",
+      "Members_hkpConstraintInstanceSmallArraySerializeOverrideType": "lbl_80678A80"
+    }
+  },
+  "HkReflection_MOTION_INVALID": {
+    "group": "Constraints",
+    "symbols": {
+      "Name_MOTION_INVALID": "lbl_80679560",
+      "Name_MOTION_DYNAMIC": "lbl_80679570",
+      "Name_MOTION_SPHERE_INERTIA": "lbl_80679580",
+      "Name_MOTION_BOX_INERTIA": "lbl_80679598",
+      "Name_MOTION_KEYFRAMED": "lbl_806795AC",
+      "Name_MOTION_FIXED": "lbl_806795C0",
+      "Name_MOTION_THIN_BOX_INERTIA": "lbl_806795D0",
+      "Name_MOTION_CHARACTER": "lbl_806795E8",
+      "Name_MOTION_MAX_ID": "lbl_806795FC",
+      "Items_MOTION_INVALID": "lbl_80679610",
+      "Name_MotionType": "lbl_80679658",
+      "Enum_MotionType": "lbl_80679664"
+    }
+  },
+  "HkReflection_hkpAabbPhantom": {
+    "group": "Constraints",
+    "symbols": {
+      "Name_aabb": "lbl_80679808",
+      "Name_overlappingCollidables": "lbl_80679810",
+      "Name_orderDirty": "lbl_80679828",
+      "Members_hkpAabbPhantom": "lbl_80679838",
+      "Class_hkAabb": "lbl_8070EB40",
+      "Name_hkpAabbPhantom": "lbl_80679880"
+    }
+  },
+  "HkReflection_hkpPhantom": {
+    "group": "Constraints",
+    "symbols": {
+      "Name_overlapListeners": "lbl_806798B0",
+      "Name_phantomListeners": "lbl_806798C4",
+      "Members_hkpPhantom": "lbl_806798D8",
+      "Name_hkpPhantom": "lbl_80679908"
+    }
+  },
+  "HkReflection_hkpShapePhantom": {
+    "group": "Constraints",
+    "symbols": {
+      "Name_motionState": "lbl_80679920",
+      "Members_hkpShapePhantom": "lbl_80679930",
+      "Class_hkMotionState": "lbl_8070EDB0",
+      "Name_hkpShapePhantom": "lbl_80679948"
+    }
+  },
+  "HkReflection_collidableMembers": {
+    "group": "Constraints",
+    "symbols": {
+      "Name_collidable": "lbl_80679988",
+      "Members_hkpSimpleShapePhantomCollisionDetail": "lbl_80679998",
+      "Class_807126E8": "lbl_807126E8",
+      "Name_collisionDetails": "lbl_806799B0",
+      "Name_orderDirty": "lbl_806799C4",
+      "Members_collisionDetails": "lbl_806799D0",
+      "Class_hkpSimpleShapePhantomCollisionDetail": "lbl_80715570"
+    }
+  },
+  "HkReflection_hkpDefaultWorldMemoryWatchDog": {
+    "group": "Constraints",
+    "symbols": {
+      "Name_freeHeapMemoryRequested": "lbl_80679A80",
+      "Members_hkpDefaultWorldMemoryWatchDog": "lbl_80679A98",
+      "Name_hkpDefaultWorldMemoryWatchDog": "lbl_80679AB0",
+      "Name_hkWorldMemoryAvailableWatchDog": "lbl_80679AD0"
+    }
+  },
+  "HkReflection_FIND_CONTACTS_DEFAULT": {
+    "group": "Constraints",
+    "symbols": {
+      "Name_FIND_CONTACTS_DEFAULT": "lbl_80679E60",
+      "Name_FIND_CONTACTS_EXTRA": "lbl_80679E78",
+      "Items_FIND_CONTACTS_DEFAULT": "lbl_80679E90",
+      "Name_RESET_TOI": "lbl_80679EA0",
+      "Name_RESET_TIM": "lbl_80679EAC",
+      "Name_RESET_AABB": "lbl_80679EB8",
+      "Name_RESET_ALL": "lbl_80679EC4",
+      "Items_RESET_TOI": "lbl_80679ED0",
+      "Name_INTEGRATE": "lbl_80679EF0",
+      "Name_COLLIDE": "lbl_80679F00",
+      "Items_INTEGRATE": "lbl_80679F08",
+      "Name_FindContacts": "lbl_80679F18",
+      "Name_ResetCollisionInformation": "lbl_80679F28",
+      "Name_LastProcessingStep": "lbl_80679F44",
+      "Enum_FindContacts": "lbl_80679F58"
+    }
+  },
+  "HkReflection_rigidBodiesMembers": {
+    "group": "Dynamics",
+    "symbols": {
+      "Name_rigidBodies": "lbl_8067A1B0",
+      "Name_constraints": "lbl_8067A1BC",
+      "Name_actions": "lbl_8067A1C8",
+      "Name_phantoms": "lbl_8067A1D0",
+      "Name_name": "lbl_8067A1DC",
+      "Name_userData": "lbl_8067A1E4",
+      "Name_active": "lbl_8067A1F0",
+      "Members_hkpPhysicsSystem": "lbl_8067A1F8",
+      "Class_hkpRigidBody": "lbl_80715280",
+      "Class_807150F0": "lbl_807150F0",
+      "Class_hkpAction": "lbl_80713DD8",
+      "Class_hkpPhantom": "lbl_80715510"
+    }
+  },
+  "HkReflection_SOLVER_TYPE_INVALID": {
+    "group": "Dynamics",
+    "symbols": {
+      "Name_SOLVER_TYPE_INVALID": "lbl_8067A828",
+      "Name_SOLVER_TYPE_2ITERS_SOFT": "lbl_8067A840",
+      "Name_SOLVER_TYPE_2ITERS_MEDIUM": "lbl_8067A858",
+      "Name_SOLVER_TYPE_2ITERS_HARD": "lbl_8067A878",
+      "Name_SOLVER_TYPE_4ITERS_SOFT": "lbl_8067A890",
+      "Name_SOLVER_TYPE_4ITERS_MEDIUM": "lbl_8067A8A8",
+      "Name_SOLVER_TYPE_4ITERS_HARD": "lbl_8067A8C8",
+      "Name_SOLVER_TYPE_8ITERS_SOFT": "lbl_8067A8E0",
+      "Name_SOLVER_TYPE_8ITERS_MEDIUM": "lbl_8067A8F8",
+      "Name_SOLVER_TYPE_8ITERS_HARD": "lbl_8067A918",
+      "Name_SOLVER_TYPE_MAX_ID": "lbl_8067A930",
+      "Items_SOLVER_TYPE_INVALID": "lbl_8067A948",
+      "Name_SIMULATION_TYPE_INVALID": "lbl_8067A9A0",
+      "Name_SIMULATION_TYPE_DISCRETE": "lbl_8067A9B8",
+      "Name_SIMULATION_TYPE_CONTINUOUS": "lbl_8067A9D4",
+      "Name_SIMULATION_TYPE_MULTITHREADED": "lbl_8067A9F0",
+      "Items_SIMULATION_TYPE_INVALID": "lbl_8067AA10",
+      "Name_CONTACT_POINT_ACCEPT_ALWAYS": "lbl_8067AA30",
+      "Name_CONTACT_POINT_REJECT_DUBIOUS": "lbl_8067AA4C",
+      "Name_CONTACT_POINT_REJECT_MANY": "lbl_8067AA6C",
+      "Items_CONTACT_POINT_ACCEPT_ALWAYS": "lbl_8067AA88",
+      "Name_BROADPHASE_BORDER_ASSERT": "lbl_8067AAA0",
+      "Name_BROADPHASE_BORDER_FIX_ENTITY": "lbl_8067AABC",
+      "Name_BROADPHASE_BORDER_REMOVE_ENTITY": "lbl_8067AAE0",
+      "Name_BROADPHASE_BORDER_DO_NOTHING": "lbl_8067AB00",
+      "Items_BROADPHASE_BORDER_ASSERT": "lbl_8067AB20"
+    }
+  },
+  "HkReflection_SolverType": {
+    "group": "Dynamics",
+    "symbols": {
+      "Enum_SolverType": "lbl_8067ABD0",
+      "Name_SolverType": "lbl_8067AB70",
+      "Items_SOLVER_TYPE_INVALID": "lbl_8067A948",
+      "Enum_SimulationType": "lbl_8067ABE4",
+      "Name_SimulationType": "lbl_8067AB7C",
+      "Items_SIMULATION_TYPE_INVALID": "lbl_8067AA10",
+      "Enum_ContactPointGeneration": "lbl_8067ABF8",
+      "Name_ContactPointGeneration": "lbl_8067AB8C",
+      "Items_CONTACT_POINT_ACCEPT_ALWAYS": "lbl_8067AA88",
+      "Enum_BroadPhaseBorderBehaviour": "lbl_8067AC0C",
+      "Name_BroadPhaseBorderBehaviour": "lbl_8067ABA4",
+      "Items_BROADPHASE_BORDER_ASSERT": "lbl_8067AB20"
+    }
+  },
+  "HkReflection_hkpWorldCinfo": {
+    "group": "Dynamics",
+    "symbols": {
+      "Name_hkpWorldCinfo": "lbl_8067B310",
+      "Name_RR_MODE_REINTEGRATE": "lbl_8067B320",
+      "Name_RR_MODE_RECOLLIDE_BROADPHASE": "lbl_8067B334",
+      "Name_RR_MODE_RECOLLIDE_NARROWPHASE": "lbl_8067B354",
+      "Name_RR_MODE_ALL": "lbl_8067B374",
+      "Items_RR_MODE_REINTEGRATE": "lbl_8067B380",
+      "Name_MT_ACCESS_CHECKING_ENABLED": "lbl_8067B3A0",
+      "Name_MT_ACCESS_CHECKING_DISABLED": "lbl_8067B3BC",
+      "Items_MT_ACCESS_CHECKING_ENABLED": "lbl_8067B3D8",
+      "Name_SHIFT_BROADPHASE_UPDATE_ENTITY_AABBS": "lbl_8067B3E8",
+      "Name_SHIFT_BROADPHASE_IGNORE_ENTITY_AABBS": "lbl_8067B410",
+      "Items_SHIFT_BROADPHASE_UPDATE_ENTITY_AABBS": "lbl_8067B438",
+      "Name_ReintegrationRecollideMode": "lbl_8067B448",
+      "Name_MtAccessChecking": "lbl_8067B464",
+      "Name_CachedAabbUpdate": "lbl_8067B478",
+      "Enum_ReintegrationRecollideMode": "lbl_8067B48C",
+      "Name_simulation": "lbl_8067B4C8",
+      "Name_gravity": "lbl_8067B4D8",
+      "Name_fixedIsland": "lbl_8067B4E0",
+      "Name_fixedRigidBody": "lbl_8067B4EC",
+      "Name_activeSimulationIslands": "lbl_8067B500",
+      "Name_inactiveSimulationIslands": "lbl_8067B518",
+      "Name_dirtySimulationIslands": "lbl_8067B534",
+      "Name_maintenanceMgr": "lbl_8067B54C",
+      "Name_memoryWatchDog": "lbl_8067B55C",
+      "Name_assertOnRunningOutOfSolverMemory": "lbl_8067B56C",
+      "Name_broadPhase": "lbl_8067B590",
+      "Name_kdTreeManager": "lbl_8067B59C",
+      "Name_autoUpdateTree": "lbl_8067B5AC",
+      "Name_broadPhaseDispatcher": "lbl_8067B5BC",
+      "Name_phantomBroadPhaseListener": "lbl_8067B5D4",
+      "Name_entityEntityBroadPhaseListener": "lbl_8067B5F0",
+      "Name_broadPhaseBorderListener": "lbl_8067B610",
+      "Name_multithreadedSimulationJobData": "lbl_8067B62C",
+      "Name_collisionInput": "lbl_8067B64C",
+      "Name_collisionFilter": "lbl_8067B660",
+      "Name_collisionDispatcher": "lbl_8067B670",
+      "Name_convexListFilter": "lbl_8067B684",
+      "Name_pendingOperations": "lbl_8067B698",
+      "Name_pendingOperationsCount": "lbl_8067B6AC",
+      "Name_pendingBodyOperationsCount": "lbl_8067B6C4",
+      "Name_criticalOperationsLockCount": "lbl_8067B6E0",
+      "Name_criticalOperationsLockCountForPhantoms": "lbl_8067B6FC",
+      "Name_blockExecutingPendingOperations": "lbl_8067B728",
+      "Name_criticalOperationsAllowed": "lbl_8067B748",
+      "Name_pendingOperationQueues": "lbl_8067B764",
+      "Name_pendingOperationQueueCount": "lbl_8067B77C",
+      "Name_multiThreadCheck": "lbl_8067B798",
+      "Name_processActionsInSingleThread": "lbl_8067B7AC",
+      "Name_minDesiredIslandSize": "lbl_8067B7CC",
+      "Name_modifyConstraintCriticalSection": "lbl_8067B7E8",
+      "Name_isLocked": "lbl_8067B808",
+      "Name_islandDirtyListCriticalSection": "lbl_8067B814",
+      "Name_propertyMasterLock": "lbl_8067B834",
+      "Name_wantSimulationIslands": "lbl_8067B848",
+      "Name_snapCollisionToConvexEdgeThreshold": "lbl_8067B860",
+      "Name_snapCollisionToConcaveEdgeThreshold": "lbl_8067B884",
+      "Name_enableToiWeldRejection": "lbl_8067B8A8",
+      "Name_wantDeactivation": "lbl_8067B8C0",
+      "Name_shouldActivateOnRigidBodyTransformChange": "lbl_8067B8D4",
+      "Name_deactivationReferenceDistance": "lbl_8067B900",
+      "Name_toiCollisionResponseRotateNormal": "lbl_8067B920",
+      "Name_maxSectorsPerCollideTask": "lbl_8067B944",
+      "Name_processToisMultithreaded": "lbl_8067B960",
+      "Name_maxEntriesPerToiCollideTask": "lbl_8067B97C",
+      "Name_maxNumToiCollisionPairsSinglethreaded": "lbl_8067B998",
+      "Name_simulationType": "lbl_8067B9C0",
+      "Name_numToisTillAllowedPenetrationSimplifiedToi": "lbl_8067B9D0",
+      "Name_numToisTillAllowedPenetrationToi": "lbl_8067B9FC",
+      "Name_numToisTillAllowedPenetrationToiHigher": "lbl_8067BA20",
+      "Name_numToisTillAllowedPenetrationToiForced": "lbl_8067BA48",
+      "Name_compressedMeshShapeOnSpu": "lbl_8067BA70",
+      "Name_lastEntityUid": "lbl_8067BA8C",
+      "Name_lastIslandUid": "lbl_8067BA9C",
+      "Name_lastConstraintUid": "lbl_8067BAAC",
+      "Name_phantoms": "lbl_8067BAC0",
+      "Name_actionListeners": "lbl_8067BAD0",
+      "Name_entityListeners": "lbl_8067BAE0",
+      "Name_phantomListeners": "lbl_8067BAF0",
+      "Name_constraintListeners": "lbl_8067BB04",
+      "Name_worldDeletionListeners": "lbl_8067BB18",
+      "Name_islandActivationListeners": "lbl_8067BB30",
+      "Name_worldPostSimulationListeners": "lbl_8067BB4C",
+      "Name_worldPostIntegrateListeners": "lbl_8067BB6C",
+      "Name_worldPostCollideListeners": "lbl_8067BB88",
+      "Name_islandPostIntegrateListeners": "lbl_8067BBA4",
+      "Name_islandPostCollideListeners": "lbl_8067BBC4",
+      "Name_contactListeners": "lbl_8067BBE0",
+      "Name_contactImpulseLimitBreachedListeners": "lbl_8067BBF4",
+      "Name_broadPhaseBorder": "lbl_8067BC1C",
+      "Name_collisionCallbackUtil": "lbl_8067BC30",
+      "Name_destructionWorld": "lbl_8067BC48",
+      "Name_broadPhaseExtents": "lbl_8067BC5C",
+      "Name_broadPhaseNumMarkers": "lbl_8067BC70",
+      "Name_sizeOfToiEventQueue": "lbl_8067BC88",
+      "Name_broadPhaseQuerySize": "lbl_8067BC9C",
+      "Name_broadPhaseUpdateSize": "lbl_8067BCB0",
+      "Name_contactPointGeneration": "lbl_8067BCC8",
+      "Members_hkpWorld": "lbl_8067BCE0",
+      "Class_hkpSimulation": "lbl_80715680",
+      "Class_hkpRigidBody": "lbl_80715280",
+      "Class_hkMultiThreadCheck": "lbl_8070AE90",
+      "Class_hkpPhantom": "lbl_80715510",
+      "Name_hkpWorld": "lbl_8067C490"
+    }
+  },
+  "HkReflection_hkpWorldObject": {
+    "group": "Dynamics",
+    "symbols": {
+      "Name_MULTI_THREADING_CHECKS_ENABLE": "lbl_8067C4D0",
+      "Name_MULTI_THREADING_CHECKS_IGNORE": "lbl_8067C4F0",
+      "Items_MULTI_THREADING_CHECKS_ENABLE": "lbl_8067C510",
+      "Name_BROAD_PHASE_INVALID": "lbl_8067C520",
+      "Name_BROAD_PHASE_ENTITY": "lbl_8067C534",
+      "Name_BROAD_PHASE_PHANTOM": "lbl_8067C548",
+      "Name_BROAD_PHASE_BORDER": "lbl_8067C55C",
+      "Name_BROAD_PHASE_MAX_ID": "lbl_8067C570",
+      "Items_BROAD_PHASE_INVALID": "lbl_8067C588",
+      "Name_MtChecks": "lbl_8067C5B0",
+      "Name_BroadPhaseType": "lbl_8067C5BC",
+      "Enum_MtChecks": "lbl_8067C5D0",
+      "Name_world": "lbl_8067C5F8",
+      "Name_userData": "lbl_8067C600",
+      "Name_collidable": "lbl_8067C60C",
+      "Name_multiThreadCheck": "lbl_8067C618",
+      "Name_name": "lbl_8067C62C",
+      "Name_properties": "lbl_8067C634",
+      "Name_aiData": "lbl_8067C640",
+      "Name_treeData": "lbl_8067C648",
+      "Members_hkpWorldObject": "lbl_8067C658",
+      "Class_hkpLinkedCollidable": "lbl_807128B0",
+      "Class_hkMultiThreadCheck": "lbl_8070AE90",
+      "Class_80713EB8": "lbl_80713EB8",
+      "Name_hkpWorldObject": "lbl_8067C718",
+      "Members_convexPieceStream": "lbl_8067C728",
+      "Name_convexPieceStream": "lbl_8067C78C",
+      "Name_convexPieceOffsets": "lbl_8067C79E",
+      "Name_convexPieceSingleTriangles": "lbl_8067C7B1"
+    }
+  },
+  "HkReflection_hkpMoppCode": {
+    "group": "Dynamics",
+    "symbols": {
+      "Name_hkpMoppCode": "lbl_8067CAA8",
+      "Members_origShapeKey": "lbl_8067CAB8",
+      "Name_origShapeKey": "lbl_8067CB58",
+      "Name_reindexedShapeKey": "lbl_8067CB65"
+    }
+  },
+  "HkReflection_hkpConstrainedSystemFilter": {
+    "group": "Dynamics",
+    "symbols": {
+      "Name_otherFilter": "lbl_8067D178",
+      "Members_hkpConstrainedSystemFilter": "lbl_8067D188",
+      "Class_hkpCollisionFilter": "lbl_80712B20",
+      "Name_hkpConstrainedSystemFilter": "lbl_8067D1A0"
+    }
+  },
+  "HkReflection_hkpDisableEntityCollisionFilter": {
+    "group": "Dynamics",
+    "symbols": {
+      "Name_disabledEntities": "lbl_8067D200",
+      "Members_hkpDisableEntityCollisionFilter": "lbl_8067D218",
+      "Class_80715230": "lbl_80715230",
+      "Name_hkpDisableEntityCollisionFilter": "lbl_8067D230",
+      "Name_noGroupCollisionEnabled": "lbl_8067D250",
+      "Name_collisionGroups": "lbl_8067D268",
+      "Members_hkpGroupCollisionFilter": "lbl_8067D278",
+      "Name_hkpGroupCollisionFilter": "lbl_8067D2A8"
+    }
+  },
+  "HkReflection_hkpMassProperties": {
+    "group": "Dynamics",
+    "symbols": {
+      "Name_volume": "lbl_8067D380",
+      "Name_mass": "lbl_8067D388",
+      "Name_centerOfMass": "lbl_8067D390",
+      "Name_inertiaTensor": "lbl_8067D3A0",
+      "Members_hkpMassProperties": "lbl_8067D3B0",
+      "Name_hkpMassProperties": "lbl_8067D410",
+      "Name_contacts": "lbl_8067D428",
+      "Members_hkpPhysicsSystemWithContacts": "lbl_8067D438",
+      "Class_80715BB0": "lbl_80715BB0",
+      "Name_hkpPhysicsSystemWithContacts": "lbl_8067D450"
+    }
+  },
+  "HkReflection_INVALID_AGENT_TYPE": {
+    "group": "Dynamics",
+    "symbols": {
+      "Name_INVALID_AGENT_TYPE": "lbl_8067D508",
+      "Name_BOX_BOX_AGENT3": "lbl_8067D51C",
+      "Name_CAPSULE_TRIANGLE_AGENT3": "lbl_8067D530",
+      "Name_PRED_GSK_AGENT3": "lbl_8067D548",
+      "Name_PRED_GSK_CYLINDER_AGENT3": "lbl_8067D558",
+      "Name_CONVEX_LIST_AGENT3": "lbl_8067D574",
+      "Name_LIST_AGENT3": "lbl_8067D588",
+      "Name_BV_TREE_AGENT3": "lbl_8067D594",
+      "Name_COLLECTION_COLLECTION_AGENT3": "lbl_8067D5A4",
+      "Name_COLLECTION_AGENT3": "lbl_8067D5C4",
+      "Items_INVALID_AGENT_TYPE": "lbl_8067D5D8",
+      "Name_SerializedAgentType": "lbl_8067D628",
+      "Enum_SerializedAgentType": "lbl_8067D63C"
+    }
+  },
+  "HkReflection_hkpSerializedDisplayMarker": {
+    "group": "Dynamics",
+    "symbols": {
+      "Name_transform": "lbl_8067D748",
+      "Members_hkpSerializedDisplayMarker": "lbl_8067D758",
+      "Name_hkpSerializedDisplayMarker": "lbl_8067D770",
+      "Name_markers": "lbl_8067D790",
+      "Members_hkpSerializedDisplayMarkerList": "lbl_8067D798",
+      "Class_hkpSerializedDisplayMarker": "lbl_80715BF0",
+      "Name_hkpSerializedDisplayMarkerList": "lbl_8067D7B0",
+      "Name_rb": "lbl_8067D7D0",
+      "Name_localToDisplay": "lbl_8067D7D4",
+      "Members_hkpSerializedDisplayRbTransformsDisplayTransformPair": "lbl_8067D7E8",
+      "Class_hkpRigidBody": "lbl_80715280",
+      "Name_transforms": "lbl_8067D818",
+      "Members_transforms": "lbl_8067D828",
+      "Class_hkpSerializedDisplayRbTransformsDisplayTransformPair": "lbl_80715C70"
+    }
+  },
+  "HkReflection_hkpPhysicsData": {
+    "group": "Dynamics",
+    "symbols": {
+      "Name_worldCinfo": "lbl_8067DA20",
+      "Name_systems": "lbl_8067DA30",
+      "Members_hkpPhysicsData": "lbl_8067DA38",
+      "Class_hkpWorldCinfo": "lbl_80715758",
+      "Class_hkpPhysicsSystem": "lbl_807156D0",
+      "Name_hkpPhysicsData": "lbl_8067DA68"
+    }
+  }
+}

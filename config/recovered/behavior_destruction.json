@@ -1,0 +1,71 @@
+{
+  "Code/Game/AI/BehaviorDestruction.cpp": {
+    "module": "rel",
+    "defines": {
+      "DestroyBehavior": "fn_1_198814",
+      "DestroyListener": "fn_1_1F4B98",
+      "ReleaseName": "fn_1_ABC",
+      "ReleaseMember": "fn_1_4F5DC",
+      "ReleaseMemberA8": "fn_1_3B5C",
+      "ReleaseMemberB0": "fn_1_A60",
+      "DeleteBeetleworxCannonRangedAttack": "fn_1_115788",
+      "DeleteKamikazeChase": "fn_1_1165E8",
+      "DeleteFodderBlotlingWander": "fn_1_116C18",
+      "DeleteMeleeSpatterChaseTarget": "fn_1_116F0C",
+      "DeleteBeetleworxCannonBerserk": "fn_1_119C90",
+      "DeleteBeetleworxCrawlerSpin": "fn_1_1194DC",
+      "DeleteChargeAttack": "fn_1_29DB10"
+    },
+    "units": {
+      "DeleteBeetleworxCannonRangedAttack": {
+        "start": "0x115788",
+        "end": "0x115df4",
+        "defines": {
+          "RANGE_DeleteBeetleworxCannonRangedAttack": "1"
+        }
+      },
+      "DeleteKamikazeChase": {
+        "start": "0x1165e8",
+        "end": "0x116b60",
+        "defines": {
+          "RANGE_DeleteKamikazeChase": "1"
+        }
+      },
+      "DeleteFodderBlotlingWander": {
+        "start": "0x116c18",
+        "end": "0x116f0c",
+        "defines": {
+          "RANGE_DeleteFodderBlotlingWander": "1"
+        }
+      },
+      "DeleteMeleeSpatterChaseTarget": {
+        "start": "0x116f0c",
+        "end": "0x117200",
+        "defines": {
+          "RANGE_DeleteMeleeSpatterChaseTarget": "1"
+        }
+      },
+      "DeleteBeetleworxCannonBerserk": {
+        "start": "0x119c90",
+        "end": "0x11a11c",
+        "defines": {
+          "RANGE_DeleteBeetleworxCannonBerserk": "1"
+        }
+      },
+      "DeleteBeetleworxCrawlerSpin": {
+        "start": "0x1194dc",
+        "end": "0x119ad4",
+        "defines": {
+          "RANGE_DeleteBeetleworxCrawlerSpin": "1"
+        }
+      },
+      "DeleteChargeAttack": {
+        "start": "0x29db10",
+        "end": "0x29e19c",
+        "defines": {
+          "RANGE_DeleteChargeAttack": "1"
+        }
+      }
+    }
+  }
+}

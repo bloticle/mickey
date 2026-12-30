@@ -2,12 +2,12 @@
 
 Counts cover linked source ranges in the mixed build. The REL exception index remains unrecovered. Offsets and addresses are hexadecimal. BSS occupies no file bytes.
 
-**3,077,309 of 14,124,120 file bytes** are attributed to linked source (21.7876%). Both binaries still depend on retail objects.
+**3,174,249 of 14,124,120 file bytes** are attributed to linked source (22.4740%). Both binaries still depend on retail objects.
 
 | Target | Recovered | Remaining |
 |---|---:|---:|
-| sys/main.dol | 892,225 | 6,426,271 |
-| files/MickeyF213923.213924.rel | 2,185,084 | 4,620,540 |
+| sys/main.dol | 942,033 | 6,376,463 |
+| files/MickeyF213923.213924.rel | 2,232,216 | 4,573,408 |
 
 ## DOL initialized data
 
@@ -16,7 +16,7 @@ The audit checks both linker response files for extracted objects in source rang
 | Section | Directly matched bytes |
 |---|---:|
 | `.data` | 4,013 |
-| `.rodata` | 16,819 |
+| `.rodata` | 66,627 |
 | `.sdata` | 93 |
 | `.sdata2` | 1,832 |
 
@@ -31,7 +31,7 @@ The DOL startup table lists three regions cleared at boot. Its outer span also c
 | DOL | `.bss` | 0x806FF4C0 | 64 | 862,616 | 25,768 | 836,848 |
 | REL | `.bss` | +0x00000000 | 32 | 461,836 | 3,132 | 458,704 |
 
-Named source files account for 1,538,024 REL code bytes. Another 290,384 bytes come from shared implementations whose class identities are unresolved.
+Named source files account for 1,585,156 REL code bytes. Another 290,384 bytes come from shared implementations whose class identities are unresolved.
 
 ## Unidentified REL classes
 
@@ -74,8 +74,12 @@ Named source files account for 1,538,024 REL code bytes. Another 290,384 bytes c
 | [AnimationNames.cpp](Code/Engine/Animation/AnimationNames.cpp) | 10,192 |
 | [SceneScripts.cpp](Code/Game/SceneApp/SceneScripts.cpp) | 9,976 |
 | [lvm_full.cpp](Code/Engine/Scripting/Lua/lvm_full.cpp) | 9,652 |
+| [OverShoulderCamera.cpp](Code/Engine/Components/OverShoulderCamera.cpp) | 9,632 |
 | [LinkedTrivial_REL.cpp](Code/AutoRecovered/LinkedTrivial_REL.cpp) | 9,336 |
+| [SightSettings.cpp](Code/Game/AI/SightSettings.cpp) | 9,112 |
 | [ClassRegistration.cpp](Code/ThirdParty/Kynapse/ClassRegistration.cpp) | 9,064 |
+| [BehaviorDestruction.cpp](Code/Game/AI/BehaviorDestruction.cpp) | 8,924 |
+| [GuardianSettings.cpp](Code/Game/AI/GuardianSettings.cpp) | 8,412 |
 | [PointerMap.cpp](Code/Engine/Containers/PointerMap.cpp) | 8,380 |
 | [lapi.cpp](Code/Engine/Scripting/Lua/lapi.cpp) | 8,252 |
 | [FrontEndMenus.cpp](Code/Game/SceneApp/FrontEndMenus.cpp) | 8,164 |
@@ -134,10 +138,12 @@ Named source files account for 1,538,024 REL code bytes. Another 290,384 bytes c
 | [Brush.cpp](Code/Game/SceneApp/Brush.cpp) | 3,984 |
 | [SteeringParameters.cpp](Code/Game/AI/SteeringParameters.cpp) | 3,960 |
 | [InterfaceForwarding.cpp](Code/Engine/Components/InterfaceForwarding.cpp) | 3,896 |
+| [SceneComponentFactories.cpp](Code/Engine/Components/SceneComponentFactories.cpp) | 3,840 |
 | [GameplayEvents.cpp](Code/Engine/Scripting/GameplayEvents.cpp) | 3,824 |
 | [ArrayReallocate.cpp](Code/Engine/Containers/ArrayReallocate.cpp) | 3,756 |
 | [AudioPlaybackScripts.cpp](Code/Engine/Scripting/AudioPlaybackScripts.cpp) | 3,728 |
 | [ComponentMetadata.cpp](Code/Engine/Components/ComponentMetadata.cpp) | 3,716 |
+| [AssetHandlers.cpp](Code/Game/SceneApp/AssetHandlers.cpp) | 3,676 |
 | [EventScripts.cpp](Code/Engine/Scripting/EventScripts.cpp) | 3,600 |
 | [JPSComponentTemplate.cpp](Code/Engine/Components/JPSComponentTemplate.cpp) | 3,524 |
 | [InventoryScripts.cpp](Code/Engine/Scripting/InventoryScripts.cpp) | 3,496 |
@@ -176,6 +182,7 @@ Named source files account for 1,538,024 REL code bytes. Another 290,384 bytes c
 | [BeetleworxCrawlerSpin.cpp](Code/Game/AI/BeetleworxCrawlerSpin.cpp) | 2,796 |
 | [VulnerabilityComponent.cpp](Code/Engine/Components/VulnerabilityComponent.cpp) | 2,748 |
 | [TreeLookup.cpp](Code/Engine/Containers/TreeLookup.cpp) | 2,744 |
+| [AttackStates.cpp](Code/Game/AI/AttackStates.cpp) | 2,740 |
 | [ArsenalComponent.cpp](Code/Engine/Components/ArsenalComponent.cpp) | 2,732 |
 | [ConversationManager.cpp](Code/Engine/Scripting/ConversationManager.cpp) | 2,728 |
 | [PhysicsRigidBodyComponent.cpp](Code/Engine/Components/PhysicsRigidBodyComponent.cpp) | 2,704 |
@@ -356,6 +363,7 @@ Named source files account for 1,538,024 REL code bytes. Another 290,384 bytes c
 | [lstrlib_match.c](Code/Engine/Scripting/Lua/lstrlib_match.c) | 816 |
 | [HeapBackedArray.cpp](Code/Engine/Memory/HeapBackedArray.cpp) | 812 |
 | [SkipToNeedle.cpp](Code/Engine/Common/SkipToNeedle.cpp) | 800 |
+| [MotionControllerFactory.cpp](Code/Engine/Components/MotionControllerFactory.cpp) | 796 |
 | [NameLowerBound.cpp](Code/Engine/Containers/NameLowerBound.cpp) | 792 |
 | [StateRequestEvent.cpp](Code/Engine/Components/StateRequestEvent.cpp) | 784 |
 | [Archive.cpp](Code/Engine/Archive.cpp) | 784 |
@@ -651,7 +659,7 @@ Named source files account for 1,538,024 REL code bytes. Another 290,384 bytes c
 | Region | File offset | Address | Bytes | Recovered |
 |---|---:|---:|---:|---:|
 | header + table | 00000000 |  | 324 | 0 |
-| section 1 (code) | 00000144 |  | 4899484 | 1829868 |
+| section 1 (code) | 00000144 |  | 4899484 | 1877000 |
 | section 2 | 004AC3E0 |  | 170712 | 153792 |
 | section 3 | 004D5EB8 |  | 276 | 4 |
 | section 4 | 004D5FCC |  | 12 | 8 |
@@ -671,7 +679,7 @@ Named source files account for 1,538,024 REL code bytes. Another 290,384 bytes c
 | slot 8 | 00646480 | 800068C0 | 544 | 0 |
 | slot 9 | 006466A0 | 8064A5A0 | 3424 | 4 |
 | slot 10 | 00647400 | 8064B300 | 32 | 8 |
-| slot 11 | 00647420 | 8064B340 | 342112 | 16819 |
+| slot 11 | 00647420 | 8064B340 | 342112 | 66627 |
 | slot 12 | 0069AC80 | 8069EBA0 | 383360 | 4357 |
 | slot 13 | 006F8600 | 806FC520 | 3264 | 93 |
 | slot 14 | 006F92C0 | 806FDB60 | 6432 | 1832 |

@@ -1,0 +1,112 @@
+{
+  "Code/Game/AI/SightSettings.cpp": {
+    "module": "rel",
+    "defines": {
+      "Allocate": "fn_8000B7FC",
+      "emptyName": "lbl_80696390",
+      "ReadSetting": "fn_1_1CCF28",
+      "LoadAttractionSight": "fn_1_1CF8B4",
+      "LoadVisionSettings": "fn_1_1D43A0"
+    },
+    "units": {
+      "LoadAttractionSight": {
+        "start": "0x1cf8b4",
+        "end": "0x1d01e4",
+        "defines": {
+          "RANGE_LoadAttractionSight": "1"
+        },
+        "flags": [
+          "-opt",
+          "noprop",
+          "-use_lmw_stmw",
+          "on"
+        ]
+      },
+      "LoadVisionSettings": {
+        "start": "0x1d43a0",
+        "end": "0x1d5378",
+        "defines": {
+          "RANGE_LoadVisionSettings": "1"
+        },
+        "flags": [
+          "-opt",
+          "noprop",
+          "-use_lmw_stmw",
+          "on"
+        ]
+      },
+      "LoadHearAlarmDefaults": {
+        "start": "0x1d1e00",
+        "end": "0x1d2088",
+        "defines": {
+          "RANGE_LoadHearingSettings": "1",
+          "LoadHearingSettings": "fn_1_1D1E00",
+          "HEAR_ALARM": "1"
+        },
+        "flags": [
+          "-opt",
+          "noprop",
+          "-use_lmw_stmw",
+          "on"
+        ]
+      },
+      "LoadHearFootstepDefaults": {
+        "start": "0x1d26d0",
+        "end": "0x1d2958",
+        "defines": {
+          "RANGE_LoadHearingSettings": "1",
+          "LoadHearingSettings": "fn_1_1D26D0",
+          "HEAR_FOOTSTEP": "1"
+        },
+        "flags": [
+          "-opt",
+          "noprop",
+          "-use_lmw_stmw",
+          "on"
+        ]
+      },
+      "LoadHearBarkDefaults": {
+        "start": "0x1d30b8",
+        "end": "0x1d3340",
+        "defines": {
+          "RANGE_LoadHearingSettings": "1",
+          "LoadHearingSettings": "fn_1_1D30B8",
+          "HEAR_BARK": "1"
+        },
+        "flags": [
+          "-opt",
+          "noprop",
+          "-use_lmw_stmw",
+          "on"
+        ]
+      },
+      "LoadLongFactDefaults": {
+        "start": "0x1d08e0",
+        "end": "0x1d0a5c",
+        "defines": {
+          "RANGE_LoadFactSettings": "1",
+          "LoadFactSettings": "fn_1_1D08E0",
+          "LONG_FACT_DURATION": "1"
+        },
+        "flags": [
+          "-opt",
+          "noprop"
+        ]
+      },
+      "LoadShortFactDefaults": {
+        "start": "0x1d0cd8",
+        "end": "0x1d0e54",
+        "defines": {
+          "RANGE_LoadFactSettings": "1",
+          "LoadFactSettings": "fn_1_1D0CD8",
+          "SHORT_FACT_DURATION": "1"
+        },
+        "flags": [
+          "-opt",
+          "noprop"
+        ]
+      }
+    },
+    "pool": "lbl_1_rodata_115AC"
+  }
+}

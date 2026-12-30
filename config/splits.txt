@@ -30703,3 +30703,486 @@ Code/ThirdParty/Havok/Register_hkpPhysicsSystem.cpp:
 
 Code/ThirdParty/Havok/Register_hkpPhysicsSystemWithContacts.cpp:
     .text start:0x802FD888 end:0x802FD978
+
+Code/ThirdParty/Havok/Reflection/HkReflection_TYPE_VOID.cpp:
+    .rodata start:0x8065AFF0 end:0x8065B488
+
+Code/ThirdParty/Havok/Reflection/HkReflection_TYPE_VOID_8065B6F8.cpp:
+    .rodata start:0x8065B6F8 end:0x8065BAF8
+
+Code/ThirdParty/Havok/Reflection/HkReflection_TYPE_VOID_8065BEA8.cpp:
+    .rodata start:0x8065BEA8 end:0x8065C2A8
+
+Code/ThirdParty/Havok/Reflection/HkReflection_nameMembers.cpp:
+    .rodata start:0x8065C408 end:0x8065C470
+
+Code/ThirdParty/Havok/Reflection/HkReflection_hkOstream.cpp:
+    .rodata start:0x8065C6D8 end:0x8065C708
+
+Code/ThirdParty/Havok/Reflection/HkReflection_hkStreamWriter.cpp:
+    .rodata start:0x8065C7A0 end:0x8065C810
+
+Code/ThirdParty/Havok/Reflection/HkReflection_hkColor.cpp:
+    .rodata start:0x8065D370 end:0x8065D480
+
+Code/ThirdParty/Havok/Reflection/HkReflection_nameMembers_8065D4F0.cpp:
+    .rodata start:0x8065D4F0 end:0x8065D5B8
+
+Code/ThirdParty/Havok/Reflection/HkReflection_hkSphere.cpp:
+    .rodata start:0x8065D5F0 end:0x8065D6E0
+
+Code/ThirdParty/Havok/Reflection/HkReflection_hkContactPoint.cpp:
+    .rodata start:0x8065D700 end:0x8065D8C8
+
+Code/ThirdParty/Havok/Reflection/HkReflection_hkMotionState.cpp:
+    .rodata start:0x8065D8D8 end:0x8065DA58
+
+Code/ThirdParty/Havok/Reflection/HkReflection_hkMemoryMeshShape.cpp:
+    .rodata start:0x8065E0E8 end:0x8065E2E8
+
+Code/ThirdParty/Havok/Reflection/HkReflection_ACCESS_INDICES.cpp:
+    .rodata start:0x8065E3A8 end:0x8065E3D8
+
+Code/ThirdParty/Havok/Reflection/HkReflection_hkMeshVertexBuffer.cpp:
+    .rodata start:0x8065E418 end:0x8065E540
+
+Code/ThirdParty/Havok/Reflection/HkReflection_hkAlignSceneToNodeOptions.cpp:
+    .rodata start:0x8065EB38 end:0x8065ECC0
+
+Code/ThirdParty/Havok/Reflection/HkReflection_hkxAnimatedQuaternion.cpp:
+    .rodata start:0x8065ED10 end:0x8065ED50
+
+Code/ThirdParty/Havok/Reflection/HkReflection_hkxAnimatedVector.cpp:
+    .rodata start:0x8065ED60 end:0x8065EF70
+
+Code/ThirdParty/Havok/Reflection/HkReflection_hkxSparselyAnimatedInt.cpp:
+    .rodata start:0x8065F020 end:0x8065F228
+
+Code/ThirdParty/Havok/Reflection/HkReflection_timeMembers.cpp:
+    .rodata start:0x8065F250 end:0x8065F390
+
+Code/ThirdParty/Havok/Reflection/HkReflection_POINT_LIGHT.cpp:
+    .rodata start:0x8065F3B0 end:0x8065F418
+
+Code/ThirdParty/Havok/Reflection/HkReflection_hkxLight.cpp:
+    .rodata start:0x8065F448 end:0x8065F5A8
+
+Code/ThirdParty/Havok/Reflection/HkReflection_EFFECT_TYPE_INVALID.cpp:
+    .rodata start:0x8065F738 end:0x8065F840
+
+Code/ThirdParty/Havok/Reflection/HkReflection_hkxMaterialEffect.cpp:
+    .rodata start:0x8065F858 end:0x8065F970
+
+Code/ThirdParty/Havok/Reflection/HkReflection_hkxMaterialShader.cpp:
+    .rodata start:0x8065F9B8 end:0x8065FBC0
+
+Code/ThirdParty/Havok/Reflection/HkReflection_hkxVertexIntDataChannel.cpp:
+    .rodata start:0x8065FC60 end:0x8065FDF0
+
+Code/ThirdParty/Havok/Reflection/HkReflection_hkxIndexBuffer.cpp:
+    .rodata start:0x8065FE30 end:0x8065FED8
+
+Code/ThirdParty/Havok/Reflection/HkReflection_hkxMeshSection.cpp:
+    .rodata start:0x8065FEF8 end:0x80660180
+
+Code/ThirdParty/Havok/Reflection/HkReflection_HKX_DT_NONE.cpp:
+    .rodata start:0x806601B0 end:0x806603A8
+
+Code/ThirdParty/Havok/Reflection/HkReflection_declsMembers.cpp:
+    .rodata start:0x806603D0 end:0x806603F0
+
+Code/ThirdParty/Havok/Reflection/HkReflection_modellerMembers.cpp:
+    .rodata start:0x80660428 end:0x80660610
+
+Code/ThirdParty/Havok/Reflection/HkReflection_hkxNodeSelectionSet.cpp:
+    .rodata start:0x80660680 end:0x80660790
+
+Code/ThirdParty/Havok/Reflection/HkReflection_hkStreamWriter_806610B8.cpp:
+    .rodata start:0x806610B8 end:0x806611D0
+
+Code/ThirdParty/Havok/Reflection/HkReflection_sectionTagMembers.cpp:
+    .rodata start:0x80661290 end:0x80661368
+
+Code/ThirdParty/Havok/Reflection/HkReflection_nameMembers_80662250.cpp:
+    .rodata start:0x80662250 end:0x806622B0
+
+Code/ThirdParty/Havok/Reflection/HkReflection_POLAR32.cpp:
+    .rodata start:0x80662DB8 end:0x80662EA8
+
+Code/ThirdParty/Havok/Reflection/HkReflection_hkaAnimationPreviewColorContainer.cpp:
+    .rodata start:0x80663280 end:0x806632D0
+
+Code/ThirdParty/Havok/Reflection/HkReflection_NORMAL.cpp:
+    .rodata start:0x806632D8 end:0x80663320
+
+Code/ThirdParty/Havok/Reflection/HkReflection_HK_UNKNOWN_ANIMATION.cpp:
+    .rodata start:0x806633A0 end:0x80663490
+
+Code/ThirdParty/Havok/Reflection/HkReflection_timeMembers_80663520.cpp:
+    .rodata start:0x80663520 end:0x806635A8
+
+Code/ThirdParty/Havok/Reflection/HkReflection_mappingMembers.cpp:
+    .rodata start:0x806635D8 end:0x806636C8
+
+Code/ThirdParty/Havok/Reflection/HkReflection_hkaSkeletonMapper.cpp:
+    .rodata start:0x80663950 end:0x80663A58
+
+Code/ThirdParty/Havok/Reflection/HkReflection_hkaDefaultAnimatedReferenceFrame.cpp:
+    .rodata start:0x80663DF0 end:0x80663ED0
+
+Code/ThirdParty/Havok/Reflection/HkReflection_hkaBoneAttachment.cpp:
+    .rodata start:0x80663F10 end:0x80664040
+
+Code/ThirdParty/Havok/Reflection/HkReflection_localFrameMembers.cpp:
+    .rodata start:0x80664070 end:0x80664190
+
+Code/ThirdParty/Havok/Reflection/HkReflection_hkaAnimationContainer.cpp:
+    .rodata start:0x80664268 end:0x80664330
+
+Code/ThirdParty/Havok/Reflection/HkReflection_ATTACHMENT_TYPE_KEYFRAME_RIGID_BODY.cpp:
+    .rodata start:0x80664488 end:0x80664570
+
+Code/ThirdParty/Havok/Reflection/HkReflection_ROLE_DEFAULT.cpp:
+    .rodata start:0x80664CD0 end:0x80664E90
+
+Code/ThirdParty/Havok/Reflection/HkReflection_VARIABLE_MODE_DISCARD_WHEN_INACTIVE.cpp:
+    .rodata start:0x806651A0 end:0x80665248
+
+Code/ThirdParty/Havok/Reflection/HkReflection_hkbBehaviorGraph.cpp:
+    .rodata start:0x80665418 end:0x80665670
+
+Code/ThirdParty/Havok/Reflection/HkReflection_hkbBoneIndexArray.cpp:
+    .rodata start:0x806656D0 end:0x80665710
+
+Code/ThirdParty/Havok/Reflection/HkReflection_hkbBoneWeightArray.cpp:
+    .rodata start:0x80665798 end:0x80665960
+
+Code/ThirdParty/Havok/Reflection/HkReflection_hkbCharacterSetup.cpp:
+    .rodata start:0x806659A8 end:0x80665CF0
+
+Code/ThirdParty/Havok/Reflection/HkReflection_mirrorAxisMembers.cpp:
+    .rodata start:0x80665D30 end:0x80665D78
+
+Code/ThirdParty/Havok/Reflection/HkReflection_hkbExpressionCondition.cpp:
+    .rodata start:0x80665E08 end:0x80665EA0
+
+Code/ThirdParty/Havok/Reflection/HkReflection_hkbStringCondition.cpp:
+    .rodata start:0x80665F08 end:0x80666160
+
+Code/ThirdParty/Havok/Reflection/HkReflection_FLAG_SILENT.cpp:
+    .rodata start:0x80666230 end:0x80666268
+
+Code/ThirdParty/Havok/Reflection/HkReflection_hkbBehaviorReferenceGenerator.cpp:
+    .rodata start:0x80666618 end:0x80666688
+
+Code/ThirdParty/Havok/Reflection/HkReflection_MODE_SINGLE_PLAY.cpp:
+    .rodata start:0x80667008 end:0x806671A8
+
+Code/ThirdParty/Havok/Reflection/HkReflection_hkbManualSelectorGenerator.cpp:
+    .rodata start:0x80667508 end:0x806675B0
+
+Code/ThirdParty/Havok/Reflection/HkReflection_hkbModifierGenerator.cpp:
+    .rodata start:0x80667618 end:0x80667678
+
+Code/ThirdParty/Havok/Reflection/HkReflection_registeredGeneratorsMembers.cpp:
+    .rodata start:0x80668110 end:0x80668538
+
+Code/ThirdParty/Havok/Reflection/HkReflection_generatorMembers.cpp:
+    .rodata start:0x806686E0 end:0x80668760
+
+Code/ThirdParty/Havok/Reflection/HkReflection_hkbReferencePoseGenerator.cpp:
+    .rodata start:0x806687C8 end:0x80668810
+
+Code/ThirdParty/Havok/Reflection/HkReflection_sendToAttacherOnAttachMembers.cpp:
+    .rodata start:0x80668BB8 end:0x80668DB0
+
+Code/ThirdParty/Havok/Reflection/HkReflection_translationOutMembers.cpp:
+    .rodata start:0x80669218 end:0x80669390
+
+Code/ThirdParty/Havok/Reflection/HkReflection_EVENT_MODE_SEND_ONCE.cpp:
+    .rodata start:0x806699C0 end:0x80669A88
+
+Code/ThirdParty/Havok/Reflection/HkReflection_HANDLE_CHANGE_MODE_ABRUPT.cpp:
+    .rodata start:0x80669DA8 end:0x80669E28
+
+Code/ThirdParty/Havok/Reflection/HkReflection_activateEventIdMembers.cpp:
+    .rodata start:0x8066A3C8 end:0x8066A470
+
+Code/ThirdParty/Havok/Reflection/HkReflection_EVENT_MODE_SEND_ON_ENTER_RANGE.cpp:
+    .rodata start:0x8066A528 end:0x8066A588
+
+Code/ThirdParty/Havok/Reflection/HkReflection_hkbModifierList.cpp:
+    .rodata start:0x8066A9A8 end:0x8066A9E0
+
+Code/ThirdParty/Havok/Reflection/HkReflection_hkbMirrorModifier.cpp:
+    .rodata start:0x8066B380 end:0x8066B3C0
+
+Code/ThirdParty/Havok/Reflection/HkReflection_SCENE_MODIFIER_ATTACHMENT.cpp:
+    .rodata start:0x8066B400 end:0x8066B480
+
+Code/ThirdParty/Havok/Reflection/HkReflection_sceneModifierEntriesMembers.cpp:
+    .rodata start:0x8066B5A0 end:0x8066B5D0
+
+Code/ThirdParty/Havok/Reflection/HkReflection_SENSE_IN_NEARBY_RIGID_BODIES.cpp:
+    .rodata start:0x8066B7A8 end:0x8066B990
+
+Code/ThirdParty/Havok/Reflection/HkReflection_rotationMembers.cpp:
+    .rodata start:0x8066C8E0 end:0x8066CA10
+
+Code/ThirdParty/Havok/Reflection/HkReflection_hkbModifierWrapper.cpp:
+    .rodata start:0x8066CEC0 end:0x8066CF00
+
+Code/ThirdParty/Havok/Reflection/HkReflection_enableMembers.cpp:
+    .rodata start:0x8066CF58 end:0x8066CFA0
+
+Code/ThirdParty/Havok/Reflection/HkReflection_hkbBindable.cpp:
+    .rodata start:0x8066CFB8 end:0x8066D120
+
+Code/ThirdParty/Havok/Reflection/HkReflection_hkbNode.cpp:
+    .rodata start:0x8066D160 end:0x8066D3B0
+
+Code/ThirdParty/Havok/Reflection/HkReflection_eventSequencedDataMembers.cpp:
+    .rodata start:0x8066D5F0 end:0x8066D7C0
+
+Code/ThirdParty/Havok/Reflection/HkReflection_hkbSequenceStringData.cpp:
+    .rodata start:0x8066D800 end:0x8066D868
+
+Code/ThirdParty/Havok/Reflection/HkReflection_START_STATE_MODE_SET_ON_ACTIVATE.cpp:
+    .rodata start:0x8066E028 end:0x8066E1B8
+
+Code/ThirdParty/Havok/Reflection/HkReflection_FLAG_USE_TRIGGER_INTERVAL.cpp:
+    .rodata start:0x8066E2C0 end:0x8066E5C0
+
+Code/ThirdParty/Havok/Reflection/HkReflection_hkbExtrapolatingTransitionEffect.cpp:
+    .rodata start:0x8066ED10 end:0x8066EE38
+
+Code/ThirdParty/Havok/Reflection/HkReflection_FLAG_NONE.cpp:
+    .rodata start:0x8066EE48 end:0x8066EF68
+
+Code/ThirdParty/Havok/Reflection/HkReflection_SELF_TRANSITION_MODE_CONTINUE_IF_CYCLIC_BLEND_IF_ACYCLIC.cpp:
+    .rodata start:0x8066F848 end:0x8066F9D8
+
+Code/ThirdParty/Havok/Reflection/HkReflection_hkbBlendCurveUtils.cpp:
+    .rodata start:0x8066FB10 end:0x8066FBD0
+
+Code/ThirdParty/Havok/Reflection/HkReflection_TOKEN_TYPE_NONE.cpp:
+    .rodata start:0x8066FF20 end:0x80670368
+
+Code/ThirdParty/Havok/Reflection/HkReflection_rpnMembers.cpp:
+    .rodata start:0x80670388 end:0x806703F8
+
+Code/ThirdParty/Havok/Reflection/HkReflection_frameMembers.cpp:
+    .rodata start:0x806706A0 end:0x80670738
+
+Code/ThirdParty/Havok/Reflection/HkReflection_hkbMessageLog.cpp:
+    .rodata start:0x80670760 end:0x806707B8
+
+Code/ThirdParty/Havok/Reflection/HkReflection_BINDING_TYPE_VARIABLE.cpp:
+    .rodata start:0x806707E0 end:0x806708A0
+
+Code/ThirdParty/Havok/Reflection/HkReflection_VARIABLE_TYPE_INVALID.cpp:
+    .rodata start:0x806709E8 end:0x80670B28
+
+Code/ThirdParty/Havok/Reflection/HkReflection_hkbVariableInfo.cpp:
+    .rodata start:0x80670B50 end:0x80670C38
+
+Code/ThirdParty/Havok/Reflection/HkReflection_hkpCdBody.cpp:
+    .rodata start:0x80670D30 end:0x80670DC8
+
+Code/ThirdParty/Havok/Reflection/HkReflection_hkpAgent1nSector.cpp:
+    .rodata start:0x806715F8 end:0x806716B8
+
+Code/ThirdParty/Havok/Reflection/HkReflection_hkpLinkedCollidable.cpp:
+    .rodata start:0x806716F0 end:0x80671738
+
+Code/ThirdParty/Havok/Reflection/HkReflection_hkpBroadPhaseHandle.cpp:
+    .rodata start:0x806719D0 end:0x80671A08
+
+Code/ThirdParty/Havok/Reflection/HkReflection_hkpTypedBroadPhaseHandle.cpp:
+    .rodata start:0x80671A18 end:0x80671AD8
+
+Code/ThirdParty/Havok/Reflection/HkReflection_hkpDefaultConvexListFilter.cpp:
+    .rodata start:0x80671C98 end:0x80671E98
+
+Code/ThirdParty/Havok/Reflection/HkReflection_hkpCollisionFilter.cpp:
+    .rodata start:0x80671EC8 end:0x80671FB0
+
+Code/ThirdParty/Havok/Reflection/HkReflection_MATERIAL_NONE.cpp:
+    .rodata start:0x80672060 end:0x80672130
+
+Code/ThirdParty/Havok/Reflection/HkReflection_INDICES_INVALID.cpp:
+    .rodata start:0x806725D0 end:0x80672780
+
+Code/ThirdParty/Havok/Reflection/HkReflection_hkpMeshMaterial.cpp:
+    .rodata start:0x80672D08 end:0x80672D78
+
+Code/ThirdParty/Havok/Reflection/HkReflection_aMembers.cpp:
+    .rodata start:0x80672DB0 end:0x80672E28
+
+Code/ThirdParty/Havok/Reflection/HkReflection_COLLECTION_LIST.cpp:
+    .rodata start:0x80673200 end:0x80673310
+
+Code/ThirdParty/Havok/Reflection/HkReflection_codeMembers.cpp:
+    .rodata start:0x80673398 end:0x80673478
+
+Code/ThirdParty/Havok/Reflection/HkReflection_BVTREE_MOPP.cpp:
+    .rodata start:0x806734A8 end:0x80673530
+
+Code/ThirdParty/Havok/Reflection/HkReflection_hkpBoxShape.cpp:
+    .rodata start:0x80673610 end:0x80673648
+
+Code/ThirdParty/Havok/Reflection/HkReflection_hkpCapsuleShape.cpp:
+    .rodata start:0x80673680 end:0x80673730
+
+Code/ThirdParty/Havok/Reflection/HkReflection_hkpConvexTransformShape.cpp:
+    .rodata start:0x80673758 end:0x80673798
+
+Code/ThirdParty/Havok/Reflection/HkReflection_hkpConvexTranslateShape.cpp:
+    .rodata start:0x806737C0 end:0x80673878
+
+Code/ThirdParty/Havok/Reflection/HkReflection_xMembers.cpp:
+    .rodata start:0x806738C0 end:0x80673A28
+
+Code/ThirdParty/Havok/Reflection/HkReflection_hkpSphereShape.cpp:
+    .rodata start:0x80673D68 end:0x80673D98
+
+Code/ThirdParty/Havok/Reflection/HkReflection_hkpConvexPieceMeshShape.cpp:
+    .rodata start:0x80674020 end:0x806740A8
+
+Code/ThirdParty/Havok/Reflection/HkReflection_INDICES_INVALID_80674100.cpp:
+    .rodata start:0x80674100 end:0x80674250
+
+Code/ThirdParty/Havok/Reflection/HkReflection_verticesMembers.cpp:
+    .rodata start:0x80674430 end:0x80674538
+
+Code/ThirdParty/Havok/Reflection/HkReflection_hkpBvShape.cpp:
+    .rodata start:0x806745A0 end:0x80674600
+
+Code/ThirdParty/Havok/Reflection/HkReflection_hkpConvexListShape.cpp:
+    .rodata start:0x80674628 end:0x80674720
+
+Code/ThirdParty/Havok/Reflection/HkReflection_hkpTransformShape.cpp:
+    .rodata start:0x80674748 end:0x806747F8
+
+Code/ThirdParty/Havok/Reflection/HkReflection_hkpShape.cpp:
+    .rodata start:0x80674808 end:0x80674888
+
+Code/ThirdParty/Havok/Reflection/HkReflection_hkdShapesCollected.cpp:
+    .rodata start:0x80674B70 end:0x80674C78
+
+Code/ThirdParty/Havok/Reflection/HkReflection_hkpWeldingUtility.cpp:
+    .rodata start:0x80674DD0 end:0x80674F38
+
+Code/ThirdParty/Havok/Reflection/HkReflection_hkpAction.cpp:
+    .rodata start:0x806752F0 end:0x80675388
+
+Code/ThirdParty/Havok/Reflection/HkReflection_RESPONSE_INVALID.cpp:
+    .rodata start:0x806754C0 end:0x80675560
+
+Code/ThirdParty/Havok/Reflection/HkReflection_dataMembers.cpp:
+    .rodata start:0x806755A8 end:0x80675630
+
+Code/ThirdParty/Havok/Reflection/HkReflection_TYPE_INVALID.cpp:
+    .rodata start:0x80675658 end:0x80675AD8
+
+Code/ThirdParty/Havok/Reflection/HkReflection_ZERO_WHEN_VECTORS_ALIGNED.cpp:
+    .rodata start:0x80676190 end:0x806761D0
+
+Code/ThirdParty/Havok/Reflection/HkReflection_pivotsMembers.cpp:
+    .rodata start:0x80676BC8 end:0x80676C30
+
+Code/ThirdParty/Havok/Reflection/HkReflection_transformsMembers.cpp:
+    .rodata start:0x80676F88 end:0x80676FE8
+
+Code/ThirdParty/Havok/Reflection/HkReflection_pivotsMembers_80677250.cpp:
+    .rodata start:0x80677250 end:0x806772B0
+
+Code/ThirdParty/Havok/Reflection/HkReflection_rotationsMembers.cpp:
+    .rodata start:0x80677328 end:0x80677388
+
+Code/ThirdParty/Havok/Reflection/HkReflection_hkpBreakableConstraintData.cpp:
+    .rodata start:0x806773E8 end:0x80677538
+
+Code/ThirdParty/Havok/Reflection/HkReflection_pivotInAMembers.cpp:
+    .rodata start:0x80677540 end:0x80677650
+
+Code/ThirdParty/Havok/Reflection/HkReflection_pivotInAMembers_80677AC8.cpp:
+    .rodata start:0x80677AC8 end:0x80677BD8
+
+Code/ThirdParty/Havok/Reflection/HkReflection_hkpConstraintChainData.cpp:
+    .rodata start:0x80677C18 end:0x80677CF0
+
+Code/ThirdParty/Havok/Reflection/HkReflection_hkpSimpleContactConstraintDataInfo.cpp:
+    .rodata start:0x80677D28 end:0x80677DB0
+
+Code/ThirdParty/Havok/Reflection/HkReflection_hkpMalleableConstraintData.cpp:
+    .rodata start:0x80677DB8 end:0x80677F20
+
+Code/ThirdParty/Havok/Reflection/HkReflection_hkpCallbackConstraintMotor.cpp:
+    .rodata start:0x80677F78 end:0x80678230
+
+Code/ThirdParty/Havok/Reflection/HkReflection_hkpConstraintMotor.cpp:
+    .rodata start:0x80678238 end:0x806782B8
+
+Code/ThirdParty/Havok/Reflection/HkReflection_translationsMembers.cpp:
+    .rodata start:0x806782D0 end:0x80678338
+
+Code/ThirdParty/Havok/Reflection/HkReflection_hkpConstraintData.cpp:
+    .rodata start:0x80678430 end:0x80678AC8
+
+Code/ThirdParty/Havok/Reflection/HkReflection_MOTION_INVALID.cpp:
+    .rodata start:0x80679560 end:0x80679678
+
+Code/ThirdParty/Havok/Reflection/HkReflection_hkpAabbPhantom.cpp:
+    .rodata start:0x80679808 end:0x80679890
+
+Code/ThirdParty/Havok/Reflection/HkReflection_hkpPhantom.cpp:
+    .rodata start:0x806798B0 end:0x80679918
+
+Code/ThirdParty/Havok/Reflection/HkReflection_hkpShapePhantom.cpp:
+    .rodata start:0x80679920 end:0x80679958
+
+Code/ThirdParty/Havok/Reflection/HkReflection_collidableMembers.cpp:
+    .rodata start:0x80679988 end:0x80679A00
+
+Code/ThirdParty/Havok/Reflection/HkReflection_hkpDefaultWorldMemoryWatchDog.cpp:
+    .rodata start:0x80679A80 end:0x80679AF0
+
+Code/ThirdParty/Havok/Reflection/HkReflection_FIND_CONTACTS_DEFAULT.cpp:
+    .rodata start:0x80679E60 end:0x80679F80
+
+Code/ThirdParty/Havok/Reflection/HkReflection_rigidBodiesMembers.cpp:
+    .rodata start:0x8067A1B0 end:0x8067A2A0
+
+Code/ThirdParty/Havok/Reflection/HkReflection_SOLVER_TYPE_INVALID.cpp:
+    .rodata start:0x8067A828 end:0x8067AB40
+
+Code/ThirdParty/Havok/Reflection/HkReflection_SolverType.cpp:
+    .rodata start:0x8067ABD0 end:0x8067AC20
+
+Code/ThirdParty/Havok/Reflection/HkReflection_hkpWorldCinfo.cpp:
+    .rodata start:0x8067B310 end:0x8067C4A0
+
+Code/ThirdParty/Havok/Reflection/HkReflection_hkpWorldObject.cpp:
+    .rodata start:0x8067C4D0 end:0x8067C770
+
+Code/ThirdParty/Havok/Reflection/HkReflection_hkpMoppCode.cpp:
+    .rodata start:0x8067CAA8 end:0x8067CAE8
+
+Code/ThirdParty/Havok/Reflection/HkReflection_hkpConstrainedSystemFilter.cpp:
+    .rodata start:0x8067D178 end:0x8067D1C0
+
+Code/ThirdParty/Havok/Reflection/HkReflection_hkpDisableEntityCollisionFilter.cpp:
+    .rodata start:0x8067D200 end:0x8067D2C0
+
+Code/ThirdParty/Havok/Reflection/HkReflection_hkpMassProperties.cpp:
+    .rodata start:0x8067D380 end:0x8067D470
+
+Code/ThirdParty/Havok/Reflection/HkReflection_INVALID_AGENT_TYPE.cpp:
+    .rodata start:0x8067D508 end:0x8067D650
+
+Code/ThirdParty/Havok/Reflection/HkReflection_hkpSerializedDisplayMarker.cpp:
+    .rodata start:0x8067D748 end:0x8067D840
+
+Code/ThirdParty/Havok/Reflection/HkReflection_hkpPhysicsData.cpp:
+    .rodata start:0x8067DA20 end:0x8067DA78

@@ -1,0 +1,585 @@
+{
+  "Code/Engine/Components/SceneComponentFactories.cpp": {
+    "module": "rel",
+    "defines": {
+      "InitListener": "fn_1_69C74",
+      "InitEvents": "fn_1_80EC4",
+      "InitHandle": "fn_1_1A54C",
+      "InitVector": "fn_1_153B78",
+      "InitTransform": "fn_1_202984",
+      "Identity": "fn_804C026C",
+      "InitRoot": "fn_1_203418",
+      "InitScene": "fn_1_20347C",
+      "InitNode": "fn_1_2033B4",
+      "InitReference": "fn_1_790E0",
+      "InitRotation": "fn_1_7904C",
+      "InitMatrixRow": "fn_1_79074",
+      "InitArray": "fn_1_2052B8",
+      "InitEntity": "fn_1_1A558",
+      "InitPath": "fn_1_20359C",
+      "InitGraphRoot": "fn_1_203560",
+      "InitForceUpdate": "fn_1_203524",
+      "InitUseDelta": "fn_1_2034E0",
+      "InitParticleArray": "fn_1_203AD0",
+      "InitParticle": "fn_1_203A6C",
+      "InitBufferSize": "fn_1_202148",
+      "InitSamples": "fn_1_202134",
+      "InitParentEntity": "fn_1_2080A0",
+      "InitAttachName": "fn_1_208064",
+      "InitRotateMode": "fn_1_208028",
+      "InitOffset": "fn_1_207FEC",
+      "InitPlaneObjects": "fn_1_206B18",
+      "InitVolumeTarget": "fn_1_204754",
+      "InitVolumeList": "fn_1_206B04",
+      "InitVolumeFlags": "fn_1_206AEC",
+      "InitDelay": "fn_1_206AB0",
+      "InitTimes": "fn_1_206A74",
+      "InitIncoming": "fn_1_20545C",
+      "InitOutgoing": "fn_1_205420",
+      "InitNextStop": "fn_1_2053E4",
+      "InitBranchPath": "fn_1_2053A8",
+      "InitMainTime": "fn_1_20536C",
+      "InitBranchTime": "fn_1_205330",
+      "InitPoint": "fn_1_15A450",
+      "InitSplineLink": "fn_1_2052CC",
+      "InitPaths": "fn_1_201A54",
+      "InitPair": "fn_1_2074E0",
+      "InitPlayerLink": "fn_1_10A200",
+      "InitPlayerState": "fn_1_149038",
+      "InitStick": "fn_1_2074EC",
+      "InitAnimationListener": "fn_1_2078D4",
+      "InitAnimator": "fn_1_207870",
+      "InitSequence": "fn_1_207834",
+      "InitStartActive": "fn_1_2077F8",
+      "InitName": "fn_1_87780",
+      "InitAnimationState": "fn_1_207D90",
+      "InitAnimLink": "fn_1_207D2C",
+      "InitAnimTable": "fn_1_1205B0",
+      "AnimHash": "fn_1_110934",
+      "AnimEqual": "fn_1_11091C",
+      "InitAnimList": "fn_1_148700",
+      "InitAnimQueue": "fn_1_203840",
+      "InitAnimFirst": "fn_1_207CF0",
+      "InitAnimSecond": "fn_1_207CB4",
+      "zero": "lbl_1_rodata_10B90",
+      "one": "lbl_1_rodata_10BCC",
+      "negativeOne": "lbl_1_rodata_10BD0",
+      "InputHash": "fn_1_1837F0",
+      "InputEqual": "fn_1_1837D8",
+      "InitInputs": "fn_1_2A761C",
+      "InitOutputs": "fn_1_2A78CC",
+      "InitPhysicsInterface": "fn_1_2B4174",
+      "InitAlternate": "fn_1_206424",
+      "InitBrainSettings": "fn_1_2063DC",
+      "InitAgent": "fn_1_2063C8",
+      "InitBrainTarget": "fn_1_198C18",
+      "InitBrainReference": "fn_1_206364",
+      "InitBrainValues": "fn_1_2062FC",
+      "InitBrainIndices": "fn_1_2062C8",
+      "indexDispatch": "lbl_1_data_16188"
+    },
+    "units": {
+      "SceneInitEntityTracker": {
+        "start": "0x201f2c",
+        "end": "0x202070",
+        "flags": [],
+        "defines": {
+          "RANGE_EntityTracker": "1",
+          "componentType": "lbl_1_bss_280D8",
+          "baseType": "lbl_1_bss_280B8",
+          "componentDispatch": "lbl_1_data_19018",
+          "CreateComponent": "fn_1_201F2C",
+          "InitBase": "fn_1_C84B4",
+          "BASE_ARGUMENT": "10"
+        }
+      },
+      "SceneInitSceneGraph": {
+        "start": "0x2032a4",
+        "end": "0x2033b4",
+        "flags": [],
+        "defines": {
+          "RANGE_SceneGraph": "1",
+          "componentType": "lbl_1_bss_2C750",
+          "baseType": "lbl_1_bss_2C794",
+          "componentDispatch": "lbl_1_data_2D3CC",
+          "CreateComponent": "fn_1_2032A4",
+          "InitBase": "fn_1_C84B4",
+          "BASE_ARGUMENT": "15"
+        }
+      },
+      "SceneInitParticles": {
+        "start": "0x203988",
+        "end": "0x203a6c",
+        "flags": [],
+        "defines": {
+          "RANGE_Particles": "1",
+          "componentType": "lbl_1_bss_2CD1C",
+          "baseType": "lbl_1_bss_2CD20",
+          "componentDispatch": "lbl_1_data_274E0",
+          "CreateComponent": "fn_1_203988",
+          "InitBase": "fn_1_C84B4",
+          "BASE_ARGUMENT": "8"
+        }
+      },
+      "SceneInitSplineKnot": {
+        "start": "0x204fdc",
+        "end": "0x205120",
+        "flags": [],
+        "defines": {
+          "RANGE_SplineKnot": "1",
+          "componentType": "lbl_1_bss_318FC",
+          "baseType": "lbl_1_bss_31900",
+          "componentDispatch": "lbl_1_data_379B0",
+          "CreateComponent": "fn_1_204FDC",
+          "InitBase": "fn_1_C84B4",
+          "BASE_ARGUMENT": "16"
+        }
+      },
+      "SceneInitPlaneProxy": {
+        "start": "0x2058ec",
+        "end": "0x205984",
+        "flags": [],
+        "defines": {
+          "RANGE_PlaneProxy": "1",
+          "componentType": "lbl_1_bss_31DA0",
+          "baseType": "lbl_1_bss_31DC4",
+          "componentDispatch": "lbl_1_data_34F34",
+          "CreateComponent": "fn_1_2058EC",
+          "InitBase": "fn_1_351738",
+          "BASE_ARGUMENT": "15"
+        }
+      },
+      "SceneInitVolumeProxy": {
+        "start": "0x205984",
+        "end": "0x205a2c",
+        "flags": [],
+        "defines": {
+          "RANGE_VolumeProxy": "1",
+          "componentType": "lbl_1_bss_31E7C",
+          "baseType": "lbl_1_bss_31EA0",
+          "componentDispatch": "lbl_1_data_34BE8",
+          "CreateComponent": "fn_1_205984",
+          "InitBase": "fn_1_351738",
+          "BASE_ARGUMENT": "15"
+        }
+      },
+      "SceneInitTriggerVolume": {
+        "start": "0x206978",
+        "end": "0x206a74",
+        "flags": [],
+        "defines": {
+          "RANGE_TriggerVolume": "1",
+          "componentType": "lbl_1_bss_31E0C",
+          "baseType": "lbl_1_bss_31E10",
+          "componentDispatch": "lbl_1_data_36048",
+          "CreateComponent": "fn_1_206978",
+          "InitBase": "fn_1_C84B4",
+          "BASE_ARGUMENT": "7"
+        }
+      },
+      "SceneInitAIController": {
+        "start": "0x206b2c",
+        "end": "0x206be8",
+        "flags": [],
+        "defines": {
+          "RANGE_AIController": "1",
+          "componentType": "lbl_1_bss_27B10",
+          "baseType": "lbl_1_bss_27B24",
+          "componentDispatch": "lbl_1_data_1E640",
+          "CreateComponent": "fn_1_206B2C",
+          "InitBase": "fn_1_C84B4",
+          "BASE_ARGUMENT": "11"
+        }
+      },
+      "SceneInitPlayerController": {
+        "start": "0x207398",
+        "end": "0x2074e0",
+        "flags": [],
+        "defines": {
+          "RANGE_PlayerController": "1",
+          "componentType": "lbl_1_bss_27D88",
+          "baseType": "lbl_1_bss_27D9C",
+          "componentDispatch": "lbl_1_data_1E298",
+          "CreateComponent": "fn_1_207398",
+          "InitBase": "fn_1_C84B4",
+          "BASE_ARGUMENT": "1"
+        }
+      },
+      "SceneInitAnimationGB": {
+        "start": "0x2074fc",
+        "end": "0x2075fc",
+        "flags": [],
+        "defines": {
+          "RANGE_AnimationGB": "1",
+          "componentType": "lbl_1_bss_278BC",
+          "baseType": "lbl_1_bss_2789C",
+          "componentDispatch": "lbl_1_data_11E18",
+          "CreateComponent": "fn_1_2074FC",
+          "InitBase": "fn_1_2078E4",
+          "BASE_ARGUMENT": "22"
+        }
+      },
+      "SceneInitAnimation": {
+        "start": "0x207ab4",
+        "end": "0x207c2c",
+        "flags": [],
+        "defines": {
+          "RANGE_Animation": "1",
+          "componentType": "lbl_1_bss_26FCC",
+          "baseType": "lbl_1_bss_26FD0",
+          "componentDispatch": "lbl_1_data_1F2E8",
+          "CreateComponent": "fn_1_207AB4",
+          "InitBase": "fn_1_2078E4",
+          "BASE_ARGUMENT": "27"
+        }
+      },
+      "SceneInitParent": {
+        "start": "0x207d9c",
+        "end": "0x207ec0",
+        "flags": [],
+        "defines": {
+          "RANGE_Parent": "1",
+          "componentType": "lbl_1_bss_2CCB4",
+          "baseType": "lbl_1_bss_2CCB8",
+          "componentDispatch": "lbl_1_data_27948",
+          "CreateComponent": "fn_1_207D9C",
+          "InitBase": "fn_1_C84B4",
+          "BASE_ARGUMENT": "4"
+        }
+      },
+      "SceneInitInputOutput": {
+        "start": "0x205f84",
+        "end": "0x206070",
+        "flags": [],
+        "defines": {
+          "RANGE_InputOutput": "1",
+          "componentType": "lbl_1_bss_28368",
+          "baseType": "lbl_1_bss_2836C",
+          "componentDispatch": "lbl_1_data_1B7AC",
+          "CreateComponent": "fn_1_205F84",
+          "InitBase": "fn_1_C84B4",
+          "BASE_ARGUMENT": "9"
+        }
+      },
+      "SceneInitBrain": {
+        "start": "0x206150",
+        "end": "0x206284",
+        "flags": [],
+        "defines": {
+          "RANGE_Brain": "1",
+          "componentType": "lbl_1_bss_26C9C",
+          "baseType": "lbl_1_bss_26C7C",
+          "componentDispatch": "lbl_1_data_1F920",
+          "CreateComponent": "fn_1_206150",
+          "InitBase": "fn_1_C84B4",
+          "BASE_ARGUMENT": "19"
+        }
+      },
+      "SceneInitBrainSettings": {
+        "start": "0x2063dc",
+        "end": "0x206424",
+        "flags": [],
+        "defines": {
+          "RANGE_InitBrainSettings": "1"
+        }
+      },
+      "SceneInitBrainIndices": {
+        "start": "0x2062c8",
+        "end": "0x2062fc",
+        "flags": [],
+        "defines": {
+          "RANGE_InitBrainIndices": "1"
+        }
+      },
+      "SceneInitPair": {
+        "start": "0x2074e0",
+        "end": "0x2074ec",
+        "flags": [],
+        "defines": {
+          "RANGE_InitPair": "1"
+        }
+      }
+    }
+  },
+  "Code/Engine/Components/MotionControllerFactory.cpp": {
+    "module": "rel",
+    "defines": {
+      "InitBase": "fn_1_C84B4",
+      "InitListener": "fn_1_69C74",
+      "componentType": "lbl_1_bss_27C3C",
+      "baseType": "lbl_1_bss_27C40",
+      "motionDispatch": "lbl_1_data_1A118",
+      "constants": "lbl_1_rodata_10B90",
+      "InitController": "fn_1_207350",
+      "InitStorage": "fn_1_20734C",
+      "InitVector": "fn_1_790CC",
+      "InitRotation": "fn_1_7904C",
+      "InitHistory": "fn_1_2072D8",
+      "InitContacts": "fn_1_2072C4",
+      "InitMaxSpeed": "fn_1_20727C",
+      "InitGravity": "fn_1_207234",
+      "InitGroundAccel": "fn_1_2071EC",
+      "InitGroundStop": "fn_1_2071A4",
+      "InitTurnRate": "fn_1_207168",
+      "InitGroundDistance": "fn_1_207120",
+      "InitFilterType": "fn_1_2070E4",
+      "InitLinearVelocity": "fn_1_20709C",
+      "InitLengthVelocity": "fn_1_207054",
+      "InitRotationVelocity": "fn_1_20700C",
+      "InitFixedSpeeds": "fn_1_206FD0",
+      "InitSlideSpeed": "fn_1_206F88",
+      "InitExternalVelocity": "fn_1_206F44",
+      "InitFilter": "fn_1_206F34",
+      "InitPoint": "fn_1_15A450",
+      "InitMatrix": "fn_1_178D80",
+      "SetMode": "fn_1_206F2C",
+      "MakeVector": "fn_1_206F18",
+      "SetVector": "fn_1_206F04",
+      "CreateMotion": "fn_1_206BE8"
+    },
+    "units": {
+      "SceneInitCreateMotion": {
+        "start": "0x206be8",
+        "end": "0x206f04",
+        "flags": [
+          "-opt",
+          "noprop"
+        ],
+        "defines": {
+          "RANGE_CreateMotion": "1"
+        }
+      }
+    }
+  },
+  "Code/Game/SceneApp/AssetHandlers.cpp": {
+    "module": "rel",
+    "defines": {
+      "Intern": "fn_8046F6C0",
+      "ReleaseName": "fn_1_ABC",
+      "behaviorData": "lbl_1_bss_1D28C",
+      "behaviorDataError": "lbl_1_bss_1D29C",
+      "behavior": "lbl_1_bss_1D2B4",
+      "behaviorError": "lbl_1_bss_1D2C4",
+      "hkx": "lbl_1_bss_1D2DC",
+      "hkxError": "lbl_1_bss_1D2EC",
+      "lighting": "lbl_1_bss_1D314",
+      "whitelist": "lbl_1_bss_1D33C",
+      "whitelistError": "lbl_1_bss_1D34C",
+      "GetName": "fn_80435E34",
+      "lightManager": "lbl_1_bss_1D484",
+      "LoadLight": "fn_1_24E35C",
+      "FreeLight": "fn_1_24E400",
+      "InitStream": "fn_804AC080",
+      "ReadStream": "fn_804AFF40",
+      "FindWhitelist": "fn_1_2AE1CC",
+      "EndWhitelist": "fn_1_2AE3B0",
+      "InsertWhitelist": "fn_1_2AE290",
+      "whitelistType": "lbl_1_bss_1D378",
+      "FindData": "fn_1_2AD7BC",
+      "EndData": "fn_1_2ADBA8",
+      "InsertData": "fn_1_2AD880",
+      "ReleaseData": "fn_1_22789C",
+      "AssignData": "fn_1_2278F4",
+      "RemoveData": "fn_1_2AD688",
+      "FindHKX": "fn_1_2AD28C",
+      "EndHKX": "fn_1_2AD358",
+      "HKXSlot": "fn_1_2ACFD4",
+      "BehaviorDataNames": "fn_1_227A90",
+      "BehaviorNames": "fn_1_22B1B8",
+      "HKXNames": "fn_1_22D068",
+      "LightingName": "fn_1_231178",
+      "WhitelistNames": "fn_1_232DC0",
+      "AddData": "fn_1_227C10",
+      "HasData": "fn_1_227FD0",
+      "EraseData": "fn_1_2280C8",
+      "AddHKX": "fn_1_228F20",
+      "GetHKX": "fn_1_22AC38",
+      "ReleaseHKX": "fn_1_22AF80",
+      "ReleaseBehavior": "fn_1_22C76C",
+      "LoadLighting": "fn_1_231104",
+      "FreeLighting": "fn_1_231238",
+      "ReadLighting": "fn_1_231CCC",
+      "AddWhitelist": "fn_1_232ACC",
+      "AttachWhitelist": "fn_1_232BB8",
+      "HasWhitelist": "fn_1_232D00",
+      "RemoveWhitelist": "fn_1_2AE098",
+      "Unlink": "fn_1_22953C",
+      "DestroyList": "fn_1_3B5C",
+      "RemoveFile": "fn_1_23273C",
+      "DestroyFile": "fn_1_2321B0",
+      "CreateFile": "fn_1_232154",
+      "CreateRequest": "fn_1_2331D0"
+    },
+    "units": {
+      "SceneInitBehaviorDataNames": {
+        "start": "0x227a90",
+        "end": "0x227b14",
+        "flags": [],
+        "defines": {
+          "RANGE_BehaviorDataNames": "1"
+        }
+      },
+      "SceneInitBehaviorNames": {
+        "start": "0x22b1b8",
+        "end": "0x22b23c",
+        "flags": [],
+        "defines": {
+          "RANGE_BehaviorNames": "1"
+        }
+      },
+      "SceneInitHKXNames": {
+        "start": "0x22d068",
+        "end": "0x22d0ec",
+        "flags": [],
+        "defines": {
+          "RANGE_HKXNames": "1"
+        }
+      },
+      "SceneInitLightingName": {
+        "start": "0x231178",
+        "end": "0x2311cc",
+        "flags": [],
+        "defines": {
+          "RANGE_LightingName": "1"
+        }
+      },
+      "SceneInitWhitelistNames": {
+        "start": "0x232dc0",
+        "end": "0x232e44",
+        "flags": [],
+        "defines": {
+          "RANGE_WhitelistNames": "1"
+        }
+      },
+      "SceneInitAddData": {
+        "start": "0x227c10",
+        "end": "0x227d20",
+        "flags": [],
+        "defines": {
+          "RANGE_AddData": "1"
+        }
+      },
+      "SceneInitHasData": {
+        "start": "0x227fd0",
+        "end": "0x2280c8",
+        "flags": [],
+        "defines": {
+          "RANGE_HasData": "1"
+        }
+      },
+      "SceneInitEraseData": {
+        "start": "0x2280c8",
+        "end": "0x22818c",
+        "flags": [],
+        "defines": {
+          "RANGE_EraseData": "1"
+        }
+      },
+      "SceneInitAddHKX": {
+        "start": "0x228f20",
+        "end": "0x229040",
+        "flags": [],
+        "defines": {
+          "RANGE_AddHKX": "1"
+        }
+      },
+      "SceneInitGetHKX": {
+        "start": "0x22ac38",
+        "end": "0x22ad50",
+        "flags": [],
+        "defines": {
+          "RANGE_GetHKX": "1"
+        }
+      },
+      "SceneInitReleaseHKX": {
+        "start": "0x22af80",
+        "end": "0x22affc",
+        "flags": [],
+        "defines": {
+          "RANGE_ReleaseHKX": "1"
+        }
+      },
+      "SceneInitReleaseBehavior": {
+        "start": "0x22c76c",
+        "end": "0x22c7e8",
+        "flags": [],
+        "defines": {
+          "RANGE_ReleaseBehavior": "1"
+        }
+      },
+      "SceneInitLoadLighting": {
+        "start": "0x231104",
+        "end": "0x231178",
+        "flags": [],
+        "defines": {
+          "RANGE_LoadLighting": "1"
+        }
+      },
+      "SceneInitFreeLighting": {
+        "start": "0x231238",
+        "end": "0x231288",
+        "flags": [],
+        "defines": {
+          "RANGE_FreeLighting": "1"
+        }
+      },
+      "SceneInitReadLighting": {
+        "start": "0x231ccc",
+        "end": "0x231d44",
+        "flags": [],
+        "defines": {
+          "RANGE_ReadLighting": "1"
+        }
+      },
+      "SceneInitAddWhitelist": {
+        "start": "0x232acc",
+        "end": "0x232bb8",
+        "flags": [],
+        "defines": {
+          "RANGE_AddWhitelist": "1"
+        }
+      },
+      "SceneInitAttachWhitelist": {
+        "start": "0x232bb8",
+        "end": "0x232cf8",
+        "flags": [],
+        "defines": {
+          "RANGE_AttachWhitelist": "1"
+        }
+      },
+      "SceneInitHasWhitelist": {
+        "start": "0x232d00",
+        "end": "0x232dc0",
+        "flags": [],
+        "defines": {
+          "RANGE_HasWhitelist": "1"
+        }
+      },
+      "SceneInitRemoveFile": {
+        "start": "0x23273c",
+        "end": "0x232830",
+        "flags": [],
+        "defines": {
+          "RANGE_RemoveFile": "1"
+        }
+      },
+      "SceneInitDestroyFile": {
+        "start": "0x2321b0",
+        "end": "0x232234",
+        "flags": [],
+        "defines": {
+          "RANGE_DestroyFile": "1"
+        }
+      },
+      "SceneInitCreateFile": {
+        "start": "0x232154",
+        "end": "0x2321b0",
+        "flags": [],
+        "defines": {
+          "RANGE_CreateFile": "1"
+        }
+      }
+    },
+    "pool": "lbl_1_rodata_115AC"
+  }
+}

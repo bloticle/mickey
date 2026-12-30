@@ -72,7 +72,15 @@ def dol_data(splits, sources, dol):
         seen.add((name, area))
         spans.append((lo, hi))
         offset = header[slot] + lo - address
-        totals[area] += direct_data(sources[name], area, dol[offset:offset + hi - lo])
+        expected = dol[offset:offset + hi - lo]
+        if Path(name).stem.startswith('HkReflection_'):
+            from tools.havok_reflection import verify
+            if area != '.rodata':
+                raise ValueError(f'Unexpected reflection section {area}')
+            size, _ = verify(sources[name], lo, expected)
+            totals[area] += size
+        else:
+            totals[area] += direct_data(sources[name], area, expected)
     spans.sort()
     if any(a[1] > b[0] for a, b in zip(spans, spans[1:])):
         raise ValueError('Overlapping DOL data splits')

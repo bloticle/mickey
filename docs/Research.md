@@ -179,3 +179,13 @@ Nine asset deleters in [AssetRegistry.cpp](../Code/Game/SceneApp/AssetRegistry.c
 ## Main executable reflection
 
 [ClassRegistration.cpp](../Code/ThirdParty/Havok/ClassRegistration.cpp) binds 28 Havok class names from the retail DOL to their reflection initializers. The class descriptor records the parent, object size, enums, members and defaults. The parallel type descriptor holds the finish and cleanup callbacks and the primary dispatch pointer. The temporary object models only the fields needed to obtain this pointer. The [registry](../config/recovered/havok_reflection.json) names each specialization after its own retail string.
+
+### Reading Havok reflection records
+
+The [Wii reflection types](../Code/ThirdParty/Havok/Reflection/Reflection.h) describe 656 fields in 176 member tables. Each 24-byte entry records a name, class and enum references, type and subtype, fixed array length, flags, byte offset and optional attributes. The 2012 Havok headers suggest type and flag names. Record sizes, field offsets and pointer targets come from the Wii DOL.
+
+For a concrete example, find `Members_hkpWorld` in [Dynamics.cpp](../Code/ThirdParty/Havok/Reflection/Dynamics.cpp). The simulation pointer is at offset 8, gravity is a vector at 16 and the fixed island pointer at 32 is excluded from serialization. The [behavior tables](../Code/ThirdParty/Havok/Reflection/Behavior.cpp) include character setup, event data and animation generators.
+
+Class names can be traced through calls to the class constructor at `0x8015B1A4`. Register 3 carries the class descriptor and register 4 points to its name. The caller stores the member table address at stack offset 8. Tables without a confirmed owner use the first member name as a provisional identifier. File groupings organize the records by subsystem and do not establish original translation unit boundaries.
+
+The [symbol bindings](../config/havok_reflection.json) connect the declarations to 161 link ranges. The audit resolves all 1,684 pointer relocations on comparison copies, checks each exported label and compares 49,808 bytes of read-only data. Run `python tests/havok_reflection.py` after the build to exercise the pointer swap and export displacement checks.

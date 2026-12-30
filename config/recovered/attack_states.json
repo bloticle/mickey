@@ -1,0 +1,283 @@
+{
+  "Code/Game/AI/AttackStates.cpp": {
+    "module": "rel",
+    "defines": {
+      "InsertHandler": "fn_1_107374",
+      "QueueAttack": "fn_1_1055CC",
+      "SetTarget": "fn_1_1053B8",
+      "directionalTable": "lbl_1_data_3788",
+      "Intern": "fn_8046F6C0",
+      "ReleaseName": "fn_1_ABC",
+      "handlers": "lbl_1_bss_1150",
+      "stateTable": "lbl_1_data_C44",
+      "meleeTable": "lbl_1_data_9EC",
+      "attackTable": "lbl_1_data_377C",
+      "throwTable": "lbl_1_data_3770",
+      "initialValue": "lbl_1_rodata_8",
+      "CountSpawned": "fn_1_1093A0",
+      "InitAttack": "fn_1_104044",
+      "InitAttackData": "fn_1_1054D4",
+      "ProcessEvent": "fn_1_106D14",
+      "ResetOwner": "fn_1_F6554",
+      "SpawnedBlotlingCount": "fn_1_103230",
+      "InitMeleeState": "fn_1_1036A4",
+      "MeleeEvent": "fn_1_103BBC",
+      "InitMeleeAttack": "fn_1_104AA4",
+      "StartMeleeAttack": "fn_1_104D4C",
+      "InitThrowAttack": "fn_1_104D90",
+      "InitState": "fn_1_106CA8",
+      "ResetAttackOwner": "fn_1_106F78",
+      "BeginHandlers": "fn_1_1075B0",
+      "EndHandlers": "fn_1_107638",
+      "EnterHandlers": "fn_1_1076D4",
+      "ExitHandlers": "fn_1_10775C",
+      "FindHandlerById": "fn_1_1077E4",
+      "FindHandlerByEvent": "fn_1_107834",
+      "RegisterAttackHandler": "fn_1_10733C",
+      "QueueThrow": "fn_1_104E5C",
+      "ConfigureThrow": "fn_1_104E8C",
+      "InitDirectionalAttack": "fn_1_104708",
+      "state1Table": "lbl_1_data_B54",
+      "InitAttackState1": "fn_1_109980",
+      "state2Table": "lbl_1_data_B18",
+      "InitAttackState2": "fn_1_F9AF4",
+      "state3Table": "lbl_1_data_ADC",
+      "InitAttackState3": "fn_1_FB884",
+      "state4Table": "lbl_1_data_AA0",
+      "InitAttackState4": "fn_1_1064CC",
+      "state5Table": "lbl_1_data_A28",
+      "InitAttackState5": "fn_1_F5064",
+      "state6Table": "lbl_1_data_A64",
+      "InitAttackState6": "fn_1_108480",
+      "state7Table": "lbl_1_data_938",
+      "InitAttackState7": "fn_1_1068F8",
+      "state9Table": "lbl_1_data_9B0",
+      "InitAttackState9": "fn_1_F79F8",
+      "state10Table": "lbl_1_data_974",
+      "InitAttackState10": "fn_1_F9304",
+      "MeleeAttackName": "fn_1_103FF4",
+      "FindAttackEntry": "fn_1_105E4C"
+    },
+    "flags": [],
+    "units": {
+      "SpawnedBlotlingCount": {
+        "start": "0x103230",
+        "end": "0x103284",
+        "defines": {
+          "RANGE_SpawnedBlotlingCount": "1"
+        }
+      },
+      "InitMeleeState": {
+        "start": "0x1036a4",
+        "end": "0x10370c",
+        "defines": {
+          "RANGE_InitMeleeState": "1"
+        }
+      },
+      "MeleeEvent": {
+        "start": "0x103bbc",
+        "end": "0x103c50",
+        "defines": {
+          "RANGE_MeleeEvent": "1"
+        }
+      },
+      "InitMeleeAttack": {
+        "start": "0x104aa4",
+        "end": "0x104b0c",
+        "defines": {
+          "RANGE_InitMeleeAttack": "1"
+        }
+      },
+      "StartMeleeAttack": {
+        "start": "0x104d4c",
+        "end": "0x104d88",
+        "defines": {
+          "RANGE_StartMeleeAttack": "1"
+        }
+      },
+      "InitThrowAttack": {
+        "start": "0x104d90",
+        "end": "0x104df4",
+        "defines": {
+          "RANGE_InitThrowAttack": "1"
+        }
+      },
+      "InitState": {
+        "start": "0x106ca8",
+        "end": "0x106cbc",
+        "defines": {
+          "RANGE_InitState": "1"
+        }
+      },
+      "ResetAttackOwner": {
+        "start": "0x106f78",
+        "end": "0x106fac",
+        "defines": {
+          "RANGE_ResetAttackOwner": "1"
+        }
+      },
+      "BeginHandlers": {
+        "start": "0x1075b0",
+        "end": "0x107638",
+        "defines": {
+          "RANGE_BeginHandlers": "1"
+        }
+      },
+      "EndHandlers": {
+        "start": "0x107638",
+        "end": "0x1076d4",
+        "defines": {
+          "RANGE_EndHandlers": "1"
+        },
+        "flags": [
+          "-use_lmw_stmw",
+          "on",
+          "-opt",
+          "noprop"
+        ]
+      },
+      "EnterHandlers": {
+        "start": "0x1076d4",
+        "end": "0x10775c",
+        "defines": {
+          "RANGE_EnterHandlers": "1"
+        }
+      },
+      "ExitHandlers": {
+        "start": "0x10775c",
+        "end": "0x1077e4",
+        "defines": {
+          "RANGE_ExitHandlers": "1"
+        }
+      },
+      "FindHandlerById": {
+        "start": "0x1077e4",
+        "end": "0x107834",
+        "defines": {
+          "RANGE_FindHandlerById": "1"
+        },
+        "flags": [
+          "-opt",
+          "noprop"
+        ]
+      },
+      "FindHandlerByEvent": {
+        "start": "0x107834",
+        "end": "0x1078bc",
+        "defines": {
+          "RANGE_FindHandlerByEvent": "1"
+        },
+        "flags": [
+          "-opt",
+          "noprop"
+        ]
+      },
+      "RegisterAttackHandler": {
+        "start": "0x10733c",
+        "end": "0x107374",
+        "defines": {
+          "RANGE_RegisterAttackHandler": "1"
+        }
+      },
+      "QueueThrow": {
+        "start": "0x104e5c",
+        "end": "0x104e8c",
+        "defines": {
+          "RANGE_QueueThrow": "1"
+        }
+      },
+      "ConfigureThrow": {
+        "start": "0x104e8c",
+        "end": "0x104eec",
+        "defines": {
+          "RANGE_ConfigureThrow": "1"
+        }
+      },
+      "InitDirectionalAttack": {
+        "start": "0x104708",
+        "end": "0x104758",
+        "defines": {
+          "RANGE_InitDirectionalAttack": "1"
+        }
+      },
+      "InitAttackState1": {
+        "start": "0x109980",
+        "end": "0x1099e0",
+        "defines": {
+          "RANGE_InitAttackState1": "1"
+        }
+      },
+      "InitAttackState2": {
+        "start": "0xf9af4",
+        "end": "0xf9b48",
+        "defines": {
+          "RANGE_InitAttackState2": "1"
+        }
+      },
+      "InitAttackState3": {
+        "start": "0xfb884",
+        "end": "0xfb8d8",
+        "defines": {
+          "RANGE_InitAttackState3": "1"
+        }
+      },
+      "InitAttackState4": {
+        "start": "0x1064cc",
+        "end": "0x106524",
+        "defines": {
+          "RANGE_InitAttackState4": "1"
+        }
+      },
+      "InitAttackState5": {
+        "start": "0xf5064",
+        "end": "0xf50c8",
+        "defines": {
+          "RANGE_InitAttackState5": "1"
+        }
+      },
+      "InitAttackState6": {
+        "start": "0x108480",
+        "end": "0x1084d8",
+        "defines": {
+          "RANGE_InitAttackState6": "1"
+        }
+      },
+      "InitAttackState7": {
+        "start": "0x1068f8",
+        "end": "0x106950",
+        "defines": {
+          "RANGE_InitAttackState7": "1"
+        }
+      },
+      "InitAttackState9": {
+        "start": "0xf79f8",
+        "end": "0xf7a74",
+        "defines": {
+          "RANGE_InitAttackState9": "1"
+        }
+      },
+      "InitAttackState10": {
+        "start": "0xf9304",
+        "end": "0xf9370",
+        "defines": {
+          "RANGE_InitAttackState10": "1"
+        }
+      },
+      "MeleeAttackName": {
+        "start": "0x103ff4",
+        "end": "0x104044",
+        "defines": {
+          "RANGE_MeleeAttackName": "1"
+        }
+      },
+      "FindAttackEntry": {
+        "start": "0x105e4c",
+        "end": "0x105e90",
+        "defines": {
+          "RANGE_FindAttackEntry": "1"
+        }
+      }
+    },
+    "pool": "lbl_1_rodata_780"
+  }
+}

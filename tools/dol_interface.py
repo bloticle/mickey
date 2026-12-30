@@ -38,7 +38,7 @@ def resolve(obj, area, address, symbols):
             if word not in (0x48000000, 0x48000001) or delta & 3 or not -(1<<25) <= delta < (1<<25):
                 raise ValueError(f'Invalid REL24 branch to {label}')
             value = word | (delta & 0x3FFFFFC)
-        elif kind == 1 and area == '.data' and word == 0:
+        elif kind == 1 and area in ('.data', '.rodata') and word == 0:
             value = target
         elif kind in (4, 6) and area == '.text' and word == 0 and off % 4 == 2:
             value = target & 0xFFFF if kind == 4 else ((target + 0x8000) >> 16) & 0xFFFF
